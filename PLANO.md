@@ -364,3 +364,5 @@ Fora do MVP: reembolso automático, recuperação de senha, login social, limite
 15/12/2026 — mudança de rumo: o app é de uso pessoal e não será publicado. O histórico passa a ficar em SQLite local (dados/mok.db, API em server/). Login, planos e Stripe continuam no código, mas ficam desligados no modo local. Próximo: usar o histórico para montar o plano de estudo (o que errar mais, o que revisar).
 
 15/12/2026: guia dos erros (/guia) e explicações por questão em public/data/bacen-ti/explicacoes.json; tools/erros_sem_explicacao.mjs lista os erros novos para o Claude explicar.
+
+17/12/2026 — publicação: o lado do repositório está pronto para Supabase self-hosted (sun7.cloud): `deploy/` (migrations, funções, app, verificador), `Dockerfile`, `.env.example`. Falta subir o Supabase, configurar Stripe em teste e rodar `node deploy/verificar.mjs`. Nada disso foi testado contra um Supabase real.

@@ -30,6 +30,8 @@ O histórico de erros e acertos fica num arquivo SQLite: `dados/mok.db` (fora do
 
 ## Contas e pagamento (opcional, não usado no uso pessoal)
 
+Para publicar com Supabase self-hosted, veja [deploy/README.md](deploy/README.md) (scripts, Dockerfile e verificador). Os passos abaixo são para o Supabase na nuvem.
+
 
 Preços e períodos: `supabase/functions/_shared/app.settings.json` (em centavos; o app e o servidor leem o mesmo arquivo).
 
