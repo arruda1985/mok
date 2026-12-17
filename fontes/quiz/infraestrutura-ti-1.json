@@ -1,0 +1,223 @@
+{
+  "bcb2024-ti-96": [
+    {"p": "Num YAML do Kubernetes, qual campo define o tipo de objeto criado?", "o": ["kind", "image", "metadata.labels", "spec.ports"], "porque": "kind: Service cria Service; para Deployment seria kind: Deployment com containers/image."}
+  ],
+  "bcb2024-ti-97": [
+    {"p": "Como a Infraestrutura como Código cria sub-redes, balanceadores e VMs?", "o": ["Definidos em arquivos e provisionados automaticamente", "Configurados manualmente no console", "Somente via scripts executados no servidor"], "porque": "IaC (Terraform, CloudFormation) descreve a infraestrutura em código e a cria sem passos manuais."}
+  ],
+  "bcb2024-ti-98": [
+    {"p": "No Kubernetes, quem ajusta o número de pods conforme CPU/memória?", "o": ["Horizontal Pod Autoscaler (HPA)", "kube-scheduler", "kubelet", "kube-proxy"], "porque": "O kube-scheduler só escolhe o nó de pods sem nó; escalar réplicas é do HPA."}
+  ],
+  "bcb2024-ti-99": [
+    {"p": "O Kubernetes exige o Docker como runtime de contêiner?", "o": ["Não; usa qualquer runtime CRI", "Sim; Docker é obrigatório", "Só funciona com Docker e Podman"], "porque": "Ele fala com o runtime via CRI (containerd, CRI-O); o dockershim foi removido."}
+  ],
+  "bcb2024-ti-100": [
+    {"p": "Qual a função principal do Grafana?", "o": ["Consultar várias fontes e montar dashboards", "Coletar métricas como banco de séries temporais", "Orquestrar contêineres", "Fazer integração contínua"], "porque": "Grafana é visualização: consulta Prometheus, SQL, Loki etc., transforma e exibe em painéis."}
+  ],
+  "bcb2024-ti-102": [
+    {"p": "O que uma ferramenta de APM monitora?", "o": ["Traces, latência e taxa de erros da aplicação", "Apenas uso de CPU do servidor", "Somente tráfego de rede entre switches"], "porque": "APM instrumenta a aplicação por dentro: traces distribuídos e erros como HTTP 5xx."}
+  ],
+  "bcb2024-ti-103": [
+    {"p": "Qual protocolo envia e-mails entre servidores de e-mail?", "o": ["SMTP", "HTTP", "LDAP", "SNMP"], "porque": "SMTP envia; POP3/IMAP leem. Webmail usa HTTP só entre navegador e site."}
+  ],
+  "bcb2024-ti-104": [
+    {"p": "Qual protocolo o Active Directory implementa para acesso ao diretório e autenticação de aplicações?", "o": ["LDAP", "SMTP", "SNMP", "DHCP"], "porque": "Aplicações autenticam usuários fazendo bind LDAP no diretório do AD."}
+  ],
+  "bcb2024-ti-105": [
+    {"p": "Como se chama mover uma VM ligada entre hosts sem desligá-la?", "o": ["Live migration", "Cold migration", "Snapshot", "Failback"], "porque": "Na pré-cópia, a memória é copiada em rodadas com a VM rodando; pausa curtíssima no fim."}
+  ],
+  "bcb2024-ti-106": [
+    {"p": "Plataforma com middleware e banco gerenciado para desenvolver aplicações é qual modelo?", "o": ["PaaS", "IaaS", "SaaS"], "porque": "IaaS entrega só VM, rede e disco; plataforma de desenvolvimento é PaaS."}
+  ],
+  "bcb2024-ti-107": [
+    {"p": "O que caracteriza alta disponibilidade?", "o": ["Pouco downtime e recuperação rápida de falhas", "Maior desempenho por processador", "Menor custo de hardware"], "porque": "Alta disponibilidade busca operação contínua, minimizando indisponibilidade."}
+  ],
+  "bcb2024-ti-108": [
+    {"p": "Como se chama passar para o sistema redundante quando o principal falha?", "o": ["Failover", "Failback", "Rollback", "Load balancing"], "porque": "Failover vai para o standby; failback é a volta ao principal restaurado."}
+  ],
+  "bcb2024-ti-109": [
+    {"p": "Quais são vantagens típicas da SDN?", "o": ["Flexibilidade, escalabilidade e gerência centralizada", "Controle distribuído em cada switch", "Baixa flexibilidade e gerência complexa"], "porque": "SDN separa planos de controle e dados, centralizando o controle em software."}
+  ],
+  "bcb2024-ti-110": [
+    {"p": "O que é o Windows Admin Center?", "o": ["Console web para gerenciar servidores e clusters", "Antivírus corporativo da Microsoft", "Serviço de diretório do Windows"], "porque": "Ferramenta via navegador que gerencia Windows Server, inclusive clusters hiperconvergentes."}
+  ],
+  "bcb2024-ti-111": [
+    {"p": "Qual rede interliga LANs em áreas geográficas amplas?", "o": ["WAN", "LAN", "PAN"], "porque": "LAN liga máquinas num mesmo local; WAN interliga LANs distantes."}
+  ],
+  "bcb2024-ti-112": [
+    {"p": "Qual ferramenta do Debian resolve dependências automaticamente ao instalar?", "o": ["apt / apt-get", "dpkg", "rpm"], "porque": "dpkg instala só o .deb indicado e falha se faltar dependência; apt as resolve."}
+  ],
+  "fgv-tcego-2024-analista-ti-73": [
+    {"p": "Qual tipo de link pode apontar para outro sistema de arquivos?", "o": ["Link simbólico", "Hard link", "Nenhum dos dois"], "porque": "Hard link exige o mesmo sistema de arquivos e não vale para diretório."},
+    {"p": "Quando o conteúdo de um arquivo com hard links é apagado?", "o": ["Quando o último hard link é removido", "Quando o nome original é removido", "Quando qualquer link é removido"], "porque": "O dado persiste enquanto houver ao menos um link físico."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-13": [
+    {"p": "Qual pilar do Well-Architected trata de executar, monitorar e melhorar processos continuamente?", "o": ["Excelência Operacional", "Confiabilidade", "Eficiência de Performance", "Otimização de Custos"], "porque": "Confiabilidade é recuperar de falhas; Excelência Operacional é operar e melhorar processos."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-14": [
+    {"p": "Forma barata e rápida de hospedar site estático na nuvem?", "o": ["Armazenamento de objetos (S3) + CDN", "VM maior com servidor web", "Cluster Kubernetes dedicado"], "porque": "Estático não precisa de servidor: S3 serve arquivos e a CDN faz cache perto do usuário."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-15": [
+    {"p": "Usar várias nuvens públicas de provedores diferentes é qual estratégia?", "o": ["Multicloud", "Nuvem híbrida", "Nuvem privada", "Edge computing"], "porque": "Híbrida é pública + privada/on-premises; multicloud é várias públicas."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-19": [
+    {"p": "Qual comando SMTP inicia a sessão identificando o cliente?", "o": ["HELO / EHLO", "MAIL FROM", "RCPT TO", "DATA"], "porque": "Ordem: HELO/EHLO, MAIL FROM, RCPT TO, DATA, QUIT."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-56": [
+    {"p": "Qual faixa de endereços IPv4 é multicast (classe D)?", "o": ["224.0.0.0 a 239.255.255.255", "127.0.0.0 a 127.255.255.255", "192.0.0.0 a 223.255.255.255"], "porque": "Bits iniciais 1110: 224.0.0.0/4, máscara 240.0.0.0."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-60": [
+    {"p": "Em que linguagem podem ser escritos módulos Ansible?", "o": ["Qualquer uma que devolva JSON", "Somente Python", "Somente YAML"], "porque": "Basta receber argumentos e devolver JSON; Ansible é agentless e roda tasks em ordem."},
+    {"p": "No Ansible, como se chama o arquivo YAML com uma ou mais plays?", "o": ["Playbook", "Task", "Inventory"], "porque": "Playbook contém plays; play contém tasks; inventory lista os hosts."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-61": [
+    {"p": "Qual recurso do NTFS protege a consistência após falhas?", "o": ["Journaling de metadados", "Desfragmentação automática", "Espelhamento de disco"], "porque": "O NTFS registra alterações num log; nomes até 255 caracteres Unicode."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-62": [
+    {"p": "Qual comando junta a.txt e b.txt em c.txt no Linux?", "o": ["cat a.txt b.txt > c.txt", "touch a.txt b.txt c.txt", "more a.txt | more b.txt > c.txt"], "porque": "cat concatena arquivos; > redireciona a saída para arquivo, sobrescrevendo."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-63": [
+    {"p": "Qual chmod dá rw- ao dono e r-- ao grupo e outros?", "o": ["644", "422", "755", "600"], "porque": "r=4, w=2, x=1; dono 4+2=6, grupo 4, outros 4."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-64": [
+    {"p": "Qual hipervisor roda direto no hardware, sem SO hospedeiro?", "o": ["Tipo 1 (bare metal)", "Tipo 2 (hospedado)", "Ambos os tipos"], "porque": "Tipo 1: ESXi, Hyper-V, Xen. Tipo 2 roda sobre um SO hospedeiro."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-66": [
+    {"p": "Quais são ferramentas open source de monitoramento?", "o": ["Zabbix e Nagios", "Jenkins e Nginx", "Prometheus e Jenkins", "Zabbix e Nginx"], "porque": "Jenkins é CI/CD e Nginx é servidor web/proxy, não monitoramento."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-67": [
+    {"p": "Qual recurso do kernel Linux limita CPU, memória e I/O de processos?", "o": ["cgroups", "chroot", "seccomp", "namespaces"], "porque": "cgroups limitam recursos; namespaces isolam visão; chroot muda raiz; seccomp filtra syscalls."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-68": [
+    {"p": "Qual componente do Kubernetes escolhe o nó de pods recém-criados?", "o": ["kube-scheduler", "kubelet", "etcd", "kube-apiserver"], "porque": "kubelet executa pods no nó; etcd guarda o estado; apiserver expõe a API."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-23": [
+    {"p": "Ajustar recursos automaticamente a picos sazonais de carga envolve quais conceitos?", "o": ["Escalabilidade e elasticidade", "Disponibilidade e monitoramento", "DevOps e monitoramento"], "porque": "Escalar suporta crescimento; elasticidade aumenta e reduz recursos automaticamente conforme demanda."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-35": [
+    {"p": "No Kubernetes, o que isola grupos de recursos dentro de um cluster?", "o": ["Namespace", "Context", "Node", "kube-proxy"], "porque": "Context é configuração do kubeconfig (cluster + usuário + namespace) usada pelo kubectl."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-72": [
+    {"p": "Qual probe do Kubernetes decide se o pod recebe tráfego?", "o": ["Readiness probe", "Liveness probe", "Startup quota", "Node Selector"], "porque": "Readiness tira o pod dos endpoints até ficar pronto; liveness reinicia contêiner travado."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-86": [
+    {"p": "Usar e-mail pronto como Office 365, sem gerenciar servidores, é qual modelo?", "o": ["SaaS", "IaaS", "PaaS", "BaaS"], "porque": "O usuário só consome a aplicação final pela web: Software como Serviço."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-21": [
+    {"p": "Em qual modelo de nuvem o cliente gerencia SO, dados e aplicações?", "o": ["IaaS", "PaaS", "SaaS"], "porque": "Controle do cliente: IaaS > PaaS > SaaS; no IaaS o provedor cuida de hardware e virtualização."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-22": [
+    {"p": "Qual a vantagem da nuvem privada frente à pública?", "o": ["Mais controle, com recursos dedicados", "Menor custo de administração", "Catálogo maior de serviços"], "porque": "Na privada os recursos não são compartilhados; a pública ganha em escala e variedade."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-23": [
+    {"p": "Qual serviço AWS é próprio para arquivar muitos dados por longo prazo?", "o": ["S3 Glacier", "ElastiCache", "EC2", "AWS Batch"], "porque": "Glacier é armazenamento de arquivamento com custo muito baixo por GB."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-24": [
+    {"p": "Quais tecnologias tornaram a computação em nuvem viável?", "o": ["Virtualização, Internet e computação escalável", "Bancos de dados, IoT e ERP", "IoT, Internet e ERP"], "porque": "Bancos, IoT e ERP são consumidores da nuvem, não sua base."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-25": [
+    {"p": "Empresa desenvolve app sobre plataforma do provedor e vende ao assinante: quais modelos?", "o": ["PaaS para a empresa, SaaS ao assinante", "SaaS para a empresa, PaaS ao assinante", "IaaS para ambos"], "porque": "Quem desenvolve usa plataforma; o usuário final recebe software pronto."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-26": [
+    {"p": "Como criar muitos ambientes isolados a partir de uma mesma imagem?", "o": ["Contêineres orquestrados por Kubernetes", "Data warehouse como BigQuery", "Armazenamento de objetos S3"], "porque": "Cada ambiente vira um contêiner da mesma imagem, com recursos dedicados, orquestrado (ex.: AKS)."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-52": [
+    {"p": "Se todos são administradores, o que protege um arquivo de outros admins no Windows?", "o": ["Criptografia EFS", "Permissões NTFS", "Cotas de disco", "Permissões de compartilhamento"], "porque": "Admin pode tomar posse e mudar NTFS; EFS cifra com a chave do usuário."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-54": [
+    {"p": "No CentOS/RHEL, como ligar o firewall agora e no boot?", "o": ["systemctl start e enable firewalld", "systemctl rerun firewall", "systemctl start firewall --flush"], "porque": "O serviço é firewalld: start liga já, enable ativa nos próximos boots."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-55": [
+    {"p": "Para que serve a interface ncurses do YaST?", "o": ["Sistemas sem ambiente gráfico, inclusive via SSH", "Sistemas com servidor X apenas", "Somente instalação inicial do SO"], "porque": "YaST tem interface gráfica (Qt/GTK) e de texto (ncurses), leve e usável via SSH."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-60": [
+    {"p": "Qual efeito da consolidação de servidores em VMs?", "o": ["Aumenta a utilização e reduz espaço físico", "Diminui a utilização dos servidores", "Aumenta o espaço físico ocupado"], "porque": "Menos máquinas físicas, mais bem aproveitadas, com serviços isolados em VMs."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-61": [
+    {"p": "A virtualização permite SOs diferentes na mesma máquina física?", "o": ["Sim, cada um em sua VM", "Não, todos devem ser iguais", "Só com várias máquinas físicas"], "porque": "Dividir trabalho entre várias máquinas é computação distribuída, não virtualização."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-62": [
+    {"p": "Juntar servidores subutilizados em VMs numa só máquina chama-se:", "o": ["Consolidação de servidores", "Particionamento", "Desfragmentação", "Indexação"], "porque": "Consolidar substitui várias máquinas ociosas por um host com várias VMs."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-67": [
+    {"p": "Qual a arquitetura do Docker?", "o": ["Cliente-servidor, com daemon via API REST", "MVC com comunicação via bluetooth", "Serverless com MPI"], "porque": "O cliente fala com o daemon por API REST sobre socket UNIX ou rede."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-68": [
+    {"p": "Qual instrução inicia um Dockerfile válido?", "o": ["FROM", "RUN", "WORKDIR", "EXPOSE"], "porque": "FROM define a imagem base; antes dele só ARG, comentários e diretivas de parser."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-69": [
+    {"p": "O Docker Registry mantém base local de contas de usuários?", "o": ["Não; a autenticação é delegada", "Sim, em banco SQL próprio", "Sim, num arquivo de senhas interno obrigatório"], "porque": "O registry aceita vários backends de storage (S3, Azure, GCS, filesystem) e delega autenticação."}
+  ],
+  "fgv-sjc-2024-analista-ti-26": [
+    {"p": "Qual recurso do Windows criptografa volumes inteiros?", "o": ["BitLocker", "Regedit", "RAID", "Defrag"], "porque": "BitLocker protege dados de dispositivos perdidos, roubados ou descartados."}
+  ],
+  "fgv-sjc-2024-analista-ti-27": [
+    {"p": "Qual caractere é proibido em nomes de arquivo no Windows?", "o": [":", "-", "_", "#"], "porque": "Proibidos: \\ / : * ? \" < > |."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-46": [
+    {"p": "Que fragmentação a paginação elimina?", "o": ["Fragmentação externa", "Fragmentação interna", "Nenhuma fragmentação"], "porque": "Páginas de tamanho fixo cabem em qualquer quadro livre; sobra só a interna na última página."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-47": [
+    {"p": "Qual comando Linux verifica a integridade de /etc/passwd e /etc/shadow?", "o": ["pwck", "pwconv", "passwd", "pwd"], "porque": "pwck = password check; pwconv gera shadow; passwd troca senha; pwd mostra diretório."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-10": [
+    {"p": "O que define uma nuvem como privada?", "o": ["Atender exclusivamente uma organização", "Operar apenas na intranet", "Não estar conectada à Internet"], "porque": "Operar pela Internet não torna a nuvem pública; o critério é a exclusividade."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-42": [
+    {"p": "Qual técnica resolve starvation em escalonamento por prioridade?", "o": ["Aging (envelhecimento)", "FCFS", "Round-Robin sem prioridades"], "porque": "Aumenta gradualmente a prioridade de quem espera muito, até ser atendido."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-43": [
+    {"p": "Um pipeline de cinco estágios é questão de arquitetura ou organização?", "o": ["Organização", "Arquitetura", "Ambas igualmente"], "porque": "Arquitetura é o visível ao programador (ISA); organização é a implementação (pipeline, cache)."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-44": [
+    {"p": "O que caracteriza um deadlock?", "o": ["Espera circular por recursos retidos", "Processo esperando CPU por baixa prioridade", "Troca excessiva de páginas"], "porque": "Processos bloqueados seguram recursos e esperam os de outros, fechando um ciclo."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-47": [
+    {"p": "Quais regiões de memória de um processo crescem durante a execução?", "o": ["Heap e stack", "Código e BSS", "Código e dados"], "porque": "Heap cresce com alocação dinâmica; stack com chamadas de função."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-48": [
+    {"p": "O que a paginação sob demanda carrega na memória?", "o": ["Só as páginas realmente usadas", "O programa inteiro na inicialização", "Apenas páginas de I/O"], "porque": "Poupa memória e reduz I/O de disco; swapping excessivo causa thrashing."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-51": [
+    {"p": "O que o processador faz ao receber uma interrupção?", "o": ["Salva o contexto, trata e restaura", "Descarta o programa em execução", "Ignora até o programa terminar"], "porque": "Suspende o programa, salva estado, executa a rotina de tratamento e retoma."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-52": [
+    {"p": "Segundo a Lei de Amdahl, o que limita o ganho do paralelismo?", "o": ["A parte sequencial do código", "O número de núcleos disponíveis", "O tamanho da memória cache"], "porque": "A fração sequencial impõe um teto ao speedup, por mais processadores que haja."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-54": [
+    {"p": "Qual destes é um sistema de arquivos distribuído?", "o": ["HDFS", "NTFS", "ext4", "APFS"], "porque": "HDFS replica blocos entre vários nós; FAT32, NTFS, ext4 e APFS são locais."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-56": [
+    {"p": "O que acontece na execução especulativa quando a previsão de desvio erra?", "o": ["Os resultados adiantados são descartados", "O processador reinicia o programa", "Os resultados são mantidos mesmo assim"], "porque": "Executa antes de saber se precisa e reverte os efeitos se a previsão falhar."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-58": [
+    {"p": "O que a memória virtual permite?", "o": ["Rodar programas maiores que a RAM", "Eliminar o armazenamento secundário", "Acelerar o clock da CPU"], "porque": "Usa disco (swap/paginação) para estender a RAM e o espaço de endereçamento."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-60": [
+    {"p": "Qual escalonamento ajusta prioridades dinamicamente pelo comportamento do processo?", "o": ["Múltiplas filas com realimentação", "Prioridades fixas", "Quantum fixo ignorando prioridades"], "porque": "Processos migram entre filas conforme uso de CPU e I/O."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-49": [
+    {"p": "Qual protocolo de transferência de arquivos usa SSH, e não SSL/TLS?", "o": ["SFTP", "FTPS", "HTTPS"], "porque": "FTPS e HTTPS rodam sobre SSL/TLS; SFTP usa a criptografia do SSH."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-15": [
+    {"p": "Infraestrutura exclusiva de um órgão, operada pelo provedor, é qual modelo?", "o": ["Nuvem privada", "Nuvem pública", "Nuvem comunitária", "Nuvem híbrida"], "porque": "Uso exclusivo de uma organização define nuvem privada, quem quer que opere."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-16": [
+    {"p": "Entregar bancos de dados prontos para outros desenvolverem sistemas é qual modelo?", "o": ["PaaS", "IaaS", "SaaS", "NaaS"], "porque": "O cliente recebe a plataforma sem cuidar de SO ou SGBD; em IaaS instalaria o SGBD."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-17": [
+    {"p": "Nuvem no datacenter do órgão, de uso exclusivo, com hardware de terceiro, é:", "o": ["Nuvem privada", "Nuvem híbrida", "Nuvem pública", "Edge computing"], "porque": "Quem gerencia o hardware não muda o modelo; exclusividade define a privada."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-18": [
+    {"p": "Vantagem típica da nuvem privada sobre SaaS público?", "o": ["Mais controle sobre configuração e administração", "Menos profissionais necessários", "Maior elasticidade de recursos"], "porque": "A pública tende a ser mais elástica; a privada dá controle e exige mais equipe."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-24": [
+    {"p": "Como tornar automações Ansible reutilizáveis entre ambientes?", "o": ["Roles e variáveis", "Comandos shell com valores fixos", "Senhas em texto no playbook"], "porque": "Roles organizam tarefas reaproveitáveis; variáveis customizam ambientes; segredos vão no Ansible Vault."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-26": [
+    {"p": "Como atender leis locais de dados num tenant de nuvem global?", "o": ["Políticas de retenção por região", "Fuso horário único para todos", "Idioma único no tenant"], "porque": "LGPD, GDPR e afins exigem regras de guarda diferentes por localidade."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-27": [
+    {"p": "O que é indispensável para começar a configurar um tenant Office 365?", "o": ["Uma conta de administrador global", "Active Directory local", "VPN corporativa", "Certificado SSL próprio"], "porque": "Sem admin ninguém configura domínios, usuários e licenças; AD local e VPN são opcionais."}
+  ]
+}

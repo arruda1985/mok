@@ -1,0 +1,886 @@
+[
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-70",
+  "topico": "itil4",
+  "regra": "Combinação certa de programas, projetos, produtos e serviços para a estratégia = gestão de portfólio.",
+  "certa": "Garantir a combinação certa de programas, projetos, produtos e serviços para executar a estratégia, dentro das restrições de recursos, é a prática de gerenciamento de portfólio.",
+  "erradas": {
+   "B": "Gestão de projetos garante que os projetos sejam entregues com sucesso.",
+   "C": "Gestão de relacionamento estabelece e nutre vínculos com stakeholders.",
+   "D": "Gestão de risco identifica e trata riscos.",
+   "E": "Gestão de estratégia formula objetivos e define o rumo, não a combinação do portfólio."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-61",
+  "topico": "pmbok",
+  "regra": "PMBOK 7 (domínio Equipe): aspectos comuns de desenvolvimento = visão e objetivos, papéis e responsabilidades, operações, orientação e crescimento.",
+  "certa": "O PMBOK 7 lista como aspectos comuns de desenvolvimento da equipe: visão e objetivos, papéis e responsabilidades, operações da equipe, orientação e crescimento.",
+  "erradas": {
+   "A": "São atividades de gerenciamento, não os aspectos de desenvolvimento da equipe.",
+   "B": "São habilidades interpessoais, não os aspectos listados.",
+   "D": "Valor e benefícios do projeto não são aspectos de desenvolvimento da equipe.",
+   "E": "Mistura atividades de execução e gestão do conhecimento, fora da lista."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-63",
+  "topico": "pmbok",
+  "regra": "Tipos de dependência (PMBOK): obrigatórias, arbitradas (discricionárias), externas e internas.",
+  "certa": "As dependências entre atividades são classificadas como obrigatórias, arbitradas, externas e internas.",
+  "erradas": {
+   "A": "Crítico/não crítico refere-se ao caminho crítico, não à classe de dependência.",
+   "C": "\"Lógicas e físicas\" não é a classificação do PMBOK.",
+   "D": "\"Contratuais\" e \"lógicas\" não são classes; faltam arbitradas e externas.",
+   "E": "Caminho crítico não é classe de dependência."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-64",
+  "topico": "pmbok",
+  "regra": "Para a banca, ao iniciar o projeto o gerente precisa de construção de equipes, liderança e planejamento.",
+  "certa": "A banca considerou essenciais para começar o trabalho a construção da equipe, a liderança e o planejamento.",
+  "erradas": {
+   "A": "Empreendedorismo e alocação de recursos não foram considerados habilidades essenciais para iniciar.",
+   "C": "Iniciação e planejamento são grupos de processos, não habilidades do gerente.",
+   "D": "Lista categorias genéricas de competências, não as habilidades pedidas pela banca.",
+   "E": "Detalhamento do escopo e identificação de partes interessadas são processos, não habilidades."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-65",
+  "topico": "pmbok",
+  "regra": "EVA começa medindo os três valores-base: VP, VA e CR; índices e variações vêm depois.",
+  "certa": "Na análise de valor agregado, tudo parte da medição do valor planejado, do valor agregado e do custo real; com eles calculam-se variações e índices.",
+  "erradas": {
+   "A": "Indicadores de progresso são derivados; primeiro mede-se VP, VA e CR.",
+   "B": "Índices de prazo e custo (SPI, CPI) dependem de VP, VA e CR.",
+   "C": "Variações (VPr, VC) são calculadas a partir de VP, VA e CR.",
+   "E": "Orçado, gasto e saldo não incluem o valor agregado, base do EVA."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-66",
+  "topico": "pmbok",
+  "regra": "SPI = VA/VP; SPI 0,5 = metade do ritmo planejado; mantido o ritmo, leva o dobro do tempo.",
+  "certa": "SPI de 0,5 indica que só se fez metade do trabalho planejado até agora; mantido esse ritmo, o projeto levará o dobro do prazo.",
+  "erradas": {
+   "A": "SPI de 0,5 indica atraso; 1,0 indicaria no previsto.",
+   "B": "SPI de 0,5 é atraso, não conclusão antecipada.",
+   "C": "SPI mede prazo, não desembolso (custo).",
+   "E": "O SPI já incorpora as entregas (valor agregado), permitindo concluir."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-67",
+  "topico": "pmbok",
+  "regra": "Organização suportada por projetos = receita vem das operações; baseada em projetos = receita vem dos projetos.",
+  "certa": "Nas organizações suportadas por projetos, a principal receita vem das operações (produção de bens/serviços); os projetos apoiam essas operações.",
+  "erradas": {
+   "A": "Baseadas em projetos são as que obtêm receita dos projetos, não as intensivas em tecnologia.",
+   "C": "Projetos em rede envolvem organizações distintas em parceria, não unidades do mesmo grupo.",
+   "D": "Adotar processos do PMBOK não define organização baseada em processos.",
+   "E": "Integração com operações descreve gestão de portfólio, não um tipo de organização."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-68",
+  "topico": "pmbok",
+  "regra": "MS Project, nivelamento de recursos: usa folgas para redistribuir alocações e reduzir picos e ociosidade.",
+  "certa": "O nivelamento de recursos atrasa ou divide tarefas usando as folgas para resolver superalocações, suavizando picos e períodos ociosos.",
+  "erradas": {
+   "A": "Nivelar não iguala a carga de todos os recursos; só resolve superalocações.",
+   "C": "A planilha de recursos lista recursos; atividades por recurso aparecem em Uso dos Recursos.",
+   "D": "O Planejador de Equipe mostra alocação de tarefas por recurso, não custos.",
+   "E": "A planilha de recursos mostra dados cadastrais, não desempenho ao longo da execução."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-69",
+  "topico": "pmbok",
+  "regra": "Projeto retomado após interrupção = começar pelo planejamento, atualizando o plano de gerenciamento.",
+  "certa": "Como recursos e prioridades mudaram, a retomada exige atualizar o plano de gerenciamento do projeto, o que é feito no grupo de Planejamento.",
+  "erradas": {
+   "A": "Validar escopo é processo de monitoramento e controle, não de execução.",
+   "B": "Encerramento finaliza o projeto, o que contraria a retomada.",
+   "D": "Iniciação autoriza projeto novo; aqui o projeto já existia e precisa de replanejamento.",
+   "E": "Criar a EAP é processo de planejamento, não de monitoramento e controle."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-70",
+  "topico": "pmbok",
+  "regra": "Caminho crítico = calculado pelas durações e pelo sequenciamento das atividades (caminho mais longo).",
+  "certa": "O caminho crítico é obtido a partir das estimativas de duração e do sequenciamento das atividades; foi isso que o membro informou.",
+  "erradas": {
+   "A": "Dependência de terceiros não impede calcular o caminho crítico.",
+   "B": "Ser necessária para concluir não faz a atividade crítica; crítico é o caminho mais longo.",
+   "D": "Depender de terceiros não torna todas as atividades críticas.",
+   "E": "Data imposta não impede o cálculo nem garante atraso."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-53",
+  "topico": "scrum",
+  "regra": "Requisitos mutáveis + entregas rápidas em ciclos incrementais + feedback = Scrum (sprints com revisões).",
+  "certa": "O Scrum organiza o trabalho em sprints com entregas incrementais e revisões periódicas, priorizando valor ao cliente por feedback contínuo e colaboração.",
+  "erradas": {
+   "B": "Kanban não usa ciclos; a questão pede entregas em ciclos incrementais com revisões.",
+   "C": "XP foca práticas de engenharia; a banca quis o framework de gestão em ciclos com revisão.",
+   "D": "Cascata é linear e não lida bem com mudanças frequentes.",
+   "E": "Lean é filosofia de eliminar desperdício, não estrutura de ciclos com feedback."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-68",
+  "topico": "scrum",
+  "regra": "Scrum Master facilita: estimula a auto-organização do time e remove impedimentos, sem assumir ou distribuir tarefas.",
+  "certa": "O Scrum Master deve estimular a equipe a resolver o problema de forma colaborativa e remover obstáculos, sem interferir no autogerenciamento.",
+  "erradas": {
+   "A": "Distribuir tarefas sozinho viola o autogerenciamento dos Developers.",
+   "C": "O Scrum Master não assume tarefas de desenvolvimento.",
+   "D": "Como fazer o trabalho é decisão dos Developers, não do PO.",
+   "E": "A sprint não é encerrada por uma tarefa atrasada; só o PO cancela se a meta ficar obsoleta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-69",
+  "topico": "scrum",
+  "regra": "Sprint Planning: seleciona-se o que cabe na capacidade do time, priorizando o mais importante.",
+  "certa": "Na Sprint Planning o time seleciona os itens que consegue concluir, considerando capacidade e tempo, priorizando os mais importantes.",
+  "erradas": {
+   "A": "Incluir tudo ignora a capacidade da equipe.",
+   "C": "O PO não decide sozinho; a seleção é colaborativa com os Developers.",
+   "D": "Sobrecarregar a sprint deixa itens inacabados e compromete a meta.",
+   "E": "O Scrum Master não adiciona itens à sprint."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-70",
+  "topico": "pmbok",
+  "regra": "Abordagem híbrida = combinar práticas ágeis e tradicionais conforme o projeto.",
+  "certa": "A abordagem ágil híbrida combina práticas ágeis com métodos tradicionais, ajustando-se às necessidades do projeto e da equipe.",
+  "erradas": {
+   "A": "Usar exclusivamente ágil não é híbrido.",
+   "C": "Usar só cerimônias do Scrum não combina métodos.",
+   "D": "Plano fixo sem revisões é preditivo puro.",
+   "E": "Focar só em documentação não caracteriza abordagem híbrida."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-59",
+  "topico": "scrum",
+  "regra": "Atenção: pede o que NÃO é do PO. PO não precisa detalhar \"ao máximo\" todos os itens antes de cada sprint.",
+  "certa": "Detalhar ao máximo todos os itens do backlog antes de cada sprint não é exigido; o refinamento é contínuo e só os próximos itens precisam estar prontos.",
+  "erradas": {
+   "A": "Definir e priorizar o backlog é responsabilidade do PO.",
+   "C": "Tornar o backlog transparente e claro é responsabilidade do PO.",
+   "D": "O PO participa da Sprint Planning explicando objetivos e itens.",
+   "E": "Maximizar valor junto ao Scrum Team é papel central do PO."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-60",
+  "topico": "itil4",
+  "regra": "Avaliar e controlar mudanças para reduzir riscos = gestão (habilitação) de mudanças.",
+  "certa": "A gestão de mudanças avalia riscos, autoriza e controla mudanças para maximizar o sucesso e minimizar impactos negativos.",
+  "erradas": {
+   "A": "Incidentes restaura o serviço; não avalia riscos de mudanças.",
+   "C": "Nível de serviço define e acompanha metas.",
+   "D": "Central de serviços é ponto de contato com usuários.",
+   "E": "Monitoramento de eventos detecta mudanças de estado, não avalia risco de alterações."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-61",
+  "topico": "pmbok",
+  "regra": "Planejamento + Riscos = planejar o gerenciamento de riscos e identificar riscos (ameaças e vulnerabilidades).",
+  "certa": "Elaborar o plano de gerenciamento de riscos e identificar ameaças e vulnerabilidades são processos de planejamento da área de riscos.",
+  "erradas": {
+   "A": "Monitorar incidentes e atualizar plano é monitoramento e controle.",
+   "B": "Identificar partes interessadas é iniciação, na área de partes interessadas.",
+   "D": "Auditoria de conformidade após implementação é monitoramento e controle.",
+   "E": "Executar plano de resposta é execução (implementar respostas a riscos)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-50",
+  "topico": "governanca-dados",
+  "regra": "Entidades essenciais compartilhadas entre sistemas, versão única e precisa (golden record) = Dados Mestres e de Referência.",
+  "certa": "Cadastros comuns (promotor, juiz, estado, funcionário) repetidos em vários sistemas pedem gestão de Dados Mestres e de Referência, que garante versão única e consistente.",
+  "erradas": {
+   "A": "Metadados descrevem os dados, não unificam cadastros comuns.",
+   "B": "Qualidade de dados mede e melhora dados, mas não unifica entidades compartilhadas.",
+   "C": "Arquitetura de dados define modelos e fluxos corporativos.",
+   "E": "Integração move e consolida dados entre sistemas, mas não define a versão mestre."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-69",
+  "topico": "cobit",
+  "regra": "BAI (COBIT 2019) inclui gerenciar requisitos (BAI02): especificar e priorizar requisitos das partes interessadas.",
+  "certa": "Especificar e priorizar requisitos funcionais e técnicos é prática do BAI02 (Gerenciar definição de requisitos), dentro do domínio BAI.",
+  "erradas": {
+   "A": "Compreender visão e estratégia é do APO02 (estratégia).",
+   "B": "Função de gerenciamento de dados é do APO14 (dados).",
+   "C": "Procedimentos operacionais para serviços pertencem ao DSS.",
+   "D": "Plano de inovação é do APO04 (inovação)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-47",
+  "topico": "itil4",
+  "regra": "Ponto único de contato entre provedor e usuários = Service Desk.",
+  "certa": "O service desk é o ponto de contato entre o provedor de serviços e todos os seus usuários.",
+  "erradas": {
+   "B": "Service request é um tipo de pedido do usuário, não o ponto de contato.",
+   "C": "Service portfolio é o conjunto de serviços do provedor.",
+   "D": "O SVS é o sistema que gera valor, não o canal de atendimento.",
+   "E": "SLA é acordo de metas de serviço."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-48",
+  "topico": "pmbok",
+  "regra": "PMBOK 7: lista ordenada e priorizada do trabalho a fazer = backlog.",
+  "certa": "O backlog é a lista ordenada e priorizada do trabalho a ser realizado.",
+  "erradas": {
+   "B": "Roadmap mostra marcos e entregas planejadas ao longo do tempo.",
+   "C": "Benchmarking compara práticas com referências externas.",
+   "D": "Caminho crítico é a sequência mais longa de atividades no cronograma.",
+   "E": "A EAP decompõe o escopo hierarquicamente; não é lista priorizada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-37",
+  "topico": "cobit",
+  "regra": "Fatores de design COBIT 2019: estratégia, metas, perfil de risco, questões de TI, ameaças, conformidade, papel da TI, sourcing, implementação, adoção, porte.",
+  "certa": "Perfil de risco é um dos fatores de design que influenciam a adequação do sistema de governança.",
+  "erradas": {
+   "A": "Computação em nuvem não é fator de design (o fator é o modelo de sourcing).",
+   "B": "Cultura e comportamento é componente do sistema de governança, não fator de design.",
+   "C": "Estrutura organizacional é componente, não fator de design.",
+   "D": "Pessoas e competências é componente, não fator de design."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-39",
+  "topico": "itil4",
+  "regra": "ITIL 4: atividades, controles e procedimentos para atingir objetivos = dimensão Fluxos de valor e processos.",
+  "certa": "A dimensão Fluxos de valor e processos define as atividades, os fluxos de trabalho, controles e procedimentos para alcançar os objetivos acordados.",
+  "erradas": {
+   "B": "Informação e tecnologia trata de dados e tecnologias.",
+   "C": "Organizações e pessoas trata de estrutura, papéis e cultura.",
+   "D": "Parceiros e fornecedores trata das relações com outras organizações.",
+   "E": "Riscos e incidentes não é dimensão do ITIL 4."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-42",
+  "topico": "pmbok",
+  "regra": "Gerente de projeto divide autoridade com o gerente funcional = estrutura matricial.",
+  "certa": "Na estrutura matricial, o gerente de projeto compartilha com os gerentes funcionais a definição de prioridades e a orientação das pessoas alocadas.",
+  "erradas": {
+   "A": "Na funcional, o gerente funcional tem a autoridade e o GP tem pouca ou nenhuma.",
+   "C": "Orgânica/simples não tem essa divisão formal de autoridade.",
+   "D": "Na projetizada, o GP tem autoridade quase total.",
+   "E": "Virtual é estrutura em rede com pontos de contato, sem essa divisão."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-73",
+  "topico": "scrum",
+  "regra": "Lista ordenada do que é necessário para melhorar o produto = Product Backlog.",
+  "certa": "O Product Backlog é a lista emergente e ordenada do que é necessário para melhorar o produto.",
+  "erradas": {
+   "A": "Increment é o resultado utilizável entregue.",
+   "C": "Sprint Review é evento de inspeção do incremento.",
+   "D": "Sprint Retrospective é evento de melhoria do time.",
+   "E": "Burndown é gráfico de trabalho restante."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-56",
+  "topico": "pmbok",
+  "regra": "Estimativa com otimista, mais provável e pessimista = três pontos.",
+  "certa": "Usar faixas de durações otimista, mais provável e pessimista para estimar a duração esperada é a estimativa de três pontos.",
+  "erradas": {
+   "A": "Análoga usa dados de projetos semelhantes.",
+   "B": "Bottom-up soma estimativas de componentes detalhados.",
+   "C": "Paramétrica usa relação estatística entre variáveis.",
+   "E": "Análise de dados é técnica genérica, não esse método de estimativa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-57",
+  "topico": "kanban",
+  "regra": "Kanban: visualizar o fluxo para identificar gargalos; limita WIP; não fixa ciclos.",
+  "certa": "Observar o fluxo de trabalho continuamente no Kanban permite identificar gargalos e obstáculos entre as tarefas.",
+  "erradas": {
+   "A": "Kanban não fixa ciclos de entrega; usa fluxo contínuo.",
+   "C": "Kanban não elimina épicos nem histórias complexas.",
+   "D": "Mostrar backlogs não é o objetivo da observação do fluxo.",
+   "E": "Kanban limita o WIP, não estimula várias tarefas simultâneas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-32",
+  "topico": "kanban",
+  "regra": "Lean: funcionalidade extra não pedida = desperdício; não fazê-la = eliminar desperdícios.",
+  "certa": "Implementar só o que o cliente pediu evita funcionalidades extras, o principal desperdício em software; é o princípio de eliminar desperdícios.",
+  "erradas": {
+   "A": "Otimizar o todo trata de ver o fluxo de ponta a ponta.",
+   "B": "Adiar comprometimento é decidir no último momento responsável.",
+   "D": "Respeitar as pessoas trata de autonomia e engajamento da equipe.",
+   "E": "Criar conhecimento trata de aprendizado contínuo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-53",
+  "topico": "cobit",
+  "regra": "Definir e seguir acordo de nível de serviço = APO09 (Acordos de serviço gerenciados).",
+  "certa": "Definir e cumprir SLAs para correções e melhorias corresponde ao APO09 – Managed Service Agreements.",
+  "erradas": {
+   "A": "APO03 trata de arquitetura corporativa.",
+   "B": "APO04 trata de inovação.",
+   "C": "APO05 trata de portfólio de investimentos.",
+   "D": "APO08 trata de relacionamento com o negócio, não de SLA."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-53",
+  "topico": "cobit",
+  "regra": "Princípio do sistema de governança COBIT 2019: gerar valor para stakeholders; governança ≠ gestão; dinâmico; adaptado; ponta a ponta.",
+  "certa": "O sistema de governança deve satisfazer as necessidades dos stakeholders e gerar valor a partir do uso de informação e tecnologia.",
+  "erradas": {
+   "A": "O COBIT exige distinguir governança e gestão, não unificá-las.",
+   "B": "O sistema é ponta a ponta, cobrindo toda a empresa, não só a TI.",
+   "C": "O sistema deve ser dinâmico e se adaptar às mudanças.",
+   "E": "O sistema deve ser adaptado às necessidades da empresa (fatores de design)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-54",
+  "topico": "itil4",
+  "regra": "Interrupção não planejada + restaurar o mais rápido possível = gerenciamento de incidentes.",
+  "certa": "O gerenciamento de incidentes busca minimizar o impacto negativo de interrupções não planejadas, restaurando o serviço o mais rápido possível.",
+  "erradas": {
+   "A": "Ativos gerencia o ciclo de vida dos ativos de TI.",
+   "B": "Configuração mantém informações sobre itens de configuração.",
+   "D": "Release disponibiliza serviços e funcionalidades novas ou alteradas.",
+   "E": "Risco identifica e trata riscos; não restaura serviços."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-52",
+  "topico": "itil4",
+  "regra": "Metas de serviço baseadas no negócio e monitoradas = gerenciamento de nível de serviço.",
+  "certa": "O gerenciamento de nível de serviço define metas claras de desempenho baseadas no negócio e avalia, monitora e gerencia a entrega em relação a elas.",
+  "erradas": {
+   "A": "Capacidade garante desempenho e capacidade adequados aos recursos.",
+   "B": "Configuração mantém dados de itens de configuração.",
+   "C": "Continuidade mantém o serviço em caso de desastre.",
+   "D": "No ITIL 4 a prática é \"capacidade e desempenho\"; não define metas de negócio."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-45",
+  "topico": "cobit",
+  "regra": "COBIT 2019 define componentes para construir e sustentar um sistema de governança e gestão de I&T; não prescreve ferramentas.",
+  "certa": "O COBIT 2019 define os componentes (processos, estruturas, cultura etc.) para construir e manter um sistema de governança e gestão de informação e tecnologia.",
+  "erradas": {
+   "A": "O COBIT não organiza processos de negócio da TI; trata de governança e gestão de I&T.",
+   "B": "O COBIT não descreve ferramentas tecnológicas para software.",
+   "C": "O COBIT não trata de certificações ambientais.",
+   "D": "O COBIT não prescreve decisões técnicas; é framework adaptável."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-46",
+  "topico": "itil4",
+  "regra": "Combinação certa de programas, projetos, produtos e serviços = gerenciamento de portfólio.",
+  "certa": "A prática de gerenciamento de portfólio garante a combinação certa de programas, projetos, produtos e serviços para executar a estratégia.",
+  "erradas": {
+   "A": "Ativos gerencia o ciclo de vida dos ativos de TI.",
+   "B": "Catálogo fornece informações sobre os serviços disponíveis.",
+   "C": "Configuração mantém dados de itens de configuração.",
+   "E": "Release disponibiliza novas versões e funcionalidades."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-55",
+  "topico": "scrum",
+  "regra": "Planning = definir trabalho da sprint; Retrospectiva = melhorar qualidade/eficácia; Daily = 15 min; Review = inspecionar resultado com stakeholders.",
+  "certa": "Planejamento = 2 (estabelecer o trabalho); Retrospectiva = 3 (aumentar qualidade e eficácia); Daily = 1 (15 minutos); Revisão = 4 (inspecionar o resultado com stakeholders).",
+  "erradas": {
+   "A": "A definição 1 (15 minutos) é da Daily, não do Planejamento.",
+   "B": "Repete o 1 e coloca a Daily como 2; associações erradas.",
+   "D": "A definição 3 é da Retrospectiva, não do Planejamento.",
+   "E": "A definição 4 é da Revisão, não do Planejamento."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-49",
+  "topico": "itil4",
+  "regra": "Gestão de incidentes: objetivo principal = restaurar o serviço normal o mais rápido possível.",
+  "certa": "O objetivo principal da gestão de incidentes é minimizar o impacto restaurando a operação normal do serviço o mais rápido possível.",
+  "erradas": {
+   "A": "Documentar falhas para análise posterior é apoio à gestão de problemas.",
+   "C": "Escalar é atividade da prática, não seu objetivo principal.",
+   "D": "Verificar SLA é da gestão de nível de serviço.",
+   "E": "Classificar por impacto é atividade de priorização, não o objetivo principal."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-50",
+  "topico": "governanca-dados",
+  "regra": "DAMA: metadados dão contexto (linhagem, regras, sensibilidade); ownership atribui responsabilidade; descarte exige revisão contextual.",
+  "certa": "I e II estão corretas. A III é falsa: o ciclo de vida exige revisão contextual (legal, negocial) antes de excluir dados, mesmo não estruturados.",
+  "erradas": {
+   "A": "Omite a II, que também está correta.",
+   "B": "Omite a I, que também está correta.",
+   "C": "A III é falsa: exclusão de dados exige revisão contextual.",
+   "E": "Inclui a III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-51",
+  "topico": "peti",
+  "regra": "PETI = estratégia e priorização alinhada à missão; PDTI = diagnóstico, necessidades e base das contratações; PETI envolve as áreas de negócio.",
+  "certa": "I, II e IV estão corretas: priorização é questão do PETI; diagnóstico e base para justificar aquisições são do PDTI. A III é falsa: o PETI deve envolver as áreas de negócio.",
+  "erradas": {
+   "B": "Inclui a III (elaborado só pela TI), que é falsa, e omite I e IV.",
+   "C": "Inclui a III, que é falsa, e omite a IV.",
+   "D": "Omite a II, que também está correta.",
+   "E": "Inclui a III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-61",
+  "topico": "kanban",
+  "regra": "Scrum = ciclos fixos (sprints); Kanban = fluxo contínuo com limite de WIP; cascata = fases sequenciais e pouca adaptação.",
+  "certa": "Só a III está correta. A I é falsa (Kanban não exige concluir fases) e a II é falsa (cascata se adapta menos a mudanças que Scrum e Kanban).",
+  "erradas": {
+   "A": "A II é falsa: cascata é menos adaptável a mudanças.",
+   "B": "I e II são falsas.",
+   "D": "Inclui a II, que é falsa.",
+   "E": "I e II são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-63",
+  "topico": "scrum",
+  "regra": "Cascata/V = requisitos estáveis e bem definidos; ágil valoriza indivíduos sobre processos; Kanban vem do Lean (Toyota).",
+  "certa": "Modelos sequenciais como cascata e V são indicados quando os requisitos são bem definidos e estáveis.",
+  "erradas": {
+   "A": "O Manifesto Ágil valoriza indivíduos e interações acima de processos e ferramentas.",
+   "C": "A visão convencional é que o custo de mudança cresce exponencialmente, não linearmente.",
+   "D": "Inverte: o Kanban é que vem da manufatura Lean (Toyota).",
+   "E": "Não é fácil prever quais requisitos vão mudar; por isso surgiram os métodos ágeis."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-64",
+  "topico": "scrum",
+  "regra": "Soma de todos os itens concluídos, \"Done\" e utilizável = Incremento.",
+  "certa": "O Incremento é a soma dos itens do Product Backlog concluídos na sprint e nas anteriores; deve estar pronto e utilizável, mesmo sem ser liberado.",
+  "erradas": {
+   "B": "Sprint Backlog é o plano da sprint (meta, itens e plano), não o resultado acumulado.",
+   "C": "Quadro Kanban é ferramenta de visualização, não artefato do Scrum.",
+   "D": "Product Backlog é a lista do que ainda é necessário, não o que foi concluído.",
+   "E": "Definição de Pronto é compromisso do Incremento, não o artefato em si."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-49",
+  "topico": "frameworks-governanca",
+  "regra": "Governança decide e direciona (aprovar orçamento, diretrizes); diagnosticar, restaurar, aplicar patches e treinar = gestão/operação.",
+  "certa": "Aprovar orçamento para hardware de contingência é decisão estratégica de direcionamento de recursos, típica do comitê de governança.",
+  "erradas": {
+   "B": "Diagnosticar causa raiz é atividade operacional (gestão de problemas).",
+   "C": "Restaurar servidores é atividade operacional.",
+   "D": "Treinar equipes é execução de gestão, não deliberação de governança.",
+   "E": "Aplicar patches é atividade operacional."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-50",
+  "topico": "cobit",
+  "regra": "Para a banca, KGI mede o alcance de um objetivo (resultado), como a disponibilidade de sistemas críticos.",
+  "certa": "A banca considerou o percentual de disponibilidade de sistemas críticos como KGI, por medir o resultado final de um objetivo de TI.",
+  "erradas": {
+   "A": "Tempo médio de resolução mede desempenho do processo (KPI).",
+   "B": "Projetos no prazo foi tratado pela banca como indicador de desempenho de processo.",
+   "D": "Aumento de receita é métrica financeira do negócio, não KGI de TI para a banca.",
+   "E": "Número de treinados mede atividade/desempenho (KPI), não alcance do objetivo."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-51",
+  "topico": "peti",
+  "regra": "PETI = estratégico, longo prazo, diretrizes; PDTI = tático, diagnóstico, necessidades e plano de ações.",
+  "certa": "III e IV estão corretas: o PDTI envolve diagnóstico, levantamento de necessidades e planos de ação, e detalha como implementar as diretrizes estratégicas do PETI.",
+  "erradas": {
+   "A": "I e II invertem PETI e PDTI.",
+   "C": "A II é falsa: o alinhamento de longo prazo é papel do PETI.",
+   "D": "A I é falsa: o PETI é estratégico, não tático-operacional.",
+   "E": "I e II são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-61",
+  "topico": "scrum",
+  "regra": "Scrum = iterativo; cascata = escopo definido e documentação; Kanban = limite de WIP e fluxo contínuo, sem escopo prévio.",
+  "certa": "I, III e IV estão corretas. A II é falsa (Kanban não exige escopo completo prévio) e a V é falsa (Scrum Master não conduz fases sequenciais).",
+  "erradas": {
+   "A": "Omite a IV, que também está correta.",
+   "B": "II e V são falsas.",
+   "D": "Omite a III, que também está correta.",
+   "E": "II e V são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-63",
+  "topico": "scrum",
+  "regra": "Scrum: na Planning o time define quanto consegue fazer; o PO (não o SM) cuida do backlog; time autogerenciável.",
+  "certa": "I (V): o time define a capacidade na Sprint Planning. II (F): criar e comunicar itens do backlog é do Product Owner. III (V): o time é autogerenciável. Logo V – F – V.",
+  "erradas": {
+   "B": "A I é verdadeira.",
+   "C": "A III é verdadeira: o time decide quem faz o quê, quando e como.",
+   "D": "A II é falsa: backlog é responsabilidade do Product Owner.",
+   "E": "Inverte todas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-64",
+  "topico": "kanban",
+  "regra": "Para a banca: quadro com colunas = Kanban; backlogs e sprints = Scrum; reflexão e ajustes do processo = Kanban.",
+  "certa": "Segundo o gabarito: quadro em colunas (Kanban, 2); backlog do produto e da sprint (Scrum, 1); sprints (Scrum, 1); reflexão e ajustes do processo (Kanban, 2). Obs.: sprints têm até 1 mês, e a retrospectiva também é do Scrum.",
+  "erradas": {
+   "A": "Sprints são do Scrum, não do Kanban.",
+   "B": "O quadro de colunas é a ferramenta principal do Kanban.",
+   "C": "Backlog do produto e da sprint são artefatos do Scrum.",
+   "D": "Inverte quadro (Kanban) e backlogs (Scrum)."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-49",
+  "topico": "iso-38500",
+  "regra": "ISO 38500: governança (corpo dirigente) avalia, dirige e monitora; gestão planeja, constrói e executa.",
+  "certa": "A governança cabe ao corpo dirigente, que avalia, dirige e monitora o uso da TI; a gestão planeja, constrói e executa conforme essa direção.",
+  "erradas": {
+   "A": "Inverte os papéis de governança e gestão.",
+   "C": "Governança e gestão são atividades distintas, não só níveis hierárquicos.",
+   "D": "Governança inclui desempenho e geração de valor, não só conformidade.",
+   "E": "A responsabilidade final é do corpo dirigente, não de gestor operacional."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-51",
+  "topico": "itil4",
+  "regra": "Service desk = ponto único de contato; catálogo = informação organizada por público; SLA inclui métricas de experiência do usuário.",
+  "certa": "I e III estão corretas. A II é falsa: o ITIL 4 recomenda que SLAs incluam também metas de experiência e resultados do usuário, não só métricas operacionais.",
+  "erradas": {
+   "A": "Omite a III, que também está correta.",
+   "B": "A II é falsa: SLA não deve se limitar a métricas operacionais.",
+   "C": "Inclui a II, que é falsa.",
+   "E": "Inclui a II, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-61",
+  "topico": "scrum",
+  "regra": "Inspecionar o incremento com stakeholders e ajustar o Product Backlog ao fim da sprint = Sprint Review.",
+  "certa": "Na Sprint Review, o Scrum Team e as partes interessadas inspecionam o incremento, discutem o que mudou e adaptam o Product Backlog.",
+  "erradas": {
+   "A": "Sprint Planning ocorre no início e define o trabalho da sprint.",
+   "B": "Daily Scrum é a reunião diária dos Developers.",
+   "D": "Retrospectiva trata da melhoria do time e do processo, não do incremento.",
+   "E": "Refinamento é atividade contínua, não o evento de fim de sprint."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-62",
+  "topico": "kanban",
+  "regra": "Cascata = requisitos estáveis; Scrum = sprints de até 1 mês; Kanban = fluxo contínuo e LIMITA o WIP.",
+  "certa": "I e III estão corretas. A II é falsa: o Kanban impõe limites de WIP, não sua remoção.",
+  "erradas": {
+   "A": "Omite a III, que também está correta.",
+   "B": "A II é falsa: Kanban limita o trabalho em progresso.",
+   "C": "Inclui a II, que é falsa.",
+   "E": "Inclui a II, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-82",
+  "topico": "peti",
+  "regra": "Alinhamento TI-negócio beneficia toda a organização e é mantido por instrumentos de gestão; deve ser dinâmico, não estático.",
+  "certa": "I e II estão corretas. A III é falsa: alinhamento é contínuo e dinâmico; planejar por mais de 10 anos de forma estática contraria isso.",
+  "erradas": {
+   "A": "Omite a II, que também está correta.",
+   "C": "Inclui a III, que é falsa.",
+   "D": "Inclui a III, que é falsa, e omite a I.",
+   "E": "Inclui a III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-83",
+  "topico": "pmbok",
+  "regra": "PMBOK 7: 8 domínios de desempenho INTERATIVOS (não independentes) e 12 princípios, entre eles \"Foco no valor\".",
+  "certa": "I e III estão corretas. A II é falsa: os domínios são interativos, inter-relacionados e interdependentes, não independentes.",
+  "erradas": {
+   "A": "Omite a III, que também está correta.",
+   "B": "Inclui a II, que é falsa.",
+   "D": "Inclui a II, que é falsa, e omite a I.",
+   "E": "Inclui a II, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-84",
+  "topico": "pmbok",
+  "regra": "Adaptativa = iterações com entregas para feedback, para requisitos incertos; escopo claro e conhecido = preditiva.",
+  "certa": "I e II estão corretas. A III é falsa: escopo bem compreendido e previsível indica abordagem preditiva, não adaptativa.",
+  "erradas": {
+   "A": "Omite a II, que também está correta.",
+   "C": "Inclui a III, que descreve a abordagem preditiva.",
+   "D": "Inclui a III, que é falsa, e omite a I.",
+   "E": "Inclui a III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-85",
+  "topico": "itil4",
+  "regra": "ITIL: aplicável a qualquer organização e adaptável; não exige ferramenta ou plataforma específica.",
+  "certa": "I e II estão corretas. A III é falsa: o ITIL não exige sistemas ou plataformas específicas.",
+  "erradas": {
+   "A": "Omite a II, que também está correta.",
+   "C": "Inclui a III, que é falsa, e omite a I.",
+   "D": "Inclui a III, que é falsa.",
+   "E": "Inclui a III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-86",
+  "topico": "itil4",
+  "regra": "SVS inclui princípios, governança, cadeia de valor, práticas e melhoria contínua; cadeia de valor tem 6 atividades.",
+  "certa": "I e III estão corretas: o SVS mostra como componentes e atividades geram valor, e a cadeia de valor tem seis atividades. A II é falsa: cadeia de valor e melhoria contínua fazem parte do SVS.",
+  "erradas": {
+   "A": "Omite a III, que também está correta.",
+   "B": "Inclui a II, que é falsa.",
+   "D": "Inclui a II, que é falsa, e omite a I.",
+   "E": "Inclui a II, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-87",
+  "topico": "cobit",
+  "regra": "Domínio de governança COBIT 2019 = EDM: avaliar, dirigir e monitorar.",
+  "certa": "O domínio de governança é EDM: Avaliar, Dirigir e Monitorar.",
+  "erradas": {
+   "A": "Planejar, fazer e agir são etapas do PDCA.",
+   "C": "Monitorar, avaliar e analisar (MEA) é domínio de gestão.",
+   "D": "Elaborar, gerenciar e avaliar não é domínio do COBIT.",
+   "E": "Construir, adquirir e implementar (BAI) é domínio de gestão."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-88",
+  "topico": "frameworks-governanca",
+  "regra": "CMMI nível 5 (Otimização) = melhoria contínua, agilidade e inovação sobre base estável.",
+  "certa": "No nível 5 (Otimização), a estabilidade dá base para agilidade e inovação, com foco em melhoria contínua.",
+  "erradas": {
+   "A": "Nível 1: processos imprevisíveis e reativos.",
+   "B": "Nível 2: gerenciado no nível de projeto.",
+   "C": "Nível 3: processos definidos para a organização, proativos.",
+   "D": "Nível 4: medido e controlado quantitativamente, ainda sem foco principal em inovação contínua."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-64",
+  "topico": "frameworks-governanca",
+  "regra": "CMMI nível 1 (Inicial) = imprevisível, reativo, pouco controlado.",
+  "certa": "No nível Inicial, os processos são imprevisíveis, pouco controlados e reativos, com atrasos e estouros frequentes.",
+  "erradas": {
+   "B": "Definido: processos padronizados para a organização e proativos.",
+   "C": "Gerenciado: processos planejados no nível de projeto, ainda reativos às vezes, mas controlados.",
+   "D": "Otimização: foco em melhoria contínua.",
+   "E": "Quantitativamente gerenciado: medido e controlado por dados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-69",
+  "topico": "pmbok",
+  "regra": "Decomposição hierárquica do escopo total em componentes gerenciáveis = EAP (WBS).",
+  "certa": "A EAP decompõe hierarquicamente o escopo total do trabalho em entregas e pacotes de trabalho gerenciáveis.",
+  "erradas": {
+   "A": "Lista de marcos registra eventos significativos do cronograma.",
+   "B": "Estimativa paramétrica é técnica de estimativa.",
+   "D": "Estrutura analítica de recursos decompõe recursos por categoria e tipo, não o escopo.",
+   "E": "Matriz de rastreabilidade liga requisitos às entregas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-4",
+  "topico": "scrum",
+  "regra": "Retrospectiva = melhorar o processo/time para a próxima sprint; Review = inspecionar o incremento; Planning = planejar a sprint.",
+  "certa": "A Retrospectiva olha para como o time trabalhou (pessoas, processos, ferramentas) e define melhorias a aplicar na próxima sprint.",
+  "erradas": {
+   "A": "Atualizar o Product Backlog é resultado da Sprint Review e do refinamento, não da Retrospectiva.",
+   "B": "Avaliar o progresso/incremento da sprint é objetivo da Sprint Review.",
+   "C": "Planejar a próxima sprint é a Sprint Planning.",
+   "E": "O Sprint Backlog é criado na Planning e atualizado pelos Developers no dia a dia, não na Retrospectiva."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-5",
+  "topico": "scrum",
+  "regra": "DoR = item (história) está pronto para ENTRAR na sprint; DoD = item está CONCLUÍDO. Ambos se aplicam à história de usuário.",
+  "certa": "A Definição de Pronto (Ready) diz quando a história de usuário pode começar a ser trabalhada; a Definição de Feito (Done) diz quando ela está concluída.",
+  "erradas": {
+   "A": "Troca o objeto: DoR/DoD se aplicam a itens do backlog (histórias), não a tarefas técnicas.",
+   "B": "Usa \"recurso\" como objeto; DoR/DoD tratam de histórias de usuário/itens do backlog.",
+   "C": "DoR e DoD não são critérios de aceitação; e não se dividem entre tarefa e história.",
+   "D": "Confunde com critérios de aceitação e coloca a DoD no nível de lançamento, o que está errado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-20",
+  "topico": "cobit",
+  "regra": "Para a banca, prática COBIT de proteção/integridade = verificar vulnerabilidades com testes de penetração periódicos.",
+  "certa": "A banca escolheu os testes de penetração periódicos como prática de monitoramento e garantia de segurança (gestão de serviços de segurança) que ajuda a cumprir integridade e proteção de dados.",
+  "erradas": {
+   "A": "Política de privacidade já está implícita no cenário; a banca não a aceitou como a \"outra prática\" pedida.",
+   "B": "Gestão de mudanças trata do controle de alterações, não diretamente de transparência e proteção de dados.",
+   "C": "Criar uma equipe é estrutura organizacional, não a prática específica que a banca quis.",
+   "E": "Medidas genéricas de criptografia/autenticação não foram consideradas pela banca como a prática COBIT pedida."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-24",
+  "topico": "itil4",
+  "regra": "Ágil/lean no ITIL 4 = responder rápido a mudanças e feedback; desconfie de \"garante tudo\", \"única forma\", \"nenhum impacto\".",
+  "certa": "A integração ágil/lean permite reagir rapidamente a mudanças no ambiente digital e ao feedback do cliente, podendo aumentar satisfação e receita (\"pode\", sem absolutos).",
+  "erradas": {
+   "A": "Promete lucro significativo de curto prazo; o foco é cocriação de valor e agilidade, não lucro imediato.",
+   "B": "\"Garante a eliminação de todos os problemas\" é absoluto e falso.",
+   "C": "\"Única forma\" de ser competitivo é exagero absoluto.",
+   "D": "O próprio enunciado cita implicações na prática e na cultura; dizer que não há impacto é falso."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-29",
+  "topico": "itil4",
+  "regra": "Garantir que os serviços atendem às necessidades atuais do negócio = Service Level Management, via revisões de serviço.",
+  "certa": "O gerenciamento de nível de serviço faz revisões periódicas dos serviços para confirmar que continuam atendendo às necessidades atuais da organização e dos clientes.",
+  "erradas": {
+   "A": "Gestão de força de trabalho cuida de pessoas e competências, não da adequação do portfólio de serviços.",
+   "B": "Segurança da informação protege informação; além disso, recuperação de incidentes não é o foco dela.",
+   "C": "Gestão do conhecimento cuida do uso de informação e conhecimento, não de verificar se os serviços atendem às necessidades.",
+   "E": "Gestão de disponibilidade trata só da disponibilidade acordada, não da adequação geral dos serviços."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-30",
+  "topico": "itil4",
+  "regra": "Otimizar requisições de serviço = padronizar e pré-aprovar (políticas para cumprir sem aprovação adicional).",
+  "certa": "No ITIL 4, requisições devem ser padronizadas e, sempre que possível, ter políticas que dispensem aprovação, simplificando e automatizando o fluxo de cumprimento.",
+  "erradas": {
+   "A": "O ITIL recomenda definir tempos esperados de cumprimento; não fixá-los prejudica a gestão do SLA.",
+   "B": "O ITIL recomenda padronizar e automatizar ao máximo, não limitar a padronização.",
+   "D": "Mudanças não devem ser desviadas para requisições; e isso nada tem a ver com Gestão de Capacidade e Desempenho.",
+   "E": "Calendário de lançamentos é da gestão de liberação/implantação, não da otimização de requisições."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-31",
+  "topico": "cobit",
+  "regra": "COBIT 2019 tem modelo próprio de desempenho (CPM) alinhado e estendido a partir do CMMI; substituiu a ISO 15504 do COBIT 5.",
+  "certa": "O COBIT Performance Management (CPM) é um modelo próprio do COBIT 2019, baseado em níveis de capacidade/maturidade alinhados ao CMMI (Development).",
+  "erradas": {
+   "B": "O CPM se alinha ao CMMI, não ao TOGAF nem ao SAFe.",
+   "C": "O CPM não é independente nem vem do COBIT 5; o COBIT 5 usava o modelo baseado na ISO/IEC 15504.",
+   "D": "O COBIT 2019 tem modelo próprio (CPM); TOGAF é framework de arquitetura, não de avaliação de desempenho.",
+   "E": "O COBIT 2019 tem modelo próprio (CPM); SFIA é referência de competências, não de capacidade de processos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-32",
+  "topico": "cobit",
+  "regra": "Para a banca, EG03/EG11 (conformidade) ligam-se diretamente a EDM03 (otimização de risco), com métrica de atualização do perfil de risco.",
+  "certa": "A banca considerou EDM03 (Garantir Otimização de Risco) como objetivo que apoia diretamente a conformidade, com a métrica de frequência de atualização do perfil de risco.",
+  "erradas": {
+   "A": "EDM04 trata de otimização de recursos; a métrica citada não é de conformidade.",
+   "B": "APO07 trata de recursos humanos e produtividade, não de conformidade.",
+   "C": "A banca não aceitou APO01 com essa métrica como ligação direta às metas de conformidade.",
+   "E": "APO04 trata de inovação; a métrica não condiz com esse objetivo."
+  },
+  "discutivel": true
+ }
+]

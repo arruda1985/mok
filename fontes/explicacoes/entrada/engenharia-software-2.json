@@ -1,0 +1,2482 @@
+[
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-20",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Bootstrap é um framework web com código-fonte aberto amplamente utilizado em desenvolvimento de aplicações web.\n\nAnalise o código da página web a seguir.\n\n```html\n<!doctype html>\n<html>\n\n   <head>\n      <link href=\"./bootstrap.min.css\"\n            rel=\"stylesheet\">\n   </head>\n\n   <body>\n      <p>NOME</p>\n   </body>\n\n</html>\n```\n\nPara alinhar o texto NOME à direita utilizado Bootstrap, versão 5, é suficiente utilizar na tag <p> o atributo class igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "text-end."
+   },
+   {
+    "letra": "B",
+    "texto": "text-muted."
+   },
+   {
+    "letra": "C",
+    "texto": "float-right."
+   },
+   {
+    "letra": "D",
+    "texto": "align-items-end."
+   },
+   {
+    "letra": "E",
+    "texto": "align-self-stretch."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-64",
+  "topicos": [
+   {
+    "id": "transacoes-distribuidas",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando os relógios de computadores e os eventos de temporização em sistemas distribuídos, assinale a opção que indica o termo que descreve a taxa de desvio de um relógio e a quantidade relativa pela qual o relógio de computador difere de um relógio de referência perfeito.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "jitter."
+   },
+   {
+    "letra": "B",
+    "texto": "drift."
+   },
+   {
+    "letra": "C",
+    "texto": "latência."
+   },
+   {
+    "letra": "D",
+    "texto": "timestamp."
+   },
+   {
+    "letra": "E",
+    "texto": "decaimento."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-66",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao papel dos middleware nos sistemas distribuídos, analise as afirmativas a seguir.\n\nI. São uma camada de software que fornece uma abstração de programação, bem como o mascaramento de heterogeneidade de redes de computadores, sistemas operacionais e linguagens de programação dos hosts.\n\nII. Fornecem um modelo computacional uniforme para ser usado pelos programadores de serviços e de aplicativos distribuídos. Os modelos possíveis incluem a invocação remota de objetos, a notificação remota de eventos, o acesso remoto a banco de dados e o processamento de transação distribuído.\n\nIII. Atuam como contêineres que oferecem modos de gerar um código executável ou bytecode otimizado para uma ampla variedade de dispositivos hospedeiros: o compilador de uma linguagem em particular gera um pseudo-código para o contêiner de acordo com um processador e um sistema operacional específicos.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-55",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos frameworks Java, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) Frameworks Java funcionam em múltiplas linguagens, portanto, não são específicos a essa linguagem de programação.\n\n( ) O gerenciamento de bancos de dados relacionais pode ser implementado por mapeamento objeto-relacional (ORM) usando o framework hibernate, que pode executar consultas SQL com a ajuda das APIs da Java Database Connectivity (JDBC).\n\n( ) A criação de aplicativos stand-alone é intuitiva com o Spring Boot pois ele emprega recursos que automatizam muitas das tarefas de configuração e implantação de aplicativos, e funciona sem nenhuma geração de código e nenhum requisito para configuração XML.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-58",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A linguagem python tem sido empregada para automatização de processos, como por exemplo, fechar a conexão de um banco ao tratar um erro.\n\nNo tratamento de exceções, a seguinte cláusula (ou bloco) garante a execução independentemente de uma exceção ter ocorrido ou não no código anterior:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "except"
+   },
+   {
+    "letra": "B",
+    "texto": "termination"
+   },
+   {
+    "letra": "C",
+    "texto": "try"
+   },
+   {
+    "letra": "D",
+    "texto": "finally"
+   },
+   {
+    "letra": "E",
+    "texto": "raise"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-64",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Algumas das características da linguagem de programação orientada a objetos são as listadas a seguir, à exceção de uma.\n\nAssinale-a.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os programas são decompostos em objetos."
+   },
+   {
+    "letra": "B",
+    "texto": "O foco é mais em um dado do que no procedimento."
+   },
+   {
+    "letra": "C",
+    "texto": "Objetos podem comunicar com os demais por meio de métodos."
+   },
+   {
+    "letra": "D",
+    "texto": "Dados podem ser protegidos por funções externas."
+   },
+   {
+    "letra": "E",
+    "texto": "POO segue uma abordagem de cima para baixo."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-65",
+  "topicos": [
+   {
+    "id": "processos-desenvolvimento",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Independente do modelo utilizado, um sistema de software passa por cinco fases, que constituem o ciclo de vida de desenvolvimento de software.\n\nAs opções a seguir se referem corretamente acerca dessas fases, à exceção de uma. Assinale-a.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Investigação e análise: requerimentos iniciais do sistema; especificação dos requerimentos necessários."
+   },
+   {
+    "letra": "B",
+    "texto": "Projeto: especificação do modelo."
+   },
+   {
+    "letra": "C",
+    "texto": "Desenvolvimento: sistema de software real; documentação do produto."
+   },
+   {
+    "letra": "D",
+    "texto": "Implementação: sistema de software validado; documentação convalidada."
+   },
+   {
+    "letra": "E",
+    "texto": "Gerenciamento: sistema de software aprimorado; documentação revisada."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-66",
+  "topicos": [
+   {
+    "id": "ux-ui",
+    "confianca": 0.7
+   },
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Avalie o fragmento de texto a seguir e, em seguida, assinale com (V) para a técnica verdadeira e (F) para a falsa.\n\nO Web Design Responsivo é uma técnica de web design que permite que um site se adapte e seja exibido adequadamente em diferentes dispositivos, como smartphones, tablets e desktops.\n\nA criação de um layout que possa ajustar e otimizar sua apresentação em uma variedade de telas envolve o uso de técnicas como\n\n( ) layout de grade rígido; Imagens e mídias flexíveis; Consultas a bancos de dados.\n\n( ) layout de grade flexível; Imagens e mídias flexíveis; Consultas midiáticas.\n\n( ) layout de grade rígido; Imagens e mídias rígidas; Consultas midiáticas.\n\nAs técnicas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-36",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em certa instituição, a equipe de engenharia de software adota uma abordagem de desenvolvimento incremental, com entregas regulares de novas funcionalidades a cada iteração. A equipe está avaliando a estratégia de teste para garantir a qualidade do sistema em cada fase.\n\nEntre as seguintes práticas elencadas a seguir, a que seria mais eficaz para identificar regressões de software e assegurar que as funcionalidades existentes continuem funcionando corretamente à medida que novas partes do sistema são integradas é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "focar principalmente em testes unitários para cada novo módulo desenvolvido, garantindo que cada unidade funcione individualmente, sem precisar verificar a integração com os módulos existentes."
+   },
+   {
+    "letra": "B",
+    "texto": "executar testes de aceitação apenas ao final do desenvolvimento de todas as funcionalidades planejadas, para garantir que o sistema atende aos requisitos do cliente e só então testar a integração."
+   },
+   {
+    "letra": "C",
+    "texto": "implementar testes de sistema no início de cada iteração para validar o comportamento geral do sistema, sem necessidade de repetir os testes das funcionalidades já implementadas."
+   },
+   {
+    "letra": "D",
+    "texto": "adotar uma abordagem de testes de regressão automatizados, executando um conjunto de testes em cada iteração para verificar que funcionalidades antigas não foram impactadas por novas alterações no sistema."
+   },
+   {
+    "letra": "E",
+    "texto": "conduzir revisões de código manuais antes de cada integração, uma vez que a verificação visual dos desenvolvedores detectará possíveis impactos nas funcionalidades existentes."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-43",
+  "topicos": [
+   {
+    "id": "processos-desenvolvimento",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Entre as metodologias prescritivas de desenvolvimento de software, a metodologia em Cascata subdivide o desenvolvimento de um novo software em cinco atividades: Engenharia de Sistemas, Projeto, Codificação, Teste e Manutenção. Analise as afirmativas a seguir relativas à metodologia Cascata.\n\nI - A interação com o cliente ocorre somente nas fases de Projeto e Manutenção.\n\nII – As atividades de Codificação e Testes são executadas em paralelo para reduzir o tempo de desenvolvimento do software.\n\nIII – Os requisitos do sistema são determinados na atividade de Engenharia de sistemas.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-44",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.6
+   },
+   {
+    "id": "testes-software",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A qualidade de um software está diretamente relacionada à sua eficiência e confiabilidade, bem como a sua complexidade e sua facilidade de manutenção. Os procedimentos utilizados para quantificar a qualidade de um produto são as métricas, que podem ser estáticas ou dinâmicas.\n\nUma métrica dinâmica muito utilizada para medir a qualidade de um software consiste em medir",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o tempo necessário para inicialização."
+   },
+   {
+    "letra": "B",
+    "texto": "o tamanho do código de um componente do software."
+   },
+   {
+    "letra": "C",
+    "texto": "a complexidade ciclomática, ou seja, a complexidade de controle do código do software."
+   },
+   {
+    "letra": "D",
+    "texto": "a profundidade das declarações condicionais aninhadas no código do software."
+   },
+   {
+    "letra": "E",
+    "texto": "o número de funções que chamam outras funções no código do software."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-45",
+  "topicos": [
+   {
+    "id": "processos-desenvolvimento",
+    "confianca": 0.6
+   },
+   {
+    "id": "testes-software",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "O gerenciamento da qualidade durante o desenvolvimento de um software é fundamental para garantir que o produto atinja o nível de qualidade exigido pelas especificações. O gerenciamento de qualidade de software pode ser estruturado em três atividades principais: garantia de qualidade, planejamento da qualidade e controle de qualidade.\n\nRelacione as atividades de gerenciamento da qualidade de software com as suas respectivas definições:\n\n1- Garantia da qualidade\n2- Planejamento da qualidade\n3- Controle de qualidade\n\n( ) Estabelecimento de uma estrutura de procedimentos e de padrões organizacionais que conduzam ao software de alta qualidade.\n\n( ) Seleção de procedimentos e padrões adequados e a adaptação destes para o projeto específico do software.\n\n( ) Definição e aprovação de processos que assegurem que os procedimentos e os padrões de qualidade do projeto sejam seguidos pela equipe de desenvolvimento de software.\n\nA relação correta na ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1, 2 e 3."
+   },
+   {
+    "letra": "B",
+    "texto": "1, 3 e 2."
+   },
+   {
+    "letra": "C",
+    "texto": "2, 1 e 3."
+   },
+   {
+    "letra": "D",
+    "texto": "2, 3 e 1."
+   },
+   {
+    "letra": "E",
+    "texto": "3, 2 e 1."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-46",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um software que está sendo desenvolvido por um determinado grupo de desenvolvedores está na fase de testes. Deseja-se verificar a integridade das funções e classes que compõem o software. O teste adequado para realizar este tipo de verificação é o teste",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "unitário."
+   },
+   {
+    "letra": "B",
+    "texto": "integração."
+   },
+   {
+    "letra": "C",
+    "texto": "de validação."
+   },
+   {
+    "letra": "D",
+    "texto": "de sistema."
+   },
+   {
+    "letra": "E",
+    "texto": "de aceitação."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-46",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos conceitos da programação orientada a objetos, analise as afirmativas a seguir.\n\nI. Segundo o conceito de herança, toda classe derivada herda os atributos da classe base e não possui atributos próprios.\n\nII. A sobrecarga de métodos ocorre quando métodos com nomes idênticos podem ter diferentes implementações.\n\nIII. O encapsulamento é a propriedade pela qual um mesmo operador pode atuar de forma diferente quando atua sobre objetos diferentes.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-50",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um servidor está desenvolvendo um serviço para integração entre sistemas e foi exigido que a camada de transporte utilizasse SMTP.\n\nEle recebeu um arquivo WSDL para orientá-lo sobre como utilizar o serviço.\n\nÉ correto afirmar que se tratava de um serviço do tipo",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "XML."
+   },
+   {
+    "letra": "B",
+    "texto": "SOAP."
+   },
+   {
+    "letra": "C",
+    "texto": "Ajax."
+   },
+   {
+    "letra": "D",
+    "texto": "JSON-RPC."
+   },
+   {
+    "letra": "E",
+    "texto": "REST."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-51",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No Visual Basic.NET, para exigir que todas as variáveis sejam declaradas antes de serem usadas no código, é necessário habilitar a Option",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Declare."
+   },
+   {
+    "letra": "B",
+    "texto": "Dim."
+   },
+   {
+    "letra": "C",
+    "texto": "Required."
+   },
+   {
+    "letra": "D",
+    "texto": "Explicit."
+   },
+   {
+    "letra": "E",
+    "texto": "Strict."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-58",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos tradutores de linguagens de programação, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) O interpretador traduz um programa-fonte (código-fonte) escrito em uma linguagem de alto nível para código de máquina.\n\n( ) O compilador tradicional traduz um programa-fonte (código-fonte) e gera um programa executável.\n\n( ) O compilador JIT (just-in-time) realiza a compilação antes da execução do código-fonte.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "V – V – V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-59",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a representação de dados numéricos no computador por meio da base binária e do formato de complemento a 2, o valor, na base decimal, para a soma entre os números binários 11110001 e 00000111 está contido no intervalo",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(–28, –24)."
+   },
+   {
+    "letra": "B",
+    "texto": "(–24, 0)."
+   },
+   {
+    "letra": "C",
+    "texto": "(0, 24)."
+   },
+   {
+    "letra": "D",
+    "texto": "(24, 26)."
+   },
+   {
+    "letra": "E",
+    "texto": "(26, 28)."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-60",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A complexidade de pior caso do algoritmo Insertion Sort, para ordenação por inserção, aplicado sobre uma sequência numérica com n elementos (comprimento n), usando a notação O, é dada por",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O(1)."
+   },
+   {
+    "letra": "B",
+    "texto": "O(n)."
+   },
+   {
+    "letra": "C",
+    "texto": "O(log n)."
+   },
+   {
+    "letra": "D",
+    "texto": "O(n log n)."
+   },
+   {
+    "letra": "E",
+    "texto": "O(n²)."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-63",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A estimativa de esforço em projetos de desenvolvimento de software é crucial para o planejamento e a gestão de recursos, e a análise por pontos de função é uma das técnicas utilizadas para essa finalidade.\n\nNeste sentido, correlacione as descrições apresentadas abaixo aos conceitos relacionados à análise por pontos de função.\n\n1. Abordagem utilizada para mensurar a funcionalidade do software com base nos requisitos fornecidos.\n2. Categorização de pontos de função que leva em conta fatores como entradas, saídas, consultas e arquivos.\n3. Técnica que permite prever os recursos necessários para desenvolver ou manter um software.\n\n( ) Estimativa de esforço\n( ) Método de Medição\n( ) Classificação de pontos de função\n\nAssinale a opção que indica a relação correta, segundo a ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 2 – 3."
+   },
+   {
+    "letra": "B",
+    "texto": "1 – 3 – 2."
+   },
+   {
+    "letra": "C",
+    "texto": "2 – 1 – 3."
+   },
+   {
+    "letra": "D",
+    "texto": "3 – 1 – 2."
+   },
+   {
+    "letra": "E",
+    "texto": "3 – 2 – 1."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-64",
+  "topicos": [
+   {
+    "id": "desenvolvimento-seguro",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O site OWASP top 10 classifica os maiores riscos no desenvolvimento de aplicações. Na versão atual de seu relatório, o risco de segurança conhecido como Injection (ou injeção) aparece na terceira posição.\n\nEssa categoria inclui vulnerabilidades como Cross site scripting e SQL Injection. (https://owasp.org/Top10/A03_2021-Injection/ acessado em 13/10/2024).\n\nJá o Security Development Lifecycle (SDL) preconiza que os riscos podem ocorrer em todas as etapas do desenvolvimento, recomendando 10 práticas de segurança para serem incluídas no fluxo de trabalho de desenvolvimento.\n\nUm desenvolvedor, utilizando o SDL, analisou a arquitetura de sua aplicação e percebeu que ela estaria vulnerável a ataques do tipo Injection, recomendando como solução a sanitização de todas as entradas dos usuários.\n\nAssinale a opção que indica a prática de segurança do SDL na qual se encaixa o procedimento realizado pelo desenvolvedor.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Realizar testes de segurança."
+   },
+   {
+    "letra": "B",
+    "texto": "Fornecer treinamento de segurança."
+   },
+   {
+    "letra": "C",
+    "texto": "Definir e usar padrões criptográficos."
+   },
+   {
+    "letra": "D",
+    "texto": "Realizar revisão de projeto de segurança e modelagem de ameaças."
+   },
+   {
+    "letra": "E",
+    "texto": "Exigir o uso de recursos, linguagens e estruturas de segurança comprovadas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-41",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que indica as vantagens que a adoção das arquiteturas do tipo hexagonal apresenta para o desenvolvimento de aplicações Java.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tolerância em relação às mudanças, elevada manutenibilidade e facilidade de testes."
+   },
+   {
+    "letra": "B",
+    "texto": "Tolerância a falhas nas cargas das classes, elevada integração com diversas plataformas tecnológicas e facilidade de fusão de dados semi-estruturadados."
+   },
+   {
+    "letra": "C",
+    "texto": "Tolerância em relação às constantes variações tecnológicas, elevada reusabilidade de dados e amplo suporte ao versionamento de códigos fonte."
+   },
+   {
+    "letra": "D",
+    "texto": "Tolerância em relação às constantes alterações entre os times de desenvolvedores, elevada rastreabilidade do projeto de software e baixo repúdio aos testes de funções e códigos executados por terceiros."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-42",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os benefícios da introdução do Behavior-Driven Development (BDD) em uma organização são significativos, ainda que sua implementação nem sempre ocorra sem dificuldades.\n\nCom relação aos desafios da introdução do BDD, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\nI. O BDD requer um alto envolvimento e colaboração empresarial. As práticas de BDD são baseadas em conversas e feedback dos usuários, que impulsionam e constroem a compreensão da equipe sobre os requisitos e sobre como eles podem agregar valor ao negócio com base nesses requisitos.\n\nII. O BDD funciona melhor com a adoção de metodologias ágeis ou iterativa. As práticas de análise de requisitos do BDD mostram que é difícil, se não impossível, definir completamente os requisitos de modo antecipado, e que estes evoluirão à medida que a equipe aprenda mais sobre o projeto.\n\nIII. Os testes, mesmo que mal escritos, não ocasionam custos de manutenção elevados. A criação de testes automatizados, especialmente para aplicações web complexas, requer baixa habilidade, e as equipes que estão começando a adotar o BDD não consideram isso um desafio significativo.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-43",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Padrões de projeto são soluções consagradas que se baseiam nas estruturas da orientação a objetos para solucionar problemas comuns em projetos de software. Os padrões são agrupados em tipos.\n\nAssinale a opção que indica apenas padrões do tipo comportamental.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Decorator, bridge e adapter."
+   },
+   {
+    "letra": "B",
+    "texto": "Singleton, prototype e builder."
+   },
+   {
+    "letra": "C",
+    "texto": "Iterator, memento e observer."
+   },
+   {
+    "letra": "D",
+    "texto": "Command, mediator e facade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-44",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   },
+   {
+    "id": "python-java",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre o conceito de abstração em POO, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) O processo de abstração pode ser visto como a aplicação de um mapeamento muitos para um, o que permite esquecer informações redundantes e se concentrar nos atributos essenciais para entender o problema.\n\n( ) Na abstração por parametrização, a identidade dos dados utilizados é abstraída. A abstração é caracterizada por parâmetros formais; quando a abstração é aplicada, os dados reais são associados a esses parâmetros formais.\n\n( ) A abstração por especificação permite mudar para outra implementação, afetando levemente o significado de qualquer programa que utilize a abstração.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – F."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-45",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   },
+   {
+    "id": "python-java",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à programação orientada a objetos usando Java, avalie o código a seguir.\n\n```java\npublic class Veiculo {\n    private String marca;\n    private String modelo;\n    public Veiculo(String marca, String modelo) {\n        this.marca = marca;\n        this.modelo = modelo;\n    }\n    public String getMarca() {\n        return marca;\n    }\n    public String getModelo() {\n        return modelo;\n    }\n}\npublic class Mobi extends Veiculo {\n    private int portas;\n    public Mobi(String marca, String modelo, int portas) {\n        super(marca, modelo);\n        this.portas = portas;\n    }\n    public int getPortas() {\n        return portas;\n    }\n}\n```\n\nEm relação ao código, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A classe Mobi é um exemplo de herança, um dos fundamentos da programação orientada a objetos.\n\n( ) A classe Veiculo não pode ser instanciada porque é uma classe abstrata.\n\n( ) O método getPortas() é um exemplo de encapsulamento, outro fundamento da programação orientada a objetos.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-48",
+  "topicos": [
+   {
+    "id": "processos-desenvolvimento",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O ciclo de vida de desenvolvimento de software (SDLC, Software Development Life Cycle) é o processo econômico e rápido que as equipes de desenvolvimento usam para projetar e criar software de alta qualidade.\n\nConsiderando os modelos SDLC que auxiliam na organização das sociedades empresárias, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O modelo ágil é iterativo e incremental, o que o diferencia do modelo cascata, que possui fases iterativas e contínuas, e do modelo espiral, que combina pequenos ciclos repetidos com o fluxo sequencial linear."
+   },
+   {
+    "letra": "B",
+    "texto": "Para projetos pequenos, com escopo limitado, são mais adequados os modelos espiral e ágil. Para projetos grandes e complexos, os modelos iterativo e cascata são mais adequados"
+   },
+   {
+    "letra": "C",
+    "texto": "Enquanto os modelos espiral e ágil são mais adequados para projetos que demandam alterações frequentes e que necessitam da entrega de novas versões de softwares em cada fase, os modelos cascata e iterativo são mais adequados para projetos que demandam resultado tangível ao final de cada fase e que possuem requisitos mapeados e estabelecidos a priori e que se mantém ao longo do desenvolvimento."
+   },
+   {
+    "letra": "D",
+    "texto": "A alteração no escopo pode ser uma consequência percebida em projetos do modelo iterativo, pela repetição de ciclos, e no modelo ágil, pela dependência do feedback de clientes."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-49",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.6
+   },
+   {
+    "id": "testes-software",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre a arquitetura de aplicações em infraestrutura, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) O modelo de cloud computing do tipo Plataforma como Serviço (PAAS, Platform-as-a-Service) oferece ambiente compartilhado de desenvolvimento de software que fornece, às equipes de desenvolvimento e operações, acesso a todas as ferramentas de que necessitam, a partir de qualquer local com uma conexão à Internet, sendo frequente o emprego das tecnologias Docker e Kubernetes.\n\n( ) Quanto ao nível de acoplamento, podemos diferenciar as arquiteturas de aplicação como monolíticas e em N camadas (levemente acopladas), microsserviços (fortemente acopladas); e, orientadas a eventos ou serviços (desacopladas).\n\n( ) No ciclo de vida do desenvolvimento de software (SDLC, Software Development Lifecycle) podem ser aplicadas as metodologias TDD (Test Driven Development), quando o foco está em uma linguagem mais técnica e no objetivo de testar alguma funcionalidade, e o BDD (Behavior Driven Development), quando o foco está em uma linguagem mais próxima da linguagem natural e no objetivo de realização de testes de comportamento.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-50",
+  "topicos": [
+   {
+    "id": "desenvolvimento-seguro",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O projeto Web Security Testing Guide (WSTG), da Open Worldwide Application Security Project (OWASP), na versão 4.2, mostra que a aplicação de boas práticas de programação podem resultar em códigos seguros.\n\nConsiderando as melhores práticas de programação segura e revisão de código, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os testes de segurança devem ser realizados somente nas fases iniciais do projeto e são fundamentais na detecção de vulnerabilidades, assim que elas são introduzidas."
+   },
+   {
+    "letra": "B",
+    "texto": "A majoritária posição de especialistas em segurança cibernética concorda que não há substituto para a verificação manual, focada em problemas de segurança, do código-fonte de um aplicativo web."
+   },
+   {
+    "letra": "C",
+    "texto": "O principal objetivo dos testes de segurança, no ponto de vista do desenvolvedor, é identificar o número de defeitos que pode fornecer a medida da vulnerabilidade do software, em conformidade com o Sistema de Métricas de Vulnerabilidades Comuns (CVSS, Common Vulnerability Scoring System), um padrão mantido pelo Fórum de Equipes de Resposta a Incidentes e Segurança (FIRST, Forum of Incident Response and Security Teams)."
+   },
+   {
+    "letra": "D",
+    "texto": "A melhora do Ciclo de Vida de Desenvolvimento de Software (SDLC), incluindo segurança somente nas fases finais do projeto, é um dos melhores métodos para evitar que bugs de segurança apareçam em aplicativos já em ambiente de produção."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-64",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o trecho código Python a seguir.\n\n```python\nAREA = [3.7, 5.356, 4.9061, 4.32092, 9.038758, 32.5434846]\nresultado = list(map(round, AREA, range(1,5)))\nprint(resultado)\n```\n\nO valor impresso é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[4.0, 5.36, 4.906]."
+   },
+   {
+    "letra": "B",
+    "texto": "[3.7, 5.36, 4.906, 4.3209]."
+   },
+   {
+    "letra": "C",
+    "texto": "[3.7, 5.36, 4.906, 4.3209, 9.03876]."
+   },
+   {
+    "letra": "D",
+    "texto": "[4.0, 5.36, 4.906, 4.3209, 9.03876, 32.54348]."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-42",
+  "topicos": [
+   {
+    "id": "uml",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os diagramas de casos de uso são modelos simples para documentar de forma esquemática as funções de um sistema a partir do ponto de vista do usuário.\n\nSobre os elementos de modelagem dos diagramas de casos de uso definidos pela UML 2.5.1, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os atores encontram-se dentro do limite do sistema modelado e representam as pessoas que o utilizam."
+   },
+   {
+    "letra": "B",
+    "texto": "Os relacionamentos de extensão podem ser estabelecidos entre ator-ator ou entre caso de uso-caso de uso."
+   },
+   {
+    "letra": "C",
+    "texto": "Os casos de usos podem descrever o comportamento básico da unidade funcional, incluindo tratamento de erros."
+   },
+   {
+    "letra": "D",
+    "texto": "Os casos de uso são representados por meio de retângulos rotulados e especificam a infraestrutura física do sistema."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-51",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de uma REST API, assinale o cuidado que deve ser observado em uma requisição para garantir a prerrogativa stateless (sem estado).",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Incluir todos os atributos necessários para a execução."
+   },
+   {
+    "letra": "B",
+    "texto": "Envolver apenas um recurso em cada requisição."
+   },
+   {
+    "letra": "C",
+    "texto": "Usar somente o método GET."
+   },
+   {
+    "letra": "D",
+    "texto": "Usar uma interface uniforme."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-52",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código R a seguir.\n\n```r\nxpto <- function(k) {\n  if (k > 0) {\n    a <- k + xpto(k - 2)\n    print(a)\n  } else {\n    a = 0\n    return(a)\n  }\n}\nxpto(7)\n```\n\nAssinale o conjunto completo de valores exibidos na execução desse código, na ordem em que foram gerados.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 4 9"
+   },
+   {
+    "letra": "B",
+    "texto": "1 4 9 16"
+   },
+   {
+    "letra": "C",
+    "texto": "9 4 1"
+   },
+   {
+    "letra": "D",
+    "texto": "16 9 4 1"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-53",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o código JavaScript a seguir.\n\n```javascript\nlet x=\"\";\nlet i=0;\nx=\" 0 \";\nwhile (i < 10) {\n  x += i;\n  x = 10-i + x;\n  i++;\n}\n```\n\nAssinale o valor da variável x ao final do loop.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "10987654321 0 0123456789"
+   },
+   {
+    "letra": "B",
+    "texto": "1234567891 0 9876543210"
+   },
+   {
+    "letra": "C",
+    "texto": "12345678910 0 0123456789"
+   },
+   {
+    "letra": "D",
+    "texto": "12345678910 0 012345678910"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-54",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código Python a seguir.\n\n```python\ndef calcula(n):\n    return lambda x : x * n\nfcalcula = calcula(3)\nprint(fcalcula(7))\n```\n\nAssinale o valor exibido pela execução desse código.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "3"
+   },
+   {
+    "letra": "B",
+    "texto": "7"
+   },
+   {
+    "letra": "C",
+    "texto": "21"
+   },
+   {
+    "letra": "D",
+    "texto": "undefined"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-55",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de um documento HTML, a definição\n\ncharset=\"UTF-8\"\n\né introduzida em uma tag",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "<collage>"
+   },
+   {
+    "letra": "B",
+    "texto": "<font>"
+   },
+   {
+    "letra": "C",
+    "texto": "<mark>"
+   },
+   {
+    "letra": "D",
+    "texto": "<meta>"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-56",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um trecho de um documento HTML como segue.\n\n```html\n<style>\n.xpto {\n background:black;height:100px;\n width:100px;position:absolute;\n}\n</style>\n<script>\n$(document).ready(function(){\n  $(\"button\").click(function(){\n    $(\"div\").animate({\n      left: '40px',\n      height: '40px',\n      width: '80px'\n    });\n  });\n});\n</script>\n<body>\n<button>TESTE</button>\n<div class=\"xpto\"></div>\n</body>\n```\n\nA partir dos elementos acima expostos, corretamente formulados, assinale o efeito completo provocado pelo primeiro clique no botão.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A movimentação da caixa preta para a direita e para baixo."
+   },
+   {
+    "letra": "B",
+    "texto": "A movimentação da caixa preta para a direita, e a redução da sua altura."
+   },
+   {
+    "letra": "C",
+    "texto": "A movimentação da caixa preta para a direita, somente."
+   },
+   {
+    "letra": "D",
+    "texto": "A redução da altura da caixa, somente."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-1",
+  "topicos": [
+   {
+    "id": "cmmi-mpsbr",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A fábrica de software SeuSW estabeleceu formalmente um Processo Geral (PG) para condução de projetos de desenvolvimento de diferentes tipos de produtos de software. Assim, a descrição do processo contém a definição do ciclo de vida do projeto e a lista de tarefas a serem executadas. Considerando o Modelo de Referência MPS.BR (Melhoria de Processo do Software Brasileiro), o PG da SeuSW estará, minimamente, aderente a um resultado esperado para o nível:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "\"G\" quando protótipos, demonstrações ou revisões forem utilizados para validar os requisitos;"
+   },
+   {
+    "letra": "B",
+    "texto": "\"G\" quando a rastreabilidade bidirecional entre requisitos, atividades e produtos de trabalho do projeto for estabelecida e mantida;"
+   },
+   {
+    "letra": "C",
+    "texto": "\"F\" quando os treinamentos identificados como necessários para capacitação dos colaboradores forem realizados e registrados;"
+   },
+   {
+    "letra": "D",
+    "texto": "\"F\" quando as estimativas de dimensão de tarefas e produtos de trabalho do projeto forem estabelecidas com a utilização da Análise de Pontos por Função;"
+   },
+   {
+    "letra": "E",
+    "texto": "\"E\" quando o processo definido para o projeto, derivado da estratégia para adaptação do processo da organização, for estabelecido, mantido atualizado e utilizado."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-2",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A aplicação iAPLICA contém uma função de login para validar nome e senha de usuários. O usuário digita um nome de usuário e uma senha, e então clica no botão “login”. O iAPLICA valida os dados digitados junto à base de dados e permite ao usuário acessar a aplicação ou fornece uma mensagem informando que os dados digitados estão incorretos. Há um requisito adicional de que, como parte do login, o usuário receba acesso apropriado às funcionalidades do iAPLICA com base na função que lhe foi atribuída. A função do usuário é verificada na base de dados. Considerando a Análise de Pontos de Função (APF), a função de login do iAPLICA é composta por:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "uma Saída Externa;"
+   },
+   {
+    "letra": "B",
+    "texto": "uma Consulta Externa;"
+   },
+   {
+    "letra": "C",
+    "texto": "duas Consultas Externas;"
+   },
+   {
+    "letra": "D",
+    "texto": "uma Saída Externa e uma Entrada Externa;"
+   },
+   {
+    "letra": "E",
+    "texto": "uma Consulta Externa e uma Saída Externa."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-3",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Time de Desenvolvimento de Sistemas (TDS) de uma organização recebeu demandas de alterações para o sistema SuperVALORES. Uma parte interessada solicitou duas mudanças na forma de apresentação de dados nos relatórios emitidos pelo SuperVALORES: substituição do formato para datas de \"MMDDAAAA\" (mês-dia-ano) para \"AAAAMMDD\" (ano-mês-dia); e conversão de moeda de real (R$) para dólar (US$). Com base no SNAP (Software non-Functional Assessment Process), as demandas de alteração solicitadas podem ser mensuradas utilizando a categoria:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "arquitetura, subcategoria componentes;"
+   },
+   {
+    "letra": "B",
+    "texto": "operações de dados, subcategoria formatação de dados;"
+   },
+   {
+    "letra": "C",
+    "texto": "design de interface, subcategoria múltiplos métodos de saída;"
+   },
+   {
+    "letra": "D",
+    "texto": "ambiente técnico, subcategoria múltiplas interfaces de entrada/saída;"
+   },
+   {
+    "letra": "E",
+    "texto": "operações lógicas e matemáticas, subcategoria operações para formatação."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-5",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Equipe de Desenvolvimento de Soluções de Software (EDSS) recebeu a demanda de desenvolvimento de um software complexo e, por isso, pretende utilizar a abordagem Domain Driven Design (DDD). Com foco no modelo de domínio principal, a EDSS assumirá que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a lógica da aplicação deve considerar o modo de persistência de objetos nos repositórios;"
+   },
+   {
+    "letra": "B",
+    "texto": "as entidades serão definidas pelos atributos que as descrevem;"
+   },
+   {
+    "letra": "C",
+    "texto": "os analistas de negócio e de requisitos serão os responsáveis pela definição da Linguagem Ubíqua;"
+   },
+   {
+    "letra": "D",
+    "texto": "os objetos do domínio serão modelados com responsabilidades do próprio armazenamento, mas não da própria exibição;"
+   },
+   {
+    "letra": "E",
+    "texto": "uma operação deve ser adicionada ao modelo como uma interface autônoma, declarada como um serviço, quando não for uma reponsabilidade natural de uma Entidade ou de um Objeto de Valor."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-6",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maurício é o líder técnico do Time de Tecnologia da Informação (TTI) de uma organização que está iniciando o uso do estilo de Desenvolvimento Orientado a Testes (TDD). De forma a nivelar o conhecimento e obedecendo ao estilo TDD, Maurício orientou que os(as):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "testes comecem por uma operação complexa;"
+   },
+   {
+    "letra": "B",
+    "texto": "casos de teste menores dispensem a escrita de asserções;"
+   },
+   {
+    "letra": "C",
+    "texto": "testes de recursos complexos, como acesso a dados, sejam especificados como testes de integração;"
+   },
+   {
+    "letra": "D",
+    "texto": "coleções de objetos sejam implementadas sem coleções e, após testadas, sejam reescritas para funcionar com coleções;"
+   },
+   {
+    "letra": "E",
+    "texto": "os desenvolvedores registrem nos comentários da ferramenta de versionamento os testes que foram criados, já que a execução de um teste afeta a execução de outro."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-7",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista José desenvolveu a aplicação CVMapaB observando a arquitetura hexagonal. Para a interação com o usuário, a CVMapaB disponibiliza uma interface gráfica de usuário e uma interface de linha de comando, a cvmapb, com ambas as interfaces capazes de realizar as mesmas operações. A aplicação também disponibiliza uma Application Programming Interface (API) web RESTful, capaz de realizar parte das operações disponíveis na cvmapb. A CVMapaB utiliza o sistema gerenciador de banco de dados da CVM para persistir os dados do usuário. A aplicação possui, ainda, implementações específicas para a publicação de métricas de desempenho. As métricas são remetidas pela CVMapaB ao pipeline de processamento de dados em tempo real da CVM. Com base no enunciado e à luz da arquitetura hexagonal, são identificáveis na CVMapaB:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "três portas primárias, duas portas secundárias, um adaptador primário e um adaptador secundário;"
+   },
+   {
+    "letra": "B",
+    "texto": "duas portas primárias, duas portas secundárias, um adaptador primário e dois adaptadores secundários;"
+   },
+   {
+    "letra": "C",
+    "texto": "duas portas primárias, uma porta secundária, dois adaptadores primários e três adaptadores secundários;"
+   },
+   {
+    "letra": "D",
+    "texto": "duas portas primárias, uma porta secundária, três adaptadores primários e dois adaptadores secundários;"
+   },
+   {
+    "letra": "E",
+    "texto": "uma porta primária, duas portas secundárias, três adaptadores primários e dois adaptadores secundários."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-8",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista João desenvolveu o web service cvmWS, com base no protocolo Simple Object Access Protocol (SOAP). A fim de otimizar a serialização de um arquivo binário anexo à mensagem SOAP, João implementou em cvmWS a especificação SOAP Message Transmission Optimization Mechanism (MTOM). Quando a serialização otimizada do MTOM é bem-sucedida, os clientes do cvmWS devem ler o conteúdo do arquivo anexo contido:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "dentro do envelope SOAP, no elemento xop;"
+   },
+   {
+    "letra": "B",
+    "texto": "fora do envelope SOAP, no corpo da mensagem;"
+   },
+   {
+    "letra": "C",
+    "texto": "dentro do envelope SOAP, no elemento binaryData;"
+   },
+   {
+    "letra": "D",
+    "texto": "dentro do envelope SOAP, no elemento base64Binary;"
+   },
+   {
+    "letra": "E",
+    "texto": "fora do envelope SOAP, em uma mensagem subsequente."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-9",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Raquel foi designada para refatorar o código de um sistema à luz da Arquitetura Limpa. Raquel iniciou a tarefa assimilando os princípios de design utilizados pela arquitetura. A analista seguiu determinando a camada apropriada da Arquitetura Limpa para cada módulo do sistema. Logo após, Raquel revisou a implementação dos módulos A e B, que encapsulam regras de negócio específicas à aplicação. A analista removeu as referências diretas aos módulos A e B no código da camada interior adjacente, aplicando o princípio de design que garante a não violação da Regra da Dependência ao longo das camadas, durante o fluxo de controle. Raquel removeu as referências diretas aos módulos A e B da camada de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "entidades, aplicando a segregação de interface;"
+   },
+   {
+    "letra": "B",
+    "texto": "entidades, aplicando a inversão de dependência;"
+   },
+   {
+    "letra": "C",
+    "texto": "casos de uso, aplicando a segregação de interface;"
+   },
+   {
+    "letra": "D",
+    "texto": "adaptadores, aplicando a segregação de interface;"
+   },
+   {
+    "letra": "E",
+    "texto": "adaptadores, aplicando a inversão de dependência."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-11",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o seguinte trecho de um documento em HyperText Markup Language:\n\n<div id=\"secao1\" class=\"align\">\n <span class=\"item\"></span>\n <span class=\"item\"></span>\n</div>\n\nConsidere o respectivo código de Cascading Style Sheets:\n\n.align {\n  width: 100px;\n  height: 100px;\n  display: flex;\n  flex-direction: row-reverse;\n}\n.item {\n  width: 10%;\n  height: 10%;\n  border-radius: 50%;\n  flex-shrink: initial;\n  background-color: red;\n}\n\nNa renderização por um navegador web padrão, a largura total ocupada pelo elemento “secao1” e o conteúdo exibido devem ser, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "100px e círculos dispostos em linha;"
+   },
+   {
+    "letra": "B",
+    "texto": "20px e círculos dispostos em coluna;"
+   },
+   {
+    "letra": "C",
+    "texto": "20px e semicírculos dispostos em linha;"
+   },
+   {
+    "letra": "D",
+    "texto": "20px e semicírculos dispostos em coluna;"
+   },
+   {
+    "letra": "E",
+    "texto": "100px e semicírculos dispostos em coluna."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-12",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Joaquim precisou ordenar um array com N elementos. Para economizar tempo, Joaquim optou por usar um algoritmo já disponível na biblioteca de ordenação. A biblioteca contém as implementações originais dos algoritmos Quicksort, Selection Sort, Insertion Sort, Merge Sort e Heap Sort. O analista escolheu o algoritmo que, no pior caso, apresenta uma relação quadrática entre a quantidade de operações necessárias para a ordenação e o número de elementos do array. No caso médio, a quantidade de operações necessárias se aproxima de N multiplicado por um logaritmo de N. Joaquim escolheu o algoritmo de ordenação:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Quicksort;"
+   },
+   {
+    "letra": "B",
+    "texto": "Heap Sort;"
+   },
+   {
+    "letra": "C",
+    "texto": "Merge Sort;"
+   },
+   {
+    "letra": "D",
+    "texto": "Insertion Sort;"
+   },
+   {
+    "letra": "E",
+    "texto": "Selection Sort."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-13",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o seguinte código em Java:\n\nimport java.util.concurrent.atomic.AtomicInteger;\n\nclass MultiSomador extends Thread {\n int n = 1_000;\n int saida = 1;\n AtomicInteger contagem = new AtomicInteger(1);\n\n    public void run() {\n      for (short i = 0; i < n; i++)\n       saida = contagem.getAndIncrement();\n    }\n}\n\npublic class Principal {\n public static void main(String[] args)\n  throws InterruptedException {\n  MultiSomador a = new MultiSomador();\n\nThread b = new Thread(a, \"b\");\nThread c = new Thread(a, \"c\");\n\nb.start(); b.join(0);\nc.start(); c.join(0);\n\n        System.out.print(a.contagem+\", \"+a.saida);\n    }\n}\n\nAo ser executado em um ambiente Java com suporte à classe de biblioteca AtomicInteger, o código acima imprime na saída padrão:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1, 1"
+   },
+   {
+    "letra": "B",
+    "texto": "Exception"
+   },
+   {
+    "letra": "C",
+    "texto": "1000, 999"
+   },
+   {
+    "letra": "D",
+    "texto": "2000, 1999"
+   },
+   {
+    "letra": "E",
+    "texto": "2001, 2000"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-14",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Camila executou o seguinte script em JavaScript:\n\nconst map1 = new WeakMap();\nconst e1 = {};\n\nmap1.set(e1, e1); console.log(map1.get(e1))\n\nLogo após, Camila executou outro script em JavaScript:\n\nconst map2 = new WeakMap();\nconst e2 = \"dois\";\n\nmap2.set(e2, e2); console.log(map2.get(e2))\n\nO interpretador JavaScript usado por Camila suporta a estrutura de dados WeakMap do JavaScript. Os scripts executados por Camila imprimiram no console, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "TypeError e TypeError;"
+   },
+   {
+    "letra": "B",
+    "texto": "TypeError e a string “dois”;"
+   },
+   {
+    "letra": "C",
+    "texto": "SyntaxError e a string “dois”;"
+   },
+   {
+    "letra": "D",
+    "texto": "um objeto vazio e TypeError;"
+   },
+   {
+    "letra": "E",
+    "texto": "um objeto vazio e a string “dois”."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-16",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista José precisa escolher entre dois algoritmos, Abusca e Cbusca. José sabe que, sendo N o tamanho da entrada do algoritmo, Abusca requer 2^N + log₂(N) operações para ser executado. Já o Cbusca requer N^4 + N operações para ser executado. José determinou, na notação O-grande, a complexidade de tempo no pior caso para cada algoritmo e, por fim, deve escolher o algoritmo que apresenta a menor ordem de complexidade no pior caso.\n\nJosé deve escolher o algoritmo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cbusca, que possui complexidade O(N);"
+   },
+   {
+    "letra": "B",
+    "texto": "Abusca, que possui complexidade O(2^N);"
+   },
+   {
+    "letra": "C",
+    "texto": "Cbusca, que possui complexidade O(N^4);"
+   },
+   {
+    "letra": "D",
+    "texto": "Cbusca, que possui complexidade O(3N);"
+   },
+   {
+    "letra": "E",
+    "texto": "Abusca, que possui complexidade O(log(N))."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-17",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o seguinte código em Python:\n\nfrom math import prod\nstrPow = lambda r: prod(len(r) for x in r)\nprint(strPow('25'*2),\"\",sep=\";\")\n\nAo ser executado em um interpretador Python com suporte à função de biblioteca prod, o código acima imprime na saída padrão:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0;"
+   },
+   {
+    "letra": "B",
+    "texto": "40;"
+   },
+   {
+    "letra": "C",
+    "texto": "256;"
+   },
+   {
+    "letra": "D",
+    "texto": "625;"
+   },
+   {
+    "letra": "E",
+    "texto": "erro."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-18",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Ana precisou implementar rapidamente uma função hash denominada AHash. A AHash deve determinar um valor numérico entre 0 e 5 para uma chave de entrada. Ana optou por implementar em AHash o método de hashing denominado Método da Divisão. Para compatibilizar possíveis chaves alfanuméricas com o Método da Divisão, Ana implementou um dicionário que atribui a cada caracter um valor numérico. Internamente, a AHash utiliza como chave o produto dos números correspondentes aos caracteres da chave original. Sabendo que os caracteres C, V e M correspondem, respectivamente, aos números 67, 86 e 77, a AHash retornará para a chave “CVM”:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0;"
+   },
+   {
+    "letra": "B",
+    "texto": "1;"
+   },
+   {
+    "letra": "C",
+    "texto": "2;"
+   },
+   {
+    "letra": "D",
+    "texto": "3;"
+   },
+   {
+    "letra": "E",
+    "texto": "4."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-21",
+  "topicos": [
+   {
+    "id": "ux-ui",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ana está desenvolvendo o novo aplicativo da sua empresa e quer garantir um melhor nível de usabilidade para o produto. Como se trata de uma empresa voltada para a terceira idade, Ana irá precisar de alguns cuidados a mais, entre eles:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "expirar as sessões em menor tempo, visando a evitar fraudes;"
+   },
+   {
+    "letra": "B",
+    "texto": "trabalhar com relação de contraste mínima de 2:1;"
+   },
+   {
+    "letra": "C",
+    "texto": "evitar o uso de botões e barras de ferramentas, priorizando sempre os menus deslizantes;"
+   },
+   {
+    "letra": "D",
+    "texto": "apresentar apenas as informações necessárias, evitando sempre que possível a rolagem de tela;"
+   },
+   {
+    "letra": "E",
+    "texto": "trabalhar com fontes de tamanho pequeno e fixo, sem a possibilidade de utilizar zoom."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-23",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Natália está desenvolvendo um sistema financeiro, no qual os documentos podem receber diferentes tipos de tratamento, e pretende tirar proveito dos padrões de desenvolvimento. Para tratar os documentos, ela criou diversos processos, que serão colocados em uma fila. Assim, o documento passa por um dado processo da fila, é tratado e enviado para o processo seguinte. Adotando essa estratégia, Natália usou o padrão de desenvolvimento denominado:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Chain of Responsibility;"
+   },
+   {
+    "letra": "B",
+    "texto": "Prototype;"
+   },
+   {
+    "letra": "C",
+    "texto": "Decorator;"
+   },
+   {
+    "letra": "D",
+    "texto": "Abstract Factory;"
+   },
+   {
+    "letra": "E",
+    "texto": "Factory Method."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-24",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Roberto está implementando uma solução SOA, com base em uma plataforma específica para orquestração de serviços, e escreveu o comando a seguir, na sintaxe BPEL.\n\n<invoke name=\"InvokeSearchCEP\"\n    inputVariable=\"lSearchCEPInput\"\n    outputVariable=\"lSearchCEPOutput\"\n    partnerLink=\"SearchCEPService\"\n    portType=\"ns2:SearchCEPPort\"\n    operation=\"SearchCEP\"/>\n\nO comando escrito por Roberto será utilizado para:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "receber a resposta do serviço de forma assíncrona;"
+   },
+   {
+    "letra": "B",
+    "texto": "copiar dados entre variáveis;"
+   },
+   {
+    "letra": "C",
+    "texto": "estabelecer a ordem de execução no processo;"
+   },
+   {
+    "letra": "D",
+    "texto": "definir uma variável;"
+   },
+   {
+    "letra": "E",
+    "texto": "efetuar uma chamada síncrona para o serviço."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-25",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A plataforma Docker disponibiliza um ambiente muito propício para a implementação de microsserviços. A equipe de Gabriel trabalha com os contêineres da Docker para disponibilização de seus serviços. Recentemente ocorreu um problema com o contêiner para o serviço de envio de e-mails, mas as falhas não impactaram os demais serviços, já que o projeto foi pensado desde o início com foco em independência. Isso permitiu que Gabriel se concentrasse na correção do contêiner, enquanto o restante da equipe continuou a trabalhar normalmente. Entre os benefícios dos microsserviços, esse é um exemplo de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "heterogeneidade de ambiente;"
+   },
+   {
+    "letra": "B",
+    "texto": "resiliência;"
+   },
+   {
+    "letra": "C",
+    "texto": "escalabilidade;"
+   },
+   {
+    "letra": "D",
+    "texto": "portabilidade simplificada;"
+   },
+   {
+    "letra": "E",
+    "texto": "agilidade na entrega."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-26",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sônia precisa desenvolver um aplicativo para rastreamento de ambulâncias, em uma rede particular de saúde, tendo como base a arquitetura REST. Sabendo que o GPS de cada veículo cadastrado irá fornecer o posicionamento a cada 5 segundos, com armazenamento no servidor junto à data e hora, e que a consulta irá alimentar um mapa do Google, os métodos HTTP utilizados por Sônia para a inclusão de coordenadas e para a consulta à base serão, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DELETE e GET;"
+   },
+   {
+    "letra": "B",
+    "texto": "POST e PUT;"
+   },
+   {
+    "letra": "C",
+    "texto": "POST e GET;"
+   },
+   {
+    "letra": "D",
+    "texto": "GET e DELETE;"
+   },
+   {
+    "letra": "E",
+    "texto": "GET e PUT."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-27",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Diversas operações matemáticas podem ser implementadas de forma recursiva, como no algoritmo seguinte.\n\nFunção X (J: inteiro, K: inteiro)\nInício\n     Se J < K Então\n         Retorne J\n     Senão\n         Retorne X (J-K, K)\nFim\n\nConsiderando o domínio dos inteiros positivos, a função terá como resultado o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "adição entre J e K;"
+   },
+   {
+    "letra": "B",
+    "texto": "multiplicação de J por K;"
+   },
+   {
+    "letra": "C",
+    "texto": "resto da divisão de J por K;"
+   },
+   {
+    "letra": "D",
+    "texto": "subtração entre J e K;"
+   },
+   {
+    "letra": "E",
+    "texto": "elevação de J à potência K."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-28",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O cálculo da complexidade computacional é essencial para verificar a viabilidade do algoritmo. Observe o código a seguir, em Python, para o problema da torre de Hanoi.\n\ndef hanoi(n, o, d, a):\n  if n==1:\n    print(\"D1 de \"+o+\" p/ \"+d)\n  else:\n    hanoi(n-1, o, a, d)\n    print(\"D\"+str(n)+\" de \"+o+\" p/ \"+d)\n    hanoi(n-1, a, d, o)\n\nA complexidade desse algoritmo no pior caso é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O(2^n);"
+   },
+   {
+    "letra": "B",
+    "texto": "O(n);"
+   },
+   {
+    "letra": "C",
+    "texto": "O(n log n);"
+   },
+   {
+    "letra": "D",
+    "texto": "O(n^2);"
+   },
+   {
+    "letra": "E",
+    "texto": "O(log n)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-29",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Pedro adotou o algoritmo apresentado a seguir para ordenar um vetor de inteiros V, com índices variando de 1 até n.\n\nPara K de 2 até n faça:\n    X <- V[K]\n    W <- (K – 1)\n    Enquanto W > 0 e V[W] > X faça:\n         V[W+1] <- V[W]\n         W <- (W-1)\n    Fim Enquanto\n    V[W+1] <- X\nFim Para\n\nO algoritmo utilizado por Pedro foi o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Selection Sort;"
+   },
+   {
+    "letra": "B",
+    "texto": "Insertion Sort;"
+   },
+   {
+    "letra": "C",
+    "texto": "Bubble Sort;"
+   },
+   {
+    "letra": "D",
+    "texto": "Merge Sort;"
+   },
+   {
+    "letra": "E",
+    "texto": "Quick Sort;"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-30",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para acelerar a busca sobre uma lista de mensagens, Beatriz adotou uma tabela de dispersão, na qual o e-mail do emissor é quem define o hash.\n\nN: INTEIRO\nV: VETOR [0..N-1] de LISTA<MENSAGEM>\nAlgoritmo Adicionar (M: MENSAGEM)\n   H <- 0\n   Para i de 0 até Tamanho (M.email) - 1\n      H <- H + Ord (M.email[i])\n   Fim Para\n   H <- H Mod N\n   V[H].Incluir(M)\nFim Algoritmo\n\nO hash é dado pelo resto da divisão entre a soma dos códigos ASCII do email e o tamanho do vetor de listas. Para que Beatriz obtenha a melhor distribuição das mensagens nas listas:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o valor dos códigos ASCII, obtidos pela função Ord, deve ser multiplicado por N;"
+   },
+   {
+    "letra": "B",
+    "texto": "a soma dos códigos ASCII deve ser feita do final para o início do campo email de M;"
+   },
+   {
+    "letra": "C",
+    "texto": "o número N deve ser primo;"
+   },
+   {
+    "letra": "D",
+    "texto": "a mensagem M deve ser incluída na lista da posição N – H do vetor V;"
+   },
+   {
+    "letra": "E",
+    "texto": "o número N precisa ser par."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-31",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria está desenvolvendo um aplicativo desktop, com base em um ambiente de janelas, e precisa que alguns processos sejam disponibilizados de forma global no aplicativo, sem a necessidade de instanciar um objeto específico, e de forma que qualquer entidade possa acessar. Por estar trabalhando dentro da metodologia orientada a objetos, Maria precisará adicionar aos métodos globais os modificadores:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "privado e abstrato;"
+   },
+   {
+    "letra": "B",
+    "texto": "protegido e sobrecarregado;"
+   },
+   {
+    "letra": "C",
+    "texto": "público e abstrato;"
+   },
+   {
+    "letra": "D",
+    "texto": "protegido e sobrescrito;"
+   },
+   {
+    "letra": "E",
+    "texto": "público e estático."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-32",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O formato JSON é utilizado, por padrão, para a transmissão de dados nos Web Services REST. Nesse sentido ele é diferente do SOAP, que utiliza o formato XML. Observe o trecho XML a seguir.\n\n<usuario>\n    <codigo>101</codigo>\n    <nome>Ana Maria</nome>\n    <setores>\n       <setor>Financeiro</setor>\n       <setor>Comercial</setor>\n   </setores>\n</usuario>\n\nA representação da mesma entidade no formato JSON seria:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "{\"usuario\": 101, \"Ana Maria\";\n \"setores\": \"Financeiro\", \"Comercial\"}"
+   },
+   {
+    "letra": "B",
+    "texto": "[\"codigo\": 101,\"nome\": \"Ana Maria\", \"setor\": \"Financeiro\", \"setor\": \"Comercial\"]"
+   },
+   {
+    "letra": "C",
+    "texto": "{\"codigo\": 101,\"nome\": \"Ana Maria\",\n \"setores\": [\"Financeiro\", \"Comercial\"]}"
+   },
+   {
+    "letra": "D",
+    "texto": "[{\"codigo\": \"101\",\"nome\": \"Ana Maria\"},\n {\"setores\": [\"Financeiro\", \"Comercial\"]}]"
+   },
+   {
+    "letra": "E",
+    "texto": "{\"codigo\": \"101\",\"nome\": \"Ana Maria\",\n \"setores\": {\"Financeiro\", \"Comercial\"}}"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-33",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao desenvolver um sistema em Java, Eliana decidiu usar os recursos para suporte ao paradigma funcional presentes na plataforma, como no código a seguir, para ordenar a lista.\n\nList<String> dados =\n    Arrays.asList(\"Ana\",\"Luiz\",\"Carlos\");\ndados.sort(expressão funcional);\n\nPara que o código de Eliana funcione, a expressão funcional utilizada deverá ser:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "lambda a,b : a>b"
+   },
+   {
+    "letra": "B",
+    "texto": "(a,b) => a.compareTo(b)"
+   },
+   {
+    "letra": "C",
+    "texto": "(a,b) -> a.equals(b)"
+   },
+   {
+    "letra": "D",
+    "texto": "lambda a,b: strcmp(a,b)"
+   },
+   {
+    "letra": "E",
+    "texto": "(a,b) -> a.compareTo(b)"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-34",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao configurar o design de uma página, Roberto usou o código CSS a seguir, em uma tag style, fazendo com que um menu de navegação lateral fique ao lado da área de conteúdo.\n\naside {float: left; width: 30%}\nmain {float: left; width: 70%}\n\nO resultado em tablets e desktops foi bom, mas o acesso pelo celular apresentou alguns problemas de usabilidade, sendo mais adequado que o menu ficasse acima do conteúdo. Para utilizar o design indicado em telas menores, garantindo a responsividade da página, Roberto acrescentou ao código CSS:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "@media screen and (max-width: 600px) {\n   aside, main {width: 100%}\n}"
+   },
+   {
+    "letra": "B",
+    "texto": "@media handheld {\n   aside, main {width: 50%}\n}"
+   },
+   {
+    "letra": "C",
+    "texto": "@media screen and (max-width: 600px) {\n   aside, main {position: absolute}\n}"
+   },
+   {
+    "letra": "D",
+    "texto": "@media screen and (min-width: 768px) {\n   aside, main {width: 100%}\n}"
+   },
+   {
+    "letra": "E",
+    "texto": "@media (max-width: 480px) {\n   aside, main {width: 50%}\n}"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-35",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe as seguintes classes, definidas na sintaxe do PHP.\n\nclass SaidaSimples {\n  protected $texto;\n  public function __construct($texto){\n    $this->texto = $texto;}\n  public function render(){\n    echo($this->texto);}\n}\nclass SaidaNegrito extends SaidaSimples{\n  public function render(){\n    echo(\"<b>\");\n    #COMANDO\n    echo(\"</b>\");\n  }\n}\n\nSe o objetivo de SaidaNegrito é imprimir o texto herdado de SaidaSimples na página, entre as etiquetas de formatação, o comentário #COMANDO deve ser substituído por:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "parent::render();"
+   },
+   {
+    "letra": "B",
+    "texto": "$super->render();"
+   },
+   {
+    "letra": "C",
+    "texto": "SaidaSimples->render();"
+   },
+   {
+    "letra": "D",
+    "texto": "base::render();"
+   },
+   {
+    "letra": "E",
+    "texto": "$inherited->render();"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-37",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao implementar algumas funcionalidades em sua página pessoal, Lucas fez um teste, com base no código Java Script apresentado a seguir, em um trecho do HTML.\n\n<script>\n const f = function(...v){\n     a = v.length>0?v.length*v[0]:0;\n     v.splice(0,1);\n     return a==0?a:a+f(...v);\n }\n console.log(f(...[1,2,3,...[0,1],3,2]));\n</script>\n\nQuando Lucas abriu a página, o valor impresso no console foi:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "6;"
+   },
+   {
+    "letra": "B",
+    "texto": "12;"
+   },
+   {
+    "letra": "C",
+    "texto": "34;"
+   },
+   {
+    "letra": "D",
+    "texto": "36;"
+   },
+   {
+    "letra": "E",
+    "texto": "45."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-38",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A consultora Fernanda encontrou o método Java a seguir em um código de terceiros.\n\n//hx é do tipo HashMap<Float,List<Float>>\nfloat w =\n  hx.entrySet().stream().map(\n    x-> x.getValue().stream().map(\n      y -> y * x.getKey()))\n    .map(x->x.reduce(0f, (a,b)->a+b))\n    .reduce(0f,(a,b)->a+b) /\n  hx.entrySet().stream().map(\n    x->x.getKey()*x.getValue().size())\n    .reduce(0f,(a,b)->a+b);\n\nComo Fernanda conhece muito bem as operações de map e reduce do Java, ela logo descobriu que w representa:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o desvio padrão do conjunto de valores do HashMap;"
+   },
+   {
+    "letra": "B",
+    "texto": "a média ponderada dos valores do HashMap, considerando as chaves como peso;"
+   },
+   {
+    "letra": "C",
+    "texto": "o produtório do conjunto de valores do HashMap;"
+   },
+   {
+    "letra": "D",
+    "texto": "a obtenção da chave relacionada à lista de maior valor médio;"
+   },
+   {
+    "letra": "E",
+    "texto": "o somatório dos produtos entre as chaves do HashMap e as listas de valores relacionadas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-39",
+  "topicos": [
+   {
+    "id": "cmmi-mpsbr",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O modelo CMMI utiliza níveis de maturidade que descrevem o caminho evolutivo recomendado para as empresas que objetivam melhorar os seus processos no desenvolvimento de produtos e serviços. Quando a empresa possui políticas e procedimentos básicos para gerenciar os requisitos, bem como os recursos, os prazos e os custos dos projetos, o nível de maturidade dessa empresa é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nível 1- inicial;"
+   },
+   {
+    "letra": "B",
+    "texto": "nível 2 - gerenciado;"
+   },
+   {
+    "letra": "C",
+    "texto": "nível 3 - definido;"
+   },
+   {
+    "letra": "D",
+    "texto": "nível 4 - gerenciado quantitativo;"
+   },
+   {
+    "letra": "E",
+    "texto": "nível 5 - otimizado."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-40",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A fase de testes de software em processos ágeis se caracteriza pela elaboração dos testes antes da implementação do código, permitindo a execução do teste enquanto o código está sendo escrito. A característica do XP que tem como fundamento esse conceito de teste é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "desenvolvimento de testes incrementais a partir de cenários;"
+   },
+   {
+    "letra": "B",
+    "texto": "envolvimento dos usuários no desenvolvimento de testes e validação;"
+   },
+   {
+    "letra": "C",
+    "texto": "desenvolvimento de test-first;"
+   },
+   {
+    "letra": "D",
+    "texto": "uso de frameworks de testes automatizados;"
+   },
+   {
+    "letra": "E",
+    "texto": "uso de workflows em testes."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ }
+]

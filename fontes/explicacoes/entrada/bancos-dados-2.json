@@ -1,0 +1,2502 @@
+[
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-59",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O modelo multidimensional é composto por diversos elementos, por exemplo, dimensões, chaves, medidas e tabelas de fatos.\n\nAs tabelas de fatos podem ser do tipo",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "star e snowflake."
+   },
+   {
+    "letra": "B",
+    "texto": "mutivalorate dataset e surrogate."
+   },
+   {
+    "letra": "C",
+    "texto": "uncommited dataset, snapshot e dynamic dataset."
+   },
+   {
+    "letra": "D",
+    "texto": "transaction, periodic snapshot e accumulating snapshot."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-60",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A arquitetura medalhão é um exemplo de data lakes. Ela é multicamadas, sendo considerada uma ótima opção para data warehouses, data marts e outros sistemas analíticos.\n\nSobre o tema, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Este padrão arquitetônico é composto por três camadas, Ouro, Platina e Diamante. A camada Ouro é onde estão armazenados os dados brutos, previamente ingeridos dos sistemas externos de origem. Os dados desta camada são normalmente são recebidos “no estado em que se encontram”, mas podem ser enriquecidos com metadados adicionais, como por exemplo, data de carregamento.\n\n( ) Na camada Platina, os dados da camada anterior são filtrados, limpos, normalizados e mesclados com outros dados. Nesta camada há visão empresarial dos dados nas diferentes áreas temáticas e principais entidades de negócios, conceitos e transações.\n\n( ) Os dados na camada Diamante são dados “prontos para consumo”. Esses dados enriquecidos e curados podem estar no formato de um esquema em estrela clássico, contendo dimensões e tabelas de fatos, ou podem estar em qualquer modelo de dados adequado ao caso de uso de consumo.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – V."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-44",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que indica a operação OLAP que permite analisar os dados de um Data Warehouse em níveis de agregação progressivamente mais detalhados, ou de menor granularidade.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Slide."
+   },
+   {
+    "letra": "B",
+    "texto": "Pivot."
+   },
+   {
+    "letra": "C",
+    "texto": "Roll-up."
+   },
+   {
+    "letra": "D",
+    "texto": "Drill-down."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-57",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do gerenciamento de tablespaces no Oracle 19, considere as seguintes afirmativas.\n\nI. Tablespaces podem operar no modo read-only.\n\nII. Não é possível renomear uma tablespace.\n\nIII. É possível colocar uma tablespace off-line, tornando-a temporariamente indisponível, mantendo a operação do banco de dados normal.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-58",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No âmbito da operação do SQL Server 2019, assinale a principal função da instrução bulk insert.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Importar dados para tabelas de modo rápido."
+   },
+   {
+    "letra": "B",
+    "texto": "Personalizar o tratamento do log do banco de dados para operações em bloco."
+   },
+   {
+    "letra": "C",
+    "texto": "Otimizar os índices em instalações com uma forte demanda de alterações (insert, update, delete) em certas tabelas."
+   },
+   {
+    "letra": "D",
+    "texto": "Gerenciamento do conjunto das permissões de acesso aos recursos de bancos de dados conferidas aos seus usuários."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-59",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale o número de linhas, além dos títulos, produzidas pela execução do comando SQL apresentado anteriormente.",
+  "textoBase": "ATENÇÃO: Nas duas questões a seguir, considere a tabela T, com colunas A, B e C, descrita a seguir juntamente com a sua instância.\n\n| A | B | C |\n|---|---|---|\n| 1 | 2 | 3 |\n| 2 | 3 | 4 |\n| 3 | 4 | NULL |\n| 4 | NULL | NULL |\n\nConsidere, ainda, o comando SQL a seguir, que referencia a tabela T.\n\n```sql\nselect t1.A X1, t1.B X2, t1.C X3,\n   t2.A X4, t2.B X5, t2.C X6,\n   t3.A X7, t1.B X8, t1.C X9\nfrom T t1\n     LEFT OUTER JOIN T t2 on t1.a = t2.b\n     RIGHT OUTER JOIN T t3 on t2.b = t3.c\n```",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "3 linhas."
+   },
+   {
+    "letra": "B",
+    "texto": "4 linhas."
+   },
+   {
+    "letra": "C",
+    "texto": "5 linhas."
+   },
+   {
+    "letra": "D",
+    "texto": "6 linhas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-60",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a execução do comando SQL apresentado anteriormente, assinale a coluna do resultado que não contém valores nulos (null).",
+  "textoBase": "ATENÇÃO: Nas duas questões a seguir, considere a tabela T, com colunas A, B e C, descrita a seguir juntamente com a sua instância.\n\n| A | B | C |\n|---|---|---|\n| 1 | 2 | 3 |\n| 2 | 3 | 4 |\n| 3 | 4 | NULL |\n| 4 | NULL | NULL |\n\nConsidere, ainda, o comando SQL a seguir, que referencia a tabela T.\n\n```sql\nselect t1.A X1, t1.B X2, t1.C X3,\n   t2.A X4, t2.B X5, t2.C X6,\n   t3.A X7, t1.B X8, t1.C X9\nfrom T t1\n     LEFT OUTER JOIN T t2 on t1.a = t2.b\n     RIGHT OUTER JOIN T t3 on t2.b = t3.c\n```",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "X1."
+   },
+   {
+    "letra": "B",
+    "texto": "X3."
+   },
+   {
+    "letra": "C",
+    "texto": "X7."
+   },
+   {
+    "letra": "D",
+    "texto": "X9."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-15",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Letícia realizou a seguinte consulta em Structured Query Language (SQL):\n\nWITH RECURSIVE anos (n) AS\n(\n  SELECT 2020 UNION ALL\n  SELECT n + 1 FROM anos WHERE n < 2025\n)\nSELECT * FROM anos\n\nLogo após, Letícia realizou outra consulta em SQL:\n\nSELECT 2024 FROM anos\n\nO sistema gerenciador de banco de dados usado por Letícia suporta o recurso Common Table Expression do SQL. As consultas efetuadas por Letícia retornaram, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "uma tupla e um erro;"
+   },
+   {
+    "letra": "B",
+    "texto": "seis tuplas e um erro;"
+   },
+   {
+    "letra": "C",
+    "texto": "um erro e duas tuplas;"
+   },
+   {
+    "letra": "D",
+    "texto": "uma tupla e uma tupla;"
+   },
+   {
+    "letra": "E",
+    "texto": "seis tuplas e duas tuplas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-36",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "William está trabalhando com a base de dados de uma clínica, onde estão presentes as entidades descritas a seguir.\n\nPaciente (Id: Integer PK, Nome: Varchar(50)) Medico (Id: Integer PK, Nome: Varchar(50)) Atendimento (Id: Integer PK, IdPaciente: Integer FK(Paciente), IdMedico: Integer FK(Medico), Data: Date)\n\nPara que William obtenha os nomes dos pacientes que foram tratados por todos os médicos, a instrução SQL a ser utilizada é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select p.nome from paciente p, atendimento a\nwhere a.idpaciente = p.id\nand a.idmedico = all (select id from medico);"
+   },
+   {
+    "letra": "B",
+    "texto": "select p.nome from paciente p where not exists ( select id from medico m where id not in ( select idmedico from atendimento where idpaciente = p.id));"
+   },
+   {
+    "letra": "C",
+    "texto": "select p.nome from paciente p where exists ( select idmedico from atendimento where idpaciente = p.id);"
+   },
+   {
+    "letra": "D",
+    "texto": "select p.nome from paciente p, atendimento a\nwhere a.idpaciente=p.id group by p.nome\nhaving count(*) = (select count(*) from medico);"
+   },
+   {
+    "letra": "E",
+    "texto": "select p.nome from paciente p, atendimento a\nwhere a.idpaciente = p.id and\na.idmedico = any (select id from medico);"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-51",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "João trabalha na filial de uma multinacional no Rio de Janeiro (GMT-3) e recebeu alguns relatórios da sede da empresa localizada na Califórnia (GMT-8). Durante a verificação, João identificou uma tabela com uma coluna que trazia informações de timestamp e timezone da sua filial e não da sede onde o relatório havia sido gerado. João entrou em contato com a sede para relatar o ocorrido, pois, se o relatório foi feito na Califórnia, deveria estar com as configurações de timestamp e timezone da sede. Entretanto, a sede da empresa informou que tabela anexada ao relatório teve seu campo definido como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "localtimestamp;"
+   },
+   {
+    "letra": "B",
+    "texto": "current_timestamp;"
+   },
+   {
+    "letra": "C",
+    "texto": "timestamp;"
+   },
+   {
+    "letra": "D",
+    "texto": "timestamp with timezone;"
+   },
+   {
+    "letra": "E",
+    "texto": "timestamp with local timezone."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-52",
+  "topicos": [
+   {
+    "id": "transacoes-concorrencia",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Lara trabalha em uma empresa aérea e todos os dias, às 17:00, é gerado por ela um relatório com o número total de reservas em todos os voos de sua companhia. Porém, ao apresentar o relatório ao seu encarregado, ela vem notando que o número total tem mostrado inconsistências. O relatório calculava incorretamente a quantidade de reservas, pois pegava alguns dados de antes do cálculo do número total e outros de depois desse cálculo. Lara pesquisou o problema na transação e o identificou como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "atualização temporária;"
+   },
+   {
+    "letra": "B",
+    "texto": "atualização perdida;"
+   },
+   {
+    "letra": "C",
+    "texto": "resumo incorreto;"
+   },
+   {
+    "letra": "D",
+    "texto": "leitura não repetitiva;"
+   },
+   {
+    "letra": "E",
+    "texto": "bloqueio exclusivo."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-53",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Karen está atuando junto à Comissão de Valores Mobiliários (CVM) para a melhoria da performance das consultas aos bancos de dados. Após algumas verificações, ela chegou à conclusão de que o banco deveria executar sua indexação das linhas de uma tabela com base no resultado da chamada de alguma função especificada sobre os valores das linhas, em vez de indexar com base nos valores em si. Isso significa que os índices criados por Karen deverão ser índices:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "multitabelas;"
+   },
+   {
+    "letra": "B",
+    "texto": "bitmap;"
+   },
+   {
+    "letra": "C",
+    "texto": "funcionais;"
+   },
+   {
+    "letra": "D",
+    "texto": "multiníveis dinâmicos;"
+   },
+   {
+    "letra": "E",
+    "texto": "em árvore B."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-54",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Anualmente, a Comissão de Valores Mobiliários (CVM) efetua a contratação da empresa X para executar uma auditoria em sua base de dados, de forma a manter a segurança e conformidade. Entretanto, a CVM efetuou a contratação da empresa Y apenas seis meses após a última auditoria. Essa empresa terá uma abordagem mais direcionada, concentrando-se em áreas críticas do banco de dados. Logo, a empresa Y deverá assinar com a CVM um contrato de execução de uma auditoria do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "tradicional;"
+   },
+   {
+    "letra": "B",
+    "texto": "exclusão de riscos;"
+   },
+   {
+    "letra": "C",
+    "texto": "alterações;"
+   },
+   {
+    "letra": "D",
+    "texto": "análise de desempenho;"
+   },
+   {
+    "letra": "E",
+    "texto": "integridade."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-55",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Davi, um Database Administrator (DBA) que trabalha na Comissão de Valores Mobiliários, identificou, em sua base de dados SQL Server, que muitas operações efetuadas no banco não tinham rastreamento. Com o objetivo de identificá-las, ele iniciou a configuração de auditoria dos dados iniciando com as operações CREATE, ALTER e DROP para qualquer objeto de servidor. Os itens de auditoria a serem configurados por Davi formam um grupo de ações chamadas:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "server_object_change_group;"
+   },
+   {
+    "letra": "B",
+    "texto": "server_object_ownership_change;"
+   },
+   {
+    "letra": "C",
+    "texto": "server_operation_group;"
+   },
+   {
+    "letra": "D",
+    "texto": "server_principal_impersonation_group;"
+   },
+   {
+    "letra": "E",
+    "texto": "server_state_change_group."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-56",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante uma manutenção de rotina, a equipe de banco de dados Oracle da Comissão de Valores Mobiliários identificou que uma tablespace de sistema estava com um crescimento descontrolado. Ao refinar a pesquisa, observou que os registros de auditoria ainda estavam com a sua tablespace default. Conforme a documentação de melhores práticas da Oracle, é recomendado que seja criada uma tablespace específica para os dados de auditoria e que estes sejam removidos da tablespace:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "system;"
+   },
+   {
+    "letra": "B",
+    "texto": "users;"
+   },
+   {
+    "letra": "C",
+    "texto": "temp;"
+   },
+   {
+    "letra": "D",
+    "texto": "sysaux;"
+   },
+   {
+    "letra": "E",
+    "texto": "undo."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-57",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Gabriela é a administradora dos bancos de dados gerenciados pelo PostgreSQL de uma instituição. Ela está monitorando o espaço em disco utilizado por algumas tabelas dos bancos de dados por meio da inspeção do catálogo do sistema, que foi recentemente atualizado por outra operação. Gabriela está usando o seguinte comando SQL:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SELECT relpages\nFROM pg_class\nWHERE relname = 'mytable';"
+   },
+   {
+    "letra": "B",
+    "texto": "SELECT relsize\nFROM pg_database\nWHERE relname = 'mytable';"
+   },
+   {
+    "letra": "C",
+    "texto": "SELECT tabsize\nFROM pg_relations\nWHERE tabname = 'mytable';"
+   },
+   {
+    "letra": "D",
+    "texto": "SELECT *\nFROM pg_table_size\nWHERE tabname = 'mytable';"
+   },
+   {
+    "letra": "E",
+    "texto": "SELECT relation\nFROM pg_data\nWHERE relname = 'mytable'."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-58",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Existem diferentes tipos de privilégios aplicáveis aos objetos de um banco de dados. O comando SQL abaixo será executado em uma instância de banco de dados mantida pelo PostgreSQL:\n\nGRANT USASE ON SCHEMA objeto1 TO objeto2;\n\nO resultado da execução do comando acima resultará na concessão de privilégios para que a role:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "procure e acesse objetos contidos no esquema;"
+   },
+   {
+    "letra": "B",
+    "texto": "utilize as funções dos esquemas currval e nextval;"
+   },
+   {
+    "letra": "C",
+    "texto": "crie funções em esquemas de uma determinada linguagem;"
+   },
+   {
+    "letra": "D",
+    "texto": "defina tipos e domínios na criação de esquemas de tabelas;"
+   },
+   {
+    "letra": "E",
+    "texto": "leia os nomes dos objetos do esquema no catálogo do sistema."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-59",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A aplicação JUNTAWeb usa um banco de dados NoSQL para armazenar as relações entre documentos de interesse, tais como: legislações federais e estaduais, normas de comitês internacionais, normas internas e procedimentos de nível operacional, juntamente com seus conjuntos de metadados. O JUNTAWeb possibilita que seus usuários tenham ampla rastreabilidade do ciclo de vida e das relações entre os documentos de interesse. Considerando a necessidade de rastreabilidade entre os documentos de interesse, a estrutura do banco de dados NoSQL, aderente à demanda, deve estar baseada em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "conjuntos de links organizados em esquemas semânticos de modo estruturado;"
+   },
+   {
+    "letra": "B",
+    "texto": "células agrupadas em colunas organizadas por tipo de documento;"
+   },
+   {
+    "letra": "C",
+    "texto": "associações de dados das coleções a registros identificados com chaves exclusivas;"
+   },
+   {
+    "letra": "D",
+    "texto": "matrizes associativas utilizadas como um banco de dados semiestruturado na qual uma chave individual é vinculada a um valor em uma coleção;"
+   },
+   {
+    "letra": "E",
+    "texto": "modelos que não tenham esquema mas que possibilitem que as associações sejam armazenadas direta e explicitamente na base de dados."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-60",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "BDFree é um banco de dados distribuído que utiliza uma estrutura de armazenamento NoSQL. No BDFree quaisquer solicitações retornam respostas válidas em um intervalo de tempo razoável, independentemente da aplicação que o utiliza, devido ao cumprimento da propriedade que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "viabiliza que cada cliente tenha a mesma visão dos dados;"
+   },
+   {
+    "letra": "B",
+    "texto": "mantém cópias de itens de dados visíveis para várias transações;"
+   },
+   {
+    "letra": "C",
+    "texto": "assegura que cada requisição receba a informação mais recente ou um erro;"
+   },
+   {
+    "letra": "D",
+    "texto": "garante que partes da estrutura do banco de dados que estejam desativadas sejam ignoradas;"
+   },
+   {
+    "letra": "E",
+    "texto": "replica dados entre as estruturas do banco de dados antes que a gravação seja considerada bem-sucedida."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-31",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O modelo relacional representa o banco de dados como uma coleção de relações. Considere a relação COLABORADOR apresentada a seguir, cuja chave primária é Matricula.\n\nCOLABORADOR\nNome | Matricula | Cpf | Celular | Endereco\nFernando Azul | 1234 | 422.111.232-78 | (21) 9888-9991 | Rua das Flores, 8\nCarla Vermelha | 1357 | 444.222.333-77 | (21) 9777-7474 | Rua da Árvore, 4\nVivian Amarela | 1458 | 147.854.111-12 | NULL | Rua das Frutas, 2\n\nNa relação COLABORADOR, o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "superchave padrão é representada pelos atributos Matricula e Cpf;"
+   },
+   {
+    "letra": "B",
+    "texto": "estado de relação atual reflete a cardinalidade dos domínios e o produto cartesiano;"
+   },
+   {
+    "letra": "C",
+    "texto": "ordenação das tuplas faz parte da definição da relação sendo influenciada pela alteração da ordem das tuplas;"
+   },
+   {
+    "letra": "D",
+    "texto": "domínio de cada atributo é um conjunto de valores atômicos, indivisível em se tratando de modelo relacional formal;"
+   },
+   {
+    "letra": "E",
+    "texto": "restrição de integridade referencial garante que nenhum valor da chave primária será NULL."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-32",
+  "topicos": [
+   {
+    "id": "transacoes-concorrencia",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "As transações em banco de dados possuem propriedades que buscam proteger dados contra perdas ou danos. A propriedade durabilidade tem relação com:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a técnica de recuperação, para desfazer quaisquer efeitos de transações não completadas por algum motivo;"
+   },
+   {
+    "letra": "B",
+    "texto": "as restrições de integridade especificadas para o esquema, bem como quaisquer outras restrições no banco de dados;"
+   },
+   {
+    "letra": "C",
+    "texto": "o subsistema de recuperação do Sistema Gerenciador de Banco de Dados, por meio do log do sistema, para transações confirmadas e modificáveis pela execução de outra transação futura;"
+   },
+   {
+    "letra": "D",
+    "texto": "o ocultamento das atualizações por parte de cada transação até que esta esteja confirmada;"
+   },
+   {
+    "letra": "E",
+    "texto": "os níveis de durabilidade de uma transação variando do nível 1 ao 3, de forma a evitar atualizações perdidas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-33",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os Sistemas Gerenciadores de Banco de Dados (SGBD) comerciais implementam internamente técnicas para processar, otimizar e executar consultas de alto nível. Uma estratégia eficiente utilizada pelo otimizador de consultas do SGBD considera o uso de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "regras heurísticas de forma a realizar restrições (seleções) antes de projeções para reduzir o número de atributos para as projeções;"
+   },
+   {
+    "letra": "B",
+    "texto": "estimativas de custo para identificar restrições (seleções) mais eficientes como entrada para execução das projeções com menos atributos;"
+   },
+   {
+    "letra": "C",
+    "texto": "regras heurísticas de forma a realizar restrições (seleções) antes de projeções para reduzir o número de tuplas para as projeções;"
+   },
+   {
+    "letra": "D",
+    "texto": "estimativas de custo para consultas compiladas com o intuito de realizar junções e projeções antes das restrições (seleções);"
+   },
+   {
+    "letra": "E",
+    "texto": "regras heurísticas associadas a estimativas de custo para consultas interpretadas para eliminar o produto cartesiano."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-34",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Diante de várias reclamações de performance em resposta a consultas a dados por meio de um dos sistemas estruturantes de uma autarquia federal, a equipe de tecnologia identificou que o motivo estava na lentidão para recuperação de registros na base de dados utilizada pelo sistema. Para agilizar a recuperação de registros em resposta a uma pesquisa que utiliza um campo que comporta valores repetidos, a equipe de tecnologia criou índices. Considerando que já existe um índice primário para o conjunto de dados em questão, a equipe criou um índice:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "multinível secundário esparso de chave candidata;"
+   },
+   {
+    "letra": "B",
+    "texto": "de agrupamento (clustering) denso para o campo de ordenação física;"
+   },
+   {
+    "letra": "C",
+    "texto": "bitmap para um ou mais campos de pesquisa para os quais há grandes variações de valores;"
+   },
+   {
+    "letra": "D",
+    "texto": "de hash para o campo de pesquisa que é utilizado para organização do índice primário;"
+   },
+   {
+    "letra": "E",
+    "texto": "secundário não denso para o campo de pesquisa com um nível de indireção extra para múltiplos ponteiros."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-35",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Janine é a responsável pela administração dos bancos de dados gerenciados pelo PostgreSQL de uma autarquia federal. Durante a criação de um banco de dados, Janine especificou a criação de um tablespace diferente do tablespace default. O tablespace criado por Janine:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é independente dos metadados contidos no diretório de dados principal;"
+   },
+   {
+    "letra": "B",
+    "texto": "será tratado pelo PostgreSQL como uma coleção autônoma de arquivos de dados;"
+   },
+   {
+    "letra": "C",
+    "texto": "pode ser anexado a outro cluster de banco de dados diferente daquele no qual foi criado;"
+   },
+   {
+    "letra": "D",
+    "texto": "pode ter uma rotina de backup individual, independente de outros componentes do banco de dados;"
+   },
+   {
+    "letra": "E",
+    "texto": "requer que o superusuário do banco de dados conceda o privilégio de criação no tablespace aos usuários comuns do banco de dados."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-36",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Gabriel fez um levantamento das bases de dados existentes na CVM e percebeu que havia Data Marts distintos, criados para atender a requisitos analíticos específicos de cada Superintendência, como: Relações Institucionais, Auditoria e Registro de Valores Imobiliários. Cada Data Mart foi construído de forma independente, o que dificultava análises integradas para relacionar dados das diferentes Superintendências. Gabriel observou que havia várias dimensões em comum nos Data Marts. Para permitir análises integradas padronizando e compartilhando as dimensões em comum dos Data Marts da CVM, Gabriel implementou um(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Data Mart Híbrido;"
+   },
+   {
+    "letra": "B",
+    "texto": "Data Mart Dependente;"
+   },
+   {
+    "letra": "C",
+    "texto": "Modelo de Dados Normalizado;"
+   },
+   {
+    "letra": "D",
+    "texto": "Repositório de Metadados Mestres Corporativos;"
+   },
+   {
+    "letra": "E",
+    "texto": "Arquitetura e Matriz de Barramento de Data Warehouse."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-37",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para apoiar análises sobre os fundadores de empresas ao longo do tempo, elaborou-se, inicialmente, o seguinte modelo multidimensional de dados, no qual a tabela FATO FUNDAÇÃO EMPRESAS se relaciona com múltiplos valores da tabela DIMENSÃO FUNDADOR.\n\n[Diagrama (transcrição): a tabela FATO FUNDAÇÃO EMPRESAS (medida: Quantidade) liga-se à DIMENSÃO EMPRESA, à DIMENSÃO TEMPO e, com cardinalidade \"muitos\", à DIMENSÃO FUNDADOR.]\n\nNo caso apresentado, a implementação de uma dimensão multivalorada deve ser realizada por meio da aplicação da técnica de modelagem multidimensional:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tabela Ponte (Bridge Tables);"
+   },
+   {
+    "letra": "B",
+    "texto": "Tabela Fato sem Fatos (Factless Fact Tables);"
+   },
+   {
+    "letra": "C",
+    "texto": "Dimensão Degenerada (Degenerate Dimensions);"
+   },
+   {
+    "letra": "D",
+    "texto": "Dimensão Floco de Neve (Snowflaked Dimensions);"
+   },
+   {
+    "letra": "E",
+    "texto": "Dimensão que Desempenha Múltiplos Papéis (Role-Playing Dimensions)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-38",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As transações financeiras da CVM são realizadas sobre ativos nacionais, utilizando a moeda real (R$), e ativos internacionais, utilizando a moeda dólar americano (US$). Para implementar um Data Mart Financeiro da CVM, permitindo análises dos ativos nas duas moedas, deve-se:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "criar um par de colunas para cada moeda na Tabela Fato, uma contendo o valor da moeda utilizada na transação e outra contendo o valor da moeda convertida. Criar uma Dimensão relacionada contendo a moeda utilizada na transação;"
+   },
+   {
+    "letra": "B",
+    "texto": "criar uma Minidimensão contendo duas colunas, uma com o valor da transação em real e a outra coluna com o valor em dólar. Correlacionar cada registro da Minidimensão com o respectivo valor da Tabela Fato;"
+   },
+   {
+    "letra": "C",
+    "texto": "normalizar a Dimensão que contém as moedas utilizadas em transações financeiras criando um snowflake apenas para as moedas real e dólar americano. Na Tabela Fato, criar um registro para cada transação relacionando-o com o respectivo registro da Dimensão normalizada;"
+   },
+   {
+    "letra": "D",
+    "texto": "criar uma Dimensão Auditoria para armazenar a descrição da moeda utilizada na transação armazenada na Tabela Fato, a qual deve armazenar o valor convertido;"
+   },
+   {
+    "letra": "E",
+    "texto": "entrevistar o gestor financeiro para levantar a regra de negócio da conversão de câmbio. Criar a tabela Dimensão correspondente e implementar a regra de negócio em um pacote de Extração, Transformação e Carga (ETL) para carregar o valor convertido a cada nova transação."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-39",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O ambiente analítico da CVM armazena dados no formato multidimensional, implementa um cubo de dados e disponibiliza uma ferramenta OLAP para apoiar os analistas no desempenho de suas funções. Diante da grande quantidade de dados disponíveis, eles precisam reduzir o seu domínio de análise. Para isso, a operação OLAP, que extrai um subcubo da seleção de duas ou mais dimensões de um cubo de dados, é a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Slice;"
+   },
+   {
+    "letra": "B",
+    "texto": "Dice;"
+   },
+   {
+    "letra": "C",
+    "texto": "Pivot;"
+   },
+   {
+    "letra": "D",
+    "texto": "Roll up;"
+   },
+   {
+    "letra": "E",
+    "texto": "Drill down."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-41",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "As demandas de dados pelos analistas e cientistas de dados da CVM estão aumentando a cada dia. Para atendê-las com agilidade, é necessário obter dados de diversas fontes heterogêneas no seu formato original para posterior seleção e processamento sob demanda. Para armazenar dados estruturados, não estruturados e semiestruturados, deve-se implementar um(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Stage Area;"
+   },
+   {
+    "letra": "B",
+    "texto": "Data Lake;"
+   },
+   {
+    "letra": "C",
+    "texto": "Data Mining;"
+   },
+   {
+    "letra": "D",
+    "texto": "Data Warehouse;"
+   },
+   {
+    "letra": "E",
+    "texto": "Operational Data Store."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-44",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o script SQL a seguir.\n\nCREATE TABLE AUDITOR (ID_A INT NOT NULL,\n   Nome varchar(20),PRIMARY KEY (ID_A));\nCREATE TABLE AUDITADO (ID_O INT NOT NULL,\n   Nome varchar(20), ID_A INT,\n   PRIMARY KEY (ID_O),FOREIGN KEY (ID_A)\n   REFERENCES AUDITOR(ID_A));\nINSERT INTO AUDITOR (ID_A, Nome)\nVALUES (1, 'Maite');\nINSERT INTO AUDITOR (ID_A, Nome)\nVALUES (2, 'Lucca');\nINSERT INTO AUDITOR (ID_A, Nome)\nVALUES (3, 'Maria Clara');\nINSERT INTO AUDITADO (ID_O, Nome, ID_A)\nVALUES (1, 'Felipe', 1);\nINSERT INTO AUDITADO (ID_O, Nome, ID_A)\nVALUES (2, 'Stella', 2);\nINSERT INTO AUDITADO (ID_O, Nome, ID_A)\nVALUES (3, 'Patricia', NULL);\n\nPara analisar quais auditores estão realizando auditoria em quais auditados, é necessária a execução de uma consulta SQL que apresente o seguinte resultado:\n\nAuditor | Auditado\nMaite | Felipe\nLucca | Stella\n\nPara obter o resultado apresentado, deve-se executar a consulta SQL:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SELECT AUDITOR.Nome as 'Auditor'\nFROM AUDITOR\nWHERE AUDITOR.ID_A = ALL\n  (SELECT AUDITADO.Nome as 'Auditado'\n  FROM AUDITADO\n  WHERE AUDITADO.ID_A=AUDITOR.ID_A);"
+   },
+   {
+    "letra": "B",
+    "texto": "SELECT AUDITOR.Nome as 'Auditor',\nAUDITADO.Nome as 'Auditado'\nFROM AUDITOR, AUDITADO\nHAVING AUDITADO.ID_A=AUDITOR.ID_A;"
+   },
+   {
+    "letra": "C",
+    "texto": "SELECT AUDITOR.Nome as 'Auditor',\nAUDITADO.Nome as 'Auditado'\nFROM AUDITOR INNER JOIN AUDITADO ON\nAUDITADO.ID_A=AUDITOR.ID_A;"
+   },
+   {
+    "letra": "D",
+    "texto": "SELECT AUDITOR.Nome as 'Auditor'\nFROM AUDITOR\nWHERE EXISTS (SELECT AUDITADO.Nome as\n   'Auditado'\nFROM AUDITADO\nWHERE AUDITADO.ID_A=AUDITOR.ID_A);"
+   },
+   {
+    "letra": "E",
+    "texto": "SELECT AUDITOR.Nome as 'Auditor'\nFROM AUDITOR\nUNION SELECT AUDITADO.Nome as 'Auditado'\nFROM AUDITADO;"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-45",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o script SQL a seguir.\n\nCREATE TABLE Pessoa (Nome varchar(255));\nINSERT INTO Pessoa (Nome)\nVALUES ('Ana Luca');\nINSERT INTO Pessoa (Nome)\nVALUES ('Antonio Silva');\nINSERT INTO Pessoa (Nome)\nVALUES ('Tania Rosendo');\nINSERT INTO Pessoa (Nome)\nVALUES ('Rosa Flor');\nINSERT INTO Pessoa (Nome)\nVALUES ('Lara Bel');\nSELECT * FROM Pessoa\nWHERE (Nome LIKE 'A_A%'\nOR Nome LIKE 'R%' /*OR Nome LIKE '%BEL'\nOR Nome LIKE '%T%'*/ OR Nome LIKE '%F');\n\nO resultado JSON da execução do script apresentado é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[{\"Nome\":\"Ana Luca\"},{\"Nome\":\"Rosa Flor\"}]"
+   },
+   {
+    "letra": "B",
+    "texto": "[{\"Nome\":\"Rosa Flor\"},{\"Nome\":\"Lara Bel\"}]"
+   },
+   {
+    "letra": "C",
+    "texto": "[{\"Nome\":\"Ana Luca\"},{\"Nome\":\"Tania Rosendo\"},{\"Nome\":\"Lara Bel\"}]"
+   },
+   {
+    "letra": "D",
+    "texto": "[{\"Nome\":\"Antonio Silva\"},{\"Nome\":\"Tania Rosendo\"},{\"Nome\":\"Rosa Flor\"}]"
+   },
+   {
+    "letra": "E",
+    "texto": "[{\"Nome\":\"Ana Luca\"},{\"Nome\":\"Antonio Silva\"},{\"Nome\":\"Tania Rosendo\"},{\"Nome\":\"Lara Bel\"}]"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-59",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em arquiteturas modernas de Data Warehousing, o processo de ETL é fundamental para preparar os dados de forma eficiente para a tomada de decisões estratégicas. Ele é como uma ponte entre os sistemas e o Data Warehouse. Nesse contexto, o principal objetivo do processo de ETL em uma solução de Data Warehousing é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "criar visualizações e dashboards interativos para serem analisados em tempo real."
+   },
+   {
+    "letra": "B",
+    "texto": "realizar análises estatísticas complexas nos dados, aplicando técnicas de modelagem preditiva para descobrir insights ocultos."
+   },
+   {
+    "letra": "C",
+    "texto": "desenvolver e treinar modelos de machine learning, facilitando a previsão de tendências."
+   },
+   {
+    "letra": "D",
+    "texto": "extrair dados de diversas fontes, transformá-los em um formato padronizado e consistente e carregá-los no Data Warehouse."
+   },
+   {
+    "letra": "E",
+    "texto": "gerenciar o acesso e a segurança dos dados armazenados no Data Warehouse, garantindo assim que as informações estejam protegidas contra acessos não autorizados."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-60",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os Sistemas de Suporte à Decisão (SSDs) contribuem para gestores na tomada de decisões, utilizando dados, análises e algoritmos sofisticados. Eles auxiliam a enfrentar diferentes tipos de problemas, desde os muito bem definidos até os que exigem uma certa intuição e julgamento humano. Assinale a opção que representa corretamente a capacidade dos SSDs de lidar com diferentes tipos de problemas e decisões:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os SSDs são adequados apenas para problemas estruturados, com procedimentos claramente definidos e automatizáveis."
+   },
+   {
+    "letra": "B",
+    "texto": "Os SSDs são ideais para problemas não estruturados, em que a intuição e o julgamento humano são fundamentais."
+   },
+   {
+    "letra": "C",
+    "texto": "Os SSDs são mais eficazes em problemas semiestruturados, combinando elementos estruturados e não estruturados."
+   },
+   {
+    "letra": "D",
+    "texto": "Os SSDs podem ser aplicados a problemas estruturados, semiestruturados e não estruturados, oferecendo flexibilidade para apoiar decisões em diversos contextos."
+   },
+   {
+    "letra": "E",
+    "texto": "Os SSDs são limitados a problemas específicos de uma única área funcional e não se aplicam a outros setores empresariais."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-61",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na hora de colocar um projeto de BI em prática, mapear as fontes de dados é primordial. É como preparar o terreno antes de construir: se a base não for sólida, a casa não fica em pé. É necessário garantir que as informações que vamos usar sejam úteis, relevantes e de alta qualidade. Nessa fase, seguir as boas práticas é fundamental para que os dados se encaixem nas necessidades do negócio e nos objetivos do projeto. Mas cuidado! Algumas abordagens podem acabar prejudicando tudo se não forem bem executadas. Assinale a opção que descreve uma prática não recomendada no mapeamento de fontes de dados para um projeto de BI.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Conduzir entrevistas abrangentes com usuários e stakeholders, utilizando técnicas de elicitação para extrair requisitos detalhados e garantir que todas as necessidades sejam consideradas."
+   },
+   {
+    "letra": "B",
+    "texto": "Analisar documentos e sistemas existentes para identificar potenciais fontes de dados, assegurando que todo o repositório de informações relevantes seja considerado."
+   },
+   {
+    "letra": "C",
+    "texto": "Coletar dados de todas as fontes disponíveis, sem discriminação, incluindo aqueles que apresentam inconsistências, incertezas ou baixa relevância, a fim de maximizar a quantidade de dados no sistema."
+   },
+   {
+    "letra": "D",
+    "texto": "Avaliar a qualidade dos dados e sua adequação aos objetivos do projeto, garantindo que apenas informações precisas e confiáveis sejam utilizadas para gerar insights de valor."
+   },
+   {
+    "letra": "E",
+    "texto": "Manter uma documentação detalhada das fontes de dados, incluindo suas características, formatos e relacionamentos, para garantir uma governança de dados eficaz e facilitar auditorias futuras."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-65",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre as diferenças entre abordagens relacionais e multidimensionais em bancos de dados, assinale a opção correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A abordagem multidimensional é mais eficiente para transações online (OLTP) do que a abordagem relacional."
+   },
+   {
+    "letra": "B",
+    "texto": "A abordagem relacional é usada principalmente em sistemas de apoio à decisão (OLAP), enquanto a multidimensional é usada em sistemas transacionais (OLTP)."
+   },
+   {
+    "letra": "C",
+    "texto": "A abordagem multidimensional facilita a análise de grandes volumes de dados organizados em dimensões e métricas."
+   },
+   {
+    "letra": "D",
+    "texto": "Em uma abordagem relacional, os dados são organizados em cubos, o que facilita a análise em tempo real."
+   },
+   {
+    "letra": "E",
+    "texto": "A abordagem multidimensional não suporta agregações de dados ou cálculos como somas e médias."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-66",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre bancos de dados NoSQL, assinale a opção correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Bancos de dados NoSQL seguem estritamente as propriedades ACID."
+   },
+   {
+    "letra": "B",
+    "texto": "Os bancos de dados NoSQL utilizam sempre o modelo relacional de dados."
+   },
+   {
+    "letra": "C",
+    "texto": "Bancos de dados NoSQL são adequados para sistemas que exigem alta disponibilidade e escalabilidade horizontal."
+   },
+   {
+    "letra": "D",
+    "texto": "Em um banco de dados NoSQL, os dados são sempre armazenados em forma de grafos."
+   },
+   {
+    "letra": "E",
+    "texto": "Bancos de dados NoSQL são melhores para sistemas como ERPs e CRMs."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-67",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre as técnicas de integração e ingestão de dados ETL (Extract, Transform, Load) e ELT (Extract, Load, Transform), assinale a opção incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Em ETL, os dados são transformados antes de serem carregados no sistema de destino."
+   },
+   {
+    "letra": "B",
+    "texto": "ETL é mais adequado para sistemas de data warehouse tradicionais, onde a transformação de dados ocorre antes do carregamento."
+   },
+   {
+    "letra": "C",
+    "texto": "ELT aproveita a capacidade de processamento do sistema de destino, transformando os dados após o carregamento."
+   },
+   {
+    "letra": "D",
+    "texto": "ELT é mais eficiente em cenários onde o volume de dados é pequeno e o processamento pode ser feito fora do sistema de destino."
+   },
+   {
+    "letra": "E",
+    "texto": "ETL pode ser mais lento em comparação ao ELT quando o sistema de destino tem alta capacidade de processamento."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-43",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "João é analista de banco de dados do MPU e precisa analisar as consultas que estão impactando o desempenho do banco de dados BDProc no PostgreSQL. Para isso, ele decidiu escrever as consultas SQL como expressões da álgebra relacional. Observe a consulta SQL a seguir.\n\nSELECT processo_id\nFROM Processos\nWHERE autor = “Maria” AND situacao = “Ativo”\n\nNa álgebra relacional, a expressão correspondente que João deve escrever é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "𝜋autor, situacao (𝜎 processo_id=(Processos, “Maria”, “Ativo”))"
+   },
+   {
+    "letra": "B",
+    "texto": "𝜋processo_id(𝜎 autor = “Maria” ∧ situacao = “Ativo” (Processos))"
+   },
+   {
+    "letra": "C",
+    "texto": "𝜎 processo_id(Processos) (𝜋 autor = “Maria”, situacao = “Ativo”))"
+   },
+   {
+    "letra": "D",
+    "texto": "𝜎 (autor = “Maria” ∩ situacao = “Ativo”, processo_id (Processos))"
+   },
+   {
+    "letra": "E",
+    "texto": "(autor = “Maria” ∪ situacao = “Ativo”) ⋈ ( 𝜋 processo_id (Processos))"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-44",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A álgebra relacional é uma linguagem de consulta formal, composta por diversas operações sobre conjuntos de dados, que fornece uma base teórica sólida para a otimização de consultas SQL em bancos de dados relacionais. A operação “seleção” da álgebra relacional é realizada pela cláusula SQL:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "WHERE"
+   },
+   {
+    "letra": "B",
+    "texto": "SELECT"
+   },
+   {
+    "letra": "C",
+    "texto": "EXISTS"
+   },
+   {
+    "letra": "D",
+    "texto": "LIMIT"
+   },
+   {
+    "letra": "E",
+    "texto": "HAVING"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-45",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João está aprendendo banco de dados orientado a documento. Para começar, João buscou a correspondência com a sua área de conhecimento, que é a álgebra relacional e o banco de dados relacional. Em seu estudo, João identificou que uma relação (relation) da álgebra relacional corresponde, no MySQL e no MongoDB, respectivamente, a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "column e field;"
+   },
+   {
+    "letra": "B",
+    "texto": "row e document;"
+   },
+   {
+    "letra": "C",
+    "texto": "table e collection;"
+   },
+   {
+    "letra": "D",
+    "texto": "tuple e attribute;"
+   },
+   {
+    "letra": "E",
+    "texto": "foreign key e hierarchy."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-47",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O gestor de qualidade do MPU solicitou à analista de Business Intelligence Maria um Dashboard para monitorar o desempenho da tramitação dos processos ao longo do tempo. O programador Pedro havia implementado o banco de dados MongoProc, no MongoDB, para armazenar os dados do sistema de tramitação de processos judiciais. Então, Maria solicitou a ele a consulta ao MongoProc para alimentar as tabelas: fato_proc (quantidade), dim_data, dim_estado. Pedro respondeu que não poderia fornecer apenas uma consulta, pois seria necessário transformar os dados NoSQL em relacional. Para implementar a solução, Maria poderá utilizar apenas as ferramentas disponíveis no MPU: MongoDB, PostgreSQL, MySQL, Flyway, Pentaho, QlikView e MicroStrategy. Para transformar os dados NoSQL visando a alimentar as tabelas e construir o Dashboard, Maria deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "minerar os documentos armazenados no MongoProc para encontrar padrões e exibir no Tableau;"
+   },
+   {
+    "letra": "B",
+    "texto": "modelar multidimensionalmente os dados NoSQL para compor um Data Lake visando a apresentar os dados no Flyway;"
+   },
+   {
+    "letra": "C",
+    "texto": "carregar um repositório de metadados com a descrição da estrutura flexível do MongoProc e transformar a estrutura rígida do PostgreSQL;"
+   },
+   {
+    "letra": "D",
+    "texto": "transformar a estrutura NoSQL do MongoProc em SQL do MySQL e criar um Data Mart no GraphDB para ser consultado via QlikView;"
+   },
+   {
+    "letra": "E",
+    "texto": "implementar um ETL no Pentaho extraindo dados do MongoProc para armazenar em um Data Mart no PostgreSQL e implementar um Dashboard no MicroStrategy."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-48",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o resultado da execução dos seguintes comandos do MongoDB Shell.\n\n> use MPU2025\n> switched to db MPU2025\n> db.getCollectionNames();\n< [ 'Processos' ]\n> db[\"Processos\"].find();\n<{\n  _id: '676850ada9ec96543d3001c2',\n  processo_numero: '0001',\n  situacao: 'Ativo',\n  partes: {\n    autor: ['Maria'],\n    reu: [\n      'Pedro',\n      'Ivo\"'\n    ]\n  },\n}\n{\n  _id: '67685117a9ec96543d3001c5',\n  processo_numero: '0002',\n  partes: {\n    autor: ['Maria'],\n    reu: ['Joana']\n  },\n}\n\nPara listar apenas os processos que possuem dois réus, deve-se executar o comando:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "'Processos'.filter(toArray({reu=2}));"
+   },
+   {
+    "letra": "B",
+    "texto": "db.collection.count({\"partes.reu\",2});"
+   },
+   {
+    "letra": "C",
+    "texto": "MPU2025.Processos.dataSize(\"partes.reu\"$2);"
+   },
+   {
+    "letra": "D",
+    "texto": "db[\"Processos\"].find({\"partes.reu\":{$size:2}});"
+   },
+   {
+    "letra": "E",
+    "texto": "db.Processos.countDocuments({\"partes.reu\":\"2\"});"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-49",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista João está analisando os dados de diversas fontes, carregando-os em um banco de dados relacional. Durante as cargas, diversas tabelas foram criadas, e agora João precisa fazer uma limpeza no seu banco de dados. Para remover uma tabela do banco de dados, João deve utilizar o comando:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DROP;"
+   },
+   {
+    "letra": "B",
+    "texto": "ALTER;"
+   },
+   {
+    "letra": "C",
+    "texto": "DELETE;"
+   },
+   {
+    "letra": "D",
+    "texto": "UPDATE;"
+   },
+   {
+    "letra": "E",
+    "texto": "TRUNCATE."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-53",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O diretor operacional João, do setor de digitalização de processos, escala diariamente vários funcionários de diversos setores para compor a força-tarefa da transformação digital do MPU. Para dar visibilidade ao andamento do trabalho, João solicitou ao analista de BI Nilo a elaboração de um Dashboard para responder a seguinte pergunta analítica: • Qual é a quantidade de pessoal alocado por dia em um determinado período por setor? Para isso, Nilo deve modelar um fato:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aditivo;"
+   },
+   {
+    "letra": "B",
+    "texto": "derivado;"
+   },
+   {
+    "letra": "C",
+    "texto": "ausente;"
+   },
+   {
+    "letra": "D",
+    "texto": "semiaditivo;"
+   },
+   {
+    "letra": "E",
+    "texto": "conformado (conformed)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-54",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista de Business Intelligence Lúcia está elaborando o modelo multidimensional do Data Mart Processos Judiciais (DMProcJ). Durante sua análise, ela observou que o número do processo judicial (num_processo) não é uma métrica, mas sim um atributo importante, pois representa o menor grão do DMProcJ e pode ser usado para navegar até o sistema transacional de origem para analisar outras informações de um processo específico. Para modelar o atributo num_processo, Lúcia deve implementar um(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "fato não aditivo;"
+   },
+   {
+    "letra": "B",
+    "texto": "dimensão ponte;"
+   },
+   {
+    "letra": "C",
+    "texto": "operação drill across;"
+   },
+   {
+    "letra": "D",
+    "texto": "dimensão degenerada;"
+   },
+   {
+    "letra": "E",
+    "texto": "data mart dependente."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-56",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "No processo de realizar análises nos dados armazenados em um banco de dados relacional, o perito Charles está implementando diversas consultas SQL. Ele precisa acessar o resultado dessas consultas diversas vezes, como se fosse uma tabela, em um ciclo de refinamento analítico contínuo. Em um banco de dados relacional, para criar uma tabela virtual que represente o resultado de uma consulta SQL, Charles deve implementar um(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "VIEW;"
+   },
+   {
+    "letra": "B",
+    "texto": "TRIGGER;"
+   },
+   {
+    "letra": "C",
+    "texto": "DOMAIN;"
+   },
+   {
+    "letra": "D",
+    "texto": "SEQUENCE;"
+   },
+   {
+    "letra": "E",
+    "texto": "FUNCTION."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-59",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O administrador de banco de dados Pedro criou o papel dadosadm para cadastrar os funcionários do MPU que desempenham a função de Administrador de Dados usando o seguinte comando SQL no PostgreSQL:\n\nCREATE ROLE dadosadm WITH LOGIN PASSWORD 'admin';\n\nPara que o papel dadosadm possa alterar a estrutura, bem como adicionar e remover linhas e colunas da tabela processo com controle total, Pedro deve usar o seguinte comando SQL:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "GRANT SELECT, INSERT, UPDATE, DELETE, TRUNCATE ON processo TO dadosadm;"
+   },
+   {
+    "letra": "B",
+    "texto": "REVOKE SELECT, INSERT, UPDATE, DELETE, TRUNCATE ON processo FROM dadosadm;"
+   },
+   {
+    "letra": "C",
+    "texto": "ALTER  DEFAULT PRIVILEGES ON processo GRANT\nSELECT, INSERT, UPDATE, DELETE, TRUNCATE ON\nTABLES TO dadosadm;"
+   },
+   {
+    "letra": "D",
+    "texto": "SET TRANSACTION READ WRITE ON processo TO dadosadm;"
+   },
+   {
+    "letra": "E",
+    "texto": "ALTER TABLE processo OWNER TO dadosadm;"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-60",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe os registros incluídos na tabela Processo pelo seguinte script SQL:\n\nINSERT INTO Processo (processoID, descricao)\n   VALUES (1, 'Tributário');\nINSERT INTO Processo (processoID, descricao)\n   VALUES (2, 'Divórcio');\nINSERT INTO Processo (processoID, descricao)\n   VALUES (3, 'Trabalhista');\nSELECT * FROM PROCESSO;\n\nPara consultar apenas os Processos (Processo) que possuem o termo “trabalhista” no campo descrição (descricao), deve-se complementar a consulta com a cláusula WHERE e a seguinte condição:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "descricao = 'trabalhista';"
+   },
+   {
+    "letra": "B",
+    "texto": "descricao ilike 'trabalhista';"
+   },
+   {
+    "letra": "C",
+    "texto": "'_trabalhista_' != descricao;"
+   },
+   {
+    "letra": "D",
+    "texto": "'%trabalhista%' IN descricao;"
+   },
+   {
+    "letra": "E",
+    "texto": "POSITION('trabalhista' IN descricao);"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-61",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Paulo precisa analisar e descobrir padrões nas relações entre as diversas entidades nos processos judiciais do MPU, como promotores, juízes, autores, réus, secretários e advogados. Para isso, Paulo vai utilizar um banco de dados NoSQL para armazenar essa rede social judiciária que chamou de SocialJud. Para implementar o SocialJud, Paulo deve usar um banco de dados:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "colunar;"
+   },
+   {
+    "letra": "B",
+    "texto": "chave-valor;"
+   },
+   {
+    "letra": "C",
+    "texto": "orientado a documento;"
+   },
+   {
+    "letra": "D",
+    "texto": "orientado a grafos com nós e arestas;"
+   },
+   {
+    "letra": "E",
+    "texto": "matricial com dimensões hierárquicas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-62",
+  "topicos": [
+   {
+    "id": "transacoes-concorrencia",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe a transação SQL a seguir.\n\nBEGIN;\nINSERT INTO Parte (ParteID, NomeParte)\n   VALUES (1, 'Mariana Souza');\nSAVEPOINT insercao;\nINSERT INTO Parte (ParteID, NomeParte)\n   VALUES (2, 'Joca Silva');\nSAVEPOINT insercao;\nINSERT INTO Parte (ParteID, NomeParte)\n   VALUES (3, 'Luiz Almeira');\nROLLBACK TO SAVEPOINT insercao;\nRELEASE SAVEPOINT insercao;\nROLLBACK TO SAVEPOINT insercao;\nSELECT * FROM Parte;\nCOMMIT;\n\nNo PostgreSQL, após a execução da transação SQL, o(s) registro(s) da tabela Parte é(são):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(1, 'Mariana Souza')"
+   },
+   {
+    "letra": "B",
+    "texto": "(2, 'Joca Silva')"
+   },
+   {
+    "letra": "C",
+    "texto": "(3, 'Luiz Almeira')"
+   },
+   {
+    "letra": "D",
+    "texto": "(1, 'Mariana Souza') (2, 'Joca Silva')"
+   },
+   {
+    "letra": "E",
+    "texto": "(2, 'Joca Silva') (3, 'Luiz Almeira')"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-41",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Juca precisa criar um esquema no banco de dados processos e atribuir direitos para o perfil ad1. Para isso, com o perfil dadosadm, Juca definiu os seguintes passos: 1. criar o esquema processos; e 2. atribuir ao perfil ad1 o direito de apagar os registros das tabelas do esquema processos, criados por dadosadm, podendo usar alguma condição. No PostgreSQL, para implementar os passos definidos, Juca deve executar os comandos:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CREATE SCHEMA processos;\n CREATE PRIVILEGES FOR ROLE dadosadm IN SCHEMA\n processos GRANT TRUNCATE ON TABLES TO ad1;"
+   },
+   {
+    "letra": "B",
+    "texto": "SET SCHEMA processos;\n SET DEFAULT PRIVILEGES FOR ROLE dadosadm IN SCHEMA\n processos GRANT USAGE ON TABLES TO ad1;"
+   },
+   {
+    "letra": "C",
+    "texto": "INSERT SCHEMA processos GRANTED BY dadosadm;\n GRANT UPDATE FOR ROLE dadosadm IN SCHEMA processos;"
+   },
+   {
+    "letra": "D",
+    "texto": "CREATE SCHEMA processos AUTHORIZATION dadosadm;\n ALTER DEFAULT PRIVILEGES FOR ROLE dadosadm IN SCHEMA\n processos GRANT DELETE ON TABLES TO ad1;"
+   },
+   {
+    "letra": "E",
+    "texto": "BEGIN SCHEMA processos;\n SET PRIVILEGES FOR ROLE dadosadm IN SCHEMA processos\n REVOKE TRUNCATE ON TABLES TO ad1;"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-42",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista de suporte José precisa otimizar o banco de dados DMJus do ambiente de Data Warehouse do MPU. O DMJus implementa modelos de dados multidimensionais cujas dimensões possuem muitos atributos de baixa cardinalidade, ou seja, apresentam um número baixo de valores distintos – por exemplo, Unidades da Federação (UF). Para otimizar o DMJus, melhorando seu desempenho, José deve criar um índice do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "hash;"
+   },
+   {
+    "letra": "B",
+    "texto": "bitmap;"
+   },
+   {
+    "letra": "C",
+    "texto": "caching;"
+   },
+   {
+    "letra": "D",
+    "texto": "clustered;"
+   },
+   {
+    "letra": "E",
+    "texto": "non-clustered."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-43",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Pablo está implementando várias rotinas de carga de dados no Data Warehouse do MPU. Pablo observou que os dados origem, que alimentam as principais dimensões, possuem sua própria chave de identificação. Para não comprometer o uso dessas chaves com a sobreposição de chaves oriundas de outras fontes, Pablo deve implementar uma chave artificial por meio de um(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "controle de versões;"
+   },
+   {
+    "letra": "B",
+    "texto": "barramento de dados;"
+   },
+   {
+    "letra": "C",
+    "texto": "slowly changing dimension;"
+   },
+   {
+    "letra": "D",
+    "texto": "gerenciador de hierarquias;"
+   },
+   {
+    "letra": "E",
+    "texto": "rotina de geração de chaves surrogadas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-45",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe os conjuntos de dados do MongoDB a seguir.\n\nColeções:\nAutor: { \"_id\": 1, \"nome\": \"João\", \"email\": \"joao@\nwww.mpu.mp.br\" }\nEndereco: { \"_id\": 101, \"usuario_id\": 1, \"quadra\": \"202\",\n\"cidade\": \"Brasília\", \"cep\": \"70000-000\" }\n\nResultado da junção:\n{ \"_id\": 1, \"nome\": \"João\", \"email\": \" joao@\nwww.mpu.mp.br \", \"detalhes_endereco\": [ { \"_id\": 101,\n\"usuario_id\": 1, \"quadra\": \"202\", \"cidade\": \" Brasília\",\n\"cep\": \"70000-000\" } ] }\n\nNo MongoDB, para realizar operações de junção entre as coleções combinando os dados de Autor e seu respectivo Endereco, deve-se utilizar a operação:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "$skip"
+   },
+   {
+    "letra": "B",
+    "texto": "$sort"
+   },
+   {
+    "letra": "C",
+    "texto": "$match"
+   },
+   {
+    "letra": "D",
+    "texto": "$group"
+   },
+   {
+    "letra": "E",
+    "texto": "$lookup"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-46",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe os seguintes conjuntos de dados e o comando executado no banco de dados processo do MongoDB.\n\nColeção:\n{ \"_id\": 1, \"descricao\": \"Processo trabalhista envolvendo\ndireitos do trabalhador\" }\n{ \"_id\": 2, \"descricao\": \"Contrato de trabalho com\ncláusulas trabalhistas\" }\n{ \"_id\": 3, \"descricao\": \"Processo administrativo de\naposentadoria\" }\n\nConsulta:\n db.processo.find({ $text: { $search: \"trabalhista\" } })\n.sort({ score: { $meta: \"textScore\" } })\n\nResultado:\n[\n  { \"_id\": 1, \"descricao\": \"Processo trabalhista\nenvolvendo direitos do trabalhador\", \"score\": 1.2 },\n  { \"_id\": 2, \"descricao\": \"Contrato de trabalho com\ncláusulas trabalhistas\", \"score\": 0.9 }\n]\n\nNo Mongosh, para criar um índice visando a otimizar a execução da consulta apresentada com palavra(s) específica(s) em um campo contendo strings, deve-se executar o comando:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "db.processo.createIndex({\"descricao\":\"2\"})"
+   },
+   {
+    "letra": "B",
+    "texto": "db.processo.createIndex({\"descricao\":\"2d\"})"
+   },
+   {
+    "letra": "C",
+    "texto": "db.processo.createIndex({\"descricao\":\"text\"})"
+   },
+   {
+    "letra": "D",
+    "texto": "db.processo.createIndex({\"descricao\":\"hashed\"})"
+   },
+   {
+    "letra": "E",
+    "texto": "db.processo.createIndex({\"descricao\":2dsphere\n  },{unique: true })"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-53",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Ministério Público da União (MPU) está criando um departamento de governança de dados, que terá, como uma de suas atividades, controlar a performance de seus servidores federais. O objetivo é alocar o número certo de pessoas em cada departamento de forma a equalizar o trabalho entre todos. Contudo, esse novo departamento deverá trabalhar com dados estatísticos somente, sem acesso a dados de um indivíduo específico. Como forma de evitar problemas de segurança com relação aos dados armazenados, o Departamento de Segurança do MPU, junto com os DBAs, precisarão:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "usar variáveis de ligação (BIND), além de remover caracteres de escape das cadeias de caracteres de entrada das consultas das aplicações;"
+   },
+   {
+    "letra": "B",
+    "texto": "restringir o acesso de funções de banco de dados padronizadas ou personalizáveis, além de funções de agregação como COUNT, SUM, MIN, MAX, AVERAGE, dentre outras;"
+   },
+   {
+    "letra": "C",
+    "texto": "restringir o acesso aos dados individualizados com a criptografia de dados críticos, além de proibir sequência de consultas à mesma população de tuplas;"
+   },
+   {
+    "letra": "D",
+    "texto": "introduzir pequenas imprecisões ou ruídos nos resultados das consultas, além de efetuar o particionamento do banco de dados;"
+   },
+   {
+    "letra": "E",
+    "texto": "atribuir uma classe de segurança para cada programa em execução, além de permitir a leitura para determinados segmentos de memória."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-61",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Amanda está mudando a arquitetura do banco de dados da empresa onde trabalha de forma a torná-lo distribuído. Para melhorar a flexibilidade e ocultar detalhes de implementação de usuários finais, ela está fazendo uso de algumas formas de transparência de dados. Com intenção de melhoria da performance nas consultas executadas, Amanda tem trabalhado na fragmentação horizontal:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "copiando os mesmos objetos de dados em vários nós da rede;"
+   },
+   {
+    "letra": "B",
+    "texto": "distribuindo, por vários nós da rede, algumas tabelas em um subconjunto de linhas;"
+   },
+   {
+    "letra": "C",
+    "texto": "permitindo que o comando para uma tarefa seja emitido independentemente da localização dos dados;"
+   },
+   {
+    "letra": "D",
+    "texto": "permitindo que uma transação seja distribuída entre os nós da rede;"
+   },
+   {
+    "letra": "E",
+    "texto": "distribuindo pelos nós da rede um subconjunto de colunas de algumas tabelas existentes."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-62",
+  "topicos": [
+   {
+    "id": "transacoes-concorrencia",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de banco de dados (BD) do Ministério Público da União (MPU) identificou uma falha não catastrófica no seu sistema, de forma que mantinha o BD em um estado não consistente. Para se recuperar da falha, a equipe identificou que antes as atualizações eram gravadas no log ou no buffer da memória principal e somente eram gravadas no banco após a confirmação da transação. Ao desfazer as operações confirmadas, baseadas no log, a falta de consistência foi removida. A técnica de recuperação utilizada pela equipe foi o algoritmo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "NO-UNDO/REDO;"
+   },
+   {
+    "letra": "B",
+    "texto": "UNDO/REDO;"
+   },
+   {
+    "letra": "C",
+    "texto": "UNDO/NO-REDO;"
+   },
+   {
+    "letra": "D",
+    "texto": "logging write-ahead;"
+   },
+   {
+    "letra": "E",
+    "texto": "steal/no-force."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-73",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Caio recebeu, em seu departamento, um grande número de chamados que relatavam uma lentidão demasiada na execução das consultas no banco de dados que ele mantinha. Então, ele iniciou a busca da solução pelo algoritmo de otimização algébrico heurístico, intrínseco a seu banco de dados. Esse algoritmo é executado em seis etapas e trabalha com algumas regras básicas, que, na maioria das vezes, conseguem melhorar a performance das consultas. Ao analisar as etapas do algoritmo de otimização, Caio identificou um erro na etapa de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "desmembramento das operações de seleção com condições conjuntivas em uma cascata de operações de seleção;"
+   },
+   {
+    "letra": "B",
+    "texto": "movimentação das operações de seleção o mais baixo possível na árvore de consulta que for permitido pelos atributos envolvidos na condição de seleção;"
+   },
+   {
+    "letra": "C",
+    "texto": "reorganização dos nós folhas da árvore de consulta, posicionando as relações com as operações de projeção mais restritivas;"
+   },
+   {
+    "letra": "D",
+    "texto": "combinação de um produto cartesiano com uma seleção subsequente na árvore de consulta para uma operação de junção a ser executada;"
+   },
+   {
+    "letra": "E",
+    "texto": "desmembramento e movimentação da lista de atributos de projeção para o mais baixo possível, criando novas operações de projeção, conforme a necessidade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-57",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O banco de dados relacional de uma escola contém as tabelas denominadas TB_STUDENT_A e TB_STUDENT_B e ambas possuem apenas as colunas ID e NAME.\n\nO conteúdo dessas tabelas está detalhado a seguir:\n\nTB_STUDENT_A\nID | NAME\n1 | Maria\n2 | João\n3 | Visconde\n4 | Ana\n5 | Inês\n\nTB_STUDENT_B\nID | NAME\n1 | Fábio\n2 | Marta\n3 | Maria\n4 | Sérgio\n5 | Penélope\n6 | João\n\nAnalise a seguinte consulta em linguagem SQL:\n\n```\nSELECT *\nFROM TB_STUDENT_A\nLEFT JOIN TB_STUDENT_B\nON TB_STUDENT_A.NAME=TB_STUDENT_B.NAME.\n```\n\nO número de linhas do resultado produzido pela execução deste comando SQL sobre o banco de dados desta escola, excetuada a linha de títulos, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2."
+   },
+   {
+    "letra": "B",
+    "texto": "3."
+   },
+   {
+    "letra": "C",
+    "texto": "4."
+   },
+   {
+    "letra": "D",
+    "texto": "5."
+   },
+   {
+    "letra": "E",
+    "texto": "6."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-59",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os data warehouses e data marts possuem características técnicas próprias. Em relação ao tema, analise as afirmativas a seguir:\nI. Data warehouse de nível empresarial: oferecem múltiplas visões sobre bancos operacionais, as visões são materializadas para obter acessos mais seguros aos dados.\nII. Data mart: possuem um foco mais específico, são direcionados para um subconjunto de setores de uma organização, por exemplo, um departamento.\nIII. Data mart virtuais: são imensos projetos complexos que demandam investimentos expressivos de tempo e de recursos computacionais e humanos.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-60",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os data warehouse existem para facilitar consultas ocasionais e complexas com uso intensivo de dados. Com relação às aplicações e funcionalidades típicas de um data warehouse, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F):\n\nI. No Roll-up, os níveis cada vez menores de detalhes dos dados são revelados.\nII. No Drill-down, os dados são expandidos com generalizações cada vez maiores, por exemplo, de quinzenal para mensal para trimestral para semestral.\nIII. No Slice-and-dice, as operações de projeção são realizadas nas dimensões do modelo multidimensional.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-31",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da implementação de bancos de dados Oracle 11g, analise as afirmativas a seguir.\nI. Dados são armazenados logicamente em tablespaces, e fisicamente em datafiles associados com a tablespace correspondente.\nII. Todo banco de dados Oracle possui uma tablespace denominada SYSTEM, criada automaticamente.\nIII. Todo banco de dados Oracle deve possuir uma tablespace intitulada LOG, cuja criação não é automática.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-33",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Árvores B são muito usadas na implementação de índices em bancos de dados. Uma árvore desse tipo é dita balanceada quando",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a complexidade do algoritmo de busca é logarítmica."
+   },
+   {
+    "letra": "B",
+    "texto": "as chaves são armazenadas em ordem de classificação, crescente ou decrescente."
+   },
+   {
+    "letra": "C",
+    "texto": "é possível localizar registros referenciados por um intervalo de chaves."
+   },
+   {
+    "letra": "D",
+    "texto": "o número de ponteiros em cada nó intermediário é constante."
+   },
+   {
+    "letra": "E",
+    "texto": "toda página folha tem o mesmo número de páginas intermediárias até a raiz."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-36",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   },
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do MS SQL Server, assinale a opção que contém somente comandos válidos para o estabelecimento de permissões de acesso/uso num ambiente de bancos de dados.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Allow, Create, Remove."
+   },
+   {
+    "letra": "B",
+    "texto": "Allow, Deny, Revoke."
+   },
+   {
+    "letra": "C",
+    "texto": "Create, Drop, Permit."
+   },
+   {
+    "letra": "D",
+    "texto": "Deny, Grant, Revoke."
+   },
+   {
+    "letra": "E",
+    "texto": "Drop, Grant, Permit."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-38",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   },
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o trecho de uma script de criação de tabela no MySQL.\n\n```\ncreate table teste (\na int auto_increment unique,\nb int\n)\n```\n\nAssinale a cláusula usada no SQL Server que corresponde funcionalmente à cláusula auto_Increment do MySQL.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "AUTO_NUMBER"
+   },
+   {
+    "letra": "B",
+    "texto": "COUNTER"
+   },
+   {
+    "letra": "C",
+    "texto": "IDENTITY"
+   },
+   {
+    "letra": "D",
+    "texto": "INCREMENT"
+   },
+   {
+    "letra": "E",
+    "texto": "TIMESTAMP"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-39",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Tomando por base a tabela NUMBERS, assinale o comando SQL que produz um resultado de 1.000 linhas, contendo os números de 1 até 1.000 em ordem crescente.",
+  "textoBase": "Considere uma tabela de banco de dados intitulada NUMBERS, com apenas uma coluna, numero, do tipo inteiro, cuja instância é mostrada a seguir.\n\nnumero\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select (n1.numero -1) * 100 + (n2.numero -1) * 10 + (n3.numero -1) + 1 Numeracao\nfrom NUMBERS n1, NUMBERS n2, NUMBERS n3\norder by 1"
+   },
+   {
+    "letra": "B",
+    "texto": "select (n1.numero -1) * 100 + (n2.numero -1) * 10 + (n3.numero -1) Numeracao\nfrom NUMBERS n1, NUMBERS n2, NUMBERS n3\norder by 1"
+   },
+   {
+    "letra": "C",
+    "texto": "select (n1.numero) * 100 + (n2.numero) * 10 + (n3.numero) + 1 Numeracao\nfrom NUMBERS n1, NUMBERS n2, NUMBERS n3\norder by 1"
+   },
+   {
+    "letra": "D",
+    "texto": "select (n1.numero -1) * 100 + (n1.numero -1) * 10 + (n1.numero -1) + 1 Numeracao\nfrom NUMBERS n1\norder by 1"
+   },
+   {
+    "letra": "E",
+    "texto": "select (n1.numero) * 100 + (n2.numero) * 10 + (n3.numero) Numeracao\nfrom NUMBERS n1, NUMBERS n2, NUMBERS n3\norder by 1"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-40",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o comando SQL a seguir.\n\n```\nselect n1.numero * 10 + n2.numero x\nFROM NUMBERS n1, NUMBERS n2\nwhere n2.numero = 9 - n1.numero + 1\norder by n1.numero, n2.numero\n```\n\nTomando por base a tabela NUMBERS, o resultado produzido pelo comando acima contém 9 linhas, ignorada a linha de títulos. O número que aparece na quarta dessas nove linhas é o",
+  "textoBase": "Considere uma tabela de banco de dados intitulada NUMBERS, com apenas uma coluna, numero, do tipo inteiro, cuja instância é mostrada a seguir.\n\nnumero\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "45."
+   },
+   {
+    "letra": "B",
+    "texto": "46."
+   },
+   {
+    "letra": "C",
+    "texto": "54."
+   },
+   {
+    "letra": "D",
+    "texto": "55."
+   },
+   {
+    "letra": "E",
+    "texto": "64."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-41",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o comando SQL a seguir.\n\n```\nselect *\nfrom NUMBERS\nwhere exists\n (select * from NUMBERS nn, NUMBERS nnn\n  where nn.numero * nn.numero\n          + nnn.numero * nnn.numero * nnn.numero\n         = numbers.numero)\n```\n\nTomando por base a tabela NUMBERS, assinale o número de linhas do resultado produzido pela execução do comando acima, excetuada a linha de títulos.",
+  "textoBase": "Considere uma tabela de banco de dados intitulada NUMBERS, com apenas uma coluna, numero, do tipo inteiro, cuja instância é mostrada a seguir.\n\nnumero\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Zero."
+   },
+   {
+    "letra": "B",
+    "texto": "Duas."
+   },
+   {
+    "letra": "C",
+    "texto": "Três."
+   },
+   {
+    "letra": "D",
+    "texto": "Quatro."
+   },
+   {
+    "letra": "E",
+    "texto": "Dez."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-42",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No Campeonato Brasileiro de Futebol, todos os times jogam entre si duas vezes, alternando os papeis de mandante e visitante. Um time não pode jogar mais de uma vez na mesma data.\n\nNesse contexto, considere uma tabela de bancos de dados que armazene simplificadamente essas informações, com as seguintes colunas:\n\n• time_mandante\n• time_visitante\n• data\n• gols_mandante\n• gols_visitante\n\nÀ luz dessas premissas, assinale a lista com todas as combinações de colunas que devem, necessária e exclusivamente, ser estabelecidas como restrições (primary key ou unique) para atender à Forma Normal Boyce-Codd.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(time_mandante, time_visitante)"
+   },
+   {
+    "letra": "B",
+    "texto": "(time_mandante, data) (time_visitante, data)"
+   },
+   {
+    "letra": "C",
+    "texto": "(time_mandante, data, gols_mandante) (time_visitante, data, gols_visitante)"
+   },
+   {
+    "letra": "D",
+    "texto": "(time_mandante, time_visitante) (time_visitante, time_mandante)"
+   },
+   {
+    "letra": "E",
+    "texto": "(time_mandante, time_visitante) (time_mandante, data) (time_visitante, data)"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ }
+]

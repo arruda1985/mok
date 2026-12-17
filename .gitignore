@@ -1,0 +1,34 @@
+# dependências
+node_modules/
+
+# build
+dist/
+*.tsbuildinfo
+
+# histórico pessoal (SQLite + WAL/SHM) e backups
+dados/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# segredos
+.env
+.env.*
+!.env.example
+supabase/.temp/
+supabase/.branches/
+
+# PDFs oficiais baixados (85 MB, reproduzíveis; os JSON/txt/md de fontes/ ficam)
+fontes/**/*.pdf
+fontes/**/*.PDF
+
+# Python / logs / sistema / editor
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/settings.local.json

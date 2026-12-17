@@ -1,0 +1,1352 @@
+[
+ {
+  "numero": 1,
+  "secao": null,
+  "enunciado": "Based on the text, mark the statements below as True (T) or False (F).\n( ) The effects of blockchain technology in auditing nowadays are quite clear.\n( ) It will be necessary for CPA auditors to acquaint themselves with the fundamentals of blockchain and to team up with specialists to gauge technical hazards.\n( ) The interest in blockchain technology is already dwindling. The statements are, respectively",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – T – F."
+   },
+   {
+    "letra": "B",
+    "texto": "T – F – T."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – T."
+   },
+   {
+    "letra": "D",
+    "texto": "F – T – T."
+   },
+   {
+    "letra": "E",
+    "texto": "T – T – F."
+   }
+  ]
+ },
+ {
+  "numero": 2,
+  "secao": null,
+  "enunciado": "As regards the author’s opinion, analyse the assertions below.\nI. Auditors should try to keep abreast of the latest developments in technology.\nII. CPA auditors’ skepticism is an asset to the profession.\nIII. Those involved in auditing seems to be rather refractory to change.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Only I is correct."
+   },
+   {
+    "letra": "B",
+    "texto": "Only III is correct."
+   },
+   {
+    "letra": "C",
+    "texto": "Only both I and II are correct."
+   },
+   {
+    "letra": "D",
+    "texto": "Only both I and III are correct."
+   },
+   {
+    "letra": "E",
+    "texto": "All three assertions are correct."
+   }
+  ]
+ },
+ {
+  "numero": 3,
+  "secao": null,
+  "enunciado": "The word “unlikely” in “A blockchain is unlikely to replace these judgments” (2nd paragraph) implies",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "deceitfulness."
+   },
+   {
+    "letra": "B",
+    "texto": "improbability."
+   },
+   {
+    "letra": "C",
+    "texto": "anticipation."
+   },
+   {
+    "letra": "D",
+    "texto": "preference."
+   },
+   {
+    "letra": "E",
+    "texto": "dislike."
+   }
+  ]
+ },
+ {
+  "numero": 4,
+  "secao": null,
+  "enunciado": "“Furthermore” in “Furthermore, the process of an independent audit of financial statements enhances the trust” (2nd paragraph) can be replaced without change of meaning by",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Hence."
+   },
+   {
+    "letra": "B",
+    "texto": "However."
+   },
+   {
+    "letra": "C",
+    "texto": "Therefore."
+   },
+   {
+    "letra": "D",
+    "texto": "Moreover."
+   },
+   {
+    "letra": "E",
+    "texto": "Conversely."
+   }
+  ]
+ },
+ {
+  "numero": 5,
+  "secao": null,
+  "enunciado": "The first sentence of the last paragraph offers a(n)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "abridgement."
+   },
+   {
+    "letra": "B",
+    "texto": "suggestion."
+   },
+   {
+    "letra": "C",
+    "texto": "complaint."
+   },
+   {
+    "letra": "D",
+    "texto": "objection."
+   },
+   {
+    "letra": "E",
+    "texto": "grievance. e  Tipo Branca – Página 2"
+   }
+  ]
+ },
+ {
+  "numero": 6,
+  "secao": null,
+  "enunciado": "When the author argues that “the process of an independent audit of financial statements enhances the trust that is crucial for the effective functioning of the capital markets system” (2nd paragraph), he implies this trust is",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "curtailed."
+   },
+   {
+    "letra": "B",
+    "texto": "breached."
+   },
+   {
+    "letra": "C",
+    "texto": "betrayed."
+   },
+   {
+    "letra": "D",
+    "texto": "relinquished."
+   },
+   {
+    "letra": "E",
+    "texto": "strengthened."
+   }
+  ]
+ },
+ {
+  "numero": 7,
+  "secao": "Ciências de Dados",
+  "enunciado": "Machine Learning é um subconjunto da Inteligência Artificial que utiliza dados e algoritmos para imitar o raciocínio humano. Em relação aos algoritmos de machine learning, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Algoritmo de regressão: prevê valores de saída usando recursos de entrada dos dados fornecidos ao sistema. Os algoritmos mais populares são Linear Regression, Logistic Regression Multivariate Adaptive Regression Splines (MARS) e Locally Estimated Scatter plot Smoothing (LOESS)."
+   },
+   {
+    "letra": "B",
+    "texto": "Algoritmo de agrupamento: agrupamento de pontos de dados com base em recursos semelhantes. Alguns algoritmos são KMeans, K-Medians e Hierárquical Clustering."
+   },
+   {
+    "letra": "C",
+    "texto": "Algoritmo de regularização: é um processo de diminuir informações adicionais para evitar o overfitting ou resolver um problema mal definido. Os algoritmos mais comuns são Least Absolute Shrinkage and Selection Operator (LASSO), Least-Angle Regression (LARS) e Elastic Net and Ridge Regression."
+   },
+   {
+    "letra": "D",
+    "texto": "Algoritmos de redução de dimensionalidade: reduzem o número de características obtendo um conjunto de variáveis principais. Alguns algoritmos são Principal Component Analysis (PCA) e Principal Component Regression (PCR)."
+   },
+   {
+    "letra": "E",
+    "texto": "Algoritmos de regras de associação: é usado para descobrir a relação entre os pontos de dados. Alguns algoritmos comuns são o algoritmo Apriori e o algoritmo Eclat."
+   }
+  ]
+ },
+ {
+  "numero": 8,
+  "secao": "Ciências de Dados",
+  "enunciado": "O HDFS foi projetado para armazenar arquivos grandes como uma sequência de blocos. Em relação à replicação dos dados, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A replicação de blocos de dados não ocorre quando o NameNode está no estado Safemode."
+   },
+   {
+    "letra": "B",
+    "texto": "O fator de replicação pode ser especificado no momento da criação de um arquivo e pode ser alterado posteriormente."
+   },
+   {
+    "letra": "C",
+    "texto": "Os arquivos no HDFS são de gravação única (write-once) com exceção para acréscimos e truncamentos, e têm estritamente um writer a qualquer momento."
+   },
+   {
+    "letra": "D",
+    "texto": "Um bloco é considerado replicado com segurança quando as três réplicas desse bloco de dados são verificadas com o NameNode."
+   },
+   {
+    "letra": "E",
+    "texto": "Como o NameNode não permite que os DataNodes tenham várias réplicas do mesmo bloco, o número máximo de réplicas criadas é o número total de DataNodes naquele momento. Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde"
+   }
+  ]
+ },
+ {
+  "numero": 9,
+  "secao": "Ciências de Dados",
+  "enunciado": "Matei Zaharia et al. propuseram o framework Spark como alternativa para processar workloads que reutilizam dados através de múltiplas operações paralelas. As opções a seguir apresentam características do framework Spark, à exceção de uma. Assinale-a.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Spark oferece suporte a dois tipos restritos de variáveis compartilhadas: broadcast e accumulators."
+   },
+   {
+    "letra": "B",
+    "texto": "Spark prove três principais abstrações para a programação paralela: RDDs, operações paralelas, e operações de comunicação."
+   },
+   {
+    "letra": "C",
+    "texto": "Os RDDs suportam tolerância a falhas por meio do conceito de linhagem (lineage)."
+   },
+   {
+    "letra": "D",
+    "texto": "Os usuários podem explicitamente armazenar RDDs em cache na memória entre um conjunto de máquinas e reutilizá-lo em várias operações paralelas."
+   },
+   {
+    "letra": "E",
+    "texto": "RDDs (resilient distributed datasets) ou conjunto de dados distribuído resiliente é uma coleção de objetos de só leitura particionados em um conjunto de máquinas e pode ser reconstruído caso alguma partição for perdida."
+   }
+  ]
+ },
+ {
+  "numero": 10,
+  "secao": "Ciências de Dados",
+  "enunciado": "O Apache Spark é um framework para processamento paralelo e oferece suporte ao processamento na memória para aumentar o desempenho de aplicações de big data. Em relação aos RDDs e a suas operações, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os RDDs suportam dois tipos de operações: transformações, que criam um novo conjunto de dados a partir de um existente, e ações, que retornam um valor ao Driver Program após executar uma computação no conjunto de dados."
+   },
+   {
+    "letra": "B",
+    "texto": "Map é uma transformação que passa cada elemento do conjunto de dados por uma função e retorna um novo RDD representando os resultados."
+   },
+   {
+    "letra": "C",
+    "texto": "Reduce é uma ação que agrega todos os elementos do RDD usando alguma função e retorna o resultado final ao Driver Program."
+   },
+   {
+    "letra": "D",
+    "texto": "Todas as transformações no Spark são lazy, pois não calculam seus resultados imediatamente. Em vez disso, eles apenas lembram as transformações aplicadas a algum conjunto de dados."
+   },
+   {
+    "letra": "E",
+    "texto": "As transformações só são computadas quando uma ação ou determinadas transformações exigem que um resultado seja retornado Driver Program. e  Tipo Branca – Página 3"
+   }
+  ]
+ },
+ {
+  "numero": 11,
+  "secao": "Ciências de Dados",
+  "enunciado": "Considere a consulta de streaming que conta os cliques dos usuários por país para uma campanha publicitária na web a cada 30 minutos. Ao aplicar o modelo de processamento de micro batch a esta consulta, o fluxo de dados é dividido em duas fases: batching e processing, como mostra a figura a seguir. O processamento stream é obtido repetindo as fases de batching e processing para as novas tuplas de dados. Em relação ao processamento stream em micro-batches, assinale a opção incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "As fases de batching e processing não são sobrepostas para quaisquer dois batches consecutivos."
+   },
+   {
+    "letra": "B",
+    "texto": "Na fase batching, as tuplas de dados de fluxo são acumuladas por um intervalo de lote predeterminado. Em seguida, o conteúdo do lote é particionado e emitido na forma de blocos de dados para processamento paralelo."
+   },
+   {
+    "letra": "C",
+    "texto": "Na fase processing, a consulta é executada na memória como um pipeline dos estágios map e reduce."
+   },
+   {
+    "letra": "D",
+    "texto": "No estágio map, uma função definida pelo usuário é aplicada em paralelo a cada bloco de dados (por exemplo, um filtro sobre as tuplas clickstream)."
+   },
+   {
+    "letra": "E",
+    "texto": "O estágio reduce agrega o resultado do estágio map para produzir a saída batch (por exemplo, soma os cliques para cada país)."
+   }
+  ]
+ },
+ {
+  "numero": 12,
+  "secao": "Ciências de Dados",
+  "enunciado": "Cálculos numéricos usam arrays para representar vetores, matrizes e tensores. As operações distribuídas comuns em torno de arrays podem ser encontrados na especificação Message Passing Interface (MPI).\nAssinale a opção que não figura como uma das operações MPI.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Broadcast: transmite um array de um processo para muitos outros processos."
+   },
+   {
+    "letra": "B",
+    "texto": "Gather/AllGather: coleta arrays de diferentes processos e cria um array maior em um único processo ou em vários processos."
+   },
+   {
+    "letra": "C",
+    "texto": "Expand/OneToAll: distribui arrays para diferentes processos."
+   },
+   {
+    "letra": "D",
+    "texto": "Scatter/AllToAll: redistribui partes de um array para diferentes processos."
+   },
+   {
+    "letra": "E",
+    "texto": "Reduce/AllReduce: redução de arrays elemento a elemento. Operações populares incluem SUM, MIN, MAX, PROD. Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde"
+   }
+  ]
+ },
+ {
+  "numero": 13,
+  "secao": "Ciências de Dados",
+  "enunciado": "O principal objetivo do Hadoop YARN foi dividir as funcionalidades de gerenciamento de recursos e agendamento/monitoramento de tarefas em daemons separados.\nAssinale a opção que não figura como uma característica da arquitetura de Hadoop YARN.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O ResourceManager é a autoridade máxima que arbitra os recursos entre todas as aplicações do sistema e possui dois componentes principais: Scheduler e ApplicationsManager."
+   },
+   {
+    "letra": "B",
+    "texto": "O Scheduler é responsável por alocar recursos para as aplicações em execução e são sujeitos a restrições de capacidade de recursos, filas etc."
+   },
+   {
+    "letra": "C",
+    "texto": "O Scheduler é um scheduler puro no sentido de que não realiza nenhuma ação de monitoramento ou tracking de status para o aplicativo."
+   },
+   {
+    "letra": "D",
+    "texto": "O NodeManager é o agente deployado em cada máquina e não é responsável pelo monitoramento de recursos (cpu, memória, disco, rede)."
+   },
+   {
+    "letra": "E",
+    "texto": "O ApplicationManager é responsável por aceitar envios de jobs, negociar o primeiro contêiner para executar a instância ApplicationMaster para a aplicação e fornecer o serviço para reiniciar o contêiner ApplicationMaster em caso de falha."
+   }
+  ]
+ },
+ {
+  "numero": 14,
+  "secao": "Ciências de Dados",
+  "enunciado": "1. linhas = sc.textFile(\"dados.txt\")\n2. linhasComprimento = linhas.map(lambda s: len(s))\n3. totalComprimento = linhasComprimento.reduce(lambda a, b: a + b) Em relação ao código pyspark acima, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A primeira linha define um RDD a partir de um arquivo externo; este conjunto de dados não é carregado na memória."
+   },
+   {
+    "letra": "B",
+    "texto": "A variável linhas não é apenas um ponteiro para o arquivo."
+   },
+   {
+    "letra": "C",
+    "texto": "A segunda linha define linhasComprimento como resultado de uma transformação map."
+   },
+   {
+    "letra": "D",
+    "texto": "A variável linhasComprimento não é calculada imediatamente, devido à propriedade lazy."
+   },
+   {
+    "letra": "E",
+    "texto": "A terceira linha executa o reduce, que é uma ação."
+   }
+  ]
+ },
+ {
+  "numero": 15,
+  "secao": "Ciências de Dados",
+  "enunciado": "A recente explosão de machine learning e deep learning tornou os tensores populares. TensorFlow e PyTorch são dois frameworks com suporte a API de tensor. Em relação aos tensores, assinale a opção incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tensor representa um array multidimensional junto com operações definidas."
+   },
+   {
+    "letra": "B",
+    "texto": "Os tensores, internamente, são implementados como estruturas de dados leves que mantêm um ponteiro para o armazenamento e outros metadados, como tamanho e forma."
+   },
+   {
+    "letra": "C",
+    "texto": "Os próprios dados do tensor são armazenados em um buffer contíguo."
+   },
+   {
+    "letra": "D",
+    "texto": "Utilizar um buffer contíguo permite que vários tensores compartilhem os mesmos dados, mas forneçam diferentes visualizações."
+   },
+   {
+    "letra": "E",
+    "texto": "Quando os tensores têm dimensões diferentes, certas operações não podem ser realizadas sem primeiro colocar os tensores nas mesmas dimensões, para isso possuem a operação automática denominada replicação. e  Tipo Branca – Página 4"
+   }
+  ]
+ },
+ {
+  "numero": 16,
+  "secao": "Ciências de Dados",
+  "enunciado": "As opções a seguir descrevem os passos de uma técnica genérica de deduplicação. A entrada é um novo bloco de dados (chunk) de um arquivo “DC” e a saída é um bloco de dados se é encontrado. A esse respeito, assinale a opção incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Obtenha o novo bloco de dados do arquivo DC a ser armazenado."
+   },
+   {
+    "letra": "B",
+    "texto": "Identifique o formato de um bloco de dados DC e o divida em objetos (fixos ou variáveis). Assim, DC= {dc1, dc2, ..., dcn}, onde dc1, dc2, ..., dcn são objetos."
+   },
+   {
+    "letra": "C",
+    "texto": "Determine o valor hash ou o fingerprint. Assim, hv(DC) é o novo bloco de dados do arquivo DC."
+   },
+   {
+    "letra": "D",
+    "texto": "Combine o valor hash de um novo bloco de dados hv(DC) com os valores hash anteriores ou existentes {hv1,hv2,..,hvn} no armazenamento ou memória, {hv1,hv2,..,hvn} são valores hash de blocos de dados já armazenados."
+   },
+   {
+    "letra": "E",
+    "texto": "Atualize o bloco de dados, se houver uma correspondência. Caso contrário, armazene o novo bloco de dados na memória e mantenha o novo índice."
+   }
+  ]
+ },
+ {
+  "numero": 17,
+  "secao": "Desenvolvimento de Sistemas",
+  "enunciado": "Em uma equipe ágil, um dos papéis mais importantes é o do responsável por planejar o desenvolvimento do produto, escolhendo e priorizando os itens do backlog e garantindo que o máximo de valor seja entregue a cada sprint.\nAssinale a opção que indica o nome correto desse membro do time.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Scrum Master"
+   },
+   {
+    "letra": "B",
+    "texto": "Stakeholder"
+   },
+   {
+    "letra": "C",
+    "texto": "Gerente de Projetos"
+   },
+   {
+    "letra": "D",
+    "texto": "Product Owner"
+   },
+   {
+    "letra": "E",
+    "texto": "Desenvolvedor"
+   }
+  ]
+ },
+ {
+  "numero": 18,
+  "secao": "Desenvolvimento de Sistemas",
+  "enunciado": "Os padrões de projeto de software (design patterns) tiram proveito máximo dos pilares da orientação a objetos. Usemos como exemplo o padrão Abstract Factory, que é um padrão de projeto criacional que permite produzir famílias de objetos relacionados sem especificar suas classes concretas. O principal pilar da orientação a objetos usado nesse design pattern é",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o polimorfismo."
+   },
+   {
+    "letra": "B",
+    "texto": "a herança."
+   },
+   {
+    "letra": "C",
+    "texto": "o encapsulamento."
+   },
+   {
+    "letra": "D",
+    "texto": "a abstração."
+   },
+   {
+    "letra": "E",
+    "texto": "a sublevação."
+   }
+  ]
+ },
+ {
+  "numero": 19,
+  "secao": "Desenvolvimento de Sistemas",
+  "enunciado": "O comando git que deve ser usado para descartar commits que foram feitos apenas localmente e traz o repositório local para o estado do último push do repositório remoto é o",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "git reset."
+   },
+   {
+    "letra": "B",
+    "texto": "git revert."
+   },
+   {
+    "letra": "C",
+    "texto": "git clean."
+   },
+   {
+    "letra": "D",
+    "texto": "git stash."
+   },
+   {
+    "letra": "E",
+    "texto": "git discard. Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde"
+   }
+  ]
+ },
+ {
+  "numero": 20,
+  "secao": "Desenvolvimento de Sistemas",
+  "enunciado": "Em domain-driven design (DDD), a linguagem ubíqua ou linguagem onipresente é um conceito central.\nAssinale a opção que indica seu principal objetivo.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Documentar o domínio."
+   },
+   {
+    "letra": "B",
+    "texto": "Providenciar um meio de comunicação com os especialistas do domínio."
+   },
+   {
+    "letra": "C",
+    "texto": "Facilitar a comunicação entre especialistas e desenvolvedores."
+   },
+   {
+    "letra": "D",
+    "texto": "Criar uma linguagem compartilhada que é usada durante o processo de desenvolvimento."
+   },
+   {
+    "letra": "E",
+    "texto": "Criar convenções de nomenclatura."
+   }
+  ]
+ },
+ {
+  "numero": 21,
+  "secao": "Desenvolvimento de Sistemas",
+  "enunciado": "Assinale a opção que indica o tipo de vulnerabilidade que é geralmente associada à função javascript eval()",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cross-origin resource sharing (CORS)"
+   },
+   {
+    "letra": "B",
+    "texto": "Cross-site request forgery (CSRF)"
+   },
+   {
+    "letra": "C",
+    "texto": "Cross-site scripting (XSS)"
+   },
+   {
+    "letra": "D",
+    "texto": "Server-side request forgery (SSRF)"
+   },
+   {
+    "letra": "E",
+    "texto": "Cross Site History Manipulation (XSHM)"
+   }
+  ]
+ },
+ {
+  "numero": 22,
+  "secao": "Desenvolvimento de Sistemas",
+  "enunciado": "Considere as seguintes expressões usando a linguagem javascript: 1 == '1' e 1 === '1' Os resultados são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 e 1"
+   },
+   {
+    "letra": "B",
+    "texto": "true e true"
+   },
+   {
+    "letra": "C",
+    "texto": "'1' e '1'"
+   },
+   {
+    "letra": "D",
+    "texto": "false e false"
+   },
+   {
+    "letra": "E",
+    "texto": "true e false"
+   }
+  ]
+ },
+ {
+  "numero": 23,
+  "secao": "Desenvolvimento de Sistemas",
+  "enunciado": "Você precisa implementar uma arquitetura de cloud para um sistema que terá picos de uso sazonais, pensando em otimizar os custos com essa infraestrutura e garantir que durante o pico de uso mais intenso, é necessário que o sistema tenha recursos suficientes para manter a estabilidade e performance e que isso seja feito de forma automatizada. Nesse sentido, analise os conceitos de cloud a seguir.\nI. Disponibilidade\nII. Escalabilidade\nIII. Elasticidade\nIV. Monitoramento\nV. DevOps Para o caso descrito, precisam ser implementados, respectivamente, os conceitos",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III e IV, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "IV e V, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II, III, IV e V. e  Tipo Branca – Página 5"
+   }
+  ]
+ },
+ {
+  "numero": 24,
+  "secao": "Desenvolvimento de Sistemas",
+  "enunciado": "Você entrou para um projeto novo, já em andamento, no qual a metodologia que a equipe do projeto segue é a de definir e escrever testes de software a partir das regras de negócio antes mesmo de implementar as funcionalidades propostas.\nAssinale a opção que indica o nome desse processo de desenvolvimento de software.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DDD"
+   },
+   {
+    "letra": "B",
+    "texto": "TDD"
+   },
+   {
+    "letra": "C",
+    "texto": "BDD"
+   },
+   {
+    "letra": "D",
+    "texto": "XP"
+   },
+   {
+    "letra": "E",
+    "texto": "Scrum"
+   }
+  ]
+ },
+ {
+  "numero": 25,
+  "secao": "Banco de Dados",
+  "enunciado": "Kimball elenca uma série de conceitos fundamentais para a elaboração de um modelo dimensional. Em relação a esses conceitos, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O estabelecimento da granularidade mostra exatamente o que é representado por uma linha na tabela de fato."
+   },
+   {
+    "letra": "B",
+    "texto": "A análise de requisitos de negócio e o conhecimento da realidade em relação aos dados disponíveis nos sistemas de origem é uma etapa essencial."
+   },
+   {
+    "letra": "C",
+    "texto": "Todo o contexto descritivo de um modelo dimensional está pautado nas tabelas de fato, revelando quem, o que, onde, quando, por que, e como."
+   },
+   {
+    "letra": "D",
+    "texto": "Os processos de negócio são eventos usados para gerar métricas de performance que são traduzidas em fatos em uma tabela de fato."
+   },
+   {
+    "letra": "E",
+    "texto": "O processo de design do modelo dimensional em quatro etapas contempla: 1) selecionar os processos de negócio; 2) estabelecer a granularidade; 3) identificar as dimensões; e 4) identificar os fatos."
+   }
+  ]
+ },
+ {
+  "numero": 26,
+  "secao": "Banco de Dados",
+  "enunciado": "A determinação de quais fatos irão constar na tabela de fatos é uma etapa fundamental no processo de concepção de um modelo dimensional (a partir de Kimball, 2013). Em relação a essa etapa, é incorreto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a definição da granularidade suporta o desenho da tabela de fatos."
+   },
+   {
+    "letra": "B",
+    "texto": "a observação dos “pontos de venda” denota os possíveis atributos que poderão compor uma tabela de fato VENDAS."
+   },
+   {
+    "letra": "C",
+    "texto": "nos estágios iniciais de concepção de um modelo dimensional é sempre útil estimar a quantidade de linhas das maiores tabelas, as tabelas de fato."
+   },
+   {
+    "letra": "D",
+    "texto": "a tabela de fato que representa transações de negócio pode ser expressa de forma sucinta com uma linha por transação ou detalhada com uma linha por linha da transação."
+   },
+   {
+    "letra": "E",
+    "texto": "sobre os fatos derivados, tais como o LUCRO BRUTO sobre o fato VENDAS, a recomendação geral é para que o cálculo sempre seja feito no momento da chamada, quando o usuário pede a informação. Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde"
+   }
+  ]
+ },
+ {
+  "numero": 27,
+  "secao": "Banco de Dados",
+  "enunciado": "Sobre o conceito de Governança de Dados (DAMA), assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "É a função central da Gestão, que representa o exercício da autoridade e do controle de estratégias etc."
+   },
+   {
+    "letra": "B",
+    "texto": "Serve para criar e manter a arquitetura corporativa de dados de acordo com objetivos estratégicos da empresa."
+   },
+   {
+    "letra": "C",
+    "texto": "É a função responsável por definir e manter políticas de segurança a fim de prover autenticação, acesso e auditoria."
+   },
+   {
+    "letra": "D",
+    "texto": "Trata-se de Função operacional responsável por manter os dados através dos vários ciclos, até o arquivamento final ou eliminação."
+   },
+   {
+    "letra": "E",
+    "texto": "Serve para definir e controlar atividades para a disponibilização de visões únicas de dados mestre (Golden Record) e de referência na empresa."
+   }
+  ]
+ },
+ {
+  "numero": 28,
+  "secao": "Banco de Dados",
+  "enunciado": "Os bancos de dados relacionais, como por exemplo Oracle, são baseados no modelo relacional, uma forma intuitiva e direta de representar os dados em tabelas criando relações entre si. A linguagem padrão adotada nos sistemas de bancos de dados é a Structured Query Language (SQL). Essa linguagem permite recuperar, adicionar, atualizar e excluir dados das tabelas nos bancos de dados. Quando necessário obter dados de tabelas, instruções SQL são executadas, essas instruções são chamadas de consultas ou query. Essas consultas podem ser simples ou complexas. Quando complexas, é comum o envolvimento de muitas tabelas, funções e subconsultas. Sendo assim, ao utilizar consultas complexas que envolvem subconsultas em um bancos de dados Oracle avalie as afirmativas a seguir:\nI. As subconsultas só podem retornar uma única tupla.\nII. As subconsultas podem retornar várias tuplas, ou seja, subconsultas que retornam uma ou mais tuplas.\nIII. As subconsultas ditas alinhadas são consultas colocadas dentro de outras subconsultas.\nIV. As subconsultas ditas correlacionadas não referenciam uma ou mais colunas na instrução SQL externa.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e IV, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "IV, apenas. e  Tipo Branca – Página 6"
+   }
+  ]
+ },
+ {
+  "numero": 29,
+  "secao": "Banco de Dados",
+  "enunciado": "A Linguagem padrão de banco de dados Structured Query\nLanguage (SQL) tem como uma de suas principais vantagens a\nnão necessidade de informar exatamente os algoritmos e\nmétodos que devem ser usados para obter os dados do banco de\ndados. Basta passar a instrução SQL e, assim, o otimizador de\nconsultas irá buscar os melhores algoritmos e métodos para\nretornar os dados.\nA sintonia fina ou tuning de consultas consiste em utilizar\nalgumas funções, organizar melhor a instrução SQL na clausula\nWHERE, por exemplo, para obter o melhor desempenho de uma\nconsulta.\nCom relação à sintonia fina ao utilizar um banco de dados Oracle,\nassinale V para a afirmativa verdadeira e F para a falsa.\n( ) Quando possível, é melhor o uso do UNION ALL em vez de\nUNION devido ao fato de o UNION ter um processo de\nremoção de linhas duplicadas.\n( ) Quando possível, é melhor utilizar IN em vez de EXISTS, visto\nque EXISTS verifica apenas que os valores existem e o IN\nverifica valores reais.\n( ) Quando possível, é melhor utilizar EXISTS, que verifica a\nexistência de linhas retornadas por uma subconsulta em vez\nde DISTINCT, que recupera todas as linhas para em seguida\nsuprimir as duplicadas.\n( ) Quando possível, é melhor utilizar variáveis BIND nas\ninstruções SQL, uma vez que o software de banco de dados\ncoloca as consultas SQL em cache para fazer reuso.\nAs afirmativas são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – F – V."
+   }
+  ]
+ },
+ {
+  "numero": 30,
+  "secao": "Banco de Dados",
+  "enunciado": "O sistema de gerenciamento de banco de dados Oracle possui uma arquitetura complexa. Uma das estruturas mais importantes que podemos destacar é a de memória. Duas das principais áreas de memória no Oracle são SGA (System Global Area) e PGA (Program Global Area). Relacione as áreas de memória com a sua respectiva utilização e definição.\n1. PGA\n2. SGA\n( ) Ao executar uma instrução SQL é armazenado: tabelas temporárias, Linhas de classificação, bitmaps de mesclagem, variáveis e pilha de chamadas\n( ) Contém estruturas que podem ser dimensionadas de forma independente\n( ) Está associada a cada sessão e irá variar seu tamanho de acordo com as necessidades de memória da sessão em dado momento.\n( ) Aloca e desaloca a memória do servidor ao iniciar ou desligar a instância.\n( ) Está presente em sua composição além de outras estruturas o stream pool, java pool. Também fazem parte.\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2, 2, 1, 2 e 1."
+   },
+   {
+    "letra": "B",
+    "texto": "1, 1, 2, 2 e 2."
+   },
+   {
+    "letra": "C",
+    "texto": "1, 2, 1, 1 e 1."
+   },
+   {
+    "letra": "D",
+    "texto": "2, 1, 1, 2 e 1."
+   },
+   {
+    "letra": "E",
+    "texto": "1, 2, 1, 2 e 2. Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde Infraestrutura Tecnológica"
+   }
+  ]
+ },
+ {
+  "numero": 31,
+  "secao": "Banco de Dados",
+  "enunciado": "Computação serverless é um modelo de execução de computação na nuvem no qual o provedor aloca recursos sob demanda, cuidando dos servidores em nome de seus clientes. Em relação ao modelo de computação serverless, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os serviços de funções de nuvem também são chamados de Function-as-a-Service (FaaS), e computação serverless é atualmente FaaS + BaaS (Back-end as a Service)."
+   },
+   {
+    "letra": "B",
+    "texto": "As funções de nuvem usam programação stateless e stateful de estilo funcional na linguagem de sua escolha, geralmente JavaScript ou Python."
+   },
+   {
+    "letra": "C",
+    "texto": "A computação serverless fornece uma abstração que oculta os servidores e a complexidade de programá-los e operá-los."
+   },
+   {
+    "letra": "D",
+    "texto": "A computação serverless oferece um modelo de custo pay-as- you-go, em vez de um modelo baseado em reserva, para que não haja cobrança por recursos ociosos."
+   },
+   {
+    "letra": "E",
+    "texto": "A computação serverless tem a capacidade de escalonamento automático de recursos para corresponder à demanda, de zero a praticamente infinito."
+   }
+  ]
+ },
+ {
+  "numero": 32,
+  "secao": "Banco de Dados",
+  "enunciado": "Em computação serverless há um custo de latência para reatribuir recursos de um cliente para outro, o que, no contexto de função de nuvem, é conhecido como cold start. Em relação ao cold start, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Funções de nuvem recebem CPUs, GPUs e TPUs de diferentes gerações de hardware."
+   },
+   {
+    "letra": "B",
+    "texto": "Embora possa levar menos de um segundo para iniciar uma função de nuvem, pode levar dezenas de segundos para carregar todas as bibliotecas de aplicativos."
+   },
+   {
+    "letra": "C",
+    "texto": "Um obstáculo ao desempenho previsível é a variabilidade nos recursos de hardware resultante da flexibilidade do provedor de nuvem para escolher o servidor subjacente."
+   },
+   {
+    "letra": "D",
+    "texto": "Embora as funções de nuvem tenham uma latência de inicialização muito menor do que as tradicionais VMs, os atrasos incorridos ao iniciar novas instâncias podem ser altos para algumas aplicações."
+   },
+   {
+    "letra": "E",
+    "texto": "Há três fatores que afetam essa latência do cold start: o tempo que leva para iniciar uma função de nuvem; o tempo que leva para inicializar o ambiente de software da função, por exemplo, carregar bibliotecas Python; e a inicialização específica da aplicação a partir do código do usuário. e  Tipo Branca – Página 7"
+   }
+  ]
+ },
+ {
+  "numero": 33,
+  "secao": "Banco de Dados",
+  "enunciado": "Várias plataformas FaaS de código aberto foram desenvolvidas como alternativa às soluções serverless dos provedores de nuvem pública. As plataformas FaaS de código aberto são quase exclusivamente implementadas sobre o Kubernetes, como por exemplo o OpenFaaS. Em relação às características que possuem em comum os sistemas FaaS de código aberto baseados em kubernetes, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "As invocações às funções são roteadas por um gateway, definido pelo sistema FaaS ou por uma instância Kubernetes Ingress."
+   },
+   {
+    "letra": "B",
+    "texto": "O balanceamento de carga das requisições entre instâncias de função é implementado aproveitando as instâncias de serviço Kubernetes."
+   },
+   {
+    "letra": "C",
+    "texto": "Para o autoescalonamento, a maioria dos sistemas FaaS usa o Horizontal Pod Autoscaling (HPA) integrado do Kubernetes, que implementa o autoescalonamento baseado em recursos de computação das instâncias das funções."
+   },
+   {
+    "letra": "D",
+    "texto": "Para o autoescalonamento, mecanismos de escalonamento personalizados também podem ser implementados, como escalonamento automático com base no número de solicitações simultâneas em andamento."
+   },
+   {
+    "letra": "E",
+    "texto": "Para monitorar as instâncias de função, a maioria dos sistemas FaaS de código aberto utiliza suas próprias soluções de captura de métricas e visualização."
+   }
+  ]
+ },
+ {
+  "numero": 34,
+  "secao": "Banco de Dados",
+  "enunciado": "O Docker é uma plataforma de código aberto para criar, implantar e gerenciar aplicativos em contêiner. Em relação ao armazenamento em contêiners Docker, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Quando o contêiner finaliza os dados dentro do contêiner não são persistidos e pode ser difícil retirar os dados do contêiner se outro processo precisar deles."
+   },
+   {
+    "letra": "B",
+    "texto": "A camada gravável de um contêiner está fortemente acoplada à máquina host em que o contêiner está sendo executado."
+   },
+   {
+    "letra": "C",
+    "texto": "Escrever na camada gravável de um contêiner requer um driver de armazenamento para gerenciar o sistema de arquivos. O driver de armazenamento fornece um Union FileSystem, usando o kernel do Linux. Essa abstração extra reduz o desempenho em comparação ao uso de volumes de dados, que gravam diretamente no host."
+   },
+   {
+    "letra": "D",
+    "texto": "Docker tem três opções para os contêineres armazenar em arquivos na máquina host; assim, os arquivos são persistidos mesmo após parar o contêiner: “volumes”, “bind” e “tmpfs mount”."
+   },
+   {
+    "letra": "E",
+    "texto": "Volumes são criados e gerenciados pelo Docker; para criar um volume utilizamos o comando docker volume create. Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde"
+   }
+  ]
+ },
+ {
+  "numero": 35,
+  "secao": "Banco de Dados",
+  "enunciado": "Kubernetes é um sistema de orquestração de contêineres open- source que automatiza a implantação, o dimensionamento e a gestão de aplicações em contêineres. Em relação ao conceito de Kubernetes, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Kube-proxy é um proxy de rede executado e mantém regras de rede em cada máquina do cluster."
+   },
+   {
+    "letra": "B",
+    "texto": "Kubernetes utilizam controladores que rastreiam pelo menos um tipo de recurso Kubernetes."
+   },
+   {
+    "letra": "C",
+    "texto": "Kubernetes utiliza contexts como mecanismo para isolar grupos de recursos dentro de um único cluster."
+   },
+   {
+    "letra": "D",
+    "texto": "Kubelet é um agente que é executado em cada máquina do cluster; ele garante que os contêineres estejam sendo executados em um Pod."
+   },
+   {
+    "letra": "E",
+    "texto": "Os objetos do Kubernetes são entidades persistentes no Kubernetes e utilizam estas entidades para representar o estado do cluster."
+   }
+  ]
+ },
+ {
+  "numero": 36,
+  "secao": "Banco de Dados",
+  "enunciado": "O código a seguir corresponde a um exemplo básico do manifesto de um pod. apiVersion: v1 kind: Pod metadata: name: nginx spec: containers:\n- image: nginx:1.14.2 name: nginx resources: requests: cpu: \"500m\" memory: \"128Mi\" ports:\n- containerPort: 80 name: http protocol: TCP Em relação aos manifestos, pods e sua execução, assinale a afirmativa incorreta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O comando kubectl apply é usado iniciar uma única instância do pod. Exemplo: kubectl apply -f pod.yaml"
+   },
+   {
+    "letra": "B",
+    "texto": "O comando kubectl get é usado para listar os pods. Exemplo: kubectl get pods --all-namespaces."
+   },
+   {
+    "letra": "C",
+    "texto": "O kubernetes agendará esse pod para ser executado em um nó saudável do cluster, onde o daemon kubelet o monitorará."
+   },
+   {
+    "letra": "D",
+    "texto": "Os manifestos dos pods incluem uma seção de metadados para descrever o pod e seus labels. Também inclui uma seção de especificações para descrever diferentes informações, como por exemplo uma lista de contêineres que serão executados no pod."
+   },
+   {
+    "letra": "E",
+    "texto": "Os recursos são solicitados por pod, não por contêiner. No caso de dois ou mais contêineres, os recursos definidos no manifesto, que serão compartilhados pelo pod, será definido pelos maiores valores de CPU e memória. e  Tipo Branca – Página 8"
+   }
+  ]
+ },
+ {
+  "numero": 37,
+  "secao": "Segurança da Informação",
+  "enunciado": "Levando em consideração o cenário descrito na introdução, considere que a empresa deseja reduzir os riscos de segurança da informação e, para isso, o gestor de TI foi aconselhado a implementar uma arquitetura Zero Trust. Tendo decidido iniciar a implementação pelos servidores A e B, assinale a opção que apresenta uma ação que seria consistente com a arquitetura proposta para o início da implementação.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Rodar software de antivírus em ambos os servidores."
+   },
+   {
+    "letra": "B",
+    "texto": "Atualizar ambos os servidores aplicando os patches disponíveis."
+   },
+   {
+    "letra": "C",
+    "texto": "Implementar um segundo fator de autenticação no computador 2."
+   },
+   {
+    "letra": "D",
+    "texto": "Revisar as conexões entre os servidores A e B para garantir que todo tráfego seja criptografado e autenticado e desativar o http deixando somente https como opção de uso."
+   },
+   {
+    "letra": "E",
+    "texto": "Remover o acesso via internet do firewall A."
+   }
+  ]
+ },
+ {
+  "numero": 38,
+  "secao": "Segurança da Informação",
+  "enunciado": "Uma análise de riscos na empresa XPTO detectou que era prática comum credenciais continuarem ativas por um longo período após a saída dos funcionários. Uma opção que iria reduzir o risco deste evento ocorrer seria",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "implementar um segundo fator de autenticação."
+   },
+   {
+    "letra": "B",
+    "texto": "concentrar as credenciais em um diretório único de identidades e implementar um processo de limpeza e revisão periódica do diretório."
+   },
+   {
+    "letra": "C",
+    "texto": "determinar um prazo máximo de seis meses para a validade das senhas e implementar um sistema de autosserviço para a troca das mesmas."
+   },
+   {
+    "letra": "D",
+    "texto": "utilizar certificados X509 no processo de autenticação."
+   },
+   {
+    "letra": "E",
+    "texto": "utilizar chaves de segurança no processo de autenticação."
+   }
+  ]
+ },
+ {
+  "numero": 39,
+  "secao": "Segurança da Informação",
+  "enunciado": "A Norma ABNT NBR ISO/IEC 27005:2011 descreve um processo de gestão de riscos de segurança da informação. Este processo é composto por diversas atividades, dentre elas uma denominada aceitação do risco de segurança da informação.\nAssinale a opção que indica a entrada descrita para este processo de acordo com a norma.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A lista de riscos e ativos levantados."
+   },
+   {
+    "letra": "B",
+    "texto": "A lista de riscos e ativos devidamente valorada, acrescida das vulnerabilidades encontradas."
+   },
+   {
+    "letra": "C",
+    "texto": "O plano de comunicação em caso de incidentes de segurança da informação."
+   },
+   {
+    "letra": "D",
+    "texto": "A lista de todos os incidentes e riscos encontrados no último ano."
+   },
+   {
+    "letra": "E",
+    "texto": "O plano de tratamento do risco e o processo de avaliação do risco residual sujeito à decisão dos gestores da organização relativa à aceitação do mesmo. e  Tipo Branca – Página 9"
+   }
+  ]
+ },
+ {
+  "numero": 40,
+  "secao": "Segurança da Informação",
+  "enunciado": "Durante uma análise de logs no Servidor B encontrou-se o seguinte registro: https://www.minhaaplicacao.com.br/atualizacao?mensagem =<script>document.write(“<iframe width=’0’ height=’0’ src=’https://ssite.cn’></iframe>”</script> Um exemplo da chamada comum para este registro seria: https://www.minhaaplicacao.com.br/atualizacao?mensagem =Aviso de nova publicação Identificou-se também que o campo mensagem é utilizado na composição do site e seu conteúdo aparece como parte do html dele. A seguinte opção é consistente com um ataque que geraria um log deste tipo:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Distributed Denial of Service."
+   },
+   {
+    "letra": "B",
+    "texto": "SQL Injection."
+   },
+   {
+    "letra": "C",
+    "texto": "Cross-site Scripting ou XSS."
+   },
+   {
+    "letra": "D",
+    "texto": "Man in the middle."
+   },
+   {
+    "letra": "E",
+    "texto": "Phishing."
+   }
+  ]
+ },
+ {
+  "numero": 41,
+  "secao": "Segurança da Informação",
+  "enunciado": "Preocupados com a possibilidade de interrupção no negócio em caso de falhas na infraestrutura de TI, os responsáveis pela empresa XPTO solicitaram a elaboração de um plano contendo ações que fossem efetivas em caso de um ataque DDOS contra a empresa.\nAssinale a opção que contém ações que poderiam proteger a empresa do referido ataque.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Implementação de antivírus nos servidores e a contratação de um novo circuito de internet."
+   },
+   {
+    "letra": "B",
+    "texto": "Implementação de IPV6 na rede substituindo o IPV4."
+   },
+   {
+    "letra": "C",
+    "texto": "Desativação da VPN."
+   },
+   {
+    "letra": "D",
+    "texto": "Contratação de serviço de teste de intrusão e troca de um firewall por um modelo com mais capacidade."
+   },
+   {
+    "letra": "E",
+    "texto": "Contratação de um serviço de proteção contra-ataques na provedora de internet e implementação de filtros no firewall delimitando a velocidade de chamada a serviços."
+   }
+  ]
+ },
+ {
+  "numero": 42,
+  "secao": "Segurança da Informação",
+  "enunciado": "Visando a melhorar a segurança de suas aplicações, os responsáveis pela empresa XPTO decidiram contratar uma empresa para fazer a análise do código fonte. A consultoria utilizou uma ferramenta que fez a análise automática do código fonte e indicou o seguinte código como vulnerável: <?php $db = new SQLite3('test.db'); $count = $db->querySingle('select count(*) from secrets where id = ' . $_GET['id']); echo \"O resultado é: \".$count; Baseado no resultado, assinale a opção que mostra corretamente: o nome da categoria a que pertence a ferramenta e a categoria da vulnerabilidade.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Dynamic Application Security Testing (DAST) e Cross-site Scripting"
+   },
+   {
+    "letra": "B",
+    "texto": "Static Application Security Testing (SAST) e SQL Injection"
+   },
+   {
+    "letra": "C",
+    "texto": "Interactive Application Security Testing (IAST) e Buffer Overflow"
+   },
+   {
+    "letra": "D",
+    "texto": "Dynamic Application Security Testing (DAST) e SQL Injection"
+   },
+   {
+    "letra": "E",
+    "texto": "Interactive Application Security Testing (IAST) e Cross-site Scripting Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde Legislação Tributária do Estado de Minas Gerais"
+   }
+  ]
+ },
+ {
+  "numero": 43,
+  "secao": "Segurança da Informação",
+  "enunciado": "A sociedade empresária Gazeta Sempre Extra detém um jornal com circulação diária. Ela adquiriu peças sobressalentes para suas máquinas, com a finalidade de evitar problemas em caso de defeitos em alguma delas, especialmente os finais de semana. A sociedade empresária terá de pagar o ICMS sobre tais peças?",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Sim, pois a imunidade constitucional só abrange a circulação de jornais."
+   },
+   {
+    "letra": "B",
+    "texto": "Não, pois sobre tal operação não incide ICMS."
+   },
+   {
+    "letra": "C",
+    "texto": "Sim, pois houve circulação de mercadorias."
+   },
+   {
+    "letra": "D",
+    "texto": "Não, pois a Constituição Federal garante imunidade para tais peças."
+   },
+   {
+    "letra": "E",
+    "texto": "Sim, desde que a circulação diária não atinja 5000 (cinco mil) exemplares."
+   }
+  ]
+ },
+ {
+  "numero": 44,
+  "secao": "Segurança da Informação",
+  "enunciado": "Marina Góes adquire em uma licitação da Receita Federal um smartphone que havia sido importado do exterior e apreendido pela falta de documento fiscal. Haverá incidência de ICMS sobre tal operação?",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Não incide na hipótese de apreensão, apenas na de retenção."
+   },
+   {
+    "letra": "B",
+    "texto": "Incide, desde que Joana seja contribuinte habitual do ICMS."
+   },
+   {
+    "letra": "C",
+    "texto": "Não incide, por se tratar de bem de valor inferior a U$1.000,00 (mil dólares americanos)."
+   },
+   {
+    "letra": "D",
+    "texto": "Incide, mesmo que Joana não seja contribuinte habitual do ICMS."
+   },
+   {
+    "letra": "E",
+    "texto": "Não incide, por se tratar de bem sem dono."
+   }
+  ]
+ },
+ {
+  "numero": 45,
+  "secao": "Segurança da Informação",
+  "enunciado": "A sociedade empresária DXD, após fiscalização da Receita Estadual, teve constatada a declaração em documento fiscal de valor notoriamente inferior ao preço corrente das mercadorias adquiridas, durante um período. Em razão desta prática ela teve o ICMS arbitrado nas operações pelo parâmetro do preço de custo da mercadoria acrescido das despesas indispensáveis à manutenção do estabelecimento. As retiradas dos sócios foram excluídas destas despesas indispensáveis. Sobre a atitude do Fisco, assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Está correta, pois enquanto não houver quitação dos valores, não há que se falar em retiradas."
+   },
+   {
+    "letra": "B",
+    "texto": "Está correta, pois só salários podem ser considerados despesas indispensáveis."
+   },
+   {
+    "letra": "C",
+    "texto": "Está correta, pois se o sócio não tiver salário mensal, não poderá fazer retiradas."
+   },
+   {
+    "letra": "D",
+    "texto": "Não está correta, pois a empresa é que define as despesas indispensáveis."
+   },
+   {
+    "letra": "E",
+    "texto": "Não está correta, pois as retiradas dos sócios devem ser consideradas despesas indispensáveis. e  Tipo Branca – Página 10"
+   }
+  ]
+ },
+ {
+  "numero": 46,
+  "secao": "Segurança da Informação",
+  "enunciado": "Luiz e Bianca se separaram judicialmente. Luiz deixou definitivamente para Bianca o imóvel do casal, que havia sido adquirido com valores de ambos. Em relação à incidência de ITCD, sobre tal operação, assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Não haverá incidência do ITCD."
+   },
+   {
+    "letra": "B",
+    "texto": "Haverá incidência do ITCD sobre o valor integral do imóvel e este deve ser recolhido em até 15 dias da sentença de dissolução da sociedade conjugal."
+   },
+   {
+    "letra": "C",
+    "texto": "Haverá incidência do ITCD sobre o valor que exceder a meação e este deve ser recolhido em até 30 dias do trânsito em julgado da sentença de dissolução da sociedade conjugal."
+   },
+   {
+    "letra": "D",
+    "texto": "Haverá incidência do ITCD sobre o valor que exceder a meação e este deve ser recolhido em até 180 dias do trânsito em julgado da sentença de dissolução da sociedade conjugal."
+   },
+   {
+    "letra": "E",
+    "texto": "Haverá incidência do ITCD sobre o valor que exceder a meação e este deve ser recolhido em até 15 dias do trânsito em julgado da sentença de dissolução da sociedade conjugal."
+   }
+  ]
+ },
+ {
+  "numero": 47,
+  "secao": "Segurança da Informação",
+  "enunciado": "A legislação do ICMS traz a possibilidade de regime especial de controle e fiscalização para o devedor contumaz. Para ser considerado como tal, o contribuinte deve",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ter débito de imposto declarado relativamente a seis períodos de apuração em doze meses ou relativamente a dezoito períodos de apuração, consecutivos ou alternados."
+   },
+   {
+    "letra": "B",
+    "texto": "ter três ou mais débitos tributários inscritos em dívida ativa que versem sobre a mesma matéria, totalizem valor superior a 310.000 (trezentas e dez mil) Ufemgs e correspondam a mais de 30% (trinta por cento) de seu patrimônio líquido."
+   },
+   {
+    "letra": "C",
+    "texto": "ter dois ou mais débitos tributários inscritos em dívida ativa que versem sobre a mesma matéria, totalizem valor superior a 310.000 (trezentas e dez mil) Ufemgs e correspondam a mais de 30% (trinta por cento) de seu patrimônio líquido ou a mais de 25% (vinte e cinco por cento) de seu faturamento no exercício anterior, além de ter débito de imposto declarado relativamente a seis períodos de apuração em doze meses ou relativamente a dezoito períodos de apuração, consecutivos ou alternados."
+   },
+   {
+    "letra": "D",
+    "texto": "ter três ou mais débitos tributários inscritos em dívida ativa que versem sobre a mesma matéria, totalizem valor superior a 310.000 (trezentas e dez mil) Ufemgs e correspondam a mais de 25% (vinte e cinco por cento) de seu faturamento no exercício anterior."
+   },
+   {
+    "letra": "E",
+    "texto": "ter débito de imposto declarado relativamente a oito períodos de apuração em doze meses ou relativamente a dezoito períodos de apuração, consecutivos ou alternados. Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde"
+   }
+  ]
+ },
+ {
+  "numero": 48,
+  "secao": "Segurança da Informação",
+  "enunciado": "Rafael Gomes teve um veículo histórico e de coleção com 22 anos de fabricação, furtado em abril de 2022, mas ele conseguiu a recuperação e a devolução do carro em julho de 2022. Em relação ao caso, assinale a opção que indica corretamente se haverá algum tipo de isenção do IPVA.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Não, pois o veículo foi encontrado e devolvido."
+   },
+   {
+    "letra": "B",
+    "texto": "Não, por veículos históricos e de coleção estarem obrigados ao recolhimento do IPVA."
+   },
+   {
+    "letra": "C",
+    "texto": "Sim, terá isenção pelo ano inteiro."
+   },
+   {
+    "letra": "D",
+    "texto": "Sim, por ser veículo histórico e de coleção já está isento, a partir de 20 anos de fabricação."
+   },
+   {
+    "letra": "E",
+    "texto": "Sim, apenas do período entre a data do furto e a devolução ao proprietário."
+   }
+  ]
+ },
+ {
+  "numero": 49,
+  "secao": "Segurança da Informação",
+  "enunciado": "Júlia e Marina são filhas maiores de Joaquim, servidor público aposentado de Minas Gerais. Após o falecimento de Joaquim, o inventário é aberto, sendo suas filhas comunicadas e tendo recebidos valores de diferenças de aposentadoria, pagas pela fonte pagadora de seu pai. Sobre tais valores, incidirá o Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos – ITCD?",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Incidirá, pois não tem direito à pensão por morte do pai."
+   },
+   {
+    "letra": "B",
+    "texto": "Não incidirá, assim como no saldo de conta individual do Fundo de Garantia do Tempo de Serviço – FGTS."
+   },
+   {
+    "letra": "C",
+    "texto": "Não incidirá, assim como nos valores correspondentes a remuneração oriunda de relação de trabalho."
+   },
+   {
+    "letra": "D",
+    "texto": "Não incidirá, assim como nas restituições de imposto sobre a renda."
+   },
+   {
+    "letra": "E",
+    "texto": "Incidirá por decorrer do óbito do pai."
+   }
+  ]
+ },
+ {
+  "numero": 50,
+  "secao": "Segurança da Informação",
+  "enunciado": "Antônio Palmeira comprou um carro usado na Itália no dia 04/04/2022. O desembaraço aduaneiro foi feito em 09/08/2022.\nAssinale a opção que indica o momento em que ocorreu o fato gerador do IPVA e se o IPVA será devido de forma integral ou proporcional ao número de dias restantes do ano.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O fato gerador ocorreu no desembaraço aduaneiro e o IPVA será devido de forma proporcional ao número de dias restantes do ano."
+   },
+   {
+    "letra": "B",
+    "texto": "O fato gerador ocorreu na data da compra e o IPVA será devido de forma proporcional ao número de dias restantes do ano."
+   },
+   {
+    "letra": "C",
+    "texto": "O fato gerador ocorreu na data da compra e o IPVA será devido de forma integral."
+   },
+   {
+    "letra": "D",
+    "texto": "O fato gerador ocorreu em 1/1/2022 e o IPVA será devido de forma integral."
+   },
+   {
+    "letra": "E",
+    "texto": "O fato gerador ocorreu no desembaraço aduaneiro e o IPVA será devido de forma integral. e  Tipo Branca – Página 11"
+   }
+  ]
+ }
+]

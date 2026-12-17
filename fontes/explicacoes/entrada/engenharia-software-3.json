@@ -1,0 +1,2570 @@
+[
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-23",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Gabriel está avaliando a implementação de uma arquitetura serverless para um projeto estratégico na empresa de tecnologia onde atua. Ele sabe que essa arquitetura oferece diversas vantagens, especialmente no que diz respeito à gestão de infraestrutura. No entanto, ele também está ciente dos desafios e limitações. No que se refere à arquitetura serverless, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ela exige que a equipe de TI gerencie ativamente servidores, sistemas operacionais e redes para assegurar a escalabilidade e a disponibilidade do aplicativo;"
+   },
+   {
+    "letra": "B",
+    "texto": "em um modelo serverless, o provedor de serviços em nuvem gerencia a alocação e a escala da infraestrutura de backend automaticamente, embora isso possa resultar em custos significativamente mais elevados do que os modelos de computação tradicionais, independentemente do volume de uso;"
+   },
+   {
+    "letra": "C",
+    "texto": "ela permite que os desenvolvedores se concentrem exclusivamente no desenvolvimento do código e na lógica do aplicativo, sem preocupações com a infraestrutura subjacente, que é totalmente gerenciada pelo provedor de serviços em nuvem;"
+   },
+   {
+    "letra": "D",
+    "texto": "ela não é adequada para aplicações que exigem processamento em tempo real devido à latência introduzida pelo tempo de inicialização do ambiente de execução;"
+   },
+   {
+    "letra": "E",
+    "texto": "ela tem como desvantagem a impossibilidade de rodar aplicações em ambientes offline, já que depende estritamente da conexão com o provedor de serviços em nuvem para executar qualquer funcionalidade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-40",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O dado no formato JSON – padrão utilizado para armazenar e transportar dados – deve ser de algum tipo. O dado que representa o tipo de dado JSON Array é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[\"nome\":\"Joca\"] {\"idade\":\"30\"}"
+   },
+   {
+    "letra": "B",
+    "texto": "{\"idade\":30} {\"idade\":20}"
+   },
+   {
+    "letra": "C",
+    "texto": "{\"funcionario\":{\"nome\":\"Joca\",\n\"idade\":30}}"
+   },
+   {
+    "letra": "D",
+    "texto": "[\"Joca\", \"Ana\", \"Pedro\"]"
+   },
+   {
+    "letra": "E",
+    "texto": "{\"vendido\":true} {\"sobrenome\":null}"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-41",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No desenvolvimento de software, os frameworks Spring, Spring Cloud, Spring Boot, Hibernate e JUnit desempenham papéis importantes na construção de aplicações modernas. Assinale a opção correta em relação às características e finalidades desses frameworks.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O Spring Boot é responsável por fornecer uma solução para desenvolvimento de microsserviços escaláveis, enquanto o Spring Cloud facilita a configuração e o gerenciamento de sistemas distribuídos."
+   },
+   {
+    "letra": "B",
+    "texto": "O Hibernate é um framework de teste para aplicações Java, amplamente utilizado em conjunto com o JUnit para realizar testes de unidade."
+   },
+   {
+    "letra": "C",
+    "texto": "O Spring é um framework voltado exclusivamente para o desenvolvimento de aplicações monolíticas, não oferecendo suporte para arquiteturas baseadas em microsserviços."
+   },
+   {
+    "letra": "D",
+    "texto": "O JUnit é um framework de persistência utilizado para o mapeamento objeto-relacional (ORM), permitindo interações eficientes com bancos de dados."
+   },
+   {
+    "letra": "E",
+    "texto": "O Spring Boot elimina a necessidade de configuração manual de dependências e servidores de aplicação, mas exige o uso de servidores como Tomcat e JBoss em modo standalone."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-42",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.75
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre as tecnologias XML, XSLT e JSON, assinale a opção correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O XML é mais eficiente que o JSON em termos de legibilidade e compactação de dados, sendo amplamente utilizado em aplicações web modernas devido à sua simplicidade."
+   },
+   {
+    "letra": "B",
+    "texto": "O XSLT é uma linguagem utilizada para transformar documentos JSON em outro formato, como HTML ou XML."
+   },
+   {
+    "letra": "C",
+    "texto": "O JSON é amplamente utilizado em APIs devido à sua estrutura simples e leve, que facilita o transporte de dados entre cliente e servidor."
+   },
+   {
+    "letra": "D",
+    "texto": "Tanto XML quanto JSON têm suporte nativo para transformação de dados utilizando XSLT, o que facilita sua manipulação em diferentes formatos."
+   },
+   {
+    "letra": "E",
+    "texto": "O XML e o JSON são formatos estritamente equivalentes em termos de expressividade e uso no armazenamento e transporte de dados em diferentes plataformas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-43",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em relação ao Design e arquitetura de Software, assinale a opção correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O Design de Software é o processo de codificação de funcionalidades seguindo diretamente os requisitos do usuário, sem envolver abstrações ou estruturas maiores."
+   },
+   {
+    "letra": "B",
+    "texto": "No Design de Software de baixo nível, o foco está na criação da estrutura geral do sistema, incluindo a definição de módulos e sua interação."
+   },
+   {
+    "letra": "C",
+    "texto": "O Design de Software de alto nível trata de decisões relacionadas à implementação de funções e métodos específicos dentro dos componentes de um sistema."
+   },
+   {
+    "letra": "D",
+    "texto": "A principal diferença entre Design e Arquitetura de Software é que a Arquitetura foca em decisões amplas e estruturais, enquanto o Design foca em decisões detalhadas e específicas."
+   },
+   {
+    "letra": "E",
+    "texto": "A Arquitetura de Software é um conceito aplicado apenas em projetos de grande escala, sendo irrelevante para sistemas menores e simples."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-45",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa de comércio eletrônico decidiu integrar seus sistemas de pagamento usando uma arquitetura orientada a serviços e web services como a tecnologia de integração. A ação correta na implementação dessa solução para garantir baixo acoplamento e alta interoperabilidade entre os sistemas seria",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "usar RESTful Web Services, que permitem a comunicação entre os sistemas de forma leve e independente de plataforma, promovendo maior flexibilidade e baixo acoplamento entre os serviços."
+   },
+   {
+    "letra": "B",
+    "texto": "implementar serviços SOAP sem definição de contratos formais para aumentar a flexibilidade da comunicação entre o sistema de pagamento e os provedores."
+   },
+   {
+    "letra": "C",
+    "texto": "utilizar interoperabilidade de rede entre os serviços de pagamento e os provedores, pois isso assegura baixo acoplamento e que as mudanças em um dos serviços se reflitam diretamente no outro, evitando inconsistências."
+   },
+   {
+    "letra": "D",
+    "texto": "definir um modelo de arquitetura monolítica com todos os provedores de pagamento integrados diretamente ao sistema, eliminando a necessidade de comunicação via Web Services e, assim, melhorando o desempenho."
+   },
+   {
+    "letra": "E",
+    "texto": "empregar Web Services com RPC (Remote Procedure Call) e WDSL para garantir que a chamada dos métodos seja feita diretamente entre o sistema de pagamento e os provedores, simplificando a integração."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-47",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em projetos de desenvolvimento de software, a escolha da técnica de mensuração de tamanho e esforço é essencial para a gestão eficiente e o planejamento adequado das atividades. Nesse contexto, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o Ponto de Função oferece uma mensuração objetiva e independente do time de desenvolvimento."
+   },
+   {
+    "letra": "B",
+    "texto": "os Story Points permitem uma melhor padronização de estimativas entre diferentes projetos e times."
+   },
+   {
+    "letra": "C",
+    "texto": "o Ponto de Função é mais flexível, já que leva em conta o contexto subjetivo do time ao estimar o esforço."
+   },
+   {
+    "letra": "D",
+    "texto": "os Story Points são mais adequados para contratos formais de desenvolvimento, como projetos com escopo fechado e orçamentos rígidos."
+   },
+   {
+    "letra": "E",
+    "texto": "o Ponto de Função permite uma mensuração rápida, já que a estimativa é feita com base no esforço percebido pelo time."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-48",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No desenvolvimento de aplicativos móveis para Android e iOS, uma das abordagens mais comuns é o uso de frameworks que permitem o desenvolvimento multiplataforma, reduzindo o esforço de criação de código para cada sistema operacional. O framework popular para o desenvolvimento multiplataforma e que utiliza a linguagem Dart é chamado de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Xamarin."
+   },
+   {
+    "letra": "B",
+    "texto": "Flutter."
+   },
+   {
+    "letra": "C",
+    "texto": "React Native."
+   },
+   {
+    "letra": "D",
+    "texto": "Ionic."
+   },
+   {
+    "letra": "E",
+    "texto": "SwiftUI."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-50",
+  "topicos": [
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da arquitetura de aplicações para ambientes web, é fundamental compreender a função e a distinção entre os diversos tipos de servidores utilizados, como o servidor de aplicações e o servidor web. Assinale a opção que apresenta corretamente as características dos servidores na arquitetura web.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O servidor de aplicações é responsável exclusivamente pelo envio de páginas estáticas (HTML, CSS, JavaScript), enquanto o servidor web processa lógica de negócios e acessa bancos de dados."
+   },
+   {
+    "letra": "B",
+    "texto": "O servidor web tem como principal função processar requisições HTTP e enviar páginas estáticas ou dinâmicas ao cliente, enquanto o servidor de aplicações fornece uma camada intermediária para execução de lógica de negócios e integração com bancos de dados."
+   },
+   {
+    "letra": "C",
+    "texto": "O servidor de aplicações é responsável por gerenciar o tráfego HTTP, enquanto o servidor web faz o papel de intermediar requisições a sistemas legados e bancos de dados."
+   },
+   {
+    "letra": "D",
+    "texto": "O servidor web e o servidor de aplicações são essencialmente o mesmo, pois ambos servem conteúdos dinâmicos e processam a lógica de negócios da aplicação."
+   },
+   {
+    "letra": "E",
+    "texto": "O servidor de aplicações apenas faz o balanceamento de carga entre diferentes servidores web, sem processar requisições de lógica de negócios ou conectar-se a bancos de dados."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-51",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando as definições e características de SPA (Single Page Application) e PWA (Progressive Web Application), assinale a opção correta sobre suas principais diferenças e aplicações.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Ambas SPA e PWA dependem exclusivamente de frameworks JavaScript para funcionar, sendo que sem eles essas tecnologias não podem ser implementadas."
+   },
+   {
+    "letra": "B",
+    "texto": "Uma SPA carrega todas as interações do usuário em uma única página sem a necessidade de recarregar a página, enquanto uma PWA é projetada para funcionar como um site com funcionalidades nativas."
+   },
+   {
+    "letra": "C",
+    "texto": "O foco principal de uma PWA é fornecer uma experiência de página única similar a uma SPA, com o objetivo de evitar recarregamentos completos de página."
+   },
+   {
+    "letra": "D",
+    "texto": "SPAs requerem Service Workers para fornecer funcionalidades como cache e notificações, característica fundamental para seu funcionamento offline."
+   },
+   {
+    "letra": "E",
+    "texto": "Uma SPA depende exclusivamente de um navegador para ser executada, enquanto uma PWA pode ser instalada diretamente no sistema operacional do dispositivo como um aplicativo nativo."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-52",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em relação aos diferentes tipos de testes de software, considere as afirmativas abaixo:\nI. Os testes unitários focam em verificar o comportamento de unidades isoladas de código, como funções ou métodos, garantindo que funcionem conforme o esperado.\nII. Os testes de integração buscam verificar a interação entre diferentes módulos ou componentes do sistema, visando garantir que funcionem corretamente quando combinados.\nIII. O Test-Driven Development (TDD) segue a prática de escrever os testes antes do código funcional, incentivando a criação de código mais limpo e eficiente.\nIV. Os testes de usabilidade avaliam a experiência do usuário ao interagir com o software, verificando se a interface é intuitiva e eficiente.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, II e IV, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I, III e IV, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II, III e IV, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, II, III e IV."
+   },
+   {
+    "letra": "E",
+    "texto": "I e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-55",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de DevOps, o conceito que descreve única e corretamente a prática de fornecer rapidamente uma nova versão de software ao ambiente de produção com o mínimo de interrupções para os usuários é chamado",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Integração Contínua (CI)."
+   },
+   {
+    "letra": "B",
+    "texto": "Entrega Contínua (CD)."
+   },
+   {
+    "letra": "C",
+    "texto": "Gerenciamento de Configuração."
+   },
+   {
+    "letra": "D",
+    "texto": "Monitoramento Contínuo."
+   },
+   {
+    "letra": "E",
+    "texto": "Controle de Versão."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-56",
+  "topicos": [
+   {
+    "id": "dlt",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um sistema de blockchain tradicional, cada bloco armazena informações importantes para garantir a integridade e a validação das transações. Considerando a estrutura de blockchains públicas como Bitcoin e Ethereum, o elemento que não é armazenado diretamente em um bloco",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é o Hash do bloco anterior."
+   },
+   {
+    "letra": "B",
+    "texto": "são as Assinaturas digitais das transações."
+   },
+   {
+    "letra": "C",
+    "texto": "é o Registro de saldo das carteiras participantes."
+   },
+   {
+    "letra": "D",
+    "texto": "é o Timestamp (carimbo de tempo)."
+   },
+   {
+    "letra": "E",
+    "texto": "são os Dados das transações."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-57",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em relação às arquiteturas hexagonal e de microsserviços, considere as seguintes afirmações:\nI. A arquitetura hexagonal, também chamada de Arquitetura de Portas e Adaptadores, visa separar a lógica de negócios das interfaces externas, permitindo uma fácil troca de implementações.\nII. Microsserviços são pequenos serviços que compartilham o mesmo banco de dados, promovendo maior acoplamento entre os módulos da aplicação para garantir a consistência dos dados.\nIII. A arquitetura monolítica pode ser distribuída, mas requer que todos os módulos sejam implantados como um conjunto, ao contrário dos microsserviços, que permitem a implantação independente de cada módulo.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I e III, apenas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-54",
+  "topicos": [
+   {
+    "id": "desenvolvimento-seguro",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa, ao aplicar o modelo STRIDE para identificar os pontos cegos de ameaça e segurança da sua rede, verificou que precisava tratar de arquivos de log para auxiliar no reconhecimento de alterações não autorizadas em dados importantes. Nesse caso, essa aplicação do modelo STRIDE auxiliou na área do modelo identificada como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "adulteração."
+   },
+   {
+    "letra": "B",
+    "texto": "repudio."
+   },
+   {
+    "letra": "C",
+    "texto": "divulgação de informação."
+   },
+   {
+    "letra": "D",
+    "texto": "elevação de privilégio."
+   },
+   {
+    "letra": "E",
+    "texto": "negação de serviço."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-68",
+  "topicos": [
+   {
+    "id": "ux-ui",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão público está desenvolvendo um sistema Web para apoiar a prestação de serviços aos cidadãos. Objetivando tornar o sistema mais acessível para pessoas com deficiência, a equipe técnica está seguindo as Diretrizes de Acessibilidade para Conteúdo Web (WCAG - Web Content Accessibility Guidelines). Um dos cuidados da equipe técnica está relacionado à diretriz que trata da ação de facilitar a operação das funcionalidades pelos usuários, por meio de várias entradas além do teclado. Considerando o WCAG, a equipe técnica deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "viabilizar a submissão de formulários automaticamente quando o componente que faz a submissão ganhar o foco;"
+   },
+   {
+    "letra": "B",
+    "texto": "dar fluidez ao preenchimento de dados em formulários, submetendo automaticamente dados selecionados em uma lista;"
+   },
+   {
+    "letra": "C",
+    "texto": "substituir componentes do tipo botão por links de dados para submissão de formulários, facilitando o uso por leitores de tela;"
+   },
+   {
+    "letra": "D",
+    "texto": "definir uma correspondência entre os nomes dos componentes da interface do usuário e seus rótulos (labels), possivelmente colocando o texto do rótulo no início do nome;"
+   },
+   {
+    "letra": "E",
+    "texto": "evitar o uso de ícones próximos aos rótulos (labels) e campos de entrada de dados, já que a iconografia carrega conceitos culturais que diferem em cada região."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-70",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Time de Desenvolvimento de Software (TDevS) de uma organização está utilizando testes automatizados em seus projetos. Ao utilizar testes automatizados, o TDevS:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "está focando a eficácia da usabilidade com testes exploratórios de caixa-preta;"
+   },
+   {
+    "letra": "B",
+    "texto": "busca redução do retrabalho para execução dos testes não funcionais de interface com o usuário;"
+   },
+   {
+    "letra": "C",
+    "texto": "tem aplicado testes de integração para verificação antecipada dos caminhos e condições lógicas codificadas;"
+   },
+   {
+    "letra": "D",
+    "texto": "visa a aumentar a agilidade do time, já que os testes são codificados uma vez e não precisam ser alterados ao longo do ciclo de vida do projeto;"
+   },
+   {
+    "letra": "E",
+    "texto": "deseja garantir a estabilidade das mudanças por meio da incorporação dos testes de integração no processo de integração contínua."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-71",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Após um estudo aprofundado sobre a sistemática de gestão de processos e do sistema digital que a apoia – o SisGEPRO 1.0 –, a Equipe de Soluções Técnicas (EST) identificou que há conceitos do negócio que não são compreendidos por algumas das partes envolvidas na sustentação do sistema, levando a erros de codificação. Assim, dada a complexidade do negócio e a obsolescência do SisGEPRO 1.0, a EST recomendou o desenvolvimento de uma nova versão do sistema – o SisGEPRO 2.0 – aplicando a abordagem Domain-Driven Design (DDD). Em conformidade com o DDD, o arquiteto de software, após a modelagem dos conceitos do domínio, irá:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "organizar um repositório (Repository) para que outras camadas tenham acesso à lógica necessária para acesso a objetos;"
+   },
+   {
+    "letra": "B",
+    "texto": "definir o modelo de domínio (Domain Model) acoplado às necessidades de armazenamento de objetos e suas referências;"
+   },
+   {
+    "letra": "C",
+    "texto": "codificar uma fábrica (Factory) para definir a estratégia de criação e armazenamento de objetos do domínio;"
+   },
+   {
+    "letra": "D",
+    "texto": "especificar agregados (Aggregates) para garantir a consistência das mudanças em objetos num modelo com associações complexas;"
+   },
+   {
+    "letra": "E",
+    "texto": "projetar serviços (Services) para atender a ações que se refiram a Entidades ou Objetos de valor específicos."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-72",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Carlos gerencia o GitLab do MPU. Carlos adicionou o job microservico_A ao pipeline do projeto A, inserindo no arquivo .gitlab-ci.yml do projeto o seguinte conteúdo:\n\nmicroservico_A:\n  trigger:\n    include:\n      - remote: 'https://gitlab.mpu/grupoA/projetoC/-/raw/main/.gitlab-ci.yml'\n      - project: 'grupoA/projetoB’\n        ref: 'main'\n        file: 'microservico_b.yml'\n\nConsidere que os arquivos referenciados são válidos e acessíveis. Com essa configuração, ao ser executado, o job microservico_A irá disparar, ao todo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um novo pipeline do tipo parent-child;"
+   },
+   {
+    "letra": "B",
+    "texto": "um novo pipeline do tipo multi-project;"
+   },
+   {
+    "letra": "C",
+    "texto": "dois novos pipelines do tipo parent-child;"
+   },
+   {
+    "letra": "D",
+    "texto": "dois novos pipelines do tipo multi-project;"
+   },
+   {
+    "letra": "E",
+    "texto": "dois novos pipelines dos tipos parent-child e multi-project, respectivamente."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-74",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Ana está implementando um sistema seguindo os princípios SOLID. No módulo A do sistema, Ana aplicou o princípio SOLID que estabelece o seguinte: se uma propriedade q(x) for demonstrável para todos os objetos x do tipo T, então ela também deve ser demonstrável para todos os objetos y do tipo S, onde S é um subtipo de T. O princípio aplicado por Ana no módulo A está diretamente relacionado à seguinte letra do acrônimo SOLID:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "S;"
+   },
+   {
+    "letra": "B",
+    "texto": "O;"
+   },
+   {
+    "letra": "C",
+    "texto": "L;"
+   },
+   {
+    "letra": "D",
+    "texto": "I;"
+   },
+   {
+    "letra": "E",
+    "texto": "D."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-75",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código HTML a seguir.\n\n<div id=\"composicao\" posicao=\"0\">\n\n<p posicao=\"1\"> MPF </p><br/>\n<p posicao=\"2\"> MPT </p><br/>\n<p posicao=\"3\"> MPM </p><br/>\n<p posicao=\"4\"> MPDFT </p><br/>\n\n</div>\n\nE o respectivo código CSS:\n\ndiv {\n  display: flex;\n  flex-direction: row-reverse;\n}\np[posicao]::after {\n  content: \"|\";\n}\n#composicao p::before {\n  content: attr(posicao);\n}\n\nApós renderizar o código acima, um navegador web padrão exibe a linha:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "MPF |MPT |MPM |MPDFT"
+   },
+   {
+    "letra": "B",
+    "texto": "0| MPF | MPT | MPM | MPDFT |"
+   },
+   {
+    "letra": "C",
+    "texto": "4 MPDFT |3 MPM|2 MPT|1 MPF |"
+   },
+   {
+    "letra": "D",
+    "texto": "4| MPDFT 3| MPM 2| MPT 1| MPF"
+   },
+   {
+    "letra": "E",
+    "texto": "0| 0 MPDFT |0 MPM|0 MPT|0 MPF |"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-76",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código em Java a seguir.\n\npackage com.mpu.questao;\n\npublic sealed class MPU {}\nfinal class MPF extends MPU {}\nsealed class MPM extends MPU {}\nfinal class MPDFT extends MPU {}\nnon-sealed class MPT extends MPU {}\n\nO código acima possui um erro, pois a classe:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "MPU, sendo sealed, omitiu a cláusula permits;"
+   },
+   {
+    "letra": "B",
+    "texto": "MPF, sendo final, não pode estender a classe MPU, que é sealed;"
+   },
+   {
+    "letra": "C",
+    "texto": "MPM, sendo sealed, não definiu nenhuma subclasse permitida;"
+   },
+   {
+    "letra": "D",
+    "texto": "MPT, sendo non-sealed, não pode estender a classe MPU, que é sealed;"
+   },
+   {
+    "letra": "E",
+    "texto": "MPDFT, sendo final, não pode ser declarada após a classe MPM, de escopo protected."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-77",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista José está implementando um frontend web utilizando React. Em determinada tela do frontend, José precisa que o componente A seja renderizado pelo navegador em um nó do Document Object Model (DOM) que se encontra fora da hierarquia normal de renderização. Sabendo que o React oferece uma função que cumpre o propósito de orientar a renderização de componentes em partes inesperadas do DOM, José optou por utilizar essa função. Para orientar a renderização do componente A no nó desejado, o analista José utilizou a seguinte função do React:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "flushSync;"
+   },
+   {
+    "letra": "B",
+    "texto": "preRender;"
+   },
+   {
+    "letra": "C",
+    "texto": "createPortal;"
+   },
+   {
+    "letra": "D",
+    "texto": "preinitModule;"
+   },
+   {
+    "letra": "E",
+    "texto": "preloadModule."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-78",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Flávia implementou, ao longo do último ano, o aplicativo móvel MPUPlay, tanto para Android quanto para iOS, utilizando, em cada plataforma, a linguagem de programação oficialmente recomendada, à época, pelo fabricante, para o desenvolvimento de aplicações móveis nativas. Considerando as fabricantes do Android e do iOS como o Google e a Apple, respectivamente, Flávia implementou o MPUPlay por meio das linguagens:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Java e Swift;"
+   },
+   {
+    "letra": "B",
+    "texto": "Java e Kotlin;"
+   },
+   {
+    "letra": "C",
+    "texto": "Kotlin e Swift;"
+   },
+   {
+    "letra": "D",
+    "texto": "Java e Objective-C;"
+   },
+   {
+    "letra": "E",
+    "texto": "Kotlin e Objective-C."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-38",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Acerca dos sistemas de numeração, assinale a opção que corresponde ao valor hexadecimal para o número decimal 4096.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F100"
+   },
+   {
+    "letra": "B",
+    "texto": "F0"
+   },
+   {
+    "letra": "C",
+    "texto": "1F0"
+   },
+   {
+    "letra": "D",
+    "texto": "1000"
+   },
+   {
+    "letra": "E",
+    "texto": "FFF"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-59",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.5
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na linguagem de programação HTML 5, o atributo que pode ser incluído no elemento <input> para indicar que o usuário não pode editar o conteúdo deste elemento é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "autocomplete=“off”."
+   },
+   {
+    "letra": "B",
+    "texto": "placeholder."
+   },
+   {
+    "letra": "C",
+    "texto": "readonly."
+   },
+   {
+    "letra": "D",
+    "texto": "required."
+   },
+   {
+    "letra": "E",
+    "texto": "size=“0”."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-60",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.5
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir de um documento HTML:\n\n```\n<!DOCTYPE html>\n<html>\n\n<head>\n<style>\n    h1 {color:#0000FF;}\n    h2 {color:#FF0000;}\n    p {color:#00FF00;}\n</style>\n<style>\n    h2 {color:#00FF00;}\n    p {color:#000000;}\n</style>\n</head>\n\n<body>\n    <h1>Título</h1>\n    <h2>Subtítulo</h2>\n    <p>Parágrafo</p>\n</body>\n</html>\n```\n\nConsiderando as marcações presentes neste documento, é correto afirmar que as palavras Título, Subtítulo e Parágrafo serão apresentadas, respectivamente, nas cores",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "azul, verde e preta."
+   },
+   {
+    "letra": "B",
+    "texto": "azul, vermelha e verde."
+   },
+   {
+    "letra": "C",
+    "texto": "preta, verde e preta."
+   },
+   {
+    "letra": "D",
+    "texto": "vermelha, azul e verde."
+   },
+   {
+    "letra": "E",
+    "texto": "vermelha, azul e preta."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-33",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A análise de pontos de função é uma técnica de medição das funcionalidades fornecidas por um sistema de informação do ponto de vista do usuário. De acordo com a IFPUG (International Function Point Users Group), um grupo de dados ou informações de controle, identificável pelo usuário, logicamente relacionado e mantido dentro da fronteira do sistema sendo contado é classificado como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "uma saída externa (SE)."
+   },
+   {
+    "letra": "B",
+    "texto": "uma entrada externa (EE)."
+   },
+   {
+    "letra": "C",
+    "texto": "uma consulta externa (CE)."
+   },
+   {
+    "letra": "D",
+    "texto": "um arquivo lógico interno (ALI)."
+   },
+   {
+    "letra": "E",
+    "texto": "um arquivo de interface externa (AIE)."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-34",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um padrão de projeto é uma solução geral para um problema que ocorre com frequência dentro de um determinado contexto no projeto de software. O padrão de projeto de software denominado Bridge é um padrão",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estrutural que desacopla uma abstração de sua implementação para que os dois possam variar independentemente."
+   },
+   {
+    "letra": "B",
+    "texto": "comportamental destinado a armazenar o estado interno de um objeto em um dado momento para que seja possível retorná-lo a este estado."
+   },
+   {
+    "letra": "C",
+    "texto": "de controle de objetos utilizado para garantir que determinada classe só tenha uma única instância e prover um ponto de acesso global a ela."
+   },
+   {
+    "letra": "D",
+    "texto": "de criação para instanciar famílias de objetos relacionados por meio de uma única interface e sem que a classe concreta seja especificada."
+   },
+   {
+    "letra": "E",
+    "texto": "de interação para prover uma maneira de acessar os elementos de um objeto agregado sequencialmente sem expor sua representação interna."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-35",
+  "topicos": [
+   {
+    "id": "uml",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A UML (Unified Modeling Language) oferece um conjunto de notações gráficas amplamente utilizado em projetos de sistemas de software.\n\nO diagrama de atividades previsto na UML é o mais indicado para",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "observar as mudanças de comportamento de um único objeto com foco nas restrições de temporização."
+   },
+   {
+    "letra": "B",
+    "texto": "mostrar o layout físico de um sistema, revelando quais partes do software são executadas em quais partes do hardware."
+   },
+   {
+    "letra": "C",
+    "texto": "representar um instantâneo dos objetos em um sistema em um determinado ponto no tempo."
+   },
+   {
+    "letra": "D",
+    "texto": "descrever lógica de procedimento, processo de negócio, fluxo de trabalho e etapas executadas por um sistema."
+   },
+   {
+    "letra": "E",
+    "texto": "decompor hierarquicamente uma classe em uma estrutura interna para visualizar um objeto complexo em partes."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-36",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.4
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Processo Unificado de desenvolvimento de software é o conjunto de atividades necessárias para transformar requisitos do usuário em um sistema de software. As quatro fases que compõem o ciclo de vida do Processo Unificado são",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "planejamento, desenvolvimento, revisão e retrospectiva."
+   },
+   {
+    "letra": "B",
+    "texto": "análise, projeto, implementação e teste."
+   },
+   {
+    "letra": "C",
+    "texto": "concepção, elaboração, construção e transição."
+   },
+   {
+    "letra": "D",
+    "texto": "análise, planejamento, execução e encerramento."
+   },
+   {
+    "letra": "E",
+    "texto": "planejamento, execução, verificação e correção."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-38",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.8
+   },
+   {
+    "id": "arquiteturas",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "SOA é um padrão de arquitetura de software de baixo acoplamento e baseada em princípios de computação distribuída. Na arquitetura SOA, o UDDI define um padrão para",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "renderização de documentos XML em navegadores web."
+   },
+   {
+    "letra": "B",
+    "texto": "ofuscação de informações em banco de dados relacionais."
+   },
+   {
+    "letra": "C",
+    "texto": "transferência de ficheiros entre computadores remotos."
+   },
+   {
+    "letra": "D",
+    "texto": "visibilidade, reutilização e gerenciabilidade de serviços web."
+   },
+   {
+    "letra": "E",
+    "texto": "conversão de endpoints em endereços da camada de enlace."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-40",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir, escrito em linguagem Java e com anotações do Hibernate 6.1. Considere que os métodos de acesso get e set foram omitidos da especificação das classes abaixo para efeitos de brevidade.\n\n```\n@MappedSuperclass\npublic static class Pessoa {\n\n       @Id\n       private Long id;\n\n       private String nome;\n\n       @Column(length = 11)\n       private String cpf;\n}\n\n@Entity(name = \"Professor\")\npublic static class Professor extends Pessoa {\n\n       private BigDecimal salario;\n}\n\n@Entity(name = \"Aluno\")\npublic static class Aluno extends Pessoa {\n\n       private boolean diurno;\n}\n```\n\nSobre o modelo de banco de dados decorrente deste mapeamento objeto-relacional, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o atributo nome da tabela Pessoa será do tipo VARCHAR."
+   },
+   {
+    "letra": "B",
+    "texto": "o atributo salario da tabela Professor não poderá ser nulo."
+   },
+   {
+    "letra": "C",
+    "texto": "o atributo id da tabela Aluno será uma chave primária."
+   },
+   {
+    "letra": "D",
+    "texto": "o atributo diurno da tabela Pessoa poderá ter só 2 valores."
+   },
+   {
+    "letra": "E",
+    "texto": "o atributo cpf da tabela Pessoa poderá ter 11 caracteres."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-41",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "A interface javax.servlet.Servlet define métodos que são acionados durante o ciclo de vida padrão do servlet. O método service() desta interface",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "sincroniza o acesso aos recursos compartilhados."
+   },
+   {
+    "letra": "B",
+    "texto": "libera todos os recursos alocados e utilizados pelo servlet."
+   },
+   {
+    "letra": "C",
+    "texto": "é idempotente quando utilizado para gerar páginas JSP."
+   },
+   {
+    "letra": "D",
+    "texto": "executa somente se o método init() já tiver sido concluído."
+   },
+   {
+    "letra": "E",
+    "texto": "invoca o método done() para registrar o fim da execução."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-43",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A XML (Extensible Markup Language) é um tipo de linguagem de marcação que representa informações no formato texto. Sua gramática permite que comentários sejam adicionados para ajudar na compreensão dos documentos XML. O fragmento que representa um comentário permitido pela gramática XML é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "/* comentário */"
+   },
+   {
+    "letra": "B",
+    "texto": "// comentário"
+   },
+   {
+    "letra": "C",
+    "texto": "''' comentário '''"
+   },
+   {
+    "letra": "D",
+    "texto": "(* comentário *)"
+   },
+   {
+    "letra": "E",
+    "texto": "<!-- comentário -->"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-44",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Marcos está trabalhando em um projeto de sistemas em Java e quer garantir que o atributo de uma classe seja inicializado apenas uma vez e que seu valor não possa ser modificado posteriormente. Na linguagem de programação Java, esse atributo deve ser definido com o modificador",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "abstract."
+   },
+   {
+    "letra": "B",
+    "texto": "default."
+   },
+   {
+    "letra": "C",
+    "texto": "final."
+   },
+   {
+    "letra": "D",
+    "texto": "native."
+   },
+   {
+    "letra": "E",
+    "texto": "volatile."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-57",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os pacotes padrão que fazem parte especificação da API JSR 362 Portlet 3.0 são",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "java.portlet, java.portlets.annotation e java.portlets.flag."
+   },
+   {
+    "letra": "B",
+    "texto": "javax.portlet, javax.portlet.annotations e javax.portlet.filter."
+   },
+   {
+    "letra": "C",
+    "texto": "javax.portlets, javax.portlets.annotations e javax.portlets.flags."
+   },
+   {
+    "letra": "D",
+    "texto": "java.portlet.rss, java.portlet.annotations.rss, java.portlet.filter.rss e java.portlet.request.rss."
+   },
+   {
+    "letra": "E",
+    "texto": "javax.portlets.rss, javax.portlets.annotations.rss, javax.portlets.flags.rs, javax.portlet.request.rss e javax.portlet.responses.rss."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-34",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre codificação de caracteres em sistemas computacionais, analise as afirmativas a seguir.\nI. UTF-8 representa qualquer caractere universal do padrão Unicode.\nII. O comprimento do código UTF-8 pode ser de 1 a 4 bytes, dependendo do caractere representado.\nIII. A codificação UTF-8 é compatível com a codificação dos 128 caracteres do código ASCII.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-37",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o código C# a seguir.\n\n```\nnamespace MyApplication\n{\n  class Program\n  {\n    static void Main(string[] args)\n    {\n      for (int i = 0; --i < 5; i++)\n      {\n        Console.WriteLine(i);\n      }}}}\n```\n\nAssinale o conteúdo exibido no dispositivo de saída.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O número -1 repetido indefinidamente."
+   },
+   {
+    "letra": "B",
+    "texto": "Os números 0, 1, 2, 3, 4."
+   },
+   {
+    "letra": "C",
+    "texto": "Os números 0, 1, 2, 3, 4 repetidos cinco vezes."
+   },
+   {
+    "letra": "D",
+    "texto": "Os números 0, 1, 2, 3, 4, 5."
+   },
+   {
+    "letra": "E",
+    "texto": "Os números 1, 2, 3, 4, 5."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-43",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do JavaScript, considere as seguintes afirmativas sobre a declaração de variáveis com let ou var.\nI. Variáveis declaradas com let não podem ser redeclaradas no mesmo { } bloco.\nII. Variáveis declaradas com let podem ser utilizadas em qualquer trecho do código (escopo global).\nIII. Variáveis declaradas com var no interior de um { } bloco podem ser utilizadas fora do bloco de origem.\n\nEstá correto o que se afirma apenas em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I."
+   },
+   {
+    "letra": "B",
+    "texto": "II."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-44",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale o trecho de código JavaScript que define e ordena corretamente um array.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "const fruits = [\"Casa\"; \"Apartamento\"; \"Sítio\"];\nfruits.sort();"
+   },
+   {
+    "letra": "B",
+    "texto": "const fruits = [\"Casa\", \"Apartamento\", \"Sítio\"];\nfruits.sort();"
+   },
+   {
+    "letra": "C",
+    "texto": "const fruits = {\"Casa\"; \"Apartamento\"; \"Sítio\"};\nfruits.sort();"
+   },
+   {
+    "letra": "D",
+    "texto": "const fruits = [\"Casa\", \"Apartamento\", \"Sítio\"];\narray.sort(fruits);"
+   },
+   {
+    "letra": "E",
+    "texto": "const fruits = [\"Casa\", \"Apartamento\", \"Sítio\"];\narray.sort(fruits);"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-45",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código Python a seguir.\n\n```\ndef X(n):\n    if (type(N) != int):\n        return -1\n    elif (N < 1):\n        return 0\n    elif (N == 1):\n        return 1\n    else:\n        return N * X(N-1)\nprint (X(4))\nprint (X(0))\nprint (X(1))\nprint (X(1.5))\nprint (X(\"A\"))\n```\n\nAssinale o que acontece quando esse script é executada na IDLE Shell 3.9.9.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Erro de compilação, “name 'n ' is not defined”."
+   },
+   {
+    "letra": "B",
+    "texto": "Erro de compilação, “name 'N' is not defined”."
+   },
+   {
+    "letra": "C",
+    "texto": "Executa e produz resultados corretos com quatro linhas."
+   },
+   {
+    "letra": "D",
+    "texto": "Executa, mas produz erro de execução na quinta chamada da função X."
+   },
+   {
+    "letra": "E",
+    "texto": "Executa, mas calcula erradamente o fatorial de 4."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-46",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a lista de números produzida pela execução, na IDLE Shell 3.9.9, do código Python a seguir.\n\n```\nfor x in range(-1, -10, -1):\n    print (x)\n```",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "-1 -2 -3 -4 -5 -6 -7 -8 -9"
+   },
+   {
+    "letra": "B",
+    "texto": "-9 -8 -7 -6 -5 -4 -3 -2 -1"
+   },
+   {
+    "letra": "C",
+    "texto": "0 -1 -2 -3 -4 -5 -6 -7 -8 -9"
+   },
+   {
+    "letra": "D",
+    "texto": "0 -1 -2 -3 -4 -5 -6 -7 -8 -9 -10"
+   },
+   {
+    "letra": "E",
+    "texto": "-1 -2 -3 -4 -5 -6 -7 -8 -9 -10"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-47",
+  "topicos": [
+   {
+    "id": "programacao-assincrona",
+    "confianca": 0.6
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere as seguintes afirmativas a respeito do Node.js.\nI. Utiliza programação assíncrona.\nII. Pode manipular arquivos (abrir, ler, escrever, etc) no cliente.\nIII. Pode manipular arquivos (abrir, ler, escrever, etc) no servidor.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, somente."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III, somente."
+   },
+   {
+    "letra": "C",
+    "texto": "I, II e III."
+   },
+   {
+    "letra": "D",
+    "texto": "I, somente."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, somente."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-48",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do CSS, assinale o seletor (selector) que seleciona para aplicação os elementos com o atributo class=xpto.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "#xpto { ... }"
+   },
+   {
+    "letra": "B",
+    "texto": "(xpto) { ... }"
+   },
+   {
+    "letra": "C",
+    "texto": "*xpto { ... }"
+   },
+   {
+    "letra": "D",
+    "texto": ".xpto { ... }"
+   },
+   {
+    "letra": "E",
+    "texto": "xpto { ... }"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-49",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.5
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Num documento HTML5, assinale o elemento que contém meta informações sobre a página.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "<!DOCTYPE html>"
+   },
+   {
+    "letra": "B",
+    "texto": "<body>"
+   },
+   {
+    "letra": "C",
+    "texto": "<head>"
+   },
+   {
+    "letra": "D",
+    "texto": "<html>"
+   },
+   {
+    "letra": "E",
+    "texto": "<script>"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-41",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O valor binário resultante da conversão do valor hexadecimal 1000 é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0100000;"
+   },
+   {
+    "letra": "B",
+    "texto": "010000000000;"
+   },
+   {
+    "letra": "C",
+    "texto": "011100000000;"
+   },
+   {
+    "letra": "D",
+    "texto": "100000000000;"
+   },
+   {
+    "letra": "E",
+    "texto": "0001000000000000."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-43",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No âmbito da linguagem C#, analise o trecho de código a seguir.\n\n```\nclass Pessoa\n{\n  private string nome;\n  public string Nome\n  {\n    get { return nome; }\n    set { nome = value; }\n  }\n}\n```\n\nA sintaxe C# permite que a sexta e a sétima linhas sejam resumidas pelo trecho:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "{ get; set; }"
+   },
+   {
+    "letra": "B",
+    "texto": "{ get(); set(value); }"
+   },
+   {
+    "letra": "C",
+    "texto": "{ get <- nome; set -> nome; }"
+   },
+   {
+    "letra": "D",
+    "texto": "get { -> nome }\nset { nome <= args[] }"
+   },
+   {
+    "letra": "E",
+    "texto": "get { return this.nome; }\nset { let this.nome = args[]; }"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-44",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à library jQuery, considere os supostos seletores listados a seguir.\n\n```\n$(\"*”)\n$(\"[teste]\")\n$(\"p.teste\")\n$(\".teste\")\n$(\"#teste\")\n```\n\nO número de seletores dessa lista que fazem referência a uma classe é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "zero;"
+   },
+   {
+    "letra": "B",
+    "texto": "um;"
+   },
+   {
+    "letra": "C",
+    "texto": "dois;"
+   },
+   {
+    "letra": "D",
+    "texto": "três;"
+   },
+   {
+    "letra": "E",
+    "texto": "quatro."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-46",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre elementos block-level (nível de bloco) e elementos inline (em linha) no HTML, analise as afirmativas a seguir.\n\nI. Um elemento block-level sempre começa numa nova linha.\nII. <p> é um elemento inline.\nIII. <div> é um elemento block-level.\n\nEstá correto somente o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I;"
+   },
+   {
+    "letra": "B",
+    "texto": "II;"
+   },
+   {
+    "letra": "C",
+    "texto": "I e II;"
+   },
+   {
+    "letra": "D",
+    "texto": "I e III;"
+   },
+   {
+    "letra": "E",
+    "texto": "II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-47",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código Python a seguir.\n\n```\ndef xpto(L):\n    return (L[::-1])\n```\n\nA expressão xpto([1,2,3]) retorna:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[]"
+   },
+   {
+    "letra": "B",
+    "texto": "[1]"
+   },
+   {
+    "letra": "C",
+    "texto": "[3]"
+   },
+   {
+    "letra": "D",
+    "texto": "[1, 2, 3]"
+   },
+   {
+    "letra": "E",
+    "texto": "[3, 2, 1]"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-48",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código Python a seguir.\n\n```\nclass xptoClass:\n  def __iter__(self):\n    self.a = [0]\n    return self\n\n  def __next__(self):\n    self.a.append( \\\n        self.a[-1] \\\n        + self.a[-2] if len(self.a) > 1 else 1)\n    return self.a\n\nxpto = xptoClass()\nxptoIter = iter(xpto)\n\nfor k in range(1,6):\n    print(next(xptoIter))\n```\n\nNo resultado produzido pela execução do código acima, a quinta linha contém exatamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[0, 1, 1, 2, 2, 3]"
+   },
+   {
+    "letra": "B",
+    "texto": "[0, 1, 1, 2, 3, 5]"
+   },
+   {
+    "letra": "C",
+    "texto": "[0, 1, 2, 3, 4, 5]"
+   },
+   {
+    "letra": "D",
+    "texto": "[0, 1, 3, 5, 7, 9]"
+   },
+   {
+    "letra": "E",
+    "texto": "[1, 2, 3, 4, 5, 6]"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-49",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o conteúdo de uma página web simplificada, exibido a seguir.\n\n```\n<!DOCTYPE html>\n<html>\n<head>\n<XXXXXXX rel=\"stylesheet\" href=\"mystyle.css\">\n</head>\n<body>\n<h1>This is a heading</h1>\n</body>\n</html>\n```\n\nO elemento que deve substituir a string XXXXXXX, na quarta linha, para especificar corretamente a referência a uma folha de estilos externa (external style sheet) é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "import"
+   },
+   {
+    "letra": "B",
+    "texto": "include"
+   },
+   {
+    "letra": "C",
+    "texto": "link"
+   },
+   {
+    "letra": "D",
+    "texto": "ref"
+   },
+   {
+    "letra": "E",
+    "texto": "url"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-51",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código JavaScript exibido a seguir.\n\n```\nvar numeros = [4,9,16];\nvar xpto = numeros.map(function(num) {\n  return num << 2;\n});\n```\n\nApós a execução desse trecho de código, os valores de numeros e xpto são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "undefined [16,36,64]"
+   },
+   {
+    "letra": "B",
+    "texto": "[4,9,16] [16,36,64]"
+   },
+   {
+    "letra": "C",
+    "texto": "null [0,1,4]"
+   },
+   {
+    "letra": "D",
+    "texto": "[4,9,16] Null"
+   },
+   {
+    "letra": "E",
+    "texto": "[16,36,64] Undefined"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-52",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   },
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do JavaScript, analise um trecho do HTML de uma página web.\n\n```\n<div id=\"xpto\">\n  <p>Texto de teste 1</p>\n  <p id=\"234\">Texto de teste 2</p>\n</div>\n```\n\nA linha de código que altera o tamanho da fonte do segundo parágrafo acima é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "document.getElementById(\"234\").style.fontSize=\"48px\";"
+   },
+   {
+    "letra": "B",
+    "texto": "document.getElementById(\"xpto.234\").style.fontSize=\"48px\";"
+   },
+   {
+    "letra": "C",
+    "texto": "document.getElementById(p<\"234\">).style.fontSize=\"48px\";"
+   },
+   {
+    "letra": "D",
+    "texto": "document.getElementsById(\"div.p\").style.fontSize=\"48px\";"
+   },
+   {
+    "letra": "E",
+    "texto": "xpto.getElementById(\"234\").style.fontSize=\"48px\";"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-68",
+  "topicos": [
+   {
+    "id": "uml",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um dos diagramas comportamentais definidos na UML 2.5.1 é o Diagrama de Máquina de Estados. Em um Diagrama de Máquina de Estados, os(as):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "transições entre estados geram eventos;"
+   },
+   {
+    "letra": "B",
+    "texto": "estados podem ser utilizados para descrever o cenário de um Caso de Uso;"
+   },
+   {
+    "letra": "C",
+    "texto": "transições internas entre estados podem ser descritas em diagramas de Casos de Uso;"
+   },
+   {
+    "letra": "D",
+    "texto": "comportamentos associados com um estado podem ser expressos por meio de Diagramas de Atividades;"
+   },
+   {
+    "letra": "E",
+    "texto": "estados são comportamentos especificados como sequenciamentos de unidades subordinadas, usando um modelo de controle e fluxo de dados."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-69",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.4
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Time de Desenvolvimento de Sistemas de Software (TDSS) decidiu adotar um modelo de processo de software prescritivo como padrão para novos desenvolvimentos de sistemas. O modelo de processo adotado visa à redução do impacto de mudanças em requisitos, no qual a qualidade da documentação não é uma prioridade. O TDSS adotou o modelo de processo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "espiral;"
+   },
+   {
+    "letra": "B",
+    "texto": "cascata;"
+   },
+   {
+    "letra": "C",
+    "texto": "unificado;"
+   },
+   {
+    "letra": "D",
+    "texto": "evolutivo;"
+   },
+   {
+    "letra": "E",
+    "texto": "prototipagem."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-70",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Escritório de Métricas (EM) de um órgão público já determinou o tipo e o escopo de uma contagem de pontos de função. Para determinar o posicionamento da fronteira da aplicação a ser medida, o EM deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "definir o que é externo à aplicação;"
+   },
+   {
+    "letra": "B",
+    "texto": "identificar os tipos de usuários da aplicação;"
+   },
+   {
+    "letra": "C",
+    "texto": "basear-se nos dados que são mantidos pela aplicação;"
+   },
+   {
+    "letra": "D",
+    "texto": "considerar aspectos técnicos da implementação, como a divisão em camadas;"
+   },
+   {
+    "letra": "E",
+    "texto": "determinar as partições que requerem esforço de desenvolvimento."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-71",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Equipe de Sistemas de Software (ESS) de um Ministério Público deseja criar um Web Service para verificação do andamento dos processos a ser reutilizável por diversos usuários e aplicações. Para que o Web Service seja utilizado, a ESS deve incluir na descrição do serviço a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "definição dos namespaces em WSDL (Web Service Definition Language);"
+   },
+   {
+    "letra": "B",
+    "texto": "descrição da assinatura do serviço com as operações, parâmetros e seus tipos;"
+   },
+   {
+    "letra": "C",
+    "texto": "especificação de suas características não funcionais, como desempenho e confiança;"
+   },
+   {
+    "letra": "D",
+    "texto": "definição da interface de serviço incluindo informações sobre a semântica do serviço;"
+   },
+   {
+    "letra": "E",
+    "texto": "especificação do padrão UDDI (Universal Description, Discovery and Integration) como protocolo para troca de mensagens."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-72",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.6
+   },
+   {
+    "id": "web-services",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A adoção da Arquitetura Orientada a Serviços (Service Oriented Architecture - SOA) viabiliza a utilização de vários recursos que proporcionam benefícios aos softwares que suportam as operações de negócios das organizações. A detecção de ataques de segurança, como ataques de negação de serviço, é um benefício proporcionado pelo recurso de SOA denominado:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Orquestração de Serviços;"
+   },
+   {
+    "letra": "B",
+    "texto": "Coreografia de Serviços;"
+   },
+   {
+    "letra": "C",
+    "texto": "Monitoramento de Mensagens;"
+   },
+   {
+    "letra": "D",
+    "texto": "Virtualização de Serviços;"
+   },
+   {
+    "letra": "E",
+    "texto": "Processamento de Eventos Complexos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-74",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o seguinte recorte de um documento WSDL.\n\n```\n<message name=\"getProcessoRequest\">\n  <part name=\"processo\" type=\"xs:string\"/>\n</message>\n\n<message name=\"getProcessoResponse\">\n  <part name=\"numero\" type=\"xs:string\"/>\n</message>\n\n<portType name=\"ServicoProcesso\">\n  <operation name=\"getProcesso\">\n    <input message=\"getProcessoRequest\"/>\n    <output message=\"getProcessoResponse\"/>\n  </operation>\n</portType>\n```\n\nO tipo de operação que pode ser executado pelo serviço descrito é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "one-way;"
+   },
+   {
+    "letra": "B",
+    "texto": "request-response;"
+   },
+   {
+    "letra": "C",
+    "texto": "solicit-response;"
+   },
+   {
+    "letra": "D",
+    "texto": "notification;"
+   },
+   {
+    "letra": "E",
+    "texto": "binding."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-75",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o seguinte recorte do documento catalogo.xsl\n\n```\n<xsl:template match=\"/\">\n  <html>\n  <body>\n  <table border=\"1\">\n    <tr>\n      <th>descricao</th>\n    </tr>\n    <xsl:for-each select=\"catalogo/item\">\n      <xsl:sort select=\"quantidade\"/>\n      <tr>\n        <td><xsl:value-of select=\"descricao\"/></td>\n      </tr>\n    </xsl:for-each>\n  </table>\n  </body>\n  </html>\n</xsl:template>\n```\n\nObserve o seguinte recorte do documento catalogo.xml\n\n```\n<?xml-stylesheet type=\"text/xsl\" href=\" catalogo.xsl\"?>\n<catalogo>\n  <item>\n    <descricao>item1</descricao>\n    <quantidade>250</quantidade>\n  </item>\n  <item>\n    <descricao>item2</descricao>\n    <quantidade>20</quantidade>\n  </item>\n</catalogo>\n```\n\nAo abrir o documento catalogo.xml em um browser, o resultado será (tabelas exibidas linha a linha):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "descricao\nitem1\nitem2"
+   },
+   {
+    "letra": "B",
+    "texto": "quantidade\n20\n250"
+   },
+   {
+    "letra": "C",
+    "texto": "descricao | quantidade\nitem1 | 250\nitem2 | 20"
+   },
+   {
+    "letra": "D",
+    "texto": "descricao\nitem2\nitem1"
+   },
+   {
+    "letra": "E",
+    "texto": "descricao | quantidade\nitem2 | 20\nitem1 | 250"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-77",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista em TI Josué está desenvolvendo o software SApp e implementou o teste K. O teste K consiste em determinar se a função F do código de SApp retorna o resultado esperado C ao receber dois valores A e B. O teste K implementado por Josué é de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aceitação;"
+   },
+   {
+    "letra": "B",
+    "texto": "integração;"
+   },
+   {
+    "letra": "C",
+    "texto": "ponta a ponta;"
+   },
+   {
+    "letra": "D",
+    "texto": "unidade;"
+   },
+   {
+    "letra": "E",
+    "texto": "sanidade."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-80",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista em TI Isabel está implementando o web service DocService para o MPSC. A comunicação do DocService deve se basear em especificações derivadas do protocolo SOAP (Simple Object Access Protocol) e do framework WS-Security (Web Services Security). Para que DocService possa utilizar contextos de segurança baseados em token entre múltiplas mensagens SOAP, Isabel deve observar diretamente a especificação WS (Web Services):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "BrokeredNotification;"
+   },
+   {
+    "letra": "B",
+    "texto": "MakeConnection;"
+   },
+   {
+    "letra": "C",
+    "texto": "SecureConversation;"
+   },
+   {
+    "letra": "D",
+    "texto": "BaseNotification;"
+   },
+   {
+    "letra": "E",
+    "texto": "MetadataExchange."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-35",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do Python 3.9, analise o trecho a seguir.\n\n```\nimport json\ns1 = \"{\\\"nome\\\": \\\"Ciro\\\", \\\"cep\\\": \\\"99999-999\\\"}\"\ns2 = \"[\\\"um\\\", \\\"dois\\\"]\"\ns3 = \"true\"\ns4 = \"null\"\nprint(json.loads(s1))\nprint(json.loads(s2))\nprint(json.loads(s3))\nprint(json.loads(s4))\n```\n\nDado que “\\” funciona como escape character, o resultado exibido pela execução desse trecho é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "{'nome': 'Ciro', 'cep': '99999-999'}\n['um', 'dois']\nTrue\nNone"
+   },
+   {
+    "letra": "B",
+    "texto": "{'nome': 'Ciro', 'cep': '99999-999'}\n('um', 'dois')\ntrue\nNull"
+   },
+   {
+    "letra": "C",
+    "texto": "{nome: 'Ciro', cep: '99999-999'}\n('um', 'dois')\ntrue\nNone"
+   },
+   {
+    "letra": "D",
+    "texto": "{nome: 'Ciro', cep: '99999-999'}\n['um', 'dois']\nTrue\nNone"
+   },
+   {
+    "letra": "E",
+    "texto": "{nome: 'Ciro', cep: '99999-999'}\n['um', 'dois']\ntrue\nNull"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-39",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   },
+   {
+    "id": "rest-graphql",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No âmbito de Web services, analise as afirmativas a seguir sobre a abordagem REST e o uso de tecnologias baseadas em SOAP.\nI. Uma característica dos serviços Web RESTful é a capacidade de transmitir dados diretamente via HTTP.\nII. As mensagens SOAP precisam ser retornadas como documentos XML.\nIII. Um navegador não pode armazenar em cache uma solicitação concluída por uma API SOAP.\n\nÉ correto o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "somente II;"
+   },
+   {
+    "letra": "B",
+    "texto": "somente I e II;"
+   },
+   {
+    "letra": "C",
+    "texto": "somente I e III;"
+   },
+   {
+    "letra": "D",
+    "texto": "somente II e III;"
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-26",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Júlio está desenvolvendo uma aplicação e precisa implementar um mecanismo de desfazer/refazer de um editor de texto utilizando o algoritmo LIFO (Last In, First Out). Para implementar o algoritmo LIFO, Júlio deve usar a estrutura de dados:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "fila;"
+   },
+   {
+    "letra": "B",
+    "texto": "pilha;"
+   },
+   {
+    "letra": "C",
+    "texto": "árvore;"
+   },
+   {
+    "letra": "D",
+    "texto": "nó folha;"
+   },
+   {
+    "letra": "E",
+    "texto": "tabela hash."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-27",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   },
+   {
+    "id": "python-java",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código Java a seguir.\n\n```\nimport java.util.Arrays;\nclass xSort {\n  void xsort(int array[]) {\n    int size = array.length;\n    for (int step = 1; step < size; step++) {\n      int key = array[step];\n      int j = step - 1;\n      while (j >= 0 && key < array[j]) {\n        array[j + 1] = array[j];\n        --j;\n      }\n      array[j + 1] = key;\n      System.out.println(Arrays.toString(array));\n    }\n  }\n  public static void main(String args[]) {\n    int[] data = { 2, 5, 1, 4, 3 };\n    xSort is = new xSort();\n    is.xsort(data);\n  }\n}\n```\n\nConsidere a seguinte saída no terminal após a execução do código Java apresentado:\n\n```\n[2, 5, 1, 4, 3]\n[1, 2, 5, 4, 3]\n[1, 2, 4, 5, 3]\n[1, 2, 3, 4, 5]\n```\n\nO algoritmo de ordenação implementado no código Java apresentado é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Bubble Sort;"
+   },
+   {
+    "letra": "B",
+    "texto": "Selection Sort;"
+   },
+   {
+    "letra": "C",
+    "texto": "Insertion Sort;"
+   },
+   {
+    "letra": "D",
+    "texto": "Merge Sort;"
+   },
+   {
+    "letra": "E",
+    "texto": "Quick Sort."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-28",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   },
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe as classes abaixo descritas na linguagem de programação Java.\n\n```\npublic class DocumentoProcesso extends Object\n{\n    private String docNumero;\n    private int classificacao;\n\n    public DocumentoProcesso (String docNumero, int classificacao){\n      if (classificacao < 1)\n        throw new IllegalArgumentException (\n             \"A classificação do documento deve ser no mínimo 1.\");\n\n       this.docNumero = docNumero;\n       this.classificacao = classificacao;\n     }\n     public String getDocNumero()\n     { return docNumero; }\n     public int getClassificacao()\n     { return classificacao; }\n     public void setDocNumero(String docNumero)\n     { this.docNumero = docNumero; }\n     public void setClassificacao(int classificacao)\n     { this.classificacao = classificacao; }\n     public int promove()\n     { return classificacao + 1; }\n}\n```\n\n```\npublic class Oficio extends DocumentoProcesso\n{\n    private int precedencia;\n    public Oficio (String docNumero, int classificacao, int precedencia)\n    {    super(docNumero,classificacao);\n         this.precedencia = precedencia;   }\n\n     public int getPrecedencia()\n     { return precedencia; }\n     public void setPrecedencia(int precedencia)\n     { this.precedencia = precedencia; }\n     @Override\n     public int promove()\n     { return precedencia + 1; }\n}\n```\n\nCom base nos conceitos de orientação a objetos, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os atributos private de DocumentoProcesso são acessíveis por Oficio;"
+   },
+   {
+    "letra": "B",
+    "texto": "a anotação @Override indica que o método promove() é abstrato e polimórfico;"
+   },
+   {
+    "letra": "C",
+    "texto": "a classe Oficio representa uma herança múltipla das classes DocumentoProcesso e Object;"
+   },
+   {
+    "letra": "D",
+    "texto": "a classe Oficio é composta pela classe DocumentoProcesso, permitindo que uma instância da classe Oficio faça referências a instâncias da classe DocumentoProcesso;"
+   },
+   {
+    "letra": "E",
+    "texto": "os métodos getDocNumero() e setDocNumero() da classe DocumentoProcesso encapsulam o atributo docNumero e asseguram que os objetos da classe mantenham estados consistentes."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-30",
+  "topicos": [
+   {
+    "id": "ux-ui",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em User Interface (UI), Formulário é um grupo de controles de entrada relacionados que permite que os usuários forneçam dados ou configurem opções. O Input está entre os componentes de entrada de dados mais utilizados e pode fazer uso de Placeholders. O uso de Placeholders pode proporcionar mais clareza no design pois eles:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "agrupam elementos em formulários;"
+   },
+   {
+    "letra": "B",
+    "texto": "dispensam a utilização de máscaras;"
+   },
+   {
+    "letra": "C",
+    "texto": "geram rótulos dinâmicos tais como Legends;"
+   },
+   {
+    "letra": "D",
+    "texto": "são acionáveis pelos usuários em caso de dúvidas;"
+   },
+   {
+    "letra": "E",
+    "texto": "fornecem dicas e exemplos sobre o dado correto a ser inserido."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ }
+]

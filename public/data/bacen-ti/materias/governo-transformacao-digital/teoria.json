@@ -1,0 +1,283 @@
+{
+ "materia": "governo-transformacao-digital",
+ "topicos": [
+  {
+   "id": "governo-digital",
+   "status": "revisado",
+   "resumo": "Governo digital é o uso de tecnologias digitais para prestar serviços e formular políticas públicas de forma simples, integrada e centrada no cidadão. Marcos cobrados: **Lei 14.129/2021** (princípios, regras e instrumentos), **Estratégia Federal de Governo Digital (EFGD 2024-2027, Decreto 12.198/2024)**, **SISP (Decreto 7.579/2011)**, **ePING** (interoperabilidade), **eMAG** (acessibilidade), índices internacionais (**GTMI** do Banco Mundial, **OCDE Going Digital**) e sistemas como **SIAFI** e **Tesouro Direto**. É o tópico com mais questões FGV da matéria.",
+   "conteudo": "## Conceitos\n\n- **Lei 14.129/2021**:\n  - **Abrangência (art. 2º)**: administração **direta federal** dos Poderes Executivo, Judiciário e Legislativo, incluindo **TCU** e **MPU**; **indireta federal** (autarquias, fundações, estatais que prestem serviço público — as que não prestam ficam fora); **demais entes** federados **desde que adotem a lei por ato normativo próprio**.\n  - **Princípios e diretrizes (art. 3º, 26 incisos)**, entre eles: desburocratização e simplificação com serviços digitais acessíveis **inclusive por dispositivos móveis** (I); plataforma única (II); serviço digital sem presença física (III); transparência; linguagem clara; interoperabilidade e dados abertos; **presunção de boa-fé**; vedação de exigir prova de fato já comprovado; manutenção do atendimento presencial quando necessário; proteção de dados pessoais; acessibilidade; **estímulo às assinaturas eletrônicas** nas interações entre órgãos e com cidadãos (XXII); **governo como plataforma** (XXIII); padrões e formatos abertos e livres (XXV).\n  - **Definições (art. 4º)**: **governo como plataforma** (infraestrutura que facilita o uso de dados de acesso público e a interação entre agentes); **laboratório de inovação** (espaço aberto à sociedade para ideias e métodos inovadores na gestão pública); **dados abertos** (acessíveis, legíveis por máquina, licença livre).\n  - **Componentes essenciais (art. 18)**: Base Nacional de Serviços Públicos; Cartas de Serviços ao Usuário (Lei 13.460/2017); Plataformas de Governo Digital.\n  - **CPF** (e CNPJ) como número suficiente para identificação nos bancos de dados de serviços públicos (art. 28), com inscrição gratuita.\n  - **Laboratórios de inovação** (arts. 44-45); **governança, gestão de riscos, controle e auditoria** (arts. 47-49).\n  - **Vigência (art. 55)**: 90 dias (União), 120 dias (Estados/DF), 180 dias (Municípios) após a publicação.\n- **EFGD 2024-2027**: instituída pelo **Decreto 12.198/2024**; princípios, objetivos e iniciativas detalhados na **Portaria SGD/MGI nº 6.618/2024**. **6 princípios** (centrado no cidadão e inclusivo; integrado e colaborativo; inteligente e inovador; confiável e seguro; transparente, aberto e participativo; eficiente e sustentável) e **16 objetivos** (nº de iniciativas: o portal gov.br fala em 100, a imprensa em 93; o anexo da portaria foi alterado pelas Portarias SGD/MGI 473/2026 e 2.794/2026 — a confirmar na versão consolidada). Instrumento nos órgãos: **Plano de Transformação Digital (PTD)**. Estratégia anterior: Decreto 10.332/2020 (2020-2022, prorrogada).\n- **SISP (Decreto 7.579/2011)**: organiza planejamento, coordenação, organização, operação, controle e supervisão dos recursos de TI da administração federal **direta, autárquica e fundacional** (estatais podem aderir). Finalidades incluem **assegurar ao Governo federal suporte de informação adequado, dinâmico, confiável e eficaz**, facilitar o acesso às informações, promover integração, uso racional, padronização e capacitação. Composição: **Órgão Central** (Secretaria de Governo Digital/MGI), Comissão de Coordenação, órgãos **setoriais** (ministérios), **seccionais** (autarquias e fundações) e **correlatos**. Ao Órgão Central compete orientar e administrar o planejamento estratégico, a coordenação geral e a normalização de TI.\n- **ePING**: conjunto mínimo de premissas, políticas e especificações técnicas para a interoperabilidade no Executivo federal (obrigatória para o Executivo federal). Políticas: **adoção preferencial de padrões abertos**; padrões proprietários aceitos **transitoriamente** (com perspectiva de substituição) ou quando **não houver padrão aberto**; uso de software livre/público priorizado (sem proibir o proprietário); transparência; uso de XML/metadados, taxonomias e ontologias; segurança; privacidade.\n- **eMAG 3.1** (lançado em abril de 2014, conforme gov.br; revisões posteriores do documento — a confirmar): 45 recomendações em 6 seções (marcação, comportamento, conteúdo/informação, apresentação/design, multimídia, formulários). Exemplos: **bloco de conteúdo antes do menu** no código; fornecer **âncoras** para ir direto a blocos (atalhos de teclado); **não criar páginas com atualização automática periódica**; **não abrir novas janelas sem solicitação**; assegurar **controle do usuário sobre alterações temporais** (rolagem, movimento, animação); **documentos em formatos acessíveis** — preferir HTML/ODF; PDF deve ter alternativa em HTML ou ODF, e o link deve informar **extensão e tamanho** do arquivo.\n- **GTMI (Banco Mundial)**: média de 4 componentes — **CGSI** (sistemas centrais de governo: nuvem governamental, interoperabilidade, arquitetura corporativa, plataformas comuns); **PSDI** (maturidade de portais de serviços online, design centrado no cidadão, acessibilidade universal); **DCEI** (engajamento cidadão: plataformas de participação, feedback, **dados abertos**, governo aberto); **GTEI** (habilitadores: estratégia, instituições, leis, regulação, habilidades digitais, políticas de inovação). Edições 2020, 2022 e 2025.\n- **OCDE Going Digital Toolkit**: indicadores por dimensão (acesso, uso, inovação, empregos, sociedade, confiança, abertura de mercado), com indicadores *leading*, *lagging* e *fastest changing* por país. Os indicadores específicos do Brasil **não puderam ser confirmados** (página dinâmica) — a confirmar.\n- **SIAFI**: sistema de registro, acompanhamento e controle da execução **orçamentária, financeira e patrimonial** do Governo Federal (STN). **Tesouro Direto**: compra e venda de títulos públicos federais por **pessoas físicas** pela internet. Integração por web services SOAP do (Novo) SIAFI usa HTTPS/TLS 1.2 com **autenticação mútua**, exigindo **certificado digital de máquina** (equipamento/aplicação, ICP-Brasil) no lado cliente, enviado para o *trust store* do SIAFI (manual Novo SIAFI – web services). O tipo \"A1\" do gabarito FGV não aparece no manual consultado — a confirmar. Para **login de usuários**, o SIAFI aceita certificado de pessoa física A1 ou A3.\n- **Plataforma gov.br**: portal único de serviços, **Login Único** com níveis de confiabilidade bronze, prata e ouro, Conecta gov.br (APIs de interoperabilidade), assinatura eletrônica gov.br.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital)**:",
+    "**FGV – STN 2024 (Auditor TI, Operação de Infraestrutura)**:"
+   ],
+   "pegadinhas": [
+    "Lei 14.129 alcança **os três Poderes da União** (mais TCU e MPU); estados e municípios só se adotarem por **ato normativo próprio**. Estatais que não prestam serviço público estão fora.",
+    "A lei **mantém** o atendimento presencial quando necessário; não o extingue.",
+    "ePING **prefere** (não obriga exclusividade) padrões abertos; software proprietário não é proibido.",
+    "SISP abrange direta, **autárquica e fundacional**; Órgão Central = SGD/MGI.",
+    "eMAG: **conteúdo antes do menu**; âncoras são **recomendadas**.",
+    "DCEI usa dados **abertos**; CGSI trata de nuvem governamental e interoperabilidade.",
+    "EFGD atual é do **Decreto 12.198/2024** (2024-2027); o Decreto 10.332/2020 era a anterior."
+   ],
+   "fontes": [
+    {
+     "titulo": "Lei nº 14.129/2021 (Governo Digital)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm"
+    },
+    {
+     "titulo": "Decreto nº 12.198/2024 (Estratégia Federal de Governo Digital 2024-2027)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12198.htm"
+    },
+    {
+     "titulo": "gov.br - Estratégia Federal de Governo Digital (EFGD)",
+     "url": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/EFGD"
+    },
+    {
+     "titulo": "Decreto nº 7.579/2011 (SISP)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7579.htm"
+    },
+    {
+     "titulo": "gov.br - Padrões de Interoperabilidade (ePING)",
+     "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/interoperabilidade/padroes-de-interoperabilidade"
+    },
+    {
+     "titulo": "ENAP - Módulo 3: a arquitetura ePING",
+     "url": "https://repositorio.enap.gov.br/handle/1/2401"
+    },
+    {
+     "titulo": "gov.br - Modelo de Acessibilidade em Governo Eletrônico (eMAG)",
+     "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/modelo-de-acessibilidade"
+    },
+    {
+     "titulo": "World Bank - GovTech Maturity Index (GTMI)",
+     "url": "https://www.worldbank.org/en/programs/govtech/gtmi"
+    },
+    {
+     "titulo": "Tesouro Nacional - SIAFI: perguntas frequentes",
+     "url": "https://www.gov.br/tesouronacional/pt-br/siafi/atendimento/perguntas-frequentes"
+    },
+    {
+     "titulo": "Novo SIAFI - Manual de web services (Tabelas administrativas)",
+     "url": "https://www.gov.br/conecta/catalogo/apis/consultar-tabelas-administrativas-do-siafi/NovoSiafi-PIE-Tabelas-WebServices%20-8.pdf/at_download/file"
+    },
+    {
+     "titulo": "OCDE - Going Digital Toolkit: Brasil",
+     "url": "https://goingdigital.oecd.org/countries/bra"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-23",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-24",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-25",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-36",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-37",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-38",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-40",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-27",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-28",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-29",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-30",
+    "fgv-sefazam-2022-analista-ti-tarde-17",
+    "fgv-sefazam-2022-analista-ti-tarde-27",
+    "fgv-sefazam-2022-analista-ti-tarde-63",
+    "fgv-alema-2023-analista-sistemas-56",
+    "fgv-tcepe-2025-auditor-ti-17",
+    "fgv-tcepe-2025-analista-ti-19"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 17,
+    "percentualMateria": 0.5
+   }
+  },
+  {
+   "id": "iot",
+   "status": "revisado",
+   "resumo": "**Internet das Coisas (IoT)** é a interconexão de objetos físicos dotados de sensores, atuadores, processamento e comunicação, que coletam e trocam dados. Questões cobram arquitetura em camadas (sensores/edge/cloud), protocolos leves (MQTT, CoAP), redes LPWAN (LoRaWAN, NB-IoT), RTOS e aprendizado federado.",
+   "conteudo": "## Conceitos\n\n- **Arquitetura em 3 níveis**: **Sensores/dispositivos** (coletam grandezas físicas e convertem em sinais digitais; atuadores agem no ambiente) → **Edge/borda/fog** (processamento **local**, filtragem, baixa latência, gateways) → **Cloud** (armazenamento **centralizado**, análise, big data, IA, aplicações). Outro modelo comum: percepção, rede, aplicação.\n- **Protocolos de aplicação**:\n  - **MQTT** (padrão OASIS): mensageria **publish/subscribe** via **broker**, sobre TCP; leve, para banda limitada e redes instáveis; tópicos; QoS 0, 1, 2.\n  - **CoAP** (RFC 7252): \"protocolo de transferência web especializado\" para nós restritos; modelo **REST** (GET/POST/PUT/DELETE, URIs), sobre **UDP**, baixo overhead, suporte a multicast.\n  - Outros: AMQP, XMPP, DDS, HTTP/REST, LwM2M.\n- **Conectividade**:\n  - **LPWAN** (baixo consumo, longo alcance, **baixa taxa de dados**): **LoRaWAN** (0,3 a 50 kbps segundo a LoRa Alliance; com modulação LoRa ~0,3–11 kbps), Sigfox, **NB-IoT** e LTE-M (celulares, 3GPP).\n  - Curto alcance: Bluetooth Low Energy, Zigbee (IEEE 802.15.4, malha), Z-Wave, RFID/NFC, Wi-Fi.\n  - **M2M** (machine-to-machine), cartões SIM M2M.\n- **RTOS** (sistema operacional de tempo real): garante tempos de resposta **previsíveis/determinísticos** para tarefas críticas em sistemas embarcados (ex.: FreeRTOS, Zephyr).\n- **Aprendizado federado**: vários dispositivos treinam **colaborativamente** um modelo de IA mantendo os **dados locais**; só atualizações do modelo são agregadas no servidor (privacidade).\n- **Desafios**: segurança (senhas padrão, firmware desatualizado, botnets como Mirai), privacidade, interoperabilidade, energia, escala. **IIoT** (Indústria 4.0), gêmeos digitais.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital)**:"
+   ],
+   "pegadinhas": [
+    "LoRaWAN = longo alcance + baixo consumo + **baixa** taxa de dados.",
+    "MQTT usa **broker** e pub/sub sobre TCP; CoAP é request/response REST sobre **UDP**.",
+    "Edge processa localmente; cloud centraliza — não inverter.",
+    "Aprendizado federado ≠ \"colaborativo\" genérico: o termo técnico é *federated learning*."
+   ],
+   "fontes": [
+    {
+     "titulo": "MQTT.org",
+     "url": "https://mqtt.org/"
+    },
+    {
+     "titulo": "RFC 7252 - The Constrained Application Protocol (CoAP)",
+     "url": "https://www.rfc-editor.org/rfc/rfc7252.html"
+    },
+    {
+     "titulo": "LoRa Alliance - What is LoRaWAN",
+     "url": "https://lora-alliance.org/about-lorawan-old/"
+    },
+    {
+     "titulo": "McMahan et al. (2017) - Communication-Efficient Learning of Deep Networks from Decentralized Data",
+     "url": "https://arxiv.org/abs/1602.05629"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-5",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-6",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-7",
+    "fgv-sjc-2024-analista-ti-54",
+    "fgv-seplagniteroi-2024-appgg-ti-47",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-70"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 6,
+    "percentualMateria": 0.18
+   }
+  },
+  {
+   "id": "realidade-estendida",
+   "status": "revisado",
+   "resumo": "**Realidade Estendida (XR)** é o termo guarda-chuva para **Realidade Virtual (RV/VR)**, **Realidade Aumentada (RA/AR)** e **Realidade Mista (RM/MR)**. Baseia-se no **contínuo realidade-virtualidade** de Milgram e Kishino (1994). A FGV cobra classificar aplicações (RA × RV), dispositivos e técnicas de renderização.",
+   "conteudo": "## Conceitos\n\n- **Contínuo de Milgram e Kishino (1994)**: de um ambiente **totalmente real** a um **totalmente virtual**; tudo entre os extremos é **realidade mista** — **realidade aumentada** (predomina o real, com elementos virtuais sobrepostos) e **virtualidade aumentada** (predomina o virtual, com elementos do mundo real).\n- **RV**: imersão em ambiente **totalmente sintético**, isolando o usuário do mundo real (HMDs como Meta Quest). Usos: simulação e treinamento (evacuação, voo, cirurgia).\n- **RA**: sobrepõe conteúdo digital ao mundo real visto por câmera de **smartphone/tablet** ou por **óculos inteligentes (smart glasses)** transparentes. Usos: manutenção guiada com modelos 3D/vista explodida, navegação, varejo.\n- **RM**: objetos virtuais ancorados e interativos com o ambiente real (ex.: HoloLens; Apple Vision Pro usa *video passthrough*).\n- **Parâmetros técnicos**: **latência movimento-fóton** (*motion-to-photon*) — tempo entre o movimento da cabeça e a atualização da imagem; latência alta causa enjoo (*cybersickness*); taxa de atualização (Hz), taxa de quadros (FPS), campo de visão (FoV), resolução, rastreamento 3DoF × 6DoF.\n- **Foveated rendering**: renderiza em alta qualidade só a região para onde o usuário olha (fóvea) e reduz a qualidade na periferia, diminuindo custo computacional; a versão dinâmica usa **eye/gaze tracking** para localizar o olhar (definição consolidada da literatura; fonte primária específica a confirmar).\n- Outros termos: *ray tracing*, *ambient occlusion*, *global illumination* (técnicas de iluminação, não de foco do olhar); *haptics*; metaverso.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital)**:"
+   ],
+   "pegadinhas": [
+    "Imersão total em ambiente sintético = **RV**, mesmo que simule o mundo real.",
+    "Smart glasses (transparentes) = **RA**; HMD fechado = RV.",
+    "Foveated rendering ≠ gaze tracking (um usa o outro).",
+    "Realidade mista é o espectro entre real e virtual, não sinônimo exato de RA."
+   ],
+   "fontes": [
+    {
+     "titulo": "Milgram & Kishino (1994) - A Taxonomy of Mixed Reality Visual Displays",
+     "url": "https://web.cs.wpi.edu/~gogo/courses/imgd5100/papers/Milgram_IEICE_1994.pdf"
+    },
+    {
+     "titulo": "Wikipedia - Reality–virtuality continuum",
+     "url": "https://en.wikipedia.org/wiki/Reality%E2%80%93virtuality_continuum"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-19",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-20",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-21"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 3,
+    "percentualMateria": 0.09
+   }
+  },
+  {
+   "id": "smart-cities",
+   "status": "revisado",
+   "resumo": "**Cidades inteligentes** usam tecnologias digitais (IoT, dados, IA, GIS, gêmeos digitais) para resolver problemas urbanos concretos, oferecer serviços eficientes e melhorar a qualidade de vida, com governança colaborativa e uso responsável de dados. No Brasil, a referência é a **Carta Brasileira para Cidades Inteligentes** (MDR, lançada em dezembro de 2020).",
+   "conteudo": "## Conceitos\n\n- **Conceito da Carta**: cidades comprometidas com o **desenvolvimento urbano e a transformação digital sustentáveis** (aspectos econômico, ambiental e sociocultural), que atuam de forma planejada, inovadora, inclusiva e em rede, promovem **letramento digital**, governança e gestão **colaborativas** e usam tecnologia para **solucionar problemas concretos**, reduzir desigualdades, aumentar a resiliência e melhorar a qualidade de vida, garantindo uso seguro e responsável de dados e TICs.\n- **Estrutura da Carta**: um conceito brasileiro; **5 princípios** e **6 diretrizes**; **8 objetivos estratégicos**; **163 recomendações**. Objetivos: (1) integrar a transformação digital às políticas de desenvolvimento urbano sustentável; (2) acesso equitativo à internet de qualidade; (3) governança de dados e tecnologias com transparência, segurança e privacidade; (4) modelos inovadores e inclusivos de governança urbana; (5) desenvolvimento econômico local; (6) modelos de financiamento; (7) educação e comunicação públicas para engajamento; (8) avaliar continuamente os impactos da transformação digital nas cidades.\n- **Gêmeos digitais (digital twins) geoespaciais**: réplicas virtuais da cidade, alimentadas **continuamente** por dados (sensores IoT, GIS, BIM), para **simular, monitorar e otimizar** sistemas urbanos (mobilidade em tempo real, cenários de inundação/ondas de calor, resiliência climática). Apoiam — não substituem — a decisão humana; exigem dados **frequentemente atualizados**.\n- **GIS (SIG)**: sistemas de informação geográfica — captura, armazenamento, análise e visualização de dados georreferenciados.\n- **Aplicações típicas**: mobilidade (semáforos adaptativos), iluminação inteligente, gestão de resíduos, segurança, saúde, energia (*smart grids*), participação cidadã, dados abertos.\n- **Normas**: ISO 37120 (indicadores de cidades sustentáveis), ISO 37122 (cidades inteligentes) — no Brasil, NBR ISO 37120/37122 (a confirmar edições).",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital), Q53** (gêmeos digitais geoespaciais): V – F – F – V (A). Verdadeiras: otimização dinâmica da mobilidade em tempo real; simulação de eventos extremos para resiliência climática. Falsas: \"necessidade reduzida de atualização dos dados\" e \"automatização total do planejamento, eliminando a intervenção humana\"."
+   ],
+   "pegadinhas": [
+    "Gêmeo digital depende de dados **atualizados** (idealmente em tempo real); sem atualização vira modelo estático.",
+    "Tecnologia é meio: a Carta critica soluções pontuais que não atacam causas dos problemas urbanos.",
+    "Assertivas com \"total\", \"elimina\" e \"dispensa intervenção humana\" tendem a ser falsas."
+   ],
+   "fontes": [
+    {
+     "titulo": "Carta Brasileira para Cidades Inteligentes (versão resumida)",
+     "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/desenvolvimento-urbano-e-metropolitano/projeto-andus/carta-brasileira-para-cidades-inteligentes/VersoResumidadaCarta.pdf"
+    },
+    {
+     "titulo": "Participa + Brasil - Carta Brasileira para Cidades Inteligentes",
+     "url": "https://www.gov.br/participamaisbrasil/carta-brasileira-para-cidades-inteligentes4"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-53",
+    "fgv-seplagniteroi-2024-appgg-ti-47"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "transformacao-digital",
+   "status": "revisado",
+   "resumo": "**Transformação digital** é a reimaginação de como uma organização usa **tecnologia, pessoas e processos** para mudar fundamentalmente seu desempenho e seu modelo de entrega de valor, envolvendo **cultura**, processos, modelo de negócio e experiência do cliente/cidadão. Vai além de digitalizar ou automatizar o que já existe.",
+   "conteudo": "## Conceitos\n\n- **Digitização → digitalização → transformação digital**: digitização = converter informação analógica em digital (escanear papel); digitalização = usar o digital para melhorar processos existentes; transformação digital = mudar o modelo de operação/negócio e a cultura.\n- **Pilares**: liderança e estratégia, cultura e pessoas (competências digitais), processos, dados (decisão baseada em evidências), tecnologia (nuvem, IA, IoT, APIs), foco no cliente/cidadão (experiência, jornada).\n- **Tecnologias habilitadoras**: computação em nuvem, big data/analytics, IA, IoT, blockchain, mobile, automação (RPA, low-code), XR.\n- **No setor público**: governo como plataforma, serviços digitais *end-to-end*, interoperabilidade, *once-only* (não pedir de novo dado que o governo já tem), dados abertos, Plano de Transformação Digital (PTD) dos órgãos, EFGD 2024-2027.\n- **Barreiras**: resistência cultural, legado tecnológico, silos, falta de competências, segurança e privacidade, exclusão digital.\n- Aplica-se a **todos os setores** (manufatura, saúde, educação, governo), não só ao setor de tecnologia.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital), Q1**: impacto nas organizações → \"envolve a **reimaginação** de como as organizações utilizam tecnologia, pessoas e processos para mudar fundamentalmente o desempenho do negócio\" (C). Erradas: \"primariamente automação para reduzir custos\", \"só setor tecnológico\", \"exclusivamente mídias sociais\", \"sem considerar cultura\"."
+   ],
+   "pegadinhas": [
+    "Transformação digital **inclui** cultura e processos; não é só adotar tecnologia.",
+    "Automação de processos existentes é digitalização, não necessariamente transformação.",
+    "Alternativas restritivas (\"apenas\", \"exclusivamente\", \"limita-se\") costumam estar erradas."
+   ],
+   "fontes": [
+    {
+     "titulo": "gov.br - Estratégia Federal de Governo Digital (EFGD)",
+     "url": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/EFGD"
+    },
+    {
+     "titulo": "OCDE - Going Digital in Brazil (2020)",
+     "url": "https://www.oecd.org/en/publications/2020/10/going-digital-in-brazil_532cb108/full-report.html"
+    },
+    {
+     "titulo": "Carta Brasileira para Cidades Inteligentes (versão resumida)",
+     "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/desenvolvimento-urbano-e-metropolitano/projeto-andus/carta-brasileira-para-cidades-inteligentes/VersoResumidadaCarta.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-1",
+    "fgv-sjc-2024-analista-ti-67"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "web-cultura-digital",
+   "status": "revisado",
+   "resumo": "História e evolução da Web e conceitos de **cultura digital**: hipertexto (Ted Nelson), WWW (Tim Berners-Lee, CERN, 1989-1991), Web 1.0 (leitura), Web 2.0 (participação, redes sociais), **Web 3.0 / Web Semântica** (dados compreensíveis por máquinas) e **Web3** (descentralizada, blockchain), além de NFTs e metaverso.",
+   "conteudo": "## Conceitos\n\n- **Hipertexto**: termo cunhado por **Ted Nelson** nos anos 1960 (projeto Xanadu; artigo ACM de 1965) — organização **não linear** de textos interligados. Hipermídia inclui outros meios.\n- **WWW**: criada por **Tim Berners-Lee** no CERN (proposta em 1989), com HTML, HTTP e URL. Internet (infraestrutura de redes, TCP/IP, origem na ARPANET) ≠ Web (serviço sobre a Internet).\n- **Web 1.0**: páginas estáticas, usuário consumidor. **Web 2.0** (termo popularizado por Tim O'Reilly, 2004): conteúdo gerado pelo usuário, colaboração, redes sociais, web como plataforma.\n- **Web 3.0 / Web Semântica** (Berners-Lee/W3C): dados com significado explícito, **legíveis por máquinas** — RDF, OWL, SPARQL, ontologias, *linked data*.\n- **Web3**: termo cunhado em **2014** por **Gavin Wood**, cofundador do Ethereum (originalmente \"Web 3.0\"): internet **descentralizada** baseada em **blockchain**, *smart contracts*, **dApps**, tokens.\n- **NFT (token não fungível)**: token único registrado em blockchain que representa propriedade/autenticidade de um ativo; **não é intercambiável** 1:1 (ao contrário de criptomoedas, que são fungíveis).\n- **Metaverso**: conjunto de espaços virtuais 3D interconectados e persistentes onde usuários interagem (jogar, trabalhar, comerciar); **pode, mas não precisa**, usar blockchain/XR.\n- **Cultura digital**: cibercultura (Pierre Lévy), inteligência coletiva, economia de plataformas, *fake news*, bolhas/algoritmos, inclusão digital, direitos digitais (Marco Civil, LGPD).",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital)**:"
+   ],
+   "pegadinhas": [
+    "**Web 3.0** (semântica, W3C) ≠ **Web3** (descentralizada, blockchain) — a FGV cobra a distinção.",
+    "NFT = **não fungível**; criptomoeda = fungível.",
+    "Ted Nelson → hipertexto; Berners-Lee → WWW; Internet não foi criada por Berners-Lee.",
+    "Metaverso não exige blockchain."
+   ],
+   "fontes": [
+    {
+     "titulo": "W3C - Semantic Web",
+     "url": "https://www.w3.org/standards/semanticweb/"
+    },
+    {
+     "titulo": "Wikipedia - Web3 (Gavin Wood, 2014)",
+     "url": "https://en.wikipedia.org/wiki/Web3"
+    },
+    {
+     "titulo": "CNBC (2022) - What is Web3? Gavin Wood, who coined the term",
+     "url": "https://www.cnbc.com/2022/04/20/what-is-web3-gavin-wood-who-invented-the-word-gives-his-vision.html"
+    },
+    {
+     "titulo": "Ted Nelson (1965) - Complex information processing (ACM)",
+     "url": "https://doi.org/10.1145/800197.806036"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-3",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-4",
+    "fgv-mpgo-2022-analista-informatica-26",
+    "fgv-cgesc-2023-auditor-computacao-tarde-22"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 4,
+    "percentualMateria": 0.12
+   }
+  }
+ ]
+}

@@ -1,0 +1,1428 @@
+{
+ "materia": "governo-transformacao-digital",
+ "questoes": [
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-1",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 1,
+   "topicos": [
+    {
+     "id": "transformacao-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A transformação digital refere-se ao processo de utilização de tecnologias digitais para criar ou modificar processos empresariais, cultura e experiências do cliente, visando a atender às mudanças de mercado e expectativas da sociedade. Nesse contexto, em relação ao impacto da transformação digital nas organizações, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A transformação digital é primariamente focada na automação de processos empresariais existentes, visando reduzir custos operacionais."
+    },
+    {
+     "letra": "B",
+     "texto": "É um conceito aplicável apenas a empresas do setor tecnológico, tendo impacto limitado em setores tradicionais como manufatura, saúde e educação."
+    },
+    {
+     "letra": "C",
+     "texto": "Envolve a reimaginação de como as organizações utilizam tecnologia, pessoas e processos para fundamentalmente mudar o desempenho do negócio."
+    },
+    {
+     "letra": "D",
+     "texto": "Refere-se exclusivamente à adoção de plataformas de mídia social por empresas para melhorar o engajamento com o cliente e a promoção de produtos."
+    },
+    {
+     "letra": "E",
+     "texto": "Limita-se à implementação de novas tecnologias sem considerar mudanças na cultura organizacional ou nos processos de negócios."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-3",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 3,
+   "topicos": [
+    {
+     "id": "web-cultura-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Ted Nelson é uma figura pioneira no campo da tecnologia da informação, conhecido por contribuições visionárias que anteciparam muitos dos conceitos fundamentais da era digital moderna. Na década de 1960, ele cunhou o seguinte termo que descreve uma forma não linear de organizar e acessar informações por intermédio de textos interconectados e outros dados em um sistema de computador:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Processador de Texto."
+    },
+    {
+     "letra": "B",
+     "texto": "Internet."
+    },
+    {
+     "letra": "C",
+     "texto": "Hipertexto."
+    },
+    {
+     "letra": "D",
+     "texto": "World Wide Web."
+    },
+    {
+     "letra": "E",
+     "texto": "Browser."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-4",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 4,
+   "topicos": [
+    {
+     "id": "web-cultura-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No contexto da cultura digital, em especial no que tange às discussões acerca do futuro da Web, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) A Web 3.0, conhecida como Web Semântica, tem como objetivo principal tornar os dados na internet compreensíveis por máquinas, facilitando uma navegação mais eficiente e personalizada para os usuários.\n( ) A Web3, um conceito cunhado por Gavin Wood, co-fundador do Ethereum, consiste em uma nova fase da internet, baseada em tecnologias descentralizadas, como Blockchain e aplicações descentralizadas dApps.\n( ) NFTs (Non-Fungible Tokens) são ativos digitais intercambiáveis que funcionam como criptomoedas, permitindo a troca de itens digitais de igual valor entre usuários dentro de um mercado específico.\n( ) O Metaverso representa um conjunto de espaços virtuais interconectados onde os usuários podem interagir dentro de ambientes tridimensionais, realizar atividades diversas como jogar, trabalhar, e fazer transações comerciais, sendo uma realidade ampliada que pode, mas não necessariamente, utilizar a tecnologia blockchain.\n\nAs afirmações são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – F – F – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "F – V – V – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – F – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – F – V."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-5",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 5,
+   "topicos": [
+    {
+     "id": "iot",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No contexto da Internet das Coisas (IoT), uma abordagem comum para estruturar sistemas é o modelo de três níveis, que organiza a arquitetura de IoT em camadas distintas, cada uma desempenhando funções específicas. Relacione as camadas listadas a seguir com suas respectivas funções.\n1. Sensores\n2. Edge\n3. Cloud\n( ) Coleta de dados físicos para conversão em sinais digitais processáveis.\n( ) Centraliza armazenamento e análise de dados.\n( ) Realiza processamento local de dados.\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 – 2 – 3."
+    },
+    {
+     "letra": "B",
+     "texto": "1 – 3 – 2."
+    },
+    {
+     "letra": "C",
+     "texto": "2 – 1 – 3."
+    },
+    {
+     "letra": "D",
+     "texto": "2 – 3 – 1."
+    },
+    {
+     "letra": "E",
+     "texto": "3 – 1 – 2."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-6",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 6,
+   "topicos": [
+    {
+     "id": "iot",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Na vanguarda da tecnologia da Internet das Coisas (IoT), diversas tecnologias e variados protocolos têm sido desenvolvidos para otimizar a comunicação e o gerenciamento de dispositivos IoT espalhados por todo o globo. Essas tecnologias abrangem desde protocolos de comunicação especializados até sistemas operacionais robustos projetados para atender às necessidades específicas dos dispositivos IoT. Em relação ao tema, avalie se as seguintes afirmações são verdadeiras (V) ou falsas (F).\n( ) Um RTOS é um sistema operacional projetado para aplicações que requerem processamento de dados em tempo real, garantindo tempos de resposta previsíveis para o processamento de tarefas críticas em sistemas embarcados e dispositivos IoT.\n( ) O MQTT é um protocolo de mensageria que emprega um modelo de publicação/assinatura (pub/sub) para otimizar a comunicação entre dispositivos IoT, sendo conhecido por sua leveza e eficiência em ambientes de largura de banda limitada.\n( ) LoRaWAN é uma tecnologia conhecida por seu baixo consumo de energia e capacidade de oferecer altas taxas de dados, o que o torna ideal para aplicações IoT que demandam transmissão intensiva de dados em áreas urbanas densas.\n( ) CoAP é um protocolo de aplicação Web especializado que suporta interações no modelo RESTful entre dispositivos IoT, facilitando a interoperabilidade.\n\nAs afirmações são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – F – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F – F."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – F – V – V."
+    },
+    {
+     "letra": "E",
+     "texto": "F – V – F – V."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-7",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 7,
+   "topicos": [
+    {
+     "id": "iot",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No contexto da Internet das Coisas (IoT), a técnica que possibilita a colaboração de vários dispositivos distribuídos no treinamento de um modelo de inteligência artificial, enquanto mantém os dados sensíveis armazenados localmente em cada dispositivo, é conhecida como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aprendizado Federado."
+    },
+    {
+     "letra": "B",
+     "texto": "Aprendizado Colaborativo."
+    },
+    {
+     "letra": "C",
+     "texto": "Aprendizado Remoto."
+    },
+    {
+     "letra": "D",
+     "texto": "Aprendizado Supervisionado."
+    },
+    {
+     "letra": "E",
+     "texto": "Aprendizado por Reforço."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-19",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 19,
+   "topicos": [
+    {
+     "id": "realidade-estendida",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As tecnologias de Realidade Aumentada (RA) e Realidade Virtual (RV) estão abrindo novas fronteiras em diversas indústrias, desde manufatura até saúde e educação, oferecendo oportunidades sem precedentes para treinamento, manutenção e análise. Considerando as aplicações inovadoras dessas tecnologias, analise as afirmativas a seguir.\nI. Um tablet com um software que utiliza sua câmera para auxiliar na manutenção de equipamentos por meio da sobreposição de um modelo virtual detalhado em cima do equipamento a ser consertado, com vista explodida, é um exemplo de aplicação de Realidade Aumentada (RA).\nII. O uso de ambientes virtuais imersivos para simulação de evacuação em grandes instalações, permitindo que os ocupantes pratiquem rotas de fuga em situações de emergência de forma segura e efetiva, é uma aplicação de Realidade Aumentada (RA) para preparação e resposta a emergências.\nIII. Dispositivos do tipo smart glasses ou óculos inteligentes são considerados dispositivos de Realidade Virtual (RV).\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-20",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 20,
+   "topicos": [
+    {
+     "id": "realidade-estendida",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Com o lançamento do Apple Vision Pro, um dispositivo inovador no espectro de XR (Realidade Estendida), a Apple enfrentou desafios técnicos significativos para assegurar uma experiência de usuário imersiva e confortável. Esse HMD (Head-Mounted Display) avançado, equipado com câmeras externas, permite aos usuários alternar sem esforço entre realidade virtual, mista e aumentada, simplesmente girando um botão. A capacidade de alterar a percepção do ambiente sem induzir desorientação ou desconforto é fundamental, especialmente ao interagir com o mundo real em modo de realidade aumentada. Neste contexto, o aspecto técnico particularmente importante para evitar desorientação ou desconforto, de modo a otimizar o tempo mínimo necessário para que uma alteração na imagem seja percebida pelo olho humano, é a(o)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Latência Fóton-Olho."
+    },
+    {
+     "letra": "B",
+     "texto": "Resolução."
+    },
+    {
+     "letra": "C",
+     "texto": "Campo de Visão."
+    },
+    {
+     "letra": "D",
+     "texto": "Taxa de Atualização."
+    },
+    {
+     "letra": "E",
+     "texto": "Taxa de Quadros."
+    }
+   ],
+   "gabarito": null,
+   "comentario": null,
+   "status": "anulada",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-21",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 21,
+   "topicos": [
+    {
+     "id": "realidade-estendida",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No campo de desenvolvimento de tecnologias para realidade virtual (VR), a seguinte técnica é empregada para otimizar o processamento gráfico, concentrando os recursos de renderização na área da visão onde o olhar do usuário está focado, enquanto reduz a qualidade gráfica nas periferias da visão, resultando em uma experiência de alta qualidade visual com menor demanda computacional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Foveated Rendering."
+    },
+    {
+     "letra": "B",
+     "texto": "Gaze Tracking."
+    },
+    {
+     "letra": "C",
+     "texto": "Ambient Occlusion."
+    },
+    {
+     "letra": "D",
+     "texto": "Raytracing."
+    },
+    {
+     "letra": "E",
+     "texto": "Global Illumination."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-23",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 23,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considerando a Lei nº 14.129, de 29 de março de 2021, que dispõe sobre princípios, regras e instrumentos para o Governo Digital, visando ao aumento da eficiência pública por meio da desburocratização, inovação, e participação do cidadão, analise as afirmações a seguir.\nI. A Lei se aplica aos órgãos da administração pública direta e indireta federal, incluindo os Poderes Executivo, Legislativo e Judiciário, o Tribunal de Contas da União e o Ministério Público da União, podendo ser adotada pelos demais entes federados mediante atos normativos próprios.\nII. O estímulo ao uso das assinaturas eletrônicas nas interações entre órgãos públicos e entre estes e os cidadãos é uma diretriz estabelecida pela Lei.\nIII. Um dos princípios fundamentais do Governo Digital é a desburocratização e a simplificação da relação do poder público com a sociedade, por meio de serviços digitais acessíveis, incluindo o uso de dispositivos móveis.\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-24",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 24,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No contexto do OCDE Toolkit para o projeto Going Digital, que fornece uma análise comparativa entre os países membros e não membros em aspectos cruciais da transformação digital, o Brasil mostra resultados variados em indicadores de liderança, atraso e mudança rápida. Esses indicadores revelam áreas nas quais o Brasil se destaca, tem oportunidades de avançar e aquelas que estão rapidamente melhorando ou piorando. Nesse contexto, analise as afirmações a seguir.\nI. Um dos indicadores de liderança (leading) para o Brasil é o número de jovens programadoras, o que destaca o país como um ambiente promissor para o talento feminino na tecnologia.\nII. Entre os indicadores de liderança (leading), destaca-se a quantidade de cartões SIM M2M (machine-to-machine) por 100 habitantes, sugerindo um significativo de crescimento na adoção de tecnologias IoT.\nIII. O número de cartões SIM M2M por 100 habitantes é reconhecido como indicador de atraso (lagging) e, ao mesmo tempo, um indicador de mudança rápida, indicando um campo de rápida evolução e adaptação às novas tecnologias.\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-25",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 25,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No contexto dos componentes do GovTech Maturity Index (GTMI), avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) O CGSI (Índice de Sistemas Governamentais Centrais) aborda elementos essenciais para uma abordagem integrada de governo, incluindo a nuvem governamental e frameworks de interoperabilidade, destacando a importância de plataformas unificadas.\n( ) O PSDI (Índice de Prestação de Serviços Públicos) avalia a maturidade de portais de serviços públicos online, enfatizando o design centrado no cidadão e a acessibilidade universal, refletindo a importância da facilidade de uso e do acesso equitativo.\n( ) O DCEI (Índice de Engajamento do Cidadão Digital) analisa a participação de cidadãos em redes sociais, empregando dados fechados e APIs para uma integração entre sistemas do governo.\n( ) O GTEI (Índice de Habilitadores GovTech) captura aspectos como estratégia, instituições, leis, regulamentações, habilidades digitais e políticas e programas de inovação, sublinhando os fatores que habilitam e promovem a tecnologia governamental.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – F – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F – F."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – F – V – V."
+    },
+    {
+     "letra": "E",
+     "texto": "F – V – F – V."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": null,
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-36",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 36,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "SIAFI é o Sistema Integrado de Administração Financeira do Governo Federal, o principal instrumento utilizado para registro, acompanhamento e controle da execução orçamentária, financeira e patrimonial do Governo. Para se estabelecer uma conexão segura entre o SIAFI Web e o sistema cliente, faz-se necessária uma Autenticação Mútua entre os sistemas. Para viabilizar esse canal seguro, o sistema cliente deverá possuir um certificado digital",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cac digital A3."
+    },
+    {
+     "letra": "B",
+     "texto": "e-CNPJ A1."
+    },
+    {
+     "letra": "C",
+     "texto": "e-CPF S4."
+    },
+    {
+     "letra": "D",
+     "texto": "e-PF T2."
+    },
+    {
+     "letra": "E",
+     "texto": "equipamento A1."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Governança de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-37",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 37,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A arquitetura ePING define um conjunto mínimo de premissas, políticas e especificações técnicas que regulamentam a utilização da tecnologia de informação e comunicação na interoperabilidade de serviços de Governo Eletrônico. A ePING estabelece que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a publicidade dos dados é uma exceção porque a garantia à privacidade de informação é regra fundamental."
+    },
+    {
+     "letra": "B",
+     "texto": "é prioridade o uso de software proprietário para funções de segurança cibernética."
+    },
+    {
+     "letra": "C",
+     "texto": "é vedado o uso de taxonomias e ontologias visando facilitar o cruzamento de diferentes fontes de informação."
+    },
+    {
+     "letra": "D",
+     "texto": "devem ser adotados, preferencialmente, padrões abertos nas especificações técnicas."
+    },
+    {
+     "letra": "E",
+     "texto": "os padrões estabelecidos são um fator restritivo para inibir alterações de demanda no sistema."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Governança de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-38",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 38,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As recomendações do Modelo de Acessibilidade em Governo Eletrônico (eMAG) permitem que a implementação da acessibilidade digital seja conduzida de forma padronizada, de fácil implementação, coerente com as necessidades brasileiras e em conformidade com os padrões internacionais. De acordo com o eMAG, versão 3.1, é recomendável",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "disponibilizar o bloco de menu antes do bloco de conteúdo principal da página."
+    },
+    {
+     "letra": "B",
+     "texto": "evitar que rolagens, movimentações ou animações sejam disparadas automaticamente sem o controle do usuário."
+    },
+    {
+     "letra": "C",
+     "texto": "criar páginas com atualização automática periódica a cada 30 segundos."
+    },
+    {
+     "letra": "D",
+     "texto": "evitar âncoras que apontem para links que levem direto a um bloco de conteúdo."
+    },
+    {
+     "letra": "E",
+     "texto": "abrir novas janelas para acesso a páginas e serviços sem a solicitação do usuário."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Governança de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-40",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 40,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Decreto no 7579/2011 dispõe sobre o Sistema de Administração dos Recursos de Tecnologia da Informação - SISP, do Poder Executivo federal. O SISP tem por finalidade",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assegurar ao governo federal suporte de informação adequado, dinâmico, confiável e eficaz."
+    },
+    {
+     "letra": "B",
+     "texto": "inibir adaptações dos mecanismos de gestão dos recursos de tecnologia da informação da administração pública federal."
+    },
+    {
+     "letra": "C",
+     "texto": "promover a formação e o treinamento do corpo discente de escolas federais na área de tecnologia da informação."
+    },
+    {
+     "letra": "D",
+     "texto": "estimular o uso indistinto de recursos federais visando à vanguarda tecnológica e a disseminação de informações."
+    },
+    {
+     "letra": "E",
+     "texto": "estorvar aos interessados a obtenção das informações disponíveis, resguardados os aspectos de integridade."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Governança de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-transformacao-digital-53",
+   "prova": "fgv-stn-2024-auditor-ti-transformacao-digital",
+   "numero": 53,
+   "topicos": [
+    {
+     "id": "smart-cities",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No contexto de Sistemas de Informação Geográfica (GIS) e Cidades Inteligentes (Smart Cities), os Gêmeos Digitais Geoespaciais representam uma evolução na modelagem de cidades, proporcionando uma plataforma para simulação, monitoramento e otimização de sistemas urbanos. Essas réplicas virtuais detalhadas permitem análises preditivas e estratégicas. Avalie se as seguintes afirmativas acerca dos Gêmeos Digitais Geoespaciais são verdadeiras (V) ou falsas (F).\n( ) Viabilizam a modelagem e otimização dinâmica de sistemas de mobilidade, ajustando-se em tempo real às variações no comportamento de transporte e na demanda urbana.\n( ) Devido à sua função dinâmica e capacidade de simulação, existe uma necessidade reduzida de atualização frequente dos dados.\n( ) Propiciam a automatização total do planejamento urbano, eliminando a necessidade de intervenção humana nas decisões.\n( ) Diante de eventos extremos como inundações ou ondas de calor, permitem simulações ajudando no desenvolvimento de estratégias proativas de resiliência e adaptação às mudanças climáticas.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – F – F – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – V – F."
+    },
+    {
+     "letra": "C",
+     "texto": "F – V – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – F – V."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – F – V."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Análise de Negócio",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-27",
+   "prova": "fgv-stn-2024-auditor-ti-operacao-infraestrutura",
+   "numero": 27,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No contexto dos sistemas públicos de informação, especialmente o Sistema Integrado de Administração Financeira do Governo Federal (SIAFI) e o Tesouro Direto, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O SIAFI é uma plataforma de negociação de títulos públicos federais para pessoas físicas, enquanto o Tesouro Direto é o sistema responsável pela administração financeira do governo federal."
+    },
+    {
+     "letra": "B",
+     "texto": "Tanto o SIAFI quanto o Tesouro Direto são sistemas exclusivos para o registro e o controle de operações financeiras internacionais do governo brasileiro."
+    },
+    {
+     "letra": "C",
+     "texto": "O SIAFI é o sistema utilizado para registro, acompanhamento e controle da execução orçamentária, financeira e patrimonial do governo federal, enquanto o Tesouro Direto permite a compra e venda de títulos públicos federais por pessoas físicas."
+    },
+    {
+     "letra": "D",
+     "texto": "O Tesouro Direto é um subsistema do SIAFI, utilizado especificamente para a gestão de dívidas públicas municipais e estaduais."
+    },
+    {
+     "letra": "E",
+     "texto": "Ambos, SIAFI e Tesouro Direto, são plataformas de e- commerce do governo federal brasileiro, voltadas exclusivamente para a comercialização de produtos e serviços financeiros."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Gestão de Serviços de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-28",
+   "prova": "fgv-stn-2024-auditor-ti-operacao-infraestrutura",
+   "numero": 28,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em relação à ePING e suas políticas gerais, analise as afirmativas abaixo e assinale a correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente softwares livres ou públicos são permitidos, excluindo softwares proprietários."
+    },
+    {
+     "letra": "B",
+     "texto": "Padrões proprietários são aceitos apenas em soluções de TIC novas, sem exigência de atualização para padrões abertos."
+    },
+    {
+     "letra": "C",
+     "texto": "Serviços eletrônicos devem operar sem coletar dados pessoais, assegurando total privacidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Padrões abertos são preferidos, mas padrões proprietários podem ser usados transitoriamente ou quando não houver alternativa aberta."
+    },
+    {
+     "letra": "E",
+     "texto": "A interoperabilidade é alcançada adotando-se uma única tecnologia padronizada, sem diversificar soluções tecnológicas."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Gestão de Serviços de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-29",
+   "prova": "fgv-stn-2024-auditor-ti-operacao-infraestrutura",
+   "numero": 29,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considerando as diretrizes do e-MAG – Modelo de Acessibilidade em Governo Eletrônico, assinale a opção que descreve corretamente a recomendação para disponibilização de documentos em formatos acessíveis.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Documentos devem ser disponibilizados exclusivamente em formato PDF, garantindo sua visualização padronizada em diferentes dispositivos."
+    },
+    {
+     "letra": "B",
+     "texto": "Arquivos para download devem ser disponibilizados apenas em HTML, sem opções para outros formatos, visando maximizar a compatibilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Documentos disponibilizados no site devem oferecer versões em formatos ODF e PDF, sem necessidade de alternativas acessíveis, pois estes formatos já são considerados universalmente acessíveis."
+    },
+    {
+     "letra": "D",
+     "texto": "Arquivos disponibilizados em PDF deverão contar com uma alternativa em HTML ou ODF, sendo necessário também, informar a extensão e o tamanho do arquivo no texto do link."
+    },
+    {
+     "letra": "E",
+     "texto": "A disponibilização de documentos em qualquer formato é aceitável desde que acompanhada de uma descrição detalhada do conteúdo para usuários que utilizam leitores de tela."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Gestão de Serviços de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-30",
+   "prova": "fgv-stn-2024-auditor-ti-operacao-infraestrutura",
+   "numero": 30,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Com base no Decreto nº 7.579, de 11 de outubro de 2011, que dispõe sobre o Sistema de Administração dos Recursos de Tecnologia da Informação (SISP) do Poder Executivo federal, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) O SISP organiza o planejamento, a coordenação, a organização, a operação, o controle e a supervisão dos recursos de tecnologia da informação exclusivamente nos órgãos e entidades da administração pública federal direta.\n( ) O SISP tem como uma de suas finalidades assegurar ao Governo Federal um suporte de informação adequado, dinâmico, confiável e eficaz.\n( ) Compete ao Órgão Central do SISP a orientação e administração dos processos de planejamento estratégico, coordenação geral e normalização relativos aos recursos de tecnologia da informação abrangidos pelo SISP.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – F."
+    },
+    {
+     "letra": "D",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – V."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Gestão de Serviços de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-sefazam-2022-analista-ti-tarde-17",
+   "prova": "fgv-sefazam-2022-analista-ti-tarde",
+   "numero": 17,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Modelo de Acessibilidade em Governo Eletrônico (eMAG) tem o compromisso de ser o norteador no desenvolvimento e a adaptação de conteúdos digitais do governo federal.\n\nAssinale a opção que indica a recomendação do eMAG, versão 3.1.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Separar os links adjacentes por mais do que simples espaços para que não fiquem confusos."
+    },
+    {
+     "letra": "B",
+     "texto": "Priorizar o uso de tabelas para diagramação e disposição dos elementos na página web."
+    },
+    {
+     "letra": "C",
+     "texto": "Implementar efeitos visuais piscantes, intermitentes ou cintilantes para dar destaque às informações importantes."
+    },
+    {
+     "letra": "D",
+     "texto": "Utilizar apenas a cor como característica sensorial para diferenciar elementos e transmitir informações."
+    },
+    {
+     "letra": "E",
+     "texto": "Apresentar informações de destaque do site ou anúncios de terceiros por meio de pop-ups."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Arquitetura de Desenvolvimento de Software",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-sefazam-2022-analista-ti-tarde-27",
+   "prova": "fgv-sefazam-2022-analista-ti-tarde",
+   "numero": 27,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Dados conectados referem-se a um conjunto de boas práticas para publicação e conexão de dados na Web, usando padrões recomendados pelo W3C. Eles são guiados por princípios conhecidos como “sistema de 5 estrelas”, que classificam, por meio de estrelas, o grau de abertura dos dados.\n\nDados conectados classificados com “3 estrelas” são dados abertos já disponíveis na Internet de maneira",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não estruturada e em formato proprietário."
+    },
+    {
+     "letra": "B",
+     "texto": "estruturada e em formato não proprietário."
+    },
+    {
+     "letra": "C",
+     "texto": "estruturada e em formato proprietário com licença CC."
+    },
+    {
+     "letra": "D",
+     "texto": "semiestruturada e em formato proprietário nos padrões HTML e XML da W3C."
+    },
+    {
+     "letra": "E",
+     "texto": "não estruturada e em formato não proprietário nos padrões RDF e SPARQL da W3C."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Big Data & Analytics",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-sefazam-2022-analista-ti-tarde-63",
+   "prova": "fgv-sefazam-2022-analista-ti-tarde",
+   "numero": 63,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "ePING considera que a interoperabilidade envolve as dimensões técnica, semântica e organizacional.\n\nCom relação à dimensão semântica, analise as afirmativas a seguir.\n\nI. Desenvolvimento e manutenção de ontologias: visa facilitar o cruzamento de dados, quando utilizado por outras organizações da Administração Pública. Devem ser utilizados vocabulários controlados, taxonomias, ontologias e outros métodos de organização e recuperação de informações. Tais recursos podem ser desenvolvidos por especialistas na área específica e os resultados devem ser compartilhados, reaproveitados em repositórios de vocabulários e ontologias de Governo Eletrônico.\n\nII. Desenvolvimento e adoção de padrões de modelagem de dados: deve ser apoiado em notação simples, objetiva e facilmente utilizável. A modelagem deve evidenciar as integrações entre os dados atuais e as integrações necessárias; apoiar as interações do governo em suas diversas secretarias e órgãos; apoiar o alinhamento com os processos de negócios governamentais; promover a melhoria na gestão pública; e servir como regras de portabilidade para o Governo.\n\nIII. Garantia à privacidade de informação: deve se adotar políticas públicas que promovam a incorporação do conceito Open Data de modo a orientar e assegurar, quando necessário, total privacidade de dados na incorporação de processos de disponibilização dos dados públicos, permitir a transparência adequada e melhor uso pela sociedade, alinhada com as diretrizes específicas da arquitetura ePING para ampliar a interação do Governo Eletrônico com a sociedade.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III, apenas."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Sistemas Distribuídos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-sjc-2024-analista-ti-54",
+   "prova": "fgv-sjc-2024-analista-ti",
+   "numero": 54,
+   "topicos": [
+    {
+     "id": "iot",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O gerenciamento de API é uma atividade crítica em aplicações IoT (Internet of Things) e pode demandar a contratação de uma plataforma de gerenciamento híbrida e multinuvem.\n\nNeste contexto, tem sido amplamente utilizados os protocolos de comunicação: REST (Representational State Transfer) e MQTT (Message Queue Telemetry Transport).\n\nIdentifique o serviço do AZURE que usa o protocolo MQTT, para implementar um MQTT Broker, como base para a camada de mensagens:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Azure MQTT Broker"
+    },
+    {
+     "letra": "B",
+     "texto": "Azure IoT Edge"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure IoT Broker"
+    },
+    {
+     "letra": "D",
+     "texto": "Azure Mosquitto"
+    },
+    {
+     "letra": "E",
+     "texto": "Azure IoT MQ"
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-sjc-2024-analista-ti-67",
+   "prova": "fgv-sjc-2024-analista-ti",
+   "numero": 67,
+   "topicos": [
+    {
+     "id": "transformacao-digital",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Associe as atividades da gestão da mudança organizacional listadas a seguir a aspectos que elas ajudam a obter.\n\nI. Criação de um senso de urgência.\n\nII. Comunicação.\n\nIII. Gestão de patrocinadores.\n\nIV. Empoderamento.\n\n( ) Objetivos claros e relevantes.\n\n( ) Boa vontade dos participantes.\n\n( ) Liderança forte e comprometida.\n\n( ) Participantes preparados.\n\nA associação correta, na ordem apresentada, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 – 3 – 4 – 1."
+    },
+    {
+     "letra": "B",
+     "texto": "1 – 3 – 2 – 4."
+    },
+    {
+     "letra": "C",
+     "texto": "2 – 1 – 4 – 3."
+    },
+    {
+     "letra": "D",
+     "texto": "1 – 4 – 3 – 2."
+    },
+    {
+     "letra": "E",
+     "texto": "1 – 2 – 3 – 4."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-seplagniteroi-2024-appgg-ti-47",
+   "prova": "fgv-seplagniteroi-2024-appgg-ti",
+   "numero": 47,
+   "topicos": [
+    {
+     "id": "smart-cities",
+     "confianca": 0.9
+    },
+    {
+     "id": "iot",
+     "confianca": 0.8
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As cidades inteligentes estão utilizando a Internet das Coisas (IoT) para integrar e otimizar serviços urbanos, como transporte, saúde, segurança e gestão de recursos.\n\nA IoT permite o monitoramento e a automatização de diversos processos, gerando dados em tempo real para apoiar decisões mais eficientes. No entanto, a implantação da IoT enfrenta desafios como a segurança dos dados, a interoperabilidade entre diferentes sistemas e a necessidade de uma infraestrutura de conectividade robusta.\n\nConsiderando os benefícios e desafios da IoT em cidades inteligentes, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um dos principais desafios na implementação da IoT é garantir a segurança dos dados, pois a interconectividade dos dispositivos aumenta os riscos de ataques cibernéticos, mas a coleta de dados sobre transporte em tempo real pode melhorar a mobilidade urbana."
+    },
+    {
+     "letra": "B",
+     "texto": "A IoT proporciona uma conectividade que permite a integração total de sistemas de transporte, saúde e segurança, sem apresentar riscos significativos em relação à segurança dos dados coletados."
+    },
+    {
+     "letra": "C",
+     "texto": "A utilização da IoT melhora a eficiência dos serviços urbanos, mas a falta de interoperabilidade entre os sistemas integrados impede que diferentes dispositivos conectados compartilhem dados em tempo real."
+    },
+    {
+     "letra": "D",
+     "texto": "Um dos principais benefícios da IoT é a capacidade de eliminar totalmente a necessidade de infraestrutura física de conectividade, substituindo-a por redes de sensores de baixo custo que operam sem interrupções."
+    },
+    {
+     "letra": "E",
+     "texto": "A IoT permite a otimização de recursos, como o uso eficiente de energia, mas o aumento no consumo de dados limita significativamente a capacidade dos dispositivos de fornecer informações em tempo real."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos de TI",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-mpu-2025-analista-suporte-infraestrutura-70",
+   "prova": "fgv-mpu-2025-analista-suporte-infraestrutura",
+   "numero": 70,
+   "topicos": [
+    {
+     "id": "iot",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Uma montadora de automóveis está trabalhando em sua linha de produção para instalar sensores em seus veículos que possam detectar falhas iminentes dos seus equipamentos nos veículos que já estão nas ruas, alertando e informando aos motoristas com detalhes e recomendações. Os estados desses sensores vão se modificando conforme o veículo se desloca pelas ruas. O gerenciamento dessa mudança de contexto a ser feita pelo veículo é uma característica fundamental do sistema IoT elencada na opção:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "segurança;"
+    },
+    {
+     "letra": "B",
+     "texto": "interconectividade;"
+    },
+    {
+     "letra": "C",
+     "texto": "heterogeneidade;"
+    },
+    {
+     "letra": "D",
+     "texto": "mudanças dinâmicas;"
+    },
+    {
+     "letra": "E",
+     "texto": "conectividade."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-analista-sistemas-56",
+   "prova": "fgv-alema-2023-analista-sistemas",
+   "numero": 56,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Seggundo o eMAG - Modelo de Acessibilidade em Governo Eletrônico, Versão 3.1, o processo para desenvolver um sítio acessível é realizado em três passos. Em relação ao tema, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) Seguir os padrões Web:\n\nPara criar um ambiente online efetivamente acessível é necessário, primeiramente, que o código esteja dentro dos padrões Web internacionais definidos pelo W3C, devendo estar em conformidade com as normas HTML, XML, XHTML e CSS, seguindo as regras de formatação sintática. Além disso, é importante que o código seja semanticamente correto, cada elemento seja utilizado de acordo com um significado apropriado, valor e propósito.\n( ) Seguir as diretrizes ou recomendações de acessibilidade: As diretrizes explicam como tornar o conteúdo Web acessível a todas as pessoas, destinando-se aos criadores de conteúdo Web ou mídias sociais e aos programadores de ferramentas para criação de conteúdo. Sendo que a principal documentação nessa área é a WAI (Web Accessibility Initiative), desenvolvida pelo consórcio W3C a partir da criação do WCAG (Web Content Accessibility Guidelines), contendo as recomendações de acessibilidade para conteúdo Web.\n( ) Realizar avaliações de usabilidade, navegabilidade e compatibilidade: Após a construção do ambiente online de acordo com os padrões Web e as diretrizes de acessibilidade, é necessário testá-lo para garantir sua acessibilidade. No caso dos padrões Web, não se recomenda o uso validadores automáticos. Em relação às diretrizes de acessibilidade, é necessário realizar, inicialmente, uma validação manual que ajudam a determinar se um sítio respeitou ou não as recomendações de usabilidade e navegabilidade, gerando um relatório de erros.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – F."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "E",
+     "texto": "F – V – F."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-mpgo-2022-analista-informatica-26",
+   "prova": "fgv-mpgo-2022-analista-informatica",
+   "numero": 26,
+   "topicos": [
+    {
+     "id": "web-cultura-digital",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Os mecanismos de busca na Internet adquiriram uma enorme importância em qualquer tipo de atividade. Nesse contexto, analise o texto de busca usado numa busca no Google.\n\nembrapa -estatuto filetype:PDF\n\nAssinale o objeto dessa busca.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Documentos do tipo PDF contendo o termo “embrapa” que contenham obrigatoriamente a palavra “estatuto”."
+    },
+    {
+     "letra": "B",
+     "texto": "Documentos do tipo PDF contendo o termo “embrapa” que não contenham a palavra “estatuto”."
+    },
+    {
+     "letra": "C",
+     "texto": "Documentos do tipo PDF, localizados num site cujo nome contenha a palavra “embrapa”, que contenham a palavra “estatuto”."
+    },
+    {
+     "letra": "D",
+     "texto": "Documentos de qualquer tipo de arquivo contendo o termo “embrapa”, com ênfase na palavra “estatuto”, convertido para PDF."
+    },
+    {
+     "letra": "E",
+     "texto": "Documentos de qualquer tipo de arquivo contendo o termo “embrapa”, num site cujo nome contenha a palavra “estatuto”, convertido para PDF."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Noções de Informática",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcepe-2025-auditor-ti-17",
+   "prova": "fgv-tcepe-2025-auditor-ti",
+   "numero": 17,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.7
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Para a realização de um relatório solicitado por uma instituição particular, foram utilizados dados relativos ao Cadastro de Imóveis Rurais (CAFIR), que é administrado pela Secretaria Especial da Receita Federal do Brasil (RFB).\n\nO processamento foi realizado, em julho de 2025, pela equipe de Análise e Mineração de Dados, a qual verificou que a base contém informações relativas ao imóvel rural, seu titular e, se for o caso, seus condôminos e compossuidores.\n\nNa metodologia do relatório consta que as informações foram legalmente obtidas em fonte oficial digital, sendo que: possuem formato padronizado (CSV e PDF) e a licença Creative Commons Attribution para utilização; foram catalogados em 29/12/2021; e possuem atualização trimestral, tendo sido as últimas alterações processadas nos metadados em 04/11/2024 e no arquivo em 04/10/2024.\n\nCom relação a essa base de informações, é correto afirmar que se trata de um conjunto de dados:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não abertos, tendo sua coleta restrita, pois nem todos os dados públicos têm vocação para serem dados abertos."
+    },
+    {
+     "letra": "B",
+     "texto": "abertos e desatualizados, com permissão de ser livremente utilizado para tratamento, podendo conter exigências que visem preservar sua integridade e disponibilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "abertos e atualizados, com permissão de serem livremente modificados e armazenados em mídias externas."
+    },
+    {
+     "letra": "D",
+     "texto": "não abertos, com permissão de ser utilizado para visualização, mas com restrição de compartilhamento, pois nem todos os dados públicos têm vocação para serem dados abertos."
+    },
+    {
+     "letra": "E",
+     "texto": "abertos e desatualizados, com permissão de serem livremente acessados, que podem necessitar de emprego de técnicas para pré-processamento de dados."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Noções de Análise de Dados e de Inteligência Artificial",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcepe-2025-analista-ti-19",
+   "prova": "fgv-tcepe-2025-analista-ti",
+   "numero": 19,
+   "topicos": [
+    {
+     "id": "governo-digital",
+     "confianca": 0.8
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Dados abertos são um tema de crescente importância no serviço público. Um analista do TCE-PE estava apresentando para seus colegas de repartição as três normas fundamentais dos dados abertos preconizados pela Open Knowledge Foundation.\n\nNesse contexto, avalie se as seguintes ações devem ser realizadas e assinale (V) para verdadeira ou (F) para falsa.\n\n( ) Disponibilidade e acesso: os dados devem estar disponíveis como um todo e sob custo não maior que um custo razoável de reprodução e, preferencialmente, devem ser possíveis de serem baixados pela Internet. Os dados devem também estar disponíveis de uma forma conveniente e modificável.\n\n( ) Reuso e redistribuição: os dados devem ser disponibilizados com termos que autorizem sua reutilização e redistribuição, inclusive permitindo sua integração com outros conjuntos de dados.\n\n( ) Uso ético e seguro: todos os usuários de dados devem ser devidamente identificados e ter condições de utilizar, reutilizar e armazenar os dados com segurança. É fundamental garantir a não discriminação por gênero, área de atuação, identidade pessoal, pertencimento a grupos sociais ou vínculo com órgãos governamentais.\n\nAs ações são, na ordem apresentada,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "B",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "E",
+     "texto": "V – V – F."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Noções de Análise de Dados e de Inteligência Artificial",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-cgesc-2023-auditor-computacao-tarde-22",
+   "prova": "fgv-cgesc-2023-auditor-computacao-tarde",
+   "numero": 22,
+   "topicos": [
+    {
+     "id": "web-cultura-digital",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Comitê Gestor da Internet no Brasil (CGI.BR) foi criado em 1995 com o objetivo de promover a governança democrática e o desenvolvimento sustentável da Internet no país.\n\nO Decreto nº 4.829/2003, por sua vez, é uma lei que trata da neutralidade da rede e regula o acesso à Internet no Brasil.\n\nSobre o Comitê Gestor da Internet (CGI.BR) e o Decreto nº 4.829/2003 no Brasil, analise as afirmativas a seguir.\n\nI. O CGI.BR é uma autoridade reguladora responsável por estabelecer e garantir a implementação de políticas públicas de governança da Internet no Brasil.\n\nII. O Decreto nº 4.829/2003 é uma lei que trata da proteção de dados pessoais e de privacidade online.\n\nIII. O CGI.BR é composto por representantes de governo, empresas privadas e sociedade civil\n\nIV. O CGI.BR promove a participação da sociedade civil nas decisões que afetam a rede.\n\nEstão corretas as afirmativas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II, III e IV."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos – Ciências da Computação",
+   "textoBase": null
+  }
+ ]
+}

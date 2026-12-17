@@ -1,0 +1,770 @@
+[
+ {
+  "id": "fgv-tcego-2024-analista-ti-95",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma instituição federal está em processo de modernização de seu sistema de informações e necessita adquirir novos servidores de alta capacidade. O setor de TI realizou estudos preliminares e definiu especificações técnicas detalhadas que apenas uma marca específica de servidores atende. Considerando a Lei nº 14.133/2021, o setor de compras, para a aquisição destes servidores, deve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "realizar licitação na modalidade concorrência, permitindo a participação de várias marcas para assegurar a obtenção de propostas competitivas."
+   },
+   {
+    "letra": "B",
+    "texto": "efetuar uma dispensa de licitação, uma vez que a especificação detalhada restringe a aquisição à marca única, caracterizando fornecedor exclusivo."
+   },
+   {
+    "letra": "C",
+    "texto": "proceder com a inexigibilidade de licitação devido à especificação técnica que justifica a escolha de uma única marca, evitando a competição."
+   },
+   {
+    "letra": "D",
+    "texto": "solicitar autorização judicial para adquirir diretamente do fornecedor sem necessidade de licitação, dado o caráter exclusivo da especificação."
+   },
+   {
+    "letra": "E",
+    "texto": "realizar um pregão eletrônico com indicação de marca no edital para garantir a compatibilidade com o sistema atual da instituição."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "Atenção: o gabarito oficial é inexigibilidade, mas o art. 74, §1º, da Lei 14.133/2021 veda a preferência por marca específica."
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-97",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um edital especificou a necessidade de apresentação de certificações técnicas relevantes e amostras dos produtos ofertados. Ao avaliar as propostas de licitação, a comissão deve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "desconsiderar amostras cujas certificações técnicas não estejam de acordo com as normas internacionais vigentes, mesmo se as amostras atenderem às especificações do edital."
+   },
+   {
+    "letra": "B",
+    "texto": "priorizar propostas que incluam amostras e certificações mesmo que a documentação relevante da empresa esteja incompleta."
+   },
+   {
+    "letra": "C",
+    "texto": "aceitar propostas que apresentem certificações técnicas mesmo que as amostras não sejam entregues dentro do prazo estabelecido pelo edital."
+   },
+   {
+    "letra": "D",
+    "texto": "verificar a validade e a relevância das certificações técnicas apresentadas e a conformidade das amostras com as especificações técnicas requeridas no edital."
+   },
+   {
+    "letra": "E",
+    "texto": "ignorar a apresentação de amostras se as certificações técnicas demonstrarem superioridade tecnológica explícita em relação às outras propostas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-98",
+  "topicos": [
+   {
+    "id": "gestao-contratos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante a execução de um contrato de prestação de serviços de TI, celebrado por uma autarquia federal, observou-se que o fornecedor não está cumprindo com os níveis estabelecidos nas Cláusulas de Nível de Serviço (SLA). Para resolver o problema, a administração deve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "emitir notificação formal ao fornecedor para que seja realizada uma auditoria técnica imediata e ajustes necessários."
+   },
+   {
+    "letra": "B",
+    "texto": "cancelar imediatamente o contrato, sem aviso formal, com aplicação de penalidades, visto que o serviço não atende às expectativas."
+   },
+   {
+    "letra": "C",
+    "texto": "cancelar o contrato com o fornecedor para evitar mais consequências, uma vez que as métricas de SLA são apenas diretrizes, não obrigatórias."
+   },
+   {
+    "letra": "D",
+    "texto": "reportar e aguardar que as falhas, para maior eficácia e esperar que sejam ajustadas no próximo ciclo de renovação contratual automática."
+   },
+   {
+    "letra": "E",
+    "texto": "reduzir o pagamento proporcionalmente ao período não conforme, independente do contrato, com comunicação formal ao fornecedor."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-99",
+  "topicos": [
+   {
+    "id": "gestao-contratos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa pública contratou serviços de desenvolvimento de software, estabelecendo no contrato cláusulas de nível de serviço (SLA) com penalidade e especificações claras sobre o produto final, assim como condições para o seu aceite. Ao final do prazo, a empresa percebeu que o produto final não atendia integralmente às especificações técnicas acordadas. Visando proteger os interesses da empresa e o funcionamento do software, indique a medida correta que protege os interesses da empresa e o funcionamento do software.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Dispensar o pagamento de penalidades, considerando que houve bastante trabalho feito pela contratada, e esperar uma nova versão."
+   },
+   {
+    "letra": "B",
+    "texto": "Exigir a revisão do produto sem custos adicionais, baseando-se nas cláusulas de nível de serviço estipuladas."
+   },
+   {
+    "letra": "C",
+    "texto": "Celebrar novos termos aditivos para nova versão do software, independente do aceite da contratada, para estender o prazo, visto que houve esforço por parte da contratada."
+   },
+   {
+    "letra": "D",
+    "texto": "Aceitar o produto como está, evitando conflitos judiciais e futuras complicações administrativas."
+   },
+   {
+    "letra": "E",
+    "texto": "Rescindir o contrato imediatamente, aplicando as máximas penalidades possíveis devido ao não cumprimento das especificações."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-100",
+  "topicos": [
+   {
+    "id": "gestao-contratos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um certo fiscal de contratos da administração pública exerce vários papéis e funções. Considerando o tema, é correto que se deve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "representar a contratada nas negociações com a administração pública, garantindo a adequação dos termos contratuais às necessidades da contratante."
+   },
+   {
+    "letra": "B",
+    "texto": "aplicar diretamente penalidades e sanções administrativas à contratada em caso de execução inadequada do contrato."
+   },
+   {
+    "letra": "C",
+    "texto": "receber e aceite dos bens e serviços, não participando das etapas anteriores de acompanhamento da execução contratual."
+   },
+   {
+    "letra": "D",
+    "texto": "acompanhar a execução contratual, registrando e notificando irregularidades à autoridade competente, para as devidas providências."
+   },
+   {
+    "letra": "E",
+    "texto": "elaborar sanções a ser aplicadas nas irregularidades encontradas durante a execução contratual."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-39",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No processo de contratação de soluções de tecnologia da informação e comunicação disciplinado pela instrução normativa SGD/ME nº 94, de 23 de dezembro de 2022, é permitido",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estabelecer vínculo de subordinação com funcionário de empresa prestadora de serviço terceirizado."
+   },
+   {
+    "letra": "B",
+    "texto": "indicar pessoas expressamente nominadas para executar direta ou indiretamente o objeto contratado."
+   },
+   {
+    "letra": "C",
+    "texto": "aceitar declarações emitidas pela empresa proponente afirmando que seu próprio produto é exclusivo no mercado."
+   },
+   {
+    "letra": "D",
+    "texto": "elaborar estudo técnico preliminar da contratação para definir as necessidades de negócio e tecnológicas."
+   },
+   {
+    "letra": "E",
+    "texto": "definir forma de pagamento mediante exclusivo reembolso dos salários pagos."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-31",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da Instrução Normativa SGD/ME nº 94/2022, analise as afirmativas a seguir.\nI. As contratações de soluções de TIC devem estar em consonância com o PDTIC do órgão ou entidade integrante do SISP.\nII. As contratações de TIC devem seguir as fases de planejamento da contratação, seleção do fornecedor e gestão do contrato.\nIII. A realização de uma audiência pública é obrigatória para todas as contratações de TIC, a fim de coletar feedback do público sobre o Termo de Referência.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-32",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No processo inicial de planejamento para a contratação em Tecnologia da Informação e Comunicação (TIC), destaca-se a importância de um documento preliminar. Esse documento, fundamental para definir o interesse público envolvido, identificar a solução adequada e estabelecer a base para a elaboração do Termo de Referência é denominado",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Plano de Necessidades de TIC."
+   },
+   {
+    "letra": "B",
+    "texto": "Plano Diretor de TIC (PDTIC)."
+   },
+   {
+    "letra": "C",
+    "texto": "Estudo de Viabilidade Técnica e Econômica."
+   },
+   {
+    "letra": "D",
+    "texto": "Estudo Técnico Preliminar."
+   },
+   {
+    "letra": "E",
+    "texto": "Análise de Risco de Contratação."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-33",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando as diretrizes da Instrução Normativa SGD/ME nº 94 para a contratação de serviços em nuvem, analise as seguintes afirmações:\nI. A contratação de serviços em nuvem está restrita a fornecedores nacionais, como parte das políticas de segurança nacional e proteção de dados.\nII. As contratações de serviços em nuvem pelos órgãos e entidades do SISP devem aderir às normas de segurança publicadas pelo Gabinete de Segurança Institucional da Presidência da República (GSI/PR), garantindo a conformidade com os padrões de segurança da informação.\nIII. Órgãos e entidades devem priorizar a criação, ampliação ou renovação de infraestrutura de centro de dados exclusivamente por meio de serviços em nuvem, sem a necessidade de avaliação técnica prévia para justificar outras formas de implementação.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-34",
+  "topicos": [
+   {
+    "id": "gestao-contratos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com a Instrução Normativa SGD/ME nº 94/2022, o acompanhamento e a fiscalização de contratos de Tecnologia da Informação (TI) envolvem uma equipe dedicada a garantir a conformidade e a entrega dos serviços conforme o acordado. Esta equipe desempenha papéis específicos, cada um com responsabilidades distintas no processo de fiscalização. Nesse contexto, analise as afirmativas a seguir.\nI. O Gestor do Contrato deve ser obrigatoriamente um servidor da área de TI com conhecimento técnico específico da solução contratada.\nII. O preposto é o representante da contratada, responsável por acompanhar a execução do contrato e atuar como interlocutor principal junto à contratante.\nIII. O Fiscal Técnico do Contrato é o servidor representante da área requisitante da solução, indicado pela autoridade competente para fiscalizar o contrato do ponto de vista de negócio e funcional da solução.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-35",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Instrução Normativa SGD/ME nº 94/2022 especifica criteriosamente quais elementos são reconhecidos como recursos de Tecnologia da Informação e Comunicação (TIC) e quais não se enquadram nessa categoria. Analise os itens listados a seguir e assinale (S) para os que corretamente identificam os que são considerados recursos de TIC e (N) para os que não são assim considerados, conforme estabelecido pela referida Instrução Normativa.\n( ) Computação em Nuvem\n( ) VoIP\n( ) Circuito Fechado de TV – CFTV\n( ) Dispositivos IoT\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "S – S – N – S."
+   },
+   {
+    "letra": "B",
+    "texto": "S – N – N – S."
+   },
+   {
+    "letra": "C",
+    "texto": "S – N – N – N."
+   },
+   {
+    "letra": "D",
+    "texto": "N – S – S – N."
+   },
+   {
+    "letra": "E",
+    "texto": "N – N – S – S."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-78",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma auditoria de um contrato de licenciamento de software por prazo determinado, o Auditor fiscaliza a aplicação de sanções devido ao descumprimento reiterado de Indicadores de Nível de Serviço (SLA). De acordo com a Nova Lei de Licitações (Lei nº 14.133/2021), a sanção que impede o contratado de licitar ou contratar no âmbito da Administração Pública direta e indireta de todos os entes federativos por até 5 anos é a(o)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "advertência escrita."
+   },
+   {
+    "letra": "B",
+    "texto": "multa moratória."
+   },
+   {
+    "letra": "C",
+    "texto": "impedimento de licitar e contratar."
+   },
+   {
+    "letra": "D",
+    "texto": "declaração de inidoneidade para licitar ou contratar."
+   },
+   {
+    "letra": "E",
+    "texto": "suspensão temporária de participação."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-39",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Instrução Normativa SLTI/MP nº 4/2010 dispõe sobre o processo de contratação de soluções de tecnologia da informação pelos órgãos e entidades integrantes do SISP.\n\nSegundo esta normativa, o processo de contratação permite",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "prever em edital a remuneração dos funcionários da contratada."
+   },
+   {
+    "letra": "B",
+    "texto": "reembolsar despesas com transporte e hospedagem que são de responsabilidade da contratada."
+   },
+   {
+    "letra": "C",
+    "texto": "indicar pessoas para compor o quadro funcional da contratada."
+   },
+   {
+    "letra": "D",
+    "texto": "incluir no termo de referência a justificativa para contratação e o cronograma físico-financeiro."
+   },
+   {
+    "letra": "E",
+    "texto": "exigir que os fornecedores apresentem, em seus quadros, funcionários certificados antes da contratação."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-53",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Instrução Normativa (IN) SEGES/ME nº 65 / 2021, foi emitida pela Secretaria de Gestão (SEGES) do Ministério da Economia e estabeleceu as diretrizes e os procedimentos para a contratação de soluções de Tecnologia da Informação e Comunicação (TIC).\n\nSeu principal objetivo é garantir que as contratações de TIC sejam feitas de maneira eficiente, transparente e em conformidade com os interesses públicos e a legislação vigente.\n\nConforme a IN SEGES/ME nº 65 / 2021, assinale a opção que apresenta o aspecto obrigatório para garantir a adequação das contratações de TIC.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A contratação de softwares exclusivamente de código aberto."
+   },
+   {
+    "letra": "B",
+    "texto": "A obrigatoriedade de consulta a fornecedores internacionais."
+   },
+   {
+    "letra": "C",
+    "texto": "O uso de indicadores de desempenho (KPIs) para monitoramento."
+   },
+   {
+    "letra": "D",
+    "texto": "A contratação de fornecedores locais sem licitação."
+   },
+   {
+    "letra": "E",
+    "texto": "O uso de apenas uma modalidade de contratação para todos os serviços."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-46",
+  "topicos": [
+   {
+    "id": "gestao-contratos",
+    "confianca": 0.85
+   },
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a jurisprudência do Tribunal de Contas da União (TCU) aplicável à avaliação de contratos de Tecnologia da Informação (TI), avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) O processo de capacitação dos servidores designados como fiscais e gestores de contratos de TI tem como objetivo assegurar que possuam a qualificação técnica necessária para o desempenho de suas funções, sendo de responsabilidade do titular da unidade de TI e da autoridade competente da área administrativa o risco decorrente da indicação e designação de servidores não capacitados para a fiscalização técnica e administrativa desses contratos.\n\n( ) O procedimento de designação de fiscais e gestores de contratos de TI deve, obrigatoriamente, distribuir aleatoriamente o quantitativo de contratos de TI sob responsabilidade de cada fiscal e gestor, mesmo que resulte em atribuição de tarefa de forma desbalanceada, para evitar favoritismos.\n\n( ) A quantificação ou estimativa prévia do volume de serviços a ser contratado deve ser devidamente justificada no processo de planejamento da contratação, por meio de documento que demonstre a relação entre a demanda prevista e a quantidade a ser contratada, em observância ao princípio da motivação, considerando que o volume de serviços licitado determina a capacidade operacional exigida da empresa contratada e, consequentemente, o porte das empresas aptas a participar da licitação.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-48",
+  "topicos": [
+   {
+    "id": "gestao-contratos",
+    "confianca": 0.9
+   },
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante auditoria realizada pelo TCE-PE em contrato de desenvolvimento e sustentação de sistemas de uma autarquia estadual, constatou-se que a remuneração era calculada em Unidades de Serviço Técnico (UST), utilizadas no contrato para quantificar os serviços técnicos executados.\n\nA análise do contrato e dos pagamentos revelou que\n\n• a UST era definida apenas como “unidade representativa do esforço técnico”, sem critérios objetivos para sua quantificação;\n\n• não havia catálogo de serviços, fatores de complexidade ou memória de cálculo dos quantitativos;\n\n• os relatórios mensais registravam principalmente as horas e a disponibilidade dos profissionais alocados;\n\n• não existiam critérios objetivos de aceite nem vinculação dos pagamentos a entregas ou níveis de serviço;\n\n• os valores mensais pagos permaneciam praticamente constantes, independentemente da quantidade de demandas concluídas.\n\nPara a auditoria, foram adotados como critérios a objetividade e a mensurabilidade da unidade de serviço, a rastreabilidade entre a demanda, a execução, o aceite e o pagamento, bem como a vinculação da remuneração aos serviços efetivamente prestados.\n\nDiante das constatações apresentadas, assinale a conclusão mais adequada em relação aos critérios adotados pela auditoria.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A sistemática não atende aos critérios adotados, pois a utilização de UST é vedada nos contratos estaduais de desenvolvimento e sustentação."
+   },
+   {
+    "letra": "B",
+    "texto": "A sistemática atende aos critérios adotados, pois as horas registradas e a disponibilidade da equipe comprovam suficientemente a execução."
+   },
+   {
+    "letra": "C",
+    "texto": "A sistemática atende aos critérios adotados, desde que os pagamentos permaneçam dentro dos valores estimados para a contratação."
+   },
+   {
+    "letra": "D",
+    "texto": "A sistemática não atende aos critérios adotados, pois faltam medição objetiva e vínculo verificável entre execução, aceite e pagamento."
+   },
+   {
+    "letra": "E",
+    "texto": "A sistemática deixa de atender aos critérios adotados somente quando os pagamentos ultrapassam o valor global do contrato."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-52",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.85
+   },
+   {
+    "id": "gestao-contratos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão estadual planeja três contratações de serviços de TI.\n\nContrato X: desenvolvimento de um novo sistema, cujo tamanho deverá ser medido pelas funcionalidades reconhecidas pelo usuário, de modo independente da linguagem de programação e da tecnologia utilizadas.\n\nContrato Y: execução de serviços técnicos variados, previamente descritos em catálogo, com critérios objetivos de complexidade, esforço e comprovação das entregas realizadas.\n\nContrato Z: suporte contínuo à infraestrutura, com equipe permanentemente disponível, sendo a remuneração ajustada conforme o cumprimento de indicadores de disponibilidade, tempo de atendimento e qualidade do serviço.\n\nConsiderando os modelos de dimensionamento previstos para contratos de TI, os modelos mais adequados aos contratos X, Y e Z são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Pontos de Função, Unidade de Serviço Técnico e Posto de Trabalho baseado em níveis de serviço."
+   },
+   {
+    "letra": "B",
+    "texto": "Pontos de Função, Posto de Trabalho baseado em níveis de serviço e Unidade de Serviço Técnico."
+   },
+   {
+    "letra": "C",
+    "texto": "Posto de Trabalho baseado em níveis de serviço, Unidade de Serviço Técnico e Pontos de Função."
+   },
+   {
+    "letra": "D",
+    "texto": "Unidade de Serviço Técnico, Pontos de Função e Posto de Trabalho baseado em níveis de serviço."
+   },
+   {
+    "letra": "E",
+    "texto": "Unidade de Serviço Técnico, Posto de Trabalho baseado em níveis de serviço e Pontos de Função."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-56",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Secretaria de Administração do Estado de Santa Catarina pretende realizar licitação para a contratação de empresa para prestação de serviços especializados de data center e licenciamento de software. De acordo com o estudo técnico especializado, o serviço a ser contratado é comum, com padrões de desempenho e de qualidade objetivamente verificáveis.\n\nSalienta-se que a Administração Pública Estadual, com base em parecer da procuradoria, adotará a Lei nº 14.133/21 no procedimento licitatório.\n\nDiante da situação narrada, com base na Lei nº 14.133/21, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Caracterizado o serviço como comum, a modalidade de licitação obrigatória será o pregão, cujo critério de julgamento será necessariamente o de menor preço."
+   },
+   {
+    "letra": "B",
+    "texto": "Por expressa previsão legal, as licitações para a contração de serviços de tecnologia da informação devem seguir a modalidade de concorrência."
+   },
+   {
+    "letra": "C",
+    "texto": "Caso seja demonstrado que o objeto da licitação da Secretaria de Administração possua padrões de desempenho e qualidade que possam ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado, a modalidade deverá ser o pregão."
+   },
+   {
+    "letra": "D",
+    "texto": "Na execução indireta de serviços de tecnologia da informação, o regime contratual deverá ser o da contratação semi-integrada."
+   },
+   {
+    "letra": "E",
+    "texto": "Nas contratações de prestação de serviço especializado de data center, não se admite a contratação de mais de uma empresa para executar o mesmo serviço."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-57",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Secretaria da Casa Civil do Estado de Santa Catarina elabora esboço de edital de licitação na modalidade concorrência com o respectivo termo de referência para a contratação de serviço de tecnologia da informação. O objeto da licitação é a automação dos processos administrativos disciplinares, dos processos fiscais e da execução da folha de pagamento. Assim, haverá a contratação de mais de uma solução de Tecnologia da Informação e Comunicação – TIC, visto que os procedimentos administrativos são distintos.\n\nSabendo que a Secretaria seguirá a Instrução Normativa nº 1, de 4 de abril de 2019, do Ministério da Economia, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Como o objeto é a solução de tecnologia da informação e comunicação, não será possível a substituição do projeto básico pelo termo de referência."
+   },
+   {
+    "letra": "B",
+    "texto": "A modalidade de licitação adequada para a contratação de solução de tecnologia da informação e comunicação – TIC – é o diálogo competitivo."
+   },
+   {
+    "letra": "C",
+    "texto": "O edital da Secretaria da Casa Civil do Estado de Santa Catarina deverá exigir que os fornecedores apresentem, em seus quadros, funcionários capacitados ou certificados para o fornecimento da solução, antes da contratação."
+   },
+   {
+    "letra": "D",
+    "texto": "A Secretaria da Casa Civil do Estado de Santa Catarina deverá estabelecer no edital o teto máximo remuneratório dos funcionários da empresa contratada."
+   },
+   {
+    "letra": "E",
+    "texto": "O esboço de edital da Secretaria da Casa Civil do Estado de Santa Catarina não poderá ser concretizado, visto ser vedada a contratação de mais de uma solução de TIC em único contrato."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-58",
+  "topicos": [
+   {
+    "id": "contratacao-tic",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A assessoria técnica da Secretaria de Educação do Estado de Santa Catarina proferiu parecer técnico a respeito da gestão de risco futuro do contrato a ser celebrado para aquisição de licença, treinamento de pessoal e execução de software, em conformidade com a Instrução Normativa nº 01, de 2019, do Ministério da Economia, visando a oferta de disciplinas remotas em caráter complementar aos alunos da rede pública de ensino médio.\n\nA respeito do tema gestão de risco, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O gerenciamento de riscos deve ser realizado em harmonia com o Tribunal de Contas do Estado de Santa Catarina, órgão responsável pela análise final do risco."
+   },
+   {
+    "letra": "B",
+    "texto": "O Integrante administrativo, com apoio dos Integrantes Técnico e Requisitante, durante a escolha do fornecedor, deve proceder às ações de gerenciamento dos riscos e atualizar o Mapa de Gerenciamento de Riscos."
+   },
+   {
+    "letra": "C",
+    "texto": "Durante a fase de Gestão do Contrato, o Secretário Estadual de Educação deverá proceder à atualização contínua do Mapa de Gerenciamento de Riscos, sendo a atribuição delegável aos subordinados."
+   },
+   {
+    "letra": "D",
+    "texto": "Durante a fase de gestão do contrato, o Mapa de Gerenciamento de Riscos deve ser mensalmente juntado aos autos do processo administrativo."
+   },
+   {
+    "letra": "E",
+    "texto": "O gerenciamento do risco, que visa a mensurar a exposição do administrador público, é requisito para a elaboração do termo de referência, devendo ser realizado e juntado aos autos do processo administrativo anteriormente à feitura do projeto básico."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-59",
+  "topicos": [
+   {
+    "id": "gestao-contratos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Secretaria de Infraestrutura e Mobilidade do Estado de Santa Catariana, após devido processo licitatório, celebrou contrato visando à execução de projeto de infraestrutura de Tecnologia da Informação com o propósito da integração de todos os municípios catarinenses com os órgãos estaduais. Durante a execução do contrato, são verificados pelos órgãos de controle interno incorreções resultantes de materiais empregados.\n\nSalienta-se que o contrato foi celebrado sob a regência da Lei nº 8.666/93.\n\nA respeito da situação hipotética, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Para fins de representação na execução do contrato, o contratado deverá manter preposto aceito pela Administração no local da obra ou do serviço."
+   },
+   {
+    "letra": "B",
+    "texto": "Caso haja necessidade de correção no objeto do contrato resultante de materiais empregados, deverá haver a revisão dos valores a serem pagos pela Administração Pública, com o propósito de garantir o equilíbrio financeiro do contrato."
+   },
+   {
+    "letra": "C",
+    "texto": "Independentemente da verificação de dolo ou culpa, o contratado é responsável pelos danos causados diretamente à Administração pelos materiais empregados."
+   },
+   {
+    "letra": "D",
+    "texto": "Verificada as incorreções resultantes de materiais empregados, deverá a Administração Pública rescindir, imediatamente, o contrato com a revogação do respectivo edital licitatório."
+   },
+   {
+    "letra": "E",
+    "texto": "Comprovada a atuação diligente do preposto do contratado, a responsabilidade civil por eventuais danos causados pelas incorreções de materiais empregados será excluída ou reduzida."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ }
+]

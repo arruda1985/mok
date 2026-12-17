@@ -1,0 +1,342 @@
+[
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-6",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre a pergunta que dá título ao texto, é correto afirmar que a resposta a ela dada",
+  "textoBase": "“Quando deve ocorrer uma auditoria empresarial?\n\nÉ preciso se livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem – porque ela deve ser feita quando está tudo bem, quando tudo está em perfeitas condições, pois isso pode garantir a ordem nos negócios a longo prazo\n\nQuanto maior a empresa, mais provável é que os pontos-chave exijam auditorias completas e frequentes – isso pode ser feito por especialistas internos qualificados ou consultores externos.\n\nPara determinar se sua empresa precisa de uma auditoria, considere se as informações em uma área específica são suficientemente transparentes, claras e seguras. Se não, definitivamente indica a necessidade de uma análise aprofundada.\n\nOutra orientação muito importante é conversar com os funcionários. Eles sabem melhor do que ninguém se os processos são seguidos e se os requisitos burocráticos e legais são cumpridos. Portanto, comece uma conversa.”\n\n(Redator Ponto Tel / 20/10/2021)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "afirma a necessidade de solicitar aos funcionários a permissão de realizar-se uma auditoria válida."
+   },
+   {
+    "letra": "B",
+    "texto": "contraria uma ideia amplamente aceita."
+   },
+   {
+    "letra": "C",
+    "texto": "aconselha a realização de auditorias quando as informações de uma área específica são transparentes, claras e precisas."
+   },
+   {
+    "letra": "D",
+    "texto": "mostra a geral desinformação sobre o tema."
+   },
+   {
+    "letra": "E",
+    "texto": "indica que há necessidade de auditoria mesmo que as coisas não vão bem na empresa."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-7",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todos os segmentos abaixo há a presença de dois termos sublinhados. (Os termos sublinhados no original aparecem aqui entre colchetes.)\n\nAssinale a opção em que a presença do segundo termo é dispensável, por ser sinônimo perfeito do primeiro.",
+  "textoBase": "“Quando deve ocorrer uma auditoria empresarial?\n\nÉ preciso se livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem – porque ela deve ser feita quando está tudo bem, quando tudo está em perfeitas condições, pois isso pode garantir a ordem nos negócios a longo prazo\n\nQuanto maior a empresa, mais provável é que os pontos-chave exijam auditorias completas e frequentes – isso pode ser feito por especialistas internos qualificados ou consultores externos.\n\nPara determinar se sua empresa precisa de uma auditoria, considere se as informações em uma área específica são suficientemente transparentes, claras e seguras. Se não, definitivamente indica a necessidade de uma análise aprofundada.\n\nOutra orientação muito importante é conversar com os funcionários. Eles sabem melhor do que ninguém se os processos são seguidos e se os requisitos burocráticos e legais são cumpridos. Portanto, comece uma conversa.”\n\n(Redator Ponto Tel / 20/10/2021)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "porque ela deve ser feita [quando está tudo bem], [quando tudo está em perfeitas condições]."
+   },
+   {
+    "letra": "B",
+    "texto": "mais provável é que os pontos-chave exijam auditorias [completas] e [frequentes]."
+   },
+   {
+    "letra": "C",
+    "texto": "isso pode ser feito [por especialistas internos qualificados] ou [consultores externos]."
+   },
+   {
+    "letra": "D",
+    "texto": "as informações em uma área específica são suficientemente [transparentes], [claras e seguras]."
+   },
+   {
+    "letra": "E",
+    "texto": "Eles sabem melhor do que ninguém se os processos são seguidos e se os requisitos [burocráticos] e [legais] são cumpridos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-8",
+  "topicos": [
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as frases abaixo há a presença do vocábulo SE, sublinhado.\n\nAssinale a frase em que a função desse vocábulo é diferente da função presente nas demais frases.",
+  "textoBase": "“Quando deve ocorrer uma auditoria empresarial?\n\nÉ preciso se livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem – porque ela deve ser feita quando está tudo bem, quando tudo está em perfeitas condições, pois isso pode garantir a ordem nos negócios a longo prazo\n\nQuanto maior a empresa, mais provável é que os pontos-chave exijam auditorias completas e frequentes – isso pode ser feito por especialistas internos qualificados ou consultores externos.\n\nPara determinar se sua empresa precisa de uma auditoria, considere se as informações em uma área específica são suficientemente transparentes, claras e seguras. Se não, definitivamente indica a necessidade de uma análise aprofundada.\n\nOutra orientação muito importante é conversar com os funcionários. Eles sabem melhor do que ninguém se os processos são seguidos e se os requisitos burocráticos e legais são cumpridos. Portanto, comece uma conversa.”\n\n(Redator Ponto Tel / 20/10/2021)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "... considere se as informações em uma área específica são suficientemente transparentes, claras e seguras."
+   },
+   {
+    "letra": "B",
+    "texto": "Para determinar se sua empresa precisa de uma auditoria."
+   },
+   {
+    "letra": "C",
+    "texto": "É preciso se livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem"
+   },
+   {
+    "letra": "D",
+    "texto": "Eles sabem melhor do que ninguém se os processos são seguidos."
+   },
+   {
+    "letra": "E",
+    "texto": "...e se os requisitos burocráticos e legais são cumpridos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-9",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o primeiro parágrafo desse texto:\n\n“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.” Sua função textual é a de",
+  "textoBase": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "informar aos leitores menos avisados sobre as diversas modalidades de operações financeiras."
+   },
+   {
+    "letra": "B",
+    "texto": "destacar a importância do Pix como operação financeira, no momento em que vivemos."
+   },
+   {
+    "letra": "C",
+    "texto": "mostrar o descrédito de algumas modalidades de operações financeiras diante do sucesso do Pix."
+   },
+   {
+    "letra": "D",
+    "texto": "antecipar alguns perigos advindos da grande movimentação financeira por meio do Pix."
+   },
+   {
+    "letra": "E",
+    "texto": "localizar uma discussão no momento presente, a fim de mostrar a atualização das instituições no processo de fiscalização."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-10",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.8
+   },
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.” Sobre a estruturação sintática e semântica desse primeiro parágrafo do texto, assinale a afirmação correta.",
+  "textoBase": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A forma verbal “estamos” se refere apenas ao conjunto de leitores do texto."
+   },
+   {
+    "letra": "B",
+    "texto": "No termo “neste”, a forma do demonstrativo utilizada se prende ao fato de o momento estar anunciado antes."
+   },
+   {
+    "letra": "C",
+    "texto": "A expressão “a maioria das transações bancárias” pode levar o verbo da frase também para o plural."
+   },
+   {
+    "letra": "D",
+    "texto": "O termo “segundo o Banco Central” indica a falta de credibilidade dos autores do texto."
+   },
+   {
+    "letra": "E",
+    "texto": "No termo “a TED e o DOC” há um erro gramatical no emprego do primeiro artigo."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-11",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.85
+   },
+   {
+    "id": "coesao-textual",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "“Sabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão”.\n\nNesse fragmento do texto observamos que",
+  "textoBase": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nem todos os delitos são punidos, porque falta modernização tecnológica e dedicação dos funcionários públicos."
+   },
+   {
+    "letra": "B",
+    "texto": "a sonegação fiscal tende a desaparecer no país, em função das providências legais tomadas contra ela."
+   },
+   {
+    "letra": "C",
+    "texto": "a conjunção “porém” faz a oposição, respectivamente, entre a legalidade e a ilegalidade."
+   },
+   {
+    "letra": "D",
+    "texto": "as providências legais aparecem sempre após a verificação de delitos."
+   },
+   {
+    "letra": "E",
+    "texto": "o termo “órgão” se refere ao termo anterior “supercomputadores”."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-12",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.7
+   },
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "“As Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.” Assinale a observação que está em desacordo com as informações e com a estruturação desse segmento textual.",
+  "textoBase": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a forma do adjetivo “Estaduais” está errada, pois devia obrigatoriamente concordar com o substantivo “Fazenda”."
+   },
+   {
+    "letra": "B",
+    "texto": "o segmento entre parênteses mostra um exemplo da modernização dos órgãos de fiscalização."
+   },
+   {
+    "letra": "C",
+    "texto": "o termo “uso da tecnologia” indica uma valorização dos processos fiscalizatórios."
+   },
+   {
+    "letra": "D",
+    "texto": "o termo “para tratamento das informações recebidas” equivale a “para que se tratem as informações recebidas”."
+   },
+   {
+    "letra": "E",
+    "texto": "a locução “a fim de” mostra a finalidade das duas orações seguintes."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-13",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.7
+   },
+   {
+    "id": "ortografia",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre as siglas empregadas no texto – DF, TED, DOC, SPED – assinale a afirmativa incorreta.",
+  "textoBase": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A sigla DOC corresponde à forma abreviada de “documento”."
+   },
+   {
+    "letra": "B",
+    "texto": "A sigla SPED tem sua explicação entre parênteses por não ser de amplo conhecimento do público."
+   },
+   {
+    "letra": "C",
+    "texto": "As siglas TED e DOC são vistas pelo autor do texto como de amplo conhecimento dos leitores."
+   },
+   {
+    "letra": "D",
+    "texto": "O emprego de siglas traz como uma de suas consequências a economia de espaço gráfico."
+   },
+   {
+    "letra": "E",
+    "texto": "Todas as letras das siglas correspondem a palavras significativas da expressão original."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-14",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "“A Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.” Nesse segmento do texto, o vocábulo “verdadeira” mostra o mesmo significado que na seguinte frase:",
+  "textoBase": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os caixas dos supermercados verificam sempre se as cédulas de alto valor recebidas são verdadeiras."
+   },
+   {
+    "letra": "B",
+    "texto": "As verdadeiras afirmações de Cristo deviam ser ouvidas com mais atenção, pois, não sendo falsas, geram o bem."
+   },
+   {
+    "letra": "C",
+    "texto": "As moedas achadas no navio naufragado são verdadeiras e foram cunhadas no século X."
+   },
+   {
+    "letra": "D",
+    "texto": "Os supercomputadores são verdadeiros espiões contra o crime."
+   },
+   {
+    "letra": "E",
+    "texto": "A única afirmação verdadeira do ministro foi desprezada pelos ouvintes."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ }
+]

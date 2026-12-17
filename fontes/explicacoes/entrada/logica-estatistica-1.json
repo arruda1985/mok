@@ -1,0 +1,2522 @@
+[
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-11",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.8
+   },
+   {
+    "id": "matematica-basica",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A figura a seguir mostra 5 círculos cuja união é formada por 10 regiões disjuntas.\n\nCada região possui um número e a figura mostra os números de três regiões vizinhas.\n\n[Descrição da figura: cinco círculos dispostos em anel; cada círculo intercepta apenas os dois vizinhos, de modo que há 5 regiões exclusivas (uma por círculo) e 5 regiões de interseção (uma por par de círculos vizinhos). No círculo do topo, a região exclusiva contém 10 e a interseção com o círculo da direita contém 2; a região exclusiva do círculo da direita contém 13; x é a região exclusiva do círculo inferior esquerdo.]\n\nSabe-se que:\n\n• a soma dos três números contidos em cada círculo é 20;\n• os números das outras sete regiões são: 3, 4, 5, 6, 8, 9, 11, sendo um número em cada região.\n\nO número x da figura acima é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2."
+   },
+   {
+    "letra": "B",
+    "texto": "3."
+   },
+   {
+    "letra": "C",
+    "texto": "4."
+   },
+   {
+    "letra": "D",
+    "texto": "6."
+   },
+   {
+    "letra": "E",
+    "texto": "11."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": "1) Cada círculo contém 3 regiões: a sua exclusiva e as duas interseções com os vizinhos.\n2) Círculo do topo: 10 + 2 + (interseção topo/esquerdo) = 20 ⇒ interseção = 8.\n3) Círculo da direita: 2 + 13 + (interseção direito/inferior direito) = 20 ⇒ 5.\n4) Sobram 3, 4, 6, 9, 11. Círculo esquerdo: 8 + exclusiva + interseção com o inferior esquerdo = 20 ⇒ par que soma 12 = {3, 9}. Inferior direito: 5 + exclusiva + interseção com o inferior esquerdo = 20 ⇒ par que soma 15 = {4, 11} (o par {6, 9} já perderia o 9).\n5) Resta x = 6; conferindo o inferior esquerdo: 3 + 6 + 11 = 20. Resposta: D."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-12",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "As amigas Alice, Laura e Catarina foram a um shopping comprar coisas de que necessitavam. Uma delas comprou uma bolsa, outra comprou um par de tênis e a terceira comprou um casaco.\n\nSabe-se que, das afirmações a seguir, apenas uma é verdadeira.\n\n• Laura comprou a bolsa.\n• Catarina não comprou o tênis.\n• Laura não comprou o casaco.\n\nNesse caso, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Catarina comprou a bolsa."
+   },
+   {
+    "letra": "B",
+    "texto": "Laura comprou o par de tênis."
+   },
+   {
+    "letra": "C",
+    "texto": "Alice comprou o casaco."
+   },
+   {
+    "letra": "D",
+    "texto": "Laura comprou a bolsa."
+   },
+   {
+    "letra": "E",
+    "texto": "Alice não comprou o par de tênis."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": "1) Se a 1ª fosse verdadeira (Laura → bolsa), a 3ª também seria (Laura não comprou o casaco): duas verdadeiras. Logo a 1ª é falsa.\n2) Se só a 3ª fosse verdadeira: Laura não comprou bolsa nem casaco ⇒ tênis; mas a 2ª falsa diria que Catarina comprou o tênis. Contradição.\n3) Logo só a 2ª é verdadeira: a 3ª falsa ⇒ Laura comprou o casaco; Catarina não comprou o tênis ⇒ bolsa; Alice ⇒ tênis.\nResposta: A (Catarina comprou a bolsa)."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-13",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.8
+   },
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A figura a seguir representa uma operação de adição entre dois números naturais: ABA e DCCD.\n\nCada letra representa um algarismo, letras diferentes representam algarismos diferentes, A ≠ 0 e D ≠ 0.\n\n```\n      A B A\n  + D C C D\n  ---------\n    2 0 2 6\n```\n\nO valor de A + B + C é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "13."
+   },
+   {
+    "letra": "B",
+    "texto": "14."
+   },
+   {
+    "letra": "C",
+    "texto": "15."
+   },
+   {
+    "letra": "D",
+    "texto": "16."
+   },
+   {
+    "letra": "E",
+    "texto": "17."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": "1) ABA ≤ 999, então DCCD ≥ 1027 e D = 1 (com D = 2 a soma passaria de 2026).\n2) Unidades: A + 1 termina em 6 ⇒ A = 5, sem vai-um.\n3) Milhar: 1 + (vai-um da centena) = 2 ⇒ a centena tem vai-um: A + C + (vai-um da dezena) = 10 ⇒ C = 5 − vai-um.\n4) Se não houvesse vai-um na dezena, C = 5 = A (proibido). Logo há vai-um: C = 4 e, na dezena, B + C = 12 ⇒ B = 8.\n5) Conferindo: 585 + 1441 = 2026. A + B + C = 5 + 8 + 4 = 17. Resposta: E."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-14",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.7
+   },
+   {
+    "id": "matematica-basica",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Certo ano, o mês de maio teve 5 quartas-feiras e 4 quintas-feiras.\n\nNesse ano, o dia 15 de maio foi",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um sábado."
+   },
+   {
+    "letra": "B",
+    "texto": "um domingo."
+   },
+   {
+    "letra": "C",
+    "texto": "uma segunda-feira."
+   },
+   {
+    "letra": "D",
+    "texto": "uma terça-feira."
+   },
+   {
+    "letra": "E",
+    "texto": "uma sexta-feira."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "1) Maio tem 31 dias = 4 semanas + 3 dias; os dias da semana que aparecem 5 vezes são os de 29, 30 e 31 (iguais aos de 1, 2 e 3).\n2) Quarta aparece 5 vezes e quinta só 4 ⇒ a quarta é o último dos três: 29 = segunda, 30 = terça, 31 = quarta.\n3) Logo 1º de maio foi segunda e 15 = 1 + 14 também. Resposta: C."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-15",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sejam X e Y dois números inteiros maiores do que zero, tais que\n\n2XY − Y = 36.\n\nA soma dos possíveis valores de X é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "8."
+   },
+   {
+    "letra": "B",
+    "texto": "10."
+   },
+   {
+    "letra": "C",
+    "texto": "12."
+   },
+   {
+    "letra": "D",
+    "texto": "15."
+   },
+   {
+    "letra": "E",
+    "texto": "21."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": "1) Fatore: Y(2X − 1) = 36.\n2) 2X − 1 é ímpar e divide 36: 1, 3 ou 9.\n3) X = 1 (Y = 36), X = 2 (Y = 12), X = 5 (Y = 4).\n4) Soma: 1 + 2 + 5 = 8. Resposta: A."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-16",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma urna há bolas brancas, bolas pretas e bolas vermelhas. Não há outras bolas na urna. Para cada 2 bolas brancas, há 3 bolas vermelhas, e para cada bola preta, há 2 bolas vermelhas.\n\nRetiram-se 10 bolas de cada cor da urna e, agora, a quantidade de bolas pretas é 1/5 do total de bolas.\n\nA quantidade inicial de bolas na urna era",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "91."
+   },
+   {
+    "letra": "B",
+    "texto": "104."
+   },
+   {
+    "letra": "C",
+    "texto": "117."
+   },
+   {
+    "letra": "D",
+    "texto": "130."
+   },
+   {
+    "letra": "E",
+    "texto": "147."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": "1) B : V = 2 : 3 e P : V = 1 : 2 ⇒ B = 4k, V = 6k, P = 3k (total 13k).\n2) Após retirar 10 de cada: P − 10 = (13k − 30)/5 ⇒ 15k − 50 = 13k − 30 ⇒ k = 10.\n3) Total inicial = 13 · 10 = 130. Resposta: D."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-17",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um salão, 20% das pessoas presentes são homens e as outras 80% são mulheres. X% das mulheres saem do salão, de modo que agora, o número de mulheres é igual ao número de homens.\n\nO valor de X é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "40."
+   },
+   {
+    "letra": "B",
+    "texto": "45."
+   },
+   {
+    "letra": "C",
+    "texto": "50."
+   },
+   {
+    "letra": "D",
+    "texto": "60."
+   },
+   {
+    "letra": "E",
+    "texto": "75."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": "1) Tome 100 pessoas: 20 homens e 80 mulheres.\n2) Devem ficar 20 mulheres ⇒ saem 60 das 80.\n3) X = 60/80 = 75%. Resposta: E."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-18",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Dois jardineiros aparam 120 m² de grama em 2h30min.\n\nCom a mesma eficiência, 3 jardineiros em 2h conseguem aparar",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "240 m²."
+   },
+   {
+    "letra": "B",
+    "texto": "200 m²."
+   },
+   {
+    "letra": "C",
+    "texto": "180 m²."
+   },
+   {
+    "letra": "D",
+    "texto": "144 m²."
+   },
+   {
+    "letra": "E",
+    "texto": "132 m²."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": "1) Produtividade: 120 m² / (2 jardineiros · 2,5 h) = 24 m² por jardineiro-hora.\n2) 3 jardineiros · 2 h · 24 = 144 m². Resposta: D."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-19",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.85
+   },
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Gabriel fez um sorteio dos seis primeiros números naturais e obteve a sequência:\n\n6 3 5 1 4 2\n\nEssa sequência poderá ser alterada mediante uma sucessão de movimentos. Realizar um movimento significa escolher um dos números da sequência e fazê-lo pular o número que está imediatamente à sua direita.\n\nA partir da sequência dada, após n movimentos, Gabriel obteve esta sequência natural:\n\n1 2 3 4 5 6.\n\nO menor valor possível de n é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "10."
+   },
+   {
+    "letra": "B",
+    "texto": "11."
+   },
+   {
+    "letra": "C",
+    "texto": "12."
+   },
+   {
+    "letra": "D",
+    "texto": "13."
+   },
+   {
+    "letra": "E",
+    "texto": "14."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": "1) Cada movimento troca dois vizinhos, desfazendo no máximo uma inversão (par fora de ordem).\n2) Conte as inversões de 6 3 5 1 4 2: o 6 com 5 números à direita (5); o 3 com 1 e 2 (2); o 5 com 1, 4, 2 (3); o 1 (0); o 4 com 2 (1). Total = 11.\n3) Como sempre há um vizinho fora de ordem para trocar, 11 movimentos bastam. Resposta: B."
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-20",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria aplicou suas reservas financeiras em dois ativos diferentes, A e B, sendo metade das suas reservas em cada um deles.\n\nAo final de um ano, o ativo A deu um prejuízo de 5%, mas as duas aplicações juntas deram um lucro de 10%.\n\nO rendimento do ativo B, nesse período, foi de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "5%."
+   },
+   {
+    "letra": "B",
+    "texto": "10%."
+   },
+   {
+    "letra": "C",
+    "texto": "15%."
+   },
+   {
+    "letra": "D",
+    "texto": "20%."
+   },
+   {
+    "letra": "E",
+    "texto": "25%."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": "1) Rendimento total = média dos rendimentos (pesos iguais): (−5% + r)/2 = 10%.\n2) r = 20% + 5% = 25%. Resposta: E."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-19",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.85
+   },
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.4
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um estudo procurou avaliar a frequência de saídas para jantar fora de uma população. A população foi dividida em três faixas de renda mensal, medida em salários mínimos (sm): menos do que 2sm, entre 2 e 5sm e mais do que 5sm. O número médio de saídas noturnas também foi dividido em três faixas: menos de uma vez, uma ou duas vezes e mais de duas vezes por semana. Na tabela a seguir, são apresentados os resultados, em frações das referidas subpopulações. A tabela também apresenta, em sua última coluna, a fração da população situada em cada nível de rendimento.\n\n```\n              saída < 1   1 < saída < 2   saída > 2    %\nsm < 2           0,7           0,2           0,1      0,6\n2 ≤ sm ≤ 5       0,5           0,3           0,2      0,3\nsm > 5           0,2           0,6           0,2      0,1\n```\n\nA fração dessa população que sai para jantar menos de uma vez por semana situa-se entre",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,2 e 0,3."
+   },
+   {
+    "letra": "B",
+    "texto": "0,3 e 0,4."
+   },
+   {
+    "letra": "C",
+    "texto": "0,4 e 0,5."
+   },
+   {
+    "letra": "D",
+    "texto": "0,5 e 0,6."
+   },
+   {
+    "letra": "E",
+    "texto": "0,6 e 0,7."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": "1) Probabilidade total: soma de (fração da faixa de renda) × (fração que sai menos de uma vez nela).\n2) 0,6 · 0,7 + 0,3 · 0,5 + 0,1 · 0,2 = 0,42 + 0,15 + 0,02 = 0,59.\n3) Está entre 0,5 e 0,6. Resposta: D."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-20",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.8
+   },
+   {
+    "id": "probabilidade",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Mega-Sena é um jogo de apostas no qual são sorteadas 6 dentre 60 bolas numeradas de 1 a 60. Cecília fez uma aposta, escolhendo os números 1, 2, 3, 4, 5 e 6. Cecília está acompanhando o sorteio e viu que as três primeiras bolas sorteadas foram as de número 1, 2 e 3.\n\nA chance de Cecília acertar os seis números e ganhar na Mega-Sena é agora de uma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "29.260."
+   },
+   {
+    "letra": "B",
+    "texto": "38.482."
+   },
+   {
+    "letra": "C",
+    "texto": "61.245."
+   },
+   {
+    "letra": "D",
+    "texto": "83.998."
+   },
+   {
+    "letra": "E",
+    "texto": "102.063."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": "1) Restam 57 bolas e serão sorteadas 3; só um trio (4, 5, 6) serve.\n2) Número de trios possíveis: C(57,3) = 57 · 56 · 55 / 6 = 29.260.\n3) Chance de 1 em 29.260. Resposta: A."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-23",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O número de anagramas que podem ser formados com as letras da palavra DEMOCRACIA em que todas as vogais estejam juntas e todas as consoantes também estejam juntas é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "3600."
+   },
+   {
+    "letra": "B",
+    "texto": "4800."
+   },
+   {
+    "letra": "C",
+    "texto": "7200."
+   },
+   {
+    "letra": "D",
+    "texto": "12300."
+   },
+   {
+    "letra": "E",
+    "texto": "14400."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "1) Vogais: E, O, A, I, A (A repetido) ⇒ 5!/2! = 60 arranjos no bloco.\n2) Consoantes: D, M, C, R, C (C repetido) ⇒ 5!/2! = 60.\n3) Os dois blocos podem vir em 2 ordens: 2 · 60 · 60 = 7200. Resposta: C."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-24",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Três candidatos disputam uma eleição presidencial. Segundo pesquisas eleitorais, os candidatos A, B e C têm 41%, 34% e 7% das preferências, respectivamente. Votos em branco correspondem a 10% dos eleitores, enquanto votos nulos correspondem a 8%. Votos brancos e nulos não são considerados votos válidos.\n\nSegundo as pesquisas, o percentual de votos válidos do candidato A é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "50,0%."
+   },
+   {
+    "letra": "B",
+    "texto": "50,4%."
+   },
+   {
+    "letra": "C",
+    "texto": "48,8%."
+   },
+   {
+    "letra": "D",
+    "texto": "52,2%."
+   },
+   {
+    "letra": "E",
+    "texto": "47,5%."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": "1) Votos válidos = 100% − 10% − 8% = 82% (= 41 + 34 + 7).\n2) A tem 41/82 = 50% dos válidos. Resposta: A."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-25",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A partida decisiva Maiorais x Geniais envolve uma grande incógnita. O goleiro Pegatudo, dos Geniais, está machucado, e a probabilidade de sua presença em campo é de 60%. Das últimas 10 partidas entre as equipes com Pegatudo no gol, os Geniais ganharam 7 e perderam 3. Porém, nas últimas 4 vezes em que Pegatudo esteve ausente, os Maiorais venceram 3 e só perderam 1.\n\nUsando esses dados, a probabilidade que os Geniais saiam vencedores do confronto é estimada em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "76%."
+   },
+   {
+    "letra": "B",
+    "texto": "68%."
+   },
+   {
+    "letra": "C",
+    "texto": "60%."
+   },
+   {
+    "letra": "D",
+    "texto": "58%."
+   },
+   {
+    "letra": "E",
+    "texto": "52%."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": "1) P(vitória | presente) = 7/10; P(vitória | ausente) = 1/4.\n2) Probabilidade total: 0,6 · 0,7 + 0,4 · 0,25 = 0,42 + 0,10 = 0,52.\nResposta: E."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-26",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um triângulo equilátero feito de cartolina tem vértices A, B e C. Corta-se o triângulo em linha reta com uma tesoura, indo de A até o ponto D situado no lado oposto BC e tal que a distância de D a B é o triplo da distância de D a C.\n\nSe a área do triângulo ABC vale 24cm², então a área do triângulo restante ABD vale",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "16."
+   },
+   {
+    "letra": "B",
+    "texto": "17."
+   },
+   {
+    "letra": "C",
+    "texto": "18."
+   },
+   {
+    "letra": "D",
+    "texto": "19."
+   },
+   {
+    "letra": "E",
+    "texto": "20."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "1) DB = 3·DC ⇒ DB = 3/4 de BC.\n2) ABD e ABC têm a mesma altura relativa a BC; as áreas são proporcionais às bases.\n3) Área ABD = 3/4 · 24 = 18. Resposta: C."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-27",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe as cinco amostras a seguir:\n\n```\nAmostra   Observações\n   1      –5   –3   –1    1    3    5    7\n   2      22   26   30   34   38\n   3      100  101  102  103\n   4      1    2    3    5    10\n   5      0,5  2,0  3,5  5,0  6,5\n```\n\nDas cinco, a de menor desvio padrão é a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1."
+   },
+   {
+    "letra": "B",
+    "texto": "2."
+   },
+   {
+    "letra": "C",
+    "texto": "3."
+   },
+   {
+    "letra": "D",
+    "texto": "4."
+   },
+   {
+    "letra": "E",
+    "texto": "5."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "1) O desvio padrão não muda ao somar uma constante; só importa o espalhamento.\n2) Amostras 1, 2, 3 e 5 são progressões aritméticas, com razões 2, 4, 1 e 1,5; a amostra 4 é bem espalhada (de 1 a 10).\n3) A amostra 3 tem a menor razão e o menor número de termos: DP ≈ 1,12 (a 5 tem DP ≈ 2,12). Resposta: C."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-28",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.7
+   },
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma equipe de trabalho reúne 4 auditores e 6 analistas. Se três pessoas dessa equipe forem selecionadas aleatoriamente para formar um pequeno grupo de trabalho, a probabilidade de que esse grupo seja formado por dois analistas e um auditor é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,2."
+   },
+   {
+    "letra": "B",
+    "texto": "0,5."
+   },
+   {
+    "letra": "C",
+    "texto": "0,6."
+   },
+   {
+    "letra": "D",
+    "texto": "0,7."
+   },
+   {
+    "letra": "E",
+    "texto": "0,8."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": "1) Casos possíveis: C(10,3) = 120.\n2) Casos favoráveis: C(6,2) · C(4,1) = 15 · 4 = 60.\n3) P = 60/120 = 0,5 (distribuição hipergeométrica). Resposta: B."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-29",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Numa população, 50% das pessoas têm uma certa característica C. Se 4 pessoas forem aleatoriamente selecionadas, com reposição, a probabilidade de que mais de uma tenha a característica C é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,3125."
+   },
+   {
+    "letra": "B",
+    "texto": "0,3650."
+   },
+   {
+    "letra": "C",
+    "texto": "0,4245."
+   },
+   {
+    "letra": "D",
+    "texto": "0,6875."
+   },
+   {
+    "letra": "E",
+    "texto": "0,7225."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": "1) Com reposição, o número X com a característica é Binomial(n = 4, p = 0,5).\n2) P(X = 0) = 1/16; P(X = 1) = 4/16.\n3) P(X > 1) = 1 − 5/16 = 11/16 = 0,6875. Resposta: D."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-30",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.85
+   },
+   {
+    "id": "probabilidade",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que uma amostra aleatória simples X1, X2, …, Xn, de tamanho n, será observada de uma variável populacional normalmente distribuída com média μ e variância σ².\n\nConsidere as estatísticas média amostral e soma dos quadrados dos desvios, dadas, respectivamente, por\n\nX̄ e Q = Σ (Xi − X̄)², com i de 1 a n.\n\nAvalie se as seguintes afirmativas estão corretas:\n\nI. X̄ tem distribuição normal com média μ e variância σ²/n.\nII. X̄ e Q são fortemente correlacionadas.\nIII. Q/σ² tem distribuição qui-quadrado com (n – 1) graus de liberdade.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "1) I: correta; média de normais independentes é normal, com E(X̄) = μ e Var(X̄) = σ²/n.\n2) II: errada; em amostras normais X̄ e Q são independentes (correlação zero).\n3) III: correta; Q/σ² = (n − 1)S²/σ² ~ qui-quadrado com n − 1 graus de liberdade.\nResposta: C."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-31",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que p seja a proporção populacional de trabalhadores com rendimentos salariais mensais de mais do que 5 salários mínimos e que se deseja testar uma hipótese nula simples p = p0. Uma amostra aleatória simples de tamanho 1600 foi observada e mostrou que, nessa amostra, 320 trabalhadores tinham rendimentos salariais mensais de mais do que 5 salários.\n\nUm intervalo de 95% de confiança aproximado para p resulta então em (0,18; 0,22).\n\nAvalie se, com base nesses dados, as seguintes afirmativas são falsas (F) ou verdadeiras (V).\n\nI. Se p0 = 0,2 a hipótese nula deve ser rejeitada ao nível de significância de 5%.\nII. Se p0 = 0,15 a hipótese nula não deve ser rejeitada ao nível de significância de 5%.\nIII. Se p0 = 0,23 fica inconclusiva a decisão ao nível de significância de 5%.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V, V e V."
+   },
+   {
+    "letra": "B",
+    "texto": "V, V e F."
+   },
+   {
+    "letra": "C",
+    "texto": "V, F e F."
+   },
+   {
+    "letra": "D",
+    "texto": "F, F e V."
+   },
+   {
+    "letra": "E",
+    "texto": "F, F e F."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": "1) Regra (teste bilateral a 5% × IC de 95%): rejeita-se H0 se p0 estiver fora do intervalo (0,18; 0,22).\n2) I: 0,2 está dentro ⇒ não se rejeita ⇒ F.\n3) II: 0,15 está fora ⇒ rejeita-se ⇒ F.\n4) III: 0,23 está fora ⇒ rejeita-se; não há decisão inconclusiva ⇒ F.\nResposta: E."
+ },
+ {
+  "id": "fgv-rfb-2023-auditor-fiscal-32",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Numa regressão linear simples, verificou-se um coeficiente de correlação amostral igual a 0,756. Nesse caso, o coeficiente de determinação é aproximadamente igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,48."
+   },
+   {
+    "letra": "B",
+    "texto": "0,51."
+   },
+   {
+    "letra": "C",
+    "texto": "0,54."
+   },
+   {
+    "letra": "D",
+    "texto": "0,57."
+   },
+   {
+    "letra": "E",
+    "texto": "0,60."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": "1) Na regressão linear simples, R² = r².\n2) 0,756² ≈ 0,5715 ≈ 0,57. Resposta: D."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-26",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Edson e Roberto fazem uma aposta jogando dois dados, ambos regulares. Edson ganha a aposta se saírem dois números maiores do que 3. Caso contrário, ganha Roberto.\n\nEles pretendem fazer um jogo honesto. Se perder, Edson pagará a Roberto 10 reais.\n\nEntão, se perder, Roberto deverá pagar a Edson",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "18 reais."
+   },
+   {
+    "letra": "B",
+    "texto": "24 reais."
+   },
+   {
+    "letra": "C",
+    "texto": "30 reais."
+   },
+   {
+    "letra": "D",
+    "texto": "42 reais."
+   },
+   {
+    "letra": "E",
+    "texto": "46 reais."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "1) P(Edson ganha) = (3/6) · (3/6) = 1/4; P(Roberto ganha) = 3/4.\n2) Jogo honesto = esperança de ganho zero: (1/4) · X = (3/4) · 10.\n3) X = 30 reais. Resposta: C."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-27",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ana vai passar o fim de semana em sua casa de praia. A previsão do tempo diz que a probabilidade de chuva no sábado é de 30%, e a probabilidade de chuva no domingo é de 40%.\n\nNesse caso, a probabilidade de que Ana consiga ir à praia no fim de semana sem pegar chuva é de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "46%."
+   },
+   {
+    "letra": "B",
+    "texto": "55%."
+   },
+   {
+    "letra": "C",
+    "texto": "63%."
+   },
+   {
+    "letra": "D",
+    "texto": "88%."
+   },
+   {
+    "letra": "E",
+    "texto": "92%."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": "1) Ana consegue ir à praia se ao menos um dos dias não tiver chuva (supondo independência).\n2) P(chove nos dois) = 0,3 · 0,4 = 0,12.\n3) P(ao menos um dia sem chuva) = 1 − 0,12 = 0,88. Resposta: D. (Atenção: 0,7 · 0,6 = 0,42, nenhum dia de chuva, não está nas opções.)"
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-28",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um quadro-negro de forma retangular tem lados horizontais de 81,0cm e lados verticais de 70,2cm. Deseja-se traçar linhas horizontais e verticais igualmente espaçadas, de modo a cobrir inteiramente o quadro-negro de quadrados.\n\nO número mínimo de quadrados que se obtém dessa forma é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "195."
+   },
+   {
+    "letra": "B",
+    "texto": "209."
+   },
+   {
+    "letra": "C",
+    "texto": "216."
+   },
+   {
+    "letra": "D",
+    "texto": "252."
+   },
+   {
+    "letra": "E",
+    "texto": "280."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": "1) O lado do quadrado deve dividir 810 mm e 702 mm; para o mínimo de quadrados, use o MDC.\n2) 810 = 2 · 3⁴ · 5 e 702 = 2 · 3³ · 13 ⇒ MDC = 54 mm.\n3) 810/54 = 15 e 702/54 = 13 ⇒ 15 · 13 = 195 quadrados. Resposta: A."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-29",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.8
+   },
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Nelson dividiu sua vasta biblioteca entre livros de aventura (a), biografias (b), científicos (c) e diversos (d). Ele também catalogou os livros segundo o número de páginas (np): os de menos de 200 páginas, aqueles que têm entre 200 e 500 páginas e os de mais de 500 páginas.\n\nA tabela a seguir apresenta os percentuais de livros com menos de duzentas páginas e percentuais de livros com mais de 500 páginas para cada uma das categorias a, b, c e d. A tabela mostra ainda o percentual de livros de cada uma das 4 categorias.\n\n```\n     np < 200   np > 500   percentual\na      0,3        0,2         0,3\nb      0,1        0,7         0,1\nc      0,1        0,5         0,4\nd      0,3        0,3         0,2\n```\n\nO percentual de livros da biblioteca com um número de páginas entre 200 e 500 situa-se entre",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,45 e 0,50."
+   },
+   {
+    "letra": "B",
+    "texto": "0,40 e 0,45."
+   },
+   {
+    "letra": "C",
+    "texto": "0,35 e 0,40."
+   },
+   {
+    "letra": "D",
+    "texto": "0,30 e 0,35."
+   },
+   {
+    "letra": "E",
+    "texto": "0,25 e 0,30."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": "1) Fração entre 200 e 500 páginas em cada categoria = 1 − (np < 200) − (np > 500): a = 0,5; b = 0,2; c = 0,4; d = 0,4.\n2) Média ponderada pelas categorias: 0,3 · 0,5 + 0,1 · 0,2 + 0,4 · 0,4 + 0,2 · 0,4 = 0,15 + 0,02 + 0,16 + 0,08 = 0,41.\n3) Entre 0,40 e 0,45. Resposta: B."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-30",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sejam A = (34, 52) e B = (10, 7) dois pontos no plano cartesiano. Considere o ponto C = (x, y) situado no segmento que une A a B e tal que a distância de C a A seja o dobro da distância de C a B.\n\nA soma x + y das coordenadas de C vale",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "38."
+   },
+   {
+    "letra": "B",
+    "texto": "39."
+   },
+   {
+    "letra": "C",
+    "texto": "40."
+   },
+   {
+    "letra": "D",
+    "texto": "41."
+   },
+   {
+    "letra": "E",
+    "texto": "42."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "1) CA = 2·CB ⇒ C está a 2/3 do caminho de A até B: C = A + (2/3)(B − A).\n2) B − A = (−24, −45) ⇒ C = (34 − 16, 52 − 30) = (18, 22).\n3) x + y = 40. Resposta: C."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-31",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A quantidade de anagramas da palavra SAUDADE nos quais todas as vogais estejam juntas é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "98."
+   },
+   {
+    "letra": "B",
+    "texto": "144."
+   },
+   {
+    "letra": "C",
+    "texto": "186."
+   },
+   {
+    "letra": "D",
+    "texto": "204."
+   },
+   {
+    "letra": "E",
+    "texto": "288."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": "1) Vogais: A, U, A, E (A repetido) ⇒ 4!/2! = 12 ordens dentro do bloco.\n2) Bloco + S, D, D = 4 elementos com D repetido ⇒ 4!/2! = 12.\n3) Total: 12 · 12 = 144. Resposta: B."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-32",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma pequena amostra de 11 salários (medidos em quantidades de salários mínimos) de trabalhadores de terceiro setor mostrou os seguintes resultados:\n\n2,0   2,3   2,7   3,4   3,9   2,8   2,3   1,8   1,5   3,3   1,5\n\nA diferença, em quantidade de salários mínimos, entre os valores da média e da mediana desses dados é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,0."
+   },
+   {
+    "letra": "B",
+    "texto": "0,1."
+   },
+   {
+    "letra": "C",
+    "texto": "0,2."
+   },
+   {
+    "letra": "D",
+    "texto": "0,3."
+   },
+   {
+    "letra": "E",
+    "texto": "0,4."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": "1) Soma = 27,5 ⇒ média = 27,5/11 = 2,5.\n2) Ordenando: 1,5; 1,5; 1,8; 2,0; 2,3; 2,3; 2,7; 2,8; 3,3; 3,4; 3,9 ⇒ mediana (6º valor) = 2,3.\n3) Diferença: 2,5 − 2,3 = 0,2. Resposta: C."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-33",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma variável aleatória discreta X tem função de probabilidade dada por\n\n```\nx       0     1     2     3\np(x)   0,5   0,2   0,1   0,2\n```\n\nA probabilidade de que o valor de X seja maior do que 2 é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "10%."
+   },
+   {
+    "letra": "B",
+    "texto": "20%."
+   },
+   {
+    "letra": "C",
+    "texto": "25%."
+   },
+   {
+    "letra": "D",
+    "texto": "30%."
+   },
+   {
+    "letra": "E",
+    "texto": "50%."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": "1) X > 2 só ocorre para X = 3 (2 não entra: a desigualdade é estrita).\n2) P(X > 2) = p(3) = 0,2 = 20%. Resposta: B."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-34",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma amostra aleatória de tamanho n = 64 de uma variável aleatória suposta normalmente distribuída com média desconhecida μ e variância 100 foi observada e revelou uma média amostral igual a 44,65.\n\nLembrando que se Z tem distribuição normal padrão,\n\nP[−1,96 < Z < 1,96] = 0,95,\n\no intervalo de 95% de confiança para μ será dado por",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(42,2; 47,1)"
+   },
+   {
+    "letra": "B",
+    "texto": "(41,2; 48,1)"
+   },
+   {
+    "letra": "C",
+    "texto": "(40,2; 49,1)"
+   },
+   {
+    "letra": "D",
+    "texto": "(39,2; 50,1)"
+   },
+   {
+    "letra": "E",
+    "texto": "(38,2; 51,1)"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": "1) Variância conhecida: IC = x̄ ± 1,96 · σ/√n.\n2) σ = 10, √64 = 8 ⇒ erro-padrão = 1,25; margem = 1,96 · 1,25 = 2,45.\n3) 44,65 ± 2,45 = (42,2; 47,1). Resposta: A."
+ },
+ {
+  "id": "fgv-rfb-2023-analista-tributario-35",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma reta de regressão linear simples foi obtida a partir do modelo\n\nY = αX + β + e\n\npelo método de mínimos quadrados usual e mostrou as seguintes estimativas dos coeficientes: a = 3,4 e b = 0,5; além disso, obteve-se um coeficiente de correlação amostral igual a 0,9.\n\nCom base nesses dados, avalie se as afirmativas a seguir estão corretas.\n\nI. A porcentagem da variação total dos dados que é explicada pela regressão é menor do que 60%.\nII. A reta de regressão obtida ajusta bem o modelo.\nIII. O intercepto a = 3,4 mostra que a valor grandes de x correspondem valores grandes de y.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I e II, apenas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": "1) I: R² = r² = 0,81 ⇒ 81% da variação é explicada, não menos de 60% ⇒ errada.\n2) II: r = 0,9 (R² = 0,81) indica bom ajuste ⇒ correta.\n3) III: o intercepto não diz nada sobre a relação crescente entre x e y; quem diz é o sinal da inclinação (ou de r) ⇒ errada.\nResposta: B."
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-16",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um número inteiro, par e positivo N. Esse número será submetido à seguinte sequência de operações:\n\n1º Some 3 ao número N;\n2º Eleve ao quadrado o resultado obtido na operação anterior;\n3º Subtraia 1 do resultado obtido na operação anterior;\n4º Divida por 4 o resultado obtido na operação anterior.\n\nSob essas condições, qualquer que seja N, o resultado obtido ao final da sequência de operações será",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o triplo de N."
+   },
+   {
+    "letra": "B",
+    "texto": "o quadruplo de N."
+   },
+   {
+    "letra": "C",
+    "texto": "o produto da metade de N pelo sucessor imediato da metade de N."
+   },
+   {
+    "letra": "D",
+    "texto": "o produto dos dois sucessores consecutivos e imediatos da metade de N."
+   },
+   {
+    "letra": "E",
+    "texto": "o produto do antecessor imediato da metade de N pelo sucessor imediato da metade de N."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-17",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No parque municipal de uma cidade há exatamente 5 bebedouros identificados com as letras A, B, C, D e E e 8 caminhos interligando-os da seguinte forma:\n\n• o caminho 1 liga A e B;\n• o caminho 2 liga A e C;\n• os caminhos 3 e 4, distintos, ligam A e D;\n• o caminho 5 liga B e D;\n• o caminho 6 liga C e D;\n• o caminho 7 liga C e E;\n• o caminho 8 liga D e E.\n\nUm percurso é qualquer sequência de caminhos escolhidos entre esses 8 existentes, não importando se há ou não repetição de caminho. Ordenações distintas de caminhos implicam percursos distintos. Assim, (1 – 5) e (5 – 1) são percursos diferentes formados pelos mesmos 2 caminhos.\n\nO número total de percursos, formados por exatamente 3 caminhos, que começam no bebedouro B e terminam no bebedouro C é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "5."
+   },
+   {
+    "letra": "B",
+    "texto": "6."
+   },
+   {
+    "letra": "C",
+    "texto": "8."
+   },
+   {
+    "letra": "D",
+    "texto": "9."
+   },
+   {
+    "letra": "E",
+    "texto": "10."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-18",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um laboratório, há 3 salas (S₁, S₂ e S₃). Em cada uma delas, há um sensor de temperatura que é acionado quando a temperatura no interior da sala ultrapassa os 35 °C. De acordo com o protocolo de segurança, se forem acionados simultaneamente o sensor da sala S₁ e o sensor de qualquer uma das outras duas salas, o alarme do laboratório é soado e a energia local é desligada.\n\nConsidere as seguintes proposições simples:\n\ns₁: o sensor da sala S₁ é acionado;\ns₂: o sensor da sala S₂ é acionado;\ns₃: o sensor da sala S₃ é acionado;\na: o alarme do laboratório é soado;\ne: a energia elétrica local é ligada.\n\nConsiderando ~p como a negação de uma proposição p qualquer, o protocolo de segurança descrito acima pode ser representado, com exatidão, em linguagem lógica simbólica por",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "s₁ ∧ s₂ ∧ s₃ → a ∧ e"
+   },
+   {
+    "letra": "B",
+    "texto": "s₁ ∧ s₂ ∧ s₃ → a ∧ ~e"
+   },
+   {
+    "letra": "C",
+    "texto": "(s₁ ∧ s₂) ∨ (s₁ ∧ s₃) → a ∧ e"
+   },
+   {
+    "letra": "D",
+    "texto": "(s₁ ∨ s₂) ∧ (s₁ ∨ s₃) → a ∧ ~e"
+   },
+   {
+    "letra": "E",
+    "texto": "(s₁ ∧ s₂) ∨ (s₁ ∧ s₃) → a ∧ ~e"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-19",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma empresa, há exatamente 3 departamentos (A, B e C).\n\nCada um de seus 200 colaboradores está lotado em um único departamento, sendo que, no departamento B há 7 colaboradores a mais do que no departamento A.\n\nNessa empresa, 92 colaboradores possuem previdência privada e os demais, não. Entre os que possuem previdência privada, 25% estão lotados no departamento C. Entre os que trabalham no departamento C, 20% possuem previdência privada.\n\nSe, entre os colaboradores lotados no departamento A, a quantidade daqueles que têm previdência privada está para a quantidade dos que não a têm assim como 2 está para 1, então a quantidade de colaboradores do departamento B que não possuem previdência privada é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1."
+   },
+   {
+    "letra": "B",
+    "texto": "2."
+   },
+   {
+    "letra": "C",
+    "texto": "3."
+   },
+   {
+    "letra": "D",
+    "texto": "4."
+   },
+   {
+    "letra": "E",
+    "texto": "5."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-20",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sejam AB e CD lados paralelos e opostos de um retângulo ABCD, cada um deles medindo 51 cm. Sobre o lado BC do retângulo, há um ponto E tal que a distância de B até E é 6 cm. Sobre o lado AD do retângulo, há um ponto F tal que a distância de A até F é 23 cm. Sobre o lado CD do retângulo, há um ponto U tal que os ângulos DÛF e CÛE medem 45°.\n\nA razão entre os comprimentos dos segmentos DU e CU é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,45."
+   },
+   {
+    "letra": "B",
+    "texto": "0,50."
+   },
+   {
+    "letra": "C",
+    "texto": "0,55."
+   },
+   {
+    "letra": "D",
+    "texto": "0,60."
+   },
+   {
+    "letra": "E",
+    "texto": "0,65."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-21",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre um plano munido do sistema de coordenadas cartesianas cujas unidades de comprimento estão medidas em metros, encontra-se uma partícula que só pode se mover paralelamente aos eixos Ox e Oy. Essa partícula encontra-se, inicialmente, sobre o ponto de coordenadas (2,5) e fará, então, a seguinte sequência de movimentos:\n\n• desloca-se 4 metros no sentido positivo de x;\n• desloca-se 7 metros no sentido positivo de y;\n• desloca-se 5 metros no sentido negativo de x;\n• desloca-se 9 metros no sentido negativo de y;\n\nApós essa sequência de movimentos, a partícula estará sobre o ponto de coordenadas",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(1,3)."
+   },
+   {
+    "letra": "B",
+    "texto": "(3,1)."
+   },
+   {
+    "letra": "C",
+    "texto": "(3,11)."
+   },
+   {
+    "letra": "D",
+    "texto": "(11,3)."
+   },
+   {
+    "letra": "E",
+    "texto": "(11,21)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-22",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Juremar faz uma compra numa loja de departamentos. Não podendo pagar a vista, decide por pagar a prazo, parcelando a compra em 3 pagamentos mensais, iguais e consecutivos de R$ 676,00, sendo o primeiro deles pago no ato da compra (momento T = 0).\n\nSabe-se que, ao realizar um pagamento (P), o saldo devedor imediatamente antes do pagamento (SAP) é subtraído do valor do pagamento e o resultado obtido nessa subtração é o saldo devedor remanescente pós pagamento (SDR).\n\nDados dois momentos consecutivos quaisquer, o SAP do momento T + 1 é o SDR do momento T acrescido de juros.\n\nA tabela a seguir apresenta alguns dos valores relativos a essa sistemática aplicada na transação feita por Juremar.\n\n| | T = 0 | T = 1 | T = 2 |\n|---|---|---|---|\n| SAP | Valor Original | R$ 1.326,00 | |\n| P | R$ 676,00 | R$ 676,00 | R$ 676,00 |\n| SDR | | | |\n\nSabendo-se que o último pagamento, feito no momento T = 2, quita a dívida e que a taxa percentual de juros aplicada no cálculo dos SAP é fixa, conclui-se que o valor original (valor a vista) da compra é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "R$ 2.109,00."
+   },
+   {
+    "letra": "B",
+    "texto": "R$ 2.028,00."
+   },
+   {
+    "letra": "C",
+    "texto": "R$ 2.000,00."
+   },
+   {
+    "letra": "D",
+    "texto": "R$ 1.951,00."
+   },
+   {
+    "letra": "E",
+    "texto": "R$ 1.882,00."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-23",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sempre que o dia é frio, Tebaldo bebe chá. A probabilidade de que amanhã seja um dia frio é de 40%. A probabilidade de que Tebaldo beba chá amanhã é de 58%.\n\nA probabilidade de que Tebaldo beba chá amanhã mesmo que não seja um dia frio é de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "60%."
+   },
+   {
+    "letra": "B",
+    "texto": "42%."
+   },
+   {
+    "letra": "C",
+    "texto": "30%."
+   },
+   {
+    "letra": "D",
+    "texto": "24%."
+   },
+   {
+    "letra": "E",
+    "texto": "18%."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-24",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um polígono convexo C de 13 lados cujos vértices são P₁, P₂, P₃, P₄, ⋯, P₁₂, P₁₃. De um ponto Q no interior desse polígono, são traçados 13 segmentos, cada um deles ligando Q a um vértice distinto de C.\n\nPara calcular a soma de todos os 13 ângulos internos de C, Antígona usou a seguinte estratégia:\n\n1º Somou todos os ângulos internos dos 13 triângulos que têm lado comum com C e vértice Q, obtendo o resultado S₁;\n2º Somou os ângulos internos com vértice em Q dos 13 triângulos descritos na etapa anterior, obtendo o resultado S₂;\n\nEm seguida, Antígona calculou corretamente S₁ − S₂ e obteve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1620°."
+   },
+   {
+    "letra": "B",
+    "texto": "1980°."
+   },
+   {
+    "letra": "C",
+    "texto": "2030°."
+   },
+   {
+    "letra": "D",
+    "texto": "2160°."
+   },
+   {
+    "letra": "E",
+    "texto": "2340°."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-25",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria tem hoje a idade que Nádia tinha há 2 anos. Olga tem a mesma idade que Paula, que é 1 ano mais velha que Nádia.\n\nSe a média das idades dessas quatro pessoas hoje é 17, daqui a exatamente um ano, a mediana dessas idades será",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "19,0."
+   },
+   {
+    "letra": "B",
+    "texto": "18,5."
+   },
+   {
+    "letra": "C",
+    "texto": "18,0."
+   },
+   {
+    "letra": "D",
+    "texto": "17,5."
+   },
+   {
+    "letra": "E",
+    "texto": "17,0."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-manha-11",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao todo, 12 pacientes de um hospital foram submetidos a um mesmo tratamento contra certa moléstia. O tempo de duração do tratamento, em semanas, para cada paciente foi registrado e esses dados foram consolidados na Tabela de Frequências a seguir.\n\n| xᵢ | fᵢ |\n|---|---|\n| 7 | 1 |\n| 10 | 2 |\n| 11 | 2 |\n| 12 | 1 |\n| 13 | 3 |\n| 14 | 1 |\n| 18 | 1 |\n| 19 | 1 |\n\nFoi então usada a regra de descarte que considera outlier qualquer observação fora do intervalo (Q₁ − 1,5D; Q₃ + 1,5D) na qual Q₁ e Q₃ são os 1º e 3º quartis e D é a distância interquartil.\n\nCom base nessas informações, todo valor atípico (outlier) foi descartado.\n\nApós esse descarte, foi calculada a média aritmética dos tempos de duração do tratamento e o resultado encontrado foi",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "11,9."
+   },
+   {
+    "letra": "B",
+    "texto": "12,0."
+   },
+   {
+    "letra": "C",
+    "texto": "12,5."
+   },
+   {
+    "letra": "D",
+    "texto": "12,9."
+   },
+   {
+    "letra": "E",
+    "texto": "13,0."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-manha-12",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um empréstimo no valor de R$ 360.000,00 será quitado por meio de 30 pagamentos anuais, sendo o primeiro deles pago um ano após a sua contratação. A taxa de juros estabelecida no contrato é de 10% ao ano.\n\nNesse contrato, foi pactuado que se utilizará o Sistema de Amortizações Crescentes (SACRE) com subperíodos de 3 anos, ou seja, as três primeiras prestações terão o mesmo valor, mas as três seguintes precisarão ser recalculadas.\n\nCom base nessas informações, é correto concluir que o pagamento da 3ª prestação amortiza o saldo devedor em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "R$ 12.680,00."
+   },
+   {
+    "letra": "B",
+    "texto": "R$ 13.000,00."
+   },
+   {
+    "letra": "C",
+    "texto": "R$ 13.200,00."
+   },
+   {
+    "letra": "D",
+    "texto": "R$ 13.470,00."
+   },
+   {
+    "letra": "E",
+    "texto": "R$ 14.520,00."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-manha-13",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere uma matriz numérica em que as linhas (L) são contadas de 1 em diante, de cima para baixo e as colunas (C) são contadas de 1 em diante, da esquerda para a direita.\n\nCada elemento da matriz tem seu valor definido pela regra a seguir:\n\nvalor em linha L e coluna C = 1, se L + C é ímpar; 0, se L + C é par.\n\nSe essa matriz tiver 11 linhas e 11 colunas, a soma de todos os seus elementos será igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "60."
+   },
+   {
+    "letra": "B",
+    "texto": "56."
+   },
+   {
+    "letra": "C",
+    "texto": "54."
+   },
+   {
+    "letra": "D",
+    "texto": "52."
+   },
+   {
+    "letra": "E",
+    "texto": "48."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-manha-14",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma variável aleatória discreta X tem distribuição binomial com parâmetros n e p, em que n é o número de ensaios de Bernoulli independentes, todos com a mesma probabilidade p de sucesso.\n\nO valor esperado e a variância de X dependem do valor da probabilidade p.\n\nSe o valor máximo da variância de X é 2,5, é correto afirmar que n é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "5."
+   },
+   {
+    "letra": "B",
+    "texto": "10."
+   },
+   {
+    "letra": "C",
+    "texto": "15."
+   },
+   {
+    "letra": "D",
+    "texto": "20."
+   },
+   {
+    "letra": "E",
+    "texto": "25."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-manha-16",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leandro, Marcela, Nadine e Oscar nasceram todos no dia 18 de Outubro.\n\nLeandro é 3 anos mais velho que Oscar. Nadine é 6 anos mais nova que Marcela. Oscar nasceu um ano antes de Nadine.\n\nSe Marcela nasceu em 1989, então",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Leandro é mais velho que Nadine e Oscar é mais velho que Marcela."
+   },
+   {
+    "letra": "B",
+    "texto": "Leandro é mais novo que Nadine e Oscar é mais velho que Marcela."
+   },
+   {
+    "letra": "C",
+    "texto": "Leandro é mais velho que Nadine e Oscar é mais novo que Marcela."
+   },
+   {
+    "letra": "D",
+    "texto": "Leandro é mais novo que Nadine e Oscar é mais novo que Marcela."
+   },
+   {
+    "letra": "E",
+    "texto": "Leandro é mais velho que Nadine e Oscar tem a mesma idade de Marcela."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-manha-17",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma variável aleatória contínua X tem distribuição normal com média = 8. A probabilidade de que X seja menor que 10,5 é P[X<10,5]=89,4% e a probabilidade de que X esteja entre 7,5 e 8,5 é P[7,5<X<8,5]=19,8%.\n\nCom base nessas informações, é correto afirmar que P[5,5<X<7,5] é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "20,5%."
+   },
+   {
+    "letra": "B",
+    "texto": "23,4%."
+   },
+   {
+    "letra": "C",
+    "texto": "26,1%."
+   },
+   {
+    "letra": "D",
+    "texto": "29,5%."
+   },
+   {
+    "letra": "E",
+    "texto": "39,4%."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-manha-19",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um jogo, todos os participantes começam com uma quantidade de fichas. A cada rodada, cada um deles ganha fichas de ou perde fichas para outros jogadores. Nenhuma ficha é acrescida ou descartada durante o jogo, de modo que o total de fichas permanece inalterado ao longo do jogo, desde o seu início até o fim.\n\nNo início do jogo, as quantidades de fichas de Maria, Nilson, Olga e Pedro eram diretamente proporcionais, respectivamente, aos números 4, 3, 5 e 3.\n\nQuando o jogo terminou, após diversas rodadas, as fichas de Maria, Nilson, Olga e Pedro eram diretamente proporcionais, respectivamente, aos números 4, 6, 7 e 4.\n\nÉ correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "todos terminaram com mais fichas do que começaram."
+   },
+   {
+    "letra": "B",
+    "texto": "apenas três deles terminaram com mais fichas do que começaram."
+   },
+   {
+    "letra": "C",
+    "texto": "apenas dois deles terminaram com mais fichas do que começaram."
+   },
+   {
+    "letra": "D",
+    "texto": "apenas um deles terminou com mais fichas do que começou."
+   },
+   {
+    "letra": "E",
+    "texto": "nenhum deles terminou com mais fichas do que começou."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-manha-20",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Certo número N é maior que 70 e menor que 80. Quando dividido por 7, N deixa resto 1. Tal número, quando dividido por 11, também deixa resto 1.\n\nSobre N, pode-se afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é ímpar."
+   },
+   {
+    "letra": "B",
+    "texto": "a soma dos seus algarismos é 11."
+   },
+   {
+    "letra": "C",
+    "texto": "o módulo da diferença entre os seus algarismos é 1."
+   },
+   {
+    "letra": "D",
+    "texto": "o produto dos seus algarismos é 7."
+   },
+   {
+    "letra": "E",
+    "texto": "é um número primo."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-21",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa de engenharia alugou certa quantidade de ônibus para transportar 600 operários para uma nova obra. Todos os ônibus alugados tinham 42 lugares.\n\nAssinale a opção que indica o número mínimo de ônibus que a empresa deve ter contratado para transportar todos os operários.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "11."
+   },
+   {
+    "letra": "B",
+    "texto": "12."
+   },
+   {
+    "letra": "C",
+    "texto": "13."
+   },
+   {
+    "letra": "D",
+    "texto": "14."
+   },
+   {
+    "letra": "E",
+    "texto": "15."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-22",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Certo dia, Tiago entrou na empresa onde trabalha às 8h42 e saiu às 17h. Após o meio-dia ele teve um intervalo para o almoço que durou 50 minutos.\n\nNo dia seguinte, observando os registros de entradas e saídas, ele percebeu que, no dia anterior, o período de tempo em que trabalhou antes do almoço foi exatamente o mesmo em que trabalhou depois do almoço.\n\nNesse dia, Tiago saiu para almoçar às",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "12h20."
+   },
+   {
+    "letra": "B",
+    "texto": "12h22."
+   },
+   {
+    "letra": "C",
+    "texto": "12h24."
+   },
+   {
+    "letra": "D",
+    "texto": "12h26."
+   },
+   {
+    "letra": "E",
+    "texto": "12h28."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-23",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No plano cartesiano um objeto móvel parte da origem (0, 0) e faz três movimentos sucessivos: 1 unidade para a direita, 3 para cima e 4 para a direita.\n\nA partir desse ponto, ele faz novamente os mesmos movimentos feitos antes: 1 unidade para a direita, 3 para cima e 4 para a direita repetindo o processo da mesma forma, indefinidamente. Após percorrer um total de 155 unidades, o objeto móvel passou pelo ponto P do percurso.\n\nO ponto P é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(95, 57)."
+   },
+   {
+    "letra": "B",
+    "texto": "(95, 60)."
+   },
+   {
+    "letra": "C",
+    "texto": "(96, 59)."
+   },
+   {
+    "letra": "D",
+    "texto": "(96, 60)."
+   },
+   {
+    "letra": "E",
+    "texto": "(97, 53)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-24",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   },
+   {
+    "id": "probabilidade",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma urna, há cartões azuis e cartões vermelhos. Do total de cartões, 3/8 são vermelhos e o resto é azul. Além disso, 1/5 dos cartões são triangulares e os demais são de outro formato.\n\nA fração de cartões vermelhos que são triangulares é o dobro da fração de cartões azuis que são triangulares.\n\nA fração de cartões vermelhos que são triangulares é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "3/40."
+   },
+   {
+    "letra": "B",
+    "texto": "4/15."
+   },
+   {
+    "letra": "C",
+    "texto": "16/55."
+   },
+   {
+    "letra": "D",
+    "texto": "24/35."
+   },
+   {
+    "letra": "E",
+    "texto": "8/45."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-25",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João teve um ataque de soluços. O primeiro soluço de João ocorreu às 13h20 e João tem um soluço a cada 8 segundos.\n\nO 2024º soluço que João teve ocorreu exatamente às",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "17h49min44s."
+   },
+   {
+    "letra": "B",
+    "texto": "17h24min38s."
+   },
+   {
+    "letra": "C",
+    "texto": "16h54min36s."
+   },
+   {
+    "letra": "D",
+    "texto": "16h32min12s."
+   },
+   {
+    "letra": "E",
+    "texto": "16h20min30s."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-11",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Depois de uma festa com churrasco João declarou:\n\nEu não tomei cerveja e comi salada.\n\nSabendo que a declaração de João é falsa, é correto concluir que João",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "tomou cerveja e comeu carne."
+   },
+   {
+    "letra": "B",
+    "texto": "não tomou cerveja ou não comeu salada."
+   },
+   {
+    "letra": "C",
+    "texto": "tomou cerveja e não comeu salada."
+   },
+   {
+    "letra": "D",
+    "texto": "tomou cerveja ou não comeu salada."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-12",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um marceneiro corta uma tora de madeira em 4 partes fazendo 3 cortes transversais em 6 minutos.\n\nPara cortar uma tora igual em 10 partes, fazendo cortes transversais, esse marceneiro levará",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "18 minutos."
+   },
+   {
+    "letra": "B",
+    "texto": "16 minutos."
+   },
+   {
+    "letra": "C",
+    "texto": "15 minutos."
+   },
+   {
+    "letra": "D",
+    "texto": "12 minutos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-13",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "É dada uma fração com numerador e denominador inteiros positivos. A diferença entre o denominador e o numerador dessa fração é 5. Somando-se 17 unidades ao numerador e 2 unidades ao denominador da fração dada obtém-se uma nova fração que é a inversa da anterior.\n\nA soma entre o numerador e o denominador da fração inicial é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "16."
+   },
+   {
+    "letra": "B",
+    "texto": "17."
+   },
+   {
+    "letra": "C",
+    "texto": "18."
+   },
+   {
+    "letra": "D",
+    "texto": "19."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-14",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa cuja sede está na cidade 1 possui filiais nas cidades 2, 3 e 4.\n\nNa matriz abaixo cada elemento aᵢⱼ representa a distância rodoviária para se deslocar do prédio da empresa na cidade i até o prédio da empresa na cidade j.\n\n| | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| 1 | 0 | 23 | 47 | 39 |\n| 2 | 23 | 0 | 64 | 20 |\n| 3 | 52 | 62 | 0 | 15 |\n| 4 | 35 | 26 | 18 | 0 |\n\nPara uma vistoria, uma pessoa saiu da sede da empresa na cidade 1, visitou as três filiais e retornou à sede.\n\nO percurso do vistoriador foi: 1 → 3 → 2 → 4 → 1.\n\nO percurso percorrido pelo vistoriador, em quilômetros, foi de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "158."
+   },
+   {
+    "letra": "B",
+    "texto": "164."
+   },
+   {
+    "letra": "C",
+    "texto": "168."
+   },
+   {
+    "letra": "D",
+    "texto": "176."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-15",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os pontos A, B e C estão, nessa ordem, sobre uma reta.\n\nA distância entre A e B é de 18m e a distância entre B e C é de 43m. O ponto M é médio do segmento AB e o ponto N é médio do segmento MC.\n\nA distância entre os pontos B e N é, em metros,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "16."
+   },
+   {
+    "letra": "B",
+    "texto": "17."
+   },
+   {
+    "letra": "C",
+    "texto": "18."
+   },
+   {
+    "letra": "D",
+    "texto": "19."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-16",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma prateleira há três caixas A, B e C nessa ordem, todas contendo dinheiro, mas em moedas diferentes: uma contém apenas reais, outra contém apenas dólares e, a outra, apenas euros.\n\nConsidere as afirmativas:\n\n• os reais estão na caixa A;\n• os dólares não estão na caixa B;\n• os euros estão na caixa C;\n• os reais não estão na caixa A.\n\nDas quatro afirmativas acima, apenas uma é verdadeira. Assim, é correto concluir que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os dólares estão na caixa A."
+   },
+   {
+    "letra": "B",
+    "texto": "os euros estão na caixa B."
+   },
+   {
+    "letra": "C",
+    "texto": "os reais estão na caixa C."
+   },
+   {
+    "letra": "D",
+    "texto": "a caixa que contém reais é vizinha da que contém euros."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-17",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere a sequência dos números ímpares que não possuem nenhum dígito igual a 1.\n\nO 30º elemento dessa sequência é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "75."
+   },
+   {
+    "letra": "B",
+    "texto": "83."
+   },
+   {
+    "letra": "C",
+    "texto": "85."
+   },
+   {
+    "letra": "D",
+    "texto": "93."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-18",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No plano cartesiano, o ponto (k, 10) tem mesma distância ao eixo Y (eixo das ordenadas) e ao ponto (2, 0).\n\nO valor de k é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "26."
+   },
+   {
+    "letra": "B",
+    "texto": "24."
+   },
+   {
+    "letra": "C",
+    "texto": "22."
+   },
+   {
+    "letra": "D",
+    "texto": "20."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-19",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O triângulo ABC possui lados com as seguintes medidas:\n\nAB = 13, AC = 9 e BC = 16.\n\nO ponto D do lado BC é tal que os triângulos ADB e ADC possuem mesmo perímetro.\n\nA razão entre as áreas dos triângulos ADB e ADC é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,4."
+   },
+   {
+    "letra": "B",
+    "texto": "0,5."
+   },
+   {
+    "letra": "C",
+    "texto": "0,6."
+   },
+   {
+    "letra": "D",
+    "texto": "0,8."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-20",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Cada um dos quatro quadradinhos do painel representado abaixo será colorido com uma única cor e há 5 cores disponíveis para a pintura. Dois quadrados vizinhos (com um lado comum) não podem ter a mesma cor, mas dois quadrados não vizinhos podem ter a mesma cor.\n\n(Painel: quadrado 2 × 2 com os quadradinhos C e D na linha de cima e A e B na linha de baixo — C acima de A e D acima de B.)\n\nO número de maneiras diferentes que esse painel pode ser pintado é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "120."
+   },
+   {
+    "letra": "B",
+    "texto": "180."
+   },
+   {
+    "letra": "C",
+    "texto": "240."
+   },
+   {
+    "letra": "D",
+    "texto": "260."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-9",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Aluísio, Berenice, Cícero e Durvalina são pessoas que nasceram no dia 12 de janeiro. Quando Berenice nasceu, Cícero tinha 4 anos.\n\nAtualmente, a idade de Cícero corresponde à média aritmética das idades de Berenice e Durvalina e a idade de Durvalina corresponde à média aritmética das idades de Cícero e Aluísio.\n\nSe a soma das idades desses 4 indivíduos é 136 anos, quando Berenice tinha a metade da idade atual de Durvalina, a pessoa mais velha entre eles estava com",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "22 anos."
+   },
+   {
+    "letra": "B",
+    "texto": "24 anos."
+   },
+   {
+    "letra": "C",
+    "texto": "26 anos."
+   },
+   {
+    "letra": "D",
+    "texto": "28 anos."
+   },
+   {
+    "letra": "E",
+    "texto": "30 anos."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-10",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma roleta apresenta todos os números inteiros desde o zero até o 36. Cada número figura em uma célula distinta e cada célula possui cor única.\n\nEstão em células pretas os seguintes números: {2, 4, 6, 8, 10, 11, 13, 15, 17, 20, 22, 24, 26, 28, 29, 31, 33, 35}.\n\nEstão em células vermelhas os seguintes números: {1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36}.\n\nO número zero é o único a figurar em uma célula verde.\n\nSorteando-se, ao acaso, um desses números, a probabilidade de que o número esteja em uma célula vermelha, dado que ele é múltiplo de 5 é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "3/7."
+   },
+   {
+    "letra": "B",
+    "texto": "4/7."
+   },
+   {
+    "letra": "C",
+    "texto": "3/8."
+   },
+   {
+    "letra": "D",
+    "texto": "1/2."
+   },
+   {
+    "letra": "E",
+    "texto": "5/9."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-11",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma loja, um artigo pode ser adquirido a vista ou a prazo.\n\nHilton decidiu comprar esse artigo mediante 3 pagamentos:\n\n- R$ 120,00 no ato da compra;\n- R$ 62,00 um mês após o ato da compra;\n- R$ 260,00 dois meses após o ato da compra.\n\nCom esses 3 pagamentos, a dívida foi quitada.\n\nA loja cobrou de Hilton juros compostos de 4% ao mês. Sabendo-se que os três pagamentos descontados a essa taxa e trazidos a valor presente para a data da compra correspondem, quando somados, ao valor a vista do artigo, pode-se concluir corretamente que esse valor",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "era maior que R$ 440,00."
+   },
+   {
+    "letra": "B",
+    "texto": "era maior que R$ 400,00 e menor que R$ 440,00"
+   },
+   {
+    "letra": "C",
+    "texto": "era maior que R$ 360,00 e menor que R$ 400,00."
+   },
+   {
+    "letra": "D",
+    "texto": "era maior que R$ 320,00 e menor que R$ 360,00."
+   },
+   {
+    "letra": "E",
+    "texto": "era menor que R$ 320,00."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-36",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere a sentença: Se 𝑥 ≤ 𝑦, então 𝑥 + 2𝑦 < 5. Essa sentença é FALSA quando:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "𝑥 = 3 e 𝑦 = 2;"
+   },
+   {
+    "letra": "B",
+    "texto": "𝑥 = 2 e 𝑦 = 2;"
+   },
+   {
+    "letra": "C",
+    "texto": "𝑥 = 2 e 𝑦 = 1;"
+   },
+   {
+    "letra": "D",
+    "texto": "𝑥 = 1 e 𝑦 = 1;"
+   },
+   {
+    "letra": "E",
+    "texto": "𝑥 = 0 e 𝑦 = 2."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-37",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um dado cúbico com as faces numeradas de 1 a 6, mas de modo tal que, a cada vez que é lançado, a probabilidade de sair um número par é 2/3. Após ser lançado em sequência 5 vezes e em todas elas ter saído um número par, esse dado é lançado em sequência mais 3 vezes. A probabilidade de, nesses 3 últimos lançamentos, terem saído 3 números ímpares é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1/27;"
+   },
+   {
+    "letra": "B",
+    "texto": "1/9;"
+   },
+   {
+    "letra": "C",
+    "texto": "5/27;"
+   },
+   {
+    "letra": "D",
+    "texto": "5/9;"
+   },
+   {
+    "letra": "E",
+    "texto": "8/27."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ }
+]

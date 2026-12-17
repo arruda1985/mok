@@ -1,0 +1,444 @@
+{
+ "fgv-tjdft-2022-analista-suporte-ti-47": {
+  "regra": "Cliente recebe VM, storage e rede e instala o próprio SO e aplicações = IaaS. Self-service e serviço medido são características, não modelos.",
+  "certa": "Os clientes recebem máquinas virtuais, armazenamento e interfaces de rede e instalam seus sistemas operacionais e aplicações: pelo NIST, isso é Infraestrutura como Serviço.",
+  "alternativas": {
+   "B": "Autosserviço sob demanda é uma característica essencial da nuvem, não modelo de serviço.",
+   "C": "Em SaaS o cliente usa aplicação pronta e não instala SO.",
+   "D": "Em PaaS o cliente não instala nem gerencia o sistema operacional.",
+   "E": "Serviço medido é característica essencial, não modelo de serviço."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-48": {
+  "regra": "Tier I = sem redundância; Tier II = componentes redundantes, caminho de distribuição único; Tier III = manutenção simultânea; Tier IV = tolerante a falhas.",
+  "certa": "Há geradores, nobreaks e refrigeração redundantes (componentes redundantes), mas um único sistema de distribuição elétrica cuja falha derruba tudo: é o Tier II.",
+  "alternativas": {
+   "A": "Tier 0 não existe na classificação do Uptime Institute.",
+   "B": "Tier I não tem componentes redundantes, e o CD tem.",
+   "D": "Tier III exige múltiplos caminhos de distribuição para manutenção sem parada.",
+   "E": "Tier IV exige caminhos de distribuição ativos independentes e tolerância a falhas."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-49": {
+  "regra": "Fault Tolerance (VMware) = cópia secundária idêntica da VM, sempre em outro host, assumindo sem parada se o primário cair.",
+  "certa": "Para a banca, duas VMs idênticas sempre em hosts ESXi diferentes para missão crítica correspondem ao Fault Tolerance, que mantém uma VM secundária sincronizada em outro host. A rigor, manter VMs separadas também é regra de antiafinidade do DRS.",
+  "alternativas": {
+   "A": "vCenter HA protege o próprio vCenter Server, não as VMs do sistema.",
+   "C": "Para a banca, o DRS balanceia carga; o caso descreve cópia idêntica para disponibilidade, função do FT.",
+   "D": "DPM desliga hosts ociosos para economizar energia.",
+   "E": "vMotion migra VMs entre hosts; não mantém cópias separadas."
+  },
+  "confianca": "media"
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-50": {
+  "regra": "Vários servidores acessando os mesmos discos em bloco (raw) via Fibre Channel e switch FC = SAN.",
+  "certa": "Discos compartilhados entre 3 nós, apresentados como raw devices (nível de bloco), via protocolo Fibre Channel e switch FC: é a definição de SAN.",
+  "alternativas": {
+   "A": "RAID 1 é nível de redundância de discos, não arquitetura de armazenamento em rede.",
+   "B": "DAS liga o storage direto a um servidor, sem switch FC.",
+   "C": "NAS entrega arquivos (NFS/SMB) via Ethernet, não blocos raw via FC.",
+   "D": "RAID 6 é nível de proteção de discos, não arquitetura de acesso."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-53": {
+  "regra": "SELinux: xguest_u = login gráfico, sem su/sudo, rede só via navegador. user_u = sem su/sudo, rede normal.",
+  "certa": "O xguest_u permite login no ambiente gráfico, não permite su/sudo e restringe o acesso à rede ao navegador (Firefox). É o mínimo necessário para user10.",
+  "alternativas": {
+   "A": "user_u não restringe o acesso à rede só ao navegador; dá mais que o mínimo.",
+   "B": "staff_u permite sudo, mas user10 não precisa de superusuário.",
+   "C": "sysadm_u é para administradores, com amplos privilégios.",
+   "D": "system_u é para processos e objetos do sistema, não para login de usuários."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-54": {
+  "regra": "Uma cópia do pod em cada nó (logs, monitoramento) = DaemonSet.",
+  "certa": "O DaemonSet garante que todos os nós elegíveis rodem uma cópia do pod, adicionando-a automaticamente quando novos nós entram no cluster.",
+  "alternativas": {
+   "A": "ReplicationController mantém um número fixo de réplicas, sem garantir uma por nó.",
+   "B": "ReplicaSet mantém N réplicas, não uma por nó.",
+   "C": "StatefulSet é para apps com estado e identidade estável.",
+   "E": "EndpointSlice lista endpoints de rede de um Service."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-55": {
+  "regra": "Membros de grupos protegidos do AD têm a ACL sobrescrita periodicamente (SDProp) pela do AdminSDHolder; altere lá.",
+  "certa": "O processo SDProp copia a ACL do objeto AdminSDHolder para as contas de grupos protegidos a cada 60 minutos. Para a permissão persistir, ela deve ser adicionada no AdminSDHolder.",
+  "alternativas": {
+   "B": "IIS_IUSRS é grupo local usado pelo IIS.",
+   "C": "rootDSE é a raiz informativa do diretório LDAP, não modelo de permissões.",
+   "D": "krbtgt é a conta de serviço do Kerberos.",
+   "E": "Replicator é grupo de replicação de arquivos, não modelo de ACL."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-56": {
+  "regra": "docker commit cria imagem a partir do estado atual de um contêiner; export gera tar do filesystem; save salva imagem existente.",
+  "certa": "O docker commit gera uma nova imagem com as alterações feitas no sistema de arquivos do contêiner, persistindo as modificações.",
+  "alternativas": {
+   "A": "docker create cria um contêiner a partir de uma imagem, o inverso.",
+   "B": "docker diff só lista os arquivos alterados.",
+   "C": "docker export gera um tar do sistema de arquivos, não uma imagem.",
+   "D": "docker image save salva imagens existentes em tar; não captura o contêiner."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-57": {
+  "regra": "Logstash: grok estrutura texto livre com padrões de regex; mutate altera campos; drop descarta eventos.",
+  "certa": "O filtro grok aplica padrões baseados em expressões regulares para extrair campos de texto não estruturado, como logs.",
+  "alternativas": {
+   "A": "drop descarta eventos, não os estrutura.",
+   "B": "mutate renomeia/converte/altera campos já existentes.",
+   "D": "clone duplica eventos.",
+   "E": "aggregate junta informações de vários eventos relacionados."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-38": {
+  "regra": "Striping sem espelhamento nem paridade = RAID 0.",
+  "certa": "RAID 0 distribui (striping) os dados entre os discos para ganhar desempenho, sem espelhamento e sem redundância.",
+  "alternativas": {
+   "B": "RAID 1 é espelhamento.",
+   "C": "RAID 10 combina espelhamento e striping, com no mínimo 4 discos.",
+   "D": "RAID 50 combina RAID 5 (paridade) com striping.",
+   "E": "RAID 100 é striping de RAID 10, com espelhamento e muitos discos."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-39": {
+  "regra": "Bash: ${var//a/b} troca TODAS as ocorrências; ${var:7} pega a string a partir do índice 7 (começa em 0).",
+  "certa": "${var//o/x} troca todo \"o\" por \"x\": http://www.website_trt.cxm.br. ${var:7} pula os 7 caracteres de \"http://\", imprimindo www.website_trt.cxm.br.",
+  "alternativas": {
+   "A": "Ignora a troca do \"o\" de \".com\" por \"x\".",
+   "C": "${var:7} não corta no fim; pega tudo a partir do índice 7.",
+   "D": "${var:7} remove o início \"http://\", não o fim.",
+   "E": "Ignora a substituição e o corte do prefixo."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-40": {
+  "regra": "Prometheus: banco de séries temporais, consulta em PromQL, coleta por pull via HTTP (endpoint /metrics).",
+  "certa": "As três estão corretas: o Prometheus guarda tudo como séries temporais, consulta com PromQL e coleta métricas fazendo requisições HTTP aos alvos.",
+  "alternativas": {
+   "A": "II e III também estão corretas.",
+   "B": "I e III também estão corretas.",
+   "C": "I e II também estão corretas.",
+   "D": "A III também está correta: a coleta é por HTTP."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-48": {
+  "regra": "WildFly: 8080 = aplicações (HTTP); 9990 = console de administração/gerenciamento.",
+  "certa": "No WildFly, a interface de gerenciamento HTTP, incluindo o console de administração, usa por padrão a porta 9990.",
+  "alternativas": {
+   "A": "995 é POP3S.",
+   "B": "1433 é SQL Server.",
+   "C": "5672 é AMQP (RabbitMQ).",
+   "D": "8080 é a porta das aplicações, não do console de administração."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-50": {
+  "regra": "Elastic Stack: Elasticsearch armazena e busca, Logstash/Beats coletam, Kibana visualiza.",
+  "certa": "O Kibana é o componente nativo de visualização e dashboards da Elastic Stack.",
+  "alternativas": {
+   "A": "\"dashviewer\" não é produto da Elastic Stack.",
+   "B": "Infogram é ferramenta externa de infográficos.",
+   "C": "Tableau é ferramenta de BI de outra empresa, não nativa da Stack.",
+   "E": "X-Pack era o pacote de extensões (segurança, alertas), não o visualizador."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-57": {
+  "regra": "Ansible é DEScentralizado (usa as credenciais existentes do SO) e sem agente, via OpenSSH.",
+  "certa": "I correta: automatiza configuração, deploy e orquestração com zero downtime. III correta: usa OpenSSH, reduzindo exposição. II errada: o Ansible é descentralizado, apoiado nas credenciais já existentes do sistema operacional.",
+  "alternativas": {
+   "A": "A III também é correta: o uso do OpenSSH reduz a exposição de segurança.",
+   "B": "A II é a errada: o Ansible é descentralizado, não centralizado.",
+   "C": "A I também é correta.",
+   "D": "Inclui a II, que chama o Ansible de centralizado."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-58": {
+  "regra": "Rancher em K3s HA: 2 nós Linux, banco externo relacional (MySQL/PostgreSQL), balanceador de carga e registro DNS.",
+  "certa": "A documentação do Rancher recomenda para K3s HA: dois nós Linux (geralmente VMs), datastore externo relacional, um balanceador de carga e um registro DNS apontando para ele.",
+  "alternativas": {
+   "A": "O banco externo do K3s é relacional (MySQL, PostgreSQL), não NoSQL; falta balanceador e DNS.",
+   "B": "Não usa nós Windows nem banco NoSQL, e não há esse requisito de 64 GB.",
+   "C": "Omite banco externo, balanceador e DNS; o número de GB é inventado.",
+   "E": "Os nós do Rancher são Linux, não quatro Windows Server."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-58": {
+  "regra": "Analisador do Elasticsearch = filtros de caracteres → tokenizador → filtros de tokens.",
+  "certa": "Um analyzer é composto por character filters (pré-processam o texto), um tokenizer (quebra em tokens) e token filters (alteram os tokens).",
+  "alternativas": {
+   "A": "Não há \"filtros padrão/de características/personalizados\" como componentes.",
+   "B": "\"Filtros de log\" não são componentes do analisador.",
+   "D": "Falta o tokenizador, e \"filtros de log\" não existem no analisador.",
+   "E": "Nenhum desses é componente do analisador."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-60": {
+  "regra": "Kibana Dev Tools tem o Grok Debugger para testar padrões que estruturam logs não estruturados.",
+  "certa": "O Grok Debugger do Kibana permite testar padrões grok para fazer o parsing de dados não estruturados de logs de servidores web ou bancos.",
+  "alternativas": {
+   "A": "\"logprofiler\" não é ferramenta do Kibana.",
+   "B": "Logstash é ferramenta separada de ingestão, não ferramenta de depuração do Kibana.",
+   "C": "Timelion é visualização de séries temporais.",
+   "D": "Beats são agentes leves de coleta, não ferramentas do Kibana."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-63": {
+  "regra": "Modos do RPM: criar (build), instalar, desinstalar, atualizar, consultar e verificar.",
+  "certa": "A documentação do RPM lista seis modos básicos: construção, instalação, desinstalação, atualização, consulta e verificação de pacotes.",
+  "alternativas": {
+   "A": "Incompleta: faltam criação, desinstalação e verificação.",
+   "B": "Depuração não é modo do RPM, e faltam outros modos.",
+   "C": "\"Valoração\" não é modo do RPM.",
+   "D": "Valoração, monitoramento e depuração não são modos do RPM."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-64": {
+  "regra": "Conte as iterações: NR = -31, 18, 67, 116, 165, 214, 263 (7 voltas); 3 echos por volta; count++ imprime antes de incrementar.",
+  "certa": "O laço roda 7 vezes (até NR passar de 273), imprimindo 3 linhas cada: 21 linhas. NR termina em 263+49 = 312. Os valores impressos de count vão de 0 a 6; a banca considerou 6 (rigorosamente, a variável termina em 7).",
+  "alternativas": {
+   "A": "São 21 linhas, não 7, e NR termina em 312.",
+   "B": "São 3 echos por volta, totalizando 21 linhas.",
+   "C": "São 21 linhas, e NR final é 312, não 263.",
+   "D": "NR termina em 312: o laço para quando passa de 273, sem nova soma."
+  },
+  "confianca": "media"
+ },
+ "fgv-trt16-2022-analista-ti-66": {
+  "regra": "Zabbix: web server (Apache/Nginx) + banco (MySQL/MariaDB, PostgreSQL, Oracle) + PHP. Não usa MS SQL nem Python como base.",
+  "certa": "Só a III está correta: o frontend roda em Apache. I erra a linguagem (o frontend é PHP, não Python). II erra o banco: MS SQL Server não é suportado.",
+  "alternativas": {
+   "A": "I e II são falsas: a linguagem é PHP e MS SQL não é suportado.",
+   "B": "I é falsa: o Zabbix usa PHP no frontend, não Python.",
+   "C": "II é falsa: MS SQL Server não está entre os bancos suportados.",
+   "E": "II é falsa: o Zabbix suporta MySQL/MariaDB, PostgreSQL e Oracle, não MS SQL."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-67": {
+  "regra": "RAID 6 = paridade dupla distribuída, suporta 2 falhas simultâneas, controladora mais complexa. Espelhamento em pares é RAID 1/10.",
+  "certa": "I correta: duas paridades independentes em discos distintos, suportando falhas simultâneas. II correta: o cálculo duplo exige controladoras complexas com sobrecarga. III errada: espelhamento em pares é RAID 1/10, não RAID 6.",
+  "alternativas": {
+   "A": "A II também está correta: controladoras complexas são desvantagem do RAID 6.",
+   "B": "A I também está correta.",
+   "C": "A III é falsa: RAID 6 usa paridade, não espelhamento.",
+   "E": "A III é falsa, e a I é verdadeira."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-68": {
+  "regra": "Fabricante e modelo do computador = classe WMI Win32_ComputerSystem.",
+  "certa": "Get-CimInstance -ClassName Win32_ComputerSystem retorna, entre outros, Manufacturer e Model da máquina.",
+  "alternativas": {
+   "A": "Win32_QuickFixEngineering lista atualizações (hotfixes) instaladas.",
+   "B": "Win32_LogonSession lista sessões de logon.",
+   "D": "Win32_OperatingSystem traz dados do sistema operacional, não do hardware.",
+   "E": "Win32_BIOS traz dados do BIOS (versão, número de série), não o modelo da máquina."
+  }
+ },
+ "fgv-tcepe-2025-auditor-ti-53": {
+  "regra": "HTTP 301 = redirecionamento permanente; 302 = temporário; 401 = não autenticado; 403 = proibido; 404 = não encontrado.",
+  "certa": "O único registro com código 301 (Moved Permanently) é /site.",
+  "alternativas": {
+   "A": "/admin retornou 200 (OK).",
+   "C": "/backup retornou 404 (não encontrado).",
+   "D": "/status retornou 302, redirecionamento temporário.",
+   "E": "/test retornou 400 (requisição inválida)."
+  }
+ },
+ "fgv-tcepe-2025-auditor-ti-58": {
+  "regra": "Responsabilidade compartilhada: IaaS → PaaS → SaaS, o provedor assume cada vez mais; o cliente sempre cuida de acessos e dados.",
+  "certa": "Todas verdadeiras: no IaaS o cliente cuida do SO e das aplicações; no SaaS configura acessos quando permitido; no PaaS cuida do código e das dependências; e de IaaS para SaaS a gestão da infraestrutura passa progressivamente ao provedor.",
+  "alternativas": {
+   "A": "A segunda e a quarta também são verdadeiras.",
+   "C": "A primeira é verdadeira: no IaaS o SO é responsabilidade do cliente.",
+   "D": "A terceira é verdadeira: em PaaS o cliente responde pelo código e dependências.",
+   "E": "As três primeiras também são verdadeiras."
+  }
+ },
+ "fgv-tcepe-2025-auditor-ti-59": {
+  "regra": "Docker Compose = vários contêineres numa máquina (dev/teste). Kubernetes = orquestração distribuída para produção.",
+  "certa": "O Compose define e executa aplicações multicontêiner, sobretudo localmente; o Kubernetes orquestra contêineres em cluster, com escalonamento, autorrecuperação e balanceamento.",
+  "alternativas": {
+   "A": "O Kubernetes não depende do Docker Compose.",
+   "B": "Inverte os papéis: larga escala é do Kubernetes; Compose é para cenários pequenos.",
+   "C": "Kubernetes roda sobretudo em Linux, e o Compose roda em vários sistemas.",
+   "D": "O Compose continua muito usado em testes locais."
+  }
+ },
+ "fgv-tcepe-2025-auditor-ti-60": {
+  "regra": "Edge: processar perto da coleta facilita a supervisão do controlador (LGPD). Controlador nunca transfere sua responsabilidade ao operador.",
+  "certa": "Tratar dados perto de onde são coletados reduz transferências, inclusive internacionais, e facilita ao controlador supervisionar e comprovar conformidade com a LGPD.",
+  "alternativas": {
+   "A": "Criptografia não dispensa a análise das regras de transferência internacional da LGPD.",
+   "B": "As decisões sobre o tratamento continuam do controlador; o operador apenas executa.",
+   "C": "Arquitetura distribuída não inviabiliza a rastreabilidade; logs e registros continuam possíveis.",
+   "D": "Armazenar fora do país pode fragilizar a proteção e exige requisitos específicos; não amplia automaticamente."
+  }
+ },
+ "fgv-tcepe-2025-analista-ti-55": {
+  "regra": "Converta bits em bytes (÷8), multiplique pelo tempo em segundos e aplique a compressão (×0,7).",
+  "certa": "100 kbps = 12.500 B/s. 3 anos = 94.608.000 s. Total ≈ 1,18 TB; com 30% de redução, ≈ 0,83 TB. A menor capacidade que comporta é 1 TB.",
+  "alternativas": {
+   "A": "500 GB não comporta os cerca de 830 GB comprimidos.",
+   "C": "2 TB comporta, mas não é a menor opção suficiente.",
+   "D": "5 TB comporta, mas sobra demais.",
+   "E": "10 TB comporta, mas não é a menor capacidade."
+  }
+ },
+ "fgv-tcepe-2025-analista-ti-58": {
+  "regra": "Desenvolver app próprio sem gerenciar servidor, SO ou rede, com deploy ágil e escala automática = PaaS.",
+  "certa": "A equipe quer focar só na lógica da aplicação, com integração via APIs, implantação ágil e escalabilidade automática, sem gerenciar infraestrutura. O PaaS oferece exatamente esse ambiente abstraído.",
+  "alternativas": {
+   "B": "SaaS entrega software pronto, sem controle de código para desenvolvimento próprio.",
+   "C": "IaaS exige gerenciar servidores e SO, o que a equipe quer evitar.",
+   "D": "PaaS não dá autonomia sobre rede, SO e servidores; isso é IaaS.",
+   "E": "Em IaaS o cliente precisa cuidar da operação de SO e infraestrutura virtual."
+  }
+ },
+ "fgv-tcepe-2025-analista-ti-59": {
+  "regra": "Contêiner compartilha o kernel do host e é leve; VM carrega SO completo. Contêineres também rodam em Windows.",
+  "certa": "I é correta: contêineres compartilham o kernel do host e consomem menos. II é correta: VMs incluem SO completo e exigem mais hardware. III é falsa: há contêineres Windows e Docker roda no Windows.",
+  "alternativas": {
+   "A": "A II também é correta.",
+   "C": "A III é falsa: contêineres rodam em Windows (Windows containers, Docker Desktop).",
+   "D": "A III é falsa e a I é verdadeira.",
+   "E": "A III é falsa."
+  }
+ },
+ "fgv-tcepe-2025-analista-ti-60": {
+  "regra": "LGPD: controlador decide e responde (registros, segurança); operador só executa. Tecnologia nunca isenta de obrigações.",
+  "certa": "1ª V: o controlador mantém o dever de registrar operações. 2ª F: decidir finalidade e forma do tratamento é do controlador, não do operador. 3ª V: processar localmente facilita supervisão direta ou via operador. 4ª F: nada exime das medidas de segurança.",
+  "alternativas": {
+   "A": "A 2ª é falsa (decisões são do controlador) e a 3ª é verdadeira.",
+   "B": "A 1ª é verdadeira e a 4ª é falsa.",
+   "C": "A 1ª é verdadeira e a 2ª é falsa.",
+   "D": "A 4ª é falsa: virtualização local não exime de medidas de segurança."
+  }
+ },
+ "fgv-tcepe-2026-auditor-ti-reaplicacao-54": {
+  "regra": "NIST: PaaS = consumidor implanta apps e controla suas configurações, sem gerenciar rede, servidores, SO ou storage.",
+  "certa": "É a definição do NIST SP 800-145 para PaaS: o consumidor implanta aplicações com ferramentas suportadas pelo provedor e controla as configurações delas, sem administrar a infraestrutura subjacente.",
+  "alternativas": {
+   "B": "No IaaS o consumidor não controla servidores físicos nem equipamentos de rede do provedor.",
+   "C": "No SaaS o SO é responsabilidade do provedor.",
+   "D": "Os modelos se diferenciam pela divisão de responsabilidades, não pela localização física.",
+   "E": "Elasticidade rápida é característica essencial de todos os modelos."
+  }
+ },
+ "fgv-tcepe-2026-auditor-ti-reaplicacao-60": {
+  "regra": "Contêiner = app + dependências sobre o kernel do host; Kubernetes orquestra via runtime (containerd); atualização = nova imagem.",
+  "certa": "Contêineres empacotam aplicação e dependências e compartilham o kernel do hospedeiro; o Kubernetes coordena implantação, escalonamento e recuperação automática.",
+  "alternativas": {
+   "A": "O Kubernetes não substitui o runtime; usa um runtime CRI nos nós.",
+   "B": "A unidade de implantação do Kubernetes é o pod, não a VM.",
+   "D": "Atualiza-se publicando nova imagem e substituindo os pods, não alterando contêineres em execução.",
+   "E": "Contêineres compartilham o kernel do host; não têm kernel exclusivo."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-90": {
+  "regra": "Samba = SMB/CIFS no Linux; integra Linux ao Active Directory (e pode ser DC); configuração em smb.conf (geralmente /etc/samba).",
+  "certa": "O Samba permite que máquinas Linux ingressem no Active Directory e sigam suas políticas de autenticação e segurança, unificando com os serviços Windows.",
+  "alternativas": {
+   "A": "O Samba usa SMB/CIFS, não NFS.",
+   "B": "Senhas não ficam no smb.conf; ficam em bancos próprios (tdbsam) ou no AD.",
+   "C": "Não exige o mesmo sistema de arquivos nas máquinas.",
+   "D": "O smb.conf normalmente fica em /etc/samba/smb.conf, e o caminho citado não é diretório."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-93": {
+  "regra": "Elementos da virtualização: hospedeiro (host), hipervisor (camada de virtualização) e sistema virtualizado (guest).",
+  "certa": "A virtualização envolve o sistema hospedeiro (máquina real), o hipervisor (camada que virtualiza) e o sistema virtualizado (convidado).",
+  "alternativas": {
+   "A": "Kernel não é elemento próprio da tríade de virtualização.",
+   "B": "Contêiner é outra tecnologia, e bare-metal é tipo de hipervisor.",
+   "C": "Firmware e supervisor não compõem a tríade.",
+   "D": "\"Guest monitor\" não é elemento clássico; falta o hospedeiro."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-94": {
+  "regra": "Reduzir custos com escalabilidade, flexibilidade, mobilidade e redes de alto desempenho = migrar para computação em nuvem.",
+  "certa": "Migrar o parque para a nuvem troca investimento em servidores por pagamento por uso, oferecendo escala, flexibilidade, acesso de qualquer lugar e redes privadas de alto desempenho do provedor.",
+  "alternativas": {
+   "A": "Blockchain é registro distribuído imutável, não solução de hospedagem.",
+   "B": "Data Warehouse é repositório analítico de dados.",
+   "C": "Edge leva processamento para perto da coleta; não é migração do parque de servidores.",
+   "E": "Virtualização ajuda a consolidar, mas não dá a mobilidade e escala sob demanda da nuvem."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-95": {
+  "regra": "Mudar infraestrutura via código versionado e automação de testes/aplicação = Infraestrutura como Código (IaC).",
+  "certa": "A descrição (automação da infraestrutura com práticas de desenvolvimento, mudanças via código, testadas e aplicadas automaticamente) define IaC.",
+  "alternativas": {
+   "A": "CI/CD integra e entrega software; não é a abordagem de provisionar infraestrutura.",
+   "B": "IaaS é modelo de serviço em nuvem.",
+   "C": "TDD é técnica de desenvolvimento orientada a testes.",
+   "D": "PaaS é modelo de serviço em nuvem."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-96": {
+  "regra": "Monitorar infraestrutura inteira (servidores, VMs, serviços): Zabbix e Nagios. Glances/SAR = um host; Pingdom = sites externos.",
+  "certa": "Zabbix e Nagios monitoram de forma centralizada vários servidores, máquinas virtuais e serviços ao mesmo tempo.",
+  "alternativas": {
+   "A": "Glances e SAR monitoram a máquina local.",
+   "C": "Pingdom monitora disponibilidade de sites externamente, não a infraestrutura interna.",
+   "D": "Glances é local e Pingdom é para sites.",
+   "E": "SAR coleta dados da própria máquina."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-97": {
+  "regra": "Vários servidores atendendo requisições como um único site lógico = server farm (fazenda de servidores com balanceamento).",
+  "certa": "Uma server farm reúne vários servidores, geralmente atrás de balanceador, para processar muitas requisições em paralelo e aparecer ao cliente como um único site.",
+  "alternativas": {
+   "A": "IoT é rede de dispositivos conectados.",
+   "B": "Virtualização divide uma máquina em várias, não une várias em um site.",
+   "C": "Middleware faz a ligação entre aplicações, não distribui carga web.",
+   "E": "P2P não tem servidor central aparecendo como site único."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-98": {
+  "regra": "Hipervisor que roda como aplicação sobre um SO hospedeiro = tipo 2 (desempenho menor).",
+  "certa": "O tipo 2 é executado sobre um sistema operacional hospedeiro, como aplicação, sem acesso direto ao hardware, e por isso costuma ter desempenho inferior.",
+  "alternativas": {
+   "A": "\"Tipo 0\" é designação de hipervisor em firmware, não sobre SO hospedeiro.",
+   "B": "Tipo 1 roda direto no hardware.",
+   "D": "Hipervisor em firmware fica no hardware, não sobre um SO.",
+   "E": "Bare-metal é o tipo 1, direto no hardware."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-99": {
+  "regra": "VM tem SO e kernel próprios: maior isolamento. Contêiner: mais rápido, mais leve, mais portátil, kernel compartilhado.",
+  "certa": "Cada VM roda seu próprio sistema operacional sobre o hipervisor, oferecendo isolamento maior que o de contêineres, que compartilham o kernel.",
+  "alternativas": {
+   "A": "Inicialização mais rápida é vantagem dos contêineres.",
+   "C": "Uso mais eficiente de recursos é vantagem dos contêineres.",
+   "D": "Maior portabilidade é vantagem dos contêineres.",
+   "E": "Compartilhar o kernel do host é característica dos contêineres."
+  }
+ },
+ "fgv-tcesp-2023-agente-fiscalizacao-ti-29": {
+  "regra": "SELinux (MAC) confina cada processo em seu domínio e bloqueia o que a política não permite, contendo código malicioso.",
+  "certa": "Com rótulos e políticas de controle obrigatório, o SELinux só deixa cada processo fazer o que a política autoriza, impedindo a execução de código não autorizado como rootkits e backdoors.",
+  "alternativas": {
+   "A": "Escalonamento de privilégios visa recursos privilegiados/restritos, não públicos.",
+   "B": "O SELinux separa os processos em domínios distintos, não no mesmo domínio.",
+   "D": "No modo Permissive as regras não são aplicadas, só registradas.",
+   "E": "O SELinux registra violações, mas não \"isola a auditoria e a conformidade\"."
+  }
+ },
+ "fgv-tcees-2023-auditor-ti-71": {
+  "regra": "systemctl isolate <target> inicia o target e para tudo que não depende dele.",
+  "certa": "O systemctl isolate ativa o target indicado e suas dependências, parando as demais units, exatamente o descrito.",
+  "alternativas": {
+   "A": "bind monta um caminho dentro do namespace de uma unit.",
+   "B": "thaw descongela units congeladas.",
+   "C": "freeze congela os processos de uma unit.",
+   "D": "enable configura a unit para iniciar no boot; não troca o target atual."
+  }
+ },
+ "fgv-cgesc-2023-auditor-computacao-tarde-27": {
+  "regra": "Cloud native = aplicações escaláveis, resilientes e fracamente acopladas (microsserviços, contêineres), em nuvem pública, privada ou híbrida.",
+  "certa": "Aplicações nativas em nuvem são feitas para serem responsivas, escaláveis e tolerantes a falhas, rodando em qualquer nuvem: pública, privada ou híbrida.",
+  "alternativas": {
+   "A": "Não depende de serverless; contêineres e microsserviços também são cloud native.",
+   "C": "Cloud native busca baixo acoplamento, não grande acoplamento.",
+   "D": "Alto investimento não é característica do conceito.",
+   "E": "Serviços são fracamente acoplados e pequenos, e não restritos à nuvem pública."
+  }
+ }
+}

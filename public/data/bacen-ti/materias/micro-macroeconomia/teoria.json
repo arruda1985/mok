@@ -1,0 +1,548 @@
+{
+ "materia": "micro-macroeconomia",
+ "topicos": [
+  {
+   "id": "fundamentos-economia",
+   "status": "rascunho",
+   "resumo": "A economia estuda a alocação de recursos escassos entre usos alternativos. Toda escolha tem **custo de oportunidade**. A fronteira de possibilidades de produção (FPP) mostra as combinações máximas que a economia pode produzir com os recursos e a tecnologia dados.",
+   "conteudo": "## Conceitos\n\n- **Escassez e custo de oportunidade**: o custo de uma escolha é o valor da melhor alternativa abandonada.\n- **FPP**: sobre a fronteira, produzir mais de X exige produzir menos de Y. Ela é côncava porque os custos de oportunidade crescem (os recursos não são igualmente aptos para os dois bens). Pontos internos indicam desemprego ou ineficiência, e pontos externos são inatingíveis. A fronteira só **se desloca** com mais fatores ou com tecnologia melhor. Preços não a deslocam: indicam em que ponto dela a economia vai operar.\n- **Economia positiva × normativa**: a positiva descreve \"o que é\" e pode ser testada. A normativa diz \"o que deve ser\", com juízo de valor (palavras como \"deve\", \"deveria\", \"é desejável\").\n- **Modelos**: simplificações da realidade, com hipóteses como a cláusula *ceteris paribus*.\n- **Fluxo circular da renda**: as famílias oferecem fatores (terra, trabalho e capital) no mercado de fatores e recebem renda (aluguéis, salários, juros e lucros). As empresas vendem bens e serviços no mercado de bens.\n- **Sistemas econômicos**: na economia de mercado as decisões são descentralizadas e os preços são o sinal. Na economia planificada as decisões são centralizadas.",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 91 → C**: sobre a FPP, sem mudança tecnológica nem de fatores, produzir mais X exige produzir menos Y (custo de oportunidade).",
+    "**FGV ALEMA 2023 (Economista), q. 31 → E**: o único argumento **não** normativo é \"os modelos econômicos são simplificações da realidade\".",
+    "A q. 39 da ALEMA 2023 (fluxo circular, gabarito A) não foi importada porque depende de figura."
+   ],
+   "pegadinhas": [
+    "O aumento de preço **não** desloca a FPP.",
+    "Uma afirmação com \"deve\" ou \"é desejável\" é normativa mesmo quando parece técnica."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax — Principles of Economics 3e (caps. 1 e 2: o que é economia, escolha num mundo de escassez)",
+     "url": "https://openstax.org/details/books/principles-economics-3e"
+    },
+    {
+     "titulo": "CORE Econ — The Economy",
+     "url": "https://www.core-econ.org/the-economy/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-91",
+    "fgv-alema-2023-economista-31"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "macro-agregados-monetarios",
+   "status": "rascunho",
+   "resumo": "Os meios de pagamento (M1) são a moeda que está nas mãos do público: papel-moeda em poder do público mais depósitos à vista. A base monetária é o passivo monetário do Banco Central. O multiplicador liga as duas (M1 = k · B) e depende das decisões do público e dos bancos.",
+   "conteudo": "## Conceitos\n\n- **Base monetária (B)** = papel-moeda emitido (PME) = papel-moeda em poder do público (PMPP) + caixa dos bancos, mais as reservas bancárias no BC. Também se escreve B = PMPP + reservas totais dos bancos.\n- **M1** = PMPP + depósitos à vista (DV). PMPP = papel-moeda emitido − caixa dos bancos. M1 é o **passivo monetário do sistema bancário** (BC + bancos comerciais), e não \"o dinheiro criado pelo BC\" (esse é a base).\n- **Agregados amplos** (definição do BCB, a confirmar na nota metodológica vigente): M2 = M1 + depósitos de poupança + títulos privados emitidos por instituições financeiras. M3 = M2 + quotas de fundos e operações compromissadas com títulos federais. M4 = M3 + títulos públicos de alta liquidez.\n- **Multiplicador**: k = 1 / [c + r(1 − c)], em que c = PMPP/M1 e r = reservas/depósitos à vista. O multiplicador cai quando o público retém mais papel-moeda ou quando os bancos guardam mais reservas, e sobe no caso contrário.\n- **O que cria ou destrói moeda (M1)**: há criação quando o BC compra divisas ou títulos, faz redesconto ou o governo gasta, e quando os bancos concedem crédito ou compram ativos de não bancários. Há destruição na operação inversa e quando aumenta o **passivo não monetário** dos bancos (por exemplo, o público transfere recursos da conta-corrente para a poupança ou para depósitos a prazo). Transações só entre membros do público, ou só entre bancos, não mudam M1.\n- **Esterilização**: o BC vende títulos para enxugar a base criada pela compra de divisas.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 58 → D**: a característica que M1 não tem é ser \"igual ao dinheiro criado pelo BACEN\". Isso define a base monetária.",
+    "**FGV STN 2024, q. 59 → E**: o aumento do passivo não monetário dos bancos **destrói** liquidez. As demais alternativas criam liquidez.",
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 90 → D**: a compra de divisas expande M1. A venda de títulos esteriliza a base, mas M1 pode não voltar ao nível inicial se o multiplicador subir."
+   ],
+   "pegadinhas": [
+    "Base monetária ≠ M1. Títulos públicos **não** compõem M1.",
+    "O aumento do multiplicador pode compensar a esterilização da base.",
+    "A transferência da poupança para a conta-corrente **cria** M1, porque a poupança é um passivo não monetário."
+   ],
+   "fontes": [
+    {
+     "titulo": "Banco Central do Brasil — Estatísticas monetárias e de crédito",
+     "url": "https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito"
+    },
+    {
+     "titulo": "Banco Central do Brasil — Notas metodológicas",
+     "url": "https://www.bcb.gov.br/estatisticas/notasmetodologicas"
+    },
+    {
+     "titulo": "OpenStax — Principles of Macroeconomics 3e (cap. 14, Money and Banking)",
+     "url": "https://openstax.org/details/books/principles-macroeconomics-3e"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-90",
+    "fgv-stn-2024-auditor-economico-financeira-58",
+    "fgv-stn-2024-auditor-economico-financeira-59"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 3,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "macro-balanco-pagamentos",
+   "status": "rascunho",
+   "resumo": "O balanço de pagamentos (BP) registra as transações entre residentes e não residentes. Desde 2015 o BCB adota o **BPM6**, do FMI. O BP se divide em transações correntes, conta capital e conta financeira, e por construção a soma fecha em zero (há o item erros e omissões).",
+   "conteudo": "## Conceitos\n\n- **Transações correntes** = balança comercial (bens) + serviços + renda primária (juros, lucros e salários) + renda secundária (transferências correntes).\n- **Conta capital**: transferências de capital e ativos não financeiros não produzidos.\n- **Conta financeira** (BPM6): investimento direto, investimento em carteira, derivativos, outros investimentos e ativos de reserva. Registra variação líquida de **ativos** e de **passivos**. No BPM6, aumento de ativo tem sinal positivo.\n- **Investimento direto**: no BPM6 se apresenta pelo **princípio ativo/passivo**: investimento direto no exterior (IDE, ativo) e investimento direto no país (IDP, passivo). Cada um se divide em participação no capital e operações intercompanhia.\n- Se uma subsidiária no exterior empresta à matriz no Brasil, a operação é registrada como **passivo** do Brasil, ou seja, aumento do investimento direto de não residentes (IDP) em operações intercompanhia. A apresentação pelo princípio direcional a registraria como redução do investimento brasileiro no exterior.\n- Identidade: saldo em transações correntes + conta capital = saldo da conta financeira (capacidade ou necessidade de financiamento).",
+   "pontosCobrados": [
+    "**FGV ALEMA 2023 (Economista), q. 44 → B**: pelo BPM6, o empréstimo da subsidiária offshore à matriz no Brasil é \"elevação do Investimento Direto de não residentes, na conta de empréstimos intercompanhia\".",
+    "Ligação com as contas nacionais: déficit em transações correntes = poupança externa (ver macro-contas-nacionais)."
+   ],
+   "pegadinhas": [
+    "Confundir o princípio **ativo/passivo** (BPM6) com o **direcional** (BPM5): a \"redução do investimento brasileiro no exterior\" seria a leitura direcional.",
+    "Juros e lucros estão em **renda primária**, e não em serviços nem na conta financeira.",
+    "Transferências de capital (conta capital) ≠ transferências correntes (renda secundária)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Banco Central do Brasil — Estatísticas do setor externo",
+     "url": "https://www.bcb.gov.br/estatisticas/estatisticassetorexterno"
+    },
+    {
+     "titulo": "FMI — Balance of Payments and International Investment Position Manual, 6ª ed. (BPM6)",
+     "url": "https://www.imf.org/external/pubs/ft/bop/2007/pdf/bpm6.pdf (a confirmar: acesso automatizado bloqueado)"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-alema-2023-economista-44"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 1,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "macro-contas-nacionais",
+   "status": "rascunho",
+   "resumo": "As contas nacionais medem a produção, a renda e a despesa da economia num período. As três óticas (produto, renda e despesa) levam ao mesmo agregado. O núcleo cobrado é a passagem entre os conceitos: **interno × nacional**, **bruto × líquido** e **preços de mercado × custo de fatores**.",
+   "conteudo": "## Conceitos\n\n- **Ótica da despesa**: PIB = C + I + G + (X − M). I = FBKF + variação de estoques.\n- **Ótica do produto**: soma dos valores adicionados (valor bruto da produção − consumo intermediário). Bens intermediários não entram duas vezes.\n- **Interno × nacional**: PNB = PIB − RLEE (renda líquida enviada ao exterior). Se RLEE > 0, então PNB < PIB (o caso típico do Brasil).\n- **Bruto × líquido**: líquido = bruto − depreciação.\n- **Mercado × custo de fatores**: custo de fatores = preços de mercado − impostos indiretos + subsídios. Ex.: PNBcf = PIBpm − impostos indiretos + subsídios − RLEE.\n- **Identidade poupança-investimento** (economia aberta, com governo): I = Sprivada + Sgoverno + Sexterna, com Sexterna = déficit em transações correntes.\n- **Governo**: renda líquida do governo = tributos diretos + indiretos + outras receitas correntes − transferências − subsídios. Poupança do governo = renda líquida − consumo do governo.\n- **Produção do período**: o bem produzido e não vendido entra no PIB do ano em que foi produzido, como variação de estoques. Revenda de usados e transações apenas financeiras não entram.\n- **Nominal × real**: deflator do PIB = PIB nominal / PIB real (× 100). No ano-base vale 100.",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 86 → A**: I (PIB = C + I + G + X − M) e II (PIBpm > PIBcf quando os impostos indiretos líquidos são positivos) estão corretas. III erra porque RLEE > 0 faz PNB < PIB. IV erra porque a produção entra no ano em que ocorre, via estoques.",
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 51 → A**: renda líquida do governo = 300 + 500 + 50 − 100 − 200 = 550. Gasto (consumo) = 550 − poupança pública de 200 = 350.",
+    "**FGV ALEMA 2023 (Economista), q. 40 → B**: PNBcf = PIBpm − impostos indiretos − RLEE + subsídios."
+   ],
+   "pegadinhas": [
+    "Somar a RLEE em vez de subtraí-la para passar de interno a nacional.",
+    "Confundir impostos **diretos** (fazem parte da renda dos fatores) com **indiretos** (separam preços de mercado de custo de fatores).",
+    "Transferências e subsídios **reduzem** a renda líquida do governo. Transferências não entram em G.",
+    "Deflator = nominal/real, e não real/nominal."
+   ],
+   "fontes": [
+    {
+     "titulo": "IBGE — Sistema de Contas Nacionais",
+     "url": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9052-sistema-de-contas-nacionais-brasil.html"
+    },
+    {
+     "titulo": "OpenStax — Principles of Macroeconomics 3e (cap. 6, The Macroeconomic Perspective)",
+     "url": "https://openstax.org/details/books/principles-macroeconomics-3e"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-86",
+    "fgv-stn-2024-auditor-economico-financeira-51",
+    "fgv-alema-2023-economista-40"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 3,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "macro-crescimento",
+   "status": "rascunho",
+   "resumo": "Os modelos de crescimento explicam a trajetória do produto no longo prazo. Harrod-Domar (de inspiração keynesiana) liga o crescimento à poupança e à relação capital-produto. Solow (neoclássico) tem rendimentos decrescentes do capital e crescimento de longo prazo do produto per capita vindo do progresso técnico exógeno. Os modelos de crescimento endógeno explicam o próprio progresso técnico.",
+   "conteudo": "## Conceitos\n\n- **Harrod-Domar**: g = s/v, em que v é a relação capital-produto, ou g = s × (relação produto-capital). Para haver pleno emprego com crescimento equilibrado, a taxa garantida tem de ser igual à natural (o \"fio da navalha\").\n- **Solow**: Y = F(K, AL) com retornos constantes de escala e rendimentos decrescentes de K. No estado estacionário, sk = (n + δ + g)k. A poupança maior eleva o nível do produto per capita, mas não a taxa de crescimento de longo prazo. O nível de poupança que maximiza o consumo é a regra de ouro. O modelo prevê **convergência condicional**.\n- **Contabilidade do crescimento e resíduo de Solow**: ΔY/Y = α·ΔK/K + (1 − α)·ΔL/L + ΔA/A. O resíduo (produtividade total dos fatores, PTF) é a parte do crescimento do produto que não se explica pelo crescimento dos fatores.\n- **Crescimento endógeno** (Romer, Lucas): capital humano, P&D e externalidades do conhecimento.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 55 → D**: com S = 0,5y e relação produto-capital 0,2, g = 0,5 × 0,2 = 10%.",
+    "**FGV ALEMA 2023 (Economista), q. 46 → D**: o resíduo de Solow é a diferença entre a variação do produto e a parcela explicada pela variação dos fatores."
+   ],
+   "pegadinhas": [
+    "Relação **produto-capital** (Y/K) × relação **capital-produto** (K/Y): na primeira se multiplica pela poupança, na segunda se divide.",
+    "No Solow, a poupança maior não eleva o crescimento de **longo prazo**, só o nível do produto.",
+    "O resíduo é a PTF, e não a contribuição dos fatores."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax — Principles of Macroeconomics 3e (cap. 7, Economic Growth)",
+     "url": "https://openstax.org/details/books/principles-macroeconomics-3e"
+    },
+    {
+     "titulo": "CORE Econ — The Economy",
+     "url": "https://www.core-econ.org/the-economy/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-economico-financeira-55",
+    "fgv-alema-2023-economista-46"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "macro-inflacao-desemprego",
+   "status": "rascunho",
+   "resumo": "A Curva de Phillips relaciona inflação e desemprego. A versão original é de Phillips (1958, salários e desemprego), Samuelson e Solow (1960) a reformularam com inflação de preços, e depois vieram a versão aceleracionista (Friedman-Phelps, com expectativas) e a de expectativas racionais. No Brasil, o regime de metas atribui ao CMN a definição da meta e ao BCB a sua execução.",
+   "conteudo": "## Conceitos\n\n- **Tipos de desemprego**:\n  - **friccional**: tempo de busca e ajuste (mudança de emprego, deslocamento geográfico);\n  - **estrutural**: descompasso de qualificações ou mudança tecnológica;\n  - **cíclico**: queda da atividade.\n  Taxa natural (NAIRU) = friccional + estrutural.\n- **Phillips original (1958)**: relação inversa entre a **variação dos salários nominais** e a **taxa** (nível) de desemprego.\n- **Aceleracionista**: π = πᵉ − β(u − uₙ). Manter u < uₙ exige inflação crescente, e no longo prazo a curva é **vertical** em uₙ.\n- **Choques de oferta** deslocam a curva para cima. Acomodá-los preserva o produto ao custo de mais inflação.\n- **Inclinação**: com a curva mais **vertical** (inclinada), desinflar custa menos desemprego. Com a curva mais **horizontal**, custa mais (taxa de sacrifício maior).\n- **Inflação**: de demanda, de custos e inercial (indexação). Desinflação é a queda da taxa de inflação. Deflação é a inflação negativa.\n- **Minsky** (pós-keynesianos): a estabilidade gera fragilidade financeira endógena (posições *hedge* → especulativas → Ponzi).\n- **Metas de inflação no Brasil**: o CMN define a meta e o BCB persegue. O índice é o IPCA (IBGE). Até 2024, a meta valia para o **ano-calendário**. Desde **2025** a meta é **contínua** (Decreto 12.079/2024, a confirmar): 3,0% com tolerância de ±1,5 p.p., aferida pela inflação acumulada em 12 meses e considerada descumprida quando fica fora do intervalo por 6 meses seguidos.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 54 → D (F – F – V)**: a original relaciona salários com a **taxa** de desemprego, não com o crescimento dele. A versão de Samuelson e Solow não é \"a atual\". A inflação de demanda desloca a curva para a direita.",
+    "**FGV STN 2024, q. 60 → B (V – F – V)**: o item sobre o IPCA \"acumulado no ano\" foi dado como falso, coerente com a meta contínua aprovada em 2024. Meta de 3,0% ± 1,5 p.p.",
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 88 → E**: todas as afirmativas corretas (aceleracionista vertical no longo prazo, choque de oferta acomodado, Minsky, círculo vicioso de crise financeira).",
+    "**FGV ALEMA 2023 (Economista), q. 43 → C**: o desemprego friccional decorre do tempo de ajuste do mercado de trabalho.",
+    "A q. 42 da ALEMA 2023 (gráfico de inflação) ficou de fora por depender de figura."
+   ],
+   "pegadinhas": [
+    "O regime de metas tem **intervalo de tolerância**, e quem fixa a meta é o CMN, não o BCB.",
+    "Desemprego causado por recessão é cíclico, não friccional.",
+    "A curva de longo prazo vertical não significa que a política monetária não tenha efeito no curto prazo."
+   ],
+   "fontes": [
+    {
+     "titulo": "Banco Central do Brasil — Meta para a inflação",
+     "url": "https://www.bcb.gov.br/controleinflacao/metainflacao"
+    },
+    {
+     "titulo": "Banco Central do Brasil — Histórico de metas para a inflação",
+     "url": "https://www.bcb.gov.br/controleinflacao/historicometas"
+    },
+    {
+     "titulo": "Decreto nº 12.079/2024 (meta contínua)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm (a confirmar: site inacessível na verificação)"
+    },
+    {
+     "titulo": "OpenStax — Principles of Macroeconomics 3e (caps. 8, 9 e 12: desemprego, inflação, keynesianos e neoclássicos)",
+     "url": "https://openstax.org/details/books/principles-macroeconomics-3e"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-88",
+    "fgv-stn-2024-auditor-economico-financeira-54",
+    "fgv-stn-2024-auditor-economico-financeira-60",
+    "fgv-alema-2023-economista-43"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 4,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "macro-modelo-keynesiano",
+   "status": "rascunho",
+   "resumo": "No modelo keynesiano simples (preços fixos, curto prazo), a renda de equilíbrio é igual à demanda agregada planejada. Uma variação do gasto autônomo afeta a renda multiplicada pelo multiplicador. O IS-LM acrescenta o mercado monetário e a taxa de juros.",
+   "conteudo": "## Conceitos\n\n- **Economia fechada sem governo**: C = C₀ + cY, Y = C + I. Então Y* = (C₀ + I₀)/(1 − c), com multiplicador 1/(1 − c) = 1/s.\n- **Com governo e imposto fixo (T₀)**: o multiplicador de gastos é 1/(1 − c) e o de impostos é −c/(1 − c). O multiplicador do orçamento equilibrado é 1.\n- **Com imposto proporcional, importação e investimento induzido**: se C e M dependem da renda disponível (1 − t)Y e I depende de Y, então k = 1/[1 − (c − m)(1 − t) − i].\n- **Curva IS** (equilíbrio no mercado de bens): fica mais **horizontal** (elástica) quando o multiplicador é maior (c maior, s, t ou m menores) e quando o investimento é mais sensível aos juros.\n- **Curva LM** (equilíbrio no mercado monetário): fica mais horizontal quando a demanda por moeda é mais sensível aos juros. No extremo, a **armadilha da liquidez** (LM horizontal) torna a política monetária ineficaz e a fiscal plenamente eficaz. No caso clássico (LM vertical), a política fiscal é ineficaz por *crowding out* total.\n- **Mundell-Fleming** (mobilidade perfeita de capitais): com câmbio fixo, a política fiscal é eficaz e a monetária não. Com câmbio flutuante, ocorre o contrário.",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 87 → C**: a renda inicial é 300/0,25 = 1.200. Depois, 260/0,20 = 1.300: a renda sobe, porque o multiplicador maior compensa a queda do investimento.",
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 52 → B**: k = 1/[1 − (c − m)(1 − t) − i].",
+    "**FGV STN 2024, q. 53 → E**: a IS **não** fica mais horizontal quando a propensão marginal a tributar aumenta, porque o multiplicador cai.",
+    "**FGV ALEMA 2023 (Economista), q. 41 → D**: com c = 0,5, o multiplicador de gastos é 2 e o de impostos é 1 em módulo (−1).",
+    "Ver também TCE-SC 2026, q. 89 (em macro-politica-fiscal): na armadilha da liquidez, quem perde eficácia é a política **monetária**."
+   ],
+   "pegadinhas": [
+    "O multiplicador de impostos é negativo e menor, em módulo, que o de gastos.",
+    "Na armadilha da liquidez, quem perde eficácia é a política monetária, não a fiscal.",
+    "Mais tributação (t maior) reduz o multiplicador e deixa a IS mais inclinada."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax — Principles of Macroeconomics 3e (cap. 11, The Keynesian Perspective, e apêndice B, The Expenditure-Output Model)",
+     "url": "https://openstax.org/details/books/principles-macroeconomics-3e"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-87",
+    "fgv-tcesc-2026-auditor-economia-89",
+    "fgv-stn-2024-auditor-economico-financeira-52",
+    "fgv-stn-2024-auditor-economico-financeira-53",
+    "fgv-stn-2024-auditor-economico-financeira-56",
+    "fgv-stn-2024-auditor-economico-financeira-57",
+    "fgv-alema-2023-economista-41"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 7,
+    "percentualMateria": 0.14
+   }
+  },
+  {
+   "id": "macro-politica-fiscal",
+   "status": "rascunho",
+   "resumo": "A política fiscal usa gasto público e tributos para estabilizar a economia, redistribuir renda e alocar recursos. A visão keynesiana defende o uso anticíclico. A clássica, ou novo-clássica, desconfia da intervenção. O resultado fiscal se mede pelos conceitos primário, nominal e operacional (necessidades de financiamento do setor público, NFSP).",
+   "conteudo": "## Conceitos\n\n- **Funções do governo** (Musgrave): alocativa, distributiva e estabilizadora.\n- **Visões**:\n  - **keynesiana**: a demanda agregada determina o produto no curto prazo, e a política fiscal anticíclica (gastos e tributos) estabiliza o produto e o emprego, mas não sustenta o produto no longo prazo;\n  - **clássica**: a economia se autorregula e o governo deve ter papel mínimo;\n  - **ciclos reais**: o ciclo vem de choques de oferta. A política fiscal pode afetar incentivos e a oferta (via impostos distorcivos), mas não serve para estabilização;\n  - **equivalência ricardiana**: financiar por dívida ou por impostos dá o mesmo resultado.\n- **Mundell-Fleming**: com câmbio fixo e mobilidade perfeita, a política fiscal é **eficaz** e a monetária é acomodatícia.\n- **Resultados fiscais** (NFSP, conceito \"abaixo da linha\" do BCB):\n  - **nominal** = primário + juros nominais;\n  - **operacional** = primário + juros reais (nominal menos a correção monetária e cambial da dívida);\n  - **primário** = nominal − juros nominais = operacional − juros reais.\n- Receita e despesa \"financeiras\" (juros e operações de crédito) ficam fora do primário.",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 89 → B**: para os keynesianos, a política fiscal é anticíclica, opera via gastos e tributos e não sustenta o produto no longo prazo.",
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 57 → A**: a diferença entre as visões é que a keynesiana defende a intervenção via gastos e a clássica, a autorregulação com papel mínimo do governo.",
+    "**FGV ALEMA 2023 (Economista), q. 45 → E**: primário = NFSP operacionais deduzidos os juros reais.",
+    "Ligação: STN 2024, q. 51 (renda líquida e gastos do governo) está em macro-contas-nacionais."
+   ],
+   "pegadinhas": [
+    "A diferença entre nominal e operacional é a **correção monetária**, e não o resultado primário.",
+    "O nominal **deduzido dos juros reais** é o operacional (com sinais trocados), e não o primário.",
+    "Na armadilha da liquidez, a política fiscal **ganha** eficácia."
+   ],
+   "fontes": [
+    {
+     "titulo": "Banco Central do Brasil — Estatísticas fiscais",
+     "url": "https://www.bcb.gov.br/estatisticas/estatisticasfiscais"
+    },
+    {
+     "titulo": "Tesouro Transparente — Resultado do Tesouro Nacional (RTN)",
+     "url": "https://www.tesourotransparente.gov.br/temas/estatisticas-fiscais-e-planejamento/resultado-do-tesouro-nacional-rtn"
+    },
+    {
+     "titulo": "OpenStax — Principles of Macroeconomics 3e (cap. 17, Government Budgets and Fiscal Policy)",
+     "url": "https://openstax.org/details/books/principles-macroeconomics-3e"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-89",
+    "fgv-stn-2024-auditor-economico-financeira-51",
+    "fgv-stn-2024-auditor-economico-financeira-57",
+    "fgv-alema-2023-economista-45"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 4,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "micro-consumidor",
+   "status": "rascunho",
+   "resumo": "O consumidor escolhe a cesta mais preferida dentro da restrição orçamentária. No ótimo interior, a taxa marginal de substituição é igual à razão de preços. A variação do preço se decompõe em efeito substituição e efeito renda.",
+   "conteudo": "## Conceitos\n\n- **Preferências e utilidade**: a utilidade é **ordinal**. Qualquer transformação monotônica crescente representa as mesmas preferências.\n- **Restrição orçamentária**: px·x + py·y = m. A inclinação é −px/py. Mudar a renda desloca a reta em paralelo, e mudar um preço a gira.\n- **Curvas de indiferença**: TMS = UMgx/UMgy (em módulo). Com preferências bem-comportadas (monótonas e convexas), as curvas são negativamente inclinadas e convexas.\n- **Ótimo**: TMS = px/py.\n- **Cobb-Douglas** u = x^a·y^b: x* = [a/(a+b)]·m/px e y* = [b/(a+b)]·m/py. A fração da renda gasta em cada bem é constante, a elasticidade-preço é unitária, a cruzada é nula e a de renda é 1. Como as preferências são homotéticas, a curva renda-consumo é uma reta que parte da origem.\n- **Slutsky × Hicks**: o efeito substituição de Hicks mantém a **utilidade** constante (demanda compensada), e o de Slutsky mantém o **poder de compra** da cesta original. Efeito total = substituição + renda.\n- **Bens**: normal, inferior, Giffen. Substitutos perfeitos (utilidade linear) e complementares perfeitos (Leontief, min).\n- **Escolha intertemporal (Fisher)**: dois períodos, com restrição C1 + C2/(1+r) = Y1 + Y2/(1+r). Se o **poupador** enfrenta juros maiores, C2 sobe (com bens normais) e C1 fica ambíguo, porque o efeito substituição e o efeito renda se opõem. Para o **tomador**, C1 cai e C2 fica ambíguo.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 61 → D**: u = x⁵y¹⁵ leva a gastar 15/(5+15) = 75% da renda em y.",
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 92 → E (I, III e IV)**: u = x^½y^½, m = 120, px = 4 → (15, 60). Quando px cai para 1, x vai a 60 (+45). Pelo efeito de Hicks, u₀ = 30 e a cesta compensada é (30, 30): **efeito substituição 15 e efeito renda 30**. O item II inverte os valores.",
+    "**FGV STN 2024, q. 56 → E**: juros maiores, com família poupadora e bens normais, levam a aumento do consumo futuro e efeito ambíguo no consumo presente.",
+    "**FGV ALEMA 2023 (Economista), q. 32 → C**: duas funções representam as mesmas preferências se uma é transformação monotônica da outra."
+   ],
+   "pegadinhas": [
+    "Utilidade é ordinal: valores maiores não podem ser atribuídos a cestas menos preferidas.",
+    "Trocar o efeito substituição de Hicks pelo de Slutsky (dão números diferentes). Confira qual a questão pede.",
+    "Na Cobb-Douglas, a **despesa** com o bem é constante quando o preço varia, mas a quantidade não."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax — Principles of Microeconomics 3e (cap. 6 e apêndice B, curvas de indiferença)",
+     "url": "https://openstax.org/details/books/principles-microeconomics-3e"
+    },
+    {
+     "titulo": "CORE Econ — The Economy",
+     "url": "https://www.core-econ.org/the-economy/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-92",
+    "fgv-stn-2024-auditor-economico-financeira-56",
+    "fgv-stn-2024-auditor-economico-financeira-61",
+    "fgv-alema-2023-economista-32"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 4,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "micro-equilibrio-geral-bem-estar",
+   "status": "rascunho",
+   "resumo": "O equilíbrio geral analisa todos os mercados ao mesmo tempo. Na economia de trocas com dois consumidores e dois bens, a caixa de Edgeworth mostra as alocações factíveis, a curva de contrato (alocações eficientes no sentido de Pareto) e o equilíbrio competitivo.",
+   "conteudo": "## Conceitos\n\n- **Eficiência de Pareto**: não é possível melhorar alguém sem piorar outro. Com preferências bem-comportadas e ótimo interior, a eficiência exige que as TMS dos dois consumidores sejam iguais.\n- **Curva de contrato** (conjunto de Pareto): é o lugar das tangências entre as curvas de indiferença, e normalmente liga as origens dos dois consumidores. Com preferências **idênticas e homotéticas**, é a diagonal da caixa. Sobre ela, os ganhos de troca estão esgotados.\n- **Alocação factível × sem desperdício**: na caixa, o pressuposto é que os bens são integralmente alocados. Ainda assim, nem toda alocação factível é eficiente (a eficiência exige a tangência).\n- **1º Teorema do Bem-Estar**: todo equilíbrio competitivo é eficiente no sentido de Pareto (com preferências localmente não saciadas e sem externalidades).\n- **2º Teorema do Bem-Estar**: com preferências e tecnologias **convexas**, toda alocação eficiente pode ser obtida como equilíbrio competitivo depois de redistribuir as dotações iniciais (e as participações nos lucros).\n- **Lei de Walras**: o valor dos excessos de demanda soma zero. Se n − 1 mercados estão em equilíbrio, o n-ésimo também está.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 70 → B**: com convexidade, toda alocação eficiente é equilíbrio competitivo para alguma redistribuição das dotações, o que é o 2º Teorema do Bem-Estar.",
+    "**FGV STN 2024, q. 69 → E**: a opção que **não** é característica do modelo, segundo o gabarito, é \"toda alocação econômica factível de consumo na caixa de Edgeworth é uma alocação sem desperdício\". A opção A (curva de contrato inclui as origens) foi considerada correta."
+   ],
+   "pegadinhas": [
+    "1º × 2º teorema: o 1º vai do equilíbrio para a eficiência. O 2º vai da eficiência para o equilíbrio e precisa de convexidade e de redistribuição.",
+    "Eficiência de Pareto não implica equidade: as origens da caixa são eficientes.",
+    "Não existe \"3º Teorema do Bem-Estar\" na formulação clássica."
+   ],
+   "fontes": [
+    {
+     "titulo": "CORE Econ — The Economy",
+     "url": "https://www.core-econ.org/the-economy/"
+    },
+    {
+     "titulo": "OpenStax — Principles of Microeconomics 3e",
+     "url": "https://openstax.org/details/books/principles-microeconomics-3e"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-economico-financeira-69",
+    "fgv-stn-2024-auditor-economico-financeira-70"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "micro-estrutura-mercado",
+   "status": "rascunho",
+   "resumo": "As estruturas de mercado se distinguem pelo número de vendedores (e de compradores), pela homogeneidade do produto, pelas barreiras à entrada e pela interdependência estratégica entre as firmas. O poder de mercado leva a preço acima do custo marginal (ou, no monopsônio, abaixo do valor marginal) e gera peso morto.",
+   "conteudo": "## Conceitos\n\n- **Concorrência perfeita**: muitas firmas, produto homogêneo, livre entrada e informação perfeita. A firma é tomadora de preço: P = CMg, e no longo prazo P = CMe mínimo, com lucro econômico zero.\n- **Monopólio**: uma firma com barreiras à entrada. Produz onde RMg = CMg e cobra P > CMg, o que gera peso morto. Mark-up: (P − CMg)/P = 1/|ε|.\n- **Concorrência monopolística**: muitas firmas com produto diferenciado e livre entrada. No longo prazo o lucro é zero, mas há capacidade ociosa.\n- **Oligopólio**: poucas firmas relevantes com barreiras à entrada. Cada uma considera a reação das demais (interdependência). Modelos: Cournot (quantidade), Bertrand (preço), Stackelberg (líder e seguidor) e cartel.\n- **Monopsônio**: um único comprador. Ele paga menos que o valor marginal do produto, e o poder é maior quanto **menos elástica** a oferta. Oligopsônio: poucos compradores. Monopólio bilateral: um vendedor e um comprador.\n- **Mercado de fatores em concorrência**: o salário é dado para a firma (oferta de trabalho horizontal para ela), e a firma contrata até VPMg = w.\n- **Respostas ao monopólio**: antitruste, regulação de preços, estatização ou não fazer nada quando a falha é pequena. Um imposto \"do tamanho do peso morto\" não corrige nada.\n- **Monopólio natural** (economias de escala em toda a demanda relevante): com P = CMg a firma tem prejuízo, porque CMg < CMe. Sem subsídio, a regra usual é **P = CMe**.",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 94 → D**: poucas empresas relevantes, barreiras à entrada e reação às rivais → oligopólio.",
+    "**FGV TCE-SC 2026, q. 96 → A**: no monopólio natural sem subsídio, a regulação fixa o preço igual ao custo médio.",
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 64 → D**: a resposta que não se usa contra o monopólio é \"instituir imposto de mesma magnitude do peso morto\".",
+    "**FGV ALEMA 2023 (Economista), q. 35 → E**: o poder do monopsônio depende da elasticidade da **oferta**, e não da demanda.",
+    "**FGV ALEMA 2023, q. 36 → B (V – V – F)**: oligopsônio tem poucos **compradores**, não poucos ofertantes."
+   ],
+   "pegadinhas": [
+    "Monopsônio e oligopsônio dizem respeito a **compradores**.",
+    "Em monopólio natural, P = CMg dá prejuízo e exige subsídio.",
+    "Concorrência monopolística ≠ oligopólio: na primeira não há interdependência estratégica relevante e a entrada é livre."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax — Principles of Microeconomics 3e (caps. 8 a 10: concorrência perfeita, monopólio, concorrência monopolística e oligopólio)",
+     "url": "https://openstax.org/details/books/principles-microeconomics-3e"
+    },
+    {
+     "titulo": "CORE Econ — The Economy",
+     "url": "https://www.core-econ.org/the-economy/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-94",
+    "fgv-tcesc-2026-auditor-economia-96",
+    "fgv-stn-2024-auditor-economico-financeira-64",
+    "fgv-alema-2023-economista-35",
+    "fgv-alema-2023-economista-36"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 5,
+    "percentualMateria": 0.1
+   }
+  },
+  {
+   "id": "micro-falhas-mercado",
+   "status": "rascunho",
+   "resumo": "Há falhas de mercado quando o equilíbrio competitivo não é eficiente no sentido de Pareto. As principais são externalidades, bens públicos, informação assimétrica e poder de mercado (este está em micro-estrutura-mercado).",
+   "conteudo": "## Conceitos\n\n- **Externalidade negativa na produção**: CMg social = CMg privado + dano marginal, e o mercado produz demais. Na positiva, o mercado produz de menos. A correção vem por imposto ou subsídio pigouviano, por regulação, por licenças negociáveis ou por negociação (Coase, quando os custos de transação são baixos e os direitos de propriedade estão definidos).\n- **Externalidade negativa no consumo**: benefício marginal social = benefício marginal privado **−** dano marginal.\n- **Classificação dos bens** (excludência × rivalidade):\n  - bem privado: excludente e rival;\n  - bem comum (recurso de uso comum): rival e não excludente, sujeito à tragédia dos comuns;\n  - bem de clube: excludente e não rival;\n  - bem público: não excludente e não rival.\n- **Bem público e carona (*free rider*)**: como não se pode excluir quem não paga, as pessoas revelam menos do que valorizam e a provisão voluntária fica abaixo da ótima. A provisão eficiente segue a soma **vertical** das disposições a pagar (Samuelson).\n- **Informação assimétrica**:\n  - **seleção adversa** (informação oculta, antes do contrato): só os de alto risco compram seguro ou tomam crédito. Remédios: sinalização, *screening*, histórico de crédito, obrigatoriedade;\n  - **risco moral** (ação oculta, depois do contrato): o segurado ou o agente reduz o cuidado ou o esforço. Remédios: franquias, coparticipação, incentivos;\n  - **problema principal-agente**: o esforço do agente não pode ser monitorado.",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 95 → A**: o financiamento voluntário da iluminação pública esbarra no problema do carona, por causa da não exclusão.",
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 66 → D (F – V – V)**: o primeiro item chama de risco moral o que é **seleção adversa**.",
+    "**FGV STN 2024, q. 67 → C (I e II)**: o item III soma o dano ao benefício marginal privado, mas o certo é subtrair.",
+    "**FGV STN 2024, q. 68 → A (1 – 2 – 3 – 4)**: privado, comum, de clube, público."
+   ],
+   "pegadinhas": [
+    "Seleção adversa (antes do contrato, tipo oculto) × risco moral (depois do contrato, ação oculta).",
+    "Bem comum ≠ bem público: o bem comum é **rival**.",
+    "A iluminação pública é exemplo clássico de bem público. A falha está na não exclusão, não na rivalidade."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax — Principles of Microeconomics 3e (caps. 12 e 13: meio ambiente e externalidades, bens públicos)",
+     "url": "https://openstax.org/details/books/principles-microeconomics-3e"
+    },
+    {
+     "titulo": "CORE Econ — The Economy",
+     "url": "https://www.core-econ.org/the-economy/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-95",
+    "fgv-stn-2024-auditor-economico-financeira-66",
+    "fgv-stn-2024-auditor-economico-financeira-67",
+    "fgv-stn-2024-auditor-economico-financeira-68"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 4,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "micro-incerteza-jogos",
+   "status": "rascunho",
+   "resumo": "Sob incerteza, o agente maximiza a utilidade esperada (von Neumann-Morgenstern). A curvatura da função de utilidade define a atitude diante do risco. Na teoria dos jogos, o equilíbrio de Nash é um perfil de estratégias em que ninguém ganha desviando sozinho. Em jogos sequenciais, o refinamento usual é o equilíbrio perfeito em subjogos, obtido por indução retroativa.",
+   "conteudo": "## Conceitos\n\n- **Utilidade esperada**: EU = Σ pᵢ·U(wᵢ).\n- **Equivalente de certeza (EC)**: o valor certo com U(EC) = EU. **Prêmio de risco** = E(w) − EC.\n- **Atitude diante do risco**: U côncava (por exemplo, √w) indica aversão ao risco, com EC < E(w). U linear indica neutralidade, e U convexa, gosto pelo risco.\n- **Equilíbrio de Nash** (estratégias puras): cada jogador dá a melhor resposta à estratégia do outro. Na matriz, marque as melhores respostas de cada jogador e procure as células em que as duas coincidem.\n- **Estratégia dominante**: é a melhor qualquer que seja a escolha do outro. No dilema dos prisioneiros, o equilíbrio de Nash não é eficiente no sentido de Pareto.\n- **Jogos sequenciais**: na indução retroativa, resolve-se primeiro a última jogada. O jogo pode ter equilíbrios de Nash sustentados por ameaças não críveis, que o equilíbrio perfeito em subjogos elimina.\n- **Estratégias mistas**: todo jogo finito tem pelo menos um equilíbrio de Nash, possivelmente em estratégias mistas.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 63 → B**: U = √w com loteria de 4 ou 64 (50% cada). EU = 0,5·2 + 0,5·8 = 5 e EC = 5² = 25.",
+    "**FGV STN 2024, q. 65 → A**: a banca considerou como equilíbrios de Nash em estratégia pura (Alto, Esquerda) e (Baixo, Direita), que são as células com melhores respostas mútuas na matriz. Pela indução retroativa, B joga Direita depois de Baixo (1 > 0), e A, comparando 2 com 1, escolhe Baixo. Assim, (Baixo, Direita) seria o perfeito em subjogos, mas a questão pedia os equilíbrios de Nash."
+   ],
+   "pegadinhas": [
+    "O EC é U⁻¹(EU), e não E(w): no exemplo, 25 e não 34.",
+    "Nash ≠ perfeito em subjogos. Leia qual dos dois a questão pede.",
+    "Indiferença (payoffs iguais) também conta como melhor resposta."
+   ],
+   "fontes": [
+    {
+     "titulo": "CORE Econ — The Economy (cap. 4, interações sociais e teoria dos jogos)",
+     "url": "https://www.core-econ.org/the-economy/"
+    },
+    {
+     "titulo": "OpenStax — Principles of Microeconomics 3e (cap. 10, oligopólio e dilema dos prisioneiros)",
+     "url": "https://openstax.org/details/books/principles-microeconomics-3e"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-economico-financeira-63",
+    "fgv-stn-2024-auditor-economico-financeira-65"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "micro-oferta-demanda",
+   "status": "rascunho",
+   "resumo": "O equilíbrio competitivo ocorre onde a quantidade demandada é igual à ofertada. As elasticidades medem a sensibilidade das quantidades a preços e renda. Os excedentes do consumidor e do produtor medem o bem-estar, e a diferença entre o bem-estar possível e o obtido é o peso morto.",
+   "conteudo": "## Conceitos\n\n- **Demanda e oferta**: mudar o preço do próprio bem provoca movimento **ao longo** da curva. Mudar renda, preços de outros bens, gostos, custos ou tecnologia **desloca** a curva.\n- **Elasticidade-preço da demanda**: ε = (ΔQ/Q)/(ΔP/P). Com |ε| > 1 a demanda é elástica, com |ε| < 1 é inelástica, e com |ε| = 1 é unitária. A variação percentual simples usa o ponto inicial como base. O método do ponto médio (arco) usa as médias.\n- **Elasticidade e receita (despesa)**: se a demanda é elástica, preço e receita andam em sentidos opostos. Se é inelástica, andam juntos. Se é unitária, a receita não muda (caso da Cobb-Douglas).\n- **Outras elasticidades**: renda (bem normal > 0, inferior < 0, de luxo > 1), cruzada (substitutos > 0, complementares < 0) e preço da oferta.\n- **Equilíbrio linear**: iguale Qd = Qs. O excedente do consumidor é a área do triângulo entre a demanda e o preço, e o do produtor, a área entre o preço e a oferta.\n- **Intervenções**: tributos, preço máximo e preço mínimo geram peso morto. A incidência recai mais sobre o lado **menos elástico**.",
+   "pontosCobrados": [
+    "**FGV ALEMA 2023 (Economista), q. 33 → B**: de A (P = 4, Q = 120) para B (P = 6, Q = 90): ΔQ/Q = −30/120 = −0,25 e ΔP/P = 2/4 = 0,5, logo ε = −0,5 (inelástica). A banca usou o ponto inicial como base.",
+    "**FGV ALEMA 2023, q. 38 → A**: Qd = 120 − P e Qs = 2P dão P = 40 e Q = 80. EC = ½ · 80 · (120 − 40) = 3.200 e EP = ½ · 80 · 40 = 1.600.",
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 92 → E (item III)**: com elasticidade-preço unitária, a despesa com o bem não muda quando o preço cai."
+   ],
+   "pegadinhas": [
+    "O resultado muda conforme a base escolhida (ponto inicial ou ponto médio). Pelo ponto médio, a q. 33 da ALEMA daria ≈ −0,71, valor que não está entre as opções. Verifique as alternativas.",
+    "Inverter os excedentes: o do consumidor fica **acima** do preço.",
+    "Bem inferior ≠ bem de Giffen (Giffen é o caso extremo, em que o efeito renda supera o efeito substituição)."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax — Principles of Microeconomics 3e (caps. 3 a 5: oferta e demanda, aplicações, elasticidade)",
+     "url": "https://openstax.org/details/books/principles-microeconomics-3e"
+    },
+    {
+     "titulo": "CORE Econ — The Economy",
+     "url": "https://www.core-econ.org/the-economy/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-alema-2023-economista-33",
+    "fgv-alema-2023-economista-38"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "micro-producao-custos",
+   "status": "rascunho",
+   "resumo": "A teoria da produção relaciona insumos e produto. A teoria dos custos traduz essa relação em custos de curto prazo (quando há fator fixo) e de longo prazo (quando todos os fatores são variáveis). Quase toda questão gira em torno das relações entre as curvas marginais e as médias.",
+   "conteudo": "## Conceitos\n\n- **Produção de curto prazo**: PMe = Q/L, que é a inclinação do raio da origem até a curva de **produto total**. PMg = dQ/dL. Pela lei dos rendimentos marginais decrescentes, a partir de certo ponto cada trabalhador adicional acrescenta menos produto. O PMg corta o PMe no **máximo do PMe**.\n- **Retornos de escala**: f(tx, ty) = t^k·f(x, y). Com k = 1 há retornos constantes, com k > 1 crescentes e com k < 1 decrescentes. Exemplos: x + y (constantes), xy (k = 2, crescentes), (xy)^¼ (k = ½, decrescentes). Somar uma constante, como em (xy)^½ + k, tira a homogeneidade.\n- **Custos de curto prazo**: CT = CF + CV. CFMe = CF/q é sempre decrescente. CMg = dCT/dq = dCV/dq.\n- **Marginal × médio**: o CMg corta o CVMe e o CTMe nos **mínimos** de cada um. Derivada do custo médio: d(C/q)/dq = (CMg − CMe)/q.\n- **Integral do CMg** de 0 a q = **custo variável**, e não custo total.\n- **Longo prazo**: não há custo fixo. O CMeLP é a envoltória dos CMeCP e fica abaixo deles ou os tangencia.\n- Exemplo: CT = 216 + 12q − 6q² + q³. CVMe = 12 − 6q + q², com mínimo em q = 3, onde CMg = CVMe = 3. CTMe tem mínimo em q = 6, onde CMg = CTMe = 48.",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 (Auditor – Economia), q. 93 → E (I, II e IV)**: o item III erra, porque a área sob o CMg é o custo **variável**. Em q = 6, CMeLP = 60 − 72 + 36 = 24, menor que CTMeCP = 48.",
+    "**FGV STN 2024 (AFFC Econômico-Financeira), q. 62 → B**: f = x + y tem retornos constantes de escala.",
+    "**FGV ALEMA 2023 (Economista), q. 34 → D**: inclinação do custo médio = (CMg − CMe)/y.",
+    "**FGV ALEMA 2023, q. 37 → C**: rendimentos marginais decrescentes."
+   ],
+   "pegadinhas": [
+    "O PMe é a inclinação do raio até o **produto total**, e não até o produto marginal.",
+    "O CFMe não tem mínimo: decresce sempre.",
+    "\"Homogênea de grau k, k > 0\" não garante retornos constantes (só quando k = 1)."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax — Principles of Microeconomics 3e (cap. 7, Production, Costs, and Industry Structure)",
+     "url": "https://openstax.org/details/books/principles-microeconomics-3e"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-economia-93",
+    "fgv-stn-2024-auditor-economico-financeira-62",
+    "fgv-alema-2023-economista-34",
+    "fgv-alema-2023-economista-37"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 4,
+    "percentualMateria": 0.08
+   }
+  }
+ ]
+}

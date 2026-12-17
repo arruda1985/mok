@@ -1,0 +1,314 @@
+[
+ {
+  "id": "fgv-trt16-2022-analista-ti-66",
+  "topico": "observabilidade",
+  "regra": "Zabbix: web server (Apache/Nginx) + banco (MySQL/MariaDB, PostgreSQL, Oracle) + PHP. Não usa MS SQL nem Python como base.",
+  "certa": "Só a III está correta: o frontend roda em Apache. I erra a linguagem (o frontend é PHP, não Python). II erra o banco: MS SQL Server não é suportado.",
+  "erradas": {
+   "A": "I e II são falsas: a linguagem é PHP e MS SQL não é suportado.",
+   "B": "I é falsa: o Zabbix usa PHP no frontend, não Python.",
+   "C": "II é falsa: MS SQL Server não está entre os bancos suportados.",
+   "E": "II é falsa: o Zabbix suporta MySQL/MariaDB, PostgreSQL e Oracle, não MS SQL."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-67",
+  "topico": "tolerancia-falhas",
+  "regra": "RAID 6 = paridade dupla distribuída, suporta 2 falhas simultâneas, controladora mais complexa. Espelhamento em pares é RAID 1/10.",
+  "certa": "I correta: duas paridades independentes em discos distintos, suportando falhas simultâneas. II correta: o cálculo duplo exige controladoras complexas com sobrecarga. III errada: espelhamento em pares é RAID 1/10, não RAID 6.",
+  "erradas": {
+   "A": "A II também está correta: controladoras complexas são desvantagem do RAID 6.",
+   "B": "A I também está correta.",
+   "C": "A III é falsa: RAID 6 usa paridade, não espelhamento.",
+   "E": "A III é falsa, e a I é verdadeira."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-68",
+  "topico": "so-windows-linux",
+  "regra": "Fabricante e modelo do computador = classe WMI Win32_ComputerSystem.",
+  "certa": "Get-CimInstance -ClassName Win32_ComputerSystem retorna, entre outros, Manufacturer e Model da máquina.",
+  "erradas": {
+   "A": "Win32_QuickFixEngineering lista atualizações (hotfixes) instaladas.",
+   "B": "Win32_LogonSession lista sessões de logon.",
+   "D": "Win32_OperatingSystem traz dados do sistema operacional, não do hardware.",
+   "E": "Win32_BIOS traz dados do BIOS (versão, número de série), não o modelo da máquina."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-53",
+  "topico": "protocolos-aplicacao",
+  "regra": "HTTP 301 = redirecionamento permanente; 302 = temporário; 401 = não autenticado; 403 = proibido; 404 = não encontrado.",
+  "certa": "O único registro com código 301 (Moved Permanently) é /site.",
+  "erradas": {
+   "A": "/admin retornou 200 (OK).",
+   "C": "/backup retornou 404 (não encontrado).",
+   "D": "/status retornou 302, redirecionamento temporário.",
+   "E": "/test retornou 400 (requisição inválida)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-58",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Responsabilidade compartilhada: IaaS → PaaS → SaaS, o provedor assume cada vez mais; o cliente sempre cuida de acessos e dados.",
+  "certa": "Todas verdadeiras: no IaaS o cliente cuida do SO e das aplicações; no SaaS configura acessos quando permitido; no PaaS cuida do código e das dependências; e de IaaS para SaaS a gestão da infraestrutura passa progressivamente ao provedor.",
+  "erradas": {
+   "A": "A segunda e a quarta também são verdadeiras.",
+   "C": "A primeira é verdadeira: no IaaS o SO é responsabilidade do cliente.",
+   "D": "A terceira é verdadeira: em PaaS o cliente responde pelo código e dependências.",
+   "E": "As três primeiras também são verdadeiras."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-59",
+  "topico": "docker-kubernetes",
+  "regra": "Docker Compose = vários contêineres numa máquina (dev/teste). Kubernetes = orquestração distribuída para produção.",
+  "certa": "O Compose define e executa aplicações multicontêiner, sobretudo localmente; o Kubernetes orquestra contêineres em cluster, com escalonamento, autorrecuperação e balanceamento.",
+  "erradas": {
+   "A": "O Kubernetes não depende do Docker Compose.",
+   "B": "Inverte os papéis: larga escala é do Kubernetes; Compose é para cenários pequenos.",
+   "C": "Kubernetes roda sobretudo em Linux, e o Compose roda em vários sistemas.",
+   "D": "O Compose continua muito usado em testes locais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-60",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Edge: processar perto da coleta facilita a supervisão do controlador (LGPD). Controlador nunca transfere sua responsabilidade ao operador.",
+  "certa": "Tratar dados perto de onde são coletados reduz transferências, inclusive internacionais, e facilita ao controlador supervisionar e comprovar conformidade com a LGPD.",
+  "erradas": {
+   "A": "Criptografia não dispensa a análise das regras de transferência internacional da LGPD.",
+   "B": "As decisões sobre o tratamento continuam do controlador; o operador apenas executa.",
+   "C": "Arquitetura distribuída não inviabiliza a rastreabilidade; logs e registros continuam possíveis.",
+   "D": "Armazenar fora do país pode fragilizar a proteção e exige requisitos específicos; não amplia automaticamente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-55",
+  "topico": "observabilidade",
+  "regra": "Converta bits em bytes (÷8), multiplique pelo tempo em segundos e aplique a compressão (×0,7).",
+  "certa": "100 kbps = 12.500 B/s. 3 anos = 94.608.000 s. Total ≈ 1,18 TB; com 30% de redução, ≈ 0,83 TB. A menor capacidade que comporta é 1 TB.",
+  "erradas": {
+   "A": "500 GB não comporta os cerca de 830 GB comprimidos.",
+   "C": "2 TB comporta, mas não é a menor opção suficiente.",
+   "D": "5 TB comporta, mas sobra demais.",
+   "E": "10 TB comporta, mas não é a menor capacidade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-58",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Desenvolver app próprio sem gerenciar servidor, SO ou rede, com deploy ágil e escala automática = PaaS.",
+  "certa": "A equipe quer focar só na lógica da aplicação, com integração via APIs, implantação ágil e escalabilidade automática, sem gerenciar infraestrutura. O PaaS oferece exatamente esse ambiente abstraído.",
+  "erradas": {
+   "B": "SaaS entrega software pronto, sem controle de código para desenvolvimento próprio.",
+   "C": "IaaS exige gerenciar servidores e SO, o que a equipe quer evitar.",
+   "D": "PaaS não dá autonomia sobre rede, SO e servidores; isso é IaaS.",
+   "E": "Em IaaS o cliente precisa cuidar da operação de SO e infraestrutura virtual."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-59",
+  "topico": "docker-kubernetes",
+  "regra": "Contêiner compartilha o kernel do host e é leve; VM carrega SO completo. Contêineres também rodam em Windows.",
+  "certa": "I é correta: contêineres compartilham o kernel do host e consomem menos. II é correta: VMs incluem SO completo e exigem mais hardware. III é falsa: há contêineres Windows e Docker roda no Windows.",
+  "erradas": {
+   "A": "A II também é correta.",
+   "C": "A III é falsa: contêineres rodam em Windows (Windows containers, Docker Desktop).",
+   "D": "A III é falsa e a I é verdadeira.",
+   "E": "A III é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-60",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "LGPD: controlador decide e responde (registros, segurança); operador só executa. Tecnologia nunca isenta de obrigações.",
+  "certa": "1ª V: o controlador mantém o dever de registrar operações. 2ª F: decidir finalidade e forma do tratamento é do controlador, não do operador. 3ª V: processar localmente facilita supervisão direta ou via operador. 4ª F: nada exime das medidas de segurança.",
+  "erradas": {
+   "A": "A 2ª é falsa (decisões são do controlador) e a 3ª é verdadeira.",
+   "B": "A 1ª é verdadeira e a 4ª é falsa.",
+   "C": "A 1ª é verdadeira e a 2ª é falsa.",
+   "D": "A 4ª é falsa: virtualização local não exime de medidas de segurança."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-54",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "NIST: PaaS = consumidor implanta apps e controla suas configurações, sem gerenciar rede, servidores, SO ou storage.",
+  "certa": "É a definição do NIST SP 800-145 para PaaS: o consumidor implanta aplicações com ferramentas suportadas pelo provedor e controla as configurações delas, sem administrar a infraestrutura subjacente.",
+  "erradas": {
+   "B": "No IaaS o consumidor não controla servidores físicos nem equipamentos de rede do provedor.",
+   "C": "No SaaS o SO é responsabilidade do provedor.",
+   "D": "Os modelos se diferenciam pela divisão de responsabilidades, não pela localização física.",
+   "E": "Elasticidade rápida é característica essencial de todos os modelos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-60",
+  "topico": "docker-kubernetes",
+  "regra": "Contêiner = app + dependências sobre o kernel do host; Kubernetes orquestra via runtime (containerd); atualização = nova imagem.",
+  "certa": "Contêineres empacotam aplicação e dependências e compartilham o kernel do hospedeiro; o Kubernetes coordena implantação, escalonamento e recuperação automática.",
+  "erradas": {
+   "A": "O Kubernetes não substitui o runtime; usa um runtime CRI nos nós.",
+   "B": "A unidade de implantação do Kubernetes é o pod, não a VM.",
+   "D": "Atualiza-se publicando nova imagem e substituindo os pods, não alterando contêineres em execução.",
+   "E": "Contêineres compartilham o kernel do host; não têm kernel exclusivo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-90",
+  "topico": "windows-server-servicos",
+  "regra": "Samba = SMB/CIFS no Linux; integra Linux ao Active Directory (e pode ser DC); configuração em smb.conf (geralmente /etc/samba).",
+  "certa": "O Samba permite que máquinas Linux ingressem no Active Directory e sigam suas políticas de autenticação e segurança, unificando com os serviços Windows.",
+  "erradas": {
+   "A": "O Samba usa SMB/CIFS, não NFS.",
+   "B": "Senhas não ficam no smb.conf; ficam em bancos próprios (tdbsam) ou no AD.",
+   "C": "Não exige o mesmo sistema de arquivos nas máquinas.",
+   "D": "O smb.conf normalmente fica em /etc/samba/smb.conf, e o caminho citado não é diretório."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-93",
+  "topico": "virtualizacao",
+  "regra": "Elementos da virtualização: hospedeiro (host), hipervisor (camada de virtualização) e sistema virtualizado (guest).",
+  "certa": "A virtualização envolve o sistema hospedeiro (máquina real), o hipervisor (camada que virtualiza) e o sistema virtualizado (convidado).",
+  "erradas": {
+   "A": "Kernel não é elemento próprio da tríade de virtualização.",
+   "B": "Contêiner é outra tecnologia, e bare-metal é tipo de hipervisor.",
+   "C": "Firmware e supervisor não compõem a tríade.",
+   "D": "\"Guest monitor\" não é elemento clássico; falta o hospedeiro."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-94",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Reduzir custos com escalabilidade, flexibilidade, mobilidade e redes de alto desempenho = migrar para computação em nuvem.",
+  "certa": "Migrar o parque para a nuvem troca investimento em servidores por pagamento por uso, oferecendo escala, flexibilidade, acesso de qualquer lugar e redes privadas de alto desempenho do provedor.",
+  "erradas": {
+   "A": "Blockchain é registro distribuído imutável, não solução de hospedagem.",
+   "B": "Data Warehouse é repositório analítico de dados.",
+   "C": "Edge leva processamento para perto da coleta; não é migração do parque de servidores.",
+   "E": "Virtualização ajuda a consolidar, mas não dá a mobilidade e escala sob demanda da nuvem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-95",
+  "topico": "iac-automacao",
+  "regra": "Mudar infraestrutura via código versionado e automação de testes/aplicação = Infraestrutura como Código (IaC).",
+  "certa": "A descrição (automação da infraestrutura com práticas de desenvolvimento, mudanças via código, testadas e aplicadas automaticamente) define IaC.",
+  "erradas": {
+   "A": "CI/CD integra e entrega software; não é a abordagem de provisionar infraestrutura.",
+   "B": "IaaS é modelo de serviço em nuvem.",
+   "C": "TDD é técnica de desenvolvimento orientada a testes.",
+   "D": "PaaS é modelo de serviço em nuvem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-96",
+  "topico": "observabilidade",
+  "regra": "Monitorar infraestrutura inteira (servidores, VMs, serviços): Zabbix e Nagios. Glances/SAR = um host; Pingdom = sites externos.",
+  "certa": "Zabbix e Nagios monitoram de forma centralizada vários servidores, máquinas virtuais e serviços ao mesmo tempo.",
+  "erradas": {
+   "A": "Glances e SAR monitoram a máquina local.",
+   "C": "Pingdom monitora disponibilidade de sites externamente, não a infraestrutura interna.",
+   "D": "Glances é local e Pingdom é para sites.",
+   "E": "SAR coleta dados da própria máquina."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-97",
+  "topico": "tolerancia-falhas",
+  "regra": "Vários servidores atendendo requisições como um único site lógico = server farm (fazenda de servidores com balanceamento).",
+  "certa": "Uma server farm reúne vários servidores, geralmente atrás de balanceador, para processar muitas requisições em paralelo e aparecer ao cliente como um único site.",
+  "erradas": {
+   "A": "IoT é rede de dispositivos conectados.",
+   "B": "Virtualização divide uma máquina em várias, não une várias em um site.",
+   "C": "Middleware faz a ligação entre aplicações, não distribui carga web.",
+   "E": "P2P não tem servidor central aparecendo como site único."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-98",
+  "topico": "virtualizacao",
+  "regra": "Hipervisor que roda como aplicação sobre um SO hospedeiro = tipo 2 (desempenho menor).",
+  "certa": "O tipo 2 é executado sobre um sistema operacional hospedeiro, como aplicação, sem acesso direto ao hardware, e por isso costuma ter desempenho inferior.",
+  "erradas": {
+   "A": "\"Tipo 0\" é designação de hipervisor em firmware, não sobre SO hospedeiro.",
+   "B": "Tipo 1 roda direto no hardware.",
+   "D": "Hipervisor em firmware fica no hardware, não sobre um SO.",
+   "E": "Bare-metal é o tipo 1, direto no hardware."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-99",
+  "topico": "docker-kubernetes",
+  "regra": "VM tem SO e kernel próprios: maior isolamento. Contêiner: mais rápido, mais leve, mais portátil, kernel compartilhado.",
+  "certa": "Cada VM roda seu próprio sistema operacional sobre o hipervisor, oferecendo isolamento maior que o de contêineres, que compartilham o kernel.",
+  "erradas": {
+   "A": "Inicialização mais rápida é vantagem dos contêineres.",
+   "C": "Uso mais eficiente de recursos é vantagem dos contêineres.",
+   "D": "Maior portabilidade é vantagem dos contêineres.",
+   "E": "Compartilhar o kernel do host é característica dos contêineres."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-29",
+  "topico": "so-windows-linux",
+  "regra": "SELinux (MAC) confina cada processo em seu domínio e bloqueia o que a política não permite, contendo código malicioso.",
+  "certa": "Com rótulos e políticas de controle obrigatório, o SELinux só deixa cada processo fazer o que a política autoriza, impedindo a execução de código não autorizado como rootkits e backdoors.",
+  "erradas": {
+   "A": "Escalonamento de privilégios visa recursos privilegiados/restritos, não públicos.",
+   "B": "O SELinux separa os processos em domínios distintos, não no mesmo domínio.",
+   "D": "No modo Permissive as regras não são aplicadas, só registradas.",
+   "E": "O SELinux registra violações, mas não \"isola a auditoria e a conformidade\"."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-71",
+  "topico": "so-windows-linux",
+  "regra": "systemctl isolate <target> inicia o target e para tudo que não depende dele.",
+  "certa": "O systemctl isolate ativa o target indicado e suas dependências, parando as demais units, exatamente o descrito.",
+  "erradas": {
+   "A": "bind monta um caminho dentro do namespace de uma unit.",
+   "B": "thaw descongela units congeladas.",
+   "C": "freeze congela os processos de uma unit.",
+   "D": "enable configura a unit para iniciar no boot; não troca o target atual."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-27",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Cloud native = aplicações escaláveis, resilientes e fracamente acopladas (microsserviços, contêineres), em nuvem pública, privada ou híbrida.",
+  "certa": "Aplicações nativas em nuvem são feitas para serem responsivas, escaláveis e tolerantes a falhas, rodando em qualquer nuvem: pública, privada ou híbrida.",
+  "erradas": {
+   "A": "Não depende de serverless; contêineres e microsserviços também são cloud native.",
+   "C": "Cloud native busca baixo acoplamento, não grande acoplamento.",
+   "D": "Alto investimento não é característica do conceito.",
+   "E": "Serviços são fracamente acoplados e pequenos, e não restritos à nuvem pública."
+  },
+  "discutivel": false
+ }
+]

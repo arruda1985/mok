@@ -1,0 +1,2018 @@
+{
+ "provas": [
+  {
+   "id": "fgv-sefmg-2023-auditor-ti-manha",
+   "banca": "FGV",
+   "orgao": "SEF-MG",
+   "ano": 2023,
+   "cargo": "Auditor Fiscal da Receita Estadual — TI (prova da manhã)",
+   "formato": "multipla-escolha",
+   "origem": "mesma-banca-outro-orgao",
+   "urlOficial": "https://conhecimento.fgv.br/concursos/sefmg22",
+   "gabaritoDefinitivo": true,
+   "observacao": "Caderno da MANHÃ, tipo 1 (Módulo I: Língua Portuguesa q.1–8; demais seções não importadas). Mesmo concurso de fgv-sefmg-2023-auditor-ti (caderno da tarde), mas caderno e numeração distintos. Prova aplicada em 08/01/2023. Gabarito: sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf (Tecnologia da Informação – MANHÃ – TIPO 1). Arquivos em fontes/fgv/extra-portugues/."
+  },
+  {
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "banca": "FGV",
+   "orgao": "TCE-PA",
+   "ano": 2024,
+   "cargo": "Auditor de Controle Externo — Informática (Analista de Sistemas)",
+   "formato": "multipla-escolha",
+   "origem": "mesma-banca-outro-orgao",
+   "urlOficial": "https://conhecimento.fgv.br/concursos/tcepa24",
+   "gabaritoDefinitivo": true,
+   "observacao": "Caderno cns402, tipo 1, manhã. Importadas só as questões de Língua Portuguesa (1–10; a 10 foi anulada). Gabarito: tcepa-1108_gabaritos-para-publicacao_definitivo_20240913.pdf. Arquivos em fontes/fgv/extra-portugues/."
+  }
+ ],
+ "topicos_novos": {
+  "lingua-portuguesa": [
+   {
+    "id": "semantica",
+    "nome": "Semântica: significação das palavras e expressões (polissemia, parônimos, sentido figurado)"
+   },
+   {
+    "id": "relacoes-logico-semanticas",
+    "nome": "Relações lógico-semânticas e conectivos (causa, conclusão, alternância…)"
+   },
+   {
+    "id": "crase",
+    "nome": "Crase (acento grave)"
+   },
+   {
+    "id": "morfologia",
+    "nome": "Morfologia: classes, valores e formação de palavras (adjetivo, preposição, particípio, siglas)"
+   },
+   {
+    "id": "regencia-concordancia-pronomes",
+    "nome": "Regência, concordância e emprego de pronomes"
+   },
+   {
+    "id": "variacao-linguistica",
+    "nome": "Variação linguística, adequação e vícios de linguagem"
+   }
+  ]
+ },
+ "questoes": [
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-1",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 1,
+   "topicos": [
+    {
+     "id": "morfologia",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Segundo o gramático Celso Cunha, os adjetivos mostram os seguintes valores: uma qualidade, uma característica, um estado ou uma relação.\n\nAssinale a opção em que o adjetivo sublinhado é classificado como adjetivo de estado. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nunca se deite [irritado]. Levante-se e lute."
+    },
+    {
+     "letra": "B",
+     "texto": "Nada há tão [difícil] que, procurando-o, não possa ser encontrado."
+    },
+    {
+     "letra": "C",
+     "texto": "Considerando-se eles sábios, tornaram-se [imbecis]."
+    },
+    {
+     "letra": "D",
+     "texto": "É instintivo da mente [humana] que aquilo que mais se proíbe ao homem, mais ele deseja."
+    },
+    {
+     "letra": "E",
+     "texto": "Os homens [sábios] não perdem tempo com insetos."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-2",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 2,
+   "topicos": [
+    {
+     "id": "morfossintaxe",
+     "confianca": 0.85
+    },
+    {
+     "id": "reescrita",
+     "confianca": 0.7
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção em que a modificação de uma oração reduzida para uma desenvolvida tenha sido feita de forma adequada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não é preciso muito para ser um produtor de coelhos. Você coloca um casal numa gaiola e é tudo. / para que se fosse."
+    },
+    {
+     "letra": "B",
+     "texto": "É raro alguém querer ouvir aquilo que não quer ouvir. / que alguém queira ouvir aquilo."
+    },
+    {
+     "letra": "C",
+     "texto": "Para fazer fortuna, não é necessário ter talento; basta não ter correção. / Para que se faça, a posse de talento, não ser correto."
+    },
+    {
+     "letra": "D",
+     "texto": "Para engrandecer-se na vida, foi preciso saber aproveitar a fase em que a fortuna lhe era favorável. / para que se engrandeça."
+    },
+    {
+     "letra": "E",
+     "texto": "Perde o teu dinheiro em favor de teu irmão e de teu amigo, não o escondas debaixo de uma pedra para ficar ali escondido. / para seu eterno esconderijo."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-3",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 3,
+   "topicos": [
+    {
+     "id": "tipos-generos-textuais",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Observe o seguinte texto descritivo.\n\nO tipo de descrição realizada nesse texto é o de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Descrição cinematográfica, em que o objeto descrito é móvel e o observador imóvel."
+    },
+    {
+     "letra": "B",
+     "texto": "Descrição cronográfica, em que há a preocupação de marcar uma época determinada."
+    },
+    {
+     "letra": "C",
+     "texto": "Descrição pictórica, em que o objeto da descrição e o observador estão imóveis."
+    },
+    {
+     "letra": "D",
+     "texto": "Descrição topográfica, em que o objeto está imóvel e o observador, em movimento."
+    },
+    {
+     "letra": "E",
+     "texto": "Descrição dinâmica, em que o objeto da descrição e o observador estão em movimento."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "“Observando-se pela janela do lado de fora da casa, a cozinha parecia desorganizada e suja; do lado de dentro, no entanto, a sensação de aconchego estava presente. As xícaras fumegantes sobre a mesa aumentavam o desejo de todos os excursionistas”."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-4",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 4,
+   "topicos": [
+    {
+     "id": "morfossintaxe",
+     "confianca": 0.7
+    },
+    {
+     "id": "reescrita",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção em que ocorre paralelismo sintático.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As palavras são a mágica da mente; comida, a do corpo, e a música é a mágica da alma."
+    },
+    {
+     "letra": "B",
+     "texto": "As coisas não acontecem simplesmente, elas são feitas para acontecer."
+    },
+    {
+     "letra": "C",
+     "texto": "Prefiro a mente aberta por um milagre do que a mente fechada por uma crença."
+    },
+    {
+     "letra": "D",
+     "texto": "Os dez mandamentos são bem conhecidos, bem compreendidos, mas mal vividos."
+    },
+    {
+     "letra": "E",
+     "texto": "Diga “sim” sempre que possível e “não” quando necessário."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-5",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 5,
+   "topicos": [
+    {
+     "id": "reescrita",
+     "confianca": 0.85
+    },
+    {
+     "id": "semantica",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção em que a troca de posição realizada na frase é feita de forma a provocar modificação de sentido.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Alguns me acham antipático porque minha cara não espelha minha alma / Porque minha cara não espelha minha alma, alguns me acham antipático."
+    },
+    {
+     "letra": "B",
+     "texto": "Os espíritos mais elevados são capazes das maiores faltas e das maiores virtudes / Os espíritos mais elevados são capazes das maiores virtudes e das maiores faltas."
+    },
+    {
+     "letra": "C",
+     "texto": "Diga “sim” sempre que possível e “não” sempre que necessário / Diga “não” sempre que necessário e “sim” sempre que possível."
+    },
+    {
+     "letra": "D",
+     "texto": "A sabedoria é a compreensão do eu e do mundo / A sabedoria é a compreensão do mundo e do eu."
+    },
+    {
+     "letra": "E",
+     "texto": "São as nossas escolhas e não as nossas habilidades que verdadeiramente mostram quem somos / São as nossas habilidades e não as nossas escolhas que verdadeiramente mostram quem somos."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-6",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 6,
+   "topicos": [
+    {
+     "id": "regencia-concordancia-pronomes",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção em que houve erro na construção da frase, por troca indevida entre O/LHE.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não há prazer em conseguir-se algo e não o dividir com os demais."
+    },
+    {
+     "letra": "B",
+     "texto": "A minha vontade é firme, mas a minha disposição de obedecer-lhe é fraca."
+    },
+    {
+     "letra": "C",
+     "texto": "Se quiser conhecer verdadeiramente um homem, dê-lhe autoridade."
+    },
+    {
+     "letra": "D",
+     "texto": "Um tolo sempre acha um mais tolo para seguir-lhe."
+    },
+    {
+     "letra": "E",
+     "texto": "Devemos superar os abismos e nunca aprofundá-los."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-7",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 7,
+   "topicos": [
+    {
+     "id": "semantica",
+     "confianca": 0.8
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Nas opções a seguir, assinale aquela em que houve um emprego desaconselhável da expressão “cerca de”.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Havia cerca de três dúzias de convidados para a festa;"
+    },
+    {
+     "letra": "B",
+     "texto": "Chegaram cerca de 100 mensagens no dia da festa."
+    },
+    {
+     "letra": "C",
+     "texto": "Cerca de 18 comerciantes fecharam as lojas mais cedo."
+    },
+    {
+     "letra": "D",
+     "texto": "Os cantores receberam cerca de uma centena de pedidos;"
+    },
+    {
+     "letra": "E",
+     "texto": "A fábrica produziu cerca de um milhão de estantes."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-8",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 8,
+   "topicos": [
+    {
+     "id": "relacoes-logico-semanticas",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Todas as frases a seguir mostram termos ligados pela conjunção OU.\n\nAssinale a opção em que essa conjunção mantém o valor de alternativa (e não de adição).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "João ou Pedro devem ser eleitos presidente da empresa."
+    },
+    {
+     "letra": "B",
+     "texto": "A alegria ou a tristeza fazem parte da vida."
+    },
+    {
+     "letra": "C",
+     "texto": "Inglês ou francês são idiomas falados pelos turistas."
+    },
+    {
+     "letra": "D",
+     "texto": "Os clientes leem livros ou revistas enquanto esperam."
+    },
+    {
+     "letra": "E",
+     "texto": "Vasco ou Flamengo são times de longa tradição"
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-9",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 9,
+   "topicos": [
+    {
+     "id": "crase",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Entre as opções a seguir, assinale aquela que mostra o acento grave indicativo da crase num contexto em que seu uso é optativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Quanto mais felizes somos, menos atenção prestamos à nossa felicidade."
+    },
+    {
+     "letra": "B",
+     "texto": "De todos os caminhos que conduzem à riqueza, os mais seguros são a perseverança e o trabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "Se achares três mil-réis, leva-os à polícia; se achares três contos leva-os a um banco."
+    },
+    {
+     "letra": "D",
+     "texto": "Derrote o medo da morte e dê boas-vindas à morte do medo."
+    },
+    {
+     "letra": "E",
+     "texto": "Tudo o que vem da terra volta à terra e o que vem das águas volta ao mar."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-10",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 10,
+   "topicos": [
+    {
+     "id": "relacoes-logico-semanticas",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção em que NÃO está presente uma expressão ou termo indicativo de causa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O paisagista pinta tranquilo porque a paisagem defronte não se pode aproximar do quadro para ver se está parecida."
+    },
+    {
+     "letra": "B",
+     "texto": "A História é como um estilingue. Quanto mais fundo você puxa, mais longe você alcança."
+    },
+    {
+     "letra": "C",
+     "texto": "Algumas pessoas são o centro das atenções numa festa por terem ótimo senso de humor."
+    },
+    {
+     "letra": "D",
+     "texto": "Em função de algumas declarações falsas, a repórter foi obrigada a desmenti-las."
+    },
+    {
+     "letra": "E",
+     "texto": "Em vista do aumento de impostos, houve grande reclamação dos empresários."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-11",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 11,
+   "topicos": [
+    {
+     "id": "semantica",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Entre todas as frases a seguir, assinale aquela que só pode ser entendida no sentido figurado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Sou como o dólar: mesmo que esteja em baixa, tenho valor."
+    },
+    {
+     "letra": "B",
+     "texto": "Eu sei de que lado meu pão tem manteiga."
+    },
+    {
+     "letra": "C",
+     "texto": "Não acuse o mar por teu segundo naufrágio."
+    },
+    {
+     "letra": "D",
+     "texto": "Quem vive contente com nada, possui todas as coisas."
+    },
+    {
+     "letra": "E",
+     "texto": "Levo comigo tudo o que é meu."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-12",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 12,
+   "topicos": [
+    {
+     "id": "relacoes-logico-semanticas",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Todas as frases abaixo estão separadas em dois segmentos.\n\nAssinale a opção em que a relação lógica entre esses segmentos está corretamente indicada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As testemunhas custam muito caro / e não as tem quem quer. / explicação."
+    },
+    {
+     "letra": "B",
+     "texto": "Quanto mais proeminentes são as leis e a ordem, / mais ladrões e assaltantes haverá. / comparação."
+    },
+    {
+     "letra": "C",
+     "texto": "A ginástica é vulgar porque faz as pessoas cheirarem mal. / causa e consequência."
+    },
+    {
+     "letra": "D",
+     "texto": "O jogo foi interrompido porque o chapéu de um dos espectadores voou para a quadra. / relação temporal."
+    },
+    {
+     "letra": "E",
+     "texto": "A mente, como o lar, é mobiliada pelo proprietário, portanto se sua vida for fria e árida, a culpa será somente dele. / conclusão."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-13",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 13,
+   "topicos": [
+    {
+     "id": "reescrita",
+     "confianca": 0.85
+    },
+    {
+     "id": "semantica",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As frases a seguir mostram forma negativa.\n\nAssinale a opção em que a modificação para a forma positiva mantém o sentido original.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não gosto de malhar, pois é muito cansativo. / Odeio malhar, pois é muito cansativo."
+    },
+    {
+     "letra": "B",
+     "texto": "Se você não consegue ganhar, faça o colega de sua frente quebrar o recorde. / Se você vai ser derrotado, faça o colega de sua frente quebrar o recorde."
+    },
+    {
+     "letra": "C",
+     "texto": "A maioria dos homens morre de seus remédios, e não das suas doenças. / A maioria dos homens morre de seus remédios, mas sim de suas doenças."
+    },
+    {
+     "letra": "D",
+     "texto": "Dizem que doce de leite dá dor de barriga, mas eu não tenho. / Dizem que doce de leite dá dor de barriga, mas eu dispenso."
+    },
+    {
+     "letra": "E",
+     "texto": "Você não pode fazer uma cesta de três pontos debaixo da tabela. / Você pode desfazer uma cesta de três pontos debaixo da tabela."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-14",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 14,
+   "topicos": [
+    {
+     "id": "tipos-generos-textuais",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a frase que apresenta um modo de organização discursiva DIFERENTE do injuntivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Viva como se tivesse que morrer como mártir hoje."
+    },
+    {
+     "letra": "B",
+     "texto": "Viva rápido, morra jovem e seja um cadáver bonito."
+    },
+    {
+     "letra": "C",
+     "texto": "Quem não fica velho, morre moço."
+    },
+    {
+     "letra": "D",
+     "texto": "Não desejar a mulher do próximo!"
+    },
+    {
+     "letra": "E",
+     "texto": "Renove sua vida, dizem os velhos mitos, e o universo será seu"
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcego-2024-analista-ti-15",
+   "prova": "fgv-tcego-2024-analista-ti",
+   "numero": 15,
+   "topicos": [
+    {
+     "id": "morfologia",
+     "confianca": 0.75
+    },
+    {
+     "id": "semantica",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção em que a preposição A – sozinha ou combinada - tem valor semântico diferente dos demais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Presidente, com sua mulher, acompanhou os convidados à sala de música."
+    },
+    {
+     "letra": "B",
+     "texto": "O policial atirou-se ao chão, cobrindo a cabeça com as mãos."
+    },
+    {
+     "letra": "C",
+     "texto": "O ministro deverá ir a São Paulo ainda hoje para a recepção dos novos diplomatas."
+    },
+    {
+     "letra": "D",
+     "texto": "Os seguranças dirigiram-se aos carros dos ministros e os acompanharam no desfile."
+    },
+    {
+     "letra": "E",
+     "texto": "O banqueiro é sócio do empresário em um hotel à Rua Santa Clara, em Copacabana."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-1",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 1,
+   "topicos": [
+    {
+     "id": "semantica",
+     "confianca": 0.8
+    },
+    {
+     "id": "ortografia",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a frase que mostra uma troca indevida entre parônimos (palavras semelhantes, mas de diferentes significados).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os emigrantes ilegais são hoje uma preocupação flagrante nos países da Europa e nos Estados Unidos."
+    },
+    {
+     "letra": "B",
+     "texto": "Os cidadãos, se infringem as leis, são punidos."
+    },
+    {
+     "letra": "C",
+     "texto": "Nas sessões do Congresso, discutem-se fatos importantes para a vida da população."
+    },
+    {
+     "letra": "D",
+     "texto": "A discrição é uma qualidade importante nos advogados."
+    },
+    {
+     "letra": "E",
+     "texto": "As tarefas legais não podem ser mal executadas."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-2",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 2,
+   "topicos": [
+    {
+     "id": "variacao-linguistica",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo que mostra uma interferência da língua falada na língua escrita.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os Tribunais de Contas (TCs) exercem funções de fiscalização, consultoria, julgamento, sanção, correção, normatização, informação e ouvidoria, garantindo a legalidade e eficiência na gestão dos recursos públicos."
+    },
+    {
+     "letra": "B",
+     "texto": "Tomando-se por parâmetro o Tribunal de Contas da União (TCU) pode-se dizer que são funções/competências das Cortes de Contas: Função Fiscalizadora, Consultiva, Informativa, Judicante, Sancionadora, Corretiva, Normativa e de Ouvidoria, e em alguns casos assumem o caráter Educativo ou Orientador."
+    },
+    {
+     "letra": "C",
+     "texto": "A função de inspeção se refere à obtenção de informações que não têm no Tribunal, quanto para esclarecer dúvidas acerca dos procedimentos, apura fatos trazidos ao Tribunal por meio de representações ou denúncias."
+    },
+    {
+     "letra": "D",
+     "texto": "Monitoramento: é o instrumento utilizado para aferir o cumprimento das deliberações proferidas pelo Tribunal e seus resultados."
+    },
+    {
+     "letra": "E",
+     "texto": "Os TCs respondem às consultas, na forma de parecer, que tem valor normativo e forma prejulgamento de tese, não de fato ou de caso concreto, mas a direção dada aproveitará quando do exame do caso concreto correspondente."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-3",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 3,
+   "topicos": [
+    {
+     "id": "reescrita",
+     "confianca": 0.9
+    },
+    {
+     "id": "semantica",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Leia o texto a seguir.\n\nUm texto pode expressar-se por distintas estruturas; entre as opções a seguir, assinale aquela que mostra uma substituição adequada da forma original por outra equivalente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "“Funções de confiança” = funções confiantes."
+    },
+    {
+     "letra": "B",
+     "texto": "“vínculos temporários” = vínculos de longo tempo."
+    },
+    {
+     "letra": "C",
+     "texto": "“sejam exercidos” = se exerçam."
+    },
+    {
+     "letra": "D",
+     "texto": "“exclusivamente” = sem exclusividade."
+    },
+    {
+     "letra": "E",
+     "texto": "“de qualquer órgão” = de um órgão qualquer."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "Funções de confiança, cargos comissionados e vínculos temporários – A ANTC propõe que cargos e funções de chefia, direção e assessoramento em atividades exclusivas de Estado – como a Auditoria de Controle Externo – sejam exercidos exclusivamente por servidores concursados da respectiva carreira. Essa medida reforça a imparcialidade, a continuidade institucional e a proteção da função pública contra interferências indevidas.\n\nA entidade também defende que, no mínimo, 50% dos cargos em comissão de qualquer órgão sejam ocupados por servidores efetivos."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-4",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 4,
+   "topicos": [
+    {
+     "id": "interpretacao-textos",
+     "confianca": 0.6
+    },
+    {
+     "id": "coesao-textual",
+     "confianca": 0.6
+    },
+    {
+     "id": "semantica",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Sobre esse texto, assinale a informação correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O verbo “compreender” é aplicado no sentido de abarcar e não no sentido de entender."
+    },
+    {
+     "letra": "B",
+     "texto": "Ao usar a expressão “uma das funções”, o texto informa que essa é a principal de uma série de outras funções."
+    },
+    {
+     "letra": "C",
+     "texto": "Nos segmentos “realização das auditorias” e “programas do governo”, os termos preposicionados têm o mesmo valor sintático, indicando agentes da ação."
+    },
+    {
+     "letra": "D",
+     "texto": "Nos termos “que compreende a realização das auditorias” e “que podem ser por iniciativa própria”, os pronomes relativos “que” possuem o mesmo antecedente, ou seja, referem-se ao mesmo termo anterior."
+    },
+    {
+     "letra": "E",
+     "texto": "O termo “além de”, no final do texto, introduz elementos da maior importância informativa no texto."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "ATENÇÃO: sobre as funções de Tribunais de Contas, responda às duas próximas questões.\n\nUma página da Internet informa que uma das funções do Tribunal de Contas é a Função Fiscalizadora, aquela que compreende a realização das auditorias e inspeções, que podem ser por iniciativa própria, por requerimento do Congresso Nacional, para apuração de denúncias em órgãos e entidades federais ou em programas do governo, para apreciação da legalidade de atos de concessão de aposentadorias, reformas, pensões, admissão de pessoal no serviço público federal, fiscalização de renúncia de receitas, além de atos e contratos administrativos gerais."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-5",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 5,
+   "topicos": [
+    {
+     "id": "regencia-concordancia-pronomes",
+     "confianca": 0.7
+    },
+    {
+     "id": "coesao-textual",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Sobre a significação ou estruturação desse texto, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O termo “sua” no segmento “da sua organização” se refere ao próprio TCU."
+    },
+    {
+     "letra": "B",
+     "texto": "O termo “para compreender” pode ser adequadamente substituído por “para o compreendimento”."
+    },
+    {
+     "letra": "C",
+     "texto": "O segmento “com o qual o TCU utiliza para compreender o funcionamento” mostra um erro gramatical."
+    },
+    {
+     "letra": "D",
+     "texto": "O termo “descobrindo os meandros da sua organização” mostra ideia de finalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "A forma verbal “serem fiscalizados” mostra uma ação passada, já realizada no processo."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "A mesma página informa que, entre os instrumentos utilizados na função fiscalizadora, está o “levantamento”, instrumento com o qual o TCU utiliza para compreender o funcionamento do órgão ou entidade pública, descobrindo os meandros da sua organização, identificando os objetos e instrumentos a serem fiscalizados, avaliando as suas viabilidades de realização."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-6",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 6,
+   "topicos": [
+    {
+     "id": "interpretacao-textos",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Observe a introdução de um artigo jurídico.\n\nSegundo esse segmento introdutório, o interesse maior do artigo é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "analisar as funções tradicionais dos TCs."
+    },
+    {
+     "letra": "B",
+     "texto": "anunciar futuras funções dos TCs."
+    },
+    {
+     "letra": "C",
+     "texto": "indicar mudanças sociais que vão provocar alterações nos TCs."
+    },
+    {
+     "letra": "D",
+     "texto": "mostrar e justificar a evolução das funções dos TCs."
+    },
+    {
+     "letra": "E",
+     "texto": "denunciar modificações indevidas nos TCs."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "O artigo analisa a evolução das funções dos Tribunais de Contas (TCs) no contexto das exigências contemporâneas de governança pública. Tradicionalmente voltados à fiscalização contábil e orçamentária, os TCs expandiram suas atribuições para abarcar novas funções como educadora, indutora e articuladora, respondendo às mudanças normativas e sociais.\n\nAs novas funções encontram embasamento nos compromissos constitucionais de maximizar os direitos fundamentais e os objetivos da República, como a promoção da transparência e a eficácia da gestão pública. Além disso, a inclusão do monitoramento e avaliação de políticas públicas nas leis orçamentárias reforça a necessidade de um controle externo mais proativo e integrado."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-7",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 7,
+   "topicos": [
+    {
+     "id": "morfologia",
+     "confianca": 0.8
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A sigla TCU (Tribunal de Contas da União) mostra a mesma estruturação que a seguinte forma abreviada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "PETROBRAS (Petróleo Brasileiro)"
+    },
+    {
+     "letra": "B",
+     "texto": "STF (Supremo Tribunal Federal)"
+    },
+    {
+     "letra": "C",
+     "texto": "UNICAMP (Universidade de Campinas)"
+    },
+    {
+     "letra": "D",
+     "texto": "SUSEPE (Superintendência dos Serviços Penitenciários)"
+    },
+    {
+     "letra": "E",
+     "texto": "BRADESCO (Banco Brasileiro de Descontos)"
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-8",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 8,
+   "topicos": [
+    {
+     "id": "interpretacao-textos",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A função do Tribunal, no caso desse texto, pode ser adequadamente chamada de função",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "normativa."
+    },
+    {
+     "letra": "B",
+     "texto": "corretiva."
+    },
+    {
+     "letra": "C",
+     "texto": "de Ouvidoria."
+    },
+    {
+     "letra": "D",
+     "texto": "informativa."
+    },
+    {
+     "letra": "E",
+     "texto": "consultiva."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "Caso ocorra ilegalidade ou irregularidade nos atos de gestão de quaisquer órgãos ou entidade pública, caberá ao Tribunal de Contas fixar o prazo para cumprimento da lei. Quando não atendido o ato administrativo, o Tribunal deverá determinar a sustação do ato impugnado.\n\nEssa função autoriza aos Tribunais de Contas a aplicarem sanções por ilegalidade de contas e despesas apresentadas pelos órgãos governamentais. Tais decisões sancionatórias dos Tribunais de Contas têm eficácia de título executivo, embora os Tribunais não tenham competência para executá-las, pois, caberá a execução às entidades públicas beneficiárias."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-9",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 9,
+   "topicos": [
+    {
+     "id": "crase",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Nesse segmento textual, há exemplos corretos da utilização do acento grave indicativo da crase.\n\nAssinale a frase em que o emprego desse acento mostra INCORREÇÃO.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As leis respondem às necessidades da população."
+    },
+    {
+     "letra": "B",
+     "texto": "Os olhos dos tribunais estão voltados à fiscalização."
+    },
+    {
+     "letra": "C",
+     "texto": "As leis não devem ser obedecidas à força."
+    },
+    {
+     "letra": "D",
+     "texto": "Os sonegadores foram levados à Justiça."
+    },
+    {
+     "letra": "E",
+     "texto": "O artigo dirige seu foco para às novas funções."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "ATENÇÃO: use o texto a seguir para responder às duas próximas questões.\n\nUma notícia recente dizia:\n\nA Presidente da Associação Nacional dos Auditores de Controle Externo dos Tribunais de Contas do Brasil (ANTC), Thaisse Craveiro, convocou os Membros Institucionais do Conselho de Representantes para Reunião Extraordinária a ser realizada no dia 23 de fevereiro de 2026 (segunda-feira), às 17h, em modalidade virtual, por meio da plataforma Zoom.\n\nA convocação ocorre nos termos do Estatuto da entidade e tem como pauta o exame de situação institucional envolvendo procedimento disciplinar contra Auditor de Controle Externo, bem como a definição de estratégias políticas e jurídicas voltadas à preservação da independência funcional e das garantias inerentes à função de auditoria."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcesc-2026-auditor-ti-10",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 10,
+   "topicos": [
+    {
+     "id": "coesao-textual",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "“A convocação ocorre nos termos do Estatuto da entidade e tem como pauta o exame de situação institucional envolvendo procedimento disciplinar contra Auditor de Controle Externo, bem como a definição de estratégias políticas e jurídicas voltadas à preservação da independência funcional e das garantias inerentes à função de auditoria.”\n\nEntre os termos abaixo, aquele que se refere a um termo citado no texto da questão anterior, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "convocação."
+    },
+    {
+     "letra": "B",
+     "texto": "situação institucional."
+    },
+    {
+     "letra": "C",
+     "texto": "procedimento disciplinar."
+    },
+    {
+     "letra": "D",
+     "texto": "estratégias políticas."
+    },
+    {
+     "letra": "E",
+     "texto": "independência."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "ATENÇÃO: use o texto a seguir para responder às duas próximas questões.\n\nUma notícia recente dizia:\n\nA Presidente da Associação Nacional dos Auditores de Controle Externo dos Tribunais de Contas do Brasil (ANTC), Thaisse Craveiro, convocou os Membros Institucionais do Conselho de Representantes para Reunião Extraordinária a ser realizada no dia 23 de fevereiro de 2026 (segunda-feira), às 17h, em modalidade virtual, por meio da plataforma Zoom.\n\nA convocação ocorre nos termos do Estatuto da entidade e tem como pauta o exame de situação institucional envolvendo procedimento disciplinar contra Auditor de Controle Externo, bem como a definição de estratégias políticas e jurídicas voltadas à preservação da independência funcional e das garantias inerentes à função de auditoria."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-sefmg-2023-auditor-ti-manha-1",
+   "prova": "fgv-sefmg-2023-auditor-ti-manha",
+   "numero": 1,
+   "topicos": [
+    {
+     "id": "semantica",
+     "confianca": 0.75
+    },
+    {
+     "id": "interpretacao-textos",
+     "confianca": 0.4
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "“Nossas necessidades são [muitas], mas nossos desejos são [incontáveis].”\n\nNessa frase, o segundo termo sublinhado mostra uma intensificação do primeiro.\n\nAssinale a opção em que essa estratégia se repete. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "“Livros trazem a vantagem de podermos estar sós e acompanhados.”"
+    },
+    {
+     "letra": "B",
+     "texto": "“Documentários são tão verdadeiros ou tão mentirosos quanto a ficção.”"
+    },
+    {
+     "letra": "C",
+     "texto": "“O escritor não escreve o que ouve, nem o que houve. Escreve o que sente.”"
+    },
+    {
+     "letra": "D",
+     "texto": "“Quando você possui um livro com mente e espírito, você enriquece. Mas quando você o passa adiante, enriquece triplamente.”"
+    },
+    {
+     "letra": "E",
+     "texto": "“Livros são os mais silenciosos e constantes amigos. Os conselheiros mais acessíveis e sábios. E os mais pacientes professores.”"
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-sefmg-2023-auditor-ti-manha-2",
+   "prova": "fgv-sefmg-2023-auditor-ti-manha",
+   "numero": 2,
+   "topicos": [
+    {
+     "id": "morfossintaxe",
+     "confianca": 0.8
+    },
+    {
+     "id": "reescrita",
+     "confianca": 0.7
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As frases a seguir mostram orações reduzidas, que foram (I) nominalizadas ou (II) modificadas para orações desenvolvidas.\n\nAssinale a opção em que isso NÃO foi feito de forma adequada. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não se pode descobrir novas terras sem [aceitar] perder de vista a costa por um longo tempo. / (I) sem a aceitação; (II) sem que se aceite."
+    },
+    {
+     "letra": "B",
+     "texto": "Não se pode descobrir novas terras sem aceitar [perder] de vista a costa por um longo tempo. / (I) sem a perca; (II) sem que se perca."
+    },
+    {
+     "letra": "C",
+     "texto": "A viagem da descoberta consiste não em [achar] novas paisagens, mas em ver com novos olhos. / (I) no achado de; (II) em que se ache."
+    },
+    {
+     "letra": "D",
+     "texto": "A viagem da descoberta consiste não em achar novas paisagens, mas em [ver] com novos olhos. / (I) na visão; (II) em que se veja."
+    },
+    {
+     "letra": "E",
+     "texto": "Errar é humano, mas é preciso um computador para realmente [pisar] no tomate. / (I) uma pisada real; (II) que realmente se pise."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-sefmg-2023-auditor-ti-manha-3",
+   "prova": "fgv-sefmg-2023-auditor-ti-manha",
+   "numero": 3,
+   "topicos": [
+    {
+     "id": "regencia-concordancia-pronomes",
+     "confianca": 0.75
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As frases a seguir foram retiradas de um dicionário de citações.\n\nAssinale a frase que apresenta um ERRO GRAMATICAL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Sempre que ensinares, ensine também a duvidar do que se ensina."
+    },
+    {
+     "letra": "B",
+     "texto": "As nações mais avançadas são sempre as que mais navegam."
+    },
+    {
+     "letra": "C",
+     "texto": "O progresso é um grande atraso."
+    },
+    {
+     "letra": "D",
+     "texto": "O automóvel resolve os problemas dos homens, mas estes não resolvem os problemas dos automóveis."
+    },
+    {
+     "letra": "E",
+     "texto": "Meu invento pode ser explorado como uma curiosidade científica por algum tempo; não tem, porém, futuro comercial."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-sefmg-2023-auditor-ti-manha-4",
+   "prova": "fgv-sefmg-2023-auditor-ti-manha",
+   "numero": 4,
+   "topicos": [
+    {
+     "id": "relacoes-logico-semanticas",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A frase “Dada a causa, a natureza produz o efeito no modo mais breve em que pode ser produzido” mostra uma relação de causa e efeito.\n\nAssinale a opção que apresenta a mesma relação entre seus componentes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O mundo é como um camponês embriagado; basta ajudá-lo a montar sobre a sela de um lado para ele cair do outro logo em seguida."
+    },
+    {
+     "letra": "B",
+     "texto": "É praticamente impossível olhar para um pinguim e sentir raiva."
+    },
+    {
+     "letra": "C",
+     "texto": "Sempre que alguém quer esgotar um assunto, esgota a paciência do leitor."
+    },
+    {
+     "letra": "D",
+     "texto": "Cuidado ao ler livros sobre saúde, pois você pode morrer de um erro de impressão."
+    },
+    {
+     "letra": "E",
+     "texto": "Quando as mulheres erram, os homens vão atrás."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-sefmg-2023-auditor-ti-manha-5",
+   "prova": "fgv-sefmg-2023-auditor-ti-manha",
+   "numero": 5,
+   "topicos": [
+    {
+     "id": "relacoes-logico-semanticas",
+     "confianca": 0.85
+    },
+    {
+     "id": "coesao-textual",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em todas as opções a seguir há um período composto por dois segmentos separados por um ponto.\n\nAssinale a opção em que o conectivo substitui adequadamente esse ponto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Em época de paz, os filhos enterram os pais. Em épocas de guerra são os pais que enterram os filhos. / quando."
+    },
+    {
+     "letra": "B",
+     "texto": "Tenho medo de borboletas. Elas têm algo de esquisito, assustador. / conquanto."
+    },
+    {
+     "letra": "C",
+     "texto": "Às vezes vejo um vulto lá fora, que é a velhice. Ela vê que estou trabalhando tanto que resolve procurar outra pessoa. / portanto."
+    },
+    {
+     "letra": "D",
+     "texto": "Não é preciso muito para ser um produtor de coelhos. Você coloca um casal numa gaiola e é tudo. / enquanto."
+    },
+    {
+     "letra": "E",
+     "texto": "No universo tudo procede por vias indiretas. Não existem linhas retas. / pois."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-sefmg-2023-auditor-ti-manha-6",
+   "prova": "fgv-sefmg-2023-auditor-ti-manha",
+   "numero": 6,
+   "topicos": [
+    {
+     "id": "semantica",
+     "confianca": 0.75
+    },
+    {
+     "id": "morfologia",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "“As pessoas [de classe] deixam à plebe tanto a preocupação de pensar, quanto o temor de pensar erroneamente.”\n\nNa frase acima, o termo sublinhado traz implícito um adjetivo (alta classe).\n\nAssinale a opção em que a expressão sublinhada NÃO mostra a mesma situação. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Meu pai sempre aconselhava que procurássemos uma menina [de família] para casar."
+    },
+    {
+     "letra": "B",
+     "texto": "Sempre devemos respeitar as pessoas [de idade]."
+    },
+    {
+     "letra": "C",
+     "texto": "As pessoas [do interior] são mais francas."
+    },
+    {
+     "letra": "D",
+     "texto": "A empregada trouxe do mercado um pacote de manteiga [de qualidade]."
+    },
+    {
+     "letra": "E",
+     "texto": "Os dois times mostraram um futebol [de categoria]."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-sefmg-2023-auditor-ti-manha-7",
+   "prova": "fgv-sefmg-2023-auditor-ti-manha",
+   "numero": 7,
+   "topicos": [
+    {
+     "id": "morfologia",
+     "confianca": 0.75
+    },
+    {
+     "id": "regencia-concordancia-pronomes",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção em que a preposição DE traz uma contribuição semântica para a frase, não sendo uma exigência de um termo anterior (valor gramatical). (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Amigo é aquele que sabe tudo a seu respeito e, mesmo assim, ainda gosta [de] você."
+    },
+    {
+     "letra": "B",
+     "texto": "Nunca chegarás a convencer um rato [de] que um gato traz boa sorte."
+    },
+    {
+     "letra": "C",
+     "texto": "Perdoe seus inimigos, mas não se esqueça [de] seus nomes."
+    },
+    {
+     "letra": "D",
+     "texto": "Um bebê nasce com a necessidade [de] ser amado."
+    },
+    {
+     "letra": "E",
+     "texto": "Sempre há um pouco [de] loucura no amor."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-sefmg-2023-auditor-ti-manha-8",
+   "prova": "fgv-sefmg-2023-auditor-ti-manha",
+   "numero": 8,
+   "topicos": [
+    {
+     "id": "semantica",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Analise a frase a seguir.\n\n“O conceito ‘bom’ tem muitos significados. Por exemplo, se um homem acertasse sua avó a uma boa distância, ele seria um bom atirador, mas não necessariamente um bom homem.”\n\nAssinale a opção que apresenta uma característica da linguagem dessa frase.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a polissemia."
+    },
+    {
+     "letra": "B",
+     "texto": "a ambiguidade."
+    },
+    {
+     "letra": "C",
+     "texto": "a redundância."
+    },
+    {
+     "letra": "D",
+     "texto": "o paralelismo."
+    },
+    {
+     "letra": "E",
+     "texto": "a expressividade."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-1",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 1,
+   "topicos": [
+    {
+     "id": "interpretacao-textos",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "“Os documentos públicos e os jornais são infeccionados diariamente com expressões impróprias, às quais o povo se acostuma, à força, ao lê-las.” (Voltaire)\n\nAssinale a afirmativa correta sobre o significado ou estruturação da frase apresentada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As “expressões impróprias” aludidas na frase se referem a expressões grosseiras, pouco educadas."
+    },
+    {
+     "letra": "B",
+     "texto": "A imprensa, segundo Voltaire, tem a finalidade de educar o público leitor."
+    },
+    {
+     "letra": "C",
+     "texto": "A frase alude ao problema de alguns documentos públicos se utilizarem de linguagem inadequada, já que se trata de textos de grande número de leitores."
+    },
+    {
+     "letra": "D",
+     "texto": "A semelhança entre os documentos públicos e os jornais é a preocupação com a educação dos leitores."
+    },
+    {
+     "letra": "E",
+     "texto": "A preocupação com a modernidade pode provocar, segundo a frase, mudanças linguísticas."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-2",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 2,
+   "topicos": [
+    {
+     "id": "interpretacao-textos",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Leia a frase abaixo com atenção:\n\n“A carta é telefonema antiquado, do tempo em que as pessoas sabiam escrever e ler.”\n\nAssinale a afirmativa correta acerca da frase apresentada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A frase mostra a superioridade da língua escrita sobre a língua falada."
+    },
+    {
+     "letra": "B",
+     "texto": "A frase traz uma crítica à educação moderna."
+    },
+    {
+     "letra": "C",
+     "texto": "A carta é comparada a um telefonema por ambos os meios serem considerados antiquados."
+    },
+    {
+     "letra": "D",
+     "texto": "O autor da frase indica um aspecto da modernidade superior aos tempos passados."
+    },
+    {
+     "letra": "E",
+     "texto": "Saber escrever e ler não é visto na frase como traço se qualidade superior."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-3",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 3,
+   "topicos": [
+    {
+     "id": "variacao-linguistica",
+     "confianca": 0.7
+    },
+    {
+     "id": "reescrita",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Um dos problemas da escrita é o emprego desnecessário de palavras.\n\nAssinale a frase a seguir em que NÃO ocorre esse problema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Todas as interações humanas são oportunidades ou para aprender ou para ensinar."
+    },
+    {
+     "letra": "B",
+     "texto": "O destino do mundo depende em primeiro lugar dos estadistas. Em segundo lugar, dos intérpretes."
+    },
+    {
+     "letra": "C",
+     "texto": "Para o seu próprio bem, não fale demais."
+    },
+    {
+     "letra": "D",
+     "texto": "Umas vezes penso; outras vezes, existo."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma hora de conversação vale mais que 50 cartas."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-4",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 4,
+   "topicos": [
+    {
+     "id": "tipos-generos-textuais",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Observe o texto a seguir.\n\nEsse segmento textual deve estar inserido no modo expositivo de organização discursiva.\n\nUma marca que caracteriza esse modo de organização é a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apresentação de uma série de fatos cronologicamente sucessivos que dão conta de um período de tempo."
+    },
+    {
+     "letra": "B",
+     "texto": "exposição de um tema de forma coerente, ordenada e clara, de modo que possa ser lido com fluidez e interpretado com facilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "indicação de um conjunto de traços de uma realidade qualquer de forma que a possamos identificar."
+    },
+    {
+     "letra": "D",
+     "texto": "defesa de uma ideia diante de uma realidade que permite mais de um posicionamento ideológico."
+    },
+    {
+     "letra": "E",
+     "texto": "demonstração de uma ideia apoiada em diferentes meios de comprovação ou apoio para convencimento do leitor."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": "De fato, na língua falada, o homem vive a sua vida sobre a terra. Cada uma das medidas naturais de sua existência está inscrita em quatro palavras. As duas primeiras ‘Bom dia’. Ao dizê-las, ingressamos em um dia a mais, nos preparamos para consumir uma mais dessas unidades de tempo, feitas do céu, do sol e da luz. E, quando, já usado, nos corre por entre as mãos esse pedaço da nossa existência, nos despedimos com outras duas palavras: ‘Boa noite’ ou ‘Até amanhã’. Essas duas formas verbais nos contam o transcorrer de nossos passos sobre a terra."
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-5",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 5,
+   "topicos": [
+    {
+     "id": "ortografia",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a frase em que houve troca indevida entre A e HÁ.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os atletas estão há poucos dias das Olimpíadas."
+    },
+    {
+     "letra": "B",
+     "texto": "Não há muito o que fazer nessas circunstâncias."
+    },
+    {
+     "letra": "C",
+     "texto": "Dentro da caixa há uma série de brinquedos."
+    },
+    {
+     "letra": "D",
+     "texto": "O que há de novo na guerra Rússia X Ucrânia?"
+    },
+    {
+     "letra": "E",
+     "texto": "Sem problemas, pois há dois meses até o pagamento."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-6",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 6,
+   "topicos": [
+    {
+     "id": "morfologia",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a frase em que NÃO está presente qualquer processo de abreviação vocabular ou textual.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Expressei-me clara e calmamente."
+    },
+    {
+     "letra": "B",
+     "texto": "Foram abordados os micro e macroproblemas do país."
+    },
+    {
+     "letra": "C",
+     "texto": "Os EUA participaram da conferência sobre o clima."
+    },
+    {
+     "letra": "D",
+     "texto": "Os países anglo-saxônicos são bem desenvolvidos."
+    },
+    {
+     "letra": "E",
+     "texto": "Os animais e os humanos participam do mesmo mundo."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-7",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 7,
+   "topicos": [
+    {
+     "id": "morfologia",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Verbos abundantes são aqueles que possuem mais de uma forma de valor equivalente, o que ocorre principalmente no particípio.\n\nAssinale a opção que mostra uma forma INADEQUADA de particípio.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aceitar / aceitado e aceite."
+    },
+    {
+     "letra": "B",
+     "texto": "entregar / entregado e entregue."
+    },
+    {
+     "letra": "C",
+     "texto": "chegar / chegado e chego."
+    },
+    {
+     "letra": "D",
+     "texto": "pegar / pegado e pego."
+    },
+    {
+     "letra": "E",
+     "texto": "expressar / expressado e expresso."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-8",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 8,
+   "topicos": [
+    {
+     "id": "ortografia",
+     "confianca": 0.6
+    },
+    {
+     "id": "semantica",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Entre as frases abaixo – do livro A Cidade e as Serras, de Eça de Queiroz -, aquela em que a forma debaixo está MAL-EMPREGADA, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "“-Ainda estive para me abrigar em casa do Esgueira, que é um caseiro de cá. Aquela casa, ali debaixo, onde está a figueira...”."
+    },
+    {
+     "letra": "B",
+     "texto": "“Os séculos rolam; e sempre imutáveis farrapos lhe cobrem o corpo, e sempre debaixo deles, através do longo dia, os homens labutarão e as mulheres chorarão”."
+    },
+    {
+     "letra": "C",
+     "texto": "“No Inverno, logo que na amável cidade começavam a morrer de frio, debaixo das pontes, criancinhas sem abrigo – ela preparava com comovido cuidado os seus vestidos de patinagem”."
+    },
+    {
+     "letra": "D",
+     "texto": "“Findou pôr voltar ao montão de jornais amarrotados, ergueu melancolicamente um velho Diário de Notícias, e com ele debaixo do braço subiu ao seu quarto, para dormir, para esquecer”."
+    },
+    {
+     "letra": "E",
+     "texto": "“Assobiando o fado meigo tirei debaixo da cama a minha velha mala, e meti solicitamente entre calças e peúgas um Tratado de direito civil, para aprender enfim, nos vagares da aldeia, estendido sob a faia, as leis que regem os homens”."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-9",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 9,
+   "topicos": [
+    {
+     "id": "morfologia",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As frases a seguir mostram um adjetivo sublinhado. Assinale a frase em que esse adjetivo tem valor de estado. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fazemos o que não podemos deixar de fazer, e classificamos isto com os mais [belos] nomes."
+    },
+    {
+     "letra": "B",
+     "texto": "Pensar é o trabalho mais [duro] que há."
+    },
+    {
+     "letra": "C",
+     "texto": "Todo homem [trabalhador] tem sempre uma oportunidade."
+    },
+    {
+     "letra": "D",
+     "texto": "A direção recomendou que alunos [gripados] fossem separados dos demais a fim de evitar-se a contaminação."
+    },
+    {
+     "letra": "E",
+     "texto": "A concorrência é um estilo de vida. Se você não tem um concorrente [forte], você é obrigado a inventar um."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  },
+  {
+   "materia": "lingua-portuguesa",
+   "id": "fgv-tcepa-2024-auditor-informatica-analista-sistemas-10",
+   "prova": "fgv-tcepa-2024-auditor-informatica-analista-sistemas",
+   "numero": 10,
+   "topicos": [
+    {
+     "id": "morfologia",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As frases a seguir mostram locuções adjetivas que foram substituídas por adjetivos, indicados entre parênteses.\n\nEntre as substituições propostas, assinale aquela que é possível e adequada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O artista tem uma concepção original do infinito (infinita)."
+    },
+    {
+     "letra": "B",
+     "texto": "A vida da cidade (suburbana) é um inferno, mas ninguém quer mudar-se para o paraíso."
+    },
+    {
+     "letra": "C",
+     "texto": "Escrever humor é um método de lucro (lucrativo) engraçado."
+    },
+    {
+     "letra": "D",
+     "texto": "O dever da literatura (literário) é levar a pessoa a inserir-se na história."
+    },
+    {
+     "letra": "E",
+     "texto": "Fora o cachorro, o livro é o melhor amigo do homem (humano)."
+    }
+   ],
+   "gabarito": null,
+   "comentario": null,
+   "status": "anulada",
+   "justificativaAnulacao": "Questão anulada no gabarito definitivo oficial (motivo não divulgado no gabarito).",
+   "revisado": false,
+   "secaoProva": "Língua Portuguesa",
+   "textoBase": null
+  }
+ ]
+}

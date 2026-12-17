@@ -1,0 +1,994 @@
+[
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-28",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Três diferentes entidades privadas pretendem ser qualificadas como organização da sociedade civil de interesse público (OSCIP), quais sejam: i) associação Alfa, pessoa jurídica de direito privado sem fins lucrativos, constituída e em funcionamento regular há seis meses; ii) sociedade comercial Beta, em funcionamento há dez anos; e iii) associação Charlie, pessoa jurídica de direito privado sem fins lucrativos, constituída e em funcionamento regular há três anos.\n\nNesse cenário, considerando as disposições da Lei no 9.790/1999, é correto afirmar que a(s) seguinte(s) entidade(s) privada(s) pode(m) ser qualificada(s) como organização da sociedade civil de interesse público (OSCIP):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "associação Alfa, sociedade comercial Beta e associação Charlie."
+   },
+   {
+    "letra": "B",
+    "texto": "associação Charlie e sociedade comercial Beta."
+   },
+   {
+    "letra": "C",
+    "texto": "associação Alfa e associação Charlie."
+   },
+   {
+    "letra": "D",
+    "texto": "sociedade comercial Beta."
+   },
+   {
+    "letra": "E",
+    "texto": "associação Charlie."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-29",
+  "topicos": [
+   {
+    "id": "lai",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria, jornalista investigativa, publicou reportagem em jornal de grande circulação, alegando e comprovando que a entidade privada Alfa, que possui vínculo com o Poder Público, vem deixando de observar as disposições previstas na Lei de Acesso à Informação.\n\nNesse cenário, considerando as disposições da Lei nº 12.527/2011, é correto afirmar que, observadas as formalidades legais, a entidade privada Alfa estará sujeita à penalidade de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "declaração de inidoneidade para licitar ou contratar com a Administração Pública, até que seja promovida a reabilitação perante a própria autoridade que aplicou a penalidade."
+   },
+   {
+    "letra": "B",
+    "texto": "suspensão temporária de participar em licitação e impedimento de contratar com a Administração Pública por prazo não superior a quatro anos."
+   },
+   {
+    "letra": "C",
+    "texto": "publicação extraordinária da decisão condenatória."
+   },
+   {
+    "letra": "D",
+    "texto": "suspensão ou interdição parcial de suas atividades."
+   },
+   {
+    "letra": "E",
+    "texto": "dissolução compulsória da pessoa jurídica."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-30",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A sociedade empresária Alfa participa de processo licitatório em curso, realizado pela empresa pública Beta, integrante da Administração Indireta do Estado de Pernambuco. Registre-se que, no decorrer do procedimento licitatório, surgiram dúvidas sobre os critérios de julgamento previstos na legislação de regência.\n\nNesse cenário, considerando as disposições da Lei nº 13.303/2016, poderão ser utilizados, dentre outros, os seguintes critérios de julgamento:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "melhor destinação de bens alienados e melhor combinação de técnica e preço, mas não maior oferta de preço."
+   },
+   {
+    "letra": "B",
+    "texto": "maior oferta de preço e maior retorno econômico, mas não melhor combinação de técnica e preço."
+   },
+   {
+    "letra": "C",
+    "texto": "melhor combinação de técnica e preço e maior desconto, mas não maior oferta de preço."
+   },
+   {
+    "letra": "D",
+    "texto": "maior retorno econômico e melhor técnica, mas não maior oferta de preço."
+   },
+   {
+    "letra": "E",
+    "texto": "maior oferta de preço e melhor técnica, mas não menor desconto."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-59",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A assessoria jurídica de um órgão estadual analisa situações de tratamento de dados pessoais à luz das hipóteses legais previstas na Lei nº 13.709/2018 (LGPD).\n\nAssinale a opção em que a situação descrita encontra amparo direto na hipótese legal indicada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Órgão de pesquisa realiza estudo estatístico sobre mobilidade urbana, com anonimização dos dados sempre que possível, com fundamento na hipótese de realização de estudos por órgão de pesquisa."
+   },
+   {
+    "letra": "B",
+    "texto": "Secretaria estadual trata dados para executar programa social instituído em lei, com identificação dos beneficiários, com fundamento na hipótese de proteção da vida ou da incolumidade física."
+   },
+   {
+    "letra": "C",
+    "texto": "Hospital público trata dados sensíveis de paciente inconsciente durante atendimento médico de urgência, com fundamento no legítimo interesse do controlador."
+   },
+   {
+    "letra": "D",
+    "texto": "Empresa estatal transmite dados funcionais de empregados em cumprimento de obrigação prevista em lei federal, com fundamento na execução de contrato a pedido do titular."
+   },
+   {
+    "letra": "E",
+    "texto": "Banco público analisa o histórico financeiro de solicitante de empréstimo para estimar o risco de inadimplência, com fundamento na tutela da saúde em procedimento realizado por profissional habilitado."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-51",
+  "topicos": [
+   {
+    "id": "responsabilidade-civil-estado",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "João, auditor de controle externo do Tribunal de Contas do Estado Alfa, no exercício de suas funções, analisou de forma errônea o pedido de concessão de aposentadoria formulado por Ana, servidora pública de órgão jurisdicionado. Esse fato resultou no indeferimento do pedido de aposentadoria por parte do corpo deliberativo da Corte de Contas, com consequente retorno da servidora ao exercício das funções, mesmo já tendo cumprido integralmente o período aquisitivo.\n\nSentindo-se prejudicada pelo indeferimento do pleito, Ana ajuizou demanda judicial diretamente contra João, pleiteando reparação pelos danos morais e materiais sofridos, em razão da análise errônea realizada pelo auditor.\n\nNesse contexto, em sede de responsabilidade civil do Estado, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "João poderá ser demandado diretamente, sendo sua responsabilidade de natureza objetiva."
+   },
+   {
+    "letra": "B",
+    "texto": "João poderá ser demandado diretamente, sendo sua responsabilidade de natureza subjetiva."
+   },
+   {
+    "letra": "C",
+    "texto": "João não poderá ser demandado diretamente, mas apenas em regresso, sendo sua responsabilidade de natureza objetiva."
+   },
+   {
+    "letra": "D",
+    "texto": "João não poderá ser demandado diretamente, mas apenas em regresso, sendo sua responsabilidade de natureza subjetiva."
+   },
+   {
+    "letra": "E",
+    "texto": "João poderá ser demandado concomitantemente com o órgão público ao qual pertence, sendo sua responsabilidade de natureza objetiva."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-52",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere os atores do Estado do Piauí listados a seguir.\n\nI. Fundação Pública Estadual de direito privado Alfa.\n\nII. Ministério Público do Estado do Piauí.\n\nIII. Empresa Pública Federal Beta, sediada em Teresina/PI.\n\nIV. João, Secretário de Estado do Piauí, ordenador de despesas.\n\nV. Ordem dos Advogados do Brasil, seccional Piauí.\n\nAcerca da competência das Cortes de Contas, os atores que estão sujeitos ao controle externo exercido pelo Tribunal de Contas do Estado do Piauí são",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "III e IV, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III e V, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I, II e IV, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II, III e V, apenas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-53",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Município de Teresina-PI, atento à realidade nacional, pretende implementar, no exercício de 2025, política pública de busca de pessoas desaparecidas.\n\nUm dos programas dessa política refere-se ao desenvolvimento de um sistema de alertas, que permite a comunicação, em tempo real, do desaparecimento de crianças, adolescentes e pessoas vulneráveis.\n\nVisando concretizar e dar eficácia ao programa, a municipalidade pretende firmar parcerias com organizações da sociedade civil, permitindo uma melhor interface entre o poder público e a população.\n\nEssa parceria terá por escopo a divulgação de informações, fotos e características da pessoa desaparecida pelas organizações, por meio de uma central informática, implementada com recursos oriundos de transferências financeiras realizadas pelo Município de Teresina.\n\nConsiderando a Lei nº 13.019/2014, o instrumento jurídico adequado a ser firmado pelo Município de Teresina com as Organizações da Sociedade Civil é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Termo de Colaboração."
+   },
+   {
+    "letra": "B",
+    "texto": "Termo de Fomento."
+   },
+   {
+    "letra": "C",
+    "texto": "Termo de Pactuação."
+   },
+   {
+    "letra": "D",
+    "texto": "Acordo de Finanças."
+   },
+   {
+    "letra": "E",
+    "texto": "Acordo de Divulgação."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-54",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Governo do Estado do Piauí pretende realizar, no exercício financeiro de 2025, tratativas para adquirir, entre outros, os bens e serviços listados a seguir.\n\nI. Aquisição de software inovador de inteligência artificial com funcionalidades adaptadas, específica e individualmente, para cada tipo de trabalho executado por suas Secretarias de Estado, a serem definidas e identificados durante o processo licitatório.\n\nII. Registro formal de preços de notebooks de última geração a serem licitados quando da implementação do software de inteligência artificial.\n\nIII. Chamamento público de profissionais interessados na prestação de serviço de TI e manutenção de equipamentos informáticos, em regime de contratação simultânea e padronizada.\n\nNo que tange à Lei de Licitações (Lei nº 14.133/2021), os instrumentos jurídicos a serem adotados pela administração do Estado do Piauí para a aquisição dos bens e serviços supramencionados (segundo a ordem apresentada) são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "concurso, pregão e diálogo competitivo."
+   },
+   {
+    "letra": "B",
+    "texto": "pré-qualificação, credenciamento e diálogo competitivo."
+   },
+   {
+    "letra": "C",
+    "texto": "diálogo competitivo, sistema de registro de preços e pregão."
+   },
+   {
+    "letra": "D",
+    "texto": "credenciamento, diálogo competitivo e sistema de registro de preços."
+   },
+   {
+    "letra": "E",
+    "texto": "diálogo competitivo, sistema de registro de preços e credenciamento."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-55",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.7
+   },
+   {
+    "id": "ato-administrativo",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os Tribunais de Contas são órgãos independentes, de envergadura constitucional, responsáveis pelo controle externo da Administração Pública, ostentando competências próprias e privativas.\n\nAs decisões proferidas pelas Cortes de Contas têm capacidade de impactar diretamente a esfera jurídica dos órgãos jurisdicionados, definindo deveres e responsabilidades.\n\nNesse contexto, considerando as disposições da Lei de Introdução às Normas do Direito Brasileiro - LINDB, no âmbito de sua atuação, o Tribunal de Contas do Estado do Piauí",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ao decidir, poderá se basear em valores jurídicos abstratos, mesmo sem considerar as consequências práticas da decisão, desde que o faça de forma motivada."
+   },
+   {
+    "letra": "B",
+    "texto": "ao motivar seus atos, demonstrará a necessidade e a adequação da medida imposta ou da invalidação de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas."
+   },
+   {
+    "letra": "C",
+    "texto": "ao interpretar normas sobre gestão pública, deverá considerar os obstáculos, as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, mesmo que com eventual prejuízo dos direitos dos administrados."
+   },
+   {
+    "letra": "D",
+    "texto": "ao decretar a invalidação de ato, contrato, ajuste, processo ou norma administrativa, deverá indicar de modo expresso suas consequências administrativas, mas não as jurídicas, em razão do princípio da inafastabilidade do controle jurisdicional."
+   },
+   {
+    "letra": "E",
+    "texto": "ao estabelecer interpretação ou orientação nova sobre norma de conteúdo indeterminado, impondo novo dever ou novo condicionamento de direito, dará a ela aplicabilidade imediata, se abstendo, em qualquer caso, de estabelecer regime de transição, aplicável apenas à esfera judicial."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-50",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE SP deseja aprimorar a gestão de pessoal utilizando um novo software. Para isso, o Setor Geral de Pessoal delegou à Diretoria de Gestão de Pessoas (DGP) a tarefa de determinar os meios pelos quais este software será implementado. A DGP decidiu contratar a empresa SisPesSoft para desenvolver o software em parceria com a equipe interna da Diretoria de Tecnologia da Informação.\n\nDe acordo com a Lei nº 13.709/2018 – Lei Geral de Proteção de Dados (LGPD), nesse contexto, a empresa SisPesSoft atua como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "operador;"
+   },
+   {
+    "letra": "B",
+    "texto": "controlador;"
+   },
+   {
+    "letra": "C",
+    "texto": "encarregado;"
+   },
+   {
+    "letra": "D",
+    "texto": "órgão de pesquisa;"
+   },
+   {
+    "letra": "E",
+    "texto": "autoridade nacional."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-49",
+  "topicos": [
+   {
+    "id": "servicos-publicos",
+    "confianca": 0.7
+   },
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Tramitam no Estado Beta cinco processos administrativos em que são estudadas as contratações de parcerias público-privadas, para diferentes finalidades.\n\nAtento às disposições da Lei nº 11.079/2004, a única alternativa abaixo que contém um caso em que, cumpridos os demais requisitos legais, em regra, é possível que o Estado Beta legalmente celebre parceria público-privada é a contratação:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "que tenha como objeto único o fornecimento de mão de obra;"
+   },
+   {
+    "letra": "B",
+    "texto": "que tenha como objeto único o fornecimento e a instalação de equipamentos;"
+   },
+   {
+    "letra": "C",
+    "texto": "que tenha como objeto único a execução de obra pública;"
+   },
+   {
+    "letra": "D",
+    "texto": "cujo valor seja de um milhão de reais;"
+   },
+   {
+    "letra": "E",
+    "texto": "cujo prazo de vigência, compatível com a amortização dos investimentos realizados, seja de trinta anos."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-50",
+  "topicos": [
+   {
+    "id": "improbidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em outubro de 2022, José, presidente da autarquia estadual Delta, no exercício da função, de forma dolosa, percebeu vantagem econômica direta, consistente em propina no valor de vinte mil reais, para facilitar a locação de bem imóvel de seu primo João, que concorreu dolosamente para o ato ilícito, pela autarquia em que ocupa cargo de gestão, por preço superior ao valor de mercado.\n\nNo caso em tela, foi cometido ato de improbidade administrativa por:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "José e João, que estão sujeitos, entre outras, à sanção de suspensão dos direitos políticos até catorze anos;"
+   },
+   {
+    "letra": "B",
+    "texto": "José, que está sujeito, entre outras, à sanção de suspensão dos direitos políticos até oito anos;"
+   },
+   {
+    "letra": "C",
+    "texto": "José, na qualidade de agente público, mas não por João, que é particular e deve responder no âmbito da responsabilidade civil;"
+   },
+   {
+    "letra": "D",
+    "texto": "João, pois concorreu e se beneficiou do ato ímprobo, e está sujeito, entre outras, à sanção de pagamento de multa civil equivalente ao triplo do valor do acréscimo patrimonial;"
+   },
+   {
+    "letra": "E",
+    "texto": "José e João, que estão sujeitos, entre outras, à proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual sejam sócios majoritários, pelo prazo não superior a oito anos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-51",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Estado Alfa vai iniciar processo licitatório, sob o regime jurídico da Lei nº 14.133/2021, que envolverá determinados serviços especiais. Sabe-se que, em regra, a licitação é conduzida por agente de contratação, pessoa designada pela autoridade competente, entre servidores efetivos da Administração Pública estadual, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.\n\nNesse contexto, no caso em tela, de acordo com a nova Lei de Licitações, observados os requisitos legais, o agente de contratação:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não poderá ser substituído por comissão de licitação, que foi extinta pelo novo diploma normativo, nem poderá ser auxiliado por equipe de apoio, pois responderá individualmente pelos atos que praticar;"
+   },
+   {
+    "letra": "B",
+    "texto": "será auxiliado por equipe de apoio composta por cinco membros e responderá individualmente pelos atos que praticar, salvo quando induzido a erro pela atuação da equipe;"
+   },
+   {
+    "letra": "C",
+    "texto": "não poderá ser substituído por comissão de licitação ou de contratação, por ausência de previsão legal, mas poderá ser auxiliado por equipe de apoio, se se tratar de contratação de grande complexidade, caso haja autorização da autoridade competente;"
+   },
+   {
+    "letra": "D",
+    "texto": "não poderá ser substituído por comissão de contratação, mas será auxiliado por servidor designado pela autoridade competente, e responderá solidariamente com seu auxiliar por todos os atos praticados, salvo se este expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão;"
+   },
+   {
+    "letra": "E",
+    "texto": "poderá ser substituído por comissão de contratação formada por, no mínimo, três membros, que responderão solidariamente por todos os atos praticados pela comissão, ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-52",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com a doutrina de Direito Administrativo, em tema de controle da Administração Pública, especificamente no que tange aos meios de controle, é correto afirmar que a chamada supervisão ministerial ou tutela administrativa:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é também designada como controle finalístico;"
+   },
+   {
+    "letra": "B",
+    "texto": "ocorre no âmbito da mesma pessoa jurídica;"
+   },
+   {
+    "letra": "C",
+    "texto": "decorre do poder hierárquico, em razão do escalonamento vertical entre supervisor e supervisionado;"
+   },
+   {
+    "letra": "D",
+    "texto": "se baseia no poder de polícia, que incide sobre os órgãos da Administração Pública;"
+   },
+   {
+    "letra": "E",
+    "texto": "independe de norma legal que a estabeleça e ocorre no âmbito de uma mesma entidade da administração indireta."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-53",
+  "topicos": [
+   {
+    "id": "processo-administrativo",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Município Ômega editou lei municipal dispondo sobre o processo administrativo em nível municipal. Sabe-se que, em matéria de competência administrativa, o diploma legal municipal repetiu a redação da lei do processo administrativo federal. Dessa forma, ficou estabelecido que um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial.\n\nNesse contexto, é correto afirmar que tal delegação:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é irrevogável;"
+   },
+   {
+    "letra": "B",
+    "texto": "pode ter por objeto a edição de atos de caráter normativo;"
+   },
+   {
+    "letra": "C",
+    "texto": "pode ter por objeto a decisão de recursos administrativos;"
+   },
+   {
+    "letra": "D",
+    "texto": "aplica-se à delegação de competência dos órgãos colegiados aos respectivos presidentes;"
+   },
+   {
+    "letra": "E",
+    "texto": "pode ter por objeto as matérias de competência exclusiva do órgão ou autoridade."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-54",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   },
+   {
+    "id": "controle-administracao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em matéria de controle das contratações, consoante dispõe a Lei nº 14.133/2021, as contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estarem subordinadas ao controle social, sujeitar-se-ão à(s) seguinte(s) linha(s) de defesa:\n\nI. Primeira linha de defesa: integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade;\n\nII. Segunda linha de defesa: integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade;\n\nIII. Terceira linha de defesa: integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas.\n\nA(s) linha(s) de defesa está(ão) corretamente indicada(s) em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "somente I;"
+   },
+   {
+    "letra": "B",
+    "texto": "somente III;"
+   },
+   {
+    "letra": "C",
+    "texto": "somente I e II;"
+   },
+   {
+    "letra": "D",
+    "texto": "somente I e III;"
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-26",
+  "topicos": [
+   {
+    "id": "servicos-publicos",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Lei nº 13.460/2017 estabelece as regras para a participação dos usuários na prestação e avaliação de serviços públicos no âmbito dos conselhos de usuários.\n\nAssinale a opção que contém apenas atribuições dos conselhos de usuários previstas na referida lei.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Solicitar a prestação de serviços em nome de usuários cuja solicitação esteja inviabilizada e acompanhar a prestação dos serviços."
+   },
+   {
+    "letra": "B",
+    "texto": "Acompanhar a prestação dos serviços e contribuir na definição de diretrizes para o adequado atendimento ao usuário."
+   },
+   {
+    "letra": "C",
+    "texto": "Participar na avaliação dos serviços e solicitar a prestação de serviços em nome de usuários cuja solicitação esteja inviabilizada."
+   },
+   {
+    "letra": "D",
+    "texto": "Contribuir na definição de diretrizes para o adequado atendimento ao usuário e solicitar a prestação de serviços em nome de usuários cuja solicitação esteja inviabilizada."
+   },
+   {
+    "letra": "E",
+    "texto": "Solicitar a prestação de serviços em nome de usuários cuja solicitação esteja inviabilizada e estabelecer critérios para a composição do conselho de usuários."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-27",
+  "topicos": [
+   {
+    "id": "lai",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Lei de Acesso à Informação (LAI) regula as condições, processos e procedimentos para a aquisição de informação acerca do funcionamento da União, estados e municípios. Nela estão previstos casos nos quais o acesso a estes dados poderá ser negado e quando é possível recorrer desta decisão.\n\nAcerca de recursos à Controladoria-Geral da União no âmbito da LAI, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os recursos podem ocorrer exclusivamente em caso de descumprimento de prazos e procedimentos previstos em lei por entidades municipais, estaduais e federais."
+   },
+   {
+    "letra": "B",
+    "texto": "Os recursos podem ocorrer caso negado o acesso à informação não sigilosa ou à informação sigilosa sem indicação da autoridade classificadora no âmbito do poder executivo federal, estadual ou municipal."
+   },
+   {
+    "letra": "C",
+    "texto": "Os recursos podem ocorrer exclusivamente caso o acesso à informação não classificada como sigilosa for negado por entidade do executivo federal."
+   },
+   {
+    "letra": "D",
+    "texto": "Os recursos podem ocorrer exclusivamente caso os procedimentos de classificação de informação sigilosa estabelecidos em lei não tiverem sido observados no âmbito do poder executivo federal."
+   },
+   {
+    "letra": "E",
+    "texto": "Os recursos podem ocorrer caso negado o acesso à informação não sigilosa ou à informação sigilosa sem indicação da autoridade classificadora no âmbito do poder executivo federal."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-40",
+  "topicos": [
+   {
+    "id": "improbidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em junho de 2020, João, ex-Secretário Estadual de Fazenda, foi condenado, com trânsito em julgado, pela prática de ato de improbidade administrativa que causou prejuízo ao erário, por ter, culposamente, concedido benefício administrativo ao particular Antônio, sem a observância das formalidades legais e regulamentares aplicáveis à espécie.\n\nEm janeiro de 2023, no bojo de processo de cumprimento de sentença, João alegou que as alterações promovidas pela Lei nº 14.230/21 na Lei de Improbidade Administrativa devem retroagir, pois não existe mais ato de improbidade culposo.\n\nNo caso em tela, de acordo com a atual jurisprudência do Supremo Tribunal Federal, a tese de João",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não merece prosperar, pois exclusivamente os atos previstos na Lei de Improbidade que causam prejuízo ao erário ainda são puníveis na modalidade culposa."
+   },
+   {
+    "letra": "B",
+    "texto": "não merece prosperar, pois a norma benéfica que revogou a modalidade culposa do ato de improbidade administrativa é irretroativa para os processos de execução das penas, pela eficácia da coisa julgada."
+   },
+   {
+    "letra": "C",
+    "texto": "merece prosperar, pela aplicação do princípio da retroatividade da lei mais benéfica em matéria de direito sancionador, diante da indisponibilidade dos bens jurídicos tutelados pela lei de improbidade administrativa."
+   },
+   {
+    "letra": "D",
+    "texto": "não merece prosperar, pelo princípio tempus regit actum, aplicando-se a regra da irretroatividade da lei e a preservação dos atos jurídicos perfeitos, seja para os processos de conhecimento em andamento, seja para os casos em que já houve trânsito em julgado."
+   },
+   {
+    "letra": "E",
+    "texto": "merece prosperar, pelo princípio do in dubio pro reo que orienta a aplicação de normas relativas ao direito administrativo sancionador, haja vista que a nova lei dispõe que se aplicam ao sistema da improbidade os princípios constitucionais do direito administrativo sancionador."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-41",
+  "topicos": [
+   {
+    "id": "processo-administrativo",
+    "confianca": 0.85
+   },
+   {
+    "id": "ato-administrativo",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em relação à delegação e à avocação da competência administrativa, de acordo com a Doutrina de Direito Administrativo e a Lei nº 9.784/99, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a competência administrativa não pode ser objeto de delegação, mas pode ser de avocação."
+   },
+   {
+    "letra": "B",
+    "texto": "a competência administrativa é renunciável nos casos de delegação e avocação legalmente admitidos."
+   },
+   {
+    "letra": "C",
+    "texto": "a delegação não precisa ser específica, se admitindo a delegação genérica, desde que haja a devida publicação do ato no diário oficial."
+   },
+   {
+    "letra": "D",
+    "texto": "podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade."
+   },
+   {
+    "letra": "E",
+    "texto": "não há, necessariamente, relação de verticalidade na delegação, mas o há na avocação, pois a lei estabelece a possibilidade de avocação temporária de competência atribuída a órgão hierarquicamente inferior."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-42",
+  "topicos": [
+   {
+    "id": "poderes-administrativos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Município Alfa pretende delegar, por lei, à sociedade de economia mista municipal Beta, empresa estatal municipal de capital social majoritariamente público, que presta exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial, o poder de polícia de trânsito, inclusive quanto à aplicação de multas, em razão das atividades de policiamento do trânsito na cidade Alfa.\n\nNo caso em tela, de acordo com a atual jurisprudência do Supremo Tribunal Federal, a delegação pretendida é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "constitucional, pois os atos de consentimento, de fiscalização e de aplicação de sanções podem ser delegados à estatal municipal Beta, por meio de lei."
+   },
+   {
+    "letra": "B",
+    "texto": "constitucional, pois todas as fases do ciclo de polícia, inclusive a fase da ordem de polícia, podem ser delegadas a quaisquer entidades da administração indireta, em razão da supremacia do interesse público."
+   },
+   {
+    "letra": "C",
+    "texto": "inconstitucional, pois nenhuma fase do ciclo de polícia pode ser objeto de delegação à pessoa jurídica de direito privado e eventual lei que assim dispuser será considerada inconstitucional."
+   },
+   {
+    "letra": "D",
+    "texto": "inconstitucional, pois as fases do ciclo de polícia de atos de consentimento, de fiscalização e de aplicação de sanções não podem ser delegados à estatal Beta, que possui um regime jurídico complemente diverso daquele aplicável à Fazenda Pública."
+   },
+   {
+    "letra": "E",
+    "texto": "constitucional, apenas se a delegação ocorrer por meio de emenda à Lei Orgânica Municipal, que pode promover legitimamente a delegação de todas as fases do ciclo de polícia à pessoa jurídica de direito privado integrante da administração indireta municipal."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-43",
+  "topicos": [
+   {
+    "id": "ato-administrativo",
+    "confianca": 0.5
+   },
+   {
+    "id": "controle-administracao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Lei de Introdução às Normas do Direito Brasileiro estabelece que as autoridades públicas devem atuar para aumentar a segurança jurídica na aplicação das normas, inclusive por meio de regulamentos, súmulas administrativas e respostas a consultas.\n\nNeste contexto, de acordo com o citado diploma legal,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "tais instrumentos terão caráter vinculante em relação ao órgão ou entidade a que se destinam, até ulterior revisão."
+   },
+   {
+    "letra": "B",
+    "texto": "tais instrumentos terão caráter de recomendação em relação ao órgão ou entidade a que se destinam, pelo prazo de 5 (cinco) anos, salvo se em prazo inferior houver revisão."
+   },
+   {
+    "letra": "C",
+    "texto": "a decisão em processo administrativo não poderá impor compensação por benefícios indevidos ou prejuízos anormais ou injustos resultantes do processo ou da conduta dos envolvidos."
+   },
+   {
+    "letra": "D",
+    "texto": "a edição de atos normativos por autoridade administrativa, salvo os de mera organização interna, não poderá ser precedida de consulta pública para manifestação de interessados, mas será objeto de ampla publicidade após a elaboração dos atos."
+   },
+   {
+    "letra": "E",
+    "texto": "a revisão, na esfera administrativa, quanto à validade de ato cuja produção já se houver completado levará em conta as orientações gerais atuais, e não as da época, sendo permitido que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-44",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O regime próprio de previdência social dos servidores titulares de cargos efetivos tem caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.\n\nNesse contexto, de acordo com o atual texto da Constituição da República, o servidor abrangido por regime próprio de previdência social será aposentado",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "compulsoriamente, com proventos proporcionais ao tempo de contribuição, necessariamente aos 70 (setenta) anos de idade, na forma de lei complementar."
+   },
+   {
+    "letra": "B",
+    "texto": "por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando suscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas anuais para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo."
+   },
+   {
+    "letra": "C",
+    "texto": "voluntariamente, desde que cumprido tempo mínimo de 10 (dez) anos de efetivo exercício no serviço público e cinco anos no cargo efetivo em que se dará a aposentadoria, bem como observada a idade de 65 (sessenta e cinco) anos, se homem, e 63 (sessenta e três) anos de idade, se mulher, com proventos proporcionais ao tempo de contribuição."
+   },
+   {
+    "letra": "D",
+    "texto": "voluntariamente, desde que cumprido tempo mínimo de 10 (dez) anos de efetivo exercício no serviço público e cinco anos no cargo efetivo em que se dará a aposentadoria, bem como observada a idade de 60 (sessenta) anos de idade e 35 (trinta e cinco) de contribuição, se homem, e 55 (cinquenta e cinco) anos de idade e 35 (trinta e cinco) de contribuição, se mulher."
+   },
+   {
+    "letra": "E",
+    "texto": "no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-45",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O tratamento de dados pessoais cujo acesso é público deve considerar a finalidade, a boa-fé e o interesse público que justificaram sua disponibilização.\n\nEm tema de requisitos para o tratamento de dados pessoais, segundo a Lei Geral de Proteção de Dados Pessoais – LGPD), o tratamento de dados pessoais somente poderá ser realizado em algumas hipóteses.\n\nEssas hipóteses são apresentadas nas opções a seguir, à exceção de uma. Assinale-a.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Proteção da vida ou da incolumidade física do titular ou de terceiro."
+   },
+   {
+    "letra": "B",
+    "texto": "Cumprimento de obrigação legal ou regulatória pelo controlador."
+   },
+   {
+    "letra": "C",
+    "texto": "Realização de estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais."
+   },
+   {
+    "letra": "D",
+    "texto": "Tutela da saúde em sentido amplo, sem exclusivamente em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária."
+   },
+   {
+    "letra": "E",
+    "texto": "Necessidade para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular, a pedido do titular dos dados."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-52",
+  "topicos": [
+   {
+    "id": "lai",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os procedimentos previstos na Lei nº 12.527/2011 destinam-se a assegurar o direito fundamental de acesso à informação e devem ser executados em conformidade com os seguintes princípios básicos da Administração Pública e diretrizes, à exceção de um.\n\nAssinale-o.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Desenvolvimento do controle social da Administração Pública."
+   },
+   {
+    "letra": "B",
+    "texto": "Observância da publicidade como preceito geral e do sigilo como exceção."
+   },
+   {
+    "letra": "C",
+    "texto": "Fomento ao desenvolvimento da cultura de transparência na Administração Pública."
+   },
+   {
+    "letra": "D",
+    "texto": "Uso de meios de comunicação viabilizados pela tecnologia da informação."
+   },
+   {
+    "letra": "E",
+    "texto": "Divulgação de informações de interesse público condicionada à solicitação de requerente."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-53",
+  "topicos": [
+   {
+    "id": "lai",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com a Lei nº 12.527/2011, a pessoa física ou entidade privada que detiver informações em virtude de vínculo de qualquer natureza com o poder público e deixar de observar o disposto na Lei estará sujeita a sanções.\n\nAssegurado o direito de defesa do interessado, as sanções representadas por advertência e rescisão do vínculo com o poder público poderão ser aplicadas juntamente com",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "multa."
+   },
+   {
+    "letra": "B",
+    "texto": "reclusão."
+   },
+   {
+    "letra": "C",
+    "texto": "suspensão temporária de participar em licitação."
+   },
+   {
+    "letra": "D",
+    "texto": "impedimento de contratar com a Administração Pública."
+   },
+   {
+    "letra": "E",
+    "texto": "declaração de inidoneidade para licitar ou contratar com a Administração Pública."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-60",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Determinado deputado do Estado de Santa Catarina apresenta requerimento protocolado na Secretaria Estadual de Educação, exigindo a publicação, em site estatal de fácil acesso à população, da relação de todos os discentes matriculados na rede pública estadual com as respectivas frequências, notas, idade, unidade educacional, origens raciais e étnicas e convicção religiosa. Alega o parlamentar que pretende aumentar o controle e a eficiência dos alunos da rede pública.\n\nA respeito do hipotético requerimento, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A Secretaria de Educação do Estado de Santa Catarina deve atender integralmente o pleito do parlamentar, com base no princípio da transparência e necessidade, visto que os dados são públicos."
+   },
+   {
+    "letra": "B",
+    "texto": "A divulgação pleiteada pelo parlamentar é possível, desde que fique restrita aos alunos que já obtiveram a maioridade civil ou forem emancipados, em razão da proteção constitucional da criança e do adolescente."
+   },
+   {
+    "letra": "C",
+    "texto": "A divulgação pleiteada pelo parlamentar é possível, por se tratar de uma expressa hipótese de exceção à incidência da Lei nº 13.709/2018), não havendo que se falar em observância ao tratamento de dados em conformidade com a LGPD."
+   },
+   {
+    "letra": "D",
+    "texto": "Os dados pessoais requeridos pelo deputado estadual são, em sua maioria, sensíveis, o que impede a divulgação ou tratamento em respeito aos princípios da necessidade e da não discriminação."
+   },
+   {
+    "letra": "E",
+    "texto": "Em razão de o banco de dados da rede estadual de ensino ser de caráter público, deve ser mantido o acesso integral a todos os cidadãos sobre toda e qualquer informação, inclusive pessoal, em atenção aos princípios da transparência e da moralidade administrativa."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ }
+]

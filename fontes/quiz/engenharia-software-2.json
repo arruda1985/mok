@@ -1,0 +1,231 @@
+{
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-45": [
+    {"p": "Na gestão da qualidade, assegurar que a equipe siga os padrões é qual atividade?", "o": ["Controle de qualidade", "Garantia de qualidade", "Planejamento de qualidade"], "porque": "Garantia = padrões da organização; planejamento = adaptar ao projeto; controle = verificar se seguem."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-46": [
+    {"p": "Verificar funções e classes isoladamente é qual teste?", "o": ["Unitário", "Integração", "Sistema"], "porque": "Funções e classes são as menores unidades; integração testa a interação entre elas."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-46": [
+    {"p": "Mesmo operador agindo de formas diferentes conforme o tipo é qual conceito?", "o": ["Polimorfismo", "Encapsulamento", "Herança"], "porque": "Encapsulamento é esconder dados e detalhes internos."},
+    {"p": "Uma subclasse pode ter atributos próprios além dos herdados?", "o": ["Sim", "Não", "Só se a superclasse for abstrata"], "porque": "A classe derivada herda e pode acrescentar atributos e métodos."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-50": [
+    {"p": "Que tipo de web service usa WSDL e pode trafegar sobre SMTP?", "o": ["SOAP", "REST", "JSON-RPC"], "porque": "SOAP é independente de transporte; REST e JSON-RPC usam essencialmente HTTP."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-51": [
+    {"p": "No VB.NET, qual opção obriga declarar todas as variáveis?", "o": ["Option Explicit", "Option Strict", "Option Required"], "porque": "Option Strict proíbe conversões implícitas de estreitamento e late binding."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-58": [
+    {"p": "Quando o compilador JIT compila o código?", "o": ["Durante a execução", "Antes da execução", "Só na instalação"], "porque": "Just-in-time compila em tempo de execução; compilador tradicional gera executável antes."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-59": [
+    {"p": "Em complemento a 2, como saber se o número é negativo?", "o": ["Bit mais à esquerda igual a 1", "Bit mais à direita igual a 1", "Todos os bits iguais a 1"], "porque": "Para o módulo do negativo, inverta os bits e some 1."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-60": [
+    {"p": "Qual a complexidade do insertion sort no pior caso?", "o": ["O(n²)", "O(n log n)", "O(n)"], "porque": "Pior caso: vetor invertido; melhor caso O(n) com vetor já ordenado."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-63": [
+    {"p": "Na APF, quais são os tipos de função contados?", "o": ["EE, SE, CE, ALI e AIE", "Classes, métodos e atributos", "Telas, relatórios e tabelas físicas"], "porque": "Três transações (EE, SE, CE) e dois arquivos lógicos (ALI, AIE)."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-64": [
+    {"p": "No SDL, analisar a arquitetura em busca de ameaças é qual prática?", "o": ["Modelagem de ameaças", "Teste de segurança", "Treinamento de segurança"], "porque": "Revisão de projeto e modelagem de ameaças atuam sobre a arquitetura, não no software rodando."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-41": [
+    {"p": "Qual o principal ganho da arquitetura hexagonal?", "o": ["Isolar o domínio das tecnologias externas", "Acelerar a carga de classes", "Versionar o código automaticamente"], "porque": "Portas e adaptadores dão tolerância a mudanças, manutenção e testes fáceis."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-42": [
+    {"p": "Testes BDD mal escritos geram qual efeito na manutenção?", "o": ["Custo alto", "Custo nulo", "Custo menor que sem testes"], "porque": "BDD exige colaboração do negócio e habilidade; testes ruins encarecem a manutenção."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-43": [
+    {"p": "Iterator, Memento e Observer são padrões GoF de que tipo?", "o": ["Comportamentais", "Estruturais", "De criação"], "porque": "Decorator/Adapter/Facade são estruturais; Singleton/Builder são de criação."},
+    {"p": "O Facade é padrão GoF de que tipo?", "o": ["Estrutural", "Comportamental", "De criação"], "porque": "Facade organiza a estrutura com interface simplificada para um subsistema."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-44": [
+    {"p": "A abstração por especificação permite trocar a implementação de que modo?", "o": ["Sem alterar o significado para quem usa", "Afetando levemente quem usa", "Só recompilando os clientes"], "porque": "O cliente depende da especificação, não da implementação."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-48": [
+    {"p": "Quais modelos de processo acolhem naturalmente mudanças de escopo?", "o": ["Iterativo e ágil", "Cascata", "Cascata e iterativo"], "porque": "Ciclos repetidos e feedback constante absorvem mudanças; cascata é linear."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-49": [
+    {"p": "Microsserviços são fortemente ou fracamente acoplados?", "o": ["Fracamente", "Fortemente", "Tanto faz"], "porque": "Monolito é fortemente acoplado; microsserviços buscam baixo acoplamento."},
+    {"p": "Qual prática foca testes de comportamento em linguagem natural?", "o": ["BDD", "TDD", "Teste unitário"], "porque": "TDD foca testes técnicos; BDD descreve comportamento em linguagem natural."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-50": [
+    {"p": "Para o OWASP, há substituto para a revisão manual de código focada em segurança?", "o": ["Não", "Sim, ferramentas automáticas", "Sim, o CVSS"], "porque": "O guia OWASP a considera insubstituível; segurança entra em todo o ciclo."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-64": [
+    {"p": "Em Python, map() com vários iteráveis de tamanhos diferentes processa quantos itens?", "o": ["Até acabar o menor", "Até acabar o maior", "Gera erro"], "porque": "map para no iterável mais curto, como zip."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-42": [
+    {"p": "No diagrama de casos de uso, onde ficam os atores?", "o": ["Fora da fronteira do sistema", "Dentro da fronteira", "Dentro dos casos de uso"], "porque": "Atores (pessoas ou sistemas) ficam fora; casos de uso são elipses dentro."},
+    {"p": "Os relacionamentos extend e include ligam o quê?", "o": ["Casos de uso entre si", "Atores entre si", "Ator e fronteira"], "porque": "Entre atores existe generalização, não extend/include."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-51": [
+    {"p": "Por ser stateless, o que cada requisição REST deve conter?", "o": ["Tudo que o servidor precisa para processá-la", "Só o identificador de sessão", "Só o método GET"], "porque": "O servidor não guarda sessão; autenticação e parâmetros vão em cada pedido."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-54": [
+    {"p": "Uma lambda retornada por uma função Python lembra as variáveis da função externa?", "o": ["Sim, é uma closure", "Não, perde o escopo", "Só se forem globais"], "porque": "Closure captura o valor do escopo externo, como n em lambda x: x*n."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-55": [
+    {"p": "Qual tag HTML declara a codificação do documento?", "o": ["<meta charset=\"UTF-8\">", "<font>", "<mark>"], "porque": "<meta> no <head> traz metadados, inclusive o charset."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-2": [
+    {"p": "Na APF, login que libera acesso conforme o perfil é qual função?", "o": ["Saída Externa", "Consulta Externa", "Entrada Externa"], "porque": "Lógica que altera o comportamento do sistema não cabe em CE."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-3": [
+    {"p": "No SNAP, mudar formato de data ou moeda na apresentação é qual subcategoria?", "o": ["Formatação de Dados", "Múltiplos Métodos de Saída", "Interfaces de E/S"], "porque": "Fica na categoria Operações de Dados, subcategoria Formatação de Dados."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-5": [
+    {"p": "No DDD, operação que não pertence a Entidade nem a Objeto de Valor vira o quê?", "o": ["Serviço de domínio", "Repositório", "Agregado"], "porque": "Serviço é interface autônoma no modelo para essas operações."},
+    {"p": "No DDD, o que define uma Entidade?", "o": ["A identidade", "Os atributos", "O modo de persistência"], "porque": "Objeto definido pelos atributos é Objeto de Valor."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-6": [
+    {"p": "No padrão 'Um para Muitos' do TDD, por onde começar?", "o": ["Implementar para um único objeto", "Implementar direto para coleções", "Pela operação mais complexa"], "porque": "Com o teste passando para um, generaliza-se para coleções."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-7": [
+    {"p": "Na arquitetura hexagonal, GUI, CLI e REST acessando as mesmas operações são o quê?", "o": ["Três adaptadores de uma porta", "Três portas primárias", "Uma porta e um adaptador"], "porque": "Uma porta por conjunto de operações; cada tecnologia é um adaptador."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-8": [
+    {"p": "Com MTOM/XOP, onde vai o conteúdo binário da mensagem SOAP?", "o": ["Em parte MIME fora do envelope", "Em base64 dentro do envelope", "Em mensagem subsequente"], "porque": "O envelope guarda só a referência xop:Include."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-9": [
+    {"p": "Na Arquitetura Limpa, regras de negócio específicas da aplicação ficam em qual camada?", "o": ["Casos de uso", "Entidades", "Adaptadores"], "porque": "Entidades ficam mais ao centro e não dependem dos casos de uso."},
+    {"p": "Qual princípio preserva a Regra da Dependência na Arquitetura Limpa?", "o": ["Inversão de dependência", "Responsabilidade única", "Segregação de interface"], "porque": "Camadas internas definem abstrações que as externas implementam."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-11": [
+    {"p": "Em CSS, width em porcentagem é relativa a quê?", "o": ["Ao elemento pai", "À janela inteira", "Ao próprio conteúdo"], "porque": "Porcentagem toma o contêiner como base."},
+    {"p": "Que forma tem um quadrado com border-radius: 50%?", "o": ["Círculo", "Quadrado arredondado leve", "Elipse achatada"], "porque": "Raio de metade do lado em todos os cantos gera círculo."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-12": [
+    {"p": "Qual ordenação tem caso médio O(n log n) e pior caso O(n²)?", "o": ["Quicksort", "Merge Sort", "Heap Sort"], "porque": "Merge e Heap são O(n log n) até no pior caso."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-14": [
+    {"p": "Que tipo de chave um WeakMap em JavaScript aceita?", "o": ["Objetos", "Strings", "Qualquer primitivo"], "porque": "Chave primitiva, como string, gera TypeError."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-16": [
+    {"p": "O que cresce mais rápido: 2^N ou N^4?", "o": ["2^N", "N^4", "Crescem igual"], "porque": "Exponencial supera qualquer polinômio; no Big-O fica o termo dominante."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-17": [
+    {"p": "Em Python, quanto vale '25' * 2?", "o": ["'2525'", "50", "Erro de tipo"], "porque": "Multiplicar string por inteiro repete a string."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-18": [
+    {"p": "No hash pelo método da divisão, qual a função?", "o": ["h(k) = k mod m", "h(k) = k / m", "h(k) = k * m"], "porque": "O resto da divisão pelo tamanho m dá índices de 0 a m-1."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-21": [
+    {"p": "Qual o contraste mínimo recomendado para texto acessível?", "o": ["4,5:1", "2:1", "1,5:1"], "porque": "Para idosos: alto contraste, fontes grandes ajustáveis e pouca rolagem."},
+    {"p": "Para usuários idosos, como deve ser a informação por tela?", "o": ["Pouca, com pouca rolagem", "Muita, para evitar navegação", "Em menus deslizantes"], "porque": "Menos informação reduz a carga cognitiva e motora."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-23": [
+    {"p": "Qual padrão passa a requisição por uma cadeia de tratadores, um após o outro?", "o": ["Chain of Responsibility", "Decorator", "Prototype"], "porque": "Cada tratador processa e encaminha ao seguinte."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-24": [
+    {"p": "No BPEL, <invoke> com variável de entrada e de saída indica que tipo de chamada?", "o": ["Síncrona (request-response)", "Assíncrona", "Cópia entre variáveis"], "porque": "<receive> recebe; <assign> copia; <sequence>/<flow> ordenam."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-26": [
+    {"p": "Em REST, qual método cria um novo recurso?", "o": ["POST", "PUT", "GET"], "porque": "POST cria; GET consulta; PUT substitui; DELETE remove."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-27": [
+    {"p": "Subtrair K de J repetidamente até J < K e devolver J calcula o quê?", "o": ["O resto (J mod K)", "O quociente", "A potência"], "porque": "O que sobra após subtrações sucessivas é o resto da divisão."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-28": [
+    {"p": "Qual a complexidade da Torre de Hanói recursiva?", "o": ["O(2^n)", "O(n²)", "O(n log n)"], "porque": "T(n) = 2T(n-1) + 1 resulta em 2^n - 1 movimentos."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-29": [
+    {"p": "Qual ordenação guarda V[K] e desloca os anteriores maiores para inseri-lo no lugar?", "o": ["Insertion Sort", "Selection Sort", "Bubble Sort"], "porque": "Selection busca o menor e troca; Bubble troca pares adjacentes."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-30": [
+    {"p": "No hash pelo método da divisão, que tamanho de tabela distribui melhor?", "o": ["Número primo", "Número par", "Potência de 10"], "porque": "Primo reduz padrões e colisões; par concentra resultados."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-31": [
+    {"p": "Método acessível de qualquer lugar sem instanciar objeto deve ser como?", "o": ["public e static", "private e abstract", "protected e sobrescrito"], "porque": "static dispensa instância; public libera o acesso."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-32": [
+    {"p": "Ao converter XML para JSON, elementos repetidos viram o quê?", "o": ["Um array [ ]", "Chaves repetidas no objeto", "Objetos soltos"], "porque": "Elemento simples vira chave:valor; lista repetida vira array."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-33": [
+    {"p": "Qual a seta das expressões lambda em Java?", "o": ["->", "=>", ":"], "porque": "=> é do JavaScript/C#; lambda a,b: é Python."},
+    {"p": "Que tipo um Comparator em Java deve retornar?", "o": ["int", "boolean", "String"], "porque": "compareTo devolve int; equals devolve boolean e não serve."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-34": [
+    {"p": "Qual media query aplica estilos só em telas pequenas?", "o": ["@media (max-width: 600px)", "@media (min-width: 768px)", "@media handheld"], "porque": "max-width vale até a largura dada; min-width vale para telas grandes."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-35": [
+    {"p": "Em PHP, como chamar o método da classe pai?", "o": ["parent::metodo()", "$super->metodo()", "base.metodo()"], "porque": "super é do Java; base é do C#."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-39": [
+    {"p": "No CMMI, projetos com requisitos, prazos e custos gerenciados por políticas básicas é qual nível?", "o": ["2 - Gerenciado", "3 - Definido", "4 - Quantitativamente gerenciado"], "porque": "Nível 3 padroniza a organização; 4 usa controle estatístico."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-40": [
+    {"p": "No XP, escrever os testes antes da implementação se chama?", "o": ["Desenvolvimento test-first", "Teste de aceitação", "Teste incremental"], "porque": "Test-first é a prática do XP que deu origem ao TDD."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-23": [
+    {"p": "No serverless, como é a cobrança?", "o": ["Pelo uso", "Fixa por servidor", "Sempre mais cara"], "porque": "Provedor gerencia e escala; em baixo uso costuma ser mais barato."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-40": [
+    {"p": "Em JSON, um array é delimitado por quê?", "o": ["Colchetes [ ]", "Chaves { }", "Parênteses ( )"], "porque": "Array = valores entre colchetes; objeto = pares chave:valor entre chaves."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-41": [
+    {"p": "Qual projeto Spring oferece configuração centralizada e descoberta de serviços?", "o": ["Spring Cloud", "Spring Boot", "Hibernate"], "porque": "Spring Boot cria apps com servidor embutido; Spring Cloud cuida do distribuído."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-42": [
+    {"p": "O XSLT transforma documentos de que formato?", "o": ["XML", "JSON", "YAML"], "porque": "JSON não tem suporte nativo a XSLT."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-43": [
+    {"p": "Decisões amplas e estruturais do sistema são de quê?", "o": ["Arquitetura", "Design de baixo nível", "Codificação"], "porque": "Arquitetura = estrutura global; design detalha como construir cada parte."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-45": [
+    {"p": "Qual estilo favorece baixo acoplamento e independência de plataforma?", "o": ["REST sobre HTTP", "RPC com chamada direta de métodos", "Monolito integrado"], "porque": "REST usa HTTP e formatos padrão, com comunicação leve."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-47": [
+    {"p": "Qual medida de tamanho é padronizada e independe do time?", "o": ["Pontos de Função", "Story Points", "Horas percebidas"], "porque": "Story Points são relativos e subjetivos a cada time."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-48": [
+    {"p": "Qual framework multiplataforma usa a linguagem Dart?", "o": ["Flutter", "React Native", "Xamarin"], "porque": "React Native = JavaScript; Xamarin = C#; Ionic = web."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-50": [
+    {"p": "Quem executa a lógica de negócio e integra com o banco?", "o": ["Servidor de aplicação", "Servidor web", "Balanceador de carga"], "porque": "Servidor web trata HTTP e entrega conteúdo."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-51": [
+    {"p": "Site com recursos de app nativo (offline, instalação, notificações) é o quê?", "o": ["PWA", "SPA", "App nativo"], "porque": "SPA é página única sem recarregar; PWA usa Service Workers."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-52": [
+    {"p": "Qual teste verifica módulos funcionando juntos?", "o": ["Integração", "Unitário", "Usabilidade"], "porque": "Unitário isola a unidade; usabilidade avalia a experiência do usuário."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-55": [
+    {"p": "Levar novas versões à produção de forma rápida e segura é qual prática?", "o": ["Entrega contínua (CD)", "Integração contínua (CI)", "Controle de versão"], "porque": "CI integra e testa no repositório; CD leva à produção."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-56": [
+    {"p": "O saldo das carteiras fica gravado no bloco da blockchain?", "o": ["Não, é derivado das transações", "Sim, no cabeçalho", "Sim, junto ao timestamp"], "porque": "Bloco guarda hash anterior, timestamp e transações assinadas; saldo é calculado."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-57": [
+    {"p": "Em microsserviços, cada serviço deve ter banco próprio?", "o": ["Sim", "Não, compartilham um banco", "Só os serviços críticos"], "porque": "Banco compartilhado gera alto acoplamento."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-54": [
+    {"p": "No STRIDE, alteração não autorizada de dados é qual categoria?", "o": ["Tampering", "Repudiation", "Information disclosure"], "porque": "Tampering = adulteração, ameaça à integridade."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-68": [
+    {"p": "Pela WCAG (Label in Name), o nome acessível deve conter o quê?", "o": ["O texto do rótulo visível", "Só o ícone do componente", "Um identificador técnico"], "porque": "Ajuda comando de voz; de preferência o nome começa pelo rótulo."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-71": [
+    {"p": "No DDD, o que garante consistência em associações complexas entre objetos?", "o": ["Agregado com raiz", "Repositório", "Factory"], "porque": "Repositório persiste agregados; Factory cria objetos complexos."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-72": [
+    {"p": "No GitLab CI, trigger com include cria que tipo de pipeline?", "o": ["Filho (parent-child)", "Multi-project", "Nenhum"], "porque": "trigger:project é que gera pipeline multi-project."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-74": [
+    {"p": "Qual princípio SOLID exige que o subtipo substitua o tipo base?", "o": ["Liskov (L)", "Aberto/fechado (O)", "Inversão de dependência (D)"], "porque": "Se q(x) vale para T, deve valer para S, subtipo de T."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-76": [
+    {"p": "Em Java, subclasse de classe sealed precisa ser declarada como?", "o": ["final, sealed ou non-sealed", "abstract ou static", "Só public"], "porque": "E a classe sealed precisa ter ao menos uma subclasse permitida."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-77": [
+    {"p": "Qual função React renderiza um componente fora da hierarquia do pai no DOM?", "o": ["createPortal", "flushSync", "preloadModule"], "porque": "Portais servem para modais e tooltips em outro nó do DOM."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-78": [
+    {"p": "Qual linguagem o Google recomenda para Android?", "o": ["Kotlin", "Java", "Swift"], "porque": "Android é Kotlin-first; iOS recomenda Swift."},
+    {"p": "Qual linguagem a Apple recomenda para iOS?", "o": ["Swift", "Objective-C", "Kotlin"], "porque": "Swift substituiu o Objective-C como recomendação."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-38": [
+    {"p": "Quanto é 4096 em hexadecimal?", "o": ["1000", "FFF", "F00"], "porque": "4096 = 16³; FFF vale 4095."}
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "fgv-stn-2024-auditor-ti-transformacao-digital-41": [
+    {"p": "No BACCM do BABOK, o conceito de Valor é apenas monetário?", "o": ["Não, pode ser tangível ou intangível", "Sim, sempre monetário", "Sim, medido só em lucro"], "porque": "Valor inclui intangíveis como satisfação; Necessidade = problema ou oportunidade."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-42": [
+    {"p": "Que tipo de processo entrega valor diretamente ao cliente externo?", "o": ["Primário (finalístico)", "De suporte", "De gestão"], "porque": "Suporte apoia os primários; gestão mede, monitora e controla."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-43": [
+    {"p": "Qual ferramenta monta plano de ação com o quê, por quê, quem, quando, onde, como e quanto?", "o": ["5W2H", "Matriz GUT", "SWOT"], "porque": "Cinco perguntas com W e duas com H."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-44": [
+    {"p": "O modelo TO-BE é construído a partir de quê?", "o": ["Do AS-IS, com participação dos stakeholders", "Apenas de novas tecnologias", "Sem considerar o estado atual"], "porque": "AS-IS retrata o atual; TO-BE projeta o futuro a partir dele."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-45": [
+    {"p": "Qual solução integra fornecedores, produção e distribuição, da matéria-prima ao consumidor?", "o": ["SCM", "CRM", "ERP"], "porque": "SCM = cadeia de suprimentos; ERP integra processos internos; CRM, clientes."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-46": [
+    {"p": "No BABOK, planejar o engajamento de stakeholders pertence a qual área de conhecimento?", "o": ["Planejamento e Monitoramento da Análise de Negócios", "Elicitação e Colaboração", "Análise de Estratégia"], "porque": "Planejamento cobre abordagem, engajamento, governança e gestão da informação."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-47": [
+    {"p": "Confirmar os resultados da elicitação é tarefa de qual área do BABOK v3?", "o": ["Elicitação e Colaboração", "Gerenciamento do Ciclo de Vida", "Análise de Estratégia"], "porque": "Preparar, conduzir, confirmar, comunicar e gerenciar colaboração."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-48": [
+    {"p": "Para que serve um MVP em mercados incertos?", "o": ["Testar hipóteses com o essencial", "Entregar o produto completo", "Substituir a elicitação"], "porque": "Valida relevância e viabilidade com o mínimo de funcionalidades."},
+    {"p": "A elicitação de requisitos se limita a entrevistas e questionários?", "o": ["Não, inclui observação e outras técnicas", "Sim, só essas duas", "Sim, por norma do BABOK"], "porque": "Há várias técnicas: observação, workshops, brainstorming, prototipação etc."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-49": [
+    {"p": "Qual técnica gera muitas ideias em grupo, sem críticas imediatas?", "o": ["Brainstorming", "Grupo focal", "Entrevista"], "porque": "Grupo focal coleta percepções; brainstorming busca quantidade de ideias."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-50": [
+    {"p": "Na validação de requisitos, revisão, prototipação e casos de teste são:", "o": ["Técnicas complementares", "Técnicas independentes", "Substitutas entre si"], "porque": "Uma alimenta a outra; desconfie de \"exclusivamente\" e \"substitui\"."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-52": [
+    {"p": "Qual gráfico é mais indicado para séries temporais?", "o": ["Gráfico de linha", "Gráfico de pizza", "Matriz de dispersão"], "porque": "Linha = tempo; pizza = categorias; dispersão = multivariado; mapa de calor = espacial."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-54": [
+    {"p": "BPM e RPA são mutuamente exclusivos?", "o": ["Não, RPA pode compor uma estratégia BPM", "Sim, um substitui o outro", "Sim, atuam em áreas distintas"], "porque": "BPM trata o processo ponta a ponta; RPA automatiza tarefas repetitivas."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-55": [
+    {"p": "Plataformas low-code dispensam todo conhecimento técnico?", "o": ["Não, ainda exigem algum conhecimento", "Sim, totalmente", "Sim, e dispensam entender o negócio"], "porque": "Low-code reduz código, mas exige noções técnicas e de negócio."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-88": [
+    {"p": "Em BPMN, qual gateway divide o fluxo em caminhos simultâneos sem avaliar condição?", "o": ["Paralelo (+)", "Exclusivo (X)", "Inclusivo (O)"], "porque": "Exclusivo = um caminho; inclusivo = um ou mais; paralelo = todos."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-90": [
+    {"p": "Qual recurso do Excel extrai, transforma e consolida dados de várias fontes com atualização automática?", "o": ["Power Query", "Colar valores", "Macro de formatação"], "porque": "Basta atualizar a consulta para refletir mudanças nas fontes."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-33": [
+    {"p": "Na análise SWOT, forças e fraquezas referem-se a qual ambiente?", "o": ["Interno", "Externo", "Concorrencial"], "porque": "Forças/fraquezas = internas; oportunidades/ameaças = externas."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-64": [
+    {"p": "Qual o objetivo do mapeamento AS-IS?", "o": ["Documentar como o processo funciona hoje", "Redesenhar o processo", "Implantar o novo processo"], "porque": "AS-IS = situação atual; TO-BE = redesenho futuro."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-65": [
+    {"p": "O BPMN exige vários diagramas para expressar um processo?", "o": ["Não, um único diagrama pode bastar", "Sim, sempre", "Sim, um por participante"], "porque": "BPMN modela processos de forma compreensível a negócio e TI."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-66": [
+    {"p": "Como o RPA executa tarefas repetitivas?", "o": ["Imitando a ação humana na interface", "Customizando o código dos sistemas", "Só fazendo cálculos matemáticos"], "porque": "Robôs atuam pela interface existente, sem integração customizada."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-67": [
+    {"p": "Atividades de TI que apoiam todos os setores, sem entregar o produto final, são processos:", "o": ["De suporte", "Finalísticos", "Gerenciais"], "porque": "Finalísticos entregam ao cliente; gerenciais medem e controlam."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-68": [
+    {"p": "Qual modelo incorpora as melhorias propostas ao processo?", "o": ["TO-BE", "AS-IS", "Ambos igualmente"], "porque": "AS-IS vem antes e retrata o atual; TO-BE vem depois, com melhorias."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-69": [
+    {"p": "Apresentar história, valores e colaboradores exemplares a novos funcionários desenvolve qual fator crítico do BPM?", "o": ["Cultura organizacional", "Governança", "Alinhamento estratégico"], "porque": "Disseminar valores e comportamentos é cultura."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-38": [
+    {"p": "Qual princípio da Gestalt agrupa elementos de mesma cor, forma ou tamanho?", "o": ["Similaridade", "Proximidade", "Fechamento"], "porque": "Proximidade agrupa pela distância; fechamento completa formas incompletas."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-25": [
+    {"p": "Após o TO-BE, qual etapa operacionaliza o novo processo com monitoramento?", "o": ["TO-RUN", "Novo AS-IS", "Retorno ao AS-IS"], "porque": "AS-IS → TO-BE → TO-RUN, com controle de desempenho."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-28": [
+    {"p": "É boa prática colocar o máximo de detalhes num diagrama BPMN?", "o": ["Não, modulariza-se com subprocessos", "Sim, para ficar completo", "Sim, evitando subprocessos"], "porque": "Excesso polui; subprocessos e gateways claros facilitam a leitura."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-33": [
+    {"p": "No PDCA, comparar resultados com a meta é qual etapa?", "o": ["Check (verificar)", "Plan (planejar)", "Act (agir)"], "porque": "Plan define metas; Do executa; Check compara; Act corrige ou padroniza."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-38": [
+    {"p": "Como resolver requisitos conflitantes entre stakeholders?", "o": ["Negociar e analisar trade-offs, documentando", "Votação majoritária", "Deixar para os desenvolvedores"], "porque": "Busca-se equilíbrio negociado e registra-se o compromisso."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-52": [
+    {"p": "No Power BI, qual ferramenta limpa e transforma dados?", "o": ["Power Query", "Workspaces", "Visual de KPI"], "porque": "Power Query trata erros, inconsistências e valores atípicos."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-62": [
+    {"p": "Em BPMN, qual forma representa um gateway de decisão?", "o": ["Losango", "Círculo", "Retângulo"], "porque": "Gateway = losango; evento = círculo; atividade = retângulo; fluxo = seta."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-47": [
+    {"p": "O Design Thinking é uma receita rígida de etapas em dias sequenciais?", "o": ["Não, é iterativo e flexível", "Sim, com etapas fixas", "Sim, um dia por fase"], "porque": "Fases se repetem e se sobrepõem conforme o aprendizado."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-41": [
+    {"p": "O diagrama de estados (statechart) modela qual perspectiva do sistema?", "o": ["Comportamental", "Estrutural", "Financeira"], "porque": "Mostra estados e transições por eventos; estrutural usa diagrama de classes."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-20": [
+    {"p": "Para que serve o card sorting?", "o": ["Descobrir como usuários organizam conteúdo", "Definir arquitetura de sistemas complexos", "Medir desempenho do servidor"], "porque": "Usuários agrupam cartões; apoia a arquitetura da informação. É barato e pode ser remoto."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-67": [
+    {"p": "Qual sistema de gestão traduz visão e estratégia em objetivos e indicadores?", "o": ["Balanced Scorecard", "Matriz RACI", "Análise SWOT"], "porque": "BSC alinha atividades à estratégia e mede desempenho."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-7": [
+    {"p": "Como incorporar dashboards do Power BI num portal web?", "o": ["Embedded Analytics (Power BI Embedded)", "Relatório paginado", "Conexão Web"], "porque": "Conexão Web importa dados; relatório paginado é para impressão."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-54": [
+    {"p": "\"Exibir o saldo em tempo real\" para função já existente é requisito de que tipo?", "o": ["Não funcional (desempenho)", "Funcional", "Regra de negócio"], "porque": "A função já existe; o novo é a restrição de tempo."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-42": [
+    {"p": "Como representar em modelagem as passagens de trabalho entre departamentos (handoffs)?", "o": ["Com raias (swim lanes)", "Com KPIs", "Com atividades atômicas"], "porque": "Raias evidenciam quando trabalho ou informação muda de área."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-46": [
+    {"p": "No Power BI, clicar num item e abrir outra página filtrada por ele é:", "o": ["Drillthrough", "Drilldown", "Segmentação (slicer)"], "porque": "Drilldown desce a hierarquia no mesmo visual; drillthrough leva a outra página."}
+  ],
+  "fgv-alema-2023-analista-sistemas-32": [
+    {"p": "Qual técnica extrai requisitos do código e documentação de sistemas legados?", "o": ["Arqueologia de sistemas", "Observação de campo", "Mapas mentais"], "porque": "Recupera regras embutidas no legado para o novo sistema."}
+  ],
+  "fgv-mpsc-2022-analista-ti-66": [
+    {"p": "Na classificação de Sommerville, requisito que vem de lei é de que tipo?", "o": ["Não funcional externo (legal)", "De produto", "Organizacional"], "porque": "Produto = comportamento do sistema; organizacional = políticas internas; externo = leis."}
+  ],
+  "fgv-tjdft-2022-analista-dados-41": [
+    {"p": "Qual visual do Power BI exibe várias dimensões em linhas e colunas, com drill down e ícones condicionais?", "o": ["Matriz", "Cartão de várias linhas", "Árvore de decomposição"], "porque": "A Matriz agrega automaticamente e permite realce cruzado."}
+  ],
+  "fgv-trt13-2022-analista-ti-47": [
+    {"p": "Quais são tipos de Key Results em OKR?", "o": ["Baseline, milestone, métricas e threshold", "Teóricos e experimentais", "Regulatório, estratégico e tático"], "porque": "KRs podem ser baseline, marco, métricas positivas/negativas e limite."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-52": [
+    {"p": "Em BPMN, como modelar um prazo máximo (ex.: 48h) antes de notificar?", "o": ["Evento de tempo (timer)", "Gateway exclusivo", "Evento de compensação"], "porque": "Timer marca o prazo; ações simultâneas usam gateway paralelo."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-62": [
+    {"p": "Qual etapa define funções, dados, comportamento e interfaces do software?", "o": ["Análise de requisitos", "Projeto (design)", "Arquitetura"], "porque": "Design e arquitetura vêm depois, definindo como construir."}
+  ],
+  "fgv-tcepe-2025-analista-ti-52": [
+    {"p": "Um BPMS orquestra também tarefas humanas?", "o": ["Sim, permite automação parcial", "Não, só tarefas automáticas", "Não, só eventos de mensagem"], "porque": "Processos misturam tarefas manuais e de serviço, monitoradas pelo BPMS."}
+  ],
+  "fgv-tcepe-2025-analista-ti-68": [
+    {"p": "\"Suportar mil usuários simultâneos\" é requisito de que tipo?", "o": ["Não funcional", "Funcional", "Regra de negócio"], "porque": "Funcional = o que faz (cadastro, login); carga e tempo de resposta = desempenho."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-50": [
+    {"p": "BPMN executa e controla o fluxo do processo?", "o": ["Não, só modela; quem executa é o BPMS", "Sim, é motor de execução", "Sim, via gateways paralelos"], "porque": "BPMN é notação; BPMS é a ferramenta de execução."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-63": [
+    {"p": "Como um requisito não funcional deve ser expresso?", "o": ["Com métricas mensuráveis e verificáveis", "Com termos como \"rápido\" e \"fácil\"", "Só qualitativamente"], "porque": "Tempo de resposta, disponibilidade e taxa de erros tornam o requisito testável."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-81": [
+    {"p": "Qual ferramenta analisa seis fatores do ambiente externo (político, econômico etc.)?", "o": ["PESTEL", "SWOT", "CRM"], "porque": "SWOT = interno + externo; PESTEL = seis fatores externos."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-51": [
+    {"p": "Pedir consentimento para coletar dados pessoais, por exigência da LGPD, é requisito:", "o": ["Não funcional externo (legal)", "Organizacional", "De confiança do produto"], "porque": "Origem na lei torna o requisito externo, na classificação de Sommerville."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-52": [
+    {"p": "Operar 24x7 com no máximo 1 hora de parada por mês é requisito de:", "o": ["Disponibilidade (confiabilidade)", "Manutenibilidade", "Tempo de resposta"], "porque": "Tempo em operação = disponibilidade; manutenibilidade = facilidade de modificar."}
+  ],
+  "fgv-tcees-2023-auditor-ti-30": [
+    {"p": "Qual conector do Power BI importa tabelas de uma página da internet?", "o": ["Web", "CSV", "Banco de dados"], "porque": "Para uma URL usa-se a fonte Web."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-7": [
+    {"p": "\"Sistema disponível 99,99% do tempo\" é requisito funcional ou não funcional?", "o": ["Não funcional", "Funcional", "De domínio"], "porque": "Plataforma e disponibilidade são restrições; perfis e pesquisa são funções."}
+  ]
+}

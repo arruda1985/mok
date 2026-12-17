@@ -1,0 +1,2186 @@
+[
+ {
+  "id": "bcb2024-ti-96",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito de infraestrutura como código, Docker e Kubernetes, julgue os itens a seguir.",
+  "enunciado": "Ao se executar o arquivo YAML descrito a seguir, será criado um deployment com uma imagem do NGINX.\n```\napiVersion: v1\nkind: Service\nmetadata:\n  name: my-nginx-svc\n  labels:\n    app: nginx\nspec:\n  type: LoadBalancer\n  ports:\n  - port: 80\n  selector:\n    app: nginx\n```",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-97",
+  "topicos": [
+   {
+    "id": "iac-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito de infraestrutura como código, Docker e Kubernetes, julgue os itens a seguir.",
+  "enunciado": "No modelo de infraestrutura como código, é possível a implantação de uma infraestrutura com definição de sub-redes, balanceadores de carga e máquinas virtuais com a utilização de código, sem a necessidade de configurações manuais.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-98",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito de infraestrutura como código, Docker e Kubernetes, julgue os itens a seguir.",
+  "enunciado": "O kube-scheduler é o escalonador do Kubernetes e sua função consiste em controlar o aumento e a diminuição da quantidade de pods de acordo com as configurações de consumo.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-99",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito de infraestrutura como código, Docker e Kubernetes, julgue os itens a seguir.",
+  "enunciado": "O Kubernetes pode operar sem usar o Docker e suporta a execução com CRI-O e Containerd.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-100",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Acerca de monitoramento e observabilidade de sistemas de TI, julgue os itens subsequentes.",
+  "enunciado": "O Grafana é capaz de fazer queries em diferentes tipos de data source, transformar os dados obtidos e gerar a visualização em forma de dashboard.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-102",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Acerca de monitoramento e observabilidade de sistemas de TI, julgue os itens subsequentes.",
+  "enunciado": "Uma ferramenta de APM é capaz de capturar traces de uma aplicação e registrar a taxa de erros de requisições com retorno HTTP 500.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-103",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Em relação a protocolos de aplicação, julgue os itens seguintes.",
+  "enunciado": "O protocolo HTTP funciona na camada de aplicação do protocolo TCP/IP, sendo capaz de fornecer acesso a páginas web e de também enviar e receber emails, estabelecendo comunicação com servidores de email.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-104",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Em relação a protocolos de aplicação, julgue os itens seguintes.",
+  "enunciado": "O LDAP é comumente utilizado em serviços de diretório como o Microsoft Active Directory, sendo capaz de autenticar usuários em aplicativos.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-105",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a tolerância a falhas e continuidade de operação, implantação e administração de serviços de nuvem e administração e gerenciamento de ambiente de virtualização.",
+  "enunciado": "Com a virtualização de máquinas em nuvens IaaS, pode-se fazer a migração de máquinas virtuais enquanto elas ainda são operacionais, utilizando-se técnicas como a migração de memória com pré-cópia, conhecida como migração viva (live migration).",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-106",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a tolerância a falhas e continuidade de operação, implantação e administração de serviços de nuvem e administração e gerenciamento de ambiente de virtualização.",
+  "enunciado": "A categoria de serviço em nuvem IaaS oferta uma plataforma robusta, flexível, que permite a execução e o desenvolvimento de serviços de aplicação (middleware), gestão de processos de negócio e serviço de banco de dados.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-107",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a tolerância a falhas e continuidade de operação, implantação e administração de serviços de nuvem e administração e gerenciamento de ambiente de virtualização.",
+  "enunciado": "Em TI, a alta disponibilidade de um serviço caracteriza-se por ele estar continuamente disponível para o cliente, havendo pouco downtime e recuperação rápida.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-108",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a tolerância a falhas e continuidade de operação, implantação e administração de serviços de nuvem e administração e gerenciamento de ambiente de virtualização.",
+  "enunciado": "A capacidade de alternar para um servidor, sistema ou rede redundante ou em standby, mediante a falha ou o desligamento de um ativo existente, é chamada de failback.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-109",
+  "topicos": [
+   {
+    "id": "redes-lan-wan-sdn",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsequentes, relacionados à administração e à operação do Microsoft Windows Server e do Linux e a conceitos de LAN, WAN e SDN.",
+  "enunciado": "As principais desvantagens na implementação de uma rede SDN são alto custo de manutenção, baixa flexibilidade e escalabilidade, e alto grau de dificuldade de gerenciamento.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-110",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsequentes, relacionados à administração e à operação do Microsoft Windows Server e do Linux e a conceitos de LAN, WAN e SDN.",
+  "enunciado": "O Windows Admin Center é um conjunto de ferramentas com interface baseada em um navegador web, usadas, entre outras finalidades, para a configuração de recursos de administração quando da implementação de clusters hiperconvergentes.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-111",
+  "topicos": [
+   {
+    "id": "redes-lan-wan-sdn",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsequentes, relacionados à administração e à operação do Microsoft Windows Server e do Linux e a conceitos de LAN, WAN e SDN.",
+  "enunciado": "Uma rede LAN é formada por computadores interligados por cabos ou ondas de rádio, em que todos pertencem a um mesmo local físico, e uma rede WAN é formada pela interligação de pequenas ou grandes redes LAN.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-112",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsequentes, relacionados à administração e à operação do Microsoft Windows Server e do Linux e a conceitos de LAN, WAN e SDN.",
+  "enunciado": "No Linux, ao se executar o comando dpkg, todas as dependências do pacote solicitado são instaladas, sem a necessidade de confirmação do administrador.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-73",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à criação de links entre arquivos, em ambientes operacionais Linux, assinale V para afirmativa verdadeira e F para a falsa.\n( ) Não é possível criar links físicos para um diretório ou arquivo especial, apenas para arquivos regulares.\n( ) Links simbólicos só podem ser usados se ambos os arquivos estiverem no mesmo sistema de arquivos.\n( ) Mesmo que o arquivo original seja excluído, o conteúdo do arquivo ainda estará disponível, desde que pelo menos um link físico exista.\n\nAs afirmativas são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V, V e V"
+   },
+   {
+    "letra": "B",
+    "texto": "F, V e F"
+   },
+   {
+    "letra": "C",
+    "texto": "V, F e F"
+   },
+   {
+    "letra": "D",
+    "texto": "V, F e V"
+   },
+   {
+    "letra": "E",
+    "texto": "F, V e V"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-13",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da computação em nuvem, líderes do setor como AWS, Microsoft e Google adotam seus próprios Well-Architected Frameworks, documentos que orientam a melhor prática na arquitetura de soluções na nuvem, em que, apesar das diferenças individuais, esses frameworks compartilham cinco pilares fundamentais comuns.\nAssinale o pilar que inclui a capacidade de oferecer suporte ao desenvolvimento e de executar cargas de trabalho com eficácia, obter insights sobre as operações e melhorar continuamente processos e procedimentos de suporte para oferecer valor empresarial.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Excelência Operacional."
+   },
+   {
+    "letra": "B",
+    "texto": "Segurança."
+   },
+   {
+    "letra": "C",
+    "texto": "Confiabilidade."
+   },
+   {
+    "letra": "D",
+    "texto": "Eficiência de Performance."
+   },
+   {
+    "letra": "E",
+    "texto": "Otimização de Custos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-14",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Joselito, recentemente contratado como arquiteto de soluções pela Banana Inc., foi incumbido de melhorar a eficiência do serviço de hospedagem de páginas web estáticas da empresa, originalmente executada em uma configuração mínima de máquina virtual (1 vCPU e 512 MiB de RAM). Joselito decidiu então aumentar a configuração da máquina virtual para 208 vCPUs e 2TB de RAM, o que resolveu o problema do servidor web, porém resultou em custos consideráveis para a empresa. Diante deste contexto, para obter a melhoria do serviço, sem aumento considerável dos custos, Joselito deveria",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "migrar para uma VM ainda maior para antecipar demandas futuras."
+   },
+   {
+    "letra": "B",
+    "texto": "usar múltiplos servidores Web em regiões diversas para balanceamento de carga."
+   },
+   {
+    "letra": "C",
+    "texto": "desenvolver uma nova aplicação web dinâmica que substitua a página estática."
+   },
+   {
+    "letra": "D",
+    "texto": "hospedar a página em um serviço de armazenamento de objetos (como o AWS S3) e utilizar uma CDN."
+   },
+   {
+    "letra": "E",
+    "texto": "implementar um cluster Kubernetes para orquestração do servidor Web."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-15",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A estratégia de gestão de infraestrutura em tecnologia da informação que busca a flexibilidade operacional por meio do uso combinado de diferentes serviços de nuvem pública, como Amazon Web Services (AWS), Microsoft Azure e Google Cloud Platform, permitindo que uma organização se beneficie das características únicas de cada serviço, conforme suas necessidades específicas, é conhecida como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Infraestrutura Hiperconvergente (HCI)."
+   },
+   {
+    "letra": "B",
+    "texto": "Multi Cloud."
+   },
+   {
+    "letra": "C",
+    "texto": "Híbrida."
+   },
+   {
+    "letra": "D",
+    "texto": "Edge."
+   },
+   {
+    "letra": "E",
+    "texto": "Privada."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-19",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O SMTP (Simple Mail Transfer Protocol) é o protocolo padrão de transferência de mensagens de correio eletrônico por meio da Internet. De acordo com esse protocolo, o handshake inicial com o servidor SMTP após estabelecer a conexão é realizado por meio do comando",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "BEGIN."
+   },
+   {
+    "letra": "B",
+    "texto": "DATA."
+   },
+   {
+    "letra": "C",
+    "texto": "HELO."
+   },
+   {
+    "letra": "D",
+    "texto": "MAIL."
+   },
+   {
+    "letra": "E",
+    "texto": "RCPT."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-56",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O sistema operacional GNU/Linux possui um conjunto poderoso de recursos para a definição de regras de roteamento. Nesse sistema operacional, o comando que configura todas as rotas IP classe D (multicast) para passarem através da interface eth0 é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "route add -net 127.0.0.0 netmask 255.0.0.0 dev eth0"
+   },
+   {
+    "letra": "B",
+    "texto": "route add -net 191.255.0.0 netmask 191.255.0.0 dev eth0"
+   },
+   {
+    "letra": "C",
+    "texto": "route add -net 192.0.0.0 netmask 255.255.255.0 dev eth0"
+   },
+   {
+    "letra": "D",
+    "texto": "route add -net 223.255.255.0 netmask 255.0.0.0 dev eth0"
+   },
+   {
+    "letra": "E",
+    "texto": "route add -net 224.0.0.0 netmask 240.0.0.0 dev eth0"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-60",
+  "topicos": [
+   {
+    "id": "iac-automacao",
+    "confianca": 0.9
+   },
+   {
+    "id": "puppet-ansible",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Ansible é uma ferramenta de código aberto amplamente utilizada em automação de infraestruturas de TI. Ela oferece recursos de codificação declarativa por meio de playbooks. Sobre a distribuição comunitária do Ansible, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "uma task é um arquivo YAML que usa uma extensão .yml contendo uma ou mais plays."
+   },
+   {
+    "letra": "B",
+    "texto": "em uma play, as tasks são executadas em paralelo e em ordem aleatória."
+   },
+   {
+    "letra": "C",
+    "texto": "os modules podem ser escritos em qualquer linguagem que retorne JSON, como Ruby, Python ou bash."
+   },
+   {
+    "letra": "D",
+    "texto": "inventory é uma coleção de modules idempotentes e reutilizáveis indefinidamente."
+   },
+   {
+    "letra": "E",
+    "texto": "requer a instalação de agentes nos servidores e máquinas virtuais remotas para executar actions."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-61",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O NTFS é um sistema de arquivos utilizado por sistemas operacionais corporativos das famílias Windows. Sobre esse sistema de arquivos é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nomes de arquivos individuais estão em Unicode e limitados a 128 caracteres."
+   },
+   {
+    "letra": "B",
+    "texto": "usa journaling para evitar que sua estrutura seja corrompida por falhas no sistema."
+   },
+   {
+    "letra": "C",
+    "texto": "um arquivo é uma sequência linear de bytes sem metadados associados, como são os arquivos do FAT-32 e do UNIX."
+   },
+   {
+    "letra": "D",
+    "texto": "suporta compactação, criptografia, não admite ligações simbólicas e nem arquivos esparsos."
+   },
+   {
+    "letra": "E",
+    "texto": "usa endereços de disco de 512 bits e pode suportar partições de disco de até 64 bytes."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-62",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O comando do sistema operacional Linux que realiza a operação de juntar o conteúdo dos arquivos trecho.txt e fragmento.txt em um único arquivo documento.txt é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cp trecho.txt & fragmento.txt documento.txt"
+   },
+   {
+    "letra": "B",
+    "texto": "touch documento.txt < trecho.txt | fragmento.txt"
+   },
+   {
+    "letra": "C",
+    "texto": "cat trecho.txt fragmento.txt > documento.txt"
+   },
+   {
+    "letra": "D",
+    "texto": "more fragmento.txt | more trecho.txt > documento.txt"
+   },
+   {
+    "letra": "E",
+    "texto": "tail trecho.txt fragmento.txt | ls documento.txt"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-63",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No sistema operacional GNU/Linux, para atribuir ao usuário dono do arquivo file.dat a permissão de ler e editar e a todos os demais usuários do sistema, somente a permissão leitura, o administrador do sistema pode executar o comando:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "chmod 200 file.dat"
+   },
+   {
+    "letra": "B",
+    "texto": "chmod 311 file.dat"
+   },
+   {
+    "letra": "C",
+    "texto": "chmod 422 file.dat"
+   },
+   {
+    "letra": "D",
+    "texto": "chmod 533 file.dat"
+   },
+   {
+    "letra": "E",
+    "texto": "chmod 644 file.dat"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-64",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A virtualização permite que um único computador seja o hospedeiro de múltiplas máquinas virtuais. O monitor de máquina virtual, também denominando hipervisor tipo 1, é uma abordagem de virtualização que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o sistema operacional hospedeiro oferece todos drivers para acesso aos dispositivos de E/S."
+   },
+   {
+    "letra": "B",
+    "texto": "é executada diretamente sobre o hardware (bare metal) sem suporte a recursos de sistema operacional subjacente."
+   },
+   {
+    "letra": "C",
+    "texto": "usa o sistema operacional e o sistema de arquivos do hospedeiro para criar processos e armazenar arquivos."
+   },
+   {
+    "letra": "D",
+    "texto": "depende das abstrações oferecidas pelo sistema operacional subjacente para executar instruções privilegiadas."
+   },
+   {
+    "letra": "E",
+    "texto": "exige que os sistemas operacionais das máquinas virtuais hóspedes e do hospedeiro sejam iguais."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-66",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Monitorar a infraestrutura de TI da qual os sistemas computacionais dependem é fundamental para permitir às organizações manterem os níveis de desempenho necessários de seus negócios. São ferramentas de software de código aberto que tem por finalidade o monitoramento da infraestrutura de TI:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "jenkins e nagios."
+   },
+   {
+    "letra": "B",
+    "texto": "prometheus e jenkins."
+   },
+   {
+    "letra": "C",
+    "texto": "zabbix e nagios."
+   },
+   {
+    "letra": "D",
+    "texto": "nginx e prometheus."
+   },
+   {
+    "letra": "E",
+    "texto": "zabbix e nginx."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-67",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Gerenciar recursos do sistema operacional Linux pode ser um desafio quando vários processos estão em execução em um mesmo servidor. Um único processo em mau funcionamento pode consumir todos os recursos disponíveis, como CPU e memória, causando falha de todo o sistema. A feature do kernel Linux que permite definir limites de recursos que os processos podem usar é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cgroups."
+   },
+   {
+    "letra": "B",
+    "texto": "chroot."
+   },
+   {
+    "letra": "C",
+    "texto": "ipcs."
+   },
+   {
+    "letra": "D",
+    "texto": "seccomp."
+   },
+   {
+    "letra": "E",
+    "texto": "wimax."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-68",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Kubernetes é uma plataforma de código aberto amplamente utilizada para orquestração de contêineres que permite automatizar a implantação, o escalonamento e o gerenciamento de aplicativos em contêineres. O componente da camada de gerenciamento de um cluster do Kubernetes que observa os Pods recém-criados e que ainda não foram atribuídos a um nó, e seleciona um nó para executá-los é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "etcd."
+   },
+   {
+    "letra": "B",
+    "texto": "kube-apiserver."
+   },
+   {
+    "letra": "C",
+    "texto": "kube-proxy."
+   },
+   {
+    "letra": "D",
+    "texto": "kube-scheduler."
+   },
+   {
+    "letra": "E",
+    "texto": "kubelet."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-23",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Você precisa implementar uma arquitetura de cloud para um sistema que terá picos de uso sazonais, pensando em otimizar os custos com essa infraestrutura e garantir que durante o pico de uso mais intenso, é necessário que o sistema tenha recursos suficientes para manter a estabilidade e performance e que isso seja feito de forma automatizada. Nesse sentido, analise os conceitos de cloud a seguir.\nI. Disponibilidade\nII. Escalabilidade\nIII. Elasticidade\nIV. Monitoramento\nV. DevOps\n\nPara o caso descrito, precisam ser implementados, respectivamente, os conceitos",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III e IV, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "IV e V, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II, III, IV e V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-35",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Kubernetes é um sistema de orquestração de contêineres open- source que automatiza a implantação, o dimensionamento e a gestão de aplicações em contêineres. Em relação ao conceito de Kubernetes, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Kube-proxy é um proxy de rede executado e mantém regras de rede em cada máquina do cluster."
+   },
+   {
+    "letra": "B",
+    "texto": "Kubernetes utilizam controladores que rastreiam pelo menos um tipo de recurso Kubernetes."
+   },
+   {
+    "letra": "C",
+    "texto": "Kubernetes utiliza contexts como mecanismo para isolar grupos de recursos dentro de um único cluster."
+   },
+   {
+    "letra": "D",
+    "texto": "Kubelet é um agente que é executado em cada máquina do cluster; ele garante que os contêineres estejam sendo executados em um Pod."
+   },
+   {
+    "letra": "E",
+    "texto": "Os objetos do Kubernetes são entidades persistentes no Kubernetes e utilizam estas entidades para representar o estado do cluster."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-72",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal está migrando seus serviços de auditoria contínua para um cluster Kubernetes (K8s). Durante um teste de carga, um Auditor de TI observa que, embora o Horizontal Pod Autoscaler (HPA) esteja criando novas réplicas dos Pods, o tempo de resposta continua alto porque o tráfego não está sendo distribuído eficientemente entre as novas instâncias. Para garantir que o tráfego seja enviado apenas para Pods que já completaram sua rotina de inicialização e carregamento de cache, a seguinte configuração do Kubernetes deve ser rigorosamente auditada e ajustada:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Liveness Probe."
+   },
+   {
+    "letra": "B",
+    "texto": "Resource Quotas."
+   },
+   {
+    "letra": "C",
+    "texto": "Readiness Probe."
+   },
+   {
+    "letra": "D",
+    "texto": "ConfigMaps."
+   },
+   {
+    "letra": "E",
+    "texto": "Node Selector."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-86",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE-SC decidiu migrar seu sistema de e-mail interno para o Microsoft Office 365, deixando de gerenciar servidores físicos e sistemas operacionais para esse fim. Esse modelo de computação em nuvem, no qual o usuário consome a aplicação final via web, é classificado como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "IaaS (Infrastructure as a Service)."
+   },
+   {
+    "letra": "B",
+    "texto": "PaaS (Platform as a Service)."
+   },
+   {
+    "letra": "C",
+    "texto": "SaaS (Software as a Service)."
+   },
+   {
+    "letra": "D",
+    "texto": "BaaS (Backend as a Service)."
+   },
+   {
+    "letra": "E",
+    "texto": "On-premises."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-21",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O provisionamento de serviços em nuvem divide-se basicamente em: IaaS – Infraestrutura como Serviço, PaaS – Plataforma como Serviço e SaaS – Software como Serviço.\n\nAssinale a opção que indica o modelo de serviço que dá mais autonomia de gerenciamento do ambiente ao cliente.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SaaS, porque o cliente é capaz de gerenciar o sistema operacional do serviço."
+   },
+   {
+    "letra": "B",
+    "texto": "PaaS, porque o cliente é capaz de gerenciar a virtualização do serviço."
+   },
+   {
+    "letra": "C",
+    "texto": "IaaS, porque o cliente é capaz de gerenciar o sistema operacional, os dados e a aplicação do serviço."
+   },
+   {
+    "letra": "D",
+    "texto": "SaaS, porque o cliente é capaz de gerenciar a unidade de armazenamento do serviço."
+   },
+   {
+    "letra": "E",
+    "texto": "SaaS, porque o cliente é capaz de gerenciar a virtualização do serviço."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-22",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Existem alguns benefícios na adoção de nuvens privadas em relação às nuvens públicas.\n\nAssinale a opção que descreve apenas benefícios de uma nuvem privada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Melhor nível de serviço, em oposição às diversas equipes especializadas que operam nas nuvens públicas."
+   },
+   {
+    "letra": "B",
+    "texto": "Melhor controle e estabilidade, em oposição ao compartilhamento de recursos inerente às nuvens públicas."
+   },
+   {
+    "letra": "C",
+    "texto": "Melhor contingenciamento, em oposição às nuvens públicas, que possuem Data Centers distribuídos no mundo todo."
+   },
+   {
+    "letra": "D",
+    "texto": "Menor custo de administração, em oposição aos altos custos iniciais dos serviços das nuvens públicas."
+   },
+   {
+    "letra": "E",
+    "texto": "Rápida atualização no menu de serviços, em oposição à escassez de serviços das nuvens públicas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-23",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As nuvens públicas possuem diversos serviços de armazenamento.\n\nSobre uma demanda, em que é necessário guardar um grande volume de arquivos por um longo tempo, assinale a afirmativa que apresenta a opção mais eficiente.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "AWS Batch."
+   },
+   {
+    "letra": "B",
+    "texto": "AWS EC2."
+   },
+   {
+    "letra": "C",
+    "texto": "AWS S3 Glacier."
+   },
+   {
+    "letra": "D",
+    "texto": "AWS Comprehend."
+   },
+   {
+    "letra": "E",
+    "texto": "AWS ElastiCache."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-24",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que denota apenas elementos que tornaram possível a evolução de serviços em nuvem.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Virtualização, Internet, computação escalável."
+   },
+   {
+    "letra": "B",
+    "texto": "Bancos de dados, Internet, computação escalável."
+   },
+   {
+    "letra": "C",
+    "texto": "Bancos de dados virtuais, Internet, computação escalável."
+   },
+   {
+    "letra": "D",
+    "texto": "Internet das Coisas, virtualização, computação escalável."
+   },
+   {
+    "letra": "E",
+    "texto": "Sistemas de ERP, virtualização, computação escalável."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-25",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O desenvolvimento e a disponibilização de serviços na nuvem é uma prática muito comum.\n\nSobre uma plataforma de streaming de filmes que cobra por assinatura, assinale a opção que indica o modelo de serviço recebido do provedor de nuvem e o que é entregue pelo desenvolvedor ao usuário final.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Recebe SaaS e entrega PaaS."
+   },
+   {
+    "letra": "B",
+    "texto": "Recebe SaaS e entrega IaaS."
+   },
+   {
+    "letra": "C",
+    "texto": "Recebe PaaS e entrega SaaS."
+   },
+   {
+    "letra": "D",
+    "texto": "Recebe PaaS e entrega IaaS."
+   },
+   {
+    "letra": "E",
+    "texto": "Recebe IaaS e entrega IaaS."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-26",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.7
+   },
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha a entrega de um laboratório (SaaS) como microsserviços na nuvem, onde cada aluno terá um espaço dedicado de memória, processamento, e poderá abrir uma interface Web e rodar códigos em Python. O espaço individual de cada aluno será criado a partir de uma mesma imagem.\n\nAssinale a opção que apresenta a plataforma de entrega na nuvem para atender a essa demanda.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Big Query."
+   },
+   {
+    "letra": "B",
+    "texto": "Azure Cosmos DB."
+   },
+   {
+    "letra": "C",
+    "texto": "Azure Kubernetes."
+   },
+   {
+    "letra": "D",
+    "texto": "Amazon Simple Storage Service."
+   },
+   {
+    "letra": "E",
+    "texto": "Amazon Quantum Solutions Lab."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-52",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um administrador de redes administra um computador que executa o Windows Server 2016 e é utilizado por uma dezena de usuários.\n\nO computador está associado a um domínio com Active Directory, todos os usuários são membros do grupo Administradores e cada usuário tem uma conta do Active Directory. O administrador possui uma planilha Excel que contém informações e gráficos que são considerados confidenciais.\n\nAssinale a opção que apresenta a ação a ser executada para assegurar que ele será o único usuário que abrirá o documento.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Alterar as permissões NTFS."
+   },
+   {
+    "letra": "B",
+    "texto": "Definir uma nova política de cotas."
+   },
+   {
+    "letra": "C",
+    "texto": "Remover permissões de compartilhamento."
+   },
+   {
+    "letra": "D",
+    "texto": "Configurar o sistema de arquivos criptografados."
+   },
+   {
+    "letra": "E",
+    "texto": "Copiar o arquivo para uma máquina virtual com Hypervisor-V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-53",
+  "topicos": [
+   {
+    "id": "windows-server-servicos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista de redes administra um computador que executa o Windows Server 2012 e ele necessita dividir o escopo do DHCP entre dois servidores DHCP independentes.\n\nA divisão recomendada pela Microsoft é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "100/0."
+   },
+   {
+    "letra": "B",
+    "texto": "90/10."
+   },
+   {
+    "letra": "C",
+    "texto": "70/30."
+   },
+   {
+    "letra": "D",
+    "texto": "60/40."
+   },
+   {
+    "letra": "E",
+    "texto": "50/50."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-54",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um administrador de redes finalizou a instalação completa do Linux CentOS 8 em uma máquina nova. No entanto, ele verificou que o serviço de firewall, que estava habilitado para ser ativado automaticamente, não está executando.\n\nPara iniciar daemon, ele deverá executar o(s) seguinte(s) comando(s) como root:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "systemctl start firewall"
+   },
+   {
+    "letra": "B",
+    "texto": "systemctl rerun firewall"
+   },
+   {
+    "letra": "C",
+    "texto": "systemctl start firewalld\nsystemctl enable firewalld"
+   },
+   {
+    "letra": "D",
+    "texto": "systemctl start firewall --flush\nsystemctl enable firewall –fullsecurity"
+   },
+   {
+    "letra": "E",
+    "texto": "systemctl rerun firewalld --reload\nsystemctl enable firewalld --add-service=http --permanent\nsystemctl status firewalld"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-55",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao YaST do SUSE Linux Enterprise Server versão 15, analise as afirmativas a seguir.\n\nI. Pode ser utilizado para atualizar pacotes, configurar impressoras, modificar configurações de firewall, configurar um servidor FTP ou particionar um disco rígido.\n\nII. Possui duas interfaces gráficas: uma para uso com ambientes gráficos como KDE e GNOME e, outra, baseada em ncurses, para uso em sistemas com servidor X instalado.\n\nIII. A interface baseada em ncurses é leve, usa menos recursos e roda rápido mesmo em hardwares modestos. Analistas podem executá-la por meio de conexão SSH, para administrar sistemas remotos.\n\nEstá correto que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I e III, apenas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-59",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito dos produtos da Infraestrutura de Virtualização VMware, analise as afirmativas a seguir.\n\nI. Os produtos de gestão e automatização tem por objetivo gerenciar todos os recursos da infraestrutura virtual de forma automatizada e centralizada.\n\nII. Os produtos de virtualização auxiliam a monitoração e a alocação de recursos entre as máquinas virtuais.\n\nIII. Os produtos de infraestrutura virtual destinam-se a criar máquinas virtuais.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-60",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito da Consolidação de Servidores, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Ocupa maior espaço físico com servidores."
+   },
+   {
+    "letra": "B",
+    "texto": "Permite o isolamento dos servidores, diminuindo a taxa de utilização de servidores."
+   },
+   {
+    "letra": "C",
+    "texto": "Diminui a segurança em atividades de desenvolvimento de software."
+   },
+   {
+    "letra": "D",
+    "texto": "Garante maior segurança e maior disponibilidade dos serviços na rede."
+   },
+   {
+    "letra": "E",
+    "texto": "Tem a flexibilidade diminuída em decorrência da instalação de diversos ambientes em uma mesma máquina."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-61",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito da virtualização de máquinas, analise as afirmativas a seguir.\n\nI. É usada para distribuir a capacidade de processamento necessária para a execução dos trabalhos entre várias máquinas físicas.\n\nII. É usada para permitir a simulação de sistemas operacionais em uma máquina física.\n\nIII. Permite usar apenas um tipo de sistema operacional por máquina física.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-62",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa possui servidores de licenças de softwares e servidores de arquivos para cada departamento. Entretanto, com a expansão da empresa, a equipe de TI verificou que máquinas relativamente caras estão trabalhando abaixo da sua capacidade.\n\nComo solução, a equipe de TI decidiu adquirir uma máquina onde todos esses servidores foram instalados, em máquinas virtuais.\n\nA solução encontrada foi",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o particionamento de servidores."
+   },
+   {
+    "letra": "B",
+    "texto": "a desfragmentação de servidores."
+   },
+   {
+    "letra": "C",
+    "texto": "a consolidação de servidores."
+   },
+   {
+    "letra": "D",
+    "texto": "a formatação de servidores."
+   },
+   {
+    "letra": "E",
+    "texto": "a indexação de servidores."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-67",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia o fragmento a seguir.\n\n“A plataforma Docker usa uma arquitetura do tipo _____. O cliente Docker conversa com o daemon do Docker, que constrói, executa e distribui _____ Docker. O cliente e o daemon do Docker podem ser executados em um mesmo sistema ou se conectar um cliente do Docker a um daemon remoto. O cliente Docker e o daemon se comunicam usando _____ ou uma interface de redes.”\n\nAssinale a opção cujos itens completam corretamente as lacunas do fragmento acima, na ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "MVC – imagens – chamadas RPC ou bluetooth."
+   },
+   {
+    "letra": "B",
+    "texto": "thin client – contêineres – wireless ou bluetooth."
+   },
+   {
+    "letra": "C",
+    "texto": "serverless – componentes – chamadas MPI ou RPC."
+   },
+   {
+    "letra": "D",
+    "texto": "cliente-servidor – contêineres – API REST ou soquetes UNIX."
+   },
+   {
+    "letra": "E",
+    "texto": "mesh app and service – imagens – API RESTFULL ou wireless."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-68",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A plataforma Docker pode criar imagens automaticamente, executando as instruções de um arquivo Dockerfile.\n\nA primeira instrução presente em um Dockerfile é denominada",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ADD."
+   },
+   {
+    "letra": "B",
+    "texto": "RUN."
+   },
+   {
+    "letra": "C",
+    "texto": "FROM."
+   },
+   {
+    "letra": "D",
+    "texto": "EXPOSE."
+   },
+   {
+    "letra": "E",
+    "texto": "WORKDIR."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-69",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Docker Hub consiste em um índice e registro do Docker. Com relação ao registro do Docker, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Possui recursos avançados que incluem bugsnag, new relic e cors.\n\n( ) Suporta diferentes tipos de back-end de armazenamento de arquivos em nuvem ou sistema de arquivos local.\n\n( ) Armazena dados referentes às contas de usuários em banco de dados local.\n\nAs afirmativas são, na ordem apresentada, respectivamente",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – F."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-26",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com recursos de mobilidade cada vez mais disponíveis em notebooks e dispositivos semelhantes, é importante o cuidado com os dados armazenados.\n\nO Windows 11 fornece um recurso de criptografia para volumes inteiros, abordando as ameaças de roubo ou exposição de dispositivos perdidos, roubados ou desativados inadequadamente, mitigando o acesso não autorizado a dados.\n\nEsse recurso é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "BitLocker."
+   },
+   {
+    "letra": "B",
+    "texto": "Regedit."
+   },
+   {
+    "letra": "C",
+    "texto": "Mirroring."
+   },
+   {
+    "letra": "D",
+    "texto": "RAID."
+   },
+   {
+    "letra": "E",
+    "texto": "Defrag."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-27",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere as afirmativas a seguir sobre arquivos e pastas no sistema operacional Windows 11:\n\nI. Na Área de trabalho do Windows (desktop), e somente lá, é possível criar uma pasta e um arquivo com mesmo nome.\n\nII. Uma pasta pode apenas conter um limite de até 256 (2⁸) outras pastas ou no máximo 1024 (2¹⁰) arquivos.\n\nIII. Não é possível criar um arquivo cujo nome contenha o caractere ‘dois pontos’ (“:”).\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-57",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As tecnologias de contêiner têm sido amplamente empregadas em ambientes de nuvem, em especial para implantação de microsserviços em diferentes plataformas.\n\nCom relação às tecnologias de contêiner, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) O Docker é uma tecnologia de tempo de execução de contêineres que empacota o software em unidades dinâmicas e flexíveis.\n\n( ) Kubernetes é uma ferramenta de orquestração de contêineres para executar aplicações de nível de produção, sendo exclusiva para operação em grande escala por datacenters de nuvem.\n\n( ) O Docker pode executar e escalar um ou vários contêineres ao mesmo tempo, sendo a ferramenta mais adequada para gerenciando de um cluster de instâncias de computação realizando a programação da execução de contêineres no cluster com base nos recursos computacionais disponíveis e nos requisitos de recursos de cada contêiner.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-46",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A paginação é uma técnica de gerenciamento de memória comumente implementada em sistemas operacionais modernos.\n\nSobre a paginação, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O comprimento das páginas do sistema operacional pode mudar durante a execução de um programa."
+   },
+   {
+    "letra": "B",
+    "texto": "É necessário adicionar memória física na máquina para ampliar o espaço de endereçamento linear dos programas."
+   },
+   {
+    "letra": "C",
+    "texto": "Uma página lógica pode ser carregada em qualquer página física que esteja livre."
+   },
+   {
+    "letra": "D",
+    "texto": "Os programas que ocupam múltiplas páginas físicas causam a fragmentação externa da memória."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-47",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O sistema operacional Red Hat Enterprise Linux versão 7 oferece ferramentas utilitárias de linha de comando para gerenciar usuários e grupos.\n\nA ferramenta utilitária que valida a integridade dos usuários do sistema e respectivas informações de autenticação, verificando se todas as entradas em /etc/passwd e /etc/shadow possuem o formato adequado e contêm dados válidos é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "passwd."
+   },
+   {
+    "letra": "B",
+    "texto": "pwck."
+   },
+   {
+    "letra": "C",
+    "texto": "pwconv."
+   },
+   {
+    "letra": "D",
+    "texto": "pwd."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-10",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Ricardo adquiriu de um provedor as soluções de nuvem A, B e C, para a CVM. Os serviços da solução A replicam dados diretamente na solução B. A solução C não possui conectividade com as demais soluções. Todas as soluções atendem exclusivamente à CVM, porém as soluções A e C operam na Internet, enquanto a solução B opera na Intranet. Em relação ao modelo de implantação da arquitetura de nuvem, as soluções:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A, B e C são nuvens privadas;"
+   },
+   {
+    "letra": "B",
+    "texto": "A, B e C formam uma multicloud;"
+   },
+   {
+    "letra": "C",
+    "texto": "A, B e C formam uma nuvem híbrida;"
+   },
+   {
+    "letra": "D",
+    "texto": "A e C são nuvens públicas, enquanto B é nuvem privada;"
+   },
+   {
+    "letra": "E",
+    "texto": "A e B formam uma nuvem híbrida, enquanto C é nuvem privada."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-41",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um projeto de desenvolvimento de um sistema operacional voltado para aplicações críticas de tempo real, o analista Jony está avaliando diferentes métodos de Comunicação entre Processos (IPC) para garantir a máxima eficiência, confiabilidade e atendimento aos requisitos de tempo real. Considerando os desafios associados a esses sistemas, o método de IPC para sistemas de tempo real escolhido por Jony é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pipes anônimos;"
+   },
+   {
+    "letra": "B",
+    "texto": "semáforos;"
+   },
+   {
+    "letra": "C",
+    "texto": "filas de mensagens prioritárias;"
+   },
+   {
+    "letra": "D",
+    "texto": "memória compartilhada;"
+   },
+   {
+    "letra": "E",
+    "texto": "sockets de rede."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-42",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um sistema de gerenciamento de recursos de uma grande corporação de tecnologia, o analista Hop precisa resolver um problema de Starvation que afeta a distribuição equitativa de recursos computacionais entre vários processos críticos. Após uma análise profunda, Hop identifica que o algoritmo de escalonamento atual prioriza processos com requisitos de recursos mais altos, deixando processos com requisitos menores em espera indefinida. Para resolver esse problema, Hop propõe uma solução inovadora que reestrutura a lógica de alocação de recursos, garantindo que todos os processos recebam uma fatia justa de tempo de CPU, sem comprometer a eficiência global do sistema. Para resolver o problema de Starvation, Hop adotou a seguinte abordagem:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "implementação de um algoritmo de escalonamento Round-Robin, que distribui o tempo de CPU igualmente entre todos os processos, independentemente de seus requisitos de recursos;"
+   },
+   {
+    "letra": "B",
+    "texto": "criação de um sistema de prioridades dinâmicas, onde os processos que esperam há mais tempo têm sua prioridade aumentada gradualmente até que sejam atendidos;"
+   },
+   {
+    "letra": "C",
+    "texto": "adoção do algoritmo de escalonamento First-Come, First-Served (FCFS), garantindo que todos os processos sejam atendidos pela ordem de chegada, sem priorização baseada em requisitos de recursos;"
+   },
+   {
+    "letra": "D",
+    "texto": "desenvolvimento de um mecanismo de feedback que ajusta a alocação de recursos em tempo real, baseado na análise de uso de CPU e na previsão de demanda futura;"
+   },
+   {
+    "letra": "E",
+    "texto": "introdução de um sistema de cotas de recursos, onde cada processo recebe uma cota fixa, que pode ser ajustada manualmente conforme a necessidade."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-43",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A arquitetura de um computador define seu conjunto de instruções, modos de endereçamento e tipos de dados, enquanto a organização refere-se aos aspectos operacionais concretos do sistema. Com base nessa distinção, analise as afirmações a seguir sobre um hipotético computador X.\nI. O computador X utiliza uma arquitetura de conjunto de instruções complexas (CISC) que permite uma ampla variedade de modos de endereçamento.\nII. A organização do computador X inclui um pipeline de instruções de cinco estágios para aumentar a taxa de execução de instruções.\nIII. A organização do computador X é otimizada para computação em nuvem, utilizando uma matriz de processadores para processamento paralelo.\nCom base nessas afirmações, a opção que descreve uma característica que é estritamente parte da organização do computador X é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "suporte a uma ampla variedade de modos de endereçamento;"
+   },
+   {
+    "letra": "B",
+    "texto": "utilização de uma arquitetura CISC;"
+   },
+   {
+    "letra": "C",
+    "texto": "suporte a operações de ponto flutuante no conjunto de instruções;"
+   },
+   {
+    "letra": "D",
+    "texto": "implementação de um pipeline de instruções de cinco estágios;"
+   },
+   {
+    "letra": "E",
+    "texto": "otimização para computação em nuvem através de processamento paralelo."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-44",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista José está diante de um sistema operacional hipotético que implementa um modelo avançado de gerenciamento de processos. Esse modelo define cinco estados distintos pelos quais um processo pode passar durante seu ciclo de vida, além de incorporar mecanismos sofisticados para o escalonamento e a comunicação entre processos. Considerando esse cenário, José precisa resolver um problema complexo de deadlock que ocorreu devido a uma sequência específica de transições de estado e solicitações de recursos entre quatro processos distintos. Para entender e resolver esse problema, é fundamental que o analista compreenda os conceitos e estados de processo no contexto dos sistemas operacionais. Para resolver o problema de deadlock, a sequência dos estados de processo e os conceitos que o analista José deve considerar são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "criação (o processo é criado), pronto (aguarda pela alocação do processador), executando (o processo está sendo executado pelo processador), espera/bloqueado (o processo espera por algum evento ou recurso), terminado (o processo conclui sua execução). Deadlocks ocorrem quando processos em estado de espera/bloqueado mantêm recursos que outros processos estão tentando acessar, enquanto simultaneamente tentam acessar recursos mantidos por outros processos, criando um ciclo de dependência sem resolução;"
+   },
+   {
+    "letra": "B",
+    "texto": "executando (o processo está sendo executado pelo processador), pronto (aguarda pela alocação do processador), espera/bloqueado (o processo espera por algum evento ou recurso), criação (o processo é criado), terminado (o processo conclui sua execução). Deadlocks são resolvidos automaticamente pelo sistema operacional através de preempção regular dos processos;"
+   },
+   {
+    "letra": "C",
+    "texto": "pronto (aguarda pela alocação do processador), executando (o processo está sendo executado pelo processador), criação (o processo é criado), terminado (o processo conclui sua execução), espera/bloqueado (o processo espera por algum evento ou recurso). Deadlocks não são problemáticos em sistemas que implementam algoritmos de escalonamento baseados em prioridades;"
+   },
+   {
+    "letra": "D",
+    "texto": "espera/bloqueado (o processo espera por algum evento ou recurso), pronto (aguarda pela alocação do processador), executando (o processo está sendo executado pelo processador), criação (o processo é criado), terminado (o processo conclui sua execução). A detecção de deadlocks requer que o sistema operacional monitore o grafo de alocação de recursos para identificar ciclos de dependência;"
+   },
+   {
+    "letra": "E",
+    "texto": "terminado (o processo conclui sua execução), espera/bloqueado (o processo espera por algum evento ou recurso), pronto (aguarda pela alocação do processador), executando (o processo está sendo executado pelo processador), criação (o processo é criado). Em sistemas operacionais modernos, mecanismos de comunicação entre processos, como semáforos e monitores, são utilizados para prevenir e resolver deadlocks."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-47",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Enquanto trabalha na otimização de um sistema operacional de alta performance, a analista Jane se depara com o desafio de aprimorar o gerenciamento de memória dos processos em execução. Sua tarefa é analisar as áreas de memória de um processo e identificar estratégias para melhorar a eficiência e a performance do sistema. Considerando as funções específicas e características de cada área de memória de um processo, a melhor estratégia para otimizar o gerenciamento de memória é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "limitar o tamanho da Stack a um valor fixo e pequeno para todos os processos, a fim de forçar uma programação mais eficiente e evitar o uso excessivo de chamadas de função;"
+   },
+   {
+    "letra": "B",
+    "texto": "alocar um grande segmento de memória para o código de todos os processos, presumindo que mais espaço para código resultará em melhor performance;"
+   },
+   {
+    "letra": "C",
+    "texto": "implementar uma política de alocação de memória que ajuste dinamicamente o tamanho da Heap e da Stack com base no comportamento em tempo real dos processos;"
+   },
+   {
+    "letra": "D",
+    "texto": "manter a área de dados não inicializados (BSS) em um tamanho mínimo constante, independentemente das necessidades específicas do programa, para simplificar o gerenciamento de memória;"
+   },
+   {
+    "letra": "E",
+    "texto": "aumentar o espaço dedicado ao segmento de dados inicializados, supondo que isso automaticamente otimizará o acesso a variáveis globais e constantes."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-48",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando as técnicas avançadas de gerenciamento de memória e operações de entrada/saída (I/O), o analista Pedro é desafiado a otimizar o desempenho do sistema operacional de uma organização. A estratégia correta, escolhida por Pedro, que se alinha com os princípios apresentados para melhorar simultaneamente o gerenciamento de memória e a eficiência de I/O, sem comprometer o desempenho geral do sistema, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aumentar a frequência de operações de swapping para maximizar a disponibilidade de memória física;"
+   },
+   {
+    "letra": "B",
+    "texto": "implementar um esquema de alocação de memória fixa, dedicando partes específicas da memória para I/O exclusivo;"
+   },
+   {
+    "letra": "C",
+    "texto": "utilizar intensivamente o spooling de dispositivos de I/O para simular operações de E/S assíncronas em dispositivos que originalmente requerem operações síncronas;"
+   },
+   {
+    "letra": "D",
+    "texto": "integrar técnicas de memória virtual com paginação sob demanda, otimizando o uso da memória e o acesso a dispositivos de I/O;"
+   },
+   {
+    "letra": "E",
+    "texto": "priorizar o uso de interrupções de hardware para todas as operações de I/O, minimizando o uso de polling."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-51",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de sistemas computacionais, uma interrupção (IRQ - Interrupt Request) é um sinal enviado a um processador, indicando um evento que precisa de atenção imediata. Com base nessa definição, é correto afirmar, em relação ao funcionamento das interrupções, que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "uma IRQ pode ser gerada exclusivamente por dispositivos externos ao processador, como teclados e mouses, e nunca por software;"
+   },
+   {
+    "letra": "B",
+    "texto": "todas as IRQs têm a mesma prioridade, sendo tratadas na ordem exata em que são recebidas pelo processador, independentemente de sua fonte ou importância;"
+   },
+   {
+    "letra": "C",
+    "texto": "uma vez que uma IRQ é recebida, o processador imediatamente interrompe qualquer tarefa que esteja executando, sem salvar o estado atual da tarefa interrompida;"
+   },
+   {
+    "letra": "D",
+    "texto": "as IRQs são desnecessárias em sistemas operacionais modernos, pois eles possuem mecanismos alternativos que substituem a necessidade de interrupções;"
+   },
+   {
+    "letra": "E",
+    "texto": "as IRQs permitem que o processador seja alertado sobre eventos importantes, pausando temporariamente a execução do programa atual para tratar o evento, e, em seguida, restaurando o estado anterior do programa e continuando a execução de onde havia parado."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-52",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando os conceitos de paralelismo e multiprocessamento em sistemas de computação de alto desempenho, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a eficiência do sistema é inversamente proporcional ao número de processadores, ou seja, quanto mais processadores, menor a eficiência do sistema, devido ao aumento da complexidade de gerenciamento;"
+   },
+   {
+    "letra": "B",
+    "texto": "a eficiência do sistema pode ser melhorada até um certo ponto pelo aumento do número de processadores, mas está sujeita à Lei de Amdahl, que estabelece que há um limite para o quanto a performance pode ser aumentada através do paralelismo devido à fração de código que deve ser executada sequencialmente;"
+   },
+   {
+    "letra": "C",
+    "texto": "o multiprocessamento garante que todas as tarefas serão executadas em paralelo, eliminando a necessidade de qualquer execução sequencial e maximizando a eficiência do sistema;"
+   },
+   {
+    "letra": "D",
+    "texto": "em sistemas que implementam paralelismo e multiprocessamento, a eficiência é maximizada apenas quando cada processador executa uma única tarefa de cada vez, sem qualquer forma de troca de contexto ou multitarefa;"
+   },
+   {
+    "letra": "E",
+    "texto": "o uso de técnicas de paralelismo e multiprocessamento implica que não há necessidade de otimizações no código, pois a adição de mais processadores resolve automaticamente quaisquer problemas de desempenho."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-54",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Paulo está investigando um problema complexo de performance em um sistema operacional distribuído que utiliza um modelo de sistema de arquivos específico. Ele tem o objetivo de melhorar a eficiência no acesso e manipulação de dados nesse ambiente de alta disponibilidade. Nesse contexto, considerando os diferentes modelos de sistemas de arquivos e suas características, o sistema de arquivos analisado por Paulo é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "FAT32 (File Allocation Table 32);"
+   },
+   {
+    "letra": "B",
+    "texto": "NTFS (New Technology File System);"
+   },
+   {
+    "letra": "C",
+    "texto": "ext4 (Fourth Extended Filesystem);"
+   },
+   {
+    "letra": "D",
+    "texto": "HDFS (Hadoop Distributed File System);"
+   },
+   {
+    "letra": "E",
+    "texto": "APFS (Apple File System)."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-55",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de um sistema operacional que suporta execução paralela, o analista Léo é encarregado de otimizar um aplicativo que faz uso intensivo de threads. O aplicativo em questão tem experimentado tempos de resposta inconsistentes, suspeitando-se de uma ineficiência na forma como as threads são gerenciadas e escalonadas. Considerando um ambiente com múltiplos núcleos de CPU, para melhorar o desempenho do aplicativo, o analista Léo deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "incrementar o número de threads para igualar o número de núcleos de CPU disponíveis, partindo do princípio de que mais threads resultarão em melhor paralelismo e desempenho;"
+   },
+   {
+    "letra": "B",
+    "texto": "implementar um algoritmo de escalonamento de threads baseado em prioridades, onde threads que realizam operações críticas para o desempenho recebem maior prioridade;"
+   },
+   {
+    "letra": "C",
+    "texto": "forçar todas as threads a executarem em um único núcleo para evitar a sobrecarga associada à troca de contexto entre diferentes núcleos;"
+   },
+   {
+    "letra": "D",
+    "texto": "utilizar um modelo de programação baseado em eventos em vez de threads, eliminando a necessidade de gerenciamento de threads;"
+   },
+   {
+    "letra": "E",
+    "texto": "reduzir a prioridade do processo do aplicativo no gerenciador de tarefas do sistema operacional para que outros processos possam ser executados com maior eficiência, partindo do princípio de que isso indiretamente melhorará o desempenho do aplicativo multithreaded ao otimizar o uso geral de recursos do sistema."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-56",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de processadores modernos que implementam técnicas como execução fora de ordem e especulativa, o ciclo de execução de instruções se torna mais complexo. Considerando essas técnicas avançadas, a opção que descreve um aspecto do processo de execução de instruções que é fundamental para otimizar o desempenho do processador, mantendo a precisão dos resultados, está corretamente descrito em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o processador executa instruções estritamente na ordem em que aparecem no programa, sem considerar a possibilidade de dependências de dados entre instruções subsequentes;"
+   },
+   {
+    "letra": "B",
+    "texto": "antes de buscar instruções na memória, o processador sempre espera a conclusão da execução de todas as instruções anteriores, garantindo a execução sequencial para minimizar erros de previsão de salto;"
+   },
+   {
+    "letra": "C",
+    "texto": "o processador utiliza uma unidade de previsão de salto para executar instruções especulativamente, antes da confirmação de que essas instruções precisam ser executadas, revertendo alterações se a especulação estiver incorreta;"
+   },
+   {
+    "letra": "D",
+    "texto": "as instruções são decodificadas em uma ordem fixa e armazenadas em um buffer até que todos os operandos estejam disponíveis, momento no qual o processador interrompe todas as outras operações para executar essa instrução;"
+   },
+   {
+    "letra": "E",
+    "texto": "para cada instrução, o processador primeiro atualiza o contador de programa e, em seguida, executa uma análise completa do código do programa para identificar possíveis otimizações de execução antes de proceder à busca de instruções."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-57",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um sistema operacional, diversos algoritmos de alocação de memória são empregados para gerenciar eficientemente o espaço de memória disponível. Nesse contexto, o algoritmo de alocação de memória que soluciona o problema da fragmentação externa, ao escolher o menor espaço adequado para a alocação, é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "First Fit;"
+   },
+   {
+    "letra": "B",
+    "texto": "Best Fit;"
+   },
+   {
+    "letra": "C",
+    "texto": "Worst Fit;"
+   },
+   {
+    "letra": "D",
+    "texto": "Next Fit;"
+   },
+   {
+    "letra": "E",
+    "texto": "Quick Fit."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-58",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O estagiário Bebeto, durante um treinamento, constatou que a primeira implementação de memória virtual foi realizada no início da década de 1960, no sistema Atlas, desenvolvido na Universidade de Manchester (Kilburn, 1962). Atualmente, a maioria dos sistemas implementa memória virtual, com exceção de alguns sistemas operacionais de supercomputadores. Nesse contexto, Bebeto pode concluir, em relação à funcionalidade da memória virtual dentro de um sistema operacional contemporâneo, que ela:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é empregada primordialmente para acelerar a execução direta de instruções na unidade de processamento central (CPU), eliminando a necessidade de armazenamento secundário durante a execução de programas;"
+   },
+   {
+    "letra": "B",
+    "texto": "é uma técnica projetada para reduzir propositadamente a capacidade de memória RAM física acessível pelo sistema, com o intuito de otimizar a alocação de recursos e melhorar a eficiência do sistema por meio de uma gestão de memória mais restritiva;"
+   },
+   {
+    "letra": "C",
+    "texto": "se baseia na utilização de espaço em dispositivos de armazenamento secundário, como discos rígidos, para simular uma capacidade de memória RAM mais extensa, possibilitando assim a execução de programas que excedem o tamanho da memória física disponível;"
+   },
+   {
+    "letra": "D",
+    "texto": "é uma tecnologia obsoleta, visto que os sistemas operacionais modernos dependem de armazenamento secundário para todas as operações de memória;"
+   },
+   {
+    "letra": "E",
+    "texto": "é aplicada ao armazenamento e acesso de dados via soluções de cloud computing, eliminando a necessidade de armazenamento local ao prover um acesso ininterrupto e remoto a recursos de memória virtualizados."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ }
+]

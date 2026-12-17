@@ -1,0 +1,230 @@
+{
+  "fgv-alema-2023-analista-suporte-rede-59": [
+    {"p": "Qual atributo HTML impede editar um input, mas ainda o envia no formulário?", "o": ["readonly", "disabled", "required"], "porque": "disabled também bloqueia a edição, mas o campo não é enviado."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-60": [
+    {"p": "No CSS, com mesma especificidade, qual regra vence?", "o": ["A declarada por último", "A declarada primeiro", "A de cor mais escura"], "porque": "Na cascata, empate de especificidade é decidido pela ordem."}
+  ],
+  "fgv-alema-2023-analista-sistemas-33": [
+    {"p": "Na APF, grupo lógico de dados mantido dentro da fronteira da aplicação é o quê?", "o": ["ALI", "AIE", "Entrada Externa"], "porque": "AIE é mantido fora, por outra aplicação."}
+  ],
+  "fgv-alema-2023-analista-sistemas-34": [
+    {"p": "Qual padrão separa abstração da implementação para variarem independentemente?", "o": ["Bridge", "Memento", "Abstract Factory"], "porque": "Bridge é estrutural e desacopla as duas hierarquias."}
+  ],
+  "fgv-alema-2023-analista-sistemas-35": [
+    {"p": "Qual diagrama UML modela workflows e processos de negócio?", "o": ["Atividades", "Implantação", "Objetos"], "porque": "Atividades = fluxo; implantação = layout físico; objetos = instantâneo."}
+  ],
+  "fgv-alema-2023-analista-sistemas-36": [
+    {"p": "Quais são as fases do Processo Unificado?", "o": ["Concepção, Elaboração, Construção, Transição", "Requisitos, Análise, Projeto, Testes", "Planejar, Executar, Verificar, Agir"], "porque": "Requisitos/Análise são disciplinas; PDCA é outro ciclo."}
+  ],
+  "fgv-alema-2023-analista-sistemas-38": [
+    {"p": "Qual a função do UDDI?", "o": ["Registro para publicar e descobrir serviços", "Transferir arquivos", "Renderizar XML no navegador"], "porque": "UDDI é o diretório dos web services."}
+  ],
+  "fgv-alema-2023-analista-sistemas-40": [
+    {"p": "No JPA, uma classe @MappedSuperclass gera tabela própria?", "o": ["Não, seus campos vão para as filhas", "Sim, uma tabela compartilhada", "Sim, além das tabelas filhas"], "porque": "Campos, inclusive @Id, são copiados para as tabelas das entidades filhas."}
+  ],
+  "fgv-alema-2023-analista-sistemas-41": [
+    {"p": "No ciclo de vida do servlet, qual método roda a cada requisição?", "o": ["service()", "init()", "destroy()"], "porque": "init() uma vez, antes; service() por requisição; destroy() no fim."}
+  ],
+  "fgv-alema-2023-analista-sistemas-43": [
+    {"p": "Como se escreve um comentário em XML?", "o": ["<!-- texto -->", "/* texto */", "// texto"], "porque": "Mesma forma do HTML; /* */ e // são de C, Java, CSS."}
+  ],
+  "fgv-alema-2023-analista-sistemas-44": [
+    {"p": "Em Java, qual modificador impede alterar um atributo após a atribuição?", "o": ["final", "volatile", "static"], "porque": "volatile trata visibilidade entre threads, não imutabilidade."}
+  ],
+  "fgv-alema-2023-analista-sistemas-57": [
+    {"p": "Quais pacotes compõem a API Portlet 3.0?", "o": ["javax.portlet, .annotations e .filter", "java.portlet, .flag e .filter", "javax.portlet, .rss e .flags"], "porque": "JSR 362 usa javax.portlet, javax.portlet.annotations e javax.portlet.filter."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-34": [
+    {"p": "Quantos bytes o UTF-8 usa por caractere?", "o": ["De 1 a 4", "Sempre 2", "Sempre 1"], "porque": "Cobre todo o Unicode e os 128 primeiros códigos são iguais ao ASCII."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-43": [
+    {"p": "Em JavaScript, qual o escopo de uma variável declarada com let?", "o": ["Bloco", "Função", "Global"], "porque": "var tem escopo de função e vaza do bloco; let não pode ser redeclarado no bloco."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-44": [
+    {"p": "Como ordenar o array fruits em JavaScript?", "o": ["fruits.sort()", "array.sort(fruits)", "sort(fruits)"], "porque": "sort() é método do próprio array."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-45": [
+    {"p": "Em Python, n e N são a mesma variável?", "o": ["Não, Python diferencia maiúsculas", "Sim, Python ignora caixa", "Só dentro de funções"], "porque": "Usar N quando só n existe gera NameError."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-46": [
+    {"p": "Em Python, range(início, fim, passo) inclui o valor final?", "o": ["Não, nunca", "Sim, sempre", "Só com passo negativo"], "porque": "range(-1, -10, -1) vai de -1 a -9."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-47": [
+    {"p": "O Node.js manipula arquivos de qual máquina?", "o": ["Do servidor", "Do cliente", "De ambas"], "porque": "Node é JavaScript no servidor, assíncrono; o módulo fs atua no servidor."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-48": [
+    {"p": "Qual seletor CSS pega elementos com class=\"xpto\"?", "o": [".xpto", "#xpto", "xpto"], "porque": ". = classe; # = id; nome puro = elemento."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-49": [
+    {"p": "Qual elemento HTML guarda os metadados da página?", "o": ["<head>", "<body>", "<!DOCTYPE html>"], "porque": "<head> tem title, meta e link; <body> tem o conteúdo visível."}
+  ],
+  "fgv-mpsc-2022-analista-ti-41": [
+    {"p": "Na conversão de hexadecimal para binário, cada dígito hexa vira quantos bits?", "o": ["4", "8", "2"], "porque": "16 = 2^4; 1000 hexa = 0001 0000 0000 0000."}
+  ],
+  "fgv-mpsc-2022-analista-ti-43": [
+    {"p": "Em C#, como se declara propriedade autoimplementada?", "o": ["{ get; set; }", "{ get(); set(); }", "{ <- get; set -> }"], "porque": "O compilador cria o campo oculto automaticamente."}
+  ],
+  "fgv-mpsc-2022-analista-ti-44": [
+    {"p": "O seletor CSS [teste] seleciona por quê?", "o": ["Atributo", "Classe", "Id"], "porque": ". = classe, # = id, [atr] = atributo, * = todos."}
+  ],
+  "fgv-mpsc-2022-analista-ti-47": [
+    {"p": "Em Python, o que retorna L[::-1]?", "o": ["A lista invertida", "A lista vazia", "Só o último elemento"], "porque": "Fatiamento com passo -1 percorre de trás para frente."}
+  ],
+  "fgv-mpsc-2022-analista-ti-49": [
+    {"p": "Qual tag HTML referencia uma folha de estilos externa?", "o": ["<link>", "<include>", "<ref>"], "porque": "<link rel=\"stylesheet\" href=\"...\"> no head; @import é regra CSS."}
+  ],
+  "fgv-mpsc-2022-analista-ti-51": [
+    {"p": "Em JavaScript, map() altera o array original?", "o": ["Não, cria um novo array", "Sim, sobrescreve", "Sim, e retorna null"], "porque": "map devolve novo array com os resultados."},
+    {"p": "Quanto vale x << 2 para inteiros?", "o": ["x * 4", "x / 4", "x + 2"], "porque": "Deslocar n bits à esquerda multiplica por 2^n."}
+  ],
+  "fgv-mpsc-2022-analista-ti-52": [
+    {"p": "O que getElementById recebe como argumento?", "o": ["Só o id, sem #", "Um seletor CSS com #", "O caminho do elemento"], "porque": "É método de document e recebe o id puro."}
+  ],
+  "fgv-mpsc-2022-analista-ti-68": [
+    {"p": "Na máquina de estados UML, como descrever comportamentos entry/do/exit?", "o": ["Por atividades", "Por casos de uso", "Por eventos de transição"], "porque": "Comportamentos do estado podem ser expressos em diagramas de atividades."}
+  ],
+  "fgv-mpsc-2022-analista-ti-69": [
+    {"p": "Qual modelo lida com requisitos instáveis e dá pouca prioridade à documentação?", "o": ["Prototipagem", "Cascata", "Espiral"], "porque": "Protótipos validam requisitos incertos; cascata e espiral documentam muito."}
+  ],
+  "fgv-mpsc-2022-analista-ti-70": [
+    {"p": "Na APF, a fronteira da aplicação é definida por qual visão?", "o": ["A do usuário", "A técnica, por camadas", "A do esforço de desenvolvimento"], "porque": "A fronteira separa interno e externo sob a ótica do usuário."}
+  ],
+  "fgv-mpsc-2022-analista-ti-71": [
+    {"p": "O que a descrição de um web service precisa trazer para ser usada?", "o": ["Operações, parâmetros e tipos", "Só os namespaces", "A semântica completa do negócio"], "porque": "A assinatura do serviço é o essencial para consumi-lo."}
+  ],
+  "fgv-mpsc-2022-analista-ti-72": [
+    {"p": "Em SOA, qual recurso detecta tráfego anômalo como DoS entre serviços?", "o": ["Monitoramento de mensagens", "Orquestração", "Coreografia"], "porque": "Acompanhar mensagens revela padrões de inundação."}
+  ],
+  "fgv-mpsc-2022-analista-ti-74": [
+    {"p": "No WSDL, operação com input seguido de output é de que tipo?", "o": ["Request-response", "One-way", "Solicit-response"], "porque": "One-way: só input; notification: só output; solicit-response: output, depois input."}
+  ],
+  "fgv-mpsc-2022-analista-ti-77": [
+    {"p": "Testar se uma função isolada retorna a saída esperada é qual teste?", "o": ["Unidade", "Integração", "Ponta a ponta"], "porque": "Integração verifica componentes juntos; E2E, o fluxo completo."}
+  ],
+  "fgv-mpsc-2022-analista-ti-80": [
+    {"p": "Qual especificação cria contexto de segurança reutilizável entre várias mensagens SOAP?", "o": ["WS-SecureConversation", "WS-MetadataExchange", "WS-MakeConnection"], "porque": "Estende o WS-Security com token compartilhado entre mensagens."}
+  ],
+  "fgv-tjdft-2022-analista-dados-39": [
+    {"p": "Mensagens SOAP enviadas via POST são armazenadas em cache pelo navegador?", "o": ["Não", "Sim, sempre", "Só as em JSON"], "porque": "SOAP é sempre XML e usa POST, que não é cacheado."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-26": [
+    {"p": "Qual estrutura segue LIFO, usada em desfazer/refazer?", "o": ["Pilha", "Fila", "Tabela hash"], "porque": "Pilha = último a entrar, primeiro a sair; fila é FIFO."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-27": [
+    {"p": "Qual algoritmo guarda uma chave e desloca os maiores à direita para inseri-la?", "o": ["Insertion Sort", "Bubble Sort", "Selection Sort"], "porque": "O prefixo ordenado cresce a cada passo."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-28": [
+    {"p": "Em Java, a subclasse acessa diretamente atributos private da superclasse?", "o": ["Não", "Sim", "Só com @Override"], "porque": "O acesso é via getters/setters: encapsulamento."},
+    {"p": "Java permite herança múltipla de classes?", "o": ["Não", "Sim", "Só de classes abstratas"], "porque": "Java só tem herança simples de classes."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-31": [
+    {"p": "No GitLab CI, qual seção decide se o pipeline inteiro é criado?", "o": ["workflow:rules", "stages", "default"], "porque": "Ex.: rodar só em push de tag com if: $CI_COMMIT_TAG."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-33": [
+    {"p": "Trazer a segurança para o início do desenvolvimento é chamado de quê?", "o": ["Shift left", "Bug bounty", "Auditabilidade"], "porque": "Shift left antecipa segurança e testes no ciclo."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-34": [
+    {"p": "Qual especificação protege mensagens SOAP com assinatura, criptografia e tokens?", "o": ["WS-Security", "WS-Addressing", "WS-ReliableMessaging"], "porque": "Tokens como UsernameToken, X.509 e SAML são do WS-Security."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-35": [
+    {"p": "Mensagens autodescritivas e manipulação por representações são qual restrição REST?", "o": ["Interface uniforme", "Cliente-servidor", "Sistema em camadas"], "porque": "Interface uniforme permite que clientes evoluam de forma independente."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-36": [
+    {"p": "Testar o fluxo completo em ambiente semelhante ao do usuário é qual teste?", "o": ["Ponta a ponta (E2E)", "Unitário", "Regressão visual"], "porque": "Regressão visual compara capturas de tela; unitário isola partes."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-40": [
+    {"p": "No atributo onclick, o que this referencia?", "o": ["O próprio elemento clicado", "O objeto window", "O documento inteiro"], "porque": "onclick=\"this.innerHTML=...\" altera o próprio botão."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-43": [
+    {"p": "Em Python, qual é o construtor da classe e seu primeiro parâmetro?", "o": ["__init__, com self", "init, sem self", "new, com args"], "porque": "__init__ inicializa o objeto e recebe self primeiro."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-44": [
+    {"p": "Em PHP, qual operador acessa método de objeto?", "o": ["->", ".", "::"], "porque": "Em PHP o ponto concatena strings."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-45": [
+    {"p": "Em PHP com strict_types=1, passar float a parâmetro int gera o quê?", "o": ["TypeError", "Conversão silenciosa", "Aviso e truncamento"], "porque": "Modo estrito proíbe coerção de tipos escalares."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-29": [
+    {"p": "Qual protocolo garante desfecho comum em transação distribuída?", "o": ["Two-phase commit", "DDE", "Liveness"], "porque": "Fase 1 prepara e vota; fase 2 confirma ou aborta em todos."}
+  ],
+  "fgv-trt13-2022-analista-ti-31": [
+    {"p": "No Node, um listener removido durante o emit ainda roda nesse emit?", "o": ["Sim, a remoção vale no próximo", "Não, sai na hora", "Só se for o último"], "porque": "emit percorre uma cópia da lista de listeners."}
+  ],
+  "fgv-trt13-2022-analista-ti-32": [
+    {"p": "Em jQuery, $('.title') seleciona o quê?", "o": ["Elementos com classe title", "Elemento com id title", "Elementos <title>"], "porque": "jQuery usa seletores CSS: . classe, # id, nome = tag."}
+  ],
+  "fgv-trt13-2022-analista-ti-33": [
+    {"p": "No JSF/PrimeFaces, qual atributo impede o componente de ser renderizado?", "o": ["rendered=\"false\"", "disabled=\"true\"", "visible=\"false\""], "porque": "disabled só bloqueia edição; rendered é comum a todos os componentes JSF."}
+  ],
+  "fgv-trt13-2022-analista-ti-34": [
+    {"p": "No POM do Maven, como se referencia uma propriedade?", "o": ["${nome.da.propriedade}", "%nome%", "#(nome)"], "porque": "Ex.: ${project.basedir}; %var% é do Windows."}
+  ],
+  "fgv-trt13-2022-analista-ti-35": [
+    {"p": "No JPA, como mapear pelo getter numa entidade com acesso FIELD?", "o": ["@Access(AccessType.PROPERTY) no getter", "@Basic(field=...) no campo", "@Access(AccessType.FIELD) no getter"], "porque": "PROPERTY faz a JPA usar o getter; @Column define a coluna."}
+  ],
+  "fgv-trt13-2022-analista-ti-36": [
+    {"p": "Repetir a mesma requisição deixar o mesmo estado que uma só é ser o quê?", "o": ["Idempotente", "Seguro", "Full-duplex"], "porque": "PUT é idempotente mas não seguro: altera estado na primeira vez."}
+  ],
+  "fgv-trt13-2022-analista-ti-37": [
+    {"p": "O git push envia mudanças não commitadas?", "o": ["Não, só commits", "Sim, tudo", "Só arquivos no stage"], "porque": "add prepara local; commit grava local; push envia commits."},
+    {"p": "O git pull resolve conflitos sozinho?", "o": ["Não, o usuário resolve", "Sim, sempre", "Sim, descartando o local"], "porque": "pull = fetch + merge, e o merge pode gerar conflitos."}
+  ],
+  "fgv-trt13-2022-analista-ti-49": [
+    {"p": "Em qual pacote do Mockito ficam os erros de verificação?", "o": ["org.mockito.exceptions.verification", "org.mockito.invocation.listeners", "org.mkt.verification"], "porque": "Ex.: WantedButNotInvoked, lançada quando um verify falha."}
+  ],
+  "fgv-trt16-2022-analista-ti-41": [
+    {"p": "O seletor CSS p.centro seleciona o quê?", "o": ["Elementos <p> com classe centro", "Elemento com id p", "Classe chamada p.centro"], "porque": "elemento.classe restringe a classe àquele elemento."}
+  ],
+  "fgv-trt16-2022-analista-ti-43": [
+    {"p": "A classe jumbotron pertence a qual framework?", "o": ["Bootstrap", "Angular Material", "Spring Boot"], "porque": "Componente clássico do Bootstrap 3 e 4 para destaque."}
+  ],
+  "fgv-trt16-2022-analista-ti-45": [
+    {"p": "No http.createServer do Node, quando o callback é executado?", "o": ["A cada requisição", "Só em erro", "Uma vez, na criação"], "porque": "Recebe req (IncomingMessage) e res (ServerResponse)."}
+  ],
+  "fgv-trt16-2022-analista-ti-46": [
+    {"p": "Qual a diferença entre continue e break em laços?", "o": ["continue pula a iteração; break encerra", "continue encerra; break pula", "Ambos encerram o laço"], "porque": "continue vai para a próxima volta; break sai do laço."}
+  ],
+  "fgv-trt16-2022-analista-ti-47": [
+    {"p": "Em JavaScript, quais estruturas o for...of percorre?", "o": ["Iteráveis: string, array, Set, Map", "Só arrays", "Qualquer objeto literal"], "porque": "Objeto comum não é iterável; {10,12,14} nem é sintaxe válida."}
+  ],
+  "fgv-trt16-2022-analista-ti-48": [
+    {"p": "Deslocar x em n bits à esquerda equivale a quê?", "o": ["x * 2^n", "x / 2^n", "x + n"], "porque": "Vale também para negativos: -100 << 5 = -3200."}
+  ],
+  "fgv-trt16-2022-analista-ti-56": [
+    {"p": "Em que formatos o Swagger Editor salva a especificação?", "o": ["YAML e JSON", "XML e JSON", "Só XML"], "porque": "Roda online ou local, com painel de edição e visualização."}
+  ],
+  "fgv-trt16-2022-analista-ti-57": [
+    {"p": "DevOps recomenda automatizar o quê?", "o": ["O máximo possível", "Só tarefas críticas", "Só o deploy"], "porque": "Testes integrados ao pipeline e automação ampla são centrais."}
+  ],
+  "fgv-trt16-2022-analista-ti-59": [
+    {"p": "Quais especificações o SwaggerHub suporta para definir APIs?", "o": ["OpenAPI e AsyncAPI", "Só WSDL", "Só GraphQL"], "porque": "É plataforma colaborativa central de design de APIs."}
+  ],
+  "fgv-trt16-2022-analista-ti-61": [
+    {"p": "Quais subprojetos compõem o JUnit 5?", "o": ["Platform, Jupiter e Vintage", "Maven, Eclipse e Jupiter", "Gradle, Mockito e Vintage"], "porque": "Vintage roda testes JUnit 3/4; Jupiter é o novo modelo."}
+  ],
+  "fgv-trt16-2022-analista-ti-74": [
+    {"p": "Qual operador faz XOR bit a bit em Java/JavaScript?", "o": ["^", "|", "&"], "porque": "9 ^ 5 = 1001 XOR 0101 = 1100 = 12."}
+  ],
+  "fgv-trt16-2022-analista-ti-75": [
+    {"p": "Em JSON, como se escrevem true, false e null?", "o": ["Em minúsculas", "Em maiúsculas", "Entre aspas"], "porque": "RFC 8259: array [ ], objeto { }, strings com aspas duplas."}
+  ],
+  "fgv-trt16-2022-analista-ti-76": [
+    {"p": "No JPA, qual anotação mapeia coleção de valores simples em tabela separada?", "o": ["@ElementCollection", "@Embedded", "@CollectionAttribute"], "porque": "@Embedded embute objeto na mesma tabela."}
+  ],
+  "fgv-trt16-2022-analista-ti-77": [
+    {"p": "Qual comando Git mostra arquivos modificados, preparados e não rastreados?", "o": ["git status", "git fetch", "git remote"], "porque": "fetch baixa do remoto; remote gerencia remotos."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-65": [
+    {"p": "Em JavaScript, string vazia, null e undefined são truthy ou falsy?", "o": ["Falsy", "Truthy", "Só null é falsy"], "porque": "Falsy: false, 0, -0, 0n, '', null, undefined, NaN."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-66": [
+    {"p": "Qual padrão cria famílias de objetos relacionados sem especificar classes concretas?", "o": ["Abstract Factory", "Builder", "Template Method"], "porque": "Builder monta um objeto complexo passo a passo."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-67": [
+    {"p": "Integrar código na linha principal com frequência para evitar merges grandes é o quê?", "o": ["Integração Contínua", "Implantação contínua", "Monitoramento"], "porque": "Integrar tarde gera fusões complexas."}
+  ],
+  "fgv-tcepe-2025-analista-ti-62": [
+    {"p": "Qual teste procura erros nas interfaces entre unidades combinadas?", "o": ["Integração", "Regressão", "Unitário"], "porque": "Regressão reexecuta testes após mudanças."}
+  ]
+}

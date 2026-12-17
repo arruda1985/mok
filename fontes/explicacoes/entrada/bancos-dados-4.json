@@ -1,0 +1,626 @@
+[
+ {
+  "id": "fgv-tcees-2023-auditor-ti-67",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ana está desenvolvendo um banco de dados analítico a partir da integração de dados do sistema de pagamento com o sistema de gestão de pessoal. No sistema de pagamento, os colaboradores são identificados pelo CPF. No sistema de gestão de pessoal, os colaboradores são identificados pelas iniciais do seu nome concatenadas com sua data de nascimento. Ana sabe que essas chaves primárias naturais apresentam diversas desvantagens e riscos para um ambiente de análise de dados integrados, como seu reuso e alteração de regras de composição, além de questões de desempenho.\n\nCom isso, para carregar os dados no banco de dados analítico, Ana desenvolveu um ETL que substituiu as chaves naturais dos sistemas por uma chave artificial contendo inteiros simples sequenciais, utilizando uma:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Composite key;"
+   },
+   {
+    "letra": "B",
+    "texto": "Foreing key;"
+   },
+   {
+    "letra": "C",
+    "texto": "Surrogate key;"
+   },
+   {
+    "letra": "D",
+    "texto": "Business Key;"
+   },
+   {
+    "letra": "E",
+    "texto": "Production key."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-11",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um sistema para inteligência de negócios tem por base ferramentas de suporte à decisão que focam em prover um ambiente voltado para informações analíticas em vez de informações transacionais (transações de negócio).\n\nAssinale a opção que apresenta apenas exemplos de informações analíticas.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Um ingresso de cinema / Projeção de vendas para o próximo trimestre."
+   },
+   {
+    "letra": "B",
+    "texto": "Estatísticas de vendas por estado / Tendências no mercado de seguros."
+   },
+   {
+    "letra": "C",
+    "texto": "Registro de venda de um remédio na farmácia / Um comprovante de compra de remédio."
+   },
+   {
+    "letra": "D",
+    "texto": "Um registro de venda de cerveja e fralda / Relatório de análise de carrinho de vendas."
+   },
+   {
+    "letra": "E",
+    "texto": "Estatísticas de vendas no mesmo carrinho (basket analysis) / Um bilhete de passagem aérea."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-12",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em relação às diferenças de características técnicas entre um banco de dados planejado para lidar com informações transacionais (operações do dia a dia de uma empresa) e um Data Warehouse, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a normalização é essencial em um Data Warehouse, sobretudo no modelo dimensional estrela, de forma a evitar dados redundantes."
+   },
+   {
+    "letra": "B",
+    "texto": "os processos analíticos normalmente usam uma pequena parcela de dados, reservando grandes porções de dados aos processos transacionais."
+   },
+   {
+    "letra": "C",
+    "texto": "a questão de redundância de dados não é problema para o modelo dimensional (estrela), pois a normalização não é relevante entre fatos e dimensões."
+   },
+   {
+    "letra": "D",
+    "texto": "os dados transacionais são acessados raramente, ao passo que os dados em um Data Warehouse são acessados frequentemente para o funcionamento operacional de uma empresa."
+   },
+   {
+    "letra": "E",
+    "texto": "os dados salvos em um Data Warehouse são constantemente atualizados por meio de operações de UPDATE, ao passo que os dados transacionais recebem apenas novos registros (INSERT) e pedidos de leitura (SELECT)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-13",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que apresenta uma diferença funcional entre um banco de dados planejado para lidar com informações transacionais (operações do dia a dia da empresa) e um Data Warehouse.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A finalidade de um banco de dados transacional é ser orientado para uma aplicação de negócio, e a de um Data Warehouse é ser orientado para um assunto de análise."
+   },
+   {
+    "letra": "B",
+    "texto": "Um Data Warehouse é usado por todos os tipos de colaboradores em uma empresa, e um banco de dados transacional é usado apenas por gestores."
+   },
+   {
+    "letra": "C",
+    "texto": "Um Data Warehouse deve ser orientado para uma aplicação de negócio, e um banco de dados transacional deve ser orientado para um assunto de análise."
+   },
+   {
+    "letra": "D",
+    "texto": "A finalidade de um banco de dados transacional e de um Data Warehouse é a mesma: ser orientada para um assunto específico de análise."
+   },
+   {
+    "letra": "E",
+    "texto": "Um Data Warehouse e um banco de dados transacional são igualmente utilizados por todos os colaboradores em uma empresa no nível operacional."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-14",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Avalie se os componentes de um Data Warehouse incluem:\n\nI. Sistemas de origem.\n\nII. Infraestrutura de ETL (Extraction-transformation-load).\n\nIII. Data Warehouse.\n\nIV. Aplicações de Front-end para o usuário final.\n\nEstão corretos os itens",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III e IV, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I, II e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II, III e IV, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II, III e IV."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-15",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   },
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma rede de lojas de departamentos planeja configurar uma tabela de fato (VENDAS) que favoreça a integridade para análise de vendas no mesmo carrinho (na mesma transação de venda, tal qual a associação conhecida entre fralda e cerveja). A tabela de fato possui os seguintes atributos: ChaveCalendário(FK), ChaveLoja(FK), ChaveProduto(FK), ChaveCliente(FK), IDTransação, HoraMinVenda, ReaisVendidos e QuantidadeVendida.\n\nAssinale a opção que indica o(s) atributo(s) que deve(m) ser a chave primária da tabela de fato VENDAS. (FK = Foreign Key/chave estrangeira)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Apenas IDTransação."
+   },
+   {
+    "letra": "B",
+    "texto": "Apenas ChaveProduto."
+   },
+   {
+    "letra": "C",
+    "texto": "Chave composta por ChaveProduto e IDTransação."
+   },
+   {
+    "letra": "D",
+    "texto": "Chave composta por ChaveCliente e IDTransação."
+   },
+   {
+    "letra": "E",
+    "texto": "IDTransação, ChaveProduto e ChaveCliente."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-16",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As informações analiticamente úteis das fontes de dados operacionais (das operações do dia a dia do negócio) são carregadas no Data Warehouse por meio do processo de ETL. Um dos recursos úteis em um DW é poder observar um mesmo item de dimensão em vários instantes de tempo (timestamps), como, por exemplo, observar o preço de venda de um produto ao longo dos anos.\n\nAssinale a opção que indica a técnica que torna possível a disposição desse recurso.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A supressão, no Data Warehouse, das chaves primárias do bando de dados operacional."
+   },
+   {
+    "letra": "B",
+    "texto": "A criação de chaves primárias compostas por um atributo de chave substituta e um de chave primária do banco de dados operacional."
+   },
+   {
+    "letra": "C",
+    "texto": "A substituição, e consequente supressão, das chaves primárias do banco de dados operacional por chaves substitutas no Data Warehouse."
+   },
+   {
+    "letra": "D",
+    "texto": "A criação de chaves primárias substitutas no Data Warehouse, mantendo as chaves primárias do banco de dados operacional como atributos únicos no Data Warehouse."
+   },
+   {
+    "letra": "E",
+    "texto": "A criação de chaves primárias substitutas no Data Warehouse, mantendo as chaves primárias do banco de dados operacional como atributos não chave no Data Warehouse."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-19",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre a proposta geral do modelo dimensional em um Data Warehouse, não é correto afirmar que o modelo dimensional",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cobre tanto dados detalhados quanto dados sumarizados."
+   },
+   {
+    "letra": "B",
+    "texto": "cobre toda a empresa, e não apenas departamentos."
+   },
+   {
+    "letra": "C",
+    "texto": "é escalável, podendo entregar relatórios com trilhões de registros."
+   },
+   {
+    "letra": "D",
+    "texto": "é arquitetado apenas para um uso previsível, geralmente cobrindo os 10 relatórios mais acessados."
+   },
+   {
+    "letra": "E",
+    "texto": "pode integrar diversas fontes de dados operacionais da empresa, inclusive fontes externas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-33",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma das atividades mais importantes na administração de dados é a manutenção de cópias de segurança (Backups). Em termos gerais, podemos dividir as cópias de segurança em duas categorias: cópia física ou cópia lógica.\n\nUm gestor está preocupado, em primeiro lugar, com a velocidade de criação e recuperação das cópias de segurança, e, em segundo lugar, com a facilidade de operação das ferramentas, pois sua equipe está sobrecarregada. Ele recebeu os cinco conselhos a seguir de integrantes da equipe.\n\nAssinale o conselho mais adequado para esse caso.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Utilizar cópia de segurança lógica, pois as cópias exatas dos arquivos de dados ou sistemas de arquivos oferece muita flexibilidade de reestruturação dos dados durante a recuperação."
+   },
+   {
+    "letra": "B",
+    "texto": "Utilizar cópia de segurança lógica, pois são geralmente mais rápidas que as cópias físicas e obrigatoriamente vinculadas à uma versão da plataforma ou banco, tornando a recuperação extremamente eficiente."
+   },
+   {
+    "letra": "C",
+    "texto": "Utilizar cópia de segurança física, pois resolve as questões apontadas e, pelo formato humanamente legível dos arquivos, oferece flexibilidade na edição dos objetos copiados."
+   },
+   {
+    "letra": "D",
+    "texto": "Utilizar cópia de segurança física, pois resolve as questões apontadas e não possibilita a presença de tabelas corrompidas."
+   },
+   {
+    "letra": "E",
+    "texto": "Utilizar cópia de segurança física, pois, embora geralmente ofereçam menos facilidades de operação das ferramentas, a criação e recuperação das cópias é tipicamente mais rápida do que em cópias lógicas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-39",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "```\nSelect at.customerid, at.tdate\nfrom salestransaction at\nwhere at.tdate > GETDATE() - 10\norder by at.tdate desc\n```\n\nA instrução SQL acima é executada milhões de vezes por dia em um SGBDR Microsoft SQL Server. Considerando que ‘customerid’ é parte da chave primária e que ‘tdate’ não está indexada e não apresenta valores únicos, assinale o índice a seguir que irá prover uma melhor otimização para essa consulta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CREATE NONCLUSTERED INDEX st_tdate_ix1 ON salestransaction (tdate) GO"
+   },
+   {
+    "letra": "B",
+    "texto": "CREATE UNIQUE INDEX st_tdate_ix1 ON salestransaction (tdate, customerid) GO"
+   },
+   {
+    "letra": "C",
+    "texto": "CREATE NONCLUSTERED INDEX st_tdate_ix1 ON salestransaction (tdate) INCLUDE ([customerid]) GO"
+   },
+   {
+    "letra": "D",
+    "texto": "CREATE CLUSTERED INDEX st_tdate_ix1 ON salestransaction (tdate) INCLUDE ([customerid]) GO"
+   },
+   {
+    "letra": "E",
+    "texto": "CREATE PRIMARY XML INDEX st_tdate_ix1 ON salestransaction (tdate, customerid) WITH (XML_COMPRESSION = ON);"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-40",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere os clientes de uma loja cadastrados em um SGBDR Microsoft SQL Server, e a necessidade de sortear um cliente para receber um prêmio. O administrador resolve realizar o sorteio através de um código Transact-SQL (TSQL).\n\nDos códigos a seguir, identifique o que irá realizar o sorteio de forma imparcial.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DECLARE @sorteado varchar(35) select top 1 @sorteado = NomeCliente from Cliente;\n\nSELECT @sorteado AS 'Cliente sorteado'"
+   },
+   {
+    "letra": "B",
+    "texto": "DECLARE @sorteado varchar(35) select top NomeCliente @sorteado = NomeCliente from Cliente;\n\nSELECT @sorteado AS 'Cliente sorteado'"
+   },
+   {
+    "letra": "C",
+    "texto": "DECLARE @sorteado varchar(35) select top 1 @sorteado = NomeCliente from Cliente order by row_number();\n\nSELECT @sorteado AS 'Cliente sorteado'"
+   },
+   {
+    "letra": "D",
+    "texto": "DECLARE @sorteado varchar(35) select top 1 @sorteado = NomeCliente from Cliente order by newid();\n\nSELECT @sorteado AS 'Cliente sorteado'"
+   },
+   {
+    "letra": "E",
+    "texto": "DECLARE @sorteado varchar(35) select top 1 @sorteado = NomeCliente from Cliente group by NomeCliente having count(*) = 1;\n\nSELECT @sorteado AS 'Cliente sorteado'"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-41",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Sistema de Gerenciamento de Banco de Dados Relacional (SGBDR) permite manipular bancos de dados sobre uma camada de software, dispondo os dados em formato de tabelas ao invés de arquivos em pastas. Para servir à finalidade de aplicações transacionais, as boas práticas apontam o uso do conceito de normalização.\n\nAssinale a afirmativa incorreta em relação às vantagens da normalização.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Melhora a performance de consultas analíticas em um Data Warehouse, pois o modelo dimensional estrela depende da normalização."
+   },
+   {
+    "letra": "B",
+    "texto": "A metodologia em etapas (1FN -> 2FN -> 3FN) facilita o processo de eliminação de dependências funcionais."
+   },
+   {
+    "letra": "C",
+    "texto": "Diminui o esforço computacional de operações de UPDATE, pois as atualizações ocorrem apenas onde necessário."
+   },
+   {
+    "letra": "D",
+    "texto": "Economiza espaço em disco, pois evita repetições de dados."
+   },
+   {
+    "letra": "E",
+    "texto": "Melhora o desempenho geral sistêmico de uma aplicação, sobretudo com grandes volumes de dados, pois as transações ocorrem sob escopos específicos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-43",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O diagrama a seguir (não reproduzido aqui) representa especialização total e subclasses desmembradas (disjuntas) de uma entidade agência bancária, conforme a situação do imóvel (próprio ou alugado).\n\nA partir do diagrama, assinale a opção que descreve os requisitos de banco de dados.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cada agência bancária possui um identificador único e um nome. Sobre a situação do imóvel, há um valor venda e um valor de aluguel mensal."
+   },
+   {
+    "letra": "B",
+    "texto": "Cada agência bancária possui um identificador único e um nome. Existem instâncias de agência situadas em imóveis próprios e alugados. Não há instância de agência que não seja em imóvel próprio e alugado. O imóvel próprio possui um valor de venda. O imóvel alugado possui um valor mensal de aluguel."
+   },
+   {
+    "letra": "C",
+    "texto": "Cada agência bancária possui um identificador único e um nome. Existem instâncias de agência situadas em imóveis próprios e alugados. Há instância de agência que não é nem em imóvel próprio nem em alugado. O imóvel próprio possui um valor de venda. O imóvel alugado possui um valor mensal de aluguel."
+   },
+   {
+    "letra": "D",
+    "texto": "Cada agência bancária possui um identificador único e um nome. Existem instâncias de agência situadas em imóveis próprios ou alugados. Não há instância de agência que não seja em imóvel próprio ou alugado. O imóvel próprio possui um valor de venda. O imóvel alugado possui um valor mensal de aluguel."
+   },
+   {
+    "letra": "E",
+    "texto": "Cada agência bancária possui um identificador único e um nome. Existem instâncias de agência situadas em imóveis próprios ou alugados. Há instância de agência que não é nem em imóvel próprio nem em alugado. O imóvel próprio possui um valor de venda. O imóvel alugado possui um valor mensal de aluguel."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-44",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   },
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sistemas Gerenciadores de Bancos de Dados (SGBD) relacionais que seguem o padrão SQL implementam objeto chamado VIEW.\n\nSegundo Ramakrishnan, em seu livro Sistemas Gerenciador de Banco de Dados, VIEW é definida como tabelas cujas linhas não são armazenadas explicitamente no banco de dados, mas calculadas conforme necessário, com base na definição de visão.\n\nCom relação à VIEW no Microsoft SQL Server, analise as afirmativas a seguir.\n\nI. A view é utilizada para tornar a percepção do usuário mais simplificada e focalizada.\n\nII. Visões são instrumentos de segurança, pois permitem restringir o acesso aos dados, ou seja, usuários não possuem permissões para acessar as tabelas base.\n\nIII. O Objeto view é utilizado para simular versões anteriores de tabelas que teve seu esquema transformado e assim garantir o pleno funcionamento dos sistemas.\n\nIV. As instruções de SQL UPDATE, DELETE e INSERT são permitidas, desde que realizadas utilizando colunas de uma única tabela base.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, II, III e IV."
+   },
+   {
+    "letra": "B",
+    "texto": "I, II e IV, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III e IV, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, III e IV apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III, apenas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-46",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Basicamente, um Sistema Gerenciador de Bancos de Dados (SGBD) pode ser considerado, de maneira abstrata, como um conjunto de registros ou arquivos, arquivos esses nos quais se armazenam a estrutura e os dados das tabelas.\n\nPorém, procurar dados percorrendo todas as tabelas e arquivos não é eficiente. Desta forma, os SGBD implementam estruturas que organizam os registros de dados permitindo a recuperação de maneira eficiente, desde que sejam satisfeitas as condições de pesquisa. A essa estrutura dá-se o nome de índices.\n\nEm relação a índices em um SGBD, assinale V para a afirmativa verdadeira e F para afirmativa falsa.\n\n( ) Uma tabela que possua um número grande de índices e na qual as colunas da tabela estão fazendo parte de N índices, operações de INSERT, UPDATE, DELETE terão seu desempenho afetado devido ao fato de que todos os índices deverão ser ajustados.\n\n( ) Em um banco de dados, todas as tabelas, independentemente do tamanho e da frequência com que são atualizadas, possuem pelo menos um índice NOCLUSTERED ou CLUSTERED a fim de tornar operações de SELECT eficientes.\n\n( ) Índices que implementam estruturas de árvore B+ não são eficientes, uma vez que a tarefa de percorrer a estrutura da árvore está diretamente ligada à sua altura. Dessa forma, é sempre melhor opção o uso da estrutura árvore B, que utiliza o algoritmo de busca binária para percorrer a estrutura.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V, F e V."
+   },
+   {
+    "letra": "B",
+    "texto": "V, V e F."
+   },
+   {
+    "letra": "C",
+    "texto": "F, V e F."
+   },
+   {
+    "letra": "D",
+    "texto": "F, V e V."
+   },
+   {
+    "letra": "E",
+    "texto": "V, F e F."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-47",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "É comum, em um sistema de informação que utiliza banco de dados relacional, como por exemplo o MySQL, executar diferentes comandos SQL em sequência para obter um resultado.\n\nA depender do que será realizado, muitos SQL em sequência podem ser executados em módulos diferentes do mesmo sistema. Para estimular a reutilização de código, tornar a programação mais simples, além de compartilhar com os servidores de banco de dados o uso de recursos computacionais para executar os comandos SQL, o SGBD permite criar objetos chamados Stored Procedure.\n\nOs SGBDs possuem regras estabelecidas para a criação de Stored Procedure. Ao utilizar o MySQL, analise as afirmativas a seguir.\n\nI. Na construção de uma Stored Procedure, o MySQL permite o uso do comando RETURN para retornar ao programa principal o valor do dado tratado.\n\nII. No MySQL, os parâmetros recebidos por uma Stored Procedure podem ser do tipo IN, que informa que somente aceita dados de entrada, OUT, que informa que o parâmetro é utilizado apenas para retorno, ou INOUT, em que o parâmetro é utilizado para entrada e retorno.\n\nIII. No MySQL, uma Stored Procedure é finalizada ao utilizar o comando END, uma vez que o sinal de ponto e vírgula delimita o fim da instrução SQL.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II, apenas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-48",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.8
+   },
+   {
+    "id": "sql",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em 1970, Codd propôs o modelo de dados relacional. Na época, os bancos de dados usavam modelos hierárquicos e de rede.\n\nO modelo relacional revolucionou a área de banco de dados deixando os dois outros modelos praticamente esquecidos.\n\nComo o nome do modelo já diz, um banco de dados relacional é uma coleção de relações com nomes distintos entre entidades.\n\nUm banco de dados é considerado bom quando o SGBD garante que as informações sendo armazenadas estão corretas e, para isso, é utilizado o conceito de restrições de integridade.\n\nAssim, para garantir a integridade dos dados, SGBDs como o Microsoft SQL Server implementam o conceito de chaves primária e estrangeiras.\n\nEm relação a chaves primárias e estrangeiras no Microsoft SQL Server, assinale V para a afirmativa verdadeira e F para afirmativa falsa.\n\n( ) Se, ao criar uma chave primária em uma tabela, não for especificado NOCLUSTERED ou CLUSTERED e se essa tabela não possuir um índice CLUSTERED, por definição a chave primária é criada junto a um índice CLUSTERED.\n\n( ) Os dados das colunas usadas para compor a chave primária devem possuir valores exclusivos, de modo que o valor NULL só pode aparecer uma vez.\n\n( ) Uma chave estrangeira de uma tabela pode fazer referência a uma coluna de outra tabela de outro banco de dados.\n\n( ) Uma chave estrangeira de uma tabela não precisa estar vinculado a uma chave primária de outra tabela, desde que a coluna referenciada seja UNIQUE.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F, F, V e V."
+   },
+   {
+    "letra": "B",
+    "texto": "V, F, V e F."
+   },
+   {
+    "letra": "C",
+    "texto": "V, F, F e V."
+   },
+   {
+    "letra": "D",
+    "texto": "F, V, V e F."
+   },
+   {
+    "letra": "E",
+    "texto": "V, F, F e F."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ }
+]

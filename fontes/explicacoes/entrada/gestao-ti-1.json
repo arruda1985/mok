@@ -1,0 +1,2430 @@
+[
+ {
+  "id": "bcb2024-ti-117",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a Kanban e Scrum.",
+  "enunciado": "Na sprint planning, o product owner é o responsável, para cada item do product backlog, por planejar e definir a forma como será executado o trabalho necessário para criar um incremento que atenda à definição de pronto no Scrum.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-118",
+  "topicos": [
+   {
+    "id": "kanban",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a Kanban e Scrum.",
+  "enunciado": "O Kanban é uma ferramenta que prevê o progresso de uma sprint no Scrum.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-119",
+  "topicos": [
+   {
+    "id": "governanca-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que concerne a governança de dados e ITIL v4, julgue os itens a seguir.",
+  "enunciado": "Entender as necessidades estratégicas de dados da empresa e desenvolver e manter uma estratégia de dados são exemplos de objetivos na atividade planejamento da gestão de dados de governança de dados.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-120",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que concerne a governança de dados e ITIL v4, julgue os itens a seguir.",
+  "enunciado": "No ITIL v4, a prática gerenciamento de risco visa garantir que a organização entenda e lide com os riscos de forma eficaz, como, por exemplo, no gerenciamento do nível de serviço, em que se deve identificar e gerenciar os riscos que possam afetar os níveis de serviço, bem como relatar esses riscos aos clientes e a outras partes interessadas.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-61",
+  "topicos": [
+   {
+    "id": "frameworks-governanca",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando as metodologias de gestão de projetos e de TI, COBIT, ITIL e PMBOK possuem abordagens distintas para a gestão de riscos.\nAssinale a opção que descreve corretamente a diferença fundamental entre esses três frameworks.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "COBIT foca na governança de riscos gerais em TI, enquanto ITIL aborda a gestão de riscos nos serviços de TI e PMBOK se concentra na gestão de projetos em geral, sem especialização em TI."
+   },
+   {
+    "letra": "B",
+    "texto": "ITIL é usado para análise quantitativa de riscos, ao contrário do COBIT e do PMBOK, que se concentram em análises qualitativas."
+   },
+   {
+    "letra": "C",
+    "texto": "PMBOK não inclui processos de gestão de riscos, diferentemente do COBIT e do ITIL que oferecem guias detalhados sobre o tema."
+   },
+   {
+    "letra": "D",
+    "texto": "COBIT, ITIL e PMBOK são equivalentes e intercambiáveis quando se trata de gestão de riscos, sendo uma questão de preferência pessoal a escolha entre eles."
+   },
+   {
+    "letra": "E",
+    "texto": "ITIL e COBIT são focados em TI, com ITIL voltado exclusivamente para a gestão de riscos em serviços de TI e COBIT para a governança de riscos TI, enquanto PMBOK é um guia de práticas para a gestão de projetos em geral."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-62",
+  "topicos": [
+   {
+    "id": "segregacao-terceirizacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa de TI está considerando a terceirização de algumas de suas funções de TI para melhorar a eficiência e reduzir custos.\nAssinale a opção que descreve corretamente uma etapa crítica que tem que ser abordada antes de implementar a terceirização de TI.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Reduzir o quadro de pessoal interno para garantir economias de custo substanciais antes de firmar qualquer contrato de terceirização."
+   },
+   {
+    "letra": "B",
+    "texto": "Implementar uma ferramenta de software que automatize completamente os processos de TI."
+   },
+   {
+    "letra": "C",
+    "texto": "Conduzir uma análise detalhada das necessidades da empresa e do impacto da terceirização no atual ambiente de TI e nos funcionários envolvidos."
+   },
+   {
+    "letra": "D",
+    "texto": "Aumentar os investimentos em infraestrutura de TI para permitir a melhor gestão de empresas terceirizadas com capacidades tecnológicas avançadas."
+   },
+   {
+    "letra": "E",
+    "texto": "Focar nas tendências de mercado."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-63",
+  "topicos": [
+   {
+    "id": "peti",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Quando uma organização busca implementar um Planejamento Estratégico de Tecnologia da Informação (PETI), é essencial considerar o alinhamento estratégico entre a área de TI e os negócios. Marque a ação que garante esse alinhamento e apoia a governança de TI.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Implementação de práticas ITIL em comunicação com as equipes de operações de infraestrutura."
+   },
+   {
+    "letra": "B",
+    "texto": "Desenvolvimento de políticas e procedimentos de TI que reflitam as estratégias definidas pelo framework ITIL"
+   },
+   {
+    "letra": "C",
+    "texto": "Centralização das decisões de TI usando o framework COBIT combinado com ITIL para as áreas de gestão."
+   },
+   {
+    "letra": "D",
+    "texto": "Reestruturação da equipe de TI em alinhamento com operações e desenvolvimento."
+   },
+   {
+    "letra": "E",
+    "texto": "Integração dos frameworks COBIT e ITIL para estabelecer processos que suportem os objetivos estratégicos de negócios e TI."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-64",
+  "topicos": [
+   {
+    "id": "frameworks-governanca",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere as práticas de atribuição de funções de TI na gestão de responsabilidades sob as perspectivas do COBIT, ITIL e PMBOK. Na aplicação dessas práticas é correto que se deve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "integrar os papéis de desenvolvimento e a operação de sistemas para um funcionário garantindo eficiência e rapidez na resolução de problemas."
+   },
+   {
+    "letra": "B",
+    "texto": "designar diferentes equipes para gerenciamento de incidentes e gerenciamento de problemas para, respectivamente, a análise e a correção de falhas."
+   },
+   {
+    "letra": "C",
+    "texto": "concentrar as responsabilidades de gestão de mudanças e liberação de software em um único papel, dado que integram as mesmas funções."
+   },
+   {
+    "letra": "D",
+    "texto": "permitir que o desenvolvedor de software faça uma prévia da auditoria de código de forma a acelerar o processo e economizar recursos."
+   },
+   {
+    "letra": "E",
+    "texto": "delegar a um gestor a responsabilidade de aprovação de projetos de TI logo após o controle de custos facilitando a tomada de decisão."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-65",
+  "topicos": [
+   {
+    "id": "segregacao-terceirizacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que, em uma organização, descreve o objetivo principal dos controles de segregação das funções nos processos de definição, implantação e gestão de políticas de TI.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Maximizar a eficiência operacional através da centralização das decisões."
+   },
+   {
+    "letra": "B",
+    "texto": "Minimizar conflitos de interesse e prevenir fraudes."
+   },
+   {
+    "letra": "C",
+    "texto": "Simplificar os processos administrativos reduzindo o número de funcionários envolvidos."
+   },
+   {
+    "letra": "D",
+    "texto": "Aumentar a velocidade de execução de tarefas repetitivas."
+   },
+   {
+    "letra": "E",
+    "texto": "Reduzir custos operacionais ao diminuir a supervisão necessária."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-66",
+  "topicos": [
+   {
+    "id": "frameworks-governanca",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que descreve corretamente um ponto principal característico de COBIT 2019, ITIL v4 e PMBOK.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "COBIT 2019 é centrado na governança de TI, ITIL v4 foca na gestão de serviços de TI e PMBOK orienta sobre a gestão de projetos tradicionais."
+   },
+   {
+    "letra": "B",
+    "texto": "COBIT 2019 é um guia para auditoria de TI, ITIL v4 é um framework para desenvolvimento de software, e PMBOK é uma metodologia ágil."
+   },
+   {
+    "letra": "C",
+    "texto": "COBIT 2019, ITIL v4 e PMBOK são frameworks que priorizam a implementação de práticas ágeis e DevOps em suas abordagens."
+   },
+   {
+    "letra": "D",
+    "texto": "COBIT 2019, ITIL v4 e PMBOK são estruturas voltadas exclusivamente para o controle financeiro de projetos de TI."
+   },
+   {
+    "letra": "E",
+    "texto": "COBIT 2019 define princípios de governança corporativa, ITIL v4 prioriza a gestão de serviços de TI focada no cliente, e PMBOK foca na entrega de valor através da gestão de projetos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-91",
+  "topicos": [
+   {
+    "id": "governanca-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Dados abertos são informações digitais disponibilizadas ao público sem restrições de uso, geralmente sob formatos acessíveis e licenças que permitem sua livre utilização, redistribuição e modificação. O chamado Sistema de 5 Estrelas classifica por meio de estrelas o grau de abertura dos dados. O nível três estrelas é caracterizado por sua disponibilidade na internet",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "em qualquer formato."
+   },
+   {
+    "letra": "B",
+    "texto": "em formato RDF."
+   },
+   {
+    "letra": "C",
+    "texto": "de maneira estruturada e formato não proprietário."
+   },
+   {
+    "letra": "D",
+    "texto": "em formato SPARQL."
+   },
+   {
+    "letra": "E",
+    "texto": "em formato RDF Conectado."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-26",
+  "topicos": [
+   {
+    "id": "iso-38500",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A norma ABNT NBR ISO/IEC 38500:2018 oferece princípios orientativos para os membros das estruturas de governança das organizações.\nCom base nessa norma, assinale a opção que apresenta um princípio para o uso efetivo, eficiente e aceitável de TI.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Indivíduos e grupos dentro da organização compreendem e aceitam suas responsabilidades em relação ao fornecimento e a demanda por TI."
+   },
+   {
+    "letra": "B",
+    "texto": "Os planos para o uso da TI se atém estritamente em atender às necessidades e capacidades atuais da estratégia de negócios da organização."
+   },
+   {
+    "letra": "C",
+    "texto": "As aquisições de TI são feitas com base em análises meramente técnicas, preterindo o equilíbrio entre benefícios e oportunidades de negócios."
+   },
+   {
+    "letra": "D",
+    "texto": "As políticas, práticas e decisões de TI apoiam a organização, fornecendo os níveis de serviço e a qualidade do serviço desconsiderando o comportamento humano."
+   },
+   {
+    "letra": "E",
+    "texto": "Políticas e práticas de governança de TI são definidas e implementadas sob demanda conforme exigências manifestadas por investidores e reguladores."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-27",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No ITIL 4, os relatórios de desempenho de serviço para clientes é um resultado chave da atividade da cadeia de valor de serviço denominada",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "design."
+   },
+   {
+    "letra": "B",
+    "texto": "build."
+   },
+   {
+    "letra": "C",
+    "texto": "engage."
+   },
+   {
+    "letra": "D",
+    "texto": "support."
+   },
+   {
+    "letra": "E",
+    "texto": "transition."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-28",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O COBIT 2019 tem como princípio que um sistema de governança deve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cobrir a empresa de ponta a ponta e focar apenas nas funções de TI."
+   },
+   {
+    "letra": "B",
+    "texto": "ser viável, estático, estável e blindado às mudanças dos fatores de design."
+   },
+   {
+    "letra": "C",
+    "texto": "satisfazer as metas de venda da empresa em detrimento dos riscos."
+   },
+   {
+    "letra": "D",
+    "texto": "tratar dados como um produto residual para maximizar o valor aos stakeholder."
+   },
+   {
+    "letra": "E",
+    "texto": "distinguir claramente entre atividades de governança e gestão."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-29",
+  "topicos": [
+   {
+    "id": "iso-38500",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao avaliar o uso da TI, de acordo com a edição do ano de 2018 da norma ABNT NBR ISO/IEC 38500, convém que as estruturas de governança",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "deleguem aos gerentes da organização a responsabilização pelo uso efetivo, eficiente e aceitável da TI."
+   },
+   {
+    "letra": "B",
+    "texto": "assegurem a estabilidade das políticas de TI evitando realizar avaliações sempre que as circunstâncias mudam."
+   },
+   {
+    "letra": "C",
+    "texto": "examinem e façam julgamentos sobre o uso da TI ignorando os atuais arranjos internos e externos de fornecimento."
+   },
+   {
+    "letra": "D",
+    "texto": "considerem as pressões externas ou internas que atuam sobre a organização."
+   },
+   {
+    "letra": "E",
+    "texto": "se abstenham de estabelecer a direção dos investimentos em TI e o que convém que a TI alcance."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-30",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Entre as dimensões do gerenciamento de serviços introduzidas pelo ITIL 4 listadas a seguir, assinale a que abrange funções, responsabilidades, sistemas de autoridade e comunicação de modo a apoiar a estratégia global e modelo operacional.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Fluxos de valor e processos."
+   },
+   {
+    "letra": "B",
+    "texto": "Informação e tecnologia."
+   },
+   {
+    "letra": "C",
+    "texto": "Organizações e pessoas."
+   },
+   {
+    "letra": "D",
+    "texto": "Parceiros e fornecedores."
+   },
+   {
+    "letra": "E",
+    "texto": "Social e ambiental."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-31",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O COBIT 2019 define níveis de maturidade como uma medida de desempenho das áreas de foco em governança de TI. O menor nível de maturidade a partir do qual já se observa que os padrões corporativos fornecem orientação para toda a empresa é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nível 1 - inicial."
+   },
+   {
+    "letra": "B",
+    "texto": "nível 2 - gerenciado."
+   },
+   {
+    "letra": "C",
+    "texto": "nível 3 - definido."
+   },
+   {
+    "letra": "D",
+    "texto": "nível 4 - quantitativo."
+   },
+   {
+    "letra": "E",
+    "texto": "nível 5 - otimização."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-32",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com o PMBOK 7ª Edição, tailoring é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a administração diligente dos recursos da organização que compreende o uso apropriado de autoridade, prestação de contas e responsabilidade nas posições de liderança."
+   },
+   {
+    "letra": "B",
+    "texto": "o conjunto de parâmetros de comportamento e normas de trabalho estabelecidos pela equipe do projeto e mantidos pelo comprometimento pessoal e da equipe do projeto."
+   },
+   {
+    "letra": "C",
+    "texto": "o procedimento de proteção e segurança que visa limitar o acesso, estabelecer níveis de confidencialidade, proteger dados e segredos proprietários."
+   },
+   {
+    "letra": "D",
+    "texto": "a etapa relacionada à percepção e manutenção de benefícios, subsequente às entregas do projeto, mas antes do encerramento formal do projeto."
+   },
+   {
+    "letra": "E",
+    "texto": "a adaptação deliberada da abordagem, da governança e dos processos de gerenciamento de projetos para torná-los mais adequados a determinado ambiente e ao trabalho a realizar."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-33",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A inteligência emocional é uma habilidade interpessoal fundamental em ambientes de equipe de projeto. Ser empático e empregar a escuta ativa são capacidades do aspecto da inteligência emocional denominado",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "autoconsciência."
+   },
+   {
+    "letra": "B",
+    "texto": "autogerenciamento."
+   },
+   {
+    "letra": "C",
+    "texto": "consciência social."
+   },
+   {
+    "letra": "D",
+    "texto": "habilidade social."
+   },
+   {
+    "letra": "E",
+    "texto": "tomada de decisão."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-34",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O gráfico de burndown é frequentemente utilizado em metodologias ágeis de desenvolvimento de software, como o Scrum. Esse artefato é uma representação visual",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "do trabalho a ser realizado em relação ao tempo necessário para a sua conclusão."
+   },
+   {
+    "letra": "B",
+    "texto": "de todos os requisitos necessários e desejáveis que agregam valor ao produto."
+   },
+   {
+    "letra": "C",
+    "texto": "dos itens do backlog do produto completados durante as sprints anteriores."
+   },
+   {
+    "letra": "D",
+    "texto": "do nível de estresse e exaustão relacionada ao trabalho da equipe."
+   },
+   {
+    "letra": "E",
+    "texto": "da lista de impedimentos que impossibilitam a equipe de entregar o que foi acordado."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-35",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em gerenciamento ágil de projetos de software com Scrum, uma unidade de documentação que declara cada um dos requisitos da solução desejada, escritos pela perspectiva dos stakeholders envolvidos, indicando quem quer, o que, e o porquê, é denominado",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "use case."
+   },
+   {
+    "letra": "B",
+    "texto": "user story."
+   },
+   {
+    "letra": "C",
+    "texto": "timebox."
+   },
+   {
+    "letra": "D",
+    "texto": "standups."
+   },
+   {
+    "letra": "E",
+    "texto": "release."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-21",
+  "topicos": [
+   {
+    "id": "iso-20000",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da norma ISO/IEC 20000:2018 para a gestão de serviços de Tecnologia da Informação, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A ISO/IEC 20000:2018 substitui a norma ISO/IEC 27001, unificando a gestão de serviços de TI e segurança da informação em um único padrão."
+   },
+   {
+    "letra": "B",
+    "texto": "A ISO/IEC 20000-1 é a parte da norma que descreve as melhores práticas para a gestão de serviços, enquanto a ISO/IEC 20000-2 foca exclusivamente nos requisitos técnicos para sistemas de TI."
+   },
+   {
+    "letra": "C",
+    "texto": "A ISO/IEC 20000:2018 é dividida em duas partes, onde a ISO/IEC 20000-1 descreve os requisitos para desenvolver e implementar um sistema de Gestão de TI e a ISO/IEC 20000-2 descreve as melhores práticas para a gestão de serviços."
+   },
+   {
+    "letra": "D",
+    "texto": "Antes de ser atualizada para a ISO/IEC 20000:2018, esta norma era conhecida como ISO/IEC 31000, focando principalmente em riscos de gestão de TI."
+   },
+   {
+    "letra": "E",
+    "texto": "A ISO/IEC 20000:2018 é uma norma que se aplica apenas às organizações de TI que operam dentro da União Europeia, dada a sua origem como BS 15000."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-22",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O ITIL 4 apresenta uma abordagem integrada e holística para a gestão de serviços, combinando práticas modernas com tradicionais. Ele destaca componentes cruciais como 'Organizações e Pessoas', 'Informações e Tecnologia', 'Parceiros e Fornecedores', além de 'Fluxos de Valor e Processos'.\nAssinale o modelo que incorpora esses componentes.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Ciclo de Vida do Serviço."
+   },
+   {
+    "letra": "B",
+    "texto": "Sistema de Valor de Serviço."
+   },
+   {
+    "letra": "C",
+    "texto": "Práticas de Gestão do ITIL."
+   },
+   {
+    "letra": "D",
+    "texto": "Quatro Dimensões da Gestão de Serviços."
+   },
+   {
+    "letra": "E",
+    "texto": "Princípios Orientadores do ITIL."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-23",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante a fase de planejamento para uma atualização significativa da infraestrutura de TI, a empresa XPTO enfrenta o desafio de otimizar o uso de seus recursos existentes e maximizar o valor das suas práticas de gestão de serviços de TI acumuladas ao longo dos anos. Considerando as diversas ferramentas e métodos implementados previamente, com resultados variados em termos de eficácia, é essencial alinhar essa atualização com os princípios do ITIL 4. Uma avaliação cuidadosa das práticas em vigor é necessária para determinar a abordagem mais apropriada para alcançar a melhoria desejada. Nesse contexto, o seguinte princípio do ITIL 4 deve ser aplicado:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Comece Onde Você Está"
+   },
+   {
+    "letra": "B",
+    "texto": "Progrida Iterativamente com Feedback"
+   },
+   {
+    "letra": "C",
+    "texto": "Foque no Valor"
+   },
+   {
+    "letra": "D",
+    "texto": "Colabore e Promova Visibilidade"
+   },
+   {
+    "letra": "E",
+    "texto": "Pense e Trabalhe de Forma Holística"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-24",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do ITIL v4, o Sistema de Valor de Serviço (SVS) desempenha um papel crucial na facilitação da cocriação de valor através da gestão de produtos, serviços e relações. Considerando os componentes e as funções do SVS, analise as afirmações a seguir.\nI. Uma das principais funções do SVS é a Cadeia de Valor de Serviço, que transforma demandas em valor por meio de um conjunto de atividades interconectadas.\nII. Práticas de ITIL, tais como Gerenciamento de Problema e Gerenciamento de Mudança, operam independentemente do SVS, não influenciando nem sendo influenciadas pela estratégia global de serviço.\nIII. O SVS promove a utilização da Governança exclusivamente como um mecanismo de controle, distanciando-se das práticas operacionais e do gerenciamento cotidiano dos serviços de TI.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-25",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise as seguintes afirmações relativas ao Gerenciamento de Incidentes de acordo com os princípios do ITIL.\nI. A priorização de incidentes é um processo dinâmico que depende unicamente da severidade do impacto no negócio, sem considerar a urgência relacionada à resolução do incidente.\nII. A categorização apropriada de incidentes, durante sua identificação inicial, é fundamental para direcionar o incidente à equipe de resolução mais apropriada e para facilitar a análise de tendências de incidentes ao longo do tempo.\nIII. O uso de uma base de conhecimento atualizada e acessível é recomendado para apoiar a resolução de incidentes, permitindo que as equipes de suporte encontrem soluções conhecidas ou procedimentos de trabalho padrão de forma mais eficiente.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-26",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a progressiva integração entre as práticas de ITIL e os serviços baseados em computação em nuvem, analise as estratégias a seguir e assinale a que se alinha corretamente aos princípios do ITIL para enfrentar os desafios específicos da computação em nuvem.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Direcionar esforços para a automação total dos processos de gerenciamento de serviços, minimizando a intervenção manual e, consequentemente, a relevância do gerenciamento de incidentes e problemas no contexto da nuvem."
+   },
+   {
+    "letra": "B",
+    "texto": "Ajustar o Gerenciamento de Capacidade para garantir escalabilidade e flexibilidade dos recursos de IaaS, respondendo eficientemente às demandas flutuantes dos clientes e otimizando o desempenho dos serviços."
+   },
+   {
+    "letra": "C",
+    "texto": "Segregar o gerenciamento de IaaS das demais práticas do ITIL para prevenir potenciais interferências operacionais, mantendo a eficiência das operações em ambientes de nuvem altamente dinâmicos."
+   },
+   {
+    "letra": "D",
+    "texto": "Priorizar o Gerenciamento de Demanda em detrimento do Gerenciamento de Relacionamento com o Cliente, concentrando-se em análises de uso para direcionar a alocação e entrega de recursos de IaaS, refletindo a transição para uma gestão baseada em consumo."
+   },
+   {
+    "letra": "E",
+    "texto": "Centralizar o armazenamento de dados, visando simplificar a administração do Gerenciamento de Configuração e Ativos de Serviço, alinhando práticas tradicionais de ITIL à estrutura distribuída da computação em nuvem."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-17",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma equipe ágil, um dos papéis mais importantes é o do responsável por planejar o desenvolvimento do produto, escolhendo e priorizando os itens do backlog e garantindo que o máximo de valor seja entregue a cada sprint.\nAssinale a opção que indica o nome correto desse membro do time.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Scrum Master"
+   },
+   {
+    "letra": "B",
+    "texto": "Stakeholder"
+   },
+   {
+    "letra": "C",
+    "texto": "Gerente de Projetos"
+   },
+   {
+    "letra": "D",
+    "texto": "Product Owner"
+   },
+   {
+    "letra": "E",
+    "texto": "Desenvolvedor"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-27",
+  "topicos": [
+   {
+    "id": "governanca-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre o conceito de Governança de Dados (DAMA), assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "É a função central da Gestão, que representa o exercício da autoridade e do controle de estratégias etc."
+   },
+   {
+    "letra": "B",
+    "texto": "Serve para criar e manter a arquitetura corporativa de dados de acordo com objetivos estratégicos da empresa."
+   },
+   {
+    "letra": "C",
+    "texto": "É a função responsável por definir e manter políticas de segurança a fim de prover autenticação, acesso e auditoria."
+   },
+   {
+    "letra": "D",
+    "texto": "Trata-se de Função operacional responsável por manter os dados através dos vários ciclos, até o arquivamento final ou eliminação."
+   },
+   {
+    "letra": "E",
+    "texto": "Serve para definir e controlar atividades para a disponibilização de visões únicas de dados mestre (Golden Record) e de referência na empresa."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-71",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Numa auditoria de Governança de TI em uma autarquia estadual, o TCE-SC observa a necessidade de segregação entre as atividades de alta gestão e as atividades operacionais. De acordo com o Modelo de Referência do COBIT 2019, a estrutura do framework estabelece uma distinção clara entre as instâncias responsáveis por avaliar, direcionar e monitorar (EDM) e as instâncias responsáveis por planejar, construir, executar e monitorar (PBRM). Essa separação fundamental entre o direcionamento estratégico e a execução operacional refere-se, respectivamente, às áreas de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Processos e Procedimentos."
+   },
+   {
+    "letra": "B",
+    "texto": "Governança e Gestão."
+   },
+   {
+    "letra": "C",
+    "texto": "Riscos e Controles."
+   },
+   {
+    "letra": "D",
+    "texto": "Stakeholders e Acionistas."
+   },
+   {
+    "letra": "E",
+    "texto": "Infraestrutura e Aplicações."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-79",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um contrato de TI de R$ 1.000.000,00 tem duração prevista de 10 meses. No final do 5º mês, o Auditor Fiscal verifica os seguintes dados: Valor Planejado (VP) = 500k; Valor Agregado (VA) = 400k; Custo Real (CR) = 450k.\nAssinale a opção que indica corretamente o Índice de Desempenho de Custo (IDC/CPI), o Índice de Desempenho de Prazo (IDP/SPI) e o que eles indicam sobre a saúde do contrato.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CPI = 0,89; SPI = 0,80. O projeto está acima do orçamento e atrasado."
+   },
+   {
+    "letra": "B",
+    "texto": "CPI = 1,12; SPI = 1,25. O projeto está abaixo do orçamento e adiantado."
+   },
+   {
+    "letra": "C",
+    "texto": "CPI = 0,80; SPI = 0,89. O projeto está com custos controlados, mas muito atrasado."
+   },
+   {
+    "letra": "D",
+    "texto": "CPI = 0,90; SPI = 1,00. O projeto está no prazo, mas com leve estouro de custo."
+   },
+   {
+    "letra": "E",
+    "texto": "CPI = 0,88; SPI = 0,80. O projeto está com gasto ineficiente e cronograma crítico."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-81",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao revisar a EAP de um contrato de infraestrutura de TI, o auditor percebe que o somatório dos custos dos pacotes de trabalho de um nível inferior é menor do que o custo estimado para o nível pai. De acordo com a Regra dos 100%, assinale a afirmativa correta a respeito da falha na construção desse artefato.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Não há falha, pois o nível pai deve prever uma reserva de contingência oculta."
+   },
+   {
+    "letra": "B",
+    "texto": "A EAP deve conter apenas atividades e não pacotes de trabalho."
+   },
+   {
+    "letra": "C",
+    "texto": "A EAP está incompleta, pois o nível superior deve representar a soma exata de todo o trabalho dos seus subordinados."
+   },
+   {
+    "letra": "D",
+    "texto": "O erro é da ferramenta de software utilizada, que não sincronizou os dados."
+   },
+   {
+    "letra": "E",
+    "texto": "A EAP deve ser excluída em favor de uma lista de tarefas sequenciais no Excel."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-83",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma equipe de desenvolvimento do Tribunal utiliza Scrum e está no meio de uma Sprint de duas semanas. O Diretor de TI solicita a inclusão imediata de uma funcionalidade crítica que não foi planejada. De acordo com o Guia Scrum, a conduta do Scrum Master deve ser",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "adicionar a tarefa à Sprint Backlog imediatamente para atender à diretoria."
+   },
+   {
+    "letra": "B",
+    "texto": "interromper a Sprint atual e iniciar uma nova fase de planejamento."
+   },
+   {
+    "letra": "C",
+    "texto": "orientar o Diretor a conversar com o Product Owner para priorizar o item no Product Backlog."
+   },
+   {
+    "letra": "D",
+    "texto": "solicitar que os desenvolvedores façam horas extras para entregar o novo item."
+   },
+   {
+    "letra": "E",
+    "texto": "cancelar a Daily Scrum para focar na nova funcionalidade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-85",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal quer reduzir o número de incidentes repetitivos em sua Central de Serviços. O Auditor sugere focar na identificação da causa raiz desses incidentes. No ITIL 4, a prática que tem como objetivo principal reduzir a probabilidade e o impacto de incidentes por meio da identificação de suas causas reais e do gerenciamento de soluções de contorno é o(a)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Gerenciamento de Incidentes."
+   },
+   {
+    "letra": "B",
+    "texto": "Gerenciamento de Problemas."
+   },
+   {
+    "letra": "C",
+    "texto": "Gerenciamento de Mudanças."
+   },
+   {
+    "letra": "D",
+    "texto": "Central de Serviços."
+   },
+   {
+    "letra": "E",
+    "texto": "Gerenciamento de Nível de Serviço."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-87",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um auditor analisa a eficiência da entrega de serviços de TI no Tribunal e foca na forma como a organização cria valor para os seus usuários finais. No ITIL 4, o conceito que descreve o conjunto de componentes e atividades da organização que trabalham juntos para facilitar a criação de valor por meio de serviços de TI é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o Ciclo de Vida do Serviço."
+   },
+   {
+    "letra": "B",
+    "texto": "a Gestão de Mudanças."
+   },
+   {
+    "letra": "C",
+    "texto": "o Sistema de Valor de Serviço (SVS)."
+   },
+   {
+    "letra": "D",
+    "texto": "a Central de Serviços (Service Desk)."
+   },
+   {
+    "letra": "E",
+    "texto": "o Acordo de Nível de Serviço (SLA)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-94",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante uma auditoria técnica em um projeto de desenvolvimento de software público, o auditor observa que a equipe de desenvolvimento está ignorando sistematicamente a Definition of Done (DoD) para cumprir o prazo de uma Sprint, sob orientação do Product Owner. O incremento foi movido para o status Concluído, mas não possui testes de integração nem documentação técnica. Sob a ótica do Guia Scrum e da governança de software, a consequência direta dessa prática para o Tribunal de Contas e para a qualidade do produto é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o aumento imediato da velocidade da equipe, otimizando o gasto público."
+   },
+   {
+    "letra": "B",
+    "texto": "a criação de dívida técnica oculta, mascarando o real progresso do projeto e elevando o custo de manutenção futura."
+   },
+   {
+    "letra": "C",
+    "texto": "a conformidade com o princípio de “Software em funcionamento mais que documentação abrangente” do Manifesto Ágil."
+   },
+   {
+    "letra": "D",
+    "texto": "a transferência da responsabilidade de qualidade exclusivamente para o Scrum Master."
+   },
+   {
+    "letra": "E",
+    "texto": "a viabilização de entregas contínuas (CI/CD) sem a necessidade de processos burocráticos de revisão."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-95",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No cronograma de implementação de um novo portal do cidadão, o Auditor identifica duas tarefas: “A - Configurar Servidores” (4 dias) e “B - Desenvolver Front-end” (6 dias). Ambas começam no dia 1. A tarefa “C - Testes Integrados” (2 dias) só pode começar após A e B terminarem.\nAssinale a opção que indica a folga da tarefa A e a tarefa que pertence ao Caminho Crítico desse projeto.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Folga de 2 dias para a tarefa A; tarefa B pertence ao Caminho Crítico."
+   },
+   {
+    "letra": "B",
+    "texto": "Folga de 0 dias para a tarefa A; tarefa A pertence ao Caminho Crítico."
+   },
+   {
+    "letra": "C",
+    "texto": "Folga de 1 dia para a tarefa B; tarefas A e C pertencem ao Caminho Crítico."
+   },
+   {
+    "letra": "D",
+    "texto": "Folga de 4 dias para a tarefa A; tarefa C não pertence ao Caminho Crítico."
+   },
+   {
+    "letra": "E",
+    "texto": "Todas as tarefas possuem folga zero; não há tarefa que pertença ao Caminho Crítico."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-27",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um escritório de gerenciamento de projetos, segundo o Guia PMBOK 6ª edição, é uma estrutura organizacional que é responsável, necessariamente, por",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "definir as políticas de preços, eliminar e/ou alterar produtos e serviços do portfólio da organização."
+   },
+   {
+    "letra": "B",
+    "texto": "elaborar o plano de negócio empresarial e dissipar a visão, missão e objetivos a serem perseguidos."
+   },
+   {
+    "letra": "C",
+    "texto": "determinar os objetivos de vendas, receitas, margens e estratégia de negócio da organização."
+   },
+   {
+    "letra": "D",
+    "texto": "comprar, implementar e manter em funcionamento os produtos de TI, como softwares e hardwares."
+   },
+   {
+    "letra": "E",
+    "texto": "padronizar processos de governança, desenvolver e disseminar práticas metodológicas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-28",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A técnica Planning Poker é tipicamente utilizada na metodologia Scrum para",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "inspecionar o incremento e adaptar o backlog do produto."
+   },
+   {
+    "letra": "B",
+    "texto": "sincronizar o trabalho previsto para as próximas 24 horas."
+   },
+   {
+    "letra": "C",
+    "texto": "estimar o esforço necessário para terminar atividades."
+   },
+   {
+    "letra": "D",
+    "texto": "documentar o trabalho do desenvolvedor."
+   },
+   {
+    "letra": "E",
+    "texto": "identificar requisitos para tornar o produto mais útil."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-31",
+  "topicos": [
+   {
+    "id": "kanban",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria é líder de uma equipe de desenvolvimento de software.\n\nPara priorizar a produtividade e a organização das entregas, ela escolheu adotar um método de gestão visual para controle das tarefas e do fluxo de trabalho baseado na utilização de cartões que descrevem as atividades e um mural dividido em três seções rotuladas da seguinte forma: “para fazer”, “fazendo” e “feito”.\n\nConforme o processo de desenvolvimento avança, os cartões são reposicionados no mural de modo a permitir que a equipe tenha uma dimensão do que está sendo produzido e em que ritmo está sendo produzido.\n\nNo contexto da Engenharia de Software, é correto afirmar que Maria utilizou o método",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "FDD."
+   },
+   {
+    "letra": "B",
+    "texto": "Gantt."
+   },
+   {
+    "letra": "C",
+    "texto": "Kanban."
+   },
+   {
+    "letra": "D",
+    "texto": "Fishbone."
+   },
+   {
+    "letra": "E",
+    "texto": "Seis sigma."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-32",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O processo de criar a estrutura analítica do projeto (EAP), comumente realizado em gerenciamento de projetos, consiste em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "decompor as entregas e o trabalho do projeto em componentes menores e mais facilmente gerenciáveis."
+   },
+   {
+    "letra": "B",
+    "texto": "definir repositórios de conhecimento para guardar informações históricas e lições aprendidas durante o projeto."
+   },
+   {
+    "letra": "C",
+    "texto": "coletar os requisitos de negócios para compor a declaração de escopo do projeto a ser aprovada pelos stakeholders."
+   },
+   {
+    "letra": "D",
+    "texto": "elaborar uma representação hierárquica dos responsáveis e unidades organizacionais impactadas pelo projeto."
+   },
+   {
+    "letra": "E",
+    "texto": "promover uma ação coordenada dentro da organização para assegurar que todos os riscos do projeto sejam mitigados."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-35",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O COBIT®2019 descreve um modelo corporativo para a governança e gestão de TI.\n\nSegundo este modelo de referência, os objetivos de governança estão agrupados no domínio",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "avaliar, dirigir e monitorar."
+   },
+   {
+    "letra": "B",
+    "texto": "alinhar, planejar e organizar."
+   },
+   {
+    "letra": "C",
+    "texto": "construir, adquirir e implementar."
+   },
+   {
+    "letra": "D",
+    "texto": "entregar, serviços e suporte."
+   },
+   {
+    "letra": "E",
+    "texto": "implementar, testar e corrigir."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-36",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Segundo o ITIL versão 4, o objetivo da prática de gerenciamento de ativos de TI é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "minimizar o impacto dos incidentes de hardware, restaurando a operação normal o mais rápido possível."
+   },
+   {
+    "letra": "B",
+    "texto": "maximizar o número de mudanças bem-sucedidas nos serviços, gerenciando bem o cronograma de mudanças."
+   },
+   {
+    "letra": "C",
+    "texto": "planejar e gerenciar o ciclo de vida completo de todos os ativos de TI para ajudar a organização a controlar custos."
+   },
+   {
+    "letra": "D",
+    "texto": "garantir que os serviços atinjam o desempenho acordado e esperado de maneira econômica."
+   },
+   {
+    "letra": "E",
+    "texto": "monitorar a infraestrutura e responder às condições que possam levar a possíveis falhas ou incidentes."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-41",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Metodologia de Gerência de Projetos do Sistema de Administração de Recursos de Tecnologia da Informação (MGP-SISP) é um instrumento que reúne processos, artefatos, técnicas e ferramentas para os órgãos da Administração Pública.\n\nSegundo o ciclo de vida padrão da MGP-SISP, versão 1.0, a estrutura analítica do projeto (EAP) é um artefato que deve ser elaborado na fase de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "iniciação."
+   },
+   {
+    "letra": "B",
+    "texto": "planejamento."
+   },
+   {
+    "letra": "C",
+    "texto": "execução."
+   },
+   {
+    "letra": "D",
+    "texto": "monitoramento e controle."
+   },
+   {
+    "letra": "E",
+    "texto": "encerramento."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-42",
+  "topicos": [
+   {
+    "id": "peti",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Guia de PDTIC do SISP, versão 2.0, disponibiliza informações para auxiliar a elaboração e o acompanhamento de um plano diretor de tecnologia de informação e comunicação.\n\nSegundo este guia, assinale a opção que apresenta a atividade do subprocesso de diagnóstico.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Definir metas e ações."
+   },
+   {
+    "letra": "B",
+    "texto": "Definir abrangência e período do PDTIC."
+   },
+   {
+    "letra": "C",
+    "texto": "Consolidar o inventário de necessidades."
+   },
+   {
+    "letra": "D",
+    "texto": "Identificar os fatores críticos de sucesso."
+   },
+   {
+    "letra": "E",
+    "texto": "Analisar informações de monitoramento."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-45",
+  "topicos": [
+   {
+    "id": "governanca-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O DAMA-DMBOK2 apresenta uma visão abrangente dos desafios, complexidades e valor do gerenciamento eficaz de dados nas corporações.\n\nOs tipos de modelos operacionais de governança de dados discutidos no DAMA-DMBOK2 são",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "startup e avançado."
+   },
+   {
+    "letra": "B",
+    "texto": "on premises e on cloud."
+   },
+   {
+    "letra": "C",
+    "texto": "ad hoc e orientado a negócio."
+   },
+   {
+    "letra": "D",
+    "texto": "centralizado, replicado e federado."
+   },
+   {
+    "letra": "E",
+    "texto": "ad hoc, startup, distribuído e orientado a negócio."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-22",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Você é gerente de um projeto, que está na fase de estimativa dos custos. Você e sua equipe decidiram pedir que os envolvidos dividissem seus pacotes de trabalho em atividades menores, até obterem um nível de detalhamento que permitisse estimar de forma precisa a atividade. Assim, calculam o custo total do projeto a partir do somatório dos recursos necessários a cada atividade componente dos pacotes de trabalho. Essa técnica ou ferramenta para estimativa dos custos que vocês utilizaram no projeto é conhecida como estimativa",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "análoga."
+   },
+   {
+    "letra": "B",
+    "texto": "paramétrica."
+   },
+   {
+    "letra": "C",
+    "texto": "de três pontos."
+   },
+   {
+    "letra": "D",
+    "texto": "bottom-up"
+   },
+   {
+    "letra": "E",
+    "texto": "análise de reserva"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-24",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um projeto que adota as práticas do PMBOK, a equipe de gerência de projetos observa que uma mudança significativa nos requisitos legais foi implementada após a aprovação do plano de gerenciamento de projeto. Para garantir a conformidade e manter o controle de mudanças efetivo, o processo mais apropriado para lidar com essa alteração, de acordo com as diretrizes do PMBOK, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "atualizar o termo de abertura do projeto para refletir os novos requisitos e submeter o documento ao patrocinador para reavaliação."
+   },
+   {
+    "letra": "B",
+    "texto": "iniciar o processo de Controle de Escopo para ajustar as entregas às novas exigências legais sem impactar o cronograma ou o orçamento."
+   },
+   {
+    "letra": "C",
+    "texto": "avaliar o impacto da mudança no plano de gerenciamento de projeto e submeter uma solicitação de mudança ao Comitê de Controle de Mudanças para aprovação."
+   },
+   {
+    "letra": "D",
+    "texto": "reestruturar o cronograma do projeto para priorizar as atividades de adequação regulatória e reduzir o impacto potencial de não conformidade."
+   },
+   {
+    "letra": "E",
+    "texto": "desenvolver um plano de resposta a riscos específico para mitigação dos impactos dos novos requisitos e integrá-lo ao plano de gerenciamento de riscos existente."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-26",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise as afirmativas a seguir sobre a estrutura de governança COBIT 2019:\n\nI. Integra o alinhamento estratégico como um dos componentes principais dos objetivos de governança e gestão.\n\nII. Recomenda que a gestão de risco seja abordada apenas após a implementação de todos os processos de governança e gestão para evitar sobrecarga operacional.\n\nIII. Fornece diretrizes que permitem que a gestão de risco seja personalizada por meio dos fatores de design, adaptando a estrutura de governança aos níveis específicos de risco e às necessidades de governança da organização.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-27",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise as afirmativas a seguir sobre a cadeia de valor de serviços na estrutura de governança ITIL 4:\n\nI. É composta por atividades principais que colaboram para a criação, entrega e suporte contínuo de serviços de TI.\n\nII. Permite que atividades sejam configuradas de maneira flexível, adaptando-se às necessidades e demandas específicas da organização.\n\nIII. É uma estrutura fixa de processos pré-definidos para garantir a conformidade com padrões regulamentares.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-29",
+  "topicos": [
+   {
+    "id": "frameworks-governanca",
+    "confianca": 0.7
+   },
+   {
+    "id": "iso-38500",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Governança de TI (Tecnologia da Informação) é um conjunto de práticas, processos e estruturas que visa garantir que a TI esteja alinhada com os objetivos estratégicos da organização e contribua efetivamente para o alcance dos resultados esperados. Dos conceitos de governança de TI apresentados abaixo assinale aquele que visa identificar, avaliar e reduzir a possibilidade de ocorrências que possam afetar negativamente a infraestrutura tecnológica da organização.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Gestão de Riscos."
+   },
+   {
+    "letra": "B",
+    "texto": "Conformidade (Compliance)."
+   },
+   {
+    "letra": "C",
+    "texto": "Gestão de recursos."
+   },
+   {
+    "letra": "D",
+    "texto": "Alinhamento estratégico."
+   },
+   {
+    "letra": "E",
+    "texto": "Entrega de Valor."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-30",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O COBIT é um framework que visa garantir que a governança e o gerenciamento de TI estejam alinhados com os objetivos estratégicos da organização, maximizando o valor e minimizando riscos associados aos recursos de tecnologia.\n\nNos COBIT 5 e COBIT 2019 os domínios são claramente definidos entre as funções de governança e de gestão de TI. Com base no exposto, indique qual dos seguintes domínios é especificamente classificado como parte da governança de TI.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Alinhar, Planejar e Organizar."
+   },
+   {
+    "letra": "B",
+    "texto": "Construir, Adquirir e Implementar."
+   },
+   {
+    "letra": "C",
+    "texto": "Entregar, Servir e Suportar."
+   },
+   {
+    "letra": "D",
+    "texto": "Monitorar, Avaliar e Analisar."
+   },
+   {
+    "letra": "E",
+    "texto": "Avaliar, Dirigir e Monitorar."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-31",
+  "topicos": [
+   {
+    "id": "peti",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O alinhamento estratégico entre Tecnologia da Informação (TI) e negócios é um conceito fundamental que busca integrar a estratégia de TI com os objetivos e as metas gerais da organização.\n\nEsse alinhamento é essencial para garantir que os investimentos em TI apoiem e impulsionem a estratégia de negócios, resultando em maior eficiência operacional, inovação e competitividade.\n\nAssocie os aspectos do alinhamento estratégico entre TI e negócios apresentados abaixo com as suas respectivas descrições.\n\n1. Objetivos Comuns\n2. Integração de Processos\n3. Cultura Organizacional\n\nDescrições:\n\n( ) Promover um ambiente colaborativo onde as equipes de TI e de negócios trabalham juntas para alcançar metas compartilhadas.\n\n( ) Assegurar que as soluções tecnológicas sejam projetadas para atender às necessidades específicas da organização, refletindo suas metas estratégicas.\n\n( ) Garantir que as operações diárias da empresa sejam harmonizadas com as soluções de tecnologia, facilitando a eficiência e a eficácia.\n\nAssinale a opção que indica a relação correta na ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1,2,3."
+   },
+   {
+    "letra": "B",
+    "texto": "2,1,3."
+   },
+   {
+    "letra": "C",
+    "texto": "2,3,1."
+   },
+   {
+    "letra": "D",
+    "texto": "3,1,2."
+   },
+   {
+    "letra": "E",
+    "texto": "3,2,1."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-32",
+  "topicos": [
+   {
+    "id": "peti",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O principal objetivo do planejamento estratégico de TI das empresas é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "reduzir os custos com tecnologia da informação."
+   },
+   {
+    "letra": "B",
+    "texto": "alinhar a TI aos objetivos de negócio da organização."
+   },
+   {
+    "letra": "C",
+    "texto": "implementar as últimas tecnologias disponíveis no mercado."
+   },
+   {
+    "letra": "D",
+    "texto": "centralizar as decisões sobre tecnologia na área de TI."
+   },
+   {
+    "letra": "E",
+    "texto": "garantir a segurança da informação da organização."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-37",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Você é o Scrum Master de uma equipe que está desenvolvendo uma nova aplicação para o setor de saúde. Durante uma sprint, o Product Owner solicita a inclusão de uma funcionalidade crítica que não foi priorizada inicialmente no backlog, pois surgiu uma nova exigência regulatória. No entanto, a equipe já está totalmente comprometida com as tarefas planejadas da sprint e qualquer alteração pode impactar a entrega.\n\nDas seguintes ações, assinale a mais adequada, de acordo com as práticas do Scrum, para lidar com essa solicitação do Product Owner.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Negociar com o Product Owner para incluir a nova funcionalidade na sprint atual, já que se trata de uma exigência regulatória, e ajustar a carga de trabalho da equipe conforme necessário para acomodar a mudança."
+   },
+   {
+    "letra": "B",
+    "texto": "Adicionar a nova funcionalidade ao backlog do produto, mas priorizar sua implementação na próxima sprint, respeitando o compromisso da equipe com as tarefas atuais."
+   },
+   {
+    "letra": "C",
+    "texto": "Solicitar ao Product Owner que substitua uma tarefa atual da sprint pela nova funcionalidade, mantendo o número de itens na sprint, para evitar sobrecarga e cumprir a nova exigência."
+   },
+   {
+    "letra": "D",
+    "texto": "Organizar uma reunião de refinamento de backlog imediatamente para reprojetar a sprint em andamento e acomodar a nova funcionalidade, garantindo que os requisitos estejam totalmente claros."
+   },
+   {
+    "letra": "E",
+    "texto": "Convocar uma reunião de revisão de sprint antecipada, para encerrar a sprint atual, integrar a nova funcionalidade ao backlog e iniciar uma nova sprint com o escopo atualizado."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-52",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os Indicadores de Nível de Serviço (SLIs) são métricas essenciais para medir a qualidade e o desempenho de um serviço prestado.\n\nAssinale a opção que apresenta o indicador mais usado para avaliar a disponibilidade de um sistema em um contrato de SLA.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tempo Médio entre Falhas (MTBF)."
+   },
+   {
+    "letra": "B",
+    "texto": "Tempo Médio para Recuperação (MTTR)."
+   },
+   {
+    "letra": "C",
+    "texto": "Taxa de Erros (Error Rate)."
+   },
+   {
+    "letra": "D",
+    "texto": "Disponibilidade (Uptime)."
+   },
+   {
+    "letra": "E",
+    "texto": "Taxa de Transferência (Throughput)."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-61",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As metodologias ágeis em desenvolvimento de sistemas promovem a entrega rápida e incremental de valor ao cliente, priorizando a adaptação contínua às mudanças. Elas utilizam práticas colaborativas e ciclos curtos, como os Sprints do Scrum, para melhorar a eficiência e a flexibilidade no desenvolvimento de software.\n\nEm relação ao Scrum, assinale a opção que descreve corretamente a principal responsabilidade do Product Owner em relação ao desenvolvimento de software.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Definir, priorizar e refinar os itens do Product Backlog, garantindo que a equipe entenda o valor de negócio de cada item."
+   },
+   {
+    "letra": "B",
+    "texto": "Executar os testes de software e garantir a qualidade do produto."
+   },
+   {
+    "letra": "C",
+    "texto": "Tomar decisões técnicas sobre a arquitetura do sistema e as tecnologias a serem usadas."
+   },
+   {
+    "letra": "D",
+    "texto": "Gerenciar a equipe de desenvolvimento, atribuindo tarefas e monitorando o progresso diário."
+   },
+   {
+    "letra": "E",
+    "texto": "Garantir que as reuniões do Scrum ocorram de forma eficaz e produtiva, remover impedimentos e garantir o cumprimento do processo."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-68",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Acordo de Nível de Serviço (Service Level Agreement – SLA) é um acordo formal, realizado entre o provedor de serviços de TI e o cliente. Descreve o serviço de TI, documenta as metas de nível de serviço acordadas e especifica as responsabilidades do provedor de serviço de TI e do cliente. Os SLA podem ser de diversos tipos, como por exemplo, SLA baseados no serviço, no cliente ou multinível.\n\nAssinale a opção que indica o momento em que o SLA baseado no serviço é elaborado.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Quando se deseja atender às demandas, no nível corporativo, da provedora de serviços de TI."
+   },
+   {
+    "letra": "B",
+    "texto": "Quando as possíveis melhorias no fornecimento de serviços pelo provedor de serviços de TI forem identificadas."
+   },
+   {
+    "letra": "C",
+    "texto": "Quando um único serviço de TI é entregue para todos os clientes de um determinado provedor de e-mail eletrônico."
+   },
+   {
+    "letra": "D",
+    "texto": "Quando o cliente usa mais de um serviço do provedor de serviços de TI. O acordo é formalizado em um só documento."
+   },
+   {
+    "letra": "E",
+    "texto": "Quando as informações sobre o desempenho e a alteração do serviço prestado pelo provedor de TI são disponibilizadas para os clientes."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-71",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com o COBIT 2019, um framework de governança de TI bem elaborado deve atender a três princípios básicos. Com relação aos princípios de governança de TI, analise as afirmativas a seguir.\n\nI. O framework de governança dever ser norteado pelos padrões e normas mais relevantes da área de TI.\n\nII. O framework deve ser baseado em um modelo empírico, listando os componentes de governança de TI já existentes e o relacionamento entre eles.\n\nIII. O framework de governança deve ser fechado. O incremento de conteúdo e de novas estratégias para resolver questões novas são incorporados em um novo framework.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-72",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O guia PMBOK estabelece que as áreas de conhecimento são referentes às disciplinas que devem ser aplicadas no gerenciamento de um projeto como, por exemplo, escopo, custos, qualidade, recursos humanos, entre outras.\n\nO gerenciamento do escopo do projeto abrange as tarefas necessárias para",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "identificar, definir, combinar, unificar e coordenar os vários processos de todos os grupos de gerenciamento e suas atividades."
+   },
+   {
+    "letra": "B",
+    "texto": "garantir que o projeto inclua todo o trabalho necessário, e somente o trabalho necessário, para terminar e entregar o projeto com sucesso ao seu final."
+   },
+   {
+    "letra": "C",
+    "texto": "determinar as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais ele foi originado e realizado."
+   },
+   {
+    "letra": "D",
+    "texto": "controlar estimativas, orçamentos e custos do projeto, de modo que todos os trabalhos possam ser realizados e terminados dentro do orçamento inicialmente aprovado."
+   },
+   {
+    "letra": "E",
+    "texto": "organizar e gerenciar a equipe do projeto, considerando que a equipe do projeto é formada por pessoas com responsabilidades definidas e designadas para a conclusão do projeto."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-55",
+  "topicos": [
+   {
+    "id": "governanca-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere os tipos de modelos operacionais de governança de dados relacionados no DAMA-DMBOK v2, e assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Num modelo simplificado, uma organização de governança de dados importa modelos padronizados para seu segmento de atuação e supervisiona todas as atividades em todas as áreas temáticas.\n\n( ) Num modelo replicado, o mesmo modelo operacional e padrões de governança de dados são adotados por cada unidade de negócio.\n\n( ) Num modelo híbrido, uma organização de governança de dados importa e adapta os modelos simplificado e replicado para as múltiplas unidades de negócios com a função de manter definições e padrões consistentes.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-43",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito do método Scrum para desenvolvimento de software, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cada release é dividida em um ou mais sprints de forma a manter um fluxo de melhoria contínua."
+   },
+   {
+    "letra": "B",
+    "texto": "O scrum master representa o cliente, decide metas, prioriza e aprova requisitos, sempre buscando garantir o ROI."
+   },
+   {
+    "letra": "C",
+    "texto": "A reunião de review é o momento de reflexão sobre o que melhorar, manter ou mudar no trabalho da equipe."
+   },
+   {
+    "letra": "D",
+    "texto": "A sprint backlog é a lista de demandas sempre atualizada de forma a registrar todas as necessidades do usuário."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-48",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O ITIL 4 estabelece práticas gerais que ajudam a promover uma gestão de TI eficiente.\n\nAssinale a opção que indica o objetivo da prática de gerenciamento de portfólio do ITIL.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Garantir que as mudanças em uma organização sejam implementadas de maneira suave e bem-sucedida."
+   },
+   {
+    "letra": "B",
+    "texto": "Assegurar que a organização tenha a combinação certa de programas, projetos, produtos e serviços para executar sua estratégia."
+   },
+   {
+    "letra": "C",
+    "texto": "Permitir que todos os projetos da organização sejam entregues com sucesso dentro das suas restrições de tempo e recursos."
+   },
+   {
+    "letra": "D",
+    "texto": "Assegurar que as partes interessadas obtenham a informação certa, no formato adequado, ao nível certo e no momento correto."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-19",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "As metodologias ágeis surgiram com o intuito de oferecer com maior rapidez produtos consistentes e que agregam valor, por meio de entregas parciais em períodos curtos. Em termos de Scrum e XP, existem diversas regras e eventos que objetivam essa otimização de entregas, como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "as reuniões diárias do Scrum, com duração média de uma hora, onde é analisado o avanço das tarefas na Sprint;"
+   },
+   {
+    "letra": "B",
+    "texto": "o uso de programação em pares no XP, aliado ao rodízio de colaboradores durante o desenvolvimento;"
+   },
+   {
+    "letra": "C",
+    "texto": "as reuniões de planejamento da Sprint, com duração máxima de quinze minutos, para definir as funcionalidades que serão desenvolvidas pela equipe na Sprint;"
+   },
+   {
+    "letra": "D",
+    "texto": "a definição de um prazo médio de dois meses para completar cada Sprint e entregar as funcionalidades previstas;"
+   },
+   {
+    "letra": "E",
+    "texto": "a priorização do desenvolvimento frente aos testes no XP, de forma a entregar mais rapidamente os produtos."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-61",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista João é responsável por realizar o planejamento do Projeto XYZ. O supervisor de João determinou que fosse dada máxima prioridade ao projeto. João deve cumprir o prazo estabelecido, mesmo que o custo seja maior do que o estimado inicialmente, tendo em vista que dele dependem outros projetos. A abordagem definida para o Projeto XYZ é do tipo preditiva, e, ao estimar o cronograma inicial, João verificou que a data de término extrapola o seu prazo. No Projeto XYZ todas as atividades são sequenciais e possuem relacionamento do tipo Término-Início. Diante desse cenário, para cumprir o prazo estabelecido para o Projeto XYZ, João deverá:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "empregar o paralelismo a fim de realizar atividades simultaneamente;"
+   },
+   {
+    "letra": "B",
+    "texto": "retirar atividades não desejadas do planejamento;"
+   },
+   {
+    "letra": "C",
+    "texto": "diminuir a data de estimativa para cada uma das atividades;"
+   },
+   {
+    "letra": "D",
+    "texto": "empregar a compressão para encurtar a duração de algumas atividades;"
+   },
+   {
+    "letra": "E",
+    "texto": "manter o planejamento realizado, pois o cronograma inicial é uma estimativa."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-62",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Helena é a gerente de um projeto de alta complexidade. Uma grande empresa foi contratada para executar diferentes atividades relacionadas a ele. Essa empresa não está acompanhando o projeto e apresenta atrasos constantes. Helena acredita que os atrasos se devem ao fato de o preposto da empresa não estar devidamente comprometido com o projeto, o que o leva a não gerenciar corretamente a sua equipe. Para resolver esse problema, e tendo em vista que o atraso do projeto deve ser o menor possível, Helena deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "tomar ações para engajar mais o preposto, pois ele é uma parte interessada de grande importância para o projeto, além de compreender e analisar as partes interessadas de forma contínua;"
+   },
+   {
+    "letra": "B",
+    "texto": "informar à empresa contratada que o preposto não está desempenhando a sua função corretamente e solicitar que ele seja trocado o quanto antes, pois é função da empresa colocar profissionais capacitados em seus quadros;"
+   },
+   {
+    "letra": "C",
+    "texto": "continuar normalmente com o projeto, pois o maior interessado em realizar as entregas é a empresa e, ao não realizá-las, a empresa não receberá o pagamento devido;"
+   },
+   {
+    "letra": "D",
+    "texto": "parar de comunicar-se com o preposto e tratar somente com o pessoal técnico da empresa, pois quem, de fato, faz as entregas são eles, de modo que não há necessidade de interação com o preposto;"
+   },
+   {
+    "letra": "E",
+    "texto": "alterar o cronograma do projeto estimando que haverá atraso nas entregas dessa empresa, pois isso impactará menos do que a troca do preposto."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-63",
+  "topicos": [
+   {
+    "id": "pmbok",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um projeto de alta complexidade e de grande relevância para a CVM, houve alteração do patrocinador, tendo em vista uma reorganização da estrutura do seu órgão. O novo patrocinador solicitou uma reunião com o gerente do projeto, Gustavo, para tratar das mudanças que serão necessárias. Algumas entregas terão que ser ajustadas, tendo em vista ter ocorrido uma mudança no ambiente do projeto. Nesse cenário, o gerente Gustavo deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "informar ao patrocinador que os documentos de planejamento já foram confeccionados e que não são mais aceitas mudanças nessa fase do projeto. Ainda, destacar que, caso o patrocinador deseje alguma informação sobre o projeto, o gerente está à disposição para repassar;"
+   },
+   {
+    "letra": "B",
+    "texto": "acatar a solicitação do patrocinador de realizar a reunião, mas destacar que não será fácil realizar mudanças no projeto, tendo em vista que todos os recursos externos já estão alocados em outros projetos;"
+   },
+   {
+    "letra": "C",
+    "texto": "entender a posição do novo patrocinador, mas informar que, em projetos de alta complexidade, mudanças são difíceis de serem implementadas;"
+   },
+   {
+    "letra": "D",
+    "texto": "informar ao patrocinador que não será necessária a reunião, mas somente que ele envie as mudanças desejadas, para que essas sejam implementadas o mais rápido possível;"
+   },
+   {
+    "letra": "E",
+    "texto": "informar ao patrocinador que está disponível para a reunião e comentar que mudanças são normais durante a execução de um projeto, porém destacar que essas propostas de mudança serão acompanhadas por uma avaliação de novos riscos e impactos nos recursos do projeto."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-65",
+  "topicos": [
+   {
+    "id": "peti",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maiara, gerente de TI, proferiu uma palestra sobre o plano diretor de TIC para os diretores e gerentes da empresa em que trabalha. Ao ser questionada sobre a elaboração do plano, a gerente de TI respondeu que acontece em fases e com a participação de papéis distintos. Acerca desses papéis, é correto afirmar que o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "comitê gestor de TI atuará como aprovador, monitorará o desempenho de TI e direcionará os investimentos para alcançar os objetivos estratégicos;"
+   },
+   {
+    "letra": "B",
+    "texto": "autoridade máxima atuará como apoiadora, tomadora de decisões, publicadora, priorizadora de ações e definidora de diretrizes, isto é, será a responsável pelo PDTI;"
+   },
+   {
+    "letra": "C",
+    "texto": "equipe de elaboração será responsável pela obtenção, organização e compilação de informações que comporão o PDTI, composto exclusivamente por pessoas de TI;"
+   },
+   {
+    "letra": "D",
+    "texto": "comitê gestor de TI atuará como priorizador de ações, monitorará o desempenho de TI e direcionará os investimentos para alcançar os objetivos estratégicos;"
+   },
+   {
+    "letra": "E",
+    "texto": "autoridade máxima atuará como apoiadora, aprovadora, tomadora de decisões, publicadora, definidora de diretrizes e direcionará os investimentos para alcançar os objetivos estratégicos."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-66",
+  "topicos": [
+   {
+    "id": "frameworks-governanca",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para implantar um programa de governança de TIC, é importante elencar pontos críticos como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "definir o escopo, gerenciar riscos e realizar auditorias;"
+   },
+   {
+    "letra": "B",
+    "texto": "definir processos, monitorar o andamento e alinhar politicamente;"
+   },
+   {
+    "letra": "C",
+    "texto": "premiar a equipe, definir contingências e informar regularmente;"
+   },
+   {
+    "letra": "D",
+    "texto": "comprometer a alta direção, monitorar a transição cultural e capacitar a equipe;"
+   },
+   {
+    "letra": "E",
+    "texto": "ter um patrocinador poderoso, comprometer a instituição e definir receitas futuras."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-68",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Juca quer implementar o Sistema de Valor de Serviço (SVS) da ITIL 4. Para tanto, ele deve observar o componente que representa as recomendações que guiam as organizações em todas as circunstâncias, independente de mudanças em suas metas, estratégias, tipo de trabalho ou estrutura gerencial. Portanto, Juca deve observar o seguinte componente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "governança;"
+   },
+   {
+    "letra": "B",
+    "texto": "cadeia de valor de serviço;"
+   },
+   {
+    "letra": "C",
+    "texto": "práticas;"
+   },
+   {
+    "letra": "D",
+    "texto": "princípios orientadores;"
+   },
+   {
+    "letra": "E",
+    "texto": "fluxos de valor."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ }
+]

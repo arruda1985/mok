@@ -1,0 +1,2026 @@
+{
+ "provas": [
+  {
+   "id": "fgv-stn-2024-auditor-tarde",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "cargo": "Auditor Federal de Finanças e Controle — prova da tarde (comum a todas as áreas; caderno TI/Transformação Digital)",
+   "formato": "multipla-escolha",
+   "origem": "mesma-banca-outro-orgao",
+   "urlOficial": "https://conhecimento.fgv.br/concursos/stn",
+   "gabaritoDefinitivo": true,
+   "observacao": "Prova da tarde de 07/07/2024 (caderno cns205, tipo 1), cuja numeração recomeça em 1; por isso id separado do caderno da manhã já importado. Importadas só as questões 20–26 (Direito Administrativo e Administração Pública); a 19 (Código de Ética da STN, Portaria STN 726/2018) ficou de fora. Gabarito: fontes/fgv/pdf/stn2024_gabaritos_manha-e-tarde_sdjsldds.pdf (tarde, TI Transformação Digital, tipo 1)."
+  },
+  {
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "banca": "FGV",
+   "orgao": "Receita Federal do Brasil",
+   "ano": 2023,
+   "cargo": "Auditor-Fiscal da Receita Federal do Brasil",
+   "formato": "multipla-escolha",
+   "origem": "mesma-banca-outro-orgao",
+   "urlOficial": "https://conhecimento.fgv.br/concursos/rfb22",
+   "gabaritoDefinitivo": true,
+   "observacao": "Concurso Edital 01/2022, prova aplicada em 19/03/2023 (tarde, caderno cns201, tipo 1). Importadas só as questões 1–8 (Direito Administrativo). Arquivos em fontes/fgv/extra-diradm/."
+  },
+  {
+   "id": "fgv-rfb-2023-analista-tributario-tarde",
+   "banca": "FGV",
+   "orgao": "Receita Federal do Brasil",
+   "ano": 2023,
+   "cargo": "Analista-Tributário da Receita Federal do Brasil",
+   "formato": "multipla-escolha",
+   "origem": "mesma-banca-outro-orgao",
+   "urlOficial": "https://conhecimento.fgv.br/concursos/rfb22",
+   "gabaritoDefinitivo": true,
+   "observacao": "Concurso Edital 01/2022, prova aplicada em 19/03/2023 (tarde, caderno cns202, tipo 1). Importadas só as questões 15–26 (Direito Administrativo). No PDF do gabarito definitivo, a página da tarde traz o cabeçalho 'preliminar' por erro de digitação; o conteúdo é o definitivo (anula 62 e 69, que o preliminar não anulava). Arquivos em fontes/fgv/extra-diradm/."
+  },
+  {
+   "id": "fgv-cvm-2024-analista-ti",
+   "banca": "FGV",
+   "orgao": "Comissão de Valores Mobiliários",
+   "ano": 2024,
+   "cargo": "Analista CVM — Perfil 8 — TI (Sistemas e Desenvolvimento)",
+   "formato": "multipla-escolha",
+   "origem": "mesma-banca-outro-orgao",
+   "urlOficial": "https://conhecimento.fgv.br/concursos/cvm24",
+   "gabaritoDefinitivo": true,
+   "observacao": "Prova da manhã de 23/06/2024 (tipo 1). Importadas só as questões 26–30 (Fundamentos de Direito: tópicos de Direito Administrativo). As questões 21–25 (Direito Constitucional) ficaram de fora. Arquivos em fontes/fgv/extra-diradm/."
+  },
+  {
+   "id": "fgv-tcepa-2024-auditor-ti",
+   "banca": "FGV",
+   "orgao": "TCE-PA",
+   "ano": 2024,
+   "cargo": "Auditor de Controle Externo — Informática — Analista de Sistemas",
+   "formato": "multipla-escolha",
+   "origem": "mesma-banca-outro-orgao",
+   "urlOficial": "https://conhecimento.fgv.br/concursos/tcepa24",
+   "gabaritoDefinitivo": true,
+   "observacao": "Prova de 11/08/2024 (manhã, tipo 1). Importadas só as questões 18 e 19 (legislação federal); as demais de 'Ética no Serviço Público' e 'Legislação Específica' tratam de normas estaduais do Pará. Arquivos em fontes/fgv/extra-diradm/."
+  }
+ ],
+ "topicos_novos": {
+  "direito-administrativo": [
+   {
+    "id": "licitacoes-contratos",
+    "nome": "Licitações e contratos administrativos (Lei 14.133/2021)"
+   },
+   {
+    "id": "anticorrupcao",
+    "nome": "Lei Anticorrupção (Lei 12.846/2013)"
+   },
+   {
+    "id": "servicos-publicos",
+    "nome": "Serviços públicos, concessões e direitos do usuário (Leis 8.987/1995 e 13.460/2017)"
+   },
+   {
+    "id": "responsabilidade-civil-estado",
+    "nome": "Responsabilidade civil do Estado"
+   },
+   {
+    "id": "controle-administracao",
+    "nome": "Controle da Administração Pública (controle externo, LINDB e consensualidade)"
+   },
+   {
+    "id": "processo-administrativo",
+    "nome": "Processo administrativo federal (Lei 9.784/1999)"
+   },
+   {
+    "id": "bens-intervencao",
+    "nome": "Bens públicos e intervenção do Estado na propriedade"
+   }
+  ]
+ },
+ "questoes": [
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-21",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 21,
+   "topicos": [
+    {
+     "id": "anticorrupcao",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Após o devido processo, a sociedade Alfa foi responsabilizada em âmbito administrativo e judicial com base na Lei nº 12.846/2013, sendo aplicadas as penalidades proporcionais e adequadas, certo que na primeira esfera foi imposta a sanção de multa regularmente fixada e na segunda esfera as penas de perdimento dos bens e valores que representaram vantagem indevida e de proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e de instituições financeiras públicas ou controladas pelo Poder Público, pelo prazo de 3 (três) anos, além da determinação de reparação integral do dano ocasionado.\n\nConsiderando que a sociedade Alfa era controlada da sociedade Sigma ao tempo da infração, e que, após a mencionada penalização, foi incorporada pela sociedade Beta, bem como que é inequívoco que não houve simulação ou intuito de fraude nos aludidos arranjos societários, assinale a afirmativa correta à luz da Lei Anticorrupção (Lei nº 12.846/2013).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A sociedade Sigma, na qualidade de controladora de Alfa, não pode responder por nenhuma das sanções a esta aplicadas em decorrência da prática de ato lesivo à Administração Pública, diante de expressa vedação legal."
+    },
+    {
+     "letra": "B",
+     "texto": "A responsabilidade de Beta, enquanto sucessora de Alfa, será restrita à obrigação de pagamento de multa e reparação integral do dano causado, até o limite do patrimônio transferido, não lhe sendo aplicáveis as demais sanções previstas na lei em comento."
+    },
+    {
+     "letra": "C",
+     "texto": "As sociedades controladoras, como é o caso de Sigma, respondem subsidiariamente pela prática de ato lesivo à Administração Pública praticado por sua controlada Alfa, restringindo-se tal responsabilidade à obrigação de pagamento de multa"
+    },
+    {
+     "letra": "D",
+     "texto": "A subsistência da responsabilidade da sociedade Alfa restringe-se às hipóteses de alteração contratual, fusão ou cisão, não sendo aplicável aos casos de incorporação, razão pela qual a sociedade Beta, na qualidade de sucessora, não responde por qualquer das mencionadas sanções."
+    },
+    {
+     "letra": "E",
+     "texto": "Tanto a sociedade Sigma, controladora, quanto a sociedade Beta, que veio a incorporar a sociedade Alfa, respondem solidariamente pelas referidas sanções aplicadas pela prática de ato lesivo à Administração Pública, inexistindo restrição quanto à penalidades em que é passível a transferência de responsabilização."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": "Lei 12.846/2013, art. 4º, § 1º: na fusão e na incorporação, a sucessora responde só por multa e reparação integral do dano, até o limite do patrimônio transferido (salvo simulação ou fraude). As controladoras respondem solidariamente, não subsidiariamente, e só por multa e reparação (art. 4º, § 2º).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Ética no Serviço Público",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-22",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 22,
+   "topicos": [
+    {
+     "id": "improbidade",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "João, auditor fiscal de controle externo do Tribunal de Contas do Estado de Santa Catarina (TCE/SC), tomou conhecimento de que Maria, sua colega de trabalho, negou publicidade a atos oficiais, em situação não enquadrada como imprescindível para a segurança da sociedade e do Estado ou de outra hipótese instituída em lei que autorizasse o sigilo, conduta tipificada no Art. 11, IV, da Lei nº 8.429/92, com a redação conferida pela Lei nº 14.230/2021, como ato de improbidade que atenta contra os princípios da Administração Pública.\n\nEm razão disso, João passou a analisar as peculiaridades da situação em que Maria está envolvida, conforme disposto na aludida norma.\n\nAssinale a opção que indica a correta conclusão alcançada por João.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O próprio Tribunal e Contas, após processo administrativo, poderá aplicar à Maria as penalidades previstas na lei de improbidade administrativa, dentre as quais a sanção de multa civil de até 30 (trinta) vezes o valor da remuneração percebida pelo agente."
+    },
+    {
+     "letra": "B",
+     "texto": "A responsabilização na esfera em análise é objetiva, de modo que a caracterização do ato de improbidade de Maria independe do reconhecimento da produção de danos ao erário e de enriquecimento ilícito dos agentes públicos."
+    },
+    {
+     "letra": "C",
+     "texto": "A penalidade de perda da função pública não está elencada dentre aquelas que podem ser aplicadas à Maria, caso configurada a sua responsabilidade na respectiva esfera, mediante o ajuizamento da demanda pertinente."
+    },
+    {
+     "letra": "D",
+     "texto": "A conduta praticada por Maria, ainda que não estivesse elencada no aludido inciso, poderia ser penalizada mediante o enquadramento no caput do dispositivo que versa sobre o ato de improbidade em questão, pois o respectivo rol é exemplificativo."
+    },
+    {
+     "letra": "E",
+     "texto": "O enquadramento da conduta funcional de Maria na categoria dos atos de improbidade em comento independe da demonstração objetiva da prática de ilegalidade no exercício da função pública, de modo que desnecessária a indicação das normas violadas."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "Lei 8.429/1992, art. 12, III (redação da Lei 14.230/2021): as sanções do art. 11 são multa civil de até 24 vezes a remuneração e proibição de contratar por até 4 anos. Não há perda da função pública. O rol do art. 11 passou a ser taxativo, e as sanções exigem ação judicial.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Ética no Serviço Público",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-23",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 23,
+   "topicos": [
+    {
+     "id": "etica-conduta",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considerando a temática atinente à ética, à democracia e ao exercício da cidadania, avalie as assertivas a seguir.\n\nI. No âmbito de uma sociedade democrática é legítimo conflito de ideias.\n\nII. A cidadania restringe-se ao exercício de direitos políticos, notadamente o direito de votar e ser votado.\n\nIII. Agir eticamente é submeter as ações apenas ao crivo da lei, independentemente da reflexão crítica sobre as próprias escolhas.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": "Só a I está correta. A cidadania não se restringe aos direitos políticos, e a ética não se reduz ao cumprimento da lei.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Ética no Serviço Público",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-24",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 24,
+   "topicos": [
+    {
+     "id": "improbidade",
+     "confianca": 0.85
+    },
+    {
+     "id": "anticorrupcao",
+     "confianca": 0.8
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Ao realizar um estudo comparativo entre o acordo de leniência, elencado na Lei nº 12.846/2013 e o acordo de não persecução civil, previsto na Lei nº 8.429/92, com a redação conferida pela Lei nº 14.230/2021, Ana concluiu corretamente que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tanto o acordo de não persecução civil quanto o acordo de leniência dependem de homologação judicial para surtirem efeitos, independentemente de o instrumento consensual ser formalizado antes ou depois do ajuizamento das demandas pertinentes."
+    },
+    {
+     "letra": "B",
+     "texto": "o acordo de leniência não exime a pessoa jurídica da reparação integral do dano ao erário, no que se distingue do acordo de não persecução civil, instrumento por meio do qual o interessado poderá alcançar o abatimento de até metade de tal montante."
+    },
+    {
+     "letra": "C",
+     "texto": "a celebração do acordo de não persecução civil depende da oitiva do ente federativo lesado, em momento anterior ou posterior à propositura da ação, requisito que não está previsto para a formalização do acordo de leniência."
+    },
+    {
+     "letra": "D",
+     "texto": "os efeitos do acordo de leniência não poderão ser estendidos às pessoas jurídicas que integram o mesmo grupo econômico, de fato e de direito, ainda que firmem o acordo em conjunto e sejam respeitadas as condições nele estabelecidas."
+    },
+    {
+     "letra": "E",
+     "texto": "em caso de descumprimento do acordo de leniência ou do acordo de não persecução civil, o interessado ficará impedido de celebrar novo instrumento consensual pelo prazo mínimo de 5 (cinco) anos a contar do descumprimento."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "Lei 8.429/1992, art. 17-B, § 1º, I: o ANPC depende da oitiva do ente federativo lesado, antes ou depois do ajuizamento da ação. A Lei 12.846/2013 não exige isso para a leniência.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Ética no Serviço Público",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-27",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 27,
+   "topicos": [
+    {
+     "id": "improbidade",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Acerca da responsabilização com base na Lei de Improbidade Administrativa (Lei nº 8.429/92), levando em conta a moderna orientação dos Tribunais Superiores, após as modificações promovidas pela Lei nº 14.230/2021, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas os atos de improbidade que importam em enriquecimento ilícito admitem a responsabilização do agente em razão de culpa grave, nos demais casos é necessário dolo específico para fins de aplicação das penalidades previstas na respectiva norma."
+    },
+    {
+     "letra": "B",
+     "texto": "A revogação de conduta constante do rol dos atos de improbidade que atentam contra os princípios da Administração Pública não deve ser considerada nos processos em curso que estiverem em fase recursal, os quais deverão prosseguir com base na redação antiga da lei."
+    },
+    {
+     "letra": "C",
+     "texto": "O novo regime prescricional previsto na norma em comento é irretroativo, aplicando-se os novos marcos temporais a partir da publicação da lei, diante da necessidade de observância dos princípios da segurança jurídica, do acesso à Justiça e da proteção da confiança."
+    },
+    {
+     "letra": "D",
+     "texto": "O Ministério Público tem legitimidade exclusiva para o ajuizamento da ação de improbidade que importa em prejuízo ao erário, não sendo admitida a propositura da demanda pelo ente ou entidade lesada pela conduta ímproba."
+    },
+    {
+     "letra": "E",
+     "texto": "A caracterização do ato de improbidade que causa prejuízo ao erário em razão da conduta de dispensa indevida de processo licitatório independe da comprovação do efetivo prejuízo, pois o dano é presumido (in re ipsa)."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "STF, Tema 1.199 (ARE 843.989): o novo regime prescricional da Lei 14.230/2021 é irretroativo, e os novos marcos temporais se aplicam a partir da publicação da lei.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Ética no Serviço Público",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-30",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 30,
+   "topicos": [
+    {
+     "id": "anticorrupcao",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No exercício de suas atribuições como auditor fiscal de controle externo do Tribunal de Contas do Estado de Santa Catarina (TCE/SC), Jorge foi questionado sobre as penalidades aplicáveis às pessoas jurídicas em decorrência de processo administrativo de responsabilização perante as autoridades competentes, com base na Lei nº 12.846/2013.\n\nNesse contexto, Jorge indicou corretamente a seguinte sanção:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dissolução compulsória da pessoa jurídica."
+    },
+    {
+     "letra": "B",
+     "texto": "publicação extraordinária da decisão condenatória"
+    },
+    {
+     "letra": "C",
+     "texto": "suspensão ou interdição parcial de suas atividades."
+    },
+    {
+     "letra": "D",
+     "texto": "perdimento dos bens, direitos ou valores que representem vantagem ou proveito direta ou indiretamente obtidos da infração, ressalvado o direito do lesado ou de terceiro de boa-fé."
+    },
+    {
+     "letra": "E",
+     "texto": "proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas por até 10 (dez) anos."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": "Lei 12.846/2013, art. 6º: na esfera administrativa, as sanções são a multa e a publicação extraordinária da decisão condenatória. Dissolução, suspensão/interdição, perdimento e proibição de receber incentivos (de 1 a 5 anos) são sanções judiciais (art. 19).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Ética no Serviço Público",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-31",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 31,
+   "topicos": [
+    {
+     "id": "organizacao-administrativa",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Durante atividade fiscalizatória exercida regularmente pela autoridade pública competente, descobriu-se que a empresa pública Alfa, integrante da Administração Indireta do Estado Beta, estava em descumprimento a um requisito de transparência previsto na legislação de regência.\n\nNesse cenário, os requisitos de transparência apresentados a seguir estão elencados na Lei nº 13.303/2016, à exceção de um. Assinale-o.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Elaboração de carta anual, subscrita pelos membros do Conselho de Administração, com a explicitação dos compromissos de consecução de objetivos de políticas públicas pela empresa pública, pela sociedade de economia mista e por suas subsidiárias, em atendimento ao interesse coletivo ou ao imperativo de segurança nacional que justificou a autorização para suas respectivas criações, com definição clara dos recursos a serem empregados para esse fim, bem como dos impactos econômico-financeiros da consecução desses objetivos, mensuráveis por meio de indicadores objetivos."
+    },
+    {
+     "letra": "B",
+     "texto": "Divulgação tempestiva e atualizada de informações relevantes, em especial as relativas a atividades desenvolvidas, estrutura de controle, fatores de risco, dados econômico-financeiros, comentários dos administradores sobre o desempenho, políticas e práticas de governança corporativa e descrição da composição e da remuneração da administração."
+    },
+    {
+     "letra": "C",
+     "texto": "Elaboração e divulgação da política de transações com partes relacionadas, em conformidade com os requisitos de competitividade, conformidade, transparência, equidade e comutatividade, que deverá ser revista, no mínimo, semestralmente e aprovada pelo Conselho Fiscal."
+    },
+    {
+     "letra": "D",
+     "texto": "Divulgação, em nota explicativa às demonstrações financeiras, dos dados operacionais e financeiros das atividades relacionadas à consecução dos fins de interesse coletivo ou de segurança nacional."
+    },
+    {
+     "letra": "E",
+     "texto": "Elaboração e divulgação de política de divulgação de informações, em conformidade com a legislação em vigor e com as melhores práticas."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "Lei 13.303/2016, art. 8º, VII: a política de transações com partes relacionadas deve ser revista no mínimo anualmente e aprovada pelo Conselho de Administração, e não semestralmente pelo Conselho Fiscal.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito (Administrativo, Constitucional e Financeiro)",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-32",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 32,
+   "topicos": [
+    {
+     "id": "licitacoes-contratos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Município Alfa, no Estado de Santa Catarina, publicou edital de licitação visando à celebração de vultoso contrato administrativo.\n\nAs sociedades empresárias Beta, Charlie e Delta, interessadas em participar do certame público em consórcio, buscaram maiores informações sobre a temática.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº 14.133/2021, avalie as afirmativas a seguir.\n\nI. O edital deverá estabelecer para o consórcio acréscimo de dez por cento a trinta por cento sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação.\n\nII. O licitante vencedor é obrigado a promover, antes da celebração do contrato, a constituição e o registro do consórcio, nos termos da legislação de regência.\n\nIII. É vedado a estipulação, no edital de licitação, de limite máximo para o número de empresas consorciadas.\n\nNesse cenário, está correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": "Lei 14.133/2021, art. 15: § 1º (acréscimo de 10% a 30% para o consórcio, salvo justificação) e § 3º (constituição e registro antes do contrato) estão corretos. A III está errada: o § 4º permite fixar no edital limite máximo de consorciadas, mediante justificativa técnica.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito (Administrativo, Constitucional e Financeiro)",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcesc-2026-auditor-ti-33",
+   "prova": "fgv-tcesc-2026-auditor-ti",
+   "numero": 33,
+   "topicos": [
+    {
+     "id": "improbidade",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em março de 2026, após a observância do contraditório e da ampla defesa, Bernardo foi condenado, pelo juízo competente no Estado de Santa Catarina, pela prática de ato doloso de improbidade administrativa, sendo-lhe aplicada a penalidade de multa civil no montante de vinte e quatro vezes o valor da sua remuneração.\n\nNesse cenário, considerando as disposições da Lei nº 8.429/1992, é correto afirmar que Bernardo praticou a conduta de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela Administração Pública com entidades privadas."
+    },
+    {
+     "letra": "B",
+     "texto": "frustrar a licitude de processo seletivo para celebração de parcerias com entidades sem fins lucrativos, acarretando perda patrimonial efetiva."
+    },
+    {
+     "letra": "C",
+     "texto": "conceder benefício administrativo ou fiscal sem a observância das formalidades legais ou regulamentares aplicáveis à espécie."
+    },
+    {
+     "letra": "D",
+     "texto": "perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza."
+    },
+    {
+     "letra": "E",
+     "texto": "celebrar contrato de rateio de consórcio público sem suficiente e prévia dotação orçamentária."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": "Multa de até 24 vezes a remuneração é a sanção do art. 11 (art. 12, III). Descumprir normas de parcerias com entidades privadas está no art. 11, VIII. As alternativas B, C e E são do art. 10, e a D é do art. 9º.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito (Administrativo, Constitucional e Financeiro)",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-stn-2024-auditor-tarde-20",
+   "prova": "fgv-stn-2024-auditor-tarde",
+   "numero": 20,
+   "topicos": [
+    {
+     "id": "anticorrupcao",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A sociedade empresária XYZ, regularmente constituída, com sede no Brasil, praticou, no dia 10/05/2019, ato ilícito contra a administração pública do Estado Alfa. No dia 20/05/2024, as autoridades públicas do respectivo ente federativo tomaram ciência dos fatos. Nesse contexto, a entidade privada buscou auxílio de advogados, para que estes lhe orientassem sobre a temática e possíveis consequências.\n\nNesse cenário, considerando as disposições da Lei nº 12.846/2013 (Lei Anticorrupção), é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as pessoas jurídicas serão responsabilizadas objetivamente, no âmbito civil, e subjetivamente, na esfera administrativa, pelos atos lesivos previstos na Lei Anticorrupção, praticados em seu interesse ou benefício, exclusivo ou não."
+    },
+    {
+     "letra": "B",
+     "texto": "prescrevem em cinco anos as infrações previstas na Lei Anticorrupção, contados da data do cometimento da infração ou, no caso de infração permanente ou continuada, do dia em que tiver cessado."
+    },
+    {
+     "letra": "C",
+     "texto": "na esfera administrativa ou judicial, a prescrição será suspensa com a instauração de processo que tenha por objeto a apuração da infração."
+    },
+    {
+     "letra": "D",
+     "texto": "a multa e o perdimento de bens, direitos ou valores aplicados com fundamento na Lei Anticorrupção serão destinados ao Tesouro Nacional."
+    },
+    {
+     "letra": "E",
+     "texto": "a pessoa jurídica será representada no processo administrativo na forma do seu estatuto ou contrato social."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "Lei 12.846/2013, art. 26. Erros nas demais: a responsabilidade é objetiva nas duas esferas (art. 2º); a prescrição conta da ciência da infração (art. 25); a instauração do processo interrompe a prescrição, não a suspende; e os valores vão preferencialmente aos órgãos ou entidades lesados (art. 24).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo e Administração Pública",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-stn-2024-auditor-tarde-21",
+   "prova": "fgv-stn-2024-auditor-tarde",
+   "numero": 21,
+   "topicos": [
+    {
+     "id": "licitacoes-contratos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A sociedade empresária XYZ, constituída e em funcionamento há cinco anos, sempre atuou na esfera privada. Contudo, os seus membros verificaram que a celebração de contratos administrativos com o poder público poderia favorecer o crescimento regular e lícito da entidade privada. Assim sendo, para tomar uma decisão informada sobre a estratégia empresarial que adotariam na sequência, os sócios resolveram estudar a Lei de Licitações e Contratos Administrativos, em especial a parte atinente às garantias fornecidas pelo contratado.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o contratado poderá optar, como garantia da contratação, pela caução em dinheiro ou em títulos de dívida pública ou privada, pelo seguro-garantia, pela fiança bancária emitida por banco ou instituição financeira brasileira ou por título de capitalização custeado por pagamento parcelado, com resgate pelo valor total."
+    },
+    {
+     "letra": "B",
+     "texto": "nas contratações de obras, serviços e fornecimentos, a garantia poderá ser de até dez por cento do valor inicial do contrato, autorizada a majoração desse percentual para até vinte por cento, desde que justificada mediante análise da complexidade técnica e dos riscos envolvidos."
+    },
+    {
+     "letra": "C",
+     "texto": "nas contratações de obras e serviços de engenharia de grande vulto, poderá ser exigida a prestação de garantia, na modalidade seguro garantia, vedada a cláusula de retomada, em percentual equivalente a até 30% do valor inicial do contrato."
+    },
+    {
+     "letra": "D",
+     "texto": "a garantia prestada pelo contratado será liberada ou restituída após a fiel execução do contrato ou após a sua extinção por culpa exclusiva da Administração e, quando em dinheiro, atualizada monetariamente e acrescida de juros de mora."
+    },
+    {
+     "letra": "E",
+     "texto": "nos casos de contratos que impliquem a entrega de bens pela Administração, dos quais o contratado ficará depositário, o valor desses bens deverá ser acrescido ao valor da garantia."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "Lei 14.133/2021, art. 101. Erros nas demais: o art. 96, § 1º, fala em títulos da dívida pública e em título de capitalização de pagamento único; o art. 98 fixa até 5%, com majoração até 10%; o art. 99 exige seguro-garantia com cláusula de retomada; e o art. 100 prevê atualização monetária, sem juros de mora.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo e Administração Pública",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-stn-2024-auditor-tarde-22",
+   "prova": "fgv-stn-2024-auditor-tarde",
+   "numero": 22,
+   "topicos": [
+    {
+     "id": "ato-administrativo",
+     "confianca": 0.9
+    },
+    {
+     "id": "poderes-administrativos",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "João, agente público do Estado Alfa, em fiscalização de rotina por diversos estabelecimentos comerciais, verificou que a loja ABC não estava cumprindo uma série de normas legais, o que já havia sido apurado em inspeção anterior. Dessa forma, o referido servidor público lavrou, em observância às formalidades legais, auto de infração, com a aplicação de uma multa de mil reais em detrimento da entidade. Os sócios do estabelecimento, contudo, se recusaram a efetuar o pagamento da multa, mesmo após os seus recursos não terem sido providos, em decisão definitiva, na esfera administrativa.\n\nNesse cenário, considerando o entendimento doutrinário e jurisprudencial dominante, é correto afirmar que a Administração Pública",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não poderá, por conta própria, executar o valor da multa, pressupondo a atuação do Poder Judiciário, em um cenário de exceção ao atributo da presunção relativa de veracidade e de legitimidade do ato administrativo."
+    },
+    {
+     "letra": "B",
+     "texto": "não poderá, por conta própria, executar o valor da multa, pressupondo a atuação do Poder Judiciário, em um cenário de exceção ao atributo da autoexecutoriedade do ato administrativo."
+    },
+    {
+     "letra": "C",
+     "texto": "não poderá, por conta própria, executar o valor da multa, pressupondo a atuação do Poder Judiciário, em um cenário de exceção ao atributo da coercibilidade do ato administrativo."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá, por conta própria, executar o valor da multa, independentemente da atuação do Poder Judiciário, em razão do atributo da autoexecutoriedade do ato administrativo."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá, por conta própria, executar o valor da multa, independentemente da atuação do Poder Judiciário, em razão do atributo da coercibilidade do ato administrativo."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": "A multa não é autoexecutória: a Administração não pode, por conta própria, tomar o patrimônio do particular e precisa da execução fiscal no Judiciário. A multa é exceção ao atributo da autoexecutoriedade.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo e Administração Pública",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-stn-2024-auditor-tarde-23",
+   "prova": "fgv-stn-2024-auditor-tarde",
+   "numero": 23,
+   "topicos": [
+    {
+     "id": "servicos-publicos",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Joana, usuária diuturna dos serviços públicos de transporte interurbano prestados pelo Estado Alfa, pretende realizar uma crítica construtiva ao poder público dando conta da queda na qualidade do serviço, atrelada ao aumento das tarifas. Ela busca. assim, garantir os seus direitos na posição de usuária. Dessa forma, Joana consultou a legislação de regência, para verificar a forma pela qual poderia apresentar a sua manifestação perante a Administração Pública.\n\nNesse cenário, considerando as disposições da Lei nº 13.460/2017, é incorreto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no caso de manifestação por meio eletrônico, respeitada a legislação específica de sigilo e proteção de dados, poderá a Administração Pública ou sua ouvidoria requerer meio de certificação da identidade do usuário."
+    },
+    {
+     "letra": "B",
+     "texto": "caso não haja ouvidoria, o usuário poderá apresentar manifestações diretamente ao órgão ou à entidade responsável pela execução do serviço e ao órgão ou à entidade a que se subordinem ou se vinculem."
+    },
+    {
+     "letra": "C",
+     "texto": "a manifestação poderá ser feita por meio eletrônico, ou correspondência convencional, ou verbalmente, hipótese em que deverá ser reduzida a termo."
+    },
+    {
+     "letra": "D",
+     "texto": "são vedadas quaisquer exigências relativas aos motivos determinantes da apresentação de manifestações perante a ouvidoria."
+    },
+    {
+     "letra": "E",
+     "texto": "a manifestação será dirigida à ouvidoria do órgão ou entidade responsável, vedada a identificação do requerente."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "Lei 13.460/2017, art. 10: a manifestação conterá a identificação do requerente. A identificação não é vedada, mas é informação pessoal protegida (§ 7º). As alternativas A a D reproduzem o art. 10.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo e Administração Pública",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-stn-2024-auditor-tarde-24",
+   "prova": "fgv-stn-2024-auditor-tarde",
+   "numero": 24,
+   "topicos": [
+    {
+     "id": "improbidade",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "João, agente público, agindo com dolo e com o fim de obter proveito indevido para si, revelou a terceiro, antes da respectiva divulgação oficial, teor de medida política capaz de afetar o preço de determinada mercadoria, dando azo à lesividade relevante ao bem jurídico tutelado pela norma legal.\n\nNesse cenário, considerando as disposições da Lei nº 8.429/1992, é correto afirmar que João incorreu em ato de improbidade administrativa, estando sujeito, em caso de condenação, além do ressarcimento integral do dano patrimonial, se efetivo, às sanções de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "perda dos bens ou valores acrescidos ilicitamente ao patrimônio, se concorrer esta circunstância, perda da função pública, suspensão dos direitos políticos por até doze anos, pagamento de multa civil equivalente ao valor do dano e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a doze anos, sendo certo que as sanções podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato, pois praticou ato ímprobo que atenta contra os princípios da Administração Pública."
+    },
+    {
+     "letra": "B",
+     "texto": "perda dos bens ou valores acrescidos ilicitamente ao patrimônio, se concorrer esta circunstância, perda da função pública, suspensão dos direitos políticos por até doze anos, pagamento de multa civil equivalente ao valor do dano e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a doze anos, sendo certo que as sanções podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato, pois praticou ato ímprobo que causa prejuízo ao erário."
+    },
+    {
+     "letra": "C",
+     "texto": "perda dos bens ou valores acrescidos ilicitamente ao patrimônio, perda da função pública, suspensão dos direitos políticos por até catorze anos, pagamento de multa civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a catorze anos, sendo certo que as sanções podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato, pois praticou ato ímprobo que causa prejuízo ao erário."
+    },
+    {
+     "letra": "D",
+     "texto": "pagamento de multa civil de até vinte e quatro vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a quatro anos, sendo certo que as sanções podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato, pois praticou ato ímprobo que atenta contra os princípios da Administração Pública."
+    },
+    {
+     "letra": "E",
+     "texto": "pagamento de multa civil de até vinte e quatro vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a quatro anos, sendo certo que as sanções podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato, pois praticou ato ímprobo que importa enriquecimento ilícito."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": "Revelar, antes da divulgação oficial, medida política ou econômica capaz de afetar preços é ato do art. 11, VII. As sanções são as do art. 12, III: multa de até 24 vezes a remuneração e proibição de contratar por até 4 anos.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo e Administração Pública",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-stn-2024-auditor-tarde-25",
+   "prova": "fgv-stn-2024-auditor-tarde",
+   "numero": 25,
+   "topicos": [
+    {
+     "id": "lai",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Jonas, agente público, verificou, ao analisar dados de sua repartição pública em âmbito federal, que a informação XXX foi classificada como ultrassecreta. O referido servidor constatou, ainda, que a informação YYY foi classificada como secreta, enquanto a informação ZZZ ostenta a qualidade atual de reservada.\n\nNesse cenário, considerando as disposições da Lei nº 12.527/2011, é correto afirmar que as informações XXX, YYY e ZZZ estão sujeitas, respectivamente, aos seguintes prazos máximos de restrição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "35 anos; 25 anos; e 15 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "25 anos; 15 anos; e 5 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "15 anos; 10 anos; e 3 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "20 anos; 10 anos; e 5 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "10 anos; 5 anos; e 2 anos."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": "Lei 12.527/2011, art. 24, § 1º: ultrassecreta, 25 anos; secreta, 15 anos; reservada, 5 anos.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo e Administração Pública",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-stn-2024-auditor-tarde-26",
+   "prova": "fgv-stn-2024-auditor-tarde",
+   "numero": 26,
+   "topicos": [
+    {
+     "id": "lgpd",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "João, especialista na Lei Geral de Proteção de Dados Pessoais, foi convidado a palestrar, em um grande simpósio, sobre a legislação citada. Os organizadores do evento pediram que João focasse a sua abordagem no tema atinente à Autoridade Nacional de Proteção de Dados, autarquia de natureza especial que ainda não é muito conhecida pela sociedade brasileira.\n\nNesse cenário, considerando as disposições da Lei nº 13.709/2018, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Autoridade Nacional de Proteção de Dados (ANPD) manterá fórum permanente de comunicação, inclusive por meio de cooperação técnica, com órgãos e entidades da Administração Pública responsáveis pela regulação de setores específicos da atividade econômica e governamental, a fim de facilitar as competências regulatória, fiscalizatória e punitiva da ANPD."
+    },
+    {
+     "letra": "B",
+     "texto": "os ocupantes dos cargos em comissão e das funções de confiança da Autoridade Nacional de Proteção de Dados (ANPD) serão indicados pelo Conselho Nacional de Proteção de Dados Pessoais e da Privacidade e nomeados ou designados pelo Diretor-Presidente."
+    },
+    {
+     "letra": "C",
+     "texto": "até a data de entrada em vigor de sua estrutura regimental, a Autoridade Nacional de Proteção de Dados (ANPD) receberá o apoio técnico e administrativo do Tribunal de Contas da União para o exercício de suas atividades."
+    },
+    {
+     "letra": "D",
+     "texto": "o Conselho Nacional de Proteção de Dados Pessoais e da Privacidade é o órgão máximo de direção da Autoridade Nacional de Proteção de Dados (ANPD)."
+    },
+    {
+     "letra": "E",
+     "texto": "o Conselho Nacional de Proteção de Dados Pessoais disporá sobre o regimento interno da Autoridade Nacional de Proteção de Dados (ANPD)."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": "Lei 13.709/2018, art. 55-J, § 4º: fórum permanente de comunicação com os órgãos reguladores setoriais. O órgão máximo de direção da ANPD é o Conselho Diretor (art. 55-C); o CNPD é órgão consultivo.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo e Administração Pública",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde-1",
+   "prova": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "numero": 1,
+   "topicos": [
+    {
+     "id": "servidores-8112",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "João e Maria são servidores públicos de diferentes entes federativos e respondem, de forma autônoma e por fatos distintos, a processos administrativos disciplinares (PAD´s), instaurados no mês passado, para apurar a prática, em tese, de falta funcional. Na semana passada, ambos os servidores requereram suas aposentadorias voluntárias por tempo de contribuição. A Administração Pública de cada ente não analisou seus pedidos, suspendendo os correlatos processos administrativos de aposentação, no aguardo da decisão do PAD.\n\nJoão é Auditor-Fiscal da Receita Federal e seu PAD apura a prática, em tese, de falta funcional punível com a sanção de suspensão. Por sua vez, Maria é Auditora da Receita do Estado Alfa e seu PAD investiga a prática, em tese, de falta funcional punível com a sanção de demissão. Sabe-se que inexiste dispositivo na legislação do Estado Alfa dispondo sobre a possibilidade de aposentadoria voluntária no curso de PAD.\n\nInconformados, ambos os servidores públicos, que estão afastados cautelarmente do exercício da função, impetraram mandados de segurança, entendendo possuir direito líquido e certo à imediata apreciação de seus pedidos de aposentadoria.\n\nConsoante o texto da Lei nº 8.112/90 e a atual jurisprudência do Superior Tribunal de Justiça",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assiste razão a João, pois a Lei nº 8.112/90 veda aposentadoria voluntária apenas ao servidor que responde a PAD que apure falta punível com pena de demissão; não assiste razão a Maria, pois se lhe aplica, por analogia, a Lei nº 8.112/90."
+    },
+    {
+     "letra": "B",
+     "texto": "assiste razão a ambos os servidores: a João, pois a Lei nº 8.112/90 veda aposentadoria voluntária apenas ao servidor que responde a PAD que apure falta punível com pena de demissão; a Maria, pois não se lhe aplica, por analogia, a Lei nº 8.112/90, pelo princípio da presunção de inocência."
+    },
+    {
+     "letra": "C",
+     "texto": "não assiste razão a ambos os servidores: a João, pois a Lei nº 8.112/90 indica que só pode ser aposentado após a conclusão do processo e o cumprimento da penalidade acaso aplicada; a Maria, pois é possível que a lacuna na legislação estadual seja suprida com a aplicação subsidiária da Lei nº 8.112/90."
+    },
+    {
+     "letra": "D",
+     "texto": "não assiste razão a João, pois a Lei nº 8.112/90 indica que só pode ser aposentado após a conclusão do processo, caso o PAD seja arquivado sem aplicação de sanção; assiste razão a Maria, pois não é possível aplicação subsidiária da Lei nº 8.112/90, por ofensa ao princípio da legalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "não assiste razão a João, pois a Lei nº 8.112/90 indica que só pode ser aposentado após a conclusão do PAD, independentemente do cumprimento da penalidade acaso aplicada; assiste razão a Maria, pois não é possível aplicação de analogia in malam partem em matéria de direito sancionador."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "Lei 8.112/1990, art. 172: quem responde a PAD só pode se aposentar voluntariamente após a conclusão do processo e o cumprimento da penalidade, se houver, e isso vale qualquer que seja a pena. O STJ admite aplicar a Lei 8.112 por analogia para suprir lacuna da lei estadual.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde-2",
+   "prova": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "numero": 2,
+   "topicos": [
+    {
+     "id": "improbidade",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A Lei de Improbidade Administrativa (LIA) foi substancialmente alterada pela Lei nº 14.230/21. Desta forma, diante da Reforma de 2021 da LIA, em matéria de sanções pela prática de ato de improbidade administrativa, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as sentenças civis e penais produzirão efeitos em relação à ação de improbidade, exceto quando concluírem pela inexistência da conduta ou pela negativa da autoria."
+    },
+    {
+     "letra": "B",
+     "texto": "as sanções eventualmente aplicadas em outras esferas deverão ser compensadas com as sanções aplicadas nos termos da LIA."
+    },
+    {
+     "letra": "C",
+     "texto": "os atos do órgão de controle interno ou externo não poderão ser considerados pelo juiz quando tiverem servido de fundamento para a conduta do agente público."
+    },
+    {
+     "letra": "D",
+     "texto": "a aplicação das sanções previstas na LIA dependerá da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal ou Conselho de Contas."
+    },
+    {
+     "letra": "E",
+     "texto": "a aplicação das sanções previstas na LIA independerá da efetiva ocorrência de dano ao patrimônio público, no que tange às condutas previstas nos artigos 9º, 10º e 11º da citada Lei."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": "Lei 8.429/1992, art. 21, § 5º (Lei 14.230/2021): as sanções aplicadas em outras esferas são compensadas com as da LIA. A dispensa de dano efetivo (art. 21, I) excetua o art. 10.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde-3",
+   "prova": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "numero": 3,
+   "topicos": [
+    {
+     "id": "principios-administracao",
+     "confianca": 0.8
+    },
+    {
+     "id": "lai",
+     "confianca": 0.7
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Marcelo, candidato que está prestando concurso público para o cargo de técnico administrativo da Autarquia Federal Alfa, requereu ao Presidente dessa autarquia que informasse quantos ocupantes do cargo efetivo de técnico administrativo foram nomeados e quantos deixaram o cargo nos três últimos anos. A autoridade respondeu que não poderia fornecer tais informações, porque elas seriam sigilosas, haja vista que estariam insertas na autonomia administrativa da autarquia.\n\nÀ luz do texto constitucional e da jurisprudência do Superior Tribunal de Justiça, a postura da Autarquia Federal Alfa está",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "incorreta, porque se aplica o princípio da publicidade da Administração Pública, de maneira que todos os atos e informações sobre a Administração Pública, em qualquer hipótese, devem ser objeto de publicidade, sendo incabível qualquer imposição de sigilo."
+    },
+    {
+     "letra": "B",
+     "texto": "correta, pois se presume que a manutenção do sigilo de informações sobre pessoal dos órgãos e entes da Administração Pública é útil à segurança da sociedade e do Estado, razão pela qual deve o cidadão comprovar sua capacidade técnica de manter as informações sob sigilo."
+    },
+    {
+     "letra": "C",
+     "texto": "incorreta, pois se aplica o princípio da publicidade da Administração Pública, de maneira que, no regime de transparência brasileiro, vige o princípio da máxima divulgação sendo que a publicidade é regra, e o sigilo, exceção, sem subterfúgios, anacronismos jurídicos ou meias-medidas."
+    },
+    {
+     "letra": "D",
+     "texto": "correta, porque informações sobre recursos humanos de órgãos e entes da Administração Pública são classificadas como informações de planejamento estratégico e, por isso, estão cobertas pelo sigilo organizacional próprio desses órgãos e entes."
+    },
+    {
+     "letra": "E",
+     "texto": "correta, porque as informações podem ser direcionadas para uma utilização que comprometa os serviços prestados pela autarquia, que detém legitimamente competência para decidir sobre a necessidade de sigilo, desde que não ultrapasse o prazo máximo previsto na Constituição Federal de 1988. "
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "Publicidade é a regra e sigilo é a exceção (CF, art. 37, caput; Lei 12.527/2011, art. 3º, I). Dados sobre provimento e vacância de cargos não são sigilosos.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde-4",
+   "prova": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "numero": 4,
+   "topicos": [
+    {
+     "id": "bens-intervencao",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Estado Beta, em caso de comprovado iminente perigo público, consistente em alagamento decorrente de fortes e extraordinárias chuvas, por meio de sua autoridade competente, pretende fazer uso da requisição administrativa de bem imóvel da União, assegurando-lhe indenização ulterior, se houver dano.\n\nCom base no texto constitucional e na jurisprudência do Supremo Tribunal Federal, a pretensão do Estado Beta é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "viável, diante da narrada situação de emergência pública, mas a indenização deve ser prévia, mediante acordo com a União ou depósito judicial."
+    },
+    {
+     "letra": "B",
+     "texto": "viável, diante da narrada situação de emergência pública, desde que haja prévia decisão judicial e depósito em juízo do valor inicialmente estimado para indenização, diante da determinação constitucional de reserva de jurisdição."
+    },
+    {
+     "letra": "C",
+     "texto": "inviável, pois ofende o princípio federativo a requisição de bens de um ente federativo por outro, o que somente se admitiria à União, de forma excepcional, durante a vigência das medidas excepcionais de estado de defesa e estado de sítio."
+    },
+    {
+     "letra": "D",
+     "texto": "viável, diante da narrada situação de emergência pública, mas a indenização ulterior deve ocorrer independentemente de haver dano ao imóvel e deve ser calculada com base no tempo de utilização do bem da União."
+    },
+    {
+     "letra": "E",
+     "texto": "inviável, pois, no tocante aos entes federativos, suas relações se caracterizam pela cooperação e pela horizontalidade, não se admitindo a ente federativo requisitar bem pertencente a outro, sob pena de ferimento da autonomia desse ente e, consequentemente, ofensa ao pacto federativo, mas é possível no caso a requisição administração de serviço público, desde que demonstrada situação de perigo público iminente."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "Pelo STF (ações cíveis originárias da pandemia, como a ACO 3.463; número a confirmar), um ente não pode requisitar bens de outro, por ofensa ao pacto federativo. A CF só admite requisição pela União, excepcionalmente, no estado de defesa e no estado de sítio (arts. 136, § 1º, II, e 139, VII).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde-5",
+   "prova": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "numero": 5,
+   "topicos": [
+    {
+     "id": "licitacoes-contratos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A nova lei de licitações estabelece que licitação internacional é aquela processada em território nacional, na qual é admitida a participação de licitantes estrangeiros, ou licitação na qual o objeto contratual pode ou deve ser executado no todo ou em parte em território estrangeiro. Como se sabe, nas licitações de âmbito internacional, o edital deverá ajustar-se às diretrizes da política monetária e do comércio exterior e atender às exigências dos órgãos competentes.\n\nNeste contexto, em matéria de licitações internacionais, de acordo com a Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os gravames incidentes sobre os preços constarão do edital e serão definidos a partir de estimativas ou médias dos tributos."
+    },
+    {
+     "letra": "B",
+     "texto": "o edital não admitirá qualquer previsão de margem de preferência para bens produzidos no País e serviços nacionais que atendam às normas técnicas brasileiras."
+    },
+    {
+     "letra": "C",
+     "texto": "o pagamento feito ao licitante brasileiro contratado em virtude de licitação internacional será efetuado em dólar."
+    },
+    {
+     "letra": "D",
+     "texto": "o edital poderá prever condições de habilitação, classificação e julgamento que constituam barreiras de acesso ao licitante estrangeiro."
+    },
+    {
+     "letra": "E",
+     "texto": "quando for permitido ao licitante estrangeiro cotar preço em moeda estrangeira, o licitante brasileiro não poderá fazê-lo, pois os valores, os preços e os custos utilizados terão como expressão monetária a moeda corrente nacional."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": "Lei 14.133/2021, art. 52, § 4º: os gravames incidentes sobre os preços constarão do edital e serão definidos a partir de estimativas ou médias dos tributos.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde-6",
+   "prova": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "numero": 6,
+   "topicos": [
+    {
+     "id": "servicos-publicos",
+     "confianca": 0.8
+    },
+    {
+     "id": "bens-intervencao",
+     "confianca": 0.8
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A concessionária Gama, após sagrar-se vencedora em licitação, assinou contrato de concessão para prestação do serviço público de manutenção, recuperação e melhoria de determinada rodovia do poder concedente Delta. A autarquia municipal Ômega, que presta os serviços de abastecimento de água potável e esgotamento sanitário, necessita realizar obra para implantação de rede coletora de esgoto, que passaria pela faixa de domínio na citada rodovia, de maneira a levar saneamento básico à área onde se situa importante Universidade pública do ente Delta. No entanto, a concessionária Gama está exigindo que a autarquia Ômega pague certo valor a título de preço público, pela ocupação temporária das faixas laterais da rodovia.\n\nNo caso em tela, em matéria de serviços públicos e bens públicos, consoante jurisprudência do Superior Tribunal de Justiça, a cobrança promovida pela concessionária de rodovia, em face de autarquia prestadora de serviços de saneamento básico, pelo uso da faixa de domínio da via pública concedida é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "devida, porque, no atendimento às peculiaridades do serviço público, pode a concessionária Gama incluir outras fontes provenientes de receitas alternativas, complementares, acessórias ou de projetos associados, com ou sem exclusividade, com vistas a favorecer a modicidade das tarifas."
+    },
+    {
+     "letra": "B",
+     "texto": "devida, porque, no atendimento às peculiaridades do serviço público, pode a concessionária Gama exigir a cobrança de receitas alternativas, complementares, acessórias ou de projetos associados, com ou sem exclusividade, com vistas a manter o equilíbrio econômico e financeiro do contrato de concessão."
+    },
+    {
+     "letra": "C",
+     "texto": "devida, porque, para assegurar a prestação do serviço público adequado, pode a concessionária Gama exigir dos usuários, incluindo outros concessionários, a cobrança de remuneração módica da faixa de domínio da rodovia a ser ocupada, observados os princípios da proporcionalidade e da eficiência."
+    },
+    {
+     "letra": "D",
+     "texto": "indevida, pois, apesar de o bem cedido à concessionária Gama ser classificado como bem público de uso especial, a rodovia permanece afetada à destinação pública, razão pela qual se afigura ilegítimo exigir remuneração da autarquia Ômega pela sua utilização, devendo o valor ser repassado de forma difusa a todos os usuários do serviço, observado o equilíbrio econômico e financeiro do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "indevida, pois, embora cedido à concessionária Gama, o bem público de uso comum do povo não se desnatura, permanecendo afetado à destinação pública, motivo pelo qual se afigura ilegítimo exigir remuneração pela sua utilização, quando voltada a viabilizar a execução de serviço público de saneamento básico prestado pela autarquia Ômega. "
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "STJ (1ª Seção, EREsp 985.695; número a confirmar): a concessionária de rodovia não pode cobrar de prestadora de saneamento pelo uso da faixa de domínio. O bem continua de uso comum do povo e afetado à destinação pública.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde-7",
+   "prova": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "numero": 7,
+   "topicos": [
+    {
+     "id": "poderes-administrativos",
+     "confianca": 0.85
+    },
+    {
+     "id": "ato-administrativo",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Código de Trânsito Brasileiro (CTB) prevê que, para a expedição do novo Certificado de Registro de Veículo, serão exigidos alguns documentos, como o comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas.\n\nDe acordo com a doutrina de Direito Administrativo, em especial em matéria de ato administrativo e poderes administrativos, bem como com base no entendimento do Supremo Tribunal Federal, a norma do CTB acima reproduzida é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inconstitucional, por violação ao princípio da intranscendência subjetiva das sanções, razão pela qual é imprescindível prévio processo administrativo para oportunizar ao administrado o direito de impugnar a autoria da multa de trânsito, com vistas ao regular exercício do poder disciplinar."
+    },
+    {
+     "letra": "B",
+     "texto": "inconstitucional, por violação ao atributo do ato administrativo da autoexecutoriedade, pois o Estado não pode adotar sanções políticas, que se caracterizam pela utilização de meios de coerção indireta."
+    },
+    {
+     "letra": "C",
+     "texto": "inconstitucional, por violação ao atributo do ato administrativo da exigibilidade, pois o Estado não pode adotar sanções administrativas, que se caracterizam pela utilização de meios de coerção direta que impeçam ou dificultem o direito de propriedade."
+    },
+    {
+     "letra": "D",
+     "texto": "constitucional, pois não constitui coação política com o propósito de arrecadar o que é devido, mas trata de exigência relacionada com a fiscalização da circulação dos veículos automotores, matéria afeta ao poder de polícia."
+    },
+    {
+     "letra": "E",
+     "texto": "constitucional, pois, apesar de constituir coação política com o propósito de arrecadar o que é devido, trata de exigência relacionada com a fiscalização da circulação dos veículos automotores, matéria afeta ao poder disciplinar."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": "STF (ADI 2.998): é constitucional exigir a quitação de multas para expedir o CRV. É exigência ligada ao poder de polícia de trânsito, não sanção política.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-auditor-fiscal-tarde-8",
+   "prova": "fgv-rfb-2023-auditor-fiscal-tarde",
+   "numero": 8,
+   "topicos": [
+    {
+     "id": "licitacoes-contratos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em tema de alocação de riscos em contratos administrativos, a nova Lei de Licitações e Contratos estabelece que o contrato poderá identificar os riscos contratuais previstos e presumíveis e prever matriz de alocação de riscos, alocando-os entre contratante e contratado, mediante indicação daqueles a serem assumidos pelo setor público ou pelo setor privado ou daqueles a serem compartilhados.\n\nNesse contexto, de acordo com a Lei nº 14.133/2021, sempre que atendidas as condições do contrato e da matriz de alocação de riscos, será considerado mantido o equilíbrio econômico-financeiro,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desde que observada a vedação de que os riscos que tenham cobertura oferecida por seguradoras sejam transferidos ao contratado."
+    },
+    {
+     "letra": "B",
+     "texto": "observando-se, na alocação de riscos, a necessária obrigação legal de adoção de métodos e padrões usualmente utilizados por entidades públicas e, ao tratar de riscos relacionados à arrecadação tributária, a prévia manifestação da Receita Federal."
+    },
+    {
+     "letra": "C",
+     "texto": "uma vez que a alocação de riscos deve considerar, em compatibilidade com as obrigações e os encargos atribuídos às partes no contrato, a natureza do risco, mas não o beneficiário das prestações a que se vincula e a capacidade de cada setor para melhor gerenciá-lo, para se evitar vantagem excessiva a uma dessas partes do contrato."
+    },
+    {
+     "letra": "D",
+     "texto": "renunciando as partes aos pedidos de restabelecimento do equilíbrio relacionados aos riscos assumidos, exceto no que se refere às alterações unilaterais determinadas pela Administração, nas hipóteses indicadas na lei, e ao aumento ou à redução, por legislação superveniente, dos tributos diretamente pagos pelo contratado em decorrência do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "quando, na alocação de riscos, for observada a obrigatoriedade legal de adoção de métodos e padrões usualmente utilizados por entidades públicas, mas não por privadas, e os ministérios e secretarias supervisores dos órgãos e das entidades da Administração Pública definirem os parâmetros e o detalhamento dos procedimentos necessários a sua identificação, alocação e quantificação financeira, mediante autorização do Tribunal de Contas. "
+    }
+   ],
+   "gabarito": "D",
+   "comentario": "Lei 14.133/2021, art. 103, § 5º: atendidas as condições do contrato e da matriz de riscos, considera-se mantido o equilíbrio, e as partes renunciam aos pedidos de reequilíbrio pelos riscos assumidos. As exceções são as alterações unilaterais e a variação de tributos por lei superveniente.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-15",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 15,
+   "topicos": [
+    {
+     "id": "servidores-8112",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Cláudia é servidora pública federal de carreira, devidamente aprovada em concurso público para cargo de nível médio, que galgou a estabilidade há alguns anos. Recentemente, Cláudia foi aprovada em concurso de nível superior do Estado Ômega, com remuneração bastante superior e que é inacumulável com a anterior; foi convocada para a nomeação, mas está receosa de eventualmente não ser habilitada no estágio probatório relativo ao novo cargo.\n\nDiante desta situação hipotética, à luz do disposto na Lei nº 8.112/90, é correto afirmar que Cláudia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "já está estabilizada no serviço público, de modo que não pode ser inabilitada no estágio probatório no novo cargo."
+    },
+    {
+     "letra": "B",
+     "texto": "deve pedir a exoneração do cargo que ocupa, inexistindo previsão que viabilize o seu retorno caso não seja habilitada em estágio probatório."
+    },
+    {
+     "letra": "C",
+     "texto": "não pode pedir a exoneração com viabilidade de retorno em caso de inabilitação no estágio probatório, na medida em que o novo cargo não é federal."
+    },
+    {
+     "letra": "D",
+     "texto": "pode pedir a declaração de vacância do cargo de origem, com a viabilidade de recondução caso seja considerada inabilitada no estágio probatório no novo cargo."
+    },
+    {
+     "letra": "E",
+     "texto": "deve solicitar a disponibilidade, com a possibilidade de ser aproveitada no cargo anteriormente ocupado, caso venha a ser considerada inabilitada no estágio probatório no novo cargo."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": "Lei 8.112/1990, arts. 29, I, e 33, VIII: o servidor estável que toma posse em outro cargo inacumulável pode ser reconduzido se for inabilitado no estágio probatório. A banca adotou o entendimento jurisprudencial que admite a recondução mesmo quando o novo cargo é de outro ente (precedente a confirmar).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-16",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 16,
+   "topicos": [
+    {
+     "id": "controle-administracao",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Tribunal de Contas do Estado Delta negou registro de admissão de pessoal realizado pelo Município Alfa, situado no mencionado Estado. Ocorre que a Câmara de Vereadores não concordou com a Corte de Contas, razão pela qual reviu a mencionada negativa por meio de decisão de metade de seus membros.\n\nConsiderando o controle externo exercido pelo Poder Legislativo sobre os atos administrativos, à luz da orientação do Supremo Tribunal Federal firmada em sede de repercussão geral, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a decisão da Câmara de Vereadores está respaldada pela Constituição, na medida em que a Corte de Contas é órgão auxiliar do Poder Legislativo."
+    },
+    {
+     "letra": "B",
+     "texto": "a Câmara de Vereadores só poderia ter revisto a decisão da Corte de Contas por meio de decisão de dois terços de seus membros."
+    },
+    {
+     "letra": "C",
+     "texto": "a competência técnica da Corte de Contas ao promover a negativa em questão não se subordina à revisão do Poder Legislativo."
+    },
+    {
+     "letra": "D",
+     "texto": "a Câmara de Vereadores não poderá rever a decisão da Corte de Contas na situação descrita ou em qualquer outra situação, pois este é um órgão independente."
+    },
+    {
+     "letra": "E",
+     "texto": "a Câmara de Vereadores apenas teria competência para rever negativa realizada por Tribunal de Contas Municipal criado após a Constituição de 1988."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "STF, repercussão geral (RE 576.920, Tema 47): a competência técnica do Tribunal de Contas para negar registro de admissão de pessoal não se subordina à revisão do Poder Legislativo.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-17",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 17,
+   "topicos": [
+    {
+     "id": "licitacoes-contratos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Com vistas a melhor atender ao interesse público, verificou-se a necessidade de que a sede de certa unidade de atendimento da Receita Federal seja instalada em determinado imóvel, de propriedade de Cristiane, cujas características de instalação e de localização tornam necessária sua escolha, tal como demonstram estudos específicos acerca do tema.\n\nConsiderando o disposto na Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a situação caracteriza hipótese de inexigibilidade de licitação para a locação do bem de Cristiane, que deve ser devidamente instruída nos termos da lei."
+    },
+    {
+     "letra": "B",
+     "texto": "a Administração pode alugar o bem de Cristiane mediante prévia justificação e licitação na modalidade pregão."
+    },
+    {
+     "letra": "C",
+     "texto": "é possível a locação do bem de Cristiane mediante dispensa de licitação, devidamente instruída nos termos da lei."
+    },
+    {
+     "letra": "D",
+     "texto": "a lei não admite que a Administração seja locatária de bem imóvel, de modo que o bem de Cristiane deve ser necessariamente desapropriado."
+    },
+    {
+     "letra": "E",
+     "texto": "a locação do bem de Cristiane depende de prévia justificação e deve ser precedida de licitação na modalidade concorrência. "
+    }
+   ],
+   "gabarito": "A",
+   "comentario": "Lei 14.133/2021, art. 74, V: é inexigível a licitação para locar imóvel cujas características de instalações e de localização tornem necessária sua escolha, com a instrução do § 5º.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-18",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 18,
+   "topicos": [
+    {
+     "id": "organizacao-administrativa",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Hospital Dod é uma sociedade de economia mista estadual que realiza atividade típica de Estado na área da saúde e que não tem intuito de obtenção de lucro, de modo que atua em regime não concorrencial.\n\nEm decorrência de uma série de demandas ajuizadas em seu desfavor, seus dirigentes estão com fundadas dúvidas acerca do reconhecimento pelo Supremo Tribunal Federal de peculiaridades relativas ao respectivo regime jurídico enquanto entidade da Administração Indireta, sendo correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a entidade administrativa em questão integra o conceito de Fazenda Pública."
+    },
+    {
+     "letra": "B",
+     "texto": "deve a ela ser reconhecida imunidade tributária recíproca."
+    },
+    {
+     "letra": "C",
+     "texto": "a responsabilização civil da entidade por erro médico de seus agentes apenas pode decorrer de dolo ou culpa."
+    },
+    {
+     "letra": "D",
+     "texto": "os bens de sua titularidade podem ser penhorados, ainda que utilizados na realização de suas atividades."
+    },
+    {
+     "letra": "E",
+     "texto": "não é possível atribuir a tal entidade nenhuma prerrogativa reconhecida para os entes federativos."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": "STF (RE 580.264, Tema 115): a sociedade de economia mista prestadora de serviço de saúde, sem fins lucrativos e em regime não concorrencial, tem imunidade tributária recíproca.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-19",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 19,
+   "topicos": [
+    {
+     "id": "improbidade",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No início do ano de 2023, João, Auditor-Fiscal da Receita Federal do Brasil, dolosamente, exerceu atividade de consultoria e assessoramento, recebendo remuneração de dez mil reais, para o contribuinte José, cuja declaração do imposto de renda de pessoa física estava retida em malha fiscal, pois ocorrem diferenças de informações entre aquilo que foi informado pelo contribuinte e as demais informações constantes na base de dados da RFB. É evidente que José tinha interesse suscetível de ser atingido por ação ou omissão decorrente das atribuições do citado agente público, durante sua atividade funcional, haja vista que o próprio João faria a posterior análise das informações e documentos a serem apresentados pelo contribuinte, e ambos tinham conhecimento de tal fato.\n\nNo caso em tela, consoante dispõe a Lei nº 8.429/92, com as alterações introduzidas pela Lei nº 14.230/21, em tese",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "João e José não podem ser responsabilizados por ato de improbidade administrativa, diante da expressa revogação do tipo que capitulava a conduta narrada como ato ímprobo."
+    },
+    {
+     "letra": "B",
+     "texto": "João e José podem ser responsabilizados por ato de improbidade administrativa que importou enriquecimento ilícito, entre cujas sanções está o pagamento de multa civil equivalente ao valor do acréscimo patrimonial."
+    },
+    {
+     "letra": "C",
+     "texto": "João e José podem ser responsabilizados por ato de improbidade administrativa que atentou contra os princípios da Administração Pública, entre cujas sanções está o pagamento de multa civil de até cem vezes o valor da remuneração percebida pelo agente"
+    },
+    {
+     "letra": "D",
+     "texto": "apenas José, na qualidade de contribuinte, praticou ato de improbidade, e João pode ser responsabilizado por falta funcional."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas João, na qualidade de agente público, praticou ato de improbidade, e José pode ser responsabilizado por dano moral coletivo."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": "Lei 8.429/1992, art. 9º, VIII: aceitar consultoria para quem tem interesse atingível pelas atribuições do agente configura enriquecimento ilícito. O terceiro beneficiário também responde (art. 3º), e a multa equivale ao acréscimo patrimonial (art. 12, I).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-20",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 20,
+   "topicos": [
+    {
+     "id": "licitacoes-contratos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Suponha que recentemente tenha sido divulgada notícia no Portal Nacional de Contratações Públicas – PNCP informando que o catálogo eletrônico de padronização apresentou o primeiro item padronizado para a contratação de órgãos públicos, a saber: água mineral natural sem gás, mediante a disponibilização dos documentos modelo da fase preparatória, inclusive, o termo de referência.\n\nDiante desta situação hipotética, à luz do disposto na Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o aludido catálogo não tem previsão expressa na nova lei geral de licitações, mas é prática louvável com vistas a implementar a eficiência da Administração."
+    },
+    {
+     "letra": "B",
+     "texto": "o catálogo não deveria divulgar documentos padronizados, pois a utilização de modelos é vedada pela nova lei geral de licitações."
+    },
+    {
+     "letra": "C",
+     "texto": "a especificação do produto necessária para o termo de referência para as compras da Administração não pode constar de tal catálogo eletrônico de padronização."
+    },
+    {
+     "letra": "D",
+     "texto": "os Estados e Municípios não podem se utilizar do catálogo eletrônico de padronização divulgado."
+    },
+    {
+     "letra": "E",
+     "texto": "caso a Administração decida não utilizar o mencionado catálogo, deverá justificar tal decisão por escrito."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "Lei 14.133/2021, art. 19, II e § 2º: a não utilização do catálogo eletrônico de padronização deve ser justificada por escrito e anexada ao processo licitatório.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-21",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 21,
+   "topicos": [
+    {
+     "id": "responsabilidade-civil-estado",
+     "confianca": 0.85
+    },
+    {
+     "id": "servidores-8112",
+     "confianca": 0.4
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Sindicato dos Servidores do Poder Executivo do Município X ajuizou ação buscando a responsabilização do respectivo ente federativo sob o fundamento de que os aludidos agentes públicos estão há seis anos sem revisão geral de vencimentos, de modo que a conduta omissiva do Prefeito em tomar tal iniciativa a eles ocasionou direta e imediatamente inúmeros prejuízos materiais, em decorrência das perdas inflacionárias, a ensejar o dever de indenizar. Pleiteia, ainda, que o Judiciário estabeleça o aumento necessário para repor a depreciação da remuneração mediante a adoção de índice oficial.\n\nDiante desta situação hipotética, à luz da orientação firmada pelo Supremo Tribunal Federal, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "está configurada a responsabilidade civil objetiva do ente federativo, na medida em que estão presentes os elementos conduta omissiva de agente público, dano e nexo de causalidade, a ensejar o dever de indenizar almejado."
+    },
+    {
+     "letra": "B",
+     "texto": "caracterizada a omissão do Prefeito, o Judiciário deve determinar o aumento da remuneração pleiteado, a fim de repor as perdas inflacionárias, em decorrência da violação de dever jurídico."
+    },
+    {
+     "letra": "C",
+     "texto": "a omissão do Prefeito não enseja direito subjetivo à indenização, mas o Poder Executivo deve pronunciar-se de forma fundamentada acerca das razões pelas quais não encaminhou projeto de lei para tal finalidade."
+    },
+    {
+     "letra": "D",
+     "texto": "não estão presentes os elementos caracterizadores da responsabilidade civil, sendo certo que ao Judiciário caberia apenas o reconhecimento da mora do Chefe do Poder Executivo, mediante estipulação de prazo para o encaminhamento do respectivo projeto de lei."
+    },
+    {
+     "letra": "E",
+     "texto": "diante da inexistência de comando que determine tal conduta ao Prefeito, não há violação de dever jurídico que pudesse, eventualmente, ensejar a responsabilização do respectivo ente federativo. "
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "STF, Tema 19 (RE 565.089): a omissão do chefe do Executivo em propor a revisão geral anual não gera direito à indenização, mas ele deve se pronunciar fundamentadamente sobre as razões da omissão.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-22",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 22,
+   "topicos": [
+    {
+     "id": "servidores-8112",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Alícia, analista tributária da Receita Federal, em 21/08/2015, praticou conduta passível de demissão, mas que não é tipificada como crime, da qual as autoridades administrativas tomaram conhecimento em 09/10/2016. O respectivo processo administrativo disciplinar foi instaurado em 20/07/2017 e, após o regular processamento, resultou na aplicação da mencionada penalidade em 31/07/2022.\n\nÀ luz da jurisprudência do Superior Tribunal de Justiça, é correto afirmar que a pretensão punitiva em sede disciplinar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não está prescrita, pois o prazo de cinco anos aplicável à mencionada hipótese de demissão deve ser contado da data em que a Administração tomou conhecimento do fato e foi interrompido com a instauração do processo disciplinar, voltando a fluir por inteiro, após decorridos cento e quarenta dias da interrupção, de modo que ainda não havia transcorrido quando da imposição da penalidade."
+    },
+    {
+     "letra": "B",
+     "texto": "está prescrita, pois o prazo de cinco anos aplicável à mencionada hipótese de demissão deve ser contado da prática da conduta e já havia se consumado quando da imposição da penalidade administrativa, considerando que não houve qualquer causa de interrupção."
+    },
+    {
+     "letra": "C",
+     "texto": "não está prescrita, pois o prazo de oito anos previsto na lei de improbidade administrativa, que é aplicável na hipótese de demissão, deve ser contado da data em que a Administração tomou conhecimento do fato, de modo que não havia transcorrido quando da imposição da penalidade administrativa, independentemente de causa de interrupção."
+    },
+    {
+     "letra": "D",
+     "texto": "não está prescrita, pois o prazo de oito anos previsto para os crimes contra a Administração Pública, que é aplicável na hipótese de demissão, deve ser contado da data em que a Administração tomou conhecimento do fato, de modo que não havia transcorrido quando da imposição da penalidade administrativa, independentemente de causa de interrupção."
+    },
+    {
+     "letra": "E",
+     "texto": "está prescrita, pois o prazo de cinco anos aplicável à mencionada hipótese de demissão deve ser contado da prática da conduta e foi interrompido com a instauração do processo disciplinar, após o que voltou a fluir por inteiro, de modo que já havia se consumado quando da imposição da penalidade."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": "Lei 8.112/1990, art. 142: o prazo é de 5 anos para demissão, contado da ciência do fato (§ 1º), e é interrompido pela instauração do PAD (§ 3º). Pela Súmula 635 do STJ, ele volta a correr por inteiro após 140 dias. Da ciência (09/10/2016) à instauração (20/07/2017) houve interrupção; o prazo recomeçou por volta de 07/12/2017 e não havia se esgotado em 31/07/2022.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-23",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 23,
+   "topicos": [
+    {
+     "id": "lgpd",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A Secretaria de Saúde do Estado Alfa está realizando estudos em saúde pública com vistas a aprimorar a política pública prevista em lei para o combate à dengue que, ano após ano, vem assolando a população local. Para a efetivação de tal objetivo, o órgão de pesquisa do aludido ente federativo precisa levantar dados sensíveis de moradores da localidade, constantes de certo banco de dados. Tais dados incluem informações genéticas, filiação, etnia, além de convicções que se desdobram em hábitos pessoais e que podem impactar na identificação dos efeitos e controle da doença em questão.\n\nÀ luz do disposto na Lei Geral de Proteção de Danos, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não há qualquer restrição ao tratamento de informações de etnia e filiação, que não constituem dados sensíveis."
+    },
+    {
+     "letra": "B",
+     "texto": "a divulgação dos resultados da pesquisa poderá revelar os dados pessoais levantados, desde que não incluam eventuais dados sensíveis."
+    },
+    {
+     "letra": "C",
+     "texto": "incumbe ao órgão que está realizando a pesquisa a responsabilidade pela segurança da informação, de modo que não é permitida, em circunstância alguma, a transferência de tais dados a terceiros."
+    },
+    {
+     "letra": "D",
+     "texto": "se os dados forem mantidos em ambiente controlado e seguro, ainda que possível, não haverá necessidade de anomização ou pseudominização."
+    },
+    {
+     "letra": "E",
+     "texto": "o levantamento de dados almejado não pode ser realizado sem o consentimento do titular para tal finalidade específica."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "Lei 13.709/2018, art. 13, § 2º: o órgão de pesquisa responde pela segurança da informação, e não é permitida, em circunstância alguma, a transferência dos dados a terceiro.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-24",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 24,
+   "topicos": [
+    {
+     "id": "servicos-publicos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Após o devido procedimento licitatório, a União delegou determinado serviço de sua competência para a sociedade Fazcerto, mediante contrato de concessão comum, remunerado exclusivamente por tarifa, sendo certo que o edital e o contrato preveem a viabilidade de subconcessão de parcela das atividades. Em razão de contingências da aludida concessionária, seus dirigentes estão analisando a viabilidade de implementar a mencionada cláusula e realizar a subconcessão ou, eventualmente, transferir o controle acionário da sociedade Fazcerto.\n\nDiante desta situação hipotética, à luz da orientação firmada pelo Supremo Tribunal Federal, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não há possibilidade de transferência do controle acionário da sociedade, na medida em que os contratos administrativos ostentam caráter personalíssimo, sob pena de violar os princípios correlatos ao dever de licitar."
+    },
+    {
+     "letra": "B",
+     "texto": "são aplicáveis as mesmas regras para a subconcessão e para eventual transferência de controle acionário, sendo necessária prévia anuência do poder concedente e realização de nova licitação em ambos os casos."
+    },
+    {
+     "letra": "C",
+     "texto": "não é necessário promover concorrência para realizar a subconcessão autorizada no contrato de concessão formalizado mediante o devido procedimento licitatório, pois o concessionário, como agente econômico que é, pode decidir sobre seus parceiros empresariais conforme critérios próprios."
+    },
+    {
+     "letra": "D",
+     "texto": "a transferência de controle acionário pode ser feita sem a realização de nova licitação, mediante anuência do poder concedente, desde que a pretendente atenda às exigências de capacidade técnica, idoneidade financeira e regularidade fiscal e jurídica necessárias à assunção do serviço e se comprometa a cumprir todas as cláusulas do contrato em vigor."
+    },
+    {
+     "letra": "E",
+     "texto": "não é necessária autorização do poder concedente para a subconcessão já que esta consta da mencionada cláusula contratual, mas a anuência expressa revela-se imprescindível para eventual transferência de controle acionário. "
+    }
+   ],
+   "gabarito": "D",
+   "comentario": "STF (ADI 2.946): é constitucional o art. 27 da Lei 8.987/1995. A transferência do controle acionário dispensa nova licitação, mas exige anuência do poder concedente e o atendimento dos requisitos do § 1º. Já a subconcessão exige concorrência (art. 26, § 1º).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-25",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 25,
+   "topicos": [
+    {
+     "id": "licitacoes-contratos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Felipe é servidor federal estável ocupante de cargo efetivo e foi regularmente designado como agente da contratação do respectivo órgão. No exercício de suas atribuições, Felipe deparou-se com uma nulidade em procedimento licitatório, realizado com fulcro na Lei nº 14.133/2021, que resultou na formalização de um contrato de prestação de serviços contínuos, que está em plena execução.\n\nAcerca desta situação hipotética, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eventual nulidade do procedimento licitatório resultou automaticamente sanada com a formalização do contrato."
+    },
+    {
+     "letra": "B",
+     "texto": "a Administração deve necessariamente reconhecer a nulidade do contrato, pois dos atos nulos não se originam direitos."
+    },
+    {
+     "letra": "C",
+     "texto": "eventuais impactos econômicos e financeiros do reconhecimento da nulidade não podem ser considerados pela Administração, diante da verificação de um vício insanável."
+    },
+    {
+     "letra": "D",
+     "texto": "caso preenchidos os requisitos para declarar a nulidade do contrato, a Administração, com vistas a dar continuidade à atividade administrativa, poderá decidir que a nulidade só tenha eficácia em momento futuro, suficiente para efetuar nova contratação, por prazo de até seis meses, prorrogável uma vez."
+    },
+    {
+     "letra": "E",
+     "texto": "verificada a necessidade de declarar a nulidade do contrato, a Administração fica exonerada do dever de indenizar o contratado pelo que tiver executado, ainda que não lhe seja imputável o vício."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": "Lei 14.133/2021, art. 148, § 2º: ao declarar a nulidade, a autoridade pode modular os efeitos para o futuro, por até 6 meses, prorrogável uma única vez, para garantir a continuidade.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-rfb-2023-analista-tributario-tarde-26",
+   "prova": "fgv-rfb-2023-analista-tributario-tarde",
+   "numero": 26,
+   "topicos": [
+    {
+     "id": "processo-administrativo",
+     "confianca": 0.85
+    },
+    {
+     "id": "servidores-8112",
+     "confianca": 0.4
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "No início do ano passado, Roberta, servidora ocupante do cargo de analista tributária da Receita Federal, após o devido processo administrativo disciplinar, teve a sua aposentadoria cassada por decisão de Ministro de Estado, cuja atribuição decorre da delegação de competência do Presidente da República para aplicação de tal penalidade, nos termos do então vigente Decreto XYZ.\n\nInconformada com a mencionada decisão, Roberta apresentou recurso hierárquico direcionado ao Presidente da República para anular a penalidade aplicada, sob o fundamento de não ser válida a delegação efetuada, entre outros argumentos, cuja remessa foi indeferida.\n\nConsiderando que o mencionado Decreto não vedava a possibilidade de interposição de recurso hierárquico, bem como as normas federais sobre delegação de competência e espécies de recursos administrativos, é correto afirmar, à luz do entendimento dos Tribunais Superiores, que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o ordenamento pátrio não admite a delegação de competência realizada pelo mencionado Decreto."
+    },
+    {
+     "letra": "B",
+     "texto": "o recurso apresentado por Roberta é um recurso hierárquico impróprio que não pode ser admitido, diante da ausência de previsão legal específica."
+    },
+    {
+     "letra": "C",
+     "texto": "a lei de processo administrativo federal (Lei nº 9.784/99) veda a interposição de recurso hierárquico para a autoridade delegante quando a decisão foi tomada pelo delegado no exercício das respectivas funções administrativas."
+    },
+    {
+     "letra": "D",
+     "texto": "Roberta não poderia interpor recurso hierárquico da mencionada decisão, a qual era passível exclusivamente de pedido de reconsideração."
+    },
+    {
+     "letra": "E",
+     "texto": "como não há norma que vede o recurso hierárquico próprio em questão, deve ser aplicada a regra geral que admite a sua interposição, o que impacta na decisão que indeferiu a remessa para a autoridade delegante."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "Lei 9.784/1999: a decisão do delegado é considerada editada por ele (art. 14, § 3º), mas não há norma que vede o recurso hierárquico próprio à autoridade delegante. Pelo gabarito, prevalece a regra geral do art. 56, que admite o recurso. O precedente citado pela banca está a confirmar.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Direito Administrativo",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-cvm-2024-analista-ti-26",
+   "prova": "fgv-cvm-2024-analista-ti",
+   "numero": 26,
+   "topicos": [
+    {
+     "id": "servidores-8112",
+     "confianca": 0.7
+    },
+    {
+     "id": "principios-administracao",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Recentemente, o Supremo Tribunal Federal firmou relevante precedente no sentido de que as empresas públicas e sociedades de economia mista têm o dever jurídico de motivar, em ato formal, a demissão de seus empregados concursados, incluindo aquelas que exercem atividade econômica e atuam em regime de concorrência.\n\nQuanto aos diferentes regimes jurídicos dos agentes públicos, bem como às garantias que eventualmente são a eles reconhecidas pela Constituição, à luz da jurisprudência do Pretório Excelso, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o regime celetista é compatível com a garantia da estabilidade consagrada para o regime estatutário, adquirida após três anos de efetivo exercício no cargo;"
+    },
+    {
+     "letra": "B",
+     "texto": "os termos efetividade e estabilidade podem ser considerados sinônimos, de modo que, ao ingressar no cargo efetivo, o servidor passa a ser estável automaticamente;"
+    },
+    {
+     "letra": "C",
+     "texto": "a lei pode assegurar a servidor ocupante de cargo efetivo a garantia de que, após dois anos de efetivo exercício, o agente apenas poderá ser demitido por sentença transitada em julgado;"
+    },
+    {
+     "letra": "D",
+     "texto": "a investidura do servidor, no âmbito do regime de cargos, não significa que haja garantias que possam ser imediatamente reconhecidas, sendo sempre necessário certo período de efetivo exercício, ainda que para a aquisição da vitaliciedade;"
+    },
+    {
+     "letra": "E",
+     "texto": "existem cargos para os quais a Constituição não assegura nenhuma garantia quanto à possibilidade de exoneração, que pode decorrer da simples quebra de confiança."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "Os cargos em comissão são de livre nomeação e exoneração (CF, art. 37, II), sem garantia contra a exoneração ad nutum. Estabilidade e efetividade são institutos distintos (CF, art. 41).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Fundamentos de Direito",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-cvm-2024-analista-ti-27",
+   "prova": "fgv-cvm-2024-analista-ti",
+   "numero": 27,
+   "topicos": [
+    {
+     "id": "controle-administracao",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere uma hipótese em que as autoridades competentes, no âmbito do controle interno, entendam ser conveniente celebrar compromisso com os interessados, para fins de eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público.\n\nEm tal circunstância, observadas a legislação aplicável e as normas sobre interpretação e aplicação do direito público dispostas no Decreto-Lei nº 4.657/1942 e respectivo regulamento (Decreto nº 9.830/2019), é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá ser celebrado o compromisso pretendido, bastando a presença de razões de relevante interesse geral para tanto, sendo dispensada a oitiva de órgão jurídico e a realização de consulta pública;"
+    },
+    {
+     "letra": "B",
+     "texto": "não poderá ser celebrado o compromisso consensual em questão nas hipóteses que envolvem irregularidades, diante do princípio da legalidade e do reconhecimento de que dos atos nulos não se originam direitos;"
+    },
+    {
+     "letra": "C",
+     "texto": "poderá ser celebrado o mencionado instrumento consensual, mediante o atendimento das balizas estabelecidas nas respectivas normas, sendo vedada, contudo, previsão de que tenha eficácia de título judicial;"
+    },
+    {
+     "letra": "D",
+     "texto": "não poderá ser celebrado tal termo de ajustamento de conduta, que é inviável no âmbito do controle interno, em decorrência do princípio da indisponibilidade do interesse público, mesmo que não importe em desoneração permanente de dever ou condicionamento de direito reconhecido por orientação geral;"
+    },
+    {
+     "letra": "E",
+     "texto": "poderá ser celebrado termo de ajustamento de gestão entre os agentes públicos e os órgãos de controle interno da administração pública com a finalidade de corrigir falhas apontadas em ações de controle, com vistas a assegurar a continuidade da execução do objeto, sempre que possível, e garantir o atendimento do interesse geral. "
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "Decreto 9.830/2019, art. 11: prevê o termo de ajustamento de gestão entre agentes públicos e órgãos de controle interno para corrigir falhas e assegurar a continuidade do objeto, regulamentando a LINDB (art. 26).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Fundamentos de Direito",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-cvm-2024-analista-ti-28",
+   "prova": "fgv-cvm-2024-analista-ti",
+   "numero": 28,
+   "topicos": [
+    {
+     "id": "etica-conduta",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Após a sua aprovação no concurso público de analista da Comissão de Valores Mobiliários, Carmela entendeu ser importante rememorar as disposições constantes do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, na forma do Decreto nº 1.171/1994, verificando, corretamente, no âmbito das regras deontológicas, que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o servidor deve prestar toda a sua atenção aos princípios constitucionais da Administração Pública, de modo que não precisa zelar pelo cumprimento das ordens de seus superiores se entender que são contrárias à eficiência, sob pena de ser considerado negligente no exercício de suas atribuições;"
+    },
+    {
+     "letra": "B",
+     "texto": "a função pública deve ser tida como exercício profissional e, portanto, é dissociada da vida particular de cada servidor público. Assim, os fatos e atos verificados na conduta do dia a dia em sua vida privada não podem acrescer ou diminuir o seu bom conceito na vida funcional;"
+    },
+    {
+     "letra": "C",
+     "texto": "a moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum, que é estritamente delimitado pela lei, de modo que o servidor público consolida a moralidade na medida em que atende estritamente aos comandos legais;"
+    },
+    {
+     "letra": "D",
+     "texto": "toda pessoa tem direito à verdade. O servidor não pode omiti-la ou falseá-la, ainda que contrária aos interesses da própria pessoa interessada ou da Administração Pública. Nenhum Estado pode crescer ou estabilizar-se sobre o poder corruptivo do hábito do erro, da opressão ou da mentira, que sempre aniquilam até mesmo a dignidade humana quanto mais a de uma Nação;"
+    },
+    {
+     "letra": "E",
+     "texto": "a publicidade de qualquer ato administrativo constitui requisito de eficácia e moralidade, ensejando sua omissão comprometimento ético contra o bem comum, imputável a quem a negar, salvo nas situações de sigilo, que se submetem à discricionariedade da Administração, não se restringindo assim às hipóteses que sejam relevantes para segurança do Estado e da sociedade."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": "Decreto 1.171/1994, Anexo, regra deontológica VIII: \"Toda pessoa tem direito à verdade...\".",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Fundamentos de Direito",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-cvm-2024-analista-ti-29",
+   "prova": "fgv-cvm-2024-analista-ti",
+   "numero": 29,
+   "topicos": [
+    {
+     "id": "organizacao-administrativa",
+     "confianca": 0.85
+    },
+    {
+     "id": "poderes-administrativos",
+     "confianca": 0.8
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Suponha que, para fins de organização administrativa, seja editado um decreto referente ao funcionamento e organização da Comissão de Valores Mobiliários, que não importará em aumento de despesa ou na criação e extinção dos respectivos órgãos.\n\nAlém disso, imagine que, na respectiva seara de organização, a Presidência da República faça editar uma medida provisória que, em circunstâncias de relevância e urgência, crie uma nova autarquia, para o desempenho de função administrativa.\n\nDiante dessa situação hipotética, considerando as questões atinentes à organização administrativa e ao poder regulamentar, à luz da jurisprudência do Supremo Tribunal Federal, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ambas as normas são inconstitucionais, na medida em que a matéria atinente à criação de autarquia, bem como à organização e ao funcionamento de tais entidades administrativas, está submetida à reserva de lei;"
+    },
+    {
+     "letra": "B",
+     "texto": "ambas as normas são constitucionais, pois a medida provisória foi editada nos parâmetros estabelecidos pela Lei Maior para a criação de autarquia, enquanto o decreto que versa sobre a organização e funcionamento da entidade administrativa em tais circunstâncias é considerado decreto autônomo;"
+    },
+    {
+     "letra": "C",
+     "texto": "ambas as normas são constitucionais, considerando que versam sobre assunto relacionado à criação, à organização e ao funcionamento das entidades autárquicas, cujo conteúdo corresponde ao de decreto de execução ou regulamentar;"
+    },
+    {
+     "letra": "D",
+     "texto": "apenas a medida provisória é constitucional, por atender à necessidade de reserva de lei estabelecida na Lei Maior, notadamente porque os decretos autônomos são expressamente vedados no ordenamento pátrio;"
+    },
+    {
+     "letra": "E",
+     "texto": "ambas as normas são constitucionais, considerando que a viabilidade de dispor sobre as matérias atinentes à criação, à organização e ao funcionamento das entidades autárquicas em questão, por meio de medida provisória, outorga ao Poder Executivo a possibilidade de editar decretos autônomos acerca do tema. "
+    }
+   ],
+   "gabarito": "B",
+   "comentario": "Decreto autônomo sobre organização e funcionamento da administração federal, sem aumento de despesa nem criação ou extinção de órgãos (CF, art. 84, VI, a). A MP pode criar autarquia, pois a CF exige lei específica (art. 37, XIX) e a MP tem força de lei.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Fundamentos de Direito",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-cvm-2024-analista-ti-30",
+   "prova": "fgv-cvm-2024-analista-ti",
+   "numero": 30,
+   "topicos": [
+    {
+     "id": "improbidade",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Mauro, enquanto deputado estadual, em fevereiro de 2015, praticou conduta dolosa que caracteriza ato de improbidade administrativa que causou lesão ao erário, notadamente por realizar operação financeira sem observância das normas legais no exercício de suas atribuições, sendo certo que ele foi reeleito e permaneceu ininterruptamente no aludido cargo até janeiro de 2020, quando foi cassado. A respectiva ação de improbidade administrativa foi ajuizada apenas em março de 2023.\n\nDiante dessa situação hipotética, à luz do entendimento do Supremo Tribunal Federal com relação às alterações promovidas pela Lei nº 14.230/2021 na Lei nº 8.429/1992 em relação à prescrição da pretensão punitiva nas ações de improbidade, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o novo regime prescricional, que prevê o prazo de cinco anos a contar da data do fato, deve retroagir para beneficiar a situação do agente público, mas devem ser aplicados os marcos interruptivos anteriormente previstos;"
+    },
+    {
+     "letra": "B",
+     "texto": "o novo regime prescricional é irretroativo em relação ao prazo nele estabelecido, salvo quanto aos marcos interruptivos previstos na nova lei, devendo o prazo ser contado da prática do fato;"
+    },
+    {
+     "letra": "C",
+     "texto": "o novo regime prescricional, que prevê o prazo de oito anos a contar da data do fato, deve retroagir para beneficiar o agente, não podendo ser aplicados os marcos interruptivos anteriormente previstos;"
+    },
+    {
+     "letra": "D",
+     "texto": "o novo regime prescricional é irretroativo, mas a pretensão na situação descrita está prescrita, considerando que transcorreram mais de cinco anos a contar da data do ilícito previsto na lei anterior;"
+    },
+    {
+     "letra": "E",
+     "texto": "o novo regime prescricional é irretroativo, ainda que pudesse beneficiar a situação do agente, aplicando-se os novos marcos temporais a partir da publicação da respectiva lei, de modo que o prazo na situação descrita deveria ser contado do momento em que o agente deixou o aludido cargo."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": "STF, Tema 1.199: o novo regime prescricional é irretroativo. Aplica-se a regra antiga (5 anos após o término do mandato, antigo art. 23, I), o que leva a janeiro de 2025, e a ação foi ajuizada em março de 2023.",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Fundamentos de Direito",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcepa-2024-auditor-ti-18",
+   "prova": "fgv-tcepa-2024-auditor-ti",
+   "numero": 18,
+   "topicos": [
+    {
+     "id": "anticorrupcao",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Sociedade Açucena praticou conduta que caracteriza ato lesivo à Administração Pública Estadual, situação em que, à luz da Lei nº 12.846/13,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eventual responsabilização da pessoa jurídica na esfera administrativa não afasta a possibilidade de responsabilização na via judicial."
+    },
+    {
+     "letra": "B",
+     "texto": "a instauração de processo administrativo específico de reparação integral do dano prejudica a aplicação imediata das sanções estabelecidas na norma em comento, afastando, assim, a imposição de tais penalidades."
+    },
+    {
+     "letra": "C",
+     "texto": "a aplicação de sanções na esfera judicial depende da caraterização do elemento doloso, não bastando a mera voluntariedade do agente para fins de responsabilização."
+    },
+    {
+     "letra": "D",
+     "texto": "não há possibilidade de aplicação de sanções à pessoa jurídica, diante da ausência do elemento volitivo, restringindo-se a aplicação de penalidades aos dirigentes e administradores da sociedade."
+    },
+    {
+     "letra": "E",
+     "texto": "não pode ser a ela aplicada sanção na via administrativa, restringindo-se tal esfera de responsabilização aos atos lesivos à Administração Pública federal e estrangeira."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": "Lei 12.846/2013, art. 18: a responsabilização administrativa não afasta a judicial. A responsabilidade é objetiva e alcança atos lesivos a qualquer ente (arts. 1º e 2º).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Ética no Serviço Público",
+   "textoBase": null
+  },
+  {
+   "materia": "direito-administrativo",
+   "id": "fgv-tcepa-2024-auditor-ti-19",
+   "prova": "fgv-tcepa-2024-auditor-ti",
+   "numero": 19,
+   "topicos": [
+    {
+     "id": "servidores-8112",
+     "confianca": 0.7
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em decorrência de determinada conduta realizada no exercício de suas atribuições como servidora pública do Estado do Pará, Jasmine está respondendo por crime de abuso de autoridade na esfera penal, e tomou ciência de que será instaurado um processo administrativo-disciplinar pelos mesmos fatos.\n\nDiante dessa situação hipotética, acerca das esferas de responsabilização mencionadas, à luz do disposto na Lei nº 13.869/2019, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nenhuma decisão penal absolutória pode fazer coisa julgada em âmbito administrativo-disciplinar, considerando a independência das esferas de responsabilização."
+    },
+    {
+     "letra": "B",
+     "texto": "as penas previstas na lei de abuso de autoridade abarcam as sanções administrativas, impedindo a instauração do processo administrativo-disciplinar, inexistindo independência entre tais esferas de responsabilização."
+    },
+    {
+     "letra": "C",
+     "texto": "as questões que venham a ser decidas pelo Juízo criminal quanto à negativa de autoria não podem mais ser questionadas em âmbito administrativo-disciplinar, apesar da independência das esferas de responsabilização."
+    },
+    {
+     "letra": "D",
+     "texto": "não há independência entre as esferas de responsabilização, de modo que qualquer decisão absolutória penal, ainda que por ausência de provas, repercute na esfera administrativo-disciplinar."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas pode refletir ou fazer coisa julgada no processo administrativo-disciplinar a decisão penal absolutória que reconheça a inexistência do fato, diante da independência das esferas de responsabilização."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": "Lei 13.869/2019, art. 7º: as esferas são independentes, mas não se pode mais questionar a existência ou a autoria do fato quando decididas no juízo criminal (no mesmo sentido, Lei 8.112/1990, art. 126).",
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Ética no Serviço Público",
+   "textoBase": null
+  }
+ ]
+}

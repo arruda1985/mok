@@ -1,0 +1,72 @@
+{
+  "fgv-trt16-2022-analista-ti-66": [
+    {"p": "Em que linguagem é feito o frontend web do Zabbix?", "o": ["PHP", "Python", "Java"], "porque": "Zabbix usa servidor web (Apache/Nginx), PHP e bancos MySQL/MariaDB, PostgreSQL ou Oracle."},
+    {"p": "Qual destes bancos NÃO é suportado pelo Zabbix?", "o": ["MS SQL Server", "PostgreSQL", "MySQL/MariaDB", "Oracle"], "porque": "Suportados: MySQL/MariaDB, PostgreSQL e Oracle."}
+  ],
+  "fgv-trt16-2022-analista-ti-67": [
+    {"p": "Quantas falhas de disco simultâneas o RAID 6 suporta?", "o": ["Duas", "Uma", "Nenhuma"], "porque": "Usa paridade dupla distribuída, com controladora mais complexa; não é espelhamento."}
+  ],
+  "fgv-trt16-2022-analista-ti-68": [
+    {"p": "Qual classe WMI traz fabricante e modelo do computador?", "o": ["Win32_ComputerSystem", "Win32_BIOS", "Win32_OperatingSystem", "Win32_QuickFixEngineering"], "porque": "Retorna Manufacturer e Model; Win32_BIOS traz versão e número de série do BIOS."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-53": [
+    {"p": "Qual código HTTP indica redirecionamento permanente?", "o": ["301", "302", "403", "404"], "porque": "302 é temporário; 401 não autenticado; 403 proibido; 404 não encontrado."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-58": [
+    {"p": "Indo de IaaS para SaaS, o que acontece com a responsabilidade do provedor?", "o": ["Aumenta progressivamente", "Diminui progressivamente", "Permanece igual"], "porque": "No IaaS o cliente cuida do SO; no PaaS, do código; no SaaS, de acessos e dados."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-59": [
+    {"p": "Qual ferramenta orquestra contêineres em cluster para produção?", "o": ["Kubernetes", "Docker Compose", "Dockerfile"], "porque": "Compose roda vários contêineres numa máquina, típico de dev/teste."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-60": [
+    {"p": "Na LGPD, quem decide finalidade e forma do tratamento de dados?", "o": ["O controlador", "O operador", "O provedor de nuvem"], "porque": "O operador só executa; o controlador nunca transfere sua responsabilidade."}
+  ],
+  "fgv-tcepe-2025-analista-ti-58": [
+    {"p": "Equipe quer só desenvolver, sem gerenciar servidor e SO, com escala automática. Qual modelo?", "o": ["PaaS", "IaaS", "SaaS"], "porque": "SaaS não permite código próprio; IaaS exige gerenciar SO e servidores."}
+  ],
+  "fgv-tcepe-2025-analista-ti-59": [
+    {"p": "Por que contêineres são mais leves que VMs?", "o": ["Compartilham o kernel do host", "Rodam apenas em Linux", "Incluem SO completo"], "porque": "VMs carregam SO completo; contêineres também rodam em Windows."}
+  ],
+  "fgv-tcepe-2025-analista-ti-60": [
+    {"p": "Na LGPD, usar tecnologia de virtualização local isenta de medidas de segurança?", "o": ["Não, nunca isenta", "Sim, se os dados ficarem no país", "Sim, se houver operador contratado"], "porque": "Controlador decide e responde por registros e segurança; tecnologia não afasta obrigações."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-54": [
+    {"p": "Pelo NIST, em qual modelo o consumidor implanta apps sem gerenciar SO, rede ou storage?", "o": ["PaaS", "IaaS", "SaaS"], "porque": "No PaaS ele controla só as aplicações e suas configurações."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-60": [
+    {"p": "Como se atualiza uma aplicação conteinerizada no Kubernetes?", "o": ["Publicando nova imagem e substituindo os pods", "Alterando o contêiner em execução", "Reinstalando o kernel do nó"], "porque": "Contêineres são imutáveis; a unidade de implantação é o pod."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-90": [
+    {"p": "Qual software integra máquinas Linux ao Active Directory via SMB/CIFS?", "o": ["Samba", "NFS", "OpenSSH"], "porque": "Samba usa SMB/CIFS, pode até ser DC; configuração em /etc/samba/smb.conf."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-93": [
+    {"p": "Quais são os três elementos da virtualização?", "o": ["Hospedeiro, hipervisor e sistema virtualizado", "Kernel, firmware e supervisor", "Contêiner, bare-metal e guest"], "porque": "Host (máquina real), hipervisor (camada que virtualiza) e guest (convidado)."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-94": [
+    {"p": "Que solução traz escala, flexibilidade e mobilidade pagando por uso?", "o": ["Computação em nuvem", "Data Warehouse", "Blockchain"], "porque": "A nuvem troca investimento em servidores por pagamento conforme o uso."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-95": [
+    {"p": "Mudar a infraestrutura via código versionado e testado automaticamente é:", "o": ["Infraestrutura como Código", "CI/CD", "IaaS", "TDD"], "porque": "IaC aplica práticas de desenvolvimento ao provisionamento da infraestrutura."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-96": [
+    {"p": "Quais ferramentas monitoram de forma centralizada vários servidores e serviços?", "o": ["Zabbix e Nagios", "Glances e SAR", "Pingdom e Glances"], "porque": "Glances e SAR monitoram a máquina local; Pingdom monitora sites externamente."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-97": [
+    {"p": "Vários servidores atendendo como um único site lógico formam:", "o": ["Server farm", "Rede P2P", "Middleware"], "porque": "Fazenda de servidores, geralmente atrás de balanceador de carga."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-98": [
+    {"p": "Qual hipervisor costuma ter desempenho menor por rodar sobre um SO?", "o": ["Tipo 2", "Tipo 1", "Bare-metal"], "porque": "O tipo 2 roda como aplicação, sem acesso direto ao hardware."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-99": [
+    {"p": "Qual vantagem a VM tem sobre o contêiner?", "o": ["Maior isolamento", "Inicialização mais rápida", "Maior portabilidade", "Menor uso de recursos"], "porque": "Cada VM tem SO e kernel próprios; contêineres compartilham o kernel."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-29": [
+    {"p": "Como o SELinux contém código malicioso?", "o": ["Confina cada processo em seu domínio", "Coloca todos os processos num mesmo domínio", "Só registra violações em modo Permissive"], "porque": "Controle obrigatório (MAC) bloqueia o que a política não permite."}
+  ],
+  "fgv-tcees-2023-auditor-ti-71": [
+    {"p": "Qual comando systemctl ativa um target e para as units que não dependem dele?", "o": ["systemctl isolate", "systemctl enable", "systemctl freeze"], "porque": "enable só configura início no boot; freeze congela processos de uma unit."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-27": [
+    {"p": "Aplicações cloud native são caracterizadas por:", "o": ["Escaláveis, resilientes e fracamente acopladas", "Grande acoplamento entre serviços", "Restritas à nuvem pública"], "porque": "Usam microsserviços e contêineres e rodam em nuvem pública, privada ou híbrida."}
+  ]
+}

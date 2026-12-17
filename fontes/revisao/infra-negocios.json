@@ -1,0 +1,30 @@
+{
+ "reclassificar": {
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-60": {
+   "materia": "infraestrutura-ti",
+   "topico": "puppet-ansible",
+   "motivo": "Questão inteiramente sobre Ansible (playbook, play, task, module, inventory, agentless); o edital tem tópico próprio 'Orquestração: Puppet e Ansible'. Obs.: não existe .md de teoria para puppet-ansible; o conteúdo de Ansible está em iac-automacao.md."
+  }
+ },
+ "gabarito_suspeito": {},
+ "texto_com_problema": {
+  "fgv-sefmg-2023-auditor-ti-23": "Alternativa E contém lixo de rodapé ('e  Tipo Branca – Página 5'); item 'V. DevOps' está colado a 'Para o caso descrito, precisam ser implementados, respectivamente, os conceitos' (deveria ser linha separada).",
+  "fgv-sefmg-2023-auditor-ti-34": "Alternativa E contém lixo de rodapé ('Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde'). Questão anulada.",
+  "fgv-sefmg-2023-auditor-ti-36": "Manifesto YAML do Pod achatado no enunciado (indentação perdida, quebras de linha erradas e o comando 'Em relação aos manifestos...' colado ao código); deveria ser bloco de código como no PDF (apiVersion/kind/metadata/spec/containers/resources/ports). Alternativa E contém lixo de rodapé ('e  Tipo Branca – Página 8'). Questão anulada.",
+  "fgv-tcesc-2026-auditor-ti-88": "Alternativa E contém lixo de cabeçalho ('AUDITOR FISCAL DE CONTROLE EXTERNO CIÊNCIAS DA COMPUTAÇÃO - DE COMPUTAÇÃO E ENGENHARIA DE SOFTWARE'); deveria ser só 'Intermediate Timer Event.'",
+  "fgv-tcego-2024-analista-ti-73": "Última frase do comando (\"As afirmativas/afirmações são, respectivamente,\") ficou colada ao fim do último item V/F; separar em linha própria (cosmético; texto conferido no PDF).",
+  "fgv-stn-2024-auditor-ti-transformacao-digital-4": "Última frase do comando (\"As afirmativas/afirmações são, respectivamente,\") ficou colada ao fim do último item V/F; separar em linha própria (cosmético; texto conferido no PDF).",
+  "fgv-stn-2024-auditor-ti-transformacao-digital-6": "Última frase do comando (\"As afirmativas/afirmações são, respectivamente,\") ficou colada ao fim do último item V/F; separar em linha própria (cosmético; texto conferido no PDF).",
+  "fgv-stn-2024-auditor-ti-transformacao-digital-25": "Última frase do comando (\"As afirmativas/afirmações são, respectivamente,\") ficou colada ao fim do último item V/F; separar em linha própria (cosmético; texto conferido no PDF).",
+  "fgv-stn-2024-auditor-ti-transformacao-digital-44": "Última frase do comando (\"As afirmativas/afirmações são, respectivamente,\") ficou colada ao fim do último item V/F; separar em linha própria (cosmético; texto conferido no PDF).",
+  "fgv-stn-2024-auditor-ti-transformacao-digital-53": "Última frase do comando (\"As afirmativas/afirmações são, respectivamente,\") ficou colada ao fim do último item V/F; separar em linha própria (cosmético; texto conferido no PDF).",
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-30": "Última frase do comando (\"As afirmativas/afirmações são, respectivamente,\") ficou colada ao fim do último item V/F; separar em linha própria (cosmético; texto conferido no PDF)."
+ },
+ "teoria_corrigida": {
+  "infraestrutura-ti/so-windows-linux": "NTFS: limites conferidos na doc Microsoft (4 KB→16 TB; 8 PB com cluster 2048 KB no WS2019+/Win10 1709+; antes 256 TB; caminhos estendidos ~32.767); 255 caracteres por nome mantido 'a confirmar' (não explícito na doc atual). Links: adicionado que link(2) permite hard link para arquivo especial (só proíbe diretório) e nota na citação TCE-GO Q73 de que a afirmativa I é imprecisa, mas D é a única alternativa coerente.",
+  "infraestrutura-ti/virtualizacao": "Popek-Goldberg confirmado na fonte (equivalência, controle de recursos, eficiência + teorema sensíveis ⊂ privilegiadas); Hyper-V tipo 1/partição raiz confirmado na doc Microsoft. Removidos os dois 'a confirmar' e adicionadas as fontes.",
+  "analise-negocios/babok": "30 tarefas em 6 áreas confirmadas pelo IIBA (fonte adicionada); 50 técnicas segue 'a confirmar no guia'.",
+  "governo-transformacao-digital/governo-digital": "SIAFI: substituído 'detalhe A1 a confirmar' por texto conferido no manual de web services do Novo SIAFI (TLS 1.2, autenticação mútua, certificado digital de máquina no cliente; o tipo 'A1' do gabarito segue a confirmar; login de usuário aceita A1/A3 de PF). Fonte adicionada. eMAG 3.1: data de abril de 2014 confirmada no gov.br (revisão de 2019 removida como fato). EFGD: contagem de iniciativas detalhada (100 no gov.br × 93 na imprensa; anexo alterado pelas Portarias 473/2026 e 2.794/2026). Artigos da Lei 14.129 (art. 2º, 3º I/XXII/XXIII/XXV, 18, 28, 44-45, 47-49, 55) conferidos no Planalto, sem alteração."
+ },
+ "conferidas": 74
+}

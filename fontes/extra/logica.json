@@ -1,0 +1,1578 @@
+{
+  "provas": [
+    {
+      "id": "fgv-rfb-2023-auditor-fiscal",
+      "banca": "FGV",
+      "orgao": "Receita Federal do Brasil",
+      "ano": 2023,
+      "cargo": "Auditor-Fiscal da Receita Federal do Brasil (AFRFB)",
+      "formato": "multipla-escolha",
+      "origem": "mesma-banca-outro-orgao",
+      "urlOficial": "https://conhecimento.fgv.br/concursos/rfb22",
+      "gabaritoDefinitivo": true,
+      "observacao": "Prova objetiva da manhã de 19/03/2023, caderno Tipo 1 (Branca). Importadas só as questões 19–32 (Raciocínio Lógico Matemático e Estatística); 21 e 22 anuladas. Arquivos: fontes/fgv/extra-logica/cns101-auditor-fiscal-da-receita-federal-do-brasil-afrfbcns101-tipo-1.pdf e serfb-gabarito-defintivo-auditor-_0.pdf."
+    },
+    {
+      "id": "fgv-rfb-2023-analista-tributario",
+      "banca": "FGV",
+      "orgao": "Receita Federal do Brasil",
+      "ano": 2023,
+      "cargo": "Analista-Tributário da Receita Federal do Brasil (ATRFB)",
+      "formato": "multipla-escolha",
+      "origem": "mesma-banca-outro-orgao",
+      "urlOficial": "https://conhecimento.fgv.br/concursos/rfb22",
+      "gabaritoDefinitivo": true,
+      "observacao": "Prova objetiva da manhã de 19/03/2023, caderno Tipo 1 (Branca). Importadas só as questões 26–35 (Raciocínio Lógico Matemático e Estatística). Arquivos: fontes/fgv/extra-logica/cns102-analista-tributario-da-receita-federal-do-brasil-atrfbcns102-tipo-1.pdf e gabarito-definitivo-rfb_analista-_0.pdf."
+    }
+  ],
+  "topicos_novos": {
+    "logica-estatistica": [
+      {
+        "id": "matematica-basica",
+        "nome": "Matemática básica: aritmética, porcentagem, proporção e geometria"
+      },
+      {
+        "id": "analise-combinatoria",
+        "nome": "Análise combinatória: princípio fundamental, permutações e combinações"
+      },
+      {
+        "id": "inferencia-regressao",
+        "nome": "Inferência estatística (intervalos, testes) e regressão linear"
+      }
+    ]
+  },
+  "questoes": [
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-11",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 11,
+      "topicos": [
+        {
+          "id": "raciocinio-logico",
+          "confianca": 0.8
+        },
+        {
+          "id": "matematica-basica",
+          "confianca": 0.6
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "A figura a seguir mostra 5 círculos cuja união é formada por 10 regiões disjuntas.\n\nCada região possui um número e a figura mostra os números de três regiões vizinhas.\n\n[Descrição da figura: cinco círculos dispostos em anel; cada círculo intercepta apenas os dois vizinhos, de modo que há 5 regiões exclusivas (uma por círculo) e 5 regiões de interseção (uma por par de círculos vizinhos). No círculo do topo, a região exclusiva contém 10 e a interseção com o círculo da direita contém 2; a região exclusiva do círculo da direita contém 13; x é a região exclusiva do círculo inferior esquerdo.]\n\nSabe-se que:\n\n• a soma dos três números contidos em cada círculo é 20;\n• os números das outras sete regiões são: 3, 4, 5, 6, 8, 9, 11, sendo um número em cada região.\n\nO número x da figura acima é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2."
+        },
+        {
+          "letra": "B",
+          "texto": "3."
+        },
+        {
+          "letra": "C",
+          "texto": "4."
+        },
+        {
+          "letra": "D",
+          "texto": "6."
+        },
+        {
+          "letra": "E",
+          "texto": "11."
+        }
+      ],
+      "gabarito": "D",
+      "comentario": "1) Cada círculo contém 3 regiões: a sua exclusiva e as duas interseções com os vizinhos.\n2) Círculo do topo: 10 + 2 + (interseção topo/esquerdo) = 20 ⇒ interseção = 8.\n3) Círculo da direita: 2 + 13 + (interseção direito/inferior direito) = 20 ⇒ 5.\n4) Sobram 3, 4, 6, 9, 11. Círculo esquerdo: 8 + exclusiva + interseção com o inferior esquerdo = 20 ⇒ par que soma 12 = {3, 9}. Inferior direito: 5 + exclusiva + interseção com o inferior esquerdo = 20 ⇒ par que soma 15 = {4, 11} (o par {6, 9} já perderia o 9).\n5) Resta x = 6; conferindo o inferior esquerdo: 3 + 6 + 11 = 20. Resposta: D.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-12",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 12,
+      "topicos": [
+        {
+          "id": "raciocinio-logico",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "As amigas Alice, Laura e Catarina foram a um shopping comprar coisas de que necessitavam. Uma delas comprou uma bolsa, outra comprou um par de tênis e a terceira comprou um casaco.\n\nSabe-se que, das afirmações a seguir, apenas uma é verdadeira.\n\n• Laura comprou a bolsa.\n• Catarina não comprou o tênis.\n• Laura não comprou o casaco.\n\nNesse caso, é correto afirmar que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Catarina comprou a bolsa."
+        },
+        {
+          "letra": "B",
+          "texto": "Laura comprou o par de tênis."
+        },
+        {
+          "letra": "C",
+          "texto": "Alice comprou o casaco."
+        },
+        {
+          "letra": "D",
+          "texto": "Laura comprou a bolsa."
+        },
+        {
+          "letra": "E",
+          "texto": "Alice não comprou o par de tênis."
+        }
+      ],
+      "gabarito": "A",
+      "comentario": "1) Se a 1ª fosse verdadeira (Laura → bolsa), a 3ª também seria (Laura não comprou o casaco): duas verdadeiras. Logo a 1ª é falsa.\n2) Se só a 3ª fosse verdadeira: Laura não comprou bolsa nem casaco ⇒ tênis; mas a 2ª falsa diria que Catarina comprou o tênis. Contradição.\n3) Logo só a 2ª é verdadeira: a 3ª falsa ⇒ Laura comprou o casaco; Catarina não comprou o tênis ⇒ bolsa; Alice ⇒ tênis.\nResposta: A (Catarina comprou a bolsa).",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-13",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 13,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.8
+        },
+        {
+          "id": "raciocinio-logico",
+          "confianca": 0.6
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "A figura a seguir representa uma operação de adição entre dois números naturais: ABA e DCCD.\n\nCada letra representa um algarismo, letras diferentes representam algarismos diferentes, A ≠ 0 e D ≠ 0.\n\n```\n      A B A\n  + D C C D\n  ---------\n    2 0 2 6\n```\n\nO valor de A + B + C é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "13."
+        },
+        {
+          "letra": "B",
+          "texto": "14."
+        },
+        {
+          "letra": "C",
+          "texto": "15."
+        },
+        {
+          "letra": "D",
+          "texto": "16."
+        },
+        {
+          "letra": "E",
+          "texto": "17."
+        }
+      ],
+      "gabarito": "E",
+      "comentario": "1) ABA ≤ 999, então DCCD ≥ 1027 e D = 1 (com D = 2 a soma passaria de 2026).\n2) Unidades: A + 1 termina em 6 ⇒ A = 5, sem vai-um.\n3) Milhar: 1 + (vai-um da centena) = 2 ⇒ a centena tem vai-um: A + C + (vai-um da dezena) = 10 ⇒ C = 5 − vai-um.\n4) Se não houvesse vai-um na dezena, C = 5 = A (proibido). Logo há vai-um: C = 4 e, na dezena, B + C = 12 ⇒ B = 8.\n5) Conferindo: 585 + 1441 = 2026. A + B + C = 5 + 8 + 4 = 17. Resposta: E.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-14",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 14,
+      "topicos": [
+        {
+          "id": "raciocinio-logico",
+          "confianca": 0.7
+        },
+        {
+          "id": "matematica-basica",
+          "confianca": 0.7
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Certo ano, o mês de maio teve 5 quartas-feiras e 4 quintas-feiras.\n\nNesse ano, o dia 15 de maio foi",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um sábado."
+        },
+        {
+          "letra": "B",
+          "texto": "um domingo."
+        },
+        {
+          "letra": "C",
+          "texto": "uma segunda-feira."
+        },
+        {
+          "letra": "D",
+          "texto": "uma terça-feira."
+        },
+        {
+          "letra": "E",
+          "texto": "uma sexta-feira."
+        }
+      ],
+      "gabarito": "C",
+      "comentario": "1) Maio tem 31 dias = 4 semanas + 3 dias; os dias da semana que aparecem 5 vezes são os de 29, 30 e 31 (iguais aos de 1, 2 e 3).\n2) Quarta aparece 5 vezes e quinta só 4 ⇒ a quarta é o último dos três: 29 = segunda, 30 = terça, 31 = quarta.\n3) Logo 1º de maio foi segunda e 15 = 1 + 14 também. Resposta: C.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-15",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 15,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.9
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Sejam X e Y dois números inteiros maiores do que zero, tais que\n\n2XY − Y = 36.\n\nA soma dos possíveis valores de X é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8."
+        },
+        {
+          "letra": "B",
+          "texto": "10."
+        },
+        {
+          "letra": "C",
+          "texto": "12."
+        },
+        {
+          "letra": "D",
+          "texto": "15."
+        },
+        {
+          "letra": "E",
+          "texto": "21."
+        }
+      ],
+      "gabarito": "A",
+      "comentario": "1) Fatore: Y(2X − 1) = 36.\n2) 2X − 1 é ímpar e divide 36: 1, 3 ou 9.\n3) X = 1 (Y = 36), X = 2 (Y = 12), X = 5 (Y = 4).\n4) Soma: 1 + 2 + 5 = 8. Resposta: A.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-16",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 16,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Em uma urna há bolas brancas, bolas pretas e bolas vermelhas. Não há outras bolas na urna. Para cada 2 bolas brancas, há 3 bolas vermelhas, e para cada bola preta, há 2 bolas vermelhas.\n\nRetiram-se 10 bolas de cada cor da urna e, agora, a quantidade de bolas pretas é 1/5 do total de bolas.\n\nA quantidade inicial de bolas na urna era",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "91."
+        },
+        {
+          "letra": "B",
+          "texto": "104."
+        },
+        {
+          "letra": "C",
+          "texto": "117."
+        },
+        {
+          "letra": "D",
+          "texto": "130."
+        },
+        {
+          "letra": "E",
+          "texto": "147."
+        }
+      ],
+      "gabarito": "D",
+      "comentario": "1) B : V = 2 : 3 e P : V = 1 : 2 ⇒ B = 4k, V = 6k, P = 3k (total 13k).\n2) Após retirar 10 de cada: P − 10 = (13k − 30)/5 ⇒ 15k − 50 = 13k − 30 ⇒ k = 10.\n3) Total inicial = 13 · 10 = 130. Resposta: D.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-17",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 17,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Em um salão, 20% das pessoas presentes são homens e as outras 80% são mulheres. X% das mulheres saem do salão, de modo que agora, o número de mulheres é igual ao número de homens.\n\nO valor de X é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "40."
+        },
+        {
+          "letra": "B",
+          "texto": "45."
+        },
+        {
+          "letra": "C",
+          "texto": "50."
+        },
+        {
+          "letra": "D",
+          "texto": "60."
+        },
+        {
+          "letra": "E",
+          "texto": "75."
+        }
+      ],
+      "gabarito": "E",
+      "comentario": "1) Tome 100 pessoas: 20 homens e 80 mulheres.\n2) Devem ficar 20 mulheres ⇒ saem 60 das 80.\n3) X = 60/80 = 75%. Resposta: E.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-18",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 18,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Dois jardineiros aparam 120 m² de grama em 2h30min.\n\nCom a mesma eficiência, 3 jardineiros em 2h conseguem aparar",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "240 m²."
+        },
+        {
+          "letra": "B",
+          "texto": "200 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "180 m²."
+        },
+        {
+          "letra": "D",
+          "texto": "144 m²."
+        },
+        {
+          "letra": "E",
+          "texto": "132 m²."
+        }
+      ],
+      "gabarito": "D",
+      "comentario": "1) Produtividade: 120 m² / (2 jardineiros · 2,5 h) = 24 m² por jardineiro-hora.\n2) 3 jardineiros · 2 h · 24 = 144 m². Resposta: D.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-19",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 19,
+      "topicos": [
+        {
+          "id": "raciocinio-logico",
+          "confianca": 0.85
+        },
+        {
+          "id": "analise-combinatoria",
+          "confianca": 0.5
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Gabriel fez um sorteio dos seis primeiros números naturais e obteve a sequência:\n\n6 3 5 1 4 2\n\nEssa sequência poderá ser alterada mediante uma sucessão de movimentos. Realizar um movimento significa escolher um dos números da sequência e fazê-lo pular o número que está imediatamente à sua direita.\n\nA partir da sequência dada, após n movimentos, Gabriel obteve esta sequência natural:\n\n1 2 3 4 5 6.\n\nO menor valor possível de n é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10."
+        },
+        {
+          "letra": "B",
+          "texto": "11."
+        },
+        {
+          "letra": "C",
+          "texto": "12."
+        },
+        {
+          "letra": "D",
+          "texto": "13."
+        },
+        {
+          "letra": "E",
+          "texto": "14."
+        }
+      ],
+      "gabarito": "B",
+      "comentario": "1) Cada movimento troca dois vizinhos, desfazendo no máximo uma inversão (par fora de ordem).\n2) Conte as inversões de 6 3 5 1 4 2: o 6 com 5 números à direita (5); o 3 com 1 e 2 (2); o 5 com 1, 4, 2 (3); o 1 (0); o 4 com 2 (1). Total = 11.\n3) Como sempre há um vizinho fora de ordem para trocar, 11 movimentos bastam. Resposta: B.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-tcesc-2026-auditor-ti-20",
+      "prova": "fgv-tcesc-2026-auditor-ti",
+      "numero": 20,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Maria aplicou suas reservas financeiras em dois ativos diferentes, A e B, sendo metade das suas reservas em cada um deles.\n\nAo final de um ano, o ativo A deu um prejuízo de 5%, mas as duas aplicações juntas deram um lucro de 10%.\n\nO rendimento do ativo B, nesse período, foi de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5%."
+        },
+        {
+          "letra": "B",
+          "texto": "10%."
+        },
+        {
+          "letra": "C",
+          "texto": "15%."
+        },
+        {
+          "letra": "D",
+          "texto": "20%."
+        },
+        {
+          "letra": "E",
+          "texto": "25%."
+        }
+      ],
+      "gabarito": "E",
+      "comentario": "1) Rendimento total = média dos rendimentos (pesos iguais): (−5% + r)/2 = 10%.\n2) r = 20% + 5% = 25%. Resposta: E.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-19",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 19,
+      "topicos": [
+        {
+          "id": "probabilidade",
+          "confianca": 0.85
+        },
+        {
+          "id": "estatistica-descritiva",
+          "confianca": 0.4
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Um estudo procurou avaliar a frequência de saídas para jantar fora de uma população. A população foi dividida em três faixas de renda mensal, medida em salários mínimos (sm): menos do que 2sm, entre 2 e 5sm e mais do que 5sm. O número médio de saídas noturnas também foi dividido em três faixas: menos de uma vez, uma ou duas vezes e mais de duas vezes por semana. Na tabela a seguir, são apresentados os resultados, em frações das referidas subpopulações. A tabela também apresenta, em sua última coluna, a fração da população situada em cada nível de rendimento.\n\n```\n              saída < 1   1 < saída < 2   saída > 2    %\nsm < 2           0,7           0,2           0,1      0,6\n2 ≤ sm ≤ 5       0,5           0,3           0,2      0,3\nsm > 5           0,2           0,6           0,2      0,1\n```\n\nA fração dessa população que sai para jantar menos de uma vez por semana situa-se entre",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,2 e 0,3."
+        },
+        {
+          "letra": "B",
+          "texto": "0,3 e 0,4."
+        },
+        {
+          "letra": "C",
+          "texto": "0,4 e 0,5."
+        },
+        {
+          "letra": "D",
+          "texto": "0,5 e 0,6."
+        },
+        {
+          "letra": "E",
+          "texto": "0,6 e 0,7."
+        }
+      ],
+      "gabarito": "D",
+      "comentario": "1) Probabilidade total: soma de (fração da faixa de renda) × (fração que sai menos de uma vez nela).\n2) 0,6 · 0,7 + 0,3 · 0,5 + 0,1 · 0,2 = 0,42 + 0,15 + 0,02 = 0,59.\n3) Está entre 0,5 e 0,6. Resposta: D.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-20",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 20,
+      "topicos": [
+        {
+          "id": "analise-combinatoria",
+          "confianca": 0.8
+        },
+        {
+          "id": "probabilidade",
+          "confianca": 0.8
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "A Mega-Sena é um jogo de apostas no qual são sorteadas 6 dentre 60 bolas numeradas de 1 a 60. Cecília fez uma aposta, escolhendo os números 1, 2, 3, 4, 5 e 6. Cecília está acompanhando o sorteio e viu que as três primeiras bolas sorteadas foram as de número 1, 2 e 3.\n\nA chance de Cecília acertar os seis números e ganhar na Mega-Sena é agora de uma em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "29.260."
+        },
+        {
+          "letra": "B",
+          "texto": "38.482."
+        },
+        {
+          "letra": "C",
+          "texto": "61.245."
+        },
+        {
+          "letra": "D",
+          "texto": "83.998."
+        },
+        {
+          "letra": "E",
+          "texto": "102.063."
+        }
+      ],
+      "gabarito": "A",
+      "comentario": "1) Restam 57 bolas e serão sorteadas 3; só um trio (4, 5, 6) serve.\n2) Número de trios possíveis: C(57,3) = 57 · 56 · 55 / 6 = 29.260.\n3) Chance de 1 em 29.260. Resposta: A.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-21",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 21,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.8
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Lionel pretende comprar um carro que pode ser pago à vista, por 80 mil reais, ou a prazo, por 120 mil reais, com uma entrada e mais duas prestações iguais, a primeira a ser paga depois de um ano e a segunda a ser paga depois de mais um ano. Lionel dispõe de 150 mil reais, que estão aplicados no banco, com rendimento de 50% ao ano. Lionel prefere pagar a prazo.\n\nO valor máximo da entrada que Lionel deve pagar de modo que a opção a prazo seja preferível é de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 mil reais."
+        },
+        {
+          "letra": "B",
+          "texto": "50 mil reais."
+        },
+        {
+          "letra": "C",
+          "texto": "40 mil reais."
+        },
+        {
+          "letra": "D",
+          "texto": "30 mil reais."
+        },
+        {
+          "letra": "E",
+          "texto": "20 mil reais."
+        }
+      ],
+      "gabarito": null,
+      "comentario": "Questão anulada no gabarito definitivo. Resolução possível: com entrada E, cada prestação vale (120 − E)/2. Descontando a 50% a.a., o valor presente do plano a prazo é E + (120 − E)/2 · (1/1,5 + 1/2,25) = 66,67 + 0,444E (mil). Ele é preferível se for menor que 80: E < 30 mil. O limite seria 30 mil (D), mas nesse valor as duas opções se equivalem (não há um máximo estrito), o que pode explicar a anulação.",
+      "status": "anulada",
+      "justificativaAnulacao": "Anulada no gabarito definitivo (a FGV não divulga o motivo no gabarito).",
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-22",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 22,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.8
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Um quadrado tem lado igual a 8. O número máximo de circunferências de raio 1 que podem ser postas no interior do quadrado de modo que os centros das circunferências estejam todos sobre a mesma diagonal do quadrado é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8."
+        },
+        {
+          "letra": "B",
+          "texto": "7."
+        },
+        {
+          "letra": "C",
+          "texto": "6."
+        },
+        {
+          "letra": "D",
+          "texto": "5."
+        },
+        {
+          "letra": "E",
+          "texto": "4."
+        }
+      ],
+      "gabarito": null,
+      "comentario": "Questão anulada no gabarito definitivo. Resolução possível: para ficar no interior, cada centro deve distar pelo menos 1 de cada lado, isto é, ficar entre (1, 1) e (7, 7) na diagonal, um trecho de 6√2 ≈ 8,49. Se as circunferências não puderem se sobrepor, os centros ficam a pelo menos 2 um do outro: ⌊8,49/2⌋ + 1 = 5. O enunciado, porém, não proíbe a sobreposição (com ela, o número seria ilimitado), o que pode explicar a anulação.",
+      "status": "anulada",
+      "justificativaAnulacao": "Anulada no gabarito definitivo (a FGV não divulga o motivo no gabarito).",
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-23",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 23,
+      "topicos": [
+        {
+          "id": "analise-combinatoria",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "O número de anagramas que podem ser formados com as letras da palavra DEMOCRACIA em que todas as vogais estejam juntas e todas as consoantes também estejam juntas é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3600."
+        },
+        {
+          "letra": "B",
+          "texto": "4800."
+        },
+        {
+          "letra": "C",
+          "texto": "7200."
+        },
+        {
+          "letra": "D",
+          "texto": "12300."
+        },
+        {
+          "letra": "E",
+          "texto": "14400."
+        }
+      ],
+      "gabarito": "C",
+      "comentario": "1) Vogais: E, O, A, I, A (A repetido) ⇒ 5!/2! = 60 arranjos no bloco.\n2) Consoantes: D, M, C, R, C (C repetido) ⇒ 5!/2! = 60.\n3) Os dois blocos podem vir em 2 ordens: 2 · 60 · 60 = 7200. Resposta: C.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-24",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 24,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Três candidatos disputam uma eleição presidencial. Segundo pesquisas eleitorais, os candidatos A, B e C têm 41%, 34% e 7% das preferências, respectivamente. Votos em branco correspondem a 10% dos eleitores, enquanto votos nulos correspondem a 8%. Votos brancos e nulos não são considerados votos válidos.\n\nSegundo as pesquisas, o percentual de votos válidos do candidato A é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "50,0%."
+        },
+        {
+          "letra": "B",
+          "texto": "50,4%."
+        },
+        {
+          "letra": "C",
+          "texto": "48,8%."
+        },
+        {
+          "letra": "D",
+          "texto": "52,2%."
+        },
+        {
+          "letra": "E",
+          "texto": "47,5%."
+        }
+      ],
+      "gabarito": "A",
+      "comentario": "1) Votos válidos = 100% − 10% − 8% = 82% (= 41 + 34 + 7).\n2) A tem 41/82 = 50% dos válidos. Resposta: A.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-25",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 25,
+      "topicos": [
+        {
+          "id": "probabilidade",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "A partida decisiva Maiorais x Geniais envolve uma grande incógnita. O goleiro Pegatudo, dos Geniais, está machucado, e a probabilidade de sua presença em campo é de 60%. Das últimas 10 partidas entre as equipes com Pegatudo no gol, os Geniais ganharam 7 e perderam 3. Porém, nas últimas 4 vezes em que Pegatudo esteve ausente, os Maiorais venceram 3 e só perderam 1.\n\nUsando esses dados, a probabilidade que os Geniais saiam vencedores do confronto é estimada em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "76%."
+        },
+        {
+          "letra": "B",
+          "texto": "68%."
+        },
+        {
+          "letra": "C",
+          "texto": "60%."
+        },
+        {
+          "letra": "D",
+          "texto": "58%."
+        },
+        {
+          "letra": "E",
+          "texto": "52%."
+        }
+      ],
+      "gabarito": "E",
+      "comentario": "1) P(vitória | presente) = 7/10; P(vitória | ausente) = 1/4.\n2) Probabilidade total: 0,6 · 0,7 + 0,4 · 0,25 = 0,42 + 0,10 = 0,52.\nResposta: E.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-26",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 26,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.9
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Um triângulo equilátero feito de cartolina tem vértices A, B e C. Corta-se o triângulo em linha reta com uma tesoura, indo de A até o ponto D situado no lado oposto BC e tal que a distância de D a B é o triplo da distância de D a C.\n\nSe a área do triângulo ABC vale 24cm², então a área do triângulo restante ABD vale",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "16."
+        },
+        {
+          "letra": "B",
+          "texto": "17."
+        },
+        {
+          "letra": "C",
+          "texto": "18."
+        },
+        {
+          "letra": "D",
+          "texto": "19."
+        },
+        {
+          "letra": "E",
+          "texto": "20."
+        }
+      ],
+      "gabarito": "C",
+      "comentario": "1) DB = 3·DC ⇒ DB = 3/4 de BC.\n2) ABD e ABC têm a mesma altura relativa a BC; as áreas são proporcionais às bases.\n3) Área ABD = 3/4 · 24 = 18. Resposta: C.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-27",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 27,
+      "topicos": [
+        {
+          "id": "estatistica-descritiva",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Observe as cinco amostras a seguir:\n\n```\nAmostra   Observações\n   1      –5   –3   –1    1    3    5    7\n   2      22   26   30   34   38\n   3      100  101  102  103\n   4      1    2    3    5    10\n   5      0,5  2,0  3,5  5,0  6,5\n```\n\nDas cinco, a de menor desvio padrão é a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1."
+        },
+        {
+          "letra": "B",
+          "texto": "2."
+        },
+        {
+          "letra": "C",
+          "texto": "3."
+        },
+        {
+          "letra": "D",
+          "texto": "4."
+        },
+        {
+          "letra": "E",
+          "texto": "5."
+        }
+      ],
+      "gabarito": "C",
+      "comentario": "1) O desvio padrão não muda ao somar uma constante; só importa o espalhamento.\n2) Amostras 1, 2, 3 e 5 são progressões aritméticas, com razões 2, 4, 1 e 1,5; a amostra 4 é bem espalhada (de 1 a 10).\n3) A amostra 3 tem a menor razão e o menor número de termos: DP ≈ 1,12 (a 5 tem DP ≈ 2,12). Resposta: C.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-28",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 28,
+      "topicos": [
+        {
+          "id": "analise-combinatoria",
+          "confianca": 0.7
+        },
+        {
+          "id": "probabilidade",
+          "confianca": 0.9
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Uma equipe de trabalho reúne 4 auditores e 6 analistas. Se três pessoas dessa equipe forem selecionadas aleatoriamente para formar um pequeno grupo de trabalho, a probabilidade de que esse grupo seja formado por dois analistas e um auditor é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,2."
+        },
+        {
+          "letra": "B",
+          "texto": "0,5."
+        },
+        {
+          "letra": "C",
+          "texto": "0,6."
+        },
+        {
+          "letra": "D",
+          "texto": "0,7."
+        },
+        {
+          "letra": "E",
+          "texto": "0,8."
+        }
+      ],
+      "gabarito": "B",
+      "comentario": "1) Casos possíveis: C(10,3) = 120.\n2) Casos favoráveis: C(6,2) · C(4,1) = 15 · 4 = 60.\n3) P = 60/120 = 0,5 (distribuição hipergeométrica). Resposta: B.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-29",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 29,
+      "topicos": [
+        {
+          "id": "probabilidade",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Numa população, 50% das pessoas têm uma certa característica C. Se 4 pessoas forem aleatoriamente selecionadas, com reposição, a probabilidade de que mais de uma tenha a característica C é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,3125."
+        },
+        {
+          "letra": "B",
+          "texto": "0,3650."
+        },
+        {
+          "letra": "C",
+          "texto": "0,4245."
+        },
+        {
+          "letra": "D",
+          "texto": "0,6875."
+        },
+        {
+          "letra": "E",
+          "texto": "0,7225."
+        }
+      ],
+      "gabarito": "D",
+      "comentario": "1) Com reposição, o número X com a característica é Binomial(n = 4, p = 0,5).\n2) P(X = 0) = 1/16; P(X = 1) = 4/16.\n3) P(X > 1) = 1 − 5/16 = 11/16 = 0,6875. Resposta: D.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-30",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 30,
+      "topicos": [
+        {
+          "id": "inferencia-regressao",
+          "confianca": 0.85
+        },
+        {
+          "id": "probabilidade",
+          "confianca": 0.6
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Suponha que uma amostra aleatória simples X1, X2, …, Xn, de tamanho n, será observada de uma variável populacional normalmente distribuída com média μ e variância σ².\n\nConsidere as estatísticas média amostral e soma dos quadrados dos desvios, dadas, respectivamente, por\n\nX̄ e Q = Σ (Xi − X̄)², com i de 1 a n.\n\nAvalie se as seguintes afirmativas estão corretas:\n\nI. X̄ tem distribuição normal com média μ e variância σ²/n.\nII. X̄ e Q são fortemente correlacionadas.\nIII. Q/σ² tem distribuição qui-quadrado com (n – 1) graus de liberdade.\n\nEstá correto o que se afirma em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "I e III, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I, II e III."
+        }
+      ],
+      "gabarito": "C",
+      "comentario": "1) I: correta; média de normais independentes é normal, com E(X̄) = μ e Var(X̄) = σ²/n.\n2) II: errada; em amostras normais X̄ e Q são independentes (correlação zero).\n3) III: correta; Q/σ² = (n − 1)S²/σ² ~ qui-quadrado com n − 1 graus de liberdade.\nResposta: C.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-31",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 31,
+      "topicos": [
+        {
+          "id": "inferencia-regressao",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Suponha que p seja a proporção populacional de trabalhadores com rendimentos salariais mensais de mais do que 5 salários mínimos e que se deseja testar uma hipótese nula simples p = p0. Uma amostra aleatória simples de tamanho 1600 foi observada e mostrou que, nessa amostra, 320 trabalhadores tinham rendimentos salariais mensais de mais do que 5 salários.\n\nUm intervalo de 95% de confiança aproximado para p resulta então em (0,18; 0,22).\n\nAvalie se, com base nesses dados, as seguintes afirmativas são falsas (F) ou verdadeiras (V).\n\nI. Se p0 = 0,2 a hipótese nula deve ser rejeitada ao nível de significância de 5%.\nII. Se p0 = 0,15 a hipótese nula não deve ser rejeitada ao nível de significância de 5%.\nIII. Se p0 = 0,23 fica inconclusiva a decisão ao nível de significância de 5%.\n\nAs afirmativas são, respectivamente,",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "V, V e V."
+        },
+        {
+          "letra": "B",
+          "texto": "V, V e F."
+        },
+        {
+          "letra": "C",
+          "texto": "V, F e F."
+        },
+        {
+          "letra": "D",
+          "texto": "F, F e V."
+        },
+        {
+          "letra": "E",
+          "texto": "F, F e F."
+        }
+      ],
+      "gabarito": "E",
+      "comentario": "1) Regra (teste bilateral a 5% × IC de 95%): rejeita-se H0 se p0 estiver fora do intervalo (0,18; 0,22).\n2) I: 0,2 está dentro ⇒ não se rejeita ⇒ F.\n3) II: 0,15 está fora ⇒ rejeita-se ⇒ F.\n4) III: 0,23 está fora ⇒ rejeita-se; não há decisão inconclusiva ⇒ F.\nResposta: E.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-auditor-fiscal-32",
+      "prova": "fgv-rfb-2023-auditor-fiscal",
+      "numero": 32,
+      "topicos": [
+        {
+          "id": "inferencia-regressao",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Numa regressão linear simples, verificou-se um coeficiente de correlação amostral igual a 0,756. Nesse caso, o coeficiente de determinação é aproximadamente igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,48."
+        },
+        {
+          "letra": "B",
+          "texto": "0,51."
+        },
+        {
+          "letra": "C",
+          "texto": "0,54."
+        },
+        {
+          "letra": "D",
+          "texto": "0,57."
+        },
+        {
+          "letra": "E",
+          "texto": "0,60."
+        }
+      ],
+      "gabarito": "D",
+      "comentario": "1) Na regressão linear simples, R² = r².\n2) 0,756² ≈ 0,5715 ≈ 0,57. Resposta: D.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-26",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 26,
+      "topicos": [
+        {
+          "id": "probabilidade",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Edson e Roberto fazem uma aposta jogando dois dados, ambos regulares. Edson ganha a aposta se saírem dois números maiores do que 3. Caso contrário, ganha Roberto.\n\nEles pretendem fazer um jogo honesto. Se perder, Edson pagará a Roberto 10 reais.\n\nEntão, se perder, Roberto deverá pagar a Edson",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 reais."
+        },
+        {
+          "letra": "B",
+          "texto": "24 reais."
+        },
+        {
+          "letra": "C",
+          "texto": "30 reais."
+        },
+        {
+          "letra": "D",
+          "texto": "42 reais."
+        },
+        {
+          "letra": "E",
+          "texto": "46 reais."
+        }
+      ],
+      "gabarito": "C",
+      "comentario": "1) P(Edson ganha) = (3/6) · (3/6) = 1/4; P(Roberto ganha) = 3/4.\n2) Jogo honesto = esperança de ganho zero: (1/4) · X = (3/4) · 10.\n3) X = 30 reais. Resposta: C.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-27",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 27,
+      "topicos": [
+        {
+          "id": "probabilidade",
+          "confianca": 0.9
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Ana vai passar o fim de semana em sua casa de praia. A previsão do tempo diz que a probabilidade de chuva no sábado é de 30%, e a probabilidade de chuva no domingo é de 40%.\n\nNesse caso, a probabilidade de que Ana consiga ir à praia no fim de semana sem pegar chuva é de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "46%."
+        },
+        {
+          "letra": "B",
+          "texto": "55%."
+        },
+        {
+          "letra": "C",
+          "texto": "63%."
+        },
+        {
+          "letra": "D",
+          "texto": "88%."
+        },
+        {
+          "letra": "E",
+          "texto": "92%."
+        }
+      ],
+      "gabarito": "D",
+      "comentario": "1) Ana consegue ir à praia se ao menos um dos dias não tiver chuva (supondo independência).\n2) P(chove nos dois) = 0,3 · 0,4 = 0,12.\n3) P(ao menos um dia sem chuva) = 1 − 0,12 = 0,88. Resposta: D. (Atenção: 0,7 · 0,6 = 0,42, nenhum dia de chuva, não está nas opções.)",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-28",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 28,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Um quadro-negro de forma retangular tem lados horizontais de 81,0cm e lados verticais de 70,2cm. Deseja-se traçar linhas horizontais e verticais igualmente espaçadas, de modo a cobrir inteiramente o quadro-negro de quadrados.\n\nO número mínimo de quadrados que se obtém dessa forma é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "195."
+        },
+        {
+          "letra": "B",
+          "texto": "209."
+        },
+        {
+          "letra": "C",
+          "texto": "216."
+        },
+        {
+          "letra": "D",
+          "texto": "252."
+        },
+        {
+          "letra": "E",
+          "texto": "280."
+        }
+      ],
+      "gabarito": "A",
+      "comentario": "1) O lado do quadrado deve dividir 810 mm e 702 mm; para o mínimo de quadrados, use o MDC.\n2) 810 = 2 · 3⁴ · 5 e 702 = 2 · 3³ · 13 ⇒ MDC = 54 mm.\n3) 810/54 = 15 e 702/54 = 13 ⇒ 15 · 13 = 195 quadrados. Resposta: A.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-29",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 29,
+      "topicos": [
+        {
+          "id": "probabilidade",
+          "confianca": 0.8
+        },
+        {
+          "id": "estatistica-descritiva",
+          "confianca": 0.5
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Nelson dividiu sua vasta biblioteca entre livros de aventura (a), biografias (b), científicos (c) e diversos (d). Ele também catalogou os livros segundo o número de páginas (np): os de menos de 200 páginas, aqueles que têm entre 200 e 500 páginas e os de mais de 500 páginas.\n\nA tabela a seguir apresenta os percentuais de livros com menos de duzentas páginas e percentuais de livros com mais de 500 páginas para cada uma das categorias a, b, c e d. A tabela mostra ainda o percentual de livros de cada uma das 4 categorias.\n\n```\n     np < 200   np > 500   percentual\na      0,3        0,2         0,3\nb      0,1        0,7         0,1\nc      0,1        0,5         0,4\nd      0,3        0,3         0,2\n```\n\nO percentual de livros da biblioteca com um número de páginas entre 200 e 500 situa-se entre",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,45 e 0,50."
+        },
+        {
+          "letra": "B",
+          "texto": "0,40 e 0,45."
+        },
+        {
+          "letra": "C",
+          "texto": "0,35 e 0,40."
+        },
+        {
+          "letra": "D",
+          "texto": "0,30 e 0,35."
+        },
+        {
+          "letra": "E",
+          "texto": "0,25 e 0,30."
+        }
+      ],
+      "gabarito": "B",
+      "comentario": "1) Fração entre 200 e 500 páginas em cada categoria = 1 − (np < 200) − (np > 500): a = 0,5; b = 0,2; c = 0,4; d = 0,4.\n2) Média ponderada pelas categorias: 0,3 · 0,5 + 0,1 · 0,2 + 0,4 · 0,4 + 0,2 · 0,4 = 0,15 + 0,02 + 0,16 + 0,08 = 0,41.\n3) Entre 0,40 e 0,45. Resposta: B.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-30",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 30,
+      "topicos": [
+        {
+          "id": "matematica-basica",
+          "confianca": 0.9
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Sejam A = (34, 52) e B = (10, 7) dois pontos no plano cartesiano. Considere o ponto C = (x, y) situado no segmento que une A a B e tal que a distância de C a A seja o dobro da distância de C a B.\n\nA soma x + y das coordenadas de C vale",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "38."
+        },
+        {
+          "letra": "B",
+          "texto": "39."
+        },
+        {
+          "letra": "C",
+          "texto": "40."
+        },
+        {
+          "letra": "D",
+          "texto": "41."
+        },
+        {
+          "letra": "E",
+          "texto": "42."
+        }
+      ],
+      "gabarito": "C",
+      "comentario": "1) CA = 2·CB ⇒ C está a 2/3 do caminho de A até B: C = A + (2/3)(B − A).\n2) B − A = (−24, −45) ⇒ C = (34 − 16, 52 − 30) = (18, 22).\n3) x + y = 40. Resposta: C.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-31",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 31,
+      "topicos": [
+        {
+          "id": "analise-combinatoria",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "A quantidade de anagramas da palavra SAUDADE nos quais todas as vogais estejam juntas é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "98."
+        },
+        {
+          "letra": "B",
+          "texto": "144."
+        },
+        {
+          "letra": "C",
+          "texto": "186."
+        },
+        {
+          "letra": "D",
+          "texto": "204."
+        },
+        {
+          "letra": "E",
+          "texto": "288."
+        }
+      ],
+      "gabarito": "B",
+      "comentario": "1) Vogais: A, U, A, E (A repetido) ⇒ 4!/2! = 12 ordens dentro do bloco.\n2) Bloco + S, D, D = 4 elementos com D repetido ⇒ 4!/2! = 12.\n3) Total: 12 · 12 = 144. Resposta: B.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-32",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 32,
+      "topicos": [
+        {
+          "id": "estatistica-descritiva",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Uma pequena amostra de 11 salários (medidos em quantidades de salários mínimos) de trabalhadores de terceiro setor mostrou os seguintes resultados:\n\n2,0   2,3   2,7   3,4   3,9   2,8   2,3   1,8   1,5   3,3   1,5\n\nA diferença, em quantidade de salários mínimos, entre os valores da média e da mediana desses dados é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,0."
+        },
+        {
+          "letra": "B",
+          "texto": "0,1."
+        },
+        {
+          "letra": "C",
+          "texto": "0,2."
+        },
+        {
+          "letra": "D",
+          "texto": "0,3."
+        },
+        {
+          "letra": "E",
+          "texto": "0,4."
+        }
+      ],
+      "gabarito": "C",
+      "comentario": "1) Soma = 27,5 ⇒ média = 27,5/11 = 2,5.\n2) Ordenando: 1,5; 1,5; 1,8; 2,0; 2,3; 2,3; 2,7; 2,8; 3,3; 3,4; 3,9 ⇒ mediana (6º valor) = 2,3.\n3) Diferença: 2,5 − 2,3 = 0,2. Resposta: C.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-33",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 33,
+      "topicos": [
+        {
+          "id": "probabilidade",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Uma variável aleatória discreta X tem função de probabilidade dada por\n\n```\nx       0     1     2     3\np(x)   0,5   0,2   0,1   0,2\n```\n\nA probabilidade de que o valor de X seja maior do que 2 é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10%."
+        },
+        {
+          "letra": "B",
+          "texto": "20%."
+        },
+        {
+          "letra": "C",
+          "texto": "25%."
+        },
+        {
+          "letra": "D",
+          "texto": "30%."
+        },
+        {
+          "letra": "E",
+          "texto": "50%."
+        }
+      ],
+      "gabarito": "B",
+      "comentario": "1) X > 2 só ocorre para X = 3 (2 não entra: a desigualdade é estrita).\n2) P(X > 2) = p(3) = 0,2 = 20%. Resposta: B.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-34",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 34,
+      "topicos": [
+        {
+          "id": "inferencia-regressao",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Uma amostra aleatória de tamanho n = 64 de uma variável aleatória suposta normalmente distribuída com média desconhecida μ e variância 100 foi observada e revelou uma média amostral igual a 44,65.\n\nLembrando que se Z tem distribuição normal padrão,\n\nP[−1,96 < Z < 1,96] = 0,95,\n\no intervalo de 95% de confiança para μ será dado por",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(42,2; 47,1)"
+        },
+        {
+          "letra": "B",
+          "texto": "(41,2; 48,1)"
+        },
+        {
+          "letra": "C",
+          "texto": "(40,2; 49,1)"
+        },
+        {
+          "letra": "D",
+          "texto": "(39,2; 50,1)"
+        },
+        {
+          "letra": "E",
+          "texto": "(38,2; 51,1)"
+        }
+      ],
+      "gabarito": "A",
+      "comentario": "1) Variância conhecida: IC = x̄ ± 1,96 · σ/√n.\n2) σ = 10, √64 = 8 ⇒ erro-padrão = 1,25; margem = 1,96 · 1,25 = 2,45.\n3) 44,65 ± 2,45 = (42,2; 47,1). Resposta: A.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    },
+    {
+      "materia": "logica-estatistica",
+      "id": "fgv-rfb-2023-analista-tributario-35",
+      "prova": "fgv-rfb-2023-analista-tributario",
+      "numero": 35,
+      "topicos": [
+        {
+          "id": "inferencia-regressao",
+          "confianca": 0.95
+        }
+      ],
+      "tipo": "multipla-escolha",
+      "comando": null,
+      "enunciado": "Uma reta de regressão linear simples foi obtida a partir do modelo\n\nY = αX + β + e\n\npelo método de mínimos quadrados usual e mostrou as seguintes estimativas dos coeficientes: a = 3,4 e b = 0,5; além disso, obteve-se um coeficiente de correlação amostral igual a 0,9.\n\nCom base nesses dados, avalie se as afirmativas a seguir estão corretas.\n\nI. A porcentagem da variação total dos dados que é explicada pela regressão é menor do que 60%.\nII. A reta de regressão obtida ajusta bem o modelo.\nIII. O intercepto a = 3,4 mostra que a valor grandes de x correspondem valores grandes de y.\n\nEstá correto o que se afirma em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "II, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "I e III, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I e II, apenas."
+        }
+      ],
+      "gabarito": "B",
+      "comentario": "1) I: R² = r² = 0,81 ⇒ 81% da variação é explicada, não menos de 60% ⇒ errada.\n2) II: r = 0,9 (R² = 0,81) indica bom ajuste ⇒ correta.\n3) III: o intercepto não diz nada sobre a relação crescente entre x e y; quem diz é o sinal da inclinação (ou de r) ⇒ errada.\nResposta: B.",
+      "status": "ativa",
+      "justificativaAnulacao": null,
+      "revisado": false,
+      "secaoProva": "Raciocínio Lógico Matemático e Estatística",
+      "textoBase": null
+    }
+  ]
+}

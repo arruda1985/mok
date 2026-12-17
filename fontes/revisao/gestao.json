@@ -1,0 +1,32 @@
+{
+  "reclassificar": {},
+  "gabarito_suspeito": {
+    "fgv-stn-2024-auditor-ti-transformacao-digital-65": {
+      "atual": "E",
+      "proposto": "?",
+      "motivo": "O gabarito atual é igual ao definitivo da FGV (tipo 1, q.65 = E), então não há erro de transcrição. Pela letra da lei, porém, a afirmativa I está errada: o número do sapato não é dado pessoal sensível (LGPD, art. 5º, II), e pela técnica a resposta seria D (II e III). Sugestão: manter E por ser o gabarito oficial e explicar a divergência no comentário.",
+      "conferido_no_pdf_oficial": true
+    },
+    "fgv-tcego-2024-analista-ti-95": {
+      "atual": "C",
+      "proposto": "?",
+      "motivo": "O gabarito atual é igual ao definitivo (TCE-GO TI tipo 1, q.95 = C). A questão é discutível: o art. 74, §1º da Lei 14.133 veda a preferência por marca específica, e especificação que só uma marca atende não caracteriza, por si só, inexigibilidade. Manter C como oficial; a teoria (contratacao-tic) já registra a ressalva.",
+      "conferido_no_pdf_oficial": true
+    }
+  },
+  "texto_com_problema": {
+    "fgv-tcesc-2026-auditor-ti-81": "Lixo de rodapé no fim da alternativa E: 'AUDITOR FISCAL DE CONTROLE EXTERNO CIÊNCIAS DA COMPUTAÇÃO - DE COMPUTAÇÃO E ENGENHARIA DE SOFTWARE'. O texto correto da E termina em '...lista de tarefas sequenciais no Excel.'",
+    "fgv-tcesc-2026-auditor-ti-94": "Lixo de rodapé no fim da alternativa E: 'AUDITOR FISCAL DE CONTROLE EXTERNO CIÊNCIAS DA COMPUTAÇÃO - DE COMPUTAÇÃO E ENGENHARIA DE SOFTWARE'. O texto correto da E termina em '...sem a necessidade de processos burocráticos de revisão.'",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-35": "Falta quebra de linha no enunciado: '( ) Dispositivos IoT As afirmativas são, respectivamente,'. Deveria haver uma quebra antes de 'As afirmativas são, respectivamente,', como no PDF."
+  },
+  "teoria_corrigida": {
+    "gestao-ti/cobit": "Os fatores de design do COBIT 2019 são 11; o porte da empresa foi incluído e a nota 'contagem a confirmar' foi removida. Na parte do COBIT 7 foram detalhados o fluxo de desenho em 3 passos e os 2 novos fatores de design (fonte: ISACA).",
+    "gestao-ti/governanca-dados": "O DMBOK2 tem 11 áreas de conhecimento (governança + 10). O prazo de 180 dias do Decreto 13.201/2026 está no art. 47 e pode ser prorrogado pela SGD. As revogações do art. 54 foram completadas com o Decreto 11.574/2023. A coordenação da política de dados abertos pela CGU foi marcada 'a confirmar', porque o art. 54, I revoga parte da redação dada pelo Decreto 9.903/2019.",
+    "gestao-ti/iso-20000": "Foi descrito o conteúdo da Amd 1:2024 ('climate action changes': considerar se as mudanças climáticas são relevantes no contexto) e removido o 'a confirmar'.",
+    "gestao-ti/iso-38500": "A nota especulativa sobre a edição 2024 ('comportamento ético') foi trocada pelo fato verificado: a 38500:2024 adotou os princípios da ISO 37000. A lista exata continua 'a confirmar'.",
+    "gestao-ti/peti": "A definição de PDTIC foi confirmada na IN SGD/ME 94/2022, art. 2º, XXV, e o 'a confirmar' foi removido.",
+    "gestao-ti/kanban": "Foi registrada a versão atual do Kanban Guide (v2025.5). Na q.118 do BCB 2024 (Cebraspe), consta que o gabarito preliminar E foi alterado para C após recursos.",
+    "contratacoes-ti/contratacao-tic": "A vigência da regra de dados em ambiente externo foi corrigida para o art. 47 do Decreto 13.201/2026 (prazo prorrogável pela SGD). Os demais pontos foram conferidos sem alteração: IN 94 (arts. 1º, 3º–6º, 8º, 9º, 11, 12, Anexos I e II), Lei 14.133 (arts. 18, 36, 41, 74, 156) e Decreto 12.807/2025 (R$ 130.984,20 / R$ 65.492,11)."
+  },
+  "conferidas": 51
+}

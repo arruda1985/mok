@@ -1,0 +1,9 @@
+{
+  "moeda": "brl",
+  "destaque": "3m",
+  "planos": [
+    { "id": "1m", "nome": "1 mês", "meses": 1, "precoCentavos": 3990 },
+    { "id": "3m", "nome": "3 meses", "meses": 3, "precoCentavos": 9990 },
+    { "id": "6m", "nome": "6 meses", "meses": 6, "precoCentavos": 17990 }
+  ]
+}

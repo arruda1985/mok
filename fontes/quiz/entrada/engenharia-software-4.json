@@ -1,0 +1,535 @@
+[
+ {
+  "id": "fgv-tcepe-2025-analista-ti-66",
+  "topico": "git",
+  "regra": "Fork = cópia do repositório na SUA conta, com permissão de push; branch = ramo dentro do mesmo repositório.",
+  "certa": "Cópia de um repositório para seu namespace, onde você pode fazer push livremente, é um fork.",
+  "erradas": {
+   "A": "Tag marca um ponto específico do histórico.",
+   "B": "Branch é linha de desenvolvimento no mesmo repositório.",
+   "D": "Commit é um registro de alterações.",
+   "E": "GitLab é plataforma, não elemento do Git."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-67",
+  "topico": "devops-cicd",
+  "regra": "Ferramentas de build: Maven, Gradle, Make (Ant, npm). Monitoramento: Nagios, Grafana. Configuração: Puppet.",
+  "certa": "Gradle, Maven e Make compilam, resolvem dependências e empacotam: ferramentas de build.",
+  "erradas": {
+   "B": "Grafana é monitoramento, Trello é planejamento, Vagrant é ambiente de VMs.",
+   "C": "Eclipse e NetBeans são IDEs, git é controle de versão.",
+   "D": "Nagios monitora, Kubernetes orquestra contêineres, Selenium testa.",
+   "E": "Jira é planejamento, Puppet é configuração, VS Code é editor."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-64",
+  "topico": "arquiteturas",
+  "regra": "Microsserviços = autônomos e implantáveis à parte, com escala seletiva; custo: mais complexidade operacional.",
+  "certa": "Microsserviços permitem implantações independentes e graduais e escalar só o que precisa, mas aumentam a complexidade de operação (rede, monitoramento, dados distribuídos).",
+  "erradas": {
+   "A": "Microsserviços preferem banco próprio por serviço, não banco e esquema únicos.",
+   "B": "Testes de integração continuam necessários, até mais.",
+   "C": "A diferença é de implantação e comunicação, não de linguagem ou framework.",
+   "E": "Comunicação em rede ADICIONA latência; não a elimina."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-65",
+  "topico": "testes-software",
+  "regra": "Reexecutar a suíte existente após cada mudança para ver se algo que funcionava quebrou = teste de regressão.",
+  "certa": "A pista é reexecutar os testes já existentes a cada modificação, verificando se o que funcionava continua funcionando: teste de regressão.",
+  "erradas": {
+   "A": "A definição de unitário está certa, mas não é o que a situação descreve.",
+   "C": "A definição de integração está certa, mas o foco aqui é reexecução após mudanças.",
+   "D": "Aceitação valida necessidades do usuário, não reexecução após mudanças.",
+   "E": "Desempenho mede tempo e carga, não regressões funcionais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-66",
+  "topico": "padroes-gof-grasp",
+  "regra": "Avisar vários interessados sobre mudança de estado, sem conhecê-los e com inscrição dinâmica = Observer.",
+  "certa": "O processo (sujeito) notifica automaticamente observadores desconhecidos em tempo de compilação, que podem ser adicionados ou removidos em execução: padrão Observer.",
+  "erradas": {
+   "A": "Singleton garante instância única.",
+   "B": "Adapter converte interfaces.",
+   "D": "Builder constrói objetos complexos passo a passo.",
+   "E": "Facade simplifica o acesso a um subsistema."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-67",
+  "topico": "git",
+  "regra": "merge = commit de mesclagem; rebase = reaplica commits com novos hashes; pull = fetch + merge/rebase.",
+  "certa": "O merge une as linhas com um commit de mesclagem; o rebase reaplica os commits sobre a nova base, gerando novos hashes; o pull faz fetch e depois integra.",
+  "erradas": {
+   "A": "Troca merge e rebase, e o fetch não integra nada.",
+   "B": "Merge não substitui histórico, e pull integra, não só atualiza referências.",
+   "C": "Rebase gera novos hashes, fetch não altera o branch local, e pull integra.",
+   "D": "Com históricos divergentes, o merge cria commit; o rebase muda a ramificação de funcionalidade; fetch ≠ pull."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-68",
+  "topico": "devops-cicd",
+  "regra": "Entrega contínua = sempre pronto para produção, com publicação por decisão manual; implantação contínua = publica sozinho.",
+  "certa": "Versão sempre empacotada e pronta, mas publicada só com autorização do gestor, caracteriza a entrega contínua (continuous delivery).",
+  "erradas": {
+   "A": "Implantação contínua dispensa intervenção humana, mas aqui há aprovação formal.",
+   "C": "Integração contínua não inclui publicar em produção.",
+   "D": "DevOps é cultura e prática, não ferramenta.",
+   "E": "Integrações diárias e testes automatizados não são modelo em cascata."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-100",
+  "topico": "devops-cicd",
+  "regra": "DevOps = colaboração Dev+Ops, automação e CI/CD com ciclos curtos.",
+  "certa": "CI/CD é princípio central do DevOps, pois automatiza integração e entrega e acelera o ciclo.",
+  "erradas": {
+   "B": "DevOps une as equipes; não as separa.",
+   "C": "DevOps não impõe infraestrutura física; usa muito a nuvem.",
+   "D": "DevOps aumenta a colaboração.",
+   "E": "DevOps busca ciclos de lançamento mais curtos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-89",
+  "topico": "rest-graphql",
+  "regra": "REST não tem segurança embutida como o WS-Security do SOAP; depende de HTTPS/TLS no transporte.",
+  "certa": "Ao trocar SOAP (com WS-Security) por REST, a proteção passa a depender da camada de transporte: é preciso configurar HTTPS/TLS.",
+  "erradas": {
+   "A": "REST permite cache, mas não exige armazenar todas as respostas.",
+   "B": "REST aceita JSON, XML e outros formatos; só XML é característica do SOAP.",
+   "D": "REST é stateless: não considera solicitações anteriores.",
+   "E": "WSDL é para serviços SOAP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-94",
+  "topico": "python-java",
+  "regra": "Spring Boot: starter Redis usa Lettuce por padrão (não Jedis); apps web têm servidor embutido.",
+  "certa": "F: o starter de Redis usa Lettuce. V: toda app web Spring Boot tem servidor embutido. A banca considerou F a 3ª, embora a documentação diga que @RestController renderiza JSON por padrão com Jackson2 no classpath.",
+  "erradas": {
+   "A": "Marca a 3ª como verdadeira; a banca a considerou falsa.",
+   "B": "O starter Redis usa Lettuce, não Jedis.",
+   "C": "O servidor embutido existe em toda app web Spring Boot.",
+   "E": "Erra a 1ª (Lettuce) e a 2ª (servidor embutido)."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-98",
+  "topico": "arquiteturas",
+  "regra": "PU: Concepção = escopo e requisitos de alto nível; Elaboração = arquitetura; Construção = implementar; Transição = implantar.",
+  "certa": "II (transição = disponibilizar aos usuários) e III (construção = implementar e integrar) estão certas. I descreve a Concepção, não a Elaboração.",
+  "erradas": {
+   "A": "A I é falsa: escopo inicial é da Concepção.",
+   "B": "Omite a II, também correta.",
+   "C": "Inclui a I, falsa.",
+   "E": "A I é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-99",
+  "topico": "metricas-pontos-funcao",
+  "regra": "A banca tratou 'deflator' como ajuste do total de PF pelas características gerais do sistema (fator de ajuste).",
+  "certa": "Para a banca, deflatores ajustam o total de pontos de função conforme as características gerais do sistema. No uso brasileiro (SISP), 'deflator' é o percentual aplicado em manutenções, o que torna a questão discutível.",
+  "erradas": {
+   "A": "Deflatores não avaliam desempenho do sistema.",
+   "C": "Converter PF em esforço usa produtividade (horas/PF), não deflator.",
+   "D": "A complexidade das transações vem de DERs e ALRs, não de deflatores.",
+   "E": "Registros lógicos referenciados não medem reuso de código."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-53",
+  "topico": "metricas-pontos-funcao",
+  "regra": "APF: processo que recebe dados de fora e mantém dados/altera comportamento = Entrada Externa; poucos dados = baixa.",
+  "certa": "Gravar a opção de autorização (consultada por outras aplicações) e coletar a localização são processos que recebem dados de fora da fronteira e os mantêm: duas EE, ambas simples (complexidade baixa).",
+  "erradas": {
+   "A": "Os processos envolvem poucos dados e arquivos; não são média nem alta.",
+   "B": "Coletar a localização recebe dado de fora; não é consulta.",
+   "C": "Registrar a autorização é entrada, e as complexidades são baixas.",
+   "E": "Ambos recebem dados de fora e os mantêm; não são consultas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-55",
+  "topico": "ux-ui",
+  "regra": "Usabilidade mobile: modais só para o essencial (avisos, prevenção/correção de erros); pouco texto; botões adequados.",
+  "certa": "Modais interrompem o fluxo, então devem ser reservados para avisos importantes e para prevenir ou corrigir erros, exatamente o que a alternativa diz.",
+  "erradas": {
+   "B": "Conteúdo não deve depender só de pesquisa; a navegação deve dar acesso direto.",
+   "C": "Grandes blocos de texto prejudicam a usabilidade móvel.",
+   "D": "Rolagem não deixa o conteúdo 'em uma mesma tela'; a justificativa é contraditória.",
+   "E": "Botões gigantes de largura total e fonte maior que o resto não são regra de usabilidade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-56",
+  "topico": "git",
+  "regra": "Gerência de configuração (Sommerville): gerência de mudanças, de versões, construção do sistema e de releases.",
+  "certa": "Gerência de mudanças acompanha as solicitações de clientes e desenvolvedores, avaliando custos e impactos antes de aprovar.",
+  "erradas": {
+   "A": "Baselines não são versionadas 'para controlar branching e merging'; mistura conceitos.",
+   "B": "A gerência de versões cuida do repositório compartilhado, não das áreas privadas.",
+   "C": "Release é versão entregue ao cliente, não itens agrupados em um branch.",
+   "E": "Tags marcam versões; evitar interferência entre desenvolvedores é papel da gerência de versões."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-58",
+  "topico": "programacao-fundamentos",
+  "regra": "WeakSet = coleção de objetos únicos com referência fraca (o coletor de lixo pode removê-los).",
+  "certa": "Valores únicos, só objetos e passíveis de coleta de lixo descrevem o WeakSet, ideal para marcar objetos já processados.",
+  "erradas": {
+   "A": "Map guarda pares chave-valor com referências fortes; não deixa o GC coletar.",
+   "B": "Symbol é tipo primitivo, não coleção.",
+   "D": "SharedArrayBuffer é buffer de memória compartilhada.",
+   "E": "Uint8ClampedArray é array tipado de bytes."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-59",
+  "topico": "frameworks-front-end",
+  "regra": "useLayoutEffect roda após o DOM mudar e ANTES da pintura; useEffect roda depois da pintura.",
+  "certa": "useLayoutEffect executa de forma síncrona após a renderização e antes de o navegador pintar a tela, garantindo o requisito.",
+  "erradas": {
+   "A": "useEffect roda depois da pintura, sem garantia de ser antes.",
+   "B": "useTransition marca atualizações como não urgentes.",
+   "D": "useDeferredValue adia a atualização de um valor.",
+   "E": "useImperativeHandle personaliza o que a ref expõe ao componente pai."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-60",
+  "topico": "python-java",
+  "regra": "Spring Boot como WAR em servidor externo: classe principal estende SpringBootServletInitializer.",
+  "certa": "Estender SpringBootServletInitializer permite implantar a app em servidor de aplicação existente, mantendo a execução standalone pelo main.",
+  "erradas": {
+   "A": "spring-boot-starter-tomcat é dependência, não classe a estender.",
+   "C": "spring-boot-starter-undertow é dependência de servidor embutido.",
+   "D": "ServletContextInitializerBeans é classe interna, não base da aplicação.",
+   "E": "SpringServletContainerInitializer é do Spring MVC e não é estendida pela app."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-61",
+  "topico": "frameworks-front-end",
+  "regra": "React Native traz fetch embutido, baseado em Promises; axios é biblioteca de terceiros.",
+  "certa": "A API embutida no React Native para requisições de rede baseada em Promises é a Fetch API.",
+  "erradas": {
+   "A": "axios é biblioteca externa, não embutida.",
+   "C": "frisbee é biblioteca externa.",
+   "D": "WebSocket é canal bidirecional, não transferência por Promises.",
+   "E": "XMLHttpRequest existe, mas é baseado em eventos/callbacks, não Promises."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-63",
+  "topico": "git",
+  "regra": "Fast-forward = só avança o ponteiro; histórico linear, sem commit novo; exige origem atualizada com o destino.",
+  "certa": "No fast-forward o destino passa a apontar para o último commit da origem (mesmo hash), sem commit de merge, mantendo o histórico linear. Exige origem atualizada.",
+  "erradas": {
+   "A": "Merge commit cria um commit novo, com hash diferente.",
+   "B": "Three-way merge cria commit de mesclagem.",
+   "C": "Squash junta os commits em um novo, mudando quantidade e hash.",
+   "E": "Semi-linear também cria commit de merge."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-64",
+  "topico": "devops-cicd",
+  "regra": "GitLab CI: dependencies lista de quais jobs baixar artefatos; needs define ordem de execução (DAG).",
+  "certa": "A subseção dependencies define de quais jobs anteriores o job baixa artefatos; listar só A e B evita baixar artefatos desnecessários.",
+  "erradas": {
+   "A": "needs define dependências de execução (DAG); a banca quer a lista de artefatos, dependencies.",
+   "B": "inherit controla herança de padrões e variáveis.",
+   "C": "extends reaproveita configuração de outro job.",
+   "D": "artifacts define o que o próprio job produz, não de onde obter."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-66",
+  "topico": "padroes-gof-grasp",
+  "regra": "Flyweight (estrutural) = compartilha estado comum entre muitos objetos para economizar memória.",
+  "certa": "Muitos objetos com dados repetidos e otimização de memória pelo compartilhamento de atributos comuns é o Flyweight.",
+  "erradas": {
+   "A": "Proxy controla o acesso a outro objeto.",
+   "B": "Bridge separa abstração de implementação.",
+   "C": "Facade simplifica o acesso a um subsistema.",
+   "E": "Composite organiza objetos em árvore parte-todo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-67",
+  "topico": "arquiteturas",
+  "regra": "DDD: dependência mútua com equipes cooperando e alinhando necessidades = Partnership.",
+  "certa": "Na parceria, dois contextos dependem um do outro e as equipes coordenam juntas, alinhando necessidades: exatamente o caso Patrimonial-Financeiro.",
+  "erradas": {
+   "A": "Conformist: o downstream se adapta ao modelo do upstream sem negociar.",
+   "C": "Shared kernel: compartilhar parte do modelo/código.",
+   "D": "Camada anticorrupção traduz e isola o modelo externo.",
+   "E": "Cliente-fornecedor é dependência de mão única (upstream/downstream)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-68",
+  "topico": "arquiteturas",
+  "regra": "Hexagonal: novo front-end que aciona a aplicação por uma porta existente = novo adaptador primário.",
+  "certa": "O novo front-end aciona o núcleo pela mesma API (porta primária existente), coexistindo com o antigo: é um adaptador primário adicional.",
+  "erradas": {
+   "A": "Não foi criada nova aplicação; o núcleo é o mesmo.",
+   "B": "Não houve nova porta; ele usa a API existente.",
+   "C": "Porta secundária é o que a aplicação usa para sair (banco, serviços).",
+   "E": "Adaptador secundário implementa a saída da aplicação, não o lado do usuário."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-69",
+  "topico": "padroes-gof-grasp",
+  "regra": "Builder = métodos que montam etapas de um objeto complexo, combináveis para gerar variações.",
+  "certa": "Métodos para cada elemento da configuração, combinados para gerar conectores personalizados, são a construção passo a passo do Builder.",
+  "erradas": {
+   "A": "Singleton garante instância única.",
+   "B": "Mediator centraliza a comunicação entre objetos.",
+   "D": "Observer notifica dependentes de mudanças.",
+   "E": "Chain of Responsibility passa requisições por uma cadeia de tratadores."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-70",
+  "topico": "padroes-gof-grasp",
+  "regra": "GRASP Information Expert: dê a responsabilidade à classe que tem a informação para cumpri-la.",
+  "certa": "ItemCesta tem quantidade e produto, então calcula o total do item; Cesta tem os itens, então calcula o total da compra. É o Especialista na Informação.",
+  "erradas": {
+   "B": "Creator define quem cria objetos.",
+   "C": "Pure Fabrication cria classe artificial fora do domínio.",
+   "D": "Controller recebe e coordena eventos do sistema.",
+   "E": "Polimorfismo trata variações de comportamento por tipo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-71",
+  "topico": "arquiteturas",
+  "regra": "Mensageria: ponto a ponto = fila com um consumidor; pub/sub = tópico com vários assinantes; desacopla serviços.",
+  "certa": "No publish-subscribe define-se um tópico onde os assinantes consomem as mensagens de forma assíncrona.",
+  "erradas": {
+   "A": "Ponto a ponto entrega cada mensagem a um único consumidor.",
+   "B": "O broker guarda as mensagens; o consumidor pode estar inativo.",
+   "C": "PAC (Presentation-Abstraction-Control) é padrão de interface, não de mensageria.",
+   "E": "Mensageria reduz o acoplamento."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-72",
+  "topico": "web-services",
+  "regra": "WSDL + transporte variado (JMS, SMTP, HTTP) = serviço SOAP.",
+  "certa": "WSDL descreve serviços SOAP, que podem usar JMS como transporte.",
+  "erradas": {
+   "A": "REST não usa WSDL e se apoia em HTTP.",
+   "B": "GraphQL usa schema próprio, não WSDL.",
+   "C": "gRPC usa Protocol Buffers sobre HTTP/2.",
+   "D": "WebSocket é protocolo de comunicação bidirecional, sem WSDL."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-61",
+  "topico": "metricas-pontos-funcao",
+  "regra": "APF Estimada (NESMA): funções de dados = complexidade baixa; funções de transação = média.",
+  "certa": "Na contagem estimada, todos os grupos de dados (ALI e AIE) são considerados de complexidade baixa.",
+  "erradas": {
+   "A": "Fronteira não tem complexidade.",
+   "B": "Transações são consideradas de complexidade média, não baixa.",
+   "C": "Funções de dados são baixas, não médias.",
+   "D": "Funções de transação são médias, não baixas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-63",
+  "topico": "metricas-pontos-funcao",
+  "regra": "APF: entidade dependente (alíquota só existe com tributo) não é ALI próprio; vira subgrupo (RET) do ALI tributo.",
+  "certa": "A banca considerou alíquota parte do mesmo grupo lógico de tributo (um ALI com dois RETs). Assim contou três EE (incluir, alterar, excluir) e uma CE (consultar).",
+  "erradas": {
+   "B": "Conta alíquota como funcionalidade independente, mas ela depende de tributo.",
+   "C": "A consulta foi contada uma vez só, pelo mesmo grupo lógico.",
+   "D": "Alíquota não forma um segundo ALI, por ser dependente de tributo.",
+   "E": "Há um único ALI (tributo com alíquota como subgrupo), não dois."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-66",
+  "topico": "programacao-fundamentos",
+  "regra": "JSON: array = lista entre colchetes [ ].",
+  "certa": "'cadastro': ['Joao', 'Ana', 'Pedro'] contém um array, lista de valores entre colchetes.",
+  "erradas": {
+   "A": "Só um par com valor booleano.",
+   "B": "Só um par com valor string.",
+   "C": "Só um par com valor null.",
+   "E": "Objeto aninhado, não array."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-72",
+  "topico": "uml",
+  "regra": "Diagrama de perfil (UML) = estende o metamodelo para um domínio com estereótipos, valores marcados e restrições.",
+  "certa": "Adaptar o metamodelo UML a um domínio, customizando estereótipos e restrições, é o propósito do diagrama de perfil.",
+  "erradas": {
+   "B": "Diagrama de pacotes organiza elementos em pacotes e suas dependências.",
+   "C": "Diagrama de implantação mostra a distribuição física em nós de hardware.",
+   "D": "Diagrama de componentes mostra componentes e suas interfaces.",
+   "E": "Estrutura composta mostra a estrutura interna de uma classe."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-73",
+  "topico": "uml",
+  "regra": "PU: modelo de projeto (realização física dos casos de uso) é feito sobretudo na Elaboração e na Construção.",
+  "certa": "O modelo de projeto começa na Elaboração, com a arquitetura, e é concluído na Construção, quando o restante do sistema é projetado e implementado.",
+  "erradas": {
+   "A": "Na Concepção o foco é escopo e viabilidade, com pouco projeto.",
+   "C": "Na Transição o foco é implantar, não projetar.",
+   "D": "Transição e Concepção são as fases com menos trabalho de projeto.",
+   "E": "A Transição não produz o modelo de projeto."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-74",
+  "topico": "ux-ui",
+  "regra": "Avaliação heurística = especialistas inspecionam a interface contra princípios de usabilidade reconhecidos (heurísticas de Nielsen).",
+  "certa": "Examinar todos os elementos da interface para verificar conformidade com princípios de usabilidade reconhecidos é a avaliação heurística.",
+  "erradas": {
+   "A": "Análise de tarefas estuda como usuários realizam tarefas, não conformidade com princípios.",
+   "B": "Percurso cognitivo simula passo a passo o raciocínio do usuário numa tarefa.",
+   "C": "Percurso pluralista reúne usuários, desenvolvedores e especialistas percorrendo cenários juntos.",
+   "E": "Inspeção semiótica analisa a comunicação designer-usuário pelos signos da interface."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-1",
+  "topico": "frameworks-front-end",
+  "regra": "Página responsiva = <meta name='viewport' content='width=device-width, initial-scale=1.0'>.",
+  "certa": "A meta viewport com width=device-width ajusta a largura à tela do dispositivo, e initial-scale=1.0 define o zoom inicial.",
+  "erradas": {
+   "A": "name='responsive' não existe; o nome correto é viewport.",
+   "C": "'responsive' não é valor válido para content.",
+   "D": "A largura usa device-width, e initial-scale é número (1.0), não percentual.",
+   "E": "name='responsive' não existe, e os valores estão errados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-2",
+  "topico": "frameworks-front-end",
+  "regra": "CSS: 'div > p' = filhos diretos; 'div p' = descendentes em qualquer nível.",
+  "certa": "O combinador > pega só filhos diretos; o espaço pega qualquer descendente, em qualquer nível de aninhamento.",
+  "erradas": {
+   "B": "> seleciona filhos, não irmãos.",
+   "C": "'div p' pega descendentes em qualquer nível, não só filhos diretos.",
+   "D": "Inverte as definições dos dois seletores.",
+   "E": "'div > p' restringe aos filhos diretos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-3",
+  "topico": "testes-software",
+  "regra": "Teste de integração = verifica se as partes do sistema conversam e funcionam juntas.",
+  "certa": "Garantir que partes do sistema dialoguem e funcionem corretamente em conjunto é o teste de integração.",
+  "erradas": {
+   "A": "Regressão verifica se mudanças quebraram o que já funcionava.",
+   "B": "Aceitação valida o sistema com o cliente/usuário.",
+   "D": "Validação verifica se o produto atende às necessidades do usuário.",
+   "E": "Unitário testa partes isoladas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-6",
+  "topico": "rest-graphql",
+  "regra": "REST: erro do cliente = 4xx, erro do servidor = 5xx, com mensagem no corpo; nunca 200/202 para erro.",
+  "certa": "II (400 para requisição inválida) e III (500 para falha do servidor), ambos com mensagem no corpo, usam corretamente os códigos HTTP de erro.",
+  "erradas": {
+   "A": "I é errada: 200 OK indica sucesso, não erro.",
+   "C": "IV é errada: 200 OK com erro no cabeçalho mascara a falha.",
+   "D": "IV e V usam códigos de sucesso (200, 202) para erro.",
+   "E": "I, IV e V usam códigos de sucesso para erros."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-8",
+  "topico": "programacao-fundamentos",
+  "regra": "Objetos em JS são passados por referência: alterar obj no forEach altera a, b e c.",
+  "certa": "O array guarda referências aos mesmos objetos; obj.x += 1 altera a.x, b.x e c.x, que passam a 2, 3 e 4.",
+  "erradas": {
+   "A": "Ignora que o forEach altera os objetos originais por referência.",
+   "C": "Cada objeto é incrementado só uma vez.",
+   "D": "console.log com três argumentos imprime valores, não array, e os valores mudaram.",
+   "E": "Os valores estão certos, mas não são impressos como array."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-9",
+  "topico": "frameworks-front-end",
+  "regra": "Grid do Bootstrap: container > row > col-*.",
+  "certa": "O grid responsivo do Bootstrap usa .container como envoltório, .row para as linhas e .col-* para as colunas.",
+  "erradas": {
+   "A": "Omite o container, que a banca considerou parte da estrutura correta.",
+   "B": "Não existe classe 'grid' com 'row-*' no grid do Bootstrap.",
+   "C": "Não existe classe 'responsive' para o grid.",
+   "D": "Não existem classes 'grid-*' para linhas no Bootstrap."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-10",
+  "topico": "python-java",
+  "regra": "Funções compostas: resolva de dentro para fora, foo primeiro e depois bar.",
+  "certa": "foo(2) = 3; bar(2) = foo(2) * 2 = 3 * 2 = 6.",
+  "erradas": {
+   "A": "5 seria 2*2+1, invertendo a ordem das operações.",
+   "C": "8 não resulta de (2+1)*2.",
+   "D": "9 não resulta de (2+1)*2.",
+   "E": "10 não resulta de (2+1)*2."
+  },
+  "discutivel": false
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "fgv-tcees-2023-auditor-ti-79",
+  "topico": "aprendizado-maquina",
+  "regra": "Matriz de confusão dá acurácia, precisão, recall e F1. AUC exige scores/probabilidades em vários limiares.",
+  "certa": "Com VP, VN, FP e FN calcula-se o F1-score. A AUC precisa da curva ROC, construída com as probabilidades do modelo, que a matriz não traz.",
+  "erradas": {
+   "A": "Recall = VP/(VP+FN) sai da matriz.",
+   "B": "Precisão = VP/(VP+FP) sai da matriz.",
+   "C": "F1 é calculado com precisão e recall, ambos da matriz.",
+   "E": "AUC não sai da matriz; acurácia sai."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-80",
+  "topico": "aprendizado-maquina",
+  "regra": "Ótimo nos testes/treino e ruim no mundo real = overfitting (não generaliza).",
+  "certa": "Desempenho alto nos testes e queda forte em dados reais indica modelo superajustado aos exemplos de treino, sem generalização.",
+  "erradas": {
+   "A": "Underfitting daria desempenho ruim já nos testes.",
+   "C": "Undersampling é técnica de balanceamento, não explica a queda.",
+   "D": "Oversampling também é técnica de balanceamento, não 'excesso de exemplos'.",
+   "E": "Outliers não explicam queda geral e sistemática do desempenho."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-49",
+  "topico": "aprendizado-maquina",
+  "regra": "Dados faltantes: média, moda, interpolação, KNN e valor aleatório são métodos de imputação.",
+  "certa": "Média, moda, interpolação, KNN e valor aleatório são todos formas de preencher atributos não preenchidos.",
+  "erradas": {
+   "A": "Há outros tipos (áudio, categóricos), e interpolação não transforma tudo em contínuo.",
+   "C": "A estratificação é recomendada inclusive com k = 10.",
+   "D": "Leave-one-out é caríssimo e evitado em redes profundas.",
+   "E": "Validação ajusta hiperparâmetros; não confirma máximo/mínimo global."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-50",
+  "topico": "aprendizado-maquina",
+  "regra": "No PCA, autovalor = variância explicada. Dois autovalores iguais = 50% cada; descartar um perde 50%.",
+  "certa": "Autovalores iguais significam que cada componente explica metade da variância. Reduzir para uma dimensão perde 50% da informação: resultado ruim.",
+  "erradas": {
+   "A": "As dimensões são igualmente importantes, e o resultado é ruim.",
+   "B": "O motivo não é 'dimensões iguais', e sim perder 50% da variância.",
+   "C": "Perde-se 50%, não 100%.",
+   "E": "As dimensões são igualmente importantes, e o resultado é ruim."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-51",
+  "topico": "deep-learning",
+  "regra": "Assinale a INCORRETA. Regularização (L1 ou L2) sempre entra para MINIMIZAR a função de custo.",
+  "certa": "E é a incorreta: L1 zera pesos pequenos e L2 mantém os pesos pequenos, mas ambas minimizam a função de custo, não a maximizam.",
+  "erradas": {
+   "A": "Correta para a banca: o gradiente aponta a direção de descida na função de custo.",
+   "B": "Correta: regularização soma um termo ao custo e favorece pesos pequenos.",
+   "C": "Correta para a banca: momento acumula atualizações anteriores, estabiliza e acelera em regiões planas.",
+   "D": "Correta para a banca: Adam usa média exponencial dos gradientes, com objetivo análogo ao momento."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-52",
+  "topico": "tipos-aprendizado",
+  "regra": "K-means: atribua cada ponto ao centro mais próximo e recalcule cada centro como média do grupo.",
+  "certa": "x2, x5 ficam mais perto de x1; x3, x6 mais perto de x4. G1 = {x1, x2, x5} → média (2,3,4). G2 = {x3, x4, x6} → média (8,6,2).",
+  "erradas": {
+   "A": "x3 está muito mais perto de x4 (dist² 9) que de x1 (77).",
+   "B": "Foram dados 2 centros iniciais; não há 3 grupos.",
+   "D": "x3 vai para o grupo de x4 e x5 para o de x1.",
+   "E": "x1 e x4 são os próprios centros e não podem ficar no mesmo grupo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-54",
+  "topico": "aprendizado-maquina",
+  "regra": "Minkowski é DISTÂNCIA, não distribuição. Anomalias: fraude, intrusão, saúde; métodos por densidade, clusters, RNN, bayesianas, HMM.",
+  "certa": "I, II e IV corretos: exemplos e métodos de detecção de anomalias estão certos, e precisão, sensibilidade e F1 avaliam esses métodos. III é falso: 'distribuição de Minkowski' não existe; Minkowski é métrica de distância.",
+  "erradas": {
+   "A": "Omite o IV, também correto.",
+   "B": "Inclui o III, falso, e omite I e IV.",
+   "C": "Inclui o III, que cita a inexistente 'distribuição de Minkowski'.",
+   "E": "Inclui o III, falso, e omite o II, correto."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-55",
+  "topico": "deep-learning",
+  "regra": "Fine-tuning = parte do modelo pré-treinado e atualiza todos os parâmetros. CNN: primeiras camadas = baixo nível; últimas = alto nível.",
+  "certa": "No ajuste fino, inicia-se com o modelo pré-treinado e atualizam-se todos os parâmetros para a nova tarefa, praticamente retreinando a rede.",
+  "erradas": {
+   "A": "Transferência exige atenção ao formato e tipo dos dados de entrada.",
+   "C": "CNN depende de estrutura espacial; vetores simples de features perdem essa estrutura.",
+   "D": "Inverteu: primeiras camadas pegam bordas e linhas; as últimas, detalhes de alto nível.",
+   "E": "Pooling reduz dimensão/resumo espacial; não extrai características mais detalhadas."
+  },
+  "discutivel": false
+ }
+]

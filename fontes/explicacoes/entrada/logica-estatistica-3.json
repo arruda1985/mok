@@ -1,0 +1,254 @@
+[
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-18",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Duas estradas ligam as cidades A e B. As estradas se entrecruzam entre A e B em 5 pontos diferentes, onde se pode passar de uma a outra.\n\nO número de modos que se pode ir de A a B, avançando sempre e mudando de estrada 3 vezes, é igual a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "10;"
+   },
+   {
+    "letra": "B",
+    "texto": "15;"
+   },
+   {
+    "letra": "C",
+    "texto": "20;"
+   },
+   {
+    "letra": "D",
+    "texto": "25;"
+   },
+   {
+    "letra": "E",
+    "texto": "30."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-19",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Marcelo deseja construir um depósito na forma de um cubo de lado igual a 3m. Ele dispõe de tijolos de formato cúbico, com arestas iguais a 20cm. Todas as 6 paredes, incluindo o teto e o chão, deverão ser completamente fechadas. Assim, cada parede terá 20cm de espessura.\n\nO número de tijolos que Marcelo deverá usar é igual a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1350;"
+   },
+   {
+    "letra": "B",
+    "texto": "1242;"
+   },
+   {
+    "letra": "C",
+    "texto": "1236;"
+   },
+   {
+    "letra": "D",
+    "texto": "1178;"
+   },
+   {
+    "letra": "E",
+    "texto": "1170."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-20",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Escrito na forma decimal, a quantidade de algarismos do número 2³⁰ é igual a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "7;"
+   },
+   {
+    "letra": "B",
+    "texto": "8;"
+   },
+   {
+    "letra": "C",
+    "texto": "9;"
+   },
+   {
+    "letra": "D",
+    "texto": "10;"
+   },
+   {
+    "letra": "E",
+    "texto": "11."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-74",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE SP contratou a empresa DataAnalysis para analisar as características dos candidatos que estão participando do seu concurso. Para realizar o pré-processamento dos dados, a DataAnalysis coletou e classificou as seguintes informações das variáveis relacionadas aos candidatos:\n\n• Profissão do candidato\n• Nome completo do candidato\n• Número de anos de experiência profissional\n• Idade do candidato, considerando ano e meses\n• Nível de escolaridade (Ensino Médio, Graduação, Pós-Graduação)\n\nA variável classificada como qualitativa ordinal pela empresa DataAnalysis foi:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Profissão do candidato;"
+   },
+   {
+    "letra": "B",
+    "texto": "Nome completo do candidato;"
+   },
+   {
+    "letra": "C",
+    "texto": "Número de anos de experiência profissional;"
+   },
+   {
+    "letra": "D",
+    "texto": "Idade do candidato, considerando ano e meses;"
+   },
+   {
+    "letra": "E",
+    "texto": "Nível de escolaridade (Ensino Médio, Graduação, Pós-Graduação)."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-75",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O agente de fiscalização João está analisando um conjunto de dados que representa o salário mensal de funcionários de uma empresa. João utilizará o Diagrama de Boxplot para identificar a presença de outliers nos dados. As estatísticas resumidas para os dados são as seguintes:\n\n• Valor mínimo: R$ 1.200,00\n• Primeiro quartil (Q1): R$ 2.500,00\n• Mediana (Q2): R$ 3.200,00\n• Terceiro quartil (Q3): R$ 4.800,00\n• Valor máximo: R$ 10.000,00\n\nEm relação à identificação de outliers usando o Diagrama de Boxplot, pode-se afirmar que serão considerados outliers:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "valores abaixo de R$ 2.500,00;"
+   },
+   {
+    "letra": "B",
+    "texto": "valores acima de R$ 4.800,00;"
+   },
+   {
+    "letra": "C",
+    "texto": "valores entre R$ 2.500,00 e R$ 4.800,00;"
+   },
+   {
+    "letra": "D",
+    "texto": "valores acima de Q1 - 1,5 * (Q3 - Q1) ou abaixo de Q3 + 1,5 * (Q3 - Q1);"
+   },
+   {
+    "letra": "E",
+    "texto": "valores abaixo de Q1 - 1,5 * (Q3 - Q1) ou acima de Q3 + 1,5 * (Q3 - Q1)."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-27",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que observamos a seguinte amostra de quantidade de anos de estudo de adultos: 7, 13, 9, 10, 6, 4, 13, 9, 10, 9.\n\nA diferença entre a média e a moda dessa amostra é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "-2;"
+   },
+   {
+    "letra": "B",
+    "texto": "-1;"
+   },
+   {
+    "letra": "C",
+    "texto": "0;"
+   },
+   {
+    "letra": "D",
+    "texto": "1;"
+   },
+   {
+    "letra": "E",
+    "texto": "2."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-28",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A seguinte amostra de acidentes de trânsito em um mês foi observada: 9, 15, 15, 11, 13, 16, 15, 13, 16, 18, 9.\n\nNesse caso, é correto afirmar, a respeito das principais medidas de tendência central desse conjunto, que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a média é igual a 15;"
+   },
+   {
+    "letra": "B",
+    "texto": "o valor da média é menor do que o da mediana;"
+   },
+   {
+    "letra": "C",
+    "texto": "o valor da mediana é duas unidades maior do que o da média;"
+   },
+   {
+    "letra": "D",
+    "texto": "se uma nova medida, igual a 20, for incorporada à amostra, a diferença entre média e mediana deve aumentar;"
+   },
+   {
+    "letra": "E",
+    "texto": "se uma nova medida, igual a 20, for incorporada à amostra, os valores da média e da mediana permanecerão iguais."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ }
+]

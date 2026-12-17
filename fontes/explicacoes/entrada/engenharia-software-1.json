@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "bcb2024-ti-72",
+  "topicos": [
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que diz respeito à arquitetura de sistemas web, julgue os itens a seguir.",
+  "enunciado": "No WebSocket, utiliza-se um fluxo de bytes no lugar de um fluxo de mensagens para fornecer comunicações completas em uma conexão TCP.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-73",
+  "topicos": [
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que diz respeito à arquitetura de sistemas web, julgue os itens a seguir.",
+  "enunciado": "Com o balanceamento de carga no modo espera ativa, uma instância do controlador de entrega de aplicações é colocada online quando houver falha no nó principal.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-74",
+  "topicos": [
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que diz respeito à arquitetura de sistemas web, julgue os itens a seguir.",
+  "enunciado": "No HTTP/2, são utilizadas conexões persistentes para o atendimento a diversas solicitações em sequência, ao passo que, no HTTP/1, as conexões atendem a várias solicitações simultâneas.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-75",
+  "topicos": [
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que diz respeito à arquitetura de sistemas web, julgue os itens a seguir.",
+  "enunciado": "No gRPC, o protocolo de transporte utilizado é o HTTP/2.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-76",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Acerca dos princípios e das práticas de DevOps e DevSecOps, integração e entrega contínuas, julgue os seguintes itens.",
+  "enunciado": "A realização de testes no DevSecOps apoia-se no uso de ferramentas de teste dinâmico de segurança de aplicativos (DAST) com base nas recomendações do OWASP.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-77",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Acerca dos princípios e das práticas de DevOps e DevSecOps, integração e entrega contínuas, julgue os seguintes itens.",
+  "enunciado": "Integração, entrega e implementação contínuas e com segurança em todo o ciclo de vida do desenvolvimento de software são os princípios básicos do DevOps.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-78",
+  "topicos": [
+   {
+    "id": "desenvolvimento-seguro",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que se refere a técnicas de desenvolvimento seguro, julgue os itens que se seguem.",
+  "enunciado": "A redução de velocidade de resposta do servidor é uma forma de prevenção de ataques como o que causa o erro HTTP 429.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-79",
+  "topicos": [
+   {
+    "id": "desenvolvimento-seguro",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que se refere a técnicas de desenvolvimento seguro, julgue os itens que se seguem.",
+  "enunciado": "XSS (Cross-site scripting) e entidades externas de XML são exemplos de controles e boas práticas para o desenvolvimento seguro.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-80",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsequentes, acerca de testes de software.",
+  "enunciado": "No BDD, os nomes dos métodos de testes não são códigos, mas frases com significado real, a exemplo das histórias de usuários.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-81",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsequentes, acerca de testes de software.",
+  "enunciado": "O TDD (test driven development) é um tipo de teste unitário em que a especificação de teste é escrita logo após o código para validar o comportamento desejado.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-82",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A área de tecnologia da informação e comunicação (TIC) do Banco Central do Brasil (BCB) necessita disponibilizar determinado aplicativo para transações digitais que o BCB vem desenvolvendo, utilizando contêineres no Kubernetes junto ao seu provedor de nuvem. Existe o requisito de que essa aplicação seja gerida no modo serverless.\n\nTendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+  "enunciado": "Na orquestração de serviços em cluster kubernetes, um pod sempre será executado em um nó, ainda que seja em uma máquina física.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-83",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A área de tecnologia da informação e comunicação (TIC) do Banco Central do Brasil (BCB) necessita disponibilizar determinado aplicativo para transações digitais que o BCB vem desenvolvendo, utilizando contêineres no Kubernetes junto ao seu provedor de nuvem. Existe o requisito de que essa aplicação seja gerida no modo serverless.\n\nTendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+  "enunciado": "No caso hipotético em tela, a área de TIC deve dimensionar a quantidade de pods de acordo com a demanda esperada, uma vez que os pods nesse modo são o ponto focal para avaliação de performance. Isso se deve ao fato de que, ao se utilizar o Kubernetes no modo serverless, cada pod gerencia os kubelets e os contêineres que estiverem contidos nos nós do cluster.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-84",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A área de tecnologia da informação e comunicação (TIC) do Banco Central do Brasil (BCB) necessita disponibilizar determinado aplicativo para transações digitais que o BCB vem desenvolvendo, utilizando contêineres no Kubernetes junto ao seu provedor de nuvem. Existe o requisito de que essa aplicação seja gerida no modo serverless.\n\nTendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+  "enunciado": "Na situação em apreço, se a equipe de TIC estiver usando o modelo serverless, não haverá necessidade de o BCB gerenciar servidores, uma vez que, nesse caso, cabe ao provedor de nuvem gerenciar a infraestrutura da nuvem e escalar as aplicações, dimensionando e gerenciando automaticamente a infraestrutura necessária para executar o código.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-85",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A área de tecnologia da informação e comunicação (TIC) do Banco Central do Brasil (BCB) necessita disponibilizar determinado aplicativo para transações digitais que o BCB vem desenvolvendo, utilizando contêineres no Kubernetes junto ao seu provedor de nuvem. Existe o requisito de que essa aplicação seja gerida no modo serverless.\n\nTendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+  "enunciado": "No cenário em questão, sendo utilizado o modelo serverless, os desenvolvedores têm acesso, no BaaS (backend as a service), a serviços e aplicações de terceiros, tais como serviços de autenticação, banco de dados e criptografia, que podem ser acionados por meio de APIs.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-86",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A área de tecnologia da informação e comunicação (TIC) do Banco Central do Brasil (BCB) necessita disponibilizar determinado aplicativo para transações digitais que o BCB vem desenvolvendo, utilizando contêineres no Kubernetes junto ao seu provedor de nuvem. Existe o requisito de que essa aplicação seja gerida no modo serverless.\n\nTendo como referência a situação hipotética apresentada, julgue os próximos itens, relativos a microsserviços e serverless.",
+  "enunciado": "No modelo FaaS (function as a service), os recursos de computação necessários para executar a lógica do aplicativo em resposta às solicitações são executados de forma orientada a eventos em contêineres stateless, totalmente gerenciados pelo provedor de serviços de nuvem.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-87",
+  "topicos": [
+   {
+    "id": "programacao-assincrona",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que se refere a programação assíncrona, UX design e UI design, julgue os itens a seguir.",
+  "enunciado": "Considerando-se que o trecho de código a seguir tenha sido desenvolvido em Python e que seja executado em um ambiente multithreading, é correto afirmar que este é um exemplo de programação assíncrona, uma vez que as três funções não dependem umas das outras para serem executadas, ainda que não possam ser executadas simultaneamente.\n```\ndef a():\n      print(“Banco”)\ndef b():\n      print(“Central”)\ndef c():\n      print(“do Brasil”)\na()\nb()\nc()\n```",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-88",
+  "topicos": [
+   {
+    "id": "ux-ui",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "No que se refere a programação assíncrona, UX design e UI design, julgue os itens a seguir.",
+  "enunciado": "Considere que a área de TIC do BCB precise desenvolver uma solução voltada a um aplicativo que o BCB vem desenvolvendo e que, nesse projeto, haja as seguintes demandas: a) projetar a interatividade, a aparência e a sensação da tela do aplicativo; b) desenvolver a interação do usuário com o serviço, assegurando que ela ocorra da forma mais estável possível. Nessa situação hipotética, as demandas “a” e “b” são afetas, respectivamente, às práticas de UI design e UX design.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-89",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A equipe de TIC do BCB necessita desenvolver uma API a ser utilizada em uma solução que o BCB vem desenvolvendo e que será disponibilizada pelo órgão. Como requisitos, tal API deve apresentar: solicitações gerenciadas por HTTP; possibilidade de os clientes solicitarem recursos em qualquer ordem; e isolamento de cada solicitação em relação às outras solicitações.\n\nConsiderando a situação hipotética anterior, julgue os itens que se seguem, relativos a RESTful e GraphQL.",
+  "enunciado": "Na situação em apreço, caso seja necessário que a API consulte dados em uma base de dados relacional compatível com a linguagem SQL, poder-se-á utilizar a GraphQL para obter dados nos servidores em questão, uma vez que a GraphQL executa comandos SQL em arquiteturas RESTful diretamente no(s) sistema(s) de gerenciamento de banco de dados (SGBD) atrelado(s) à solução.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-90",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A equipe de TIC do BCB necessita desenvolver uma API a ser utilizada em uma solução que o BCB vem desenvolvendo e que será disponibilizada pelo órgão. Como requisitos, tal API deve apresentar: solicitações gerenciadas por HTTP; possibilidade de os clientes solicitarem recursos em qualquer ordem; e isolamento de cada solicitação em relação às outras solicitações.\n\nConsiderando a situação hipotética anterior, julgue os itens que se seguem, relativos a RESTful e GraphQL.",
+  "enunciado": "Caso seja utilizada a arquitetura RESTful, a citada API, além de atender aos requisitos descritos, será stateless, ou seja, o servidor completará cada solicitação do cliente independentemente de todas as solicitações anteriores, e todas as solicitações serão separadas e desconectadas entre si.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-91",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsequentes, relativos a padrões GoF.",
+  "enunciado": "Os padrões abstract factory e facade são, respectivamente, de criação e estrutural, uma vez que o abstract factory fornece uma interface para criação de famílias de objetos relacionados, ao passo que o facade separa a construção de um objeto complexo da sua representação.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-92",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsequentes, relativos a padrões GoF.",
+  "enunciado": "O padrão composite atribui responsabilidades adicionais a um objeto dinamicamente e o memento, sem violar o encapsulamento, captura e externaliza um estado interno de um objeto, de modo que este possa, posteriormente, ser restaurado para aquele estado.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-93",
+  "topicos": [
+   {
+    "id": "dlt",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue o item seguinte, acerca de DLT (distributed ledger technology).",
+  "enunciado": "Uma DLT é uma tecnologia de criptografia de chave assimétrica em que as chaves pública e privada ficam separadas, sendo utilizada para proteger livros-razão em blockchain, em que os dados são armazenados em blocos interligados em uma cadeia.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-94",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens a seguir, relativos a Python e Java.",
+  "enunciado": "Considere o seguinte código desenvolvido em Java.\n```\npublic class Main {\n  public static void main(String[] args) {\n    int resultado = fun(3);\n    System.out.println(resultado);\n  }\n  public static int fun(int y) {\n    if (y > 1) {\n      return y + fun(y - 1);\n    } else {\n      return 0;\n    }\n  }\n}\n```\nAo ser executado, esse código apresentará o seguinte resultado.\n```\n6\n```",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-95",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens a seguir, relativos a Python e Java.",
+  "enunciado": "Considere o seguinte código desenvolvido em Python.\n```\nprint(len(“Banco”))\nprint(len([“Banco”, “Central”, “do Brasil”]))\nprint(len({“Presidente”: “Roberto Campos Neto”,\n“Email”: “presidencia@bcb.gov.br”}))\n```\nAo ser executado, esse código apresentará o seguinte resultado.\n```\n5\n3\n2\n```",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-68",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na programação estruturada, os laços de repetição são fundamentais para executar uma determinada sequência de instruções várias vezes, facilitando a automação de tarefas repetitivas. Dois dos laços mais comuns são os comandos \"for\" e \"while\", cada um com suas características específicas.\nAssinale a opção que descreve corretamente as diferenças entre os laços \"for\" e \"while\" na programação estruturada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O laço \"for\" é adequado para situações em que o número de iterações é conhecido antecipadamente, enquanto o laço \"while\" atende situações em que o número de iterações é desconhecido e depende de uma condição."
+   },
+   {
+    "letra": "B",
+    "texto": "O laço \"for\" é usado quando se deseja percorrer uma coleção de elementos, como uma lista ou um array, enquanto o laço \"while\" é aplicado em situações em que é necessário repetir uma ação até que uma condição específica seja atendida."
+   },
+   {
+    "letra": "C",
+    "texto": "O laço \"for\" é uma opção mais flexível, pois permite a declaração e inicialização de variáveis de controle dentro da própria estrutura do laço, enquanto o laço \"while\" exige que essas variáveis sejam definidas antes do laço."
+   },
+   {
+    "letra": "D",
+    "texto": "O laço \"while\" é mais propenso a causar loops infinitos se a condição de parada não for adequadamente definida, enquanto o laço \"for\" oferece controle sobre o número de iterações devido à sua estrutura mais definida."
+   },
+   {
+    "letra": "E",
+    "texto": "O laço \"while\" é mais eficiente em termos de desempenho do que o laço \"for\", pois avalia a condição de parada apenas no início de cada iteração, enquanto o laço \"for\" precisa avaliar a condição a cada iteração."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-71",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Roberto está desenvolvendo uma aplicação web usando React, e decidiu utilizar o Bootstrap para que a aplicação seja responsiva. Analise o trecho do código a seguir como parte da aplicação:\n\n```\nimport React from 'react';\nfunction App() {\n  return (\n    <div className=\"container\">\n      <h1 className=\"text-center mt-5\">\n              Bem-vindo ao Meu App</h1>\n      <button className=\"btn btn-primary\">\n                      Clique Aqui</button>\n    </div>\n  );\n}\nexport default App;\n```\n\nMarque a opção que aponta problemas para a implementação correta deste projeto.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O código não necessita da importação do React pois a exportação já vai incorporar no projeto o React."
+   },
+   {
+    "letra": "B",
+    "texto": "É necessário acrescentar a importação do CSS do Bootstrap."
+   },
+   {
+    "letra": "C",
+    "texto": "O uso de classes como \"container\", \"text-center\", e \"btn btn- primary\" precisa ser mudado pois não funciona no React."
+   },
+   {
+    "letra": "D",
+    "texto": "O Bootstrap não pode ser utilizado em projetos React devido a incompatibilidades entre as bibliotecas."
+   },
+   {
+    "letra": "E",
+    "texto": "A tag `<div>` utilizada não é suportada pelo HTML5."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-72",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Avalie as seguintes afirmativas no contexto de práticas e metodologias de deploy em desenvolvimento mobile:\nI. A aplicação de Continuous Integration (CI) em aplicativos mobile responsivos é uma prática que visa a fusão e teste do código apenas ao final de cada sprint;\nII. Continuous Delivery (CD) é parte da filosofia \"Mobile First\" e permite que toda mudança de código seja automaticamente disponibilizada para os usuários finais, sem a necessidade de aprovação das equipes de operações;\nIII. DevSecOps é a integração da segurança no processo de desenvolvimento de software desde o início sem comprometer a velocidade de entrega.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, II e III."
+   },
+   {
+    "letra": "E",
+    "texto": "I e II, apenas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-16",
+  "topicos": [
+   {
+    "id": "dlt",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No ecossistema do Bitcoin, o halving é um evento programado que ocorre a cada 210.000 blocos, reduzindo pela metade a recompensa por bloco que os mineradores recebem por validar transações e adicionar novos blocos à blockchain. Esse mecanismo tem um impacto significativo na economia do Bitcoin, influenciando a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "velocidade de transação na rede, aumentando-a significativamente à medida que mais mineradores se juntam à rede em busca de recompensas maiores."
+   },
+   {
+    "letra": "B",
+    "texto": "quantidade total de bitcoins em circulação, duplicando-a instantaneamente para incentivar a mineração."
+   },
+   {
+    "letra": "C",
+    "texto": "taxa em que novos bitcoins são gerados, diminuindo-a e, consequentemente, aumentando a escassez de bitcoin ao longo do tempo."
+   },
+   {
+    "letra": "D",
+    "texto": "segurança da rede Bitcoin, diminuindo-a ao reduzir o número de mineradores devido à menor rentabilidade."
+   },
+   {
+    "letra": "E",
+    "texto": "capacidade de processamento necessário para a mineração de bitcoins, reduzindo-a pela metade e tornando a mineração acessível a mais pessoas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-17",
+  "topicos": [
+   {
+    "id": "dlt",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em sistemas de blockchain que interagem com o mundo real, uma questão fundamental surge quando contratos inteligentes necessitam de dados externos para executar suas funções. Essa questão representa um desafio significativo na integração confiável de informações fora da blockchain. O nome dado ao problema que descreve a dificuldade inerente em acessar informações verídicas e atualizadas do mundo externo, sem comprometer a segurança e a descentralização do sistema blockchain é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "dupla despesa."
+   },
+   {
+    "letra": "B",
+    "texto": "ataque de 51%."
+   },
+   {
+    "letra": "C",
+    "texto": "oráculo."
+   },
+   {
+    "letra": "D",
+    "texto": "volatilidade."
+   },
+   {
+    "letra": "E",
+    "texto": "escalabilidade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-18",
+  "topicos": [
+   {
+    "id": "dlt",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No dinâmico ecossistema de tecnologias blockchain, diversas inovações têm surgido, remodelando a maneira como interagimos digitalmente e gerenciamos criptoativos online. Nesse contexto, avalie se as seguintes afirmações são verdadeiras (V) ou falsas (F).\n( ) Uma carteira (wallet) baseada em hardware caracteriza um exemplo típico de Hot Wallet ou carteira quente.\n( ) A guarda de criptoativos pode ser feito também por Paper Wallets ou carteiras de papel.\n( ) O DeFi (Decentralized Finance) é um sistema financeiro que utiliza a tecnologia blockchain para realizar transações financeiras sem a necessidade de intermediários, como bancos ou corretoras.\n( ) As exchanges e corretoras centralizadas oferecem carteiras integradas para armazenar ativos, mas a custódia das chaves é de responsabilidade dos usuários.\n\nAs afirmações são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – F – F."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-22",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na arquitetura orientada a serviços (SOA) e no universo dos Web Services, diversos padrões e protocolos foram desenvolvidos para facilitar a interoperabilidade e a comunicação entre diferentes sistemas e aplicações na web. Nesse contexto, relacione os padrões listados a seguir a suas respectivas funções:\n1. SOAP\n2. UDDI\n3. WSDL\n4. WSIL\n( ) Define um formato de mensagem para a troca de informações estruturadas.\n( ) Linguagem usada para inspecionar descrições de serviços web.\n( ) Linguagem baseada em XML que descreve como acessar serviços web.\n( ) Registro baseado em padrões para listar serviços web.\n\nA relação correta, na ordem apresentada, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 3 – 2 – 4."
+   },
+   {
+    "letra": "B",
+    "texto": "1 – 4 – 3 – 2."
+   },
+   {
+    "letra": "C",
+    "texto": "2 – 1 – 3 – 4."
+   },
+   {
+    "letra": "D",
+    "texto": "2 – 3 – 4 – 1."
+   },
+   {
+    "letra": "E",
+    "texto": "3 – 2 – 4 – 1."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-65",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O JBoss Modules é um ambiente modular de carregamento e execução de classes Java presente no servidor de aplicação JBoss. Sobre a implementação do JBoss Modules, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um módulo pode ser definido como um arquivo JAR individual ou como um diretório no sistema de arquivos."
+   },
+   {
+    "letra": "B",
+    "texto": "os módulos são carregados rapidamente na memória sem garantias de uma execução thread-safe."
+   },
+   {
+    "letra": "C",
+    "texto": "todos os módulos são carregados concorrentemente na memória por um mesmo classloader."
+   },
+   {
+    "letra": "D",
+    "texto": "um módulo é um agrupamento isolado de classes e recursos que não pode fazer referência a outros módulos."
+   },
+   {
+    "letra": "E",
+    "texto": "os módulos são executados hierarquicamente em um container Java isolado do JBoss Modules."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-69",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Organizações em todo o mundo frequentemente utilizam Web Services e fazem amplo uso de especificações de padrões de interoperabilidade baseados em XML para implementar uma Arquitetura Orientada a Serviços (SOA). De acordo com esses padrões, a notação XML para descrição de webservices, como acessá-lo e quais operações estão disponíveis é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SOAP."
+   },
+   {
+    "letra": "B",
+    "texto": "REST."
+   },
+   {
+    "letra": "C",
+    "texto": "WSDL."
+   },
+   {
+    "letra": "D",
+    "texto": "XSLT."
+   },
+   {
+    "letra": "E",
+    "texto": "YAML."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-70",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O padrão Publish/Subscribe é comumente utilizado em sistemas de computação distribuídos e em arquiteturas de barramento de mensagem. Uma característica desse padrão é que o produtor de eventos deve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aguardar acumular ao menos 10 eventos antes de começar a enviá-los."
+   },
+   {
+    "letra": "B",
+    "texto": "enviar eventos somente quando o consumidor de eventos solicitar."
+   },
+   {
+    "letra": "C",
+    "texto": "aguardar uma confirmação do consumidor de eventos para enviar eventos adicionais."
+   },
+   {
+    "letra": "D",
+    "texto": "enviar os eventos independentemente da quantidade de consumidores de eventos."
+   },
+   {
+    "letra": "E",
+    "texto": "especificar como o consumidor de eventos deve agir para processar o evento."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-18",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os padrões de projeto de software (design patterns) tiram proveito máximo dos pilares da orientação a objetos. Usemos como exemplo o padrão Abstract Factory, que é um padrão de projeto criacional que permite produzir famílias de objetos relacionados sem especificar suas classes concretas. O principal pilar da orientação a objetos usado nesse design pattern é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o polimorfismo."
+   },
+   {
+    "letra": "B",
+    "texto": "a herança."
+   },
+   {
+    "letra": "C",
+    "texto": "o encapsulamento."
+   },
+   {
+    "letra": "D",
+    "texto": "a abstração."
+   },
+   {
+    "letra": "E",
+    "texto": "a sublevação."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-19",
+  "topicos": [
+   {
+    "id": "git",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O comando git que deve ser usado para descartar commits que foram feitos apenas localmente e traz o repositório local para o estado do último push do repositório remoto é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "git reset."
+   },
+   {
+    "letra": "B",
+    "texto": "git revert."
+   },
+   {
+    "letra": "C",
+    "texto": "git clean."
+   },
+   {
+    "letra": "D",
+    "texto": "git stash."
+   },
+   {
+    "letra": "E",
+    "texto": "git discard."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-20",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em domain-driven design (DDD), a linguagem ubíqua ou linguagem onipresente é um conceito central.\nAssinale a opção que indica seu principal objetivo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Documentar o domínio."
+   },
+   {
+    "letra": "B",
+    "texto": "Providenciar um meio de comunicação com os especialistas do domínio."
+   },
+   {
+    "letra": "C",
+    "texto": "Facilitar a comunicação entre especialistas e desenvolvedores."
+   },
+   {
+    "letra": "D",
+    "texto": "Criar uma linguagem compartilhada que é usada durante o processo de desenvolvimento."
+   },
+   {
+    "letra": "E",
+    "texto": "Criar convenções de nomenclatura."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-21",
+  "topicos": [
+   {
+    "id": "desenvolvimento-seguro",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que indica o tipo de vulnerabilidade que é geralmente associada à função javascript eval()",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cross-origin resource sharing (CORS)"
+   },
+   {
+    "letra": "B",
+    "texto": "Cross-site request forgery (CSRF)"
+   },
+   {
+    "letra": "C",
+    "texto": "Cross-site scripting (XSS)"
+   },
+   {
+    "letra": "D",
+    "texto": "Server-side request forgery (SSRF)"
+   },
+   {
+    "letra": "E",
+    "texto": "Cross Site History Manipulation (XSHM)"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-22",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere as seguintes expressões usando a linguagem javascript: 1 == '1' e 1 === '1' Os resultados são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 e 1"
+   },
+   {
+    "letra": "B",
+    "texto": "true e true"
+   },
+   {
+    "letra": "C",
+    "texto": "'1' e '1'"
+   },
+   {
+    "letra": "D",
+    "texto": "false e false"
+   },
+   {
+    "letra": "E",
+    "texto": "true e false"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-24",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Você entrou para um projeto novo, já em andamento, no qual a metodologia que a equipe do projeto segue é a de definir e escrever testes de software a partir das regras de negócio antes mesmo de implementar as funcionalidades propostas.\nAssinale a opção que indica o nome desse processo de desenvolvimento de software.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DDD"
+   },
+   {
+    "letra": "B",
+    "texto": "TDD"
+   },
+   {
+    "letra": "C",
+    "texto": "BDD"
+   },
+   {
+    "letra": "D",
+    "texto": "XP"
+   },
+   {
+    "letra": "E",
+    "texto": "Scrum"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-31",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Computação serverless é um modelo de execução de computação na nuvem no qual o provedor aloca recursos sob demanda, cuidando dos servidores em nome de seus clientes. Em relação ao modelo de computação serverless, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os serviços de funções de nuvem também são chamados de Function-as-a-Service (FaaS), e computação serverless é atualmente FaaS + BaaS (Back-end as a Service)."
+   },
+   {
+    "letra": "B",
+    "texto": "As funções de nuvem usam programação stateless e stateful de estilo funcional na linguagem de sua escolha, geralmente JavaScript ou Python."
+   },
+   {
+    "letra": "C",
+    "texto": "A computação serverless fornece uma abstração que oculta os servidores e a complexidade de programá-los e operá-los."
+   },
+   {
+    "letra": "D",
+    "texto": "A computação serverless oferece um modelo de custo pay-as- you-go, em vez de um modelo baseado em reserva, para que não haja cobrança por recursos ociosos."
+   },
+   {
+    "letra": "E",
+    "texto": "A computação serverless tem a capacidade de escalonamento automático de recursos para corresponder à demanda, de zero a praticamente infinito."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-32",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em computação serverless há um custo de latência para reatribuir recursos de um cliente para outro, o que, no contexto de função de nuvem, é conhecido como cold start. Em relação ao cold start, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Funções de nuvem recebem CPUs, GPUs e TPUs de diferentes gerações de hardware."
+   },
+   {
+    "letra": "B",
+    "texto": "Embora possa levar menos de um segundo para iniciar uma função de nuvem, pode levar dezenas de segundos para carregar todas as bibliotecas de aplicativos."
+   },
+   {
+    "letra": "C",
+    "texto": "Um obstáculo ao desempenho previsível é a variabilidade nos recursos de hardware resultante da flexibilidade do provedor de nuvem para escolher o servidor subjacente."
+   },
+   {
+    "letra": "D",
+    "texto": "Embora as funções de nuvem tenham uma latência de inicialização muito menor do que as tradicionais VMs, os atrasos incorridos ao iniciar novas instâncias podem ser altos para algumas aplicações."
+   },
+   {
+    "letra": "E",
+    "texto": "Há três fatores que afetam essa latência do cold start: o tempo que leva para iniciar uma função de nuvem; o tempo que leva para inicializar o ambiente de software da função, por exemplo, carregar bibliotecas Python; e a inicialização específica da aplicação a partir do código do usuário."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-33",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Várias plataformas FaaS de código aberto foram desenvolvidas como alternativa às soluções serverless dos provedores de nuvem pública. As plataformas FaaS de código aberto são quase exclusivamente implementadas sobre o Kubernetes, como por exemplo o OpenFaaS. Em relação às características que possuem em comum os sistemas FaaS de código aberto baseados em kubernetes, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "As invocações às funções são roteadas por um gateway, definido pelo sistema FaaS ou por uma instância Kubernetes Ingress."
+   },
+   {
+    "letra": "B",
+    "texto": "O balanceamento de carga das requisições entre instâncias de função é implementado aproveitando as instâncias de serviço Kubernetes."
+   },
+   {
+    "letra": "C",
+    "texto": "Para o autoescalonamento, a maioria dos sistemas FaaS usa o Horizontal Pod Autoscaling (HPA) integrado do Kubernetes, que implementa o autoescalonamento baseado em recursos de computação das instâncias das funções."
+   },
+   {
+    "letra": "D",
+    "texto": "Para o autoescalonamento, mecanismos de escalonamento personalizados também podem ser implementados, como escalonamento automático com base no número de solicitações simultâneas em andamento."
+   },
+   {
+    "letra": "E",
+    "texto": "Para monitorar as instâncias de função, a maioria dos sistemas FaaS de código aberto utiliza suas próprias soluções de captura de métricas e visualização."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-42",
+  "topicos": [
+   {
+    "id": "desenvolvimento-seguro",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Visando a melhorar a segurança de suas aplicações, os responsáveis pela empresa XPTO decidiram contratar uma empresa para fazer a análise do código fonte.\n\nA consultoria utilizou uma ferramenta que fez a análise automática do código fonte e indicou o seguinte código como vulnerável:\n\n```\n<?php\n$db = new SQLite3('test.db');\n$count = $db->querySingle('select count(*) from secrets where id = ' . $_GET['id']);\necho \"O resultado é: \".$count;\n```\n\nBaseado no resultado, assinale a opção que mostra corretamente: o nome da categoria a que pertence a ferramenta e a categoria da vulnerabilidade.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Dynamic Application Security Testing (DAST) e Cross-site Scripting"
+   },
+   {
+    "letra": "B",
+    "texto": "Static Application Security Testing (SAST) e SQL Injection"
+   },
+   {
+    "letra": "C",
+    "texto": "Interactive Application Security Testing (IAST) e Buffer Overflow"
+   },
+   {
+    "letra": "D",
+    "texto": "Dynamic Application Security Testing (DAST) e SQL Injection"
+   },
+   {
+    "letra": "E",
+    "texto": "Interactive Application Security Testing (IAST) e Cross-site Scripting"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-74",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na modernização dos sistemas de fiscalização, o Tribunal migrou de um sistema monolítico para uma arquitetura de microsserviços. Durante uma auditoria técnica, observou-se que a falha em um serviço de autenticação estava causando a queda em cascata de todos os outros serviços dependentes. O padrão de projeto de arquitetura de software a ser implementado para interromper chamadas a um serviço que está a falhar, permitindo que o sistema degrade graciosamente em vez de colapsar, é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Singleton."
+   },
+   {
+    "letra": "B",
+    "texto": "Observer."
+   },
+   {
+    "letra": "C",
+    "texto": "Circuit Breaker."
+   },
+   {
+    "letra": "D",
+    "texto": "Adapter."
+   },
+   {
+    "letra": "E",
+    "texto": "Facade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-75",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante a auditoria de um contrato de desenvolvimento de software mensurado por Pontos de Função (PF), o Auditor percebe que a contagem incluiu Arquivos Lógicos Internos (ALI) para tabelas que são apenas referenciadas para consulta, mas mantidas por outro sistema externo. De acordo com o manual de contagem do International Function Point Users Group (IFPUG), essa funcionalidade deve ser classificada como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Arquivo Lógico Interno (ALI)."
+   },
+   {
+    "letra": "B",
+    "texto": "Arquivo de Interface Externa (AIE)."
+   },
+   {
+    "letra": "C",
+    "texto": "Saída Externa (SE)."
+   },
+   {
+    "letra": "D",
+    "texto": "Consulta Externa (CE)."
+   },
+   {
+    "letra": "E",
+    "texto": "Entrada Externa (EE)."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-80",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Auditor está escrevendo um script em Python para limpar CPFs duplicados em uma lista de milhões de registros. Ele precisa de uma estrutura que garanta a unicidade dos elementos com a melhor performance de busca. A estrutura nativa do Python mais adequada para esse propósito é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "list"
+   },
+   {
+    "letra": "B",
+    "texto": "tuple"
+   },
+   {
+    "letra": "C",
+    "texto": "set"
+   },
+   {
+    "letra": "D",
+    "texto": "dict_values"
+   },
+   {
+    "letra": "E",
+    "texto": "linked_list"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-93",
+  "topicos": [
+   {
+    "id": "uml",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na fase de análise de um novo sistema de gestão de pessoal, o auditor precisa validar as interações entre os atores e o sistema, identificando os limites da aplicação. O diagrama da UML 2 mais indicado para representar as funcionalidades do sistema sob a perspectiva dos atores é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Diagrama de Classes."
+   },
+   {
+    "letra": "B",
+    "texto": "Diagrama de Sequência."
+   },
+   {
+    "letra": "C",
+    "texto": "Diagrama de Casos de Uso."
+   },
+   {
+    "letra": "D",
+    "texto": "Diagrama de Implementação."
+   },
+   {
+    "letra": "E",
+    "texto": "Diagrama de Estados."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-97",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal adotou o Test-Driven Development (TDD) para garantir a qualidade do código nos sistemas de cálculo de pensões. Um auditor está revisando o processo de desenvolvimento e quer validar se a equipe segue o ciclo padrão do TDD. A sequência correta de passos no ciclo Red-Green-Refactor do TDD é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "escrever o código, testar se funciona e depois documentar."
+   },
+   {
+    "letra": "B",
+    "texto": "escrever um teste que falha, escrever o código mínimo para o teste passar e melhorar o código."
+   },
+   {
+    "letra": "C",
+    "texto": "refatorar o código antigo, escrever novos testes e apagar os testes que falham."
+   },
+   {
+    "letra": "D",
+    "texto": "desenvolver a interface, integrar a base de dados, escrever o teste e realizar testes de carga."
+   },
+   {
+    "letra": "E",
+    "texto": "documentar os requisitos, codificar em par e realizar o deploy em produção."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-98",
+  "topicos": [
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao auditar os ativos de rede de uma prefeitura, o auditor percebe que o portal da transparência não utiliza o protocolo HTTPS, deixando os dados dos cidadãos vulneráveis. Esse protocolo utiliza uma combinação de protocolos para garantir a segurança. A camada adicional de segurança, responsável pela criptografia e autenticação do site, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "UDP."
+   },
+   {
+    "letra": "B",
+    "texto": "BGP."
+   },
+   {
+    "letra": "C",
+    "texto": "TLS/SSL."
+   },
+   {
+    "letra": "D",
+    "texto": "ICMP."
+   },
+   {
+    "letra": "E",
+    "texto": "DHCP."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-29",
+  "topicos": [
+   {
+    "id": "processos-desenvolvimento",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A metodologia Extreme Programming (XP) define uma série de práticas para desenvolvimento de software.\n\nAssinale a opção que apresenta a prática desta metodologia que contribui para produção de softwares de alta qualidade.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Testes de aceitação devem ser construídos por analistas especializados, sem a participação do cliente."
+   },
+   {
+    "letra": "B",
+    "texto": "Programadores devem ter autonomia para utilizar seu próprio estilo de codificação desde que seja inteligível."
+   },
+   {
+    "letra": "C",
+    "texto": "Postergar sempre que possível o merge do trabalho dos desenvolvedores em uma linha principal compartilhada."
+   },
+   {
+    "letra": "D",
+    "texto": "Programar em par/dupla num único computador para assegurar que o código seja sempre revisto por duas pessoas."
+   },
+   {
+    "letra": "E",
+    "texto": "Vedar a refatoração de códigos já testados e aprovados para evitar a introdução de novos erros."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-30",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Desenvolvimento guiado por testes (TDD) é uma técnica de desenvolvimento de software que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "incentiva a construção de um alto número de testes de unidades de modo a eliminar a necessidade dos testes de integração e aceitação."
+   },
+   {
+    "letra": "B",
+    "texto": "requer que os desenvolvedores escrevam testes de unidades antes da codificação da aplicação."
+   },
+   {
+    "letra": "C",
+    "texto": "delimita o tempo máximo que o programador deve empenhar escrevendo testes para manter a produtividade."
+   },
+   {
+    "letra": "D",
+    "texto": "testa unidades de ativos efêmeros que devem ser invalidados após o uso, pois repetir testes é um desperdício de tempo."
+   },
+   {
+    "letra": "E",
+    "texto": "encoraja os desenvolvedores a escreverem testes apenas para verificação dos bugs detectados pelo usuário final na etapa de aceitação."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-34",
+  "topicos": [
+   {
+    "id": "processos-desenvolvimento",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Manifesto Ágil descreve um conjunto de princípios que servem de guia para o desenvolvimento ágil de software.\n\nSegundo esse manifesto,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o método mais eficiente e eficaz de transmitir informações para e entre uma equipe de desenvolvimento, é a conversa face a face."
+   },
+   {
+    "letra": "B",
+    "texto": "as reuniões entre pessoas de negócio e desenvolvedores devem ser evitadas a fim de manter um ritmo constante de trabalho."
+   },
+   {
+    "letra": "C",
+    "texto": "o software entregue dentro do prazo é a medida primária de progresso."
+   },
+   {
+    "letra": "D",
+    "texto": "as mudanças nos requisitos após o início do desenvolvimento são inaceitáveis, mesmo havendo repactuação do prazo."
+   },
+   {
+    "letra": "E",
+    "texto": "a contínua atenção à excelência técnica e o bom design reduzem a agilidade."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-1",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   },
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Arrays são estruturas de dados que armazenam uma coleção de elementos.\n\nA maneira apropriada para criar um array de elementos em JavaScript é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "const meuarray = new Array [\"maçã\", \"laranja\", \"2\"]"
+   },
+   {
+    "letra": "B",
+    "texto": "const meuarray = {\"maçã\", \"laranja\", \"2\"}"
+   },
+   {
+    "letra": "C",
+    "texto": "const meuarray = [\"maçã\", \"laranja\", 2]"
+   },
+   {
+    "letra": "D",
+    "texto": "const meuarray = (\"maçã\", \"laranja\", 2)"
+   },
+   {
+    "letra": "E",
+    "texto": "const meuarray := [2]string{\"maçã\", \"laranja\"}"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-2",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.7
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A linguagem de marcação HTML é amplamente utilizada na construção de páginas da Internet.\n\nO elemento HTML, que permite reproduzir um arquivo de vídeo no formato MP4 em uma página da web, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "<clip>"
+   },
+   {
+    "letra": "B",
+    "texto": "<embedded>"
+   },
+   {
+    "letra": "C",
+    "texto": "<media>"
+   },
+   {
+    "letra": "D",
+    "texto": "<movie>"
+   },
+   {
+    "letra": "E",
+    "texto": "<video>"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-3",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.7
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria escolheu utilizar uma folha de estilo em cascata (CSS3) para controlar a aparência das páginas do seu site de Internet.\n\nA sintaxe do seletor CSS que Maria deve usar para aplicar um determinado estilo somente aos elementos <li> que estiverem diretamente dentro de elementos <ul>, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ul.li"
+   },
+   {
+    "letra": "B",
+    "texto": "ul > li"
+   },
+   {
+    "letra": "C",
+    "texto": "ul + li"
+   },
+   {
+    "letra": "D",
+    "texto": "ul ~ li"
+   },
+   {
+    "letra": "E",
+    "texto": "ul , li"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-4",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A serialização de objetos na linguagem de programação Java permite representar o estado de um objeto como uma sequência de bytes que podem ser armazenados em um arquivo ou banco de dados.\n\nPara impedir que o conteúdo de determinado atributo seja convertido em bytes no processo padrão de serialização, este atributo deve ser declarado na classe com o modificador",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "final."
+   },
+   {
+    "letra": "B",
+    "texto": "native."
+   },
+   {
+    "letra": "C",
+    "texto": "volatile."
+   },
+   {
+    "letra": "D",
+    "texto": "transient."
+   },
+   {
+    "letra": "E",
+    "texto": "synchronized."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-5",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   },
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir em linguagem de programação Python:\n\n```python\ndef rotina(array):\n    for p in range(0, len(array)):\n        element = array[p]\n\n        while p > 0 and array[p - 1] > element:\n            array[p] = array[p - 1]\n            p -= 1\n\n        array[p] = element\n\n    return array\n\nprint ( rotina([9, 5, 31, 42, 20, 56] ) )\n```\n\nAo executar esse script em um terminal, será escrito na saída padrão",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[9, 5, 31, 42, 20, 56]"
+   },
+   {
+    "letra": "B",
+    "texto": "[8, 4, 30, 41, 19, 55]"
+   },
+   {
+    "letra": "C",
+    "texto": "[56, 20, 42, 31, 5, 9]"
+   },
+   {
+    "letra": "D",
+    "texto": "[56, 42, 31, 20, 9, 5]"
+   },
+   {
+    "letra": "E",
+    "texto": "[5, 9, 20, 31, 42, 56]"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-6",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O padrão de projeto de software orientado a objetos, que pode ser utilizado para garantir que uma determinada classe tenha somente uma única instância, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "adapter."
+   },
+   {
+    "letra": "B",
+    "texto": "flyweight."
+   },
+   {
+    "letra": "C",
+    "texto": "memento."
+   },
+   {
+    "letra": "D",
+    "texto": "singleton."
+   },
+   {
+    "letra": "E",
+    "texto": "visitor."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-7",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os padrões GRASP descrevem princípios fundamentais de atribuição de responsabilidades em projetos de software orientado a objeto.\n\nDe acordo com esses padrões, o polimorfismo é um princípio orientador para atribuir responsabilidades",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a classes artificiais que não representem nada no domínio do problema de maneira a obter uma coesão alta."
+   },
+   {
+    "letra": "B",
+    "texto": "a classes abstratas que representem o comportamento de classes concretas para permitir ao sistema lidar com vários tipos de maneira homogênea."
+   },
+   {
+    "letra": "C",
+    "texto": "a uma classe controladora global para centralizar o tratamento de todas as mensagens e eventos do sistema."
+   },
+   {
+    "letra": "D",
+    "texto": "a classes que têm a informação necessária para satisfazer à responsabilidade e colaborar para que o acoplamento permaneça alto."
+   },
+   {
+    "letra": "E",
+    "texto": "a classes estáticas, altamente coesas e que são utilizadas no sistema sem a necessidade de instanciar objetos."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-9",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Web Services são frequentemente utilizados para a integração entre sistemas computacionais.\n\nA notação XML padrão, utilizada para descrever Web Services, é a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SOAP."
+   },
+   {
+    "letra": "B",
+    "texto": "UDDI."
+   },
+   {
+    "letra": "C",
+    "texto": "XPATH."
+   },
+   {
+    "letra": "D",
+    "texto": "XSLT."
+   },
+   {
+    "letra": "E",
+    "texto": "WSDL."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-10",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.7
+   },
+   {
+    "id": "rest-graphql",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre a gramática da linguagem de intercâmbio de dados JSON (JavaScript Object Notation), assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Um objeto é um conjunto ordenado de pares nome-valor."
+   },
+   {
+    "letra": "B",
+    "texto": "Um valor numérico pode ser declarado em base decimal, octal ou hexadecimal."
+   },
+   {
+    "letra": "C",
+    "texto": "A ausência intencional de qualquer valor de objeto é representada com a palavra reservada undefined."
+   },
+   {
+    "letra": "D",
+    "texto": "Uma string é uma sequência de zero ou mais caracteres unicode envolto por aspas duplas."
+   },
+   {
+    "letra": "E",
+    "texto": "Os espaços em branco são proibidos entre qualquer par de tokens."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-11",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre os testes de software, analise as afirmativas a seguir.\n\nI. Testes de estresse são testes de sistema projetados para confrontar o software com situações anormais as condições previstas de uso.\n\nII. Testes de regressão são testes estruturais que forçam o software a falhar de várias maneiras visando identificar os limites operacionais de um sistema.\n\nIII. Testes de módulo são testes de caixa-preta que visam avaliar a usabilidade da aplicação, determinando até que ponto a interface do software é fácil e intuitiva de utilizar.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-12",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.9
+   },
+   {
+    "id": "testes-software",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A inspeção contínua do código é uma prática fundamental para desenvolver sistemas computacionais de alta qualidade.\n\nA plataforma de código aberto cujo propósito é detectar código duplicado, padrões de codificação e bugs por meio de revisões automáticas com análise estática de código é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Docker."
+   },
+   {
+    "letra": "B",
+    "texto": "Gitlab."
+   },
+   {
+    "letra": "C",
+    "texto": "Jenkins."
+   },
+   {
+    "letra": "D",
+    "texto": "Maven."
+   },
+   {
+    "letra": "E",
+    "texto": "SonarQube."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-13",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código de uma página web a seguir.\n\n```html\n1  <html>\n2      <head>\n3          <script type=\"text/javascript\"\n4                  src=\"/jquery/jquery-3.6.0.min.js\">\n5          </script>\n6\n7          <script>\n8              $(document).ready(function(){\n9                $(\"button\").click(function(){\n10\n11               });\n12             });\n13         </script>\n14     </head>\n15     <body>\n16         <div id=\"titulo\">Meu Site</div>\n17         <button>Clique aqui</button>\n18     </body>\n19 </html>\n```\n\nAssinale a opção que indica o código JQuery que pode ser incluído na linha 10 para tornar vermelha todas as letras da palavra \"Meu Site\", quando o botão rotulado com o texto \"Clique Aqui\" é pressionado.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "$(\"div\").css('color', '#FF0000')"
+   },
+   {
+    "letra": "B",
+    "texto": "$(\"div\").html({'background-color': '#FF0000'})"
+   },
+   {
+    "letra": "C",
+    "texto": "$(\"#titulo\").append(\"{'color': '#FF0000'}\")"
+   },
+   {
+    "letra": "D",
+    "texto": "$(\"#titulo\").attr('foreground-color', '#FF0000')"
+   },
+   {
+    "letra": "E",
+    "texto": "$(\"div\").style('color', '#FF0000')"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-14",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Spring Boot oferece mecanismos para acelerar o desenvolvimento de aplicativos.\n\nEm relação às capacidades do Spring Boot, versão 2.6, analise as afirmativas a seguir.\n\nI. Gera os códigos de inicialização e atualiza os arquivos XML de configuração do Spring necessários para execução de um aplicativo autônomo.\n\nII. Cria automaticamente as classes de acesso ao banco de dados, desde que, seja um banco relacional e os respectivos drivers JDBC se encontrem no classpath.\n\nIII. Empacota um aplicativo em um JAR executável contendo todas as dependências necessárias, inclusive o Servlet Container, seja ele Tomcat ou Jetty.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-15",
+  "topicos": [
+   {
+    "id": "programacao-assincrona",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código escrito, que utiliza a tecnologia Node.js, a seguir.\n\n```javascript\nconst { EventEmitter } = require('events');\n\nclass MyEmitter extends EventEmitter {}\n\nconst myEmitter = new MyEmitter();\n\nconst callbackA = () => {\n  process.stdout.write('A');\n  myEmitter.removeListener('event', callbackB);\n};\n\nconst callbackB = () => {\n  process.stdout.write('B');\n};\n\nmyEmitter.on('event', callbackA);\nmyEmitter.on('event', callbackB);\n\nfor (x=0;x<=2;x++){\n  myEmitter.emit('event');\n}\n```\n\nAo executar esse programa em um terminal, na saída padrão, será escrito",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ABAB"
+   },
+   {
+    "letra": "B",
+    "texto": "ABAA"
+   },
+   {
+    "letra": "C",
+    "texto": "AAAA"
+   },
+   {
+    "letra": "D",
+    "texto": "ABBB"
+   },
+   {
+    "letra": "E",
+    "texto": "AAAB"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-16",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Java Persistence API (JPA) é um recurso da linguagem Java que descreve uma interface comum para frameworks de persistência de dados.\n\nAnalise o código a seguir da classe User especificada como uma entidade JPA.\n\n```java\n@Entity(name=\"USER\")\npublic class User {\n\n   @Id @GeneratedValue(strategy = GenerationType.AUTO,\n                       generator = \"native\")\n   @GenericGenerator(name = \"native\", strategy = \"native\")\n   @Column(name = \"ID\")\n   private Long id;\n\n   @Column(name=\"USER_NAME\")\n   private String userName;\n\n   @Column(name=\"CREATED_TIME\")\n   private Date creationTime;\n}\n```\n\nO atributo creationTime é responsável por guardar a data e a hora de criação da entidade User.\n\nA anotação do JPA, versão 2.0, que deve ser usada para anotar creationTime para especificar que este atributo deve ser armazenado no banco de dados com precisão timestamp, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "@Basic."
+   },
+   {
+    "letra": "B",
+    "texto": "@Datetime."
+   },
+   {
+    "letra": "C",
+    "texto": "@Embeddable."
+   },
+   {
+    "letra": "D",
+    "texto": "@Lob."
+   },
+   {
+    "letra": "E",
+    "texto": "@Temporal."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-18",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Java Message Service (JMS) oferece meios para implementar comunicação em sistemas distribuídos.\n\nEm relação ao JMS, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "As mensagens trocadas entre produtores e consumidores devem ser em formato textual."
+   },
+   {
+    "letra": "B",
+    "texto": "No modelo de mensageria publish/subscribe, cada mensagem tem apenas um consumidor."
+   },
+   {
+    "letra": "C",
+    "texto": "Uma mesma aplicação JMS pode utilizar múltiplas filas ou tópicos, mas não ambos."
+   },
+   {
+    "letra": "D",
+    "texto": "É possível garantir que uma mensagem seja entregue uma vez e apenas uma vez."
+   },
+   {
+    "letra": "E",
+    "texto": "As mensagens JMS nunca expiram, porque é vedado tornar qualquer mensagem endereçável obsoleta."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-19",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Hibernate, versão 6, é um framework que oferece mecanismos para armazenamento e recuperação de objetos Java por meio de mapeamento objeto-relacional.\n\nEm relação a interface Session, que oferece operações sobre instâncias de classes de entidade mapeadas, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Uma instância transiente pode se tornar persistente chamando o método detach (Object object)."
+   },
+   {
+    "letra": "B",
+    "texto": "Qualquer instância retornada pelo método get (String entityName, Object id) é persistente."
+   },
+   {
+    "letra": "C",
+    "texto": "Uma instância persistente pode se tornar transiente por meio do método merge (T object)."
+   },
+   {
+    "letra": "D",
+    "texto": "Todas as instâncias persistentes são marcadas para remoção chamando o método flush()."
+   },
+   {
+    "letra": "E",
+    "texto": "O estado original das instâncias gerenciadas é carregado na memória chamando o método reload()."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ }
+]

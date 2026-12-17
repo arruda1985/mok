@@ -1,0 +1,25 @@
+{
+  "id": "bacen-ti",
+  "nome": "BACEN — Tecnologia da Informação",
+  "orgao": "Banco Central do Brasil",
+  "banca": "FGV",
+  "exemplo": true,
+  "pontuacao": {
+    "certo-errado": {
+      "acerto": 1,
+      "erro": -0.5,
+      "branco": 0
+    },
+    "multipla-escolha": {
+      "acerto": 1,
+      "erro": 0,
+      "branco": 0
+    }
+  },
+  "arquivos": {
+    "edital": "conhecimentos.json",
+    "provas": "provas.json",
+    "materiaDir": "materias/{materiaId}/"
+  },
+  "bancaReferencia": "provas FGV de TI + Cebraspe BCB 2024"
+}

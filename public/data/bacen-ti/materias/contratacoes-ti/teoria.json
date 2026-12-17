@@ -1,0 +1,123 @@
+{
+ "materia": "contratacoes-ti",
+ "topicos": [
+  {
+   "id": "contratacao-tic",
+   "status": "revisado",
+   "resumo": "As contratações de soluções de TIC no SISP seguem a **Lei 14.133/2021** e a **IN SGD/ME 94/2022**, que revogou a IN SGD/ME 1/2019. São **3 fases**: Planejamento da Contratação, Seleção do Fornecedor e Gestão do Contrato, com gestão de riscos em todas. Os artefatos principais são **DFD → ETP → TR**, sempre em consonância com o **PDTIC**.",
+   "conteudo": "## Conceitos\n\n- **IN 94, art. 6º**: as contratações devem estar em consonância com:\n  - o **PDTIC**;\n  - a Estratégia de Governo Digital;\n  - a plataforma gov.br, quando envolverem serviços públicos digitais.\n- **IN 94, art. 8º**: fases Planejamento → Seleção do Fornecedor → Gestão do Contrato; gestão de riscos em todas (§1º).\n- **Planejamento (IN 94, arts. 9º–12)**:\n  - a **Área Requisitante** envia o **DFD** (Documento de Formalização da Demanda) à **Área de TIC**;\n  - a Área de TIC verifica o alinhamento com o PDTIC e o PCA e indica o Integrante Técnico;\n  - a autoridade institui a **Equipe de Planejamento da Contratação**: integrantes requisitante, técnico e administrativo;\n  - os artefatos são digitais (art. 9º, §7º).\n- **ETP (IN 94, art. 11)**:\n  - definição e especificação das necessidades e requisitos;\n  - análise comparativa de soluções;\n  - comparação de custos totais de propriedade (TCO);\n  - estimativa do custo total;\n  - declaração de viabilidade.\n- **ETP na Lei 14.133**:\n  - é \"documento constitutivo da primeira etapa do planejamento\" (art. 6º, XX);\n  - art. 18, §1º lista 13 elementos;\n  - **obrigatórios** (§2º): necessidade (I), quantidades (IV), estimativa de valor (VI), justificativa de parcelamento ou não (VIII) e posicionamento conclusivo (XIII).\n- **TR (IN 94, art. 12)**:\n  - objeto, códigos Catmat/Catser, descrição da solução, justificativa, requisitos;\n  - responsabilidades, modelo de execução e de gestão;\n  - estimativa de preços, adequação orçamentária, regime de execução, critérios de seleção.\n  - Consulta ou audiência pública sobre o TR é **facultativa** (art. 12, §5º, c/c art. 21 da Lei).\n- **Mapa de Gerenciamento de Riscos** e Matriz de Alocação de Riscos.\n- **Vedações (IN 94, art. 5º)**, entre outras:\n  - **subordinação** de terceirizados;\n  - **indicar pessoas nominadas**;\n  - **aceitar declaração de exclusividade emitida pelo próprio proponente**;\n  - **pagamento por exclusivo reembolso de salários**.\n- **Outras vedações**:\n  - mais de uma solução num contrato e serviços do art. 3º do Decreto 9.507 (art. 3º);\n  - executor ≠ avaliador ou fiscalizador (art. 4º).\n- **O que é TIC (IN 94, Anexo II)**:\n  - **são TIC**: computação em **nuvem** (IaaS, PaaS, SaaS); **IoT** integrado a sistemas do órgão;\n  - **não são TIC**: **VoIP**/PABX/telefonia fixa e móvel; **CFTV** (vigilância patrimonial); itens como mouse e projetor.\n- **Nuvem (IN 94, Anexo I)**:\n  - para criar, ampliar ou renovar data center, usar nuvem, salvo inviabilidade demonstrada no ETP;\n  - seguir as normas do **GSI/PR**;\n  - provedor com certificações de segurança;\n  - portabilidade de dados e software.\n  - **Novidade**: o Decreto 13.201/2026 restringe hospedar dados em \"ambiente externo\" a dados sem restrição de acesso, com decisão do Comitê de Governança Digital, análise de risco e backup no Brasil. Pelo art. 47, vale para contratos firmados após 180 dias da publicação (DOU de 10/12/2026), prazo prorrogável pela SGD; a interação com a IN 94 está a confirmar.\n- **Valor**: o art. 1º, §2º da IN 94 exige aprovação técnica prévia do Órgão Central do SISP acima de certos valores (Decreto 7.579/2011, art. 9º-A).\n- **Lei 14.133, licitação**:\n  - **modalidades** (art. 28): pregão, concorrência, concurso, leilão, diálogo competitivo;\n  - **critérios** (art. 33): menor preço, maior desconto, melhor técnica ou conteúdo artístico, **técnica e preço**, maior lance, maior retorno econômico.\n  - **Técnica e preço** (art. 36) é obrigatória quando o ETP demonstra a relevância técnica, incluindo **bens e serviços especiais de TIC**; peso técnico de até 70%.\n  - **Pregão**: obrigatório para bens e serviços comuns (art. 6º, XLI).\n  - **Art. 41**: o edital pode, excepcionalmente, indicar marca ou modelo com justificativa formal e exigir **amostra ou prova de conceito**, desde que previsto no edital e justificado.\n- **Lei 14.133, contratação direta**:\n  - **inexigibilidade** (art. 74, I): fornecedor exclusivo, comprovado por atestado, contrato de exclusividade ou declaração do fabricante; \"**vedada a preferência por marca específica**\" (§1º);\n  - **dispensa por valor** (art. 75): valores originais R$ 100 mil (obras e engenharia) e R$ 50 mil (outros); **em 2026**: R$ 130.984,20 e **R$ 65.492,11** (Decreto 12.807/2025).\n- **Sanções (Lei 14.133, art. 156)**:\n  - advertência;\n  - multa de 0,5% a 30%;\n  - **impedimento**: no âmbito do ente sancionador, até **3 anos**;\n  - **declaração de inidoneidade**: **todos os entes**, de **3 a 6 anos**.",
+   "pontosCobrados": [
+    "**STN 2024 q.39**: o que a IN 94 **permite** → **D**: elaborar o ETP para definir necessidades de negócio e tecnológicas.",
+    "**STN 2024 (Infra) q.31** → **D** (I e II):",
+    "**STN 2024 (Infra) q.32**: o documento que define o interesse público e a solução e embasa o TR é o **Estudo Técnico Preliminar** → **D**.",
+    "**STN 2024 (Infra) q.33** (nuvem) → **B** (só II): seguir as normas do GSI/PR.",
+    "**STN 2024 (Infra) q.35** (nuvem, VoIP, CFTV, IoT) → **B** S–N–N–S.",
+    "**TCE-GO 2024 q.95** (especificação que só uma marca atende): gabarito **C**, inexigibilidade.",
+    "**TCE-GO 2024 q.96**: **anulada**. \"Técnica e preço\" é **critério de julgamento**, não modalidade.",
+    "**TCE-GO 2024 q.97** (certificações e amostras): verificar a validade e relevância das certificações e a conformidade das amostras com o edital → **D**.",
+    "**TCE-SC 2026 q.78**: a sanção que impede licitar/contratar em **todos os entes** por até 6 anos é a **declaração de inidoneidade** (alternativa **D**)."
+   ],
+   "pegadinhas": [
+    "Impedimento = **ente que sancionou**, até 3 anos. Inidoneidade = **todos os entes**, de 3 a 6 anos.",
+    "A \"suspensão temporária\" era da Lei 8.666; não existe na 14.133.",
+    "Técnica e preço **não** é modalidade. Os critérios e as modalidades estão em listas diferentes (arts. 28 e 33).",
+    "Uma declaração de exclusividade emitida pela própria empresa **não** serve para a IN 94; vale a do fabricante, atestado ou contrato (Lei, art. 74, §1º).",
+    "VoIP e CFTV **não** são TIC para a IN 94.",
+    "PDTIC (plano do órgão) ≠ PCA (plano anual de contratações) ≠ ETP (uma contratação) ≠ TR (especificação para seleção e execução).",
+    "Os valores de dispensa são atualizados anualmente por decreto. Confira o ano da prova."
+   ],
+   "fontes": [
+    {
+     "titulo": "Lei 14.133/2021",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+    },
+    {
+     "titulo": "IN SGD/ME 94/2022 (texto reproduzido; conferir no DOU de 29/12/2022, Seção 1, p. 114)",
+     "url": "https://ronnycharles.com.br/?p=9124"
+    },
+    {
+     "titulo": "SGD – Workshop IN 94/2022 (gov.br)",
+     "url": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/workshop_in_94_2022.pdf"
+    },
+    {
+     "titulo": "Decreto 12.807/2025 (valores 2026)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12807.htm"
+    },
+    {
+     "titulo": "Decreto 13.201/2026 (dados em ambiente externo; resumo Lex)",
+     "url": "https://www.lex.com.br/decreto-no-13-201-de-9-de-dezembro-de-2026/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-95",
+    "fgv-tcego-2024-analista-ti-96",
+    "fgv-tcego-2024-analista-ti-97",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-39",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-31",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-32",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-33",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-35",
+    "fgv-tcesc-2026-auditor-ti-78",
+    "fgv-sefazam-2022-analista-ti-manha-39",
+    "fgv-seplagniteroi-2024-appgg-ti-53",
+    "fgv-tcepe-2025-analista-ti-46",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-48",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-52",
+    "fgv-cgesc-2023-auditor-computacao-tarde-56",
+    "fgv-cgesc-2023-auditor-computacao-tarde-57",
+    "fgv-cgesc-2023-auditor-computacao-tarde-58"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 17,
+    "percentualMateria": 0.68
+   }
+  },
+  {
+   "id": "gestao-contratos",
+   "status": "revisado",
+   "resumo": "A gestão do contrato de TIC é a 3ª fase da IN SGD/ME 94/2022. É conduzida pela **equipe de gestão e fiscalização**: gestor, fiscais técnico, requisitante, administrativo e setorial. Do lado da contratada atua o **preposto**. As ferramentas principais são **ordens de serviço**, **níveis de serviço com glosas** e **recebimento provisório/definitivo**. A Lei 14.133/2021 dá à Administração o dever de fiscalizar (art. 117) e prerrogativas como alterar e extinguir o contrato e aplicar sanções (art. 104).",
+   "conteudo": "## Conceitos\n\n- **Papéis (IN 94, art. 2º, V–VI)**:\n  - **Gestor do Contrato**: servidor com atribuições gerenciais, **preferencialmente da Área Requisitante**, que coordena a gestão e a fiscalização.\n  - **Fiscal Técnico**: servidor da **Área de TIC**; fiscaliza do ponto de vista técnico.\n  - **Fiscal Requisitante**: servidor da **Área Requisitante**; fiscaliza do ponto de vista de negócio e funcional.\n  - **Fiscal Administrativo**: servidor da **Área Administrativa**; cuida dos aspectos administrativos.\n  - **Fiscal Setorial**: atua quando a execução é descentralizada.\n  - **Preposto**: **representante da contratada**, que acompanha a execução e é o interlocutor junto à contratante.\n- **Fluxo de gestão (IN 94, arts. 29–35)**:\n  - designação da equipe (art. 29);\n  - **reunião inicial** com ata, conduzida pelo gestor, com Termos de Compromisso e de Ciência (art. 31);\n  - **Ordens de Serviço/Fornecimento** com serviço, volume, cronograma e responsáveis (art. 32);\n  - monitoramento e Histórico de Gestão do Contrato (art. 33);\n  - transição e encerramento (art. 35): transferência de conhecimento, devolução de recursos, revogação de acessos.\n- **Recebimento (IN 94, art. 33)**:\n  - **provisório**: termo do **Fiscal Técnico**, apoiado pelo Fiscal Requisitante;\n  - **definitivo**: termo do **Gestor**, apoiado pelos fiscais técnico, setorial e requisitante.\n- **Recebimento (Lei 14.133, art. 140)**:\n  - provisório: pelo responsável pelo acompanhamento;\n  - definitivo: por servidor ou comissão designada, mediante termo detalhado.\n- **Níveis de serviço**:\n  - os SLAs/indicadores constam do TR;\n  - as **glosas** (redução de pagamento) aplicam-se nos casos previstos, como não atingir os valores mínimos de aceitação (IN 94, art. 19, III);\n  - as **sanções** seguem os arts. 155–163 da Lei, com proporcionalidade (art. 19, IV).\n- **Fiscal (Lei 14.133, art. 117)**:\n  - acompanha e fiscaliza;\n  - **anota as ocorrências em registro próprio** e determina a regularização;\n  - **informa os superiores** do que exceder sua competência;\n  - pode ser auxiliado por terceiros, que não exercem atribuição exclusiva de fiscal.\n- **Alterações (Lei, art. 125)**: acréscimos ou supressões unilaterais de até **25%**; até **50%** para acréscimos em reforma de edifício ou equipamento.\n- **Duração**:\n  - serviços e fornecimentos contínuos até **5 anos** (art. 106), prorrogáveis até **10 anos** (art. 107);\n  - a contratada pode pedir a extinção por atraso de pagamento superior a 2 meses (art. 137, §2º).\n- **Sanções** (art. 156): advertência; multa (0,5%–30%); impedimento (ente sancionador, até 3 anos); inidoneidade (todos os entes, de 3 a 6 anos). A multa de mora vem do art. 162.\n- **Extinção**: exige processo motivado, com **contraditório e ampla defesa** (art. 137).",
+   "pontosCobrados": [
+    "**STN 2024 (Infra) q.34** → **B** (só II): o preposto é o representante da contratada.",
+    "**TCE-GO 2024 q.100** (papel do fiscal) → **D**: acompanhar a execução, registrando e notificando irregularidades à autoridade competente.",
+    "**TCE-GO 2024 q.98** (descumprimento de SLA) → **A**: notificação formal ao fornecedor, para auditoria técnica e ajustes.",
+    "**TCE-GO 2024 q.99** (produto fora da especificação) → **B**: exigir a revisão sem custos adicionais, com base nas cláusulas de nível de serviço."
+   ],
+   "pegadinhas": [
+    "**Fiscal Técnico = Área de TIC**; **Fiscal Requisitante = área de negócio**. A FGV troca as definições.",
+    "Preposto é da **contratada**, não servidor.",
+    "O fiscal registra e comunica. A sanção é aplicada pela autoridade competente, após processo com contraditório e ampla defesa.",
+    "A glosa só incide como previsto no contrato/TR. Nada de redução \"independente do contrato\" nem de rescisão sumária.",
+    "Provisório = fiscal técnico. Definitivo = gestor."
+   ],
+   "fontes": [
+    {
+     "titulo": "Lei 14.133/2021",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+    },
+    {
+     "titulo": "IN SGD/ME 94/2022 (texto reproduzido; conferir no DOU)",
+     "url": "https://ronnycharles.com.br/?p=9124"
+    },
+    {
+     "titulo": "SGD – Workshop IN 94/2022 (gov.br)",
+     "url": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/workshop_in_94_2022.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-98",
+    "fgv-tcego-2024-analista-ti-99",
+    "fgv-tcego-2024-analista-ti-100",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-34",
+    "fgv-tcepe-2025-analista-ti-46",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-48",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-52",
+    "fgv-cgesc-2023-auditor-computacao-tarde-59"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 8,
+    "percentualMateria": 0.32
+   }
+  }
+ ]
+}

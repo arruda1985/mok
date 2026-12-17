@@ -1,0 +1,820 @@
+{
+ "materia": "lingua-portuguesa",
+ "topicos": [
+  {
+   "id": "coesao-textual",
+   "status": "rascunho",
+   "resumo": "Coesão é a ligação entre as partes do texto, feita por **referência** (retomar ou antecipar termos), **substituição/elipse**, **coesão lexical** (sinônimos, hiperônimos, nominalizações) e **conexão** (conectivos). A FGV pergunta a que termo um pronome ou expressão se refere e quais retomadas são possíveis.",
+   "conteudo": "## Conceitos\n\n- **Anáfora** (retoma algo anterior) × **catáfora** (antecipa algo posterior).\n- **Pronomes relativos** (\"que\", \"o qual\", \"cujo\") retomam o antecedente imediato ou o núcleo do sintagma: identifique-o pela concordância.\n- **Possessivos** (\"sua\") geram ambiguidade: procure o referente mais lógico, não só o mais próximo (Manual de Redação, 11.6, Ambiguidade).\n- **Nominalização** retoma um verbo como substantivo: \"convocou\" → \"a convocação\".\n- **Demonstrativos** no texto: *este* (o que vem a seguir/o mais próximo), *esse* (o que já foi dito), *aquele* (o mais distante) (Manual, 11.10.3).\n- **Conectivos** trocam pontos por relações lógicas (ver relações lógico-semânticas).",
+   "pontosCobrados": [
+    "**TCE-SC 2026, q. 10** (A): \"A **convocação** ocorre...\" retoma o verbo \"convocou\" do parágrafo anterior (coesão por nominalização).",
+    "**TCE-SC 2026, q. 4** (D errada): em \"Função Fiscalizadora, aquela **que** compreende...\" e \"auditorias e inspeções, **que** podem ser...\", os dois \"que\" têm antecedentes diferentes.",
+    "**TCE-SC 2026, q. 5** (A errada): \"da **sua** organização\" refere-se ao órgão ou entidade fiscalizada, não ao TCU.",
+    "**SEF-MG 2023, q. 5** (E): substituir o ponto entre \"No universo tudo procede por vias indiretas\" e \"Não existem linhas retas\" pelo conectivo **pois** (explicação)."
+   ],
+   "pegadinhas": [
+    "O termo mais próximo nem sempre é o referente.",
+    "Pronome relativo concorda com o antecedente: \"podem\" (plural) mostra que o antecedente é \"auditorias e inspeções\".",
+    "Troca de conectivo só é adequada se preserva a relação lógica e a gramática da frase."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "Ingedore Koch, A coesão textual",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-4",
+    "fgv-tcesc-2026-auditor-ti-5",
+    "fgv-tcesc-2026-auditor-ti-10",
+    "fgv-sefmg-2023-auditor-ti-manha-5",
+    "fgv-smfcuiaba-2024-auditor-manha-5",
+    "fgv-seplagniteroi-2024-appgg-ti-3",
+    "fgv-seplagniteroi-2024-appgg-ti-4",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-1",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-4",
+    "fgv-pbh-2023-apg-ciencia-computacao-2",
+    "fgv-cvm-2024-analista-ti-8",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-4",
+    "fgv-alema-2023-analista-sistemas-6",
+    "fgv-mpgo-2022-analista-informatica-11",
+    "fgv-mpsc-2022-analista-ti-18",
+    "fgv-trt16-2022-analista-ti-5",
+    "fgv-trt16-2022-analista-ti-9",
+    "fgv-trt16-2022-analista-ti-10",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-4",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-4",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-11",
+    "fgv-tcees-2023-auditor-ti-1",
+    "fgv-cgesc-2023-auditor-computacao-manha-3",
+    "fgv-cgesc-2023-auditor-computacao-manha-11"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 24,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "crase",
+   "status": "rascunho",
+   "resumo": "O acento grave marca a **crase**, ou seja, a fusão da preposição **a** com o artigo feminino **a(s)** ou com o **a** inicial de *aquele(s), aquela(s), aquilo* (Acordo, Base XII). Só há crase quando há, ao mesmo tempo, um termo que exige a preposição \"a\" e uma palavra feminina que admite o artigo.",
+   "conteudo": "## Conceitos\n\n- **Obrigatória**: regência + artigo (\"respondem **às** necessidades\", \"levados **à** Justiça\"); locuções adverbiais/prepositivas femininas (\"**à** força\", \"**à** medida que\"); \"**à** moda de\"; endereço com artigo (\"hotel **à** Rua Santa Clara\").\n- **Proibida**: antes de masculino, de verbo, da maioria dos pronomes (ela, esta, Vossa Excelência), entre palavras repetidas (\"cara a cara\"), com \"a\" no singular diante de plural (\"a pessoas\") e **depois de outra preposição** (\"para **as** novas funções\").\n- **Facultativa**: antes de **pronome possessivo feminino** (\"prestamos atenção à/a nossa felicidade\"), de nomes próprios femininos de pessoa e depois de \"até\".\n- **Teste prático**: troque por uma palavra masculina. Se aparecer \"ao\", há crase (\"volta à terra\" → \"volta ao mar\").",
+   "pontosCobrados": [
+    "**TCE-GO 2024, q. 9** (A): \"prestamos atenção **à nossa felicidade**\" → crase facultativa (antes de possessivo).",
+    "**TCE-SC 2026, q. 9** (E): \"dirige seu foco para **às** novas funções\" → incorreto: depois da preposição \"para\" não cabe outra preposição \"a\"."
+   ],
+   "pegadinhas": [
+    "\"À força\" (locução adverbial de modo) leva acento. \"Obedecidas à força\" está correto (TCE-SC 2026, q. 9, C).",
+    "\"Voltados à fiscalização\": \"voltado\" rege \"a\", e \"fiscalização\" admite artigo, então há crase.",
+    "Possessivo **substantivo** (sem núcleo expresso) segue o artigo: \"Refiro-me à sua proposta, não à minha\"."
+   ],
+   "fontes": [
+    {
+     "titulo": "Decreto 6.583/2008, Acordo Ortográfico, Base XII (emprego do acento grave)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm"
+    },
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "Cunha & Cintra, Nova Gramática do Português Contemporâneo (crase facultativa)",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-9",
+    "fgv-tcesc-2026-auditor-ti-9"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.0
+   }
+  },
+  {
+   "id": "interpretacao-textos",
+   "status": "rascunho",
+   "resumo": "Compreender é recuperar o que o texto **diz** (informação explícita); interpretar é inferir o que ele **permite concluir** (pressupostos, subentendidos, intenção do autor). A FGV usa textos curtos (citações, notícias, trechos de sites institucionais) e pergunta a ideia central, a finalidade do texto ou o que uma frase \"alude/critica\".",
+   "conteudo": "## Conceitos\n\n- **Tema × ideia central × finalidade**: o assunto (tema) não é a tese; a \"finalidade/interesse maior\" de uma introdução costuma estar no verbo que abre o texto (\"O artigo **analisa a evolução**...\").\n- **Inferência legítima**: só vale o que o texto autoriza; extrapolação (ir além), redução (pegar só uma parte) e contradição são os três erros clássicos das alternativas.\n- **Pressuposto** (marcado na frase: \"ainda\", \"deixou de\", \"do tempo em que...\") × **subentendido** (depende do contexto).\n- **Ironia e crítica implícita**: \"do tempo em que as pessoas sabiam escrever e ler\" pressupõe que hoje não sabem.\n- **Classificação pelo conteúdo**: identificar, por descrição, a qual categoria um trecho pertence (ex.: função corretiva × normativa × consultiva de um Tribunal de Contas).",
+   "pontosCobrados": [
+    "**TCE-SC 2026, q. 6** (D): a introdução de artigo \"analisa a evolução\" e explica o embasamento das novas funções → objetivo é **mostrar e justificar a evolução** das funções dos TCs.",
+    "**TCE-SC 2026, q. 8** (B): fixar prazo para cumprir a lei, sustar ato e aplicar sanções → função **corretiva**.",
+    "**TCE-SC 2026, q. 4** (A): \"função que **compreende** a realização das auditorias\" → compreender = abarcar, não entender (sentido contextual).",
+    "**TCE-PA 2024, q. 1** (C): Voltaire critica documentos públicos e jornais que \"infeccionam\" o público com expressões impróprias → problema de linguagem inadequada em textos de muitos leitores.",
+    "**TCE-PA 2024, q. 2** (B): \"A carta é telefonema antiquado, do tempo em que as pessoas sabiam escrever e ler\" → crítica à educação moderna (pressuposto)."
+   ],
+   "pegadinhas": [
+    "Alternativa com palavra absoluta (\"sem ressalvas\", \"a principal\", \"sempre\") costuma extrapolar: \"uma das funções\" **não** diz que é a principal (TCE-SC 2026, q. 4, B).",
+    "\"Além de\" acrescenta itens, não os hierarquiza como \"mais importantes\".",
+    "Não confunda o que o autor **critica** com o que ele **defende**."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "Cunha & Cintra, Nova Gramática do Português Contemporâneo",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-4",
+    "fgv-tcesc-2026-auditor-ti-6",
+    "fgv-tcesc-2026-auditor-ti-8",
+    "fgv-sefmg-2023-auditor-ti-manha-1",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-1",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-2",
+    "fgv-sefazam-2022-analista-ti-manha-1",
+    "fgv-sefazam-2022-analista-ti-manha-3",
+    "fgv-sefazam-2022-analista-ti-manha-4",
+    "fgv-sefazam-2022-analista-ti-manha-5",
+    "fgv-sefazam-2022-analista-ti-manha-6",
+    "fgv-sefazam-2022-analista-ti-manha-7",
+    "fgv-sefazam-2022-analista-ti-manha-8",
+    "fgv-sefazam-2022-analista-ti-manha-9",
+    "fgv-sefazam-2022-analista-ti-manha-10",
+    "fgv-sjc-2024-analista-ti-1",
+    "fgv-sjc-2024-analista-ti-2",
+    "fgv-sjc-2024-analista-ti-4",
+    "fgv-smfcuiaba-2024-auditor-manha-6",
+    "fgv-smfcuiaba-2024-auditor-manha-7",
+    "fgv-seplagniteroi-2024-appgg-ti-2",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-4",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-5",
+    "fgv-pbh-2023-apg-ciencia-computacao-1",
+    "fgv-pbh-2023-apg-ciencia-computacao-2",
+    "fgv-pbh-2023-apg-ciencia-computacao-10",
+    "fgv-cgmcuiaba-2024-auditor-2",
+    "fgv-cgmcuiaba-2024-auditor-3",
+    "fgv-cgmcuiaba-2024-auditor-4",
+    "fgv-cgmcuiaba-2024-auditor-5",
+    "fgv-cvm-2024-analista-ti-1",
+    "fgv-cvm-2024-analista-ti-2",
+    "fgv-cvm-2024-analista-ti-3",
+    "fgv-cvm-2024-analista-ti-5",
+    "fgv-cvm-2024-analista-ti-9",
+    "fgv-cvm-2024-analista-ti-10",
+    "fgv-dataprev-2024-ati-desenvolvimento-3",
+    "fgv-dataprev-2024-ati-desenvolvimento-4",
+    "fgv-dataprev-2024-ati-desenvolvimento-8",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-1",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-9",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-11",
+    "fgv-alema-2023-analista-sistemas-1",
+    "fgv-alema-2023-analista-sistemas-4",
+    "fgv-alema-2023-analista-sistemas-8",
+    "fgv-alema-2023-analista-sistemas-14",
+    "fgv-alema-2023-analista-sistemas-18",
+    "fgv-alema-2023-analista-sistemas-19",
+    "fgv-alema-2023-analista-sistemas-20",
+    "fgv-alema-2023-analista-sistemas-21",
+    "fgv-alema-2023-analista-sistemas-22",
+    "fgv-alema-2023-analista-sistemas-23",
+    "fgv-mpgo-2022-analista-informatica-1",
+    "fgv-mpgo-2022-analista-informatica-2",
+    "fgv-mpgo-2022-analista-informatica-5",
+    "fgv-mpgo-2022-analista-informatica-6",
+    "fgv-mpgo-2022-analista-informatica-7",
+    "fgv-mpgo-2022-analista-informatica-8",
+    "fgv-mpgo-2022-analista-informatica-10",
+    "fgv-mpgo-2022-analista-informatica-11",
+    "fgv-mpgo-2022-analista-informatica-13",
+    "fgv-mpgo-2022-analista-informatica-14",
+    "fgv-mpsc-2022-analista-ti-1",
+    "fgv-mpsc-2022-analista-ti-3",
+    "fgv-mpsc-2022-analista-ti-4",
+    "fgv-mpsc-2022-analista-ti-5",
+    "fgv-mpsc-2022-analista-ti-10",
+    "fgv-mpsc-2022-analista-ti-12",
+    "fgv-mpsc-2022-analista-ti-15",
+    "fgv-mpsc-2022-analista-ti-16",
+    "fgv-tjdft-2022-analista-sistemas-1",
+    "fgv-tjdft-2022-analista-sistemas-2",
+    "fgv-tjdft-2022-analista-sistemas-3",
+    "fgv-tjdft-2022-analista-sistemas-9",
+    "fgv-tjdft-2022-analista-sistemas-10",
+    "fgv-trt16-2022-analista-ti-2",
+    "fgv-trt16-2022-analista-ti-3",
+    "fgv-trt16-2022-analista-ti-4",
+    "fgv-trt16-2022-analista-ti-6",
+    "fgv-trt16-2022-analista-ti-8",
+    "fgv-tcepe-2025-auditor-ti-3",
+    "fgv-tcepe-2025-analista-ti-6",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-1",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-4",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-5",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-6",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-1",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-2",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-10",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-11",
+    "fgv-tcees-2023-auditor-ti-3",
+    "fgv-tcees-2023-auditor-ti-5",
+    "fgv-tcees-2023-auditor-ti-6",
+    "fgv-cgesc-2023-auditor-computacao-manha-3",
+    "fgv-cgesc-2023-auditor-computacao-manha-5",
+    "fgv-cgesc-2023-auditor-computacao-manha-6",
+    "fgv-cgesc-2023-auditor-computacao-manha-9",
+    "fgv-cgesc-2023-auditor-computacao-manha-11",
+    "fgv-cgesc-2023-auditor-computacao-manha-12",
+    "fgv-cgesc-2023-auditor-computacao-manha-13"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 100,
+    "percentualMateria": 0.25
+   }
+  },
+  {
+   "id": "morfologia",
+   "status": "rascunho",
+   "resumo": "Classes de palavras e seus **valores** (adjetivo de qualidade × estado × relação; preposição com valor semântico × exigida pela regência), **flexão** (particípios duplos dos verbos abundantes) e **formação/abreviação** (siglas, acrônimos, redução de compostos e advérbios em -mente). A FGV costuma cobrar a classificação pelo sentido no contexto, não pela definição decorada.",
+   "conteudo": "## Conceitos\n\n- **Adjetivo** (Celso Cunha): qualidade (*belos, duro, forte*), característica, **estado** (condição transitória: *irritado, gripado*), relação (*humana, literário*).\n- **Locução adjetiva → adjetivo**: só é possível quando o sentido é preservado: \"do homem\" ≠ \"humano\"; \"da literatura\" ≈ \"literário\"; \"da cidade\" = urbana, não \"suburbana\".\n- **Preposição**: tem *valor gramatical* (relacional) quando exigida pela regência de um termo anterior (*gostar **de**, esquecer-se **de**, necessidade **de***); tem *valor semântico* quando acrescenta sentido (*um pouco **de** loucura* = parte; *à Rua X* = lugar; *ao chão* = direção).\n- **Verbos abundantes** (dois particípios): aceitado/aceito (aceite), entregado/entregue, pegado/pego, expressado/expresso, ganhado/ganho, pagado/pago. Regra geral: forma regular com *ter/haver*, forma irregular com *ser/estar*. **\"Chego\" não é particípio**: chegar só tem \"chegado\".\n- **Siglas × acrônimos** (Manual de Redação, 10.6): **sigla** = soma das **iniciais** (CEF, STF, TCU); **acrônimo** = soma de sílabas ou partes dos vocábulos (Anvisa, Petrobras, Unicamp, Bradesco).\n- **Abreviação vocabular**: redução de compostos coordenados (*micro e macroproblemas*, *clara e calmamente*), siglas (EUA). **Composição** (anglo-saxônicos) não é abreviação.",
+   "pontosCobrados": [
+    "**TCE-GO 2024, q. 1** (A) e **TCE-PA 2024, q. 9** (D): adjetivo de estado → *irritado*, *gripados*.",
+    "**SEF-MG 2023 (manhã), q. 7** (E): \"um pouco **de** loucura\" → preposição com valor semântico (partitivo). Nas demais, a preposição é exigida pela regência.",
+    "**TCE-PA 2024, q. 7** (C): \"chego\" é forma inadequada de particípio.",
+    "**TCE-SC 2026, q. 7** (B): STF, como TCU, é sigla formada pelas iniciais. PETROBRAS, UNICAMP, SUSEPE e BRADESCO são acrônimos.",
+    "**TCE-PA 2024, q. 6** (E): \"Os animais e os humanos...\" não tem abreviação. A tem *clara e calmamente* (sufixo -mente só no último), B tem *micro e macroproblemas*, C tem a sigla EUA e D tem *anglo-saxônicos*, que o gabarito também conta como abreviação (forma reduzida \"anglo-\").",
+    "**TCE-PA 2024, q. 10** (anulada): substituição de locução adjetiva por adjetivo."
+   ],
+   "pegadinhas": [
+    "O mesmo adjetivo muda de valor conforme o contexto: \"homens sábios\" (qualidade) × \"considerando-se sábios\" (qualidade atribuída).",
+    "\"Pego\" com timbre fechado é aceito como particípio no uso brasileiro. \"Chego\" não é.",
+    "Preposição exigida por **nome** (necessidade **de**) também é gramatical, não só a exigida por verbo."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "ABL, Vocabulário Ortográfico da Língua Portuguesa (VOLP)",
+     "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+    },
+    {
+     "titulo": "Cunha & Cintra, Nova Gramática do Português Contemporâneo (valores do adjetivo; verbos abundantes)",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-1",
+    "fgv-tcego-2024-analista-ti-15",
+    "fgv-tcesc-2026-auditor-ti-7",
+    "fgv-sefmg-2023-auditor-ti-manha-6",
+    "fgv-sefmg-2023-auditor-ti-manha-7",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-6",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-7",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-9",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-10",
+    "fgv-sjc-2024-analista-ti-3",
+    "fgv-sjc-2024-analista-ti-6",
+    "fgv-sjc-2024-analista-ti-7",
+    "fgv-sjc-2024-analista-ti-8",
+    "fgv-sjc-2024-analista-ti-11",
+    "fgv-sjc-2024-analista-ti-13",
+    "fgv-sjc-2024-analista-ti-14",
+    "fgv-sjc-2024-analista-ti-15",
+    "fgv-smfcuiaba-2024-auditor-manha-2",
+    "fgv-seplagniteroi-2024-appgg-ti-7",
+    "fgv-seplagniteroi-2024-appgg-ti-12",
+    "fgv-seplagniteroi-2024-appgg-ti-13",
+    "fgv-pbh-2023-apg-ciencia-computacao-8",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-13",
+    "fgv-alema-2023-analista-sistemas-5",
+    "fgv-alema-2023-analista-sistemas-6",
+    "fgv-alema-2023-analista-sistemas-17",
+    "fgv-alema-2023-analista-sistemas-24",
+    "fgv-mpgo-2022-analista-informatica-12",
+    "fgv-mpsc-2022-analista-ti-17",
+    "fgv-tjdft-2022-analista-sistemas-6",
+    "fgv-trt13-2022-analista-ti-3",
+    "fgv-trt13-2022-analista-ti-10",
+    "fgv-tcepe-2025-auditor-ti-5",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-3",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-3",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-2",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-13",
+    "fgv-cgesc-2023-auditor-computacao-manha-4"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 38,
+    "percentualMateria": 0.09
+   }
+  },
+  {
+   "id": "morfossintaxe",
+   "status": "rascunho",
+   "resumo": "Estrutura do período: termos da oração (sujeito, predicado, complementos, adjuntos), período composto por coordenação e subordinação, orações **reduzidas** (infinitivo, gerúndio, particípio) e **desenvolvidas** (com conectivo e verbo flexionado), e **paralelismo sintático**. A FGV pede transformações (reduzida → desenvolvida, oração → nome) e reconhecimento de paralelismo.",
+   "conteudo": "## Conceitos\n\n- **Reduzida × desenvolvida**: \"É raro alguém **querer** ouvir\" → \"É raro **que alguém queira** ouvir\"; \"sem **aceitar**\" → \"sem **que se aceite**\". O tempo e o modo verbais devem ser compatíveis (subjuntivo em subordinadas substantivas de juízo de valor e em adverbiais com \"sem que\", \"para que\").\n- **Nominalização**: transformar a oração em substantivo abstrato de ação: aceitar → aceitação; perder → **perda** (não \"perca\", que é forma verbal); ver → visão.\n- **Paralelismo sintático**: elementos coordenados ou comparados devem ter a mesma estrutura gramatical (\"a mente aberta por um milagre\" / \"a mente fechada por uma crença\"). O Manual de Redação (11.4) trata os erros de paralelismo como falha de construção.\n- **Valor sintático dos termos preposicionados**: \"realização **das auditorias**\" (o que é realizado, complemento nominal com valor de paciente) × \"programas **do governo**\" (adjunto adnominal de posse/autoria).",
+   "pontosCobrados": [
+    "**TCE-GO 2024, q. 2** (B): \"É raro alguém querer ouvir aquilo...\" → \"que alguém queira ouvir aquilo\" (substantiva subjetiva desenvolvida).",
+    "**TCE-GO 2024, q. 4** (C): paralelismo em \"a mente aberta por um milagre do que a mente fechada por uma crença\". Em A, \"comida, a do corpo\" quebra a simetria com as outras orações.",
+    "**SEF-MG 2023 (manhã), q. 2** (C, gabarito oficial): a transformação inadequada é \"em achar\" → \"no achado de\" / \"em que se ache\". Observação: a alternativa B traz \"sem a **perca**\", e \"perda\" seria o substantivo padrão. A escolha da banca por C não é evidente (ver dúvidas).",
+    "**TCE-SC 2026, q. 4** (C errada): \"das auditorias\" e \"do governo\" não têm o mesmo valor sintático."
+   ],
+   "pegadinhas": [
+    "\"Prefiro X **do que** Y\" é corrigido pela gramática normativa para \"prefiro X **a** Y\", mas o item da FGV avaliou apenas o paralelismo.",
+    "Desenvolver uma oração exige manter o sentido e a correlação de tempos: \"foi preciso ... para que se **engrandecesse**\", não \"engrandeça\"."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "Evanildo Bechara, Moderna Gramática Portuguesa",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-2",
+    "fgv-tcego-2024-analista-ti-4",
+    "fgv-sefmg-2023-auditor-ti-manha-2",
+    "fgv-sjc-2024-analista-ti-12",
+    "fgv-smfcuiaba-2024-auditor-manha-1",
+    "fgv-smfcuiaba-2024-auditor-manha-7",
+    "fgv-smfcuiaba-2024-auditor-manha-8",
+    "fgv-seplagniteroi-2024-appgg-ti-6",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-2",
+    "fgv-pbh-2023-apg-ciencia-computacao-3",
+    "fgv-pbh-2023-apg-ciencia-computacao-5",
+    "fgv-cgmcuiaba-2024-auditor-6",
+    "fgv-dataprev-2024-ati-desenvolvimento-1",
+    "fgv-dataprev-2024-ati-desenvolvimento-7",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-10",
+    "fgv-alema-2023-analista-sistemas-9",
+    "fgv-alema-2023-analista-sistemas-13",
+    "fgv-alema-2023-analista-sistemas-15",
+    "fgv-alema-2023-analista-sistemas-16",
+    "fgv-alema-2023-analista-sistemas-24",
+    "fgv-alema-2023-analista-sistemas-25",
+    "fgv-mpgo-2022-analista-informatica-15",
+    "fgv-mpsc-2022-analista-ti-19",
+    "fgv-tjdft-2022-analista-sistemas-5",
+    "fgv-tjdft-2022-analista-sistemas-7",
+    "fgv-tjdft-2022-analista-sistemas-9",
+    "fgv-trt13-2022-analista-ti-7",
+    "fgv-tcepe-2025-auditor-ti-6",
+    "fgv-tcepe-2025-analista-ti-1",
+    "fgv-tcepe-2025-analista-ti-4",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-2",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-5",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-3",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-8",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-10",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-12",
+    "fgv-cgesc-2023-auditor-computacao-manha-8",
+    "fgv-cgesc-2023-auditor-computacao-manha-10"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 38,
+    "percentualMateria": 0.09
+   }
+  },
+  {
+   "id": "ortografia",
+   "status": "rascunho",
+   "resumo": "Ortografia oficial: Acordo Ortográfico de 1990, promulgado pelo Decreto 6.583/2008 (Bases I a XXI: alfabeto, acentuação, trema, hífen, maiúsculas etc.), e o VOLP da ABL como referência de grafia. A FGV cobra pouco regra de acento isolada e muito **grafia ligada ao sentido**: a/há, homônimos e parônimos, embaixo/debaixo, mal/mau.",
+   "conteudo": "## Conceitos\n\n- **A × HÁ** (Manual de Redação, 12.1): *a* (preposição) indica futuro ou distância (\"daqui a duas horas\", \"a um quilômetro\"); *há* (verbo haver) indica tempo decorrido ou existência (\"há dez anos\", \"há brinquedos\"). \"Há dois anos atrás\" é pleonasmo.\n- **Homônimos** (mesma grafia ou som) × **parônimos** (semelhantes): cessão/seção/sessão, descrição/discrição, emigrar/imigrar, infringir/infligir, ratificar/retificar (ver também o tópico semântica).\n- **Debaixo × embaixo**: *debaixo (de)* = sob, em situação inferior a algo (\"debaixo da cama\"); para lugar mais baixo sem complemento a forma usual é *embaixo/abaixo* (\"ali embaixo\").\n- **Acentuação** (Bases VIII a XI) e **hífen** (Bases XV a XVII): sem acento em ditongos abertos de paroxítonas (ideia), queda do trema, *anti-inflacionário*, *antissocial*.",
+   "pontosCobrados": [
+    "**TCE-PA 2024, q. 5** (A): \"Os atletas estão **há** poucos dias das Olimpíadas\" → o correto é **a** (tempo futuro/distância).",
+    "**TCE-PA 2024, q. 8** (A): \"Aquela casa, ali **debaixo**\" → mal empregado (lugar sem complemento: \"ali embaixo\"). Nas demais, *debaixo de* = sob.",
+    "**TCE-SC 2026, q. 1** (A): troca entre parônimos **emigrantes/imigrantes** (quem chega à Europa e aos EUA é *imigrante* nesses países)."
+   ],
+   "pegadinhas": [
+    "\"Há cerca de\" (faz aproximadamente) × \"a cerca de\" (a uma distância aproximada de) × \"acerca de\" (sobre).",
+    "\"Mal\" (advérbio, oposto de bem) × \"mau\" (adjetivo, oposto de bom): \"mal executadas\" está certo (TCE-SC 2026, q. 1, E).",
+    "O VOLP registra grafia, não regência nem sentido. Para sentido, consulte dicionário."
+   ],
+   "fontes": [
+    {
+     "titulo": "Decreto 6.583/2008 (Acordo Ortográfico de 1990)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm"
+    },
+    {
+     "titulo": "ABL, Vocabulário Ortográfico da Língua Portuguesa (VOLP)",
+     "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+    },
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-1",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-5",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-8",
+    "fgv-alema-2023-analista-sistemas-10",
+    "fgv-cgesc-2023-auditor-computacao-manha-13"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 5,
+    "percentualMateria": 0.01
+   }
+  },
+  {
+   "id": "reescrita",
+   "status": "rascunho",
+   "resumo": "Reescrita de frases e parágrafos: trocar estruturas mantendo o **sentido** e a **correção**. Na FGV aparecem passiva analítica ↔ sintética, mudança de ordem, negativa ↔ afirmativa, reduzida ↔ desenvolvida, locução ↔ adjetivo e substituição de expressões por equivalentes.",
+   "conteudo": "## Conceitos\n\n- **Voz passiva**: analítica (\"sejam exercidos\") ↔ sintética (\"se exerçam\"), com o mesmo tempo e modo.\n- **Ordem dos termos**: inverter oração causal e principal, ou elementos de uma enumeração simétrica, mantém o sentido; trocar os termos de uma oposição/contraste (\"as escolhas e não as habilidades\") inverte o sentido.\n- **Negativa → afirmativa**: precisa de antônimo exato e com a mesma força (\"não consegue ganhar\" ≈ \"vai ser derrotado\"). \"Não gosto\" ≠ \"odeio\" (intensificação).\n- **Equivalência lexical**: \"de qualquer órgão\" (todo órgão) ≠ \"de um órgão qualquer\" (um órgão indeterminado e sem importância); \"funções de confiança\" ≠ \"funções confiantes\".\n- **Concisão** (Manual de Redação, 3.3): eliminar palavras inúteis e redundâncias sem perder informação.",
+   "pontosCobrados": [
+    "**TCE-SC 2026, q. 3** (C): \"sejam exercidos\" = \"se exerçam\" (passiva analítica → sintética).",
+    "**TCE-GO 2024, q. 5** (E): trocar \"escolhas\" e \"habilidades\" de lugar em \"São as nossas escolhas e não as nossas habilidades que...\" inverte o sentido.",
+    "**TCE-GO 2024, q. 13** (B): \"Se você não consegue ganhar\" → \"Se você vai ser derrotado\" mantém o sentido.",
+    "**TCE-GO 2024, q. 2** e **SEF-MG 2023 (manhã), q. 2**: reduzidas ↔ desenvolvidas (ver morfossintaxe)."
+   ],
+   "pegadinhas": [
+    "Mudança de posição do pronome indefinido altera o sentido: \"qualquer órgão\" × \"órgão qualquer\"; \"certo dia\" × \"dia certo\".",
+    "Antônimos com prefixo (\"fazer/desfazer\") quase nunca equivalem à negação da frase original.",
+    "Verifique a correção gramatical da nova forma, não apenas o sentido."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-2",
+    "fgv-tcego-2024-analista-ti-4",
+    "fgv-tcego-2024-analista-ti-5",
+    "fgv-tcego-2024-analista-ti-13",
+    "fgv-tcesc-2026-auditor-ti-3",
+    "fgv-sefmg-2023-auditor-ti-manha-2",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-3",
+    "fgv-sefazam-2022-analista-ti-manha-2",
+    "fgv-smfcuiaba-2024-auditor-manha-8",
+    "fgv-seplagniteroi-2024-appgg-ti-9",
+    "fgv-seplagniteroi-2024-appgg-ti-10",
+    "fgv-seplagniteroi-2024-appgg-ti-14",
+    "fgv-pbh-2023-apg-ciencia-computacao-3",
+    "fgv-pbh-2023-apg-ciencia-computacao-8",
+    "fgv-cgmcuiaba-2024-auditor-6",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-2",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-3",
+    "fgv-alema-2023-analista-sistemas-15",
+    "fgv-mpsc-2022-analista-ti-6",
+    "fgv-mpsc-2022-analista-ti-11",
+    "fgv-mpsc-2022-analista-ti-14",
+    "fgv-mpsc-2022-analista-ti-19",
+    "fgv-mpsc-2022-analista-ti-20",
+    "fgv-tjdft-2022-analista-sistemas-7",
+    "fgv-trt13-2022-analista-ti-1",
+    "fgv-trt13-2022-analista-ti-2",
+    "fgv-trt13-2022-analista-ti-3",
+    "fgv-trt16-2022-analista-ti-7",
+    "fgv-tcepe-2025-auditor-ti-1",
+    "fgv-tcepe-2025-auditor-ti-4",
+    "fgv-tcepe-2025-auditor-ti-5",
+    "fgv-tcepe-2025-auditor-ti-6",
+    "fgv-tcepe-2025-analista-ti-4",
+    "fgv-tcepe-2025-analista-ti-5",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-7",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-7",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-9",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-10",
+    "fgv-tcees-2023-auditor-ti-4",
+    "fgv-cgesc-2023-auditor-computacao-manha-4"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 40,
+    "percentualMateria": 0.1
+   }
+  },
+  {
+   "id": "regencia-concordancia-pronomes",
+   "status": "rascunho",
+   "resumo": "**Regência** é a relação entre um termo e seu complemento (com ou sem preposição). **Concordância** é o ajuste de número, pessoa e gênero. **Emprego de pronomes** cobre o/a × lhe, os relativos (que, o qual, cujo) e a **uniformidade de tratamento** (tu × você). Referência: Manual de Redação, 11.7 (concordância), 11.8 (regência) e 4.1.1 (concordância com pronomes de tratamento).",
+   "conteudo": "## Conceitos\n\n- **O/A × LHE**: *o/a* substitui objeto direto; *lhe* substitui objeto indireto de pessoa (preposição *a*). Exemplos: \"seguir alguém\" → **segui-lo**; \"obedecer **a** alguém\" → **obedecer-lhe**; \"dar autoridade **a** ele\" → **dê-lhe**.\n- **Relativo regido por preposição**: a preposição do relativo vem da regência do verbo da oração adjetiva. \"Utilizar\" é transitivo direto: \"instrumento **que** o TCU utiliza\" ou \"instrumento **com o qual** o TCU compreende...\". A forma \"com o qual o TCU utiliza\" é erro.\n- **Uniformidade de tratamento**: não misturar 2ª pessoa (tu: *ensinares, ensina*) com 3ª (você: *ensine*) no mesmo período. Os pronomes de tratamento levam o verbo à 3ª pessoa (Manual, 4.1.1).\n- **Concordância com \"haver\" existencial**: impessoal, fica no singular (\"Se há dúvidas\", nunca \"hão\", conforme o Manual, 11.7.1).",
+   "pontosCobrados": [
+    "**TCE-GO 2024, q. 6** (D): \"um mais tolo para **seguir-lhe**\" → erro: *seguir* é transitivo direto (**segui-lo**).",
+    "**TCE-SC 2026, q. 5** (C): \"instrumento **com o qual** o TCU utiliza\" → erro gramatical de regência.",
+    "**SEF-MG 2023 (manhã), q. 3** (A): \"Sempre que **ensinares**, **ensine**...\" → mistura tu/você (o correto seria \"ensina\")."
+   ],
+   "pegadinhas": [
+    "\"Obedecer\", \"desobedecer\", \"responder\" e \"agradecer (a alguém)\" pedem *lhe* para pessoa. \"Assistir\" no sentido de ver não admite *lhe* (\"assistir a ele\").",
+    "\"Dividir algo\" (objeto direto de coisa) → \"dividi-**lo**\".",
+    "Erro de regência em relativo é comum em textos institucionais copiados de sites. A FGV usa esses textos como base."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "Celso Pedro Luft, Dicionário Prático de Regência Verbal",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-6",
+    "fgv-tcesc-2026-auditor-ti-5",
+    "fgv-sefmg-2023-auditor-ti-manha-3",
+    "fgv-sefmg-2023-auditor-ti-manha-7",
+    "fgv-sjc-2024-analista-ti-5",
+    "fgv-sjc-2024-analista-ti-12",
+    "fgv-sjc-2024-analista-ti-13",
+    "fgv-seplagniteroi-2024-appgg-ti-6",
+    "fgv-seplagniteroi-2024-appgg-ti-13",
+    "fgv-pbh-2023-apg-ciencia-computacao-4",
+    "fgv-pbh-2023-apg-ciencia-computacao-9",
+    "fgv-dataprev-2024-ati-desenvolvimento-5",
+    "fgv-dataprev-2024-ati-desenvolvimento-11",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-15",
+    "fgv-alema-2023-analista-sistemas-25",
+    "fgv-mpgo-2022-analista-informatica-15",
+    "fgv-trt13-2022-analista-ti-8",
+    "fgv-trt16-2022-analista-ti-7",
+    "fgv-tcepe-2025-analista-ti-2",
+    "fgv-tcepe-2025-analista-ti-3",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-1",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-2",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-4",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-5",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-8",
+    "fgv-cgesc-2023-auditor-computacao-manha-10",
+    "fgv-cgesc-2023-auditor-computacao-manha-12"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 27,
+    "percentualMateria": 0.07
+   }
+  },
+  {
+   "id": "relacoes-logico-semanticas",
+   "status": "rascunho",
+   "resumo": "Relações entre orações ou segmentos: **causa, consequência, conclusão, explicação, condição, concessão, oposição, comparação, proporção, tempo, finalidade, alternância e adição**. A FGV pede que você identifique a relação (mesmo sem conectivo), escolha o conectivo que substitui um ponto, ou distinga valores de uma mesma conjunção (\"ou\" alternativo × aditivo).",
+   "conteudo": "## Conceitos\n\n- **Causa**: porque, por (+ infinitivo), em função de, em vista de, devido a, já que. **Consequência**: tão... que, de modo que.\n- **Conclusão**: portanto, logo, por isso. **Explicação**: pois (posposto à oração anterior), porque (justificando uma afirmação ou ordem).\n- **Proporção**: quanto mais... mais; à medida que. Não confundir com comparação (\"como\", \"tal qual\").\n- **Concessão**: embora, conquanto, ainda que (o fato não impede o outro). **Oposição**: mas, porém.\n- **\"Ou\"**: é **alternativo/excludente** quando só uma opção pode ocorrer (\"João ou Pedro devem ser eleitos presidente\"). Tem valor **aditivo/inclusivo** quando ambos valem (\"A alegria ou a tristeza fazem parte da vida\").\n- **Causa e efeito sem conectivo**: as relações podem estar implícitas na justaposição ou em uma oração reduzida.",
+   "pontosCobrados": [
+    "**TCE-GO 2024, q. 8** (A): \"João ou Pedro devem ser eleitos presidente\" → valor alternativo (só um será presidente).",
+    "**TCE-GO 2024, q. 10** (B): \"Quanto mais fundo você puxa, mais longe você alcança\" → proporção, não causa. Nas demais: porque, por terem, em função de, em vista de.",
+    "**TCE-GO 2024, q. 12** (E): \"portanto\" → conclusão. As outras relações estão mal indicadas: B é proporção; C é explicação/justificativa; D é causa, não tempo.",
+    "**SEF-MG 2023 (manhã), q. 5** (E): \"No universo tudo procede por vias indiretas. Não existem linhas retas.\" → \"pois\" (explicação).",
+    "**SEF-MG 2023 (manhã), q. 4** (B, gabarito oficial): relação de causa e efeito em \"É praticamente impossível olhar para um pinguim e sentir raiva\". A escolha é discutível, porque C e D também têm nexo causal (ver dúvidas)."
+   ],
+   "pegadinhas": [
+    "\"Porque\" depois de um juízo de valor (\"A ginástica é vulgar porque...\") tende a ser explicação/justificativa, não causa de um fato.",
+    "\"Conquanto\" é concessivo, não explicativo; \"enquanto\" é tempo ou proporção/oposição.",
+    "Verbo no plural com \"ou\" sinaliza inclusão. Verbo no singular sinaliza exclusão, mas a FGV julga pelo **sentido**: na q. 8 do TCE-GO o verbo está no plural (\"devem\") e o valor continua alternativo."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "Evanildo Bechara, Moderna Gramática Portuguesa (conjunções)",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-8",
+    "fgv-tcego-2024-analista-ti-10",
+    "fgv-tcego-2024-analista-ti-12",
+    "fgv-sefmg-2023-auditor-ti-manha-4",
+    "fgv-sefmg-2023-auditor-ti-manha-5",
+    "fgv-sjc-2024-analista-ti-9",
+    "fgv-sjc-2024-analista-ti-11",
+    "fgv-smfcuiaba-2024-auditor-manha-4",
+    "fgv-seplagniteroi-2024-appgg-ti-4",
+    "fgv-seplagniteroi-2024-appgg-ti-10",
+    "fgv-seplagniteroi-2024-appgg-ti-12",
+    "fgv-alema-2023-analista-sistemas-11",
+    "fgv-alema-2023-analista-sistemas-14",
+    "fgv-alema-2023-analista-sistemas-19",
+    "fgv-mpgo-2022-analista-informatica-3",
+    "fgv-mpsc-2022-analista-ti-20",
+    "fgv-tjdft-2022-analista-sistemas-4",
+    "fgv-trt13-2022-analista-ti-1",
+    "fgv-trt16-2022-analista-ti-3",
+    "fgv-tcepe-2025-auditor-ti-4",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-4",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-7",
+    "fgv-tcees-2023-auditor-ti-8"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 23,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "semantica",
+   "status": "rascunho",
+   "resumo": "Significação de palavras e expressões: **sinonímia/antonímia**, **polissemia**, **ambiguidade**, **homonímia/paronímia**, sentido **denotativo × conotativo (figurado)**, intensificação e valores semânticos que dependem do contexto. É o tema mais frequente da FGV em Língua Portuguesa: a banca usa frases de efeito (aforismos) e pergunta o sentido de uma expressão.",
+   "conteudo": "## Conceitos\n\n- **Polissemia**: uma palavra com vários sentidos relacionados (\"bom atirador\" × \"bom homem\"). **Ambiguidade**: duplo sentido não desejado na frase, geralmente por estrutura (Manual de Redação, 11.6).\n- **Parônimos** (semelhantes): descrição/discrição, emigrar/imigrar, infringir/infligir, ratificar/retificar. **Homônimos** (iguais na grafia ou no som): sessão/seção/cessão, acento/assento (Manual, 12.1).\n- **Sentido figurado**: só figurado é a frase que não admite leitura literal (\"Quem vive contente com nada possui todas as coisas\"). Frases como \"Eu sei de que lado meu pão tem manteiga\" também têm leitura literal.\n- **\"Cerca de\"** indica número aproximado e **não deve aparecer com números que não sejam redondos** (Manual, 12.1: \"cerca de trezentos convidados\", e não \"cerca de 297\").\n- **Intensificação/gradação**: o segundo termo amplia o primeiro (muitas → incontáveis; enriquece → enriquece triplamente).\n- **Locuções com adjetivo implícito**: \"de classe\" = de alta classe; \"de idade\" = idosa; \"de qualidade\" = de boa qualidade; \"de família\" = de boa família. \"Do interior\" é apenas origem/lugar.",
+   "pontosCobrados": [
+    "**SEF-MG 2023 (manhã), q. 8** (A): o conceito \"bom\" com vários significados → **polissemia**.",
+    "**TCE-GO 2024, q. 7** (C): \"Cerca de 18 comerciantes\" → uso desaconselhável (número não redondo).",
+    "**TCE-GO 2024, q. 11** (D): só pode ser entendida no sentido figurado.",
+    "**SEF-MG 2023 (manhã), q. 1** (D): a intensificação se repete em \"enriquece... enriquece triplamente\".",
+    "**SEF-MG 2023 (manhã), q. 6** (C): \"pessoas **do interior**\" não traz adjetivo implícito.",
+    "**TCE-SC 2026, q. 1** (A): emigrantes/imigrantes (paronímia).",
+    "**TCE-GO 2024, q. 15** (E): \"à Rua Santa Clara\" indica lugar onde (situação); nas demais, o \"a\" indica direção/destino."
+   ],
+   "pegadinhas": [
+    "Polissemia (uma palavra, vários sentidos, e o autor joga com isso) × ambiguidade (a frase admite duas leituras).",
+    "\"Flagrante\", \"discrição\", \"sessões\", \"infringem\" estão corretos no item TCE-SC 2026, q. 1: a troca indevida foi só \"emigrantes\".",
+    "O sentido de uma preposição depende do contexto: o mesmo \"a\" pode indicar direção, lugar, modo ou tempo."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "ABL, Vocabulário Ortográfico da Língua Portuguesa (VOLP)",
+     "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+    },
+    {
+     "titulo": "Cunha & Cintra, Nova Gramática do Português Contemporâneo",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-5",
+    "fgv-tcego-2024-analista-ti-7",
+    "fgv-tcego-2024-analista-ti-11",
+    "fgv-tcego-2024-analista-ti-13",
+    "fgv-tcego-2024-analista-ti-15",
+    "fgv-tcesc-2026-auditor-ti-1",
+    "fgv-tcesc-2026-auditor-ti-3",
+    "fgv-tcesc-2026-auditor-ti-4",
+    "fgv-sefmg-2023-auditor-ti-manha-1",
+    "fgv-sefmg-2023-auditor-ti-manha-6",
+    "fgv-sefmg-2023-auditor-ti-manha-8",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-8",
+    "fgv-sefazam-2022-analista-ti-manha-5",
+    "fgv-sjc-2024-analista-ti-3",
+    "fgv-sjc-2024-analista-ti-4",
+    "fgv-sjc-2024-analista-ti-6",
+    "fgv-sjc-2024-analista-ti-7",
+    "fgv-sjc-2024-analista-ti-9",
+    "fgv-sjc-2024-analista-ti-10",
+    "fgv-smfcuiaba-2024-auditor-manha-2",
+    "fgv-smfcuiaba-2024-auditor-manha-3",
+    "fgv-seplagniteroi-2024-appgg-ti-3",
+    "fgv-seplagniteroi-2024-appgg-ti-8",
+    "fgv-seplagniteroi-2024-appgg-ti-9",
+    "fgv-seplagniteroi-2024-appgg-ti-11",
+    "fgv-seplagniteroi-2024-appgg-ti-14",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-2",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-5",
+    "fgv-pbh-2023-apg-ciencia-computacao-7",
+    "fgv-cgmcuiaba-2024-auditor-3",
+    "fgv-cgmcuiaba-2024-auditor-5",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-6",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-7",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-8",
+    "fgv-alema-2023-analista-sistemas-4",
+    "fgv-alema-2023-analista-sistemas-5",
+    "fgv-alema-2023-analista-sistemas-7",
+    "fgv-alema-2023-analista-sistemas-12",
+    "fgv-mpgo-2022-analista-informatica-6",
+    "fgv-mpgo-2022-analista-informatica-12",
+    "fgv-mpsc-2022-analista-ti-4",
+    "fgv-mpsc-2022-analista-ti-5",
+    "fgv-mpsc-2022-analista-ti-6",
+    "fgv-mpsc-2022-analista-ti-9",
+    "fgv-mpsc-2022-analista-ti-10",
+    "fgv-mpsc-2022-analista-ti-12",
+    "fgv-mpsc-2022-analista-ti-13",
+    "fgv-tjdft-2022-analista-sistemas-8",
+    "fgv-trt13-2022-analista-ti-4",
+    "fgv-trt13-2022-analista-ti-5",
+    "fgv-trt13-2022-analista-ti-6",
+    "fgv-trt13-2022-analista-ti-9",
+    "fgv-trt13-2022-analista-ti-10",
+    "fgv-tcepe-2025-analista-ti-5",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-2",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-6",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-9",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-6",
+    "fgv-tcees-2023-auditor-ti-2",
+    "fgv-tcees-2023-auditor-ti-3",
+    "fgv-tcees-2023-auditor-ti-7",
+    "fgv-cgesc-2023-auditor-computacao-manha-7",
+    "fgv-cgesc-2023-auditor-computacao-manha-14"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 63,
+    "percentualMateria": 0.16
+   }
+  },
+  {
+   "id": "tipos-generos-textuais",
+   "status": "rascunho",
+   "resumo": "**Tipos** (ou modos de organização do discurso) são estruturas abstratas: narrativo, descritivo, expositivo/explicativo, argumentativo e injuntivo (instrucional). **Gêneros** são os textos concretos do cotidiano (notícia, ofício, artigo, receita, edital). A FGV usa a nomenclatura \"modo de organização discursiva\", de base em Charaudeau, e tipologias clássicas de descrição.",
+   "conteudo": "## Conceitos\n\n- **Narrativo**: fatos em sequência temporal, personagens, tempo e espaço.\n- **Descritivo**: enumera traços de um ser/objeto/lugar para que possa ser identificado; predominam verbos de estado e adjetivos. Subtipos usados pela FGV: **pictórica** (observador e objeto imóveis), **topográfica** (objeto imóvel, observador em movimento), **cinematográfica** (objeto móvel, observador imóvel), **dinâmica** (ambos em movimento), **cronográfica** (marca de época).\n- **Expositivo**: apresenta/explica um tema de forma ordenada e clara, sem defesa de tese.\n- **Argumentativo**: defende ponto de vista com argumentos/provas para convencer.\n- **Injuntivo**: orienta o comportamento do leitor; imperativo, infinitivo com valor de ordem (\"Não desejar...\"), \"deve-se\". Provérbios em forma de sentença geral (\"Quem não fica velho, morre moço\") são **declarativos**, não injuntivos.",
+   "pontosCobrados": [
+    "**TCE-GO 2024, q. 3** (D): a cozinha vista \"do lado de fora\" e depois \"do lado de dentro\" → o observador se desloca, o objeto está parado → descrição **topográfica**.",
+    "**TCE-GO 2024, q. 14** (C): \"Quem não fica velho, morre moço\" é o único item sem valor de ordem/conselho (diferente do injuntivo).",
+    "**TCE-PA 2024, q. 4** (B): marca do modo expositivo = exposição de um tema de forma coerente, ordenada e clara. As demais definem narração (A), descrição (C) e argumentação (D, E)."
+   ],
+   "pegadinhas": [
+    "Infinitivo e frase exclamativa podem ser injuntivos (\"Não desejar a mulher do próximo!\").",
+    "Imperativo dentro de citação (\"Renove sua vida, dizem os velhos mitos\") continua injuntivo.",
+    "Expositivo × argumentativo: só o segundo tenta **convencer**.",
+    "A nomenclatura dos subtipos de descrição não é uniforme entre autores: fique com as definições dadas nas próprias alternativas."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "Patrick Charaudeau, Linguagem e discurso: modos de organização",
+     "url": "a confirmar"
+    },
+    {
+     "titulo": "Othon M. Garcia, Comunicação em prosa moderna",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-3",
+    "fgv-tcego-2024-analista-ti-14",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-4",
+    "fgv-sefazam-2022-analista-ti-manha-3",
+    "fgv-sjc-2024-analista-ti-1",
+    "fgv-sjc-2024-analista-ti-2",
+    "fgv-smfcuiaba-2024-auditor-manha-9",
+    "fgv-smfcuiaba-2024-auditor-manha-10",
+    "fgv-seplagniteroi-2024-appgg-ti-2",
+    "fgv-seplagniteroi-2024-appgg-ti-5",
+    "fgv-pbh-2023-apg-ciencia-computacao-10",
+    "fgv-cvm-2024-analista-ti-4",
+    "fgv-cvm-2024-analista-ti-6",
+    "fgv-cvm-2024-analista-ti-7",
+    "fgv-alema-2023-analista-sistemas-2",
+    "fgv-alema-2023-analista-sistemas-3",
+    "fgv-mpgo-2022-analista-informatica-4",
+    "fgv-mpsc-2022-analista-ti-1",
+    "fgv-mpsc-2022-analista-ti-2",
+    "fgv-mpsc-2022-analista-ti-3",
+    "fgv-mpsc-2022-analista-ti-7",
+    "fgv-mpsc-2022-analista-ti-8",
+    "fgv-mpsc-2022-analista-ti-18",
+    "fgv-trt16-2022-analista-ti-4",
+    "fgv-trt16-2022-analista-ti-10",
+    "fgv-tcepe-2025-auditor-ti-2",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-5",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-8",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-10",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-14",
+    "fgv-tcees-2023-auditor-ti-6",
+    "fgv-cgesc-2023-auditor-computacao-manha-2"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 32,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "variacao-linguistica",
+   "status": "rascunho",
+   "resumo": "A língua varia por região, grupo social, situação (registro **formal × informal**) e modalidade (**falada × escrita**). Em prova, isso aparece como identificar marcas de oralidade em texto escrito, avaliar adequação ao contexto (redação oficial: formalidade, impessoalidade, clareza, concisão) e reconhecer **vícios de linguagem** (pleonasmo/redundância, ambiguidade, cacofonia).",
+   "conteudo": "## Conceitos\n\n- **Marcas de oralidade na escrita**: \"ter\" no lugar de \"haver\" existencial (\"informações que não **têm** no Tribunal\" = que não **há**), anacolutos, frases truncadas, \"a gente\", repetições, pronome oblíquo iniciando frase.\n- **Redação oficial** (Manual de Redação, cap. I): clareza, precisão, objetividade, **concisão** (3.3: \"excluir palavras inúteis, redundâncias\"), coesão, impessoalidade, formalidade e padronização.\n- **Redundância/pleonasmo vicioso**: \"há dois anos atrás\", \"em primeiro lugar... em segundo lugar\" desnecessários, \"ou para aprender ou para ensinar\", \"seu próprio bem\". **Pleonasmo expressivo** é recurso de estilo e é aceito.\n- **Ambiguidade** (Manual, 11.6): possessivos e relativos sem referente claro, oração reduzida com sujeito indefinido.",
+   "pontosCobrados": [
+    "**TCE-SC 2026, q. 2** (C): \"obtenção de informações que não **têm** no Tribunal\" → interferência da fala (ter existencial), além de período desconexo (\"quanto para esclarecer...\").",
+    "**TCE-PA 2024, q. 3** (E): \"Uma hora de conversação vale mais que 50 cartas\" é a única frase sem palavras desnecessárias. As demais têm \"ou... ou\" duplicado, \"em primeiro lugar/em segundo lugar\", \"seu próprio\" e \"umas vezes/outras vezes\".",
+    "**TCE-PA 2024, q. 1** (C): crítica de Voltaire à linguagem imprópria em documentos públicos e jornais (adequação)."
+   ],
+   "pegadinhas": [
+    "Linguagem técnica ou formal não é \"erro\". A questão costuma perguntar **qual** frase destoa da norma escrita.",
+    "Nem toda repetição é vício: a correlação \"tanto... quanto\" e o paralelismo enfático são estruturas legítimas.",
+    "\"Variação\" não significa \"erro\": a FGV costuma dizer \"interferência da língua falada\" ou \"inadequação\", e não \"erro de português\"."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+     "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica"
+    },
+    {
+     "titulo": "Marcos Bagno, Preconceito linguístico",
+     "url": "a confirmar"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-2",
+    "fgv-tcepa-2024-auditor-informatica-analista-sistemas-3",
+    "fgv-seplagniteroi-2024-appgg-ti-8",
+    "fgv-dataprev-2024-ati-desenvolvimento-12",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-14",
+    "fgv-alema-2023-analista-sistemas-7",
+    "fgv-mpgo-2022-analista-informatica-9",
+    "fgv-mpsc-2022-analista-ti-13",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-2",
+    "fgv-cgesc-2023-auditor-computacao-manha-1"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 10,
+    "percentualMateria": 0.02
+   }
+  }
+ ]
+}

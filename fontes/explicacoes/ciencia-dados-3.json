@@ -1,0 +1,333 @@
+{
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-77": {
+    "regra": "LLM = entende instruções em linguagem natural e gera texto coerente com o contexto. Não é banco de dados nem clustering.",
+    "certa": "Para elaborar resumos a partir de informações dos auditores, o que caracteriza o LLM é processar linguagem natural e produzir resposta textual ligada ao contexto.",
+    "alternativas": {
+      "B": "Agrupar registros sem rótulo por semelhança é clustering, não LLM.",
+      "C": "Armazenar documentos de estrutura variável é banco NoSQL de documentos.",
+      "D": "Executar ação após evento no banco é trigger.",
+      "E": "Representar entidades e relacionamentos em grafo é banco orientado a grafos."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-78": {
+    "regra": "Prompt completo (contexto, tarefa, restrições, formato, o que fazer sem dados) + agente que coordena etapas autorizadas + revisão humana.",
+    "certa": "C atende a todos os requisitos: prompt detalhado com restrições e tratamento de lacunas, e agente coordenando apenas ações previstas, verificando seções e encaminhando ao auditor.",
+    "alternativas": {
+      "A": "Prompt vago e agente completando lacunas livremente geram alucinação e conclusão sem base.",
+      "B": "Fontes externas não autorizadas e dispensa da revisão humana violam os requisitos.",
+      "D": "Prompt sem restrições e agente acrescentando fatos livremente fogem dos documentos fornecidos.",
+      "E": "Prompts sem critério e agente que não coordena etapas contrariam o desenho exigido."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-79": {
+    "regra": "Big Data = volume, variedade, velocidade; data lake = dados brutos no formato original; ETL = extrair, transformar, carregar.",
+    "certa": "I (grande volume, variedade, produção contínua) é Big Data. II (repositório com dados em formato original) é data lake. III (obter, transformar e carregar) é ETL.",
+    "alternativas": {
+      "A": "Põe ETL em I e data lake em III, trocando os conceitos.",
+      "B": "Põe data lake em I e Big Data em III, trocando os conceitos.",
+      "C": "Troca II e III: formato original é data lake; obter-transformar-carregar é ETL.",
+      "E": "Troca I e II: volume/variedade é Big Data; formato original é data lake."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-80": {
+    "regra": "Rastreie o código: o if de duplicidade vem antes da validação de valor; os centroides são médias dos grupos a cada iteração.",
+    "certa": "102 (None) é inválido; o 2º 101 é duplicado. Válidos: 100, 120, 900, 1000, 110. Grupos: {100,120,110} → 110 e {900,1000} → 950. Grupo de maior valor: 104 e 105.",
+    "alternativas": {
+      "A": "Omite a duplicidade do 101 e erra o centroide (é 110, não 107,5).",
+      "B": "Só a segunda ocorrência do 101 é problema; centroides são 110 e 950, e 104 também é selecionado.",
+      "C": "O código descarta a segunda ocorrência do 101; o centroide é 110.",
+      "D": "O código faz, sim, agrupamento por centroides (mineração), além da validação."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-66": {
+    "regra": "CRISP-DM: integrar/agregar tabelas numa base única para a ferramenta = preparação dos dados.",
+    "certa": "Juntar as tabelas de consumidores, vendas e lojas num único banco para alimentar a mineração é tarefa de preparação dos dados (integração).",
+    "alternativas": {
+      "A": "Avaliação ocorre depois da modelagem, para checar resultados.",
+      "B": "Modelagem aplica os algoritmos aos dados já preparados.",
+      "C": "Entender os dados é coletar e explorar, não integrar para a ferramenta.",
+      "D": "Entender o negócio define objetivos, não manipula tabelas."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-67": {
+    "regra": "Colunas que aparecem juntas com valor 1 = padrões frequentes/associação, não outliers. Segmentação = clustering; classificação = supervisionada.",
+    "certa": "II: agrupar consumidores similares é segmentação. III: classificação aprende relação entre atributos e classes conhecidas, logo é supervisionada. I é falso: itens frequentes juntos são determinação de padrões (associação).",
+    "alternativas": {
+      "A": "I é falso: é problema de padrões frequentes, não de outliers.",
+      "B": "Inclui o I, falso.",
+      "C": "Inclui o I, falso, e omite o II, correto.",
+      "E": "Inclui o I, falso."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-68": {
+    "regra": "Bigrama = depende só da palavra anterior (Markov de 1ª ordem); trigrama = Markov de 2ª ordem. Usam-se logs contra underflow.",
+    "certa": "V: o bigrama condiciona só à palavra imediatamente anterior. F: trigrama usa as 2 palavras anteriores, então é Markov de 2ª ordem. V: somar logaritmos evita underflow de produtos de probabilidades.",
+    "alternativas": {
+      "A": "Nega o uso de logaritmos, que é prática padrão.",
+      "B": "Valida o trigrama como 3ª ordem; é 2ª ordem.",
+      "C": "Nega o bigrama correto e valida a ordem errada do trigrama.",
+      "D": "Nega o bigrama correto e valida o trigrama de 3ª ordem."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-69": {
+    "regra": "Algoritmo que extrai frases por padrões e calcula orientação média, sem rótulos de treino, é NÃO supervisionado (ex.: Turney).",
+    "certa": "I: separar texto subjetivo de objetivo é etapa típica. II: detectar avaliações falsas sofre com a falta de dados rotulados. III é falso: o algoritmo descrito é não supervisionado, não supervisionado.",
+    "alternativas": {
+      "A": "Omite o II, também correto.",
+      "C": "Inclui o III, que chama de supervisionado um algoritmo não supervisionado.",
+      "D": "Inclui o III, falso, e omite o I, correto.",
+      "E": "Inclui o III, falso."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-70": {
+    "regra": "Underfitting = ruim até no treino; overfitting = ruim na generalização; ruído facilita overfitting.",
+    "certa": "I: subajuste é desempenho fraco já nos dados de treino. II: superajuste prejudica a generalização. III: com ruído, o modelo pode decorá-lo e superajustar.",
+    "alternativas": {
+      "A": "Omite II e III, também corretos.",
+      "B": "Omite o III: ruído favorece overfitting.",
+      "C": "Omite o II, também correto.",
+      "D": "Omite o I, também correto."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-71": {
+    "regra": "Acurácia = soma da diagonal / soma de toda a matriz.",
+    "certa": "Diagonal: 15 + 23 + 35 = 73. Total: 20 + 34 + 46 = 100. Acurácia = 73/100 = 0,73.",
+    "alternativas": {
+      "A": "0,67 não corresponde a 73/100.",
+      "B": "0,70 não corresponde a 73/100.",
+      "D": "0,75 não corresponde a 73/100.",
+      "E": "0,76 não corresponde a 73/100."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-72": {
+    "regra": "Seleção por filtro = pré-processamento; seleção embutida (embedded) = durante o treino do modelo.",
+    "certa": "V: agregação cria atributos novos combinando os originais. V: seleção descarta parte dos atributos. F: métodos embutidos selecionam durante o treinamento, não no pré-processamento.",
+    "alternativas": {
+      "A": "Nega a agregação, que de fato cria atributos combinados.",
+      "B": "Nega a agregação e valida a seleção embutida no pré-processamento.",
+      "C": "Nega que a seleção descarta atributos, o que é sua definição.",
+      "E": "Nega os dois primeiros, corretos, e valida o terceiro, falso."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-73": {
+    "regra": "precision_score com average=None devolve um array por rótulo; precisão não é simétrica (trocar y_true e y_pred muda o valor).",
+    "certa": "s0 = [0,5; 0,5; 0] e s1 = [1; 1; 0]: são diferentes (II). I é falso: o retorno é um array, não booleano. III é falso: comparar y0 com ele mesmo dá [1; 1; 1], sem erro.",
+    "alternativas": {
+      "A": "I é falso: average=None retorna array de precisões por rótulo.",
+      "C": "III é falso: precision_score(y0, y0) roda e retorna 1 para cada rótulo.",
+      "D": "Inclui o I, falso.",
+      "E": "Inclui o III, falso."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-74": {
+    "regra": "w[0][1] = coluna 0, índice 1. Concat de colunas diferentes preenche com NaN, mas não muda as linhas já existentes.",
+    "certa": "y tem a coluna 0 com 0, 1, 2. A linha nova [3, 4] entra como índice 3. Logo w[0][1] (coluna 0, linha 1) continua 1.",
+    "alternativas": {
+      "B": "2 está na linha 2, não na 1.",
+      "C": "3 está na linha 3 (a nova), não na 1.",
+      "D": "4 está na coluna 1, não na coluna 0.",
+      "E": "NaN aparece na coluna 1 das linhas 0 a 2, não em w[0][1]."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-75": {
+    "regra": "LinearRegression: intercept_ = termo independente; coef_ = coeficientes das variáveis.",
+    "certa": "Com fit_intercept=True (padrão), o termo independente fica em intercept_.",
+    "alternativas": {
+      "A": "fit é método, e fit_ não é atributo.",
+      "B": "coef_ guarda os coeficientes das variáveis, não o intercepto.",
+      "C": "predict é método, e predict_ não existe.",
+      "E": "independent_ não existe."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-86": {
+    "regra": "Spark processa em memória (RAM). GraphX, MLlib e RDD são do Spark; YARN é do Hadoop.",
+    "certa": "O Spark carrega os dados na RAM e processa em memória, evitando idas repetidas ao armazenamento externo.",
+    "alternativas": {
+      "A": "GraphX é do Spark e serve para processamento de grafos, não gráficos visuais.",
+      "C": "YARN é gerenciador de recursos do Hadoop.",
+      "D": "A frase se contradiz, e o Spark tem MLlib integrada.",
+      "E": "RDD é abstração do Spark, não do Hadoop."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-87": {
+    "regra": "Stream = registro a registro ou microlotes, baixa latência. Lote = grande volume, todo o conjunto, latência de minutos/horas.",
+    "certa": "O processamento de stream trata registros individuais ou microlotes à medida que chegam.",
+    "alternativas": {
+      "A": "Análises complexas sobre grandes volumes são típicas de lote.",
+      "B": "Latência de minutos a horas é característica de lote.",
+      "D": "Operações repetitivas em ordem sequencial sobre lotes são típicas de batch.",
+      "E": "Processar todo ou quase todo o conjunto é característica de lote."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-88": {
+    "regra": "Navegar automaticamente por páginas Web e extrair dados = raspagem (web scraping).",
+    "certa": "A técnica de percorrer páginas automaticamente e extrair informações é a raspagem de dados (scraping).",
+    "alternativas": {
+      "A": "Mineração de dados busca padrões em dados já coletados.",
+      "B": "Aprendizado de máquina treina modelos; não navega páginas.",
+      "D": "API é interface oferecida pelo sistema, não navegação automática por páginas.",
+      "E": "KDD é o processo completo de descoberta de conhecimento, não a coleta na Web."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-90": {
+    "regra": "Mahalanobis usa média e covariância (multivariado). Transformação log reduz assimetria, não remove outliers definitivamente.",
+    "certa": "V: Mahalanobis considera média e covariância. V para a banca: GMM supõe componentes gaussianas. F: o log só comprime a escala; não elimina outliers nem serve para qualquer distribuição.",
+    "alternativas": {
+      "A": "Valida o log como remoção definitiva de outliers, o que é falso.",
+      "C": "Nega o item do GMM, que a banca considerou verdadeiro.",
+      "D": "Nega o Mahalanobis, que é técnica correta para dados multivariados.",
+      "E": "Nega o Mahalanobis e valida a transformação log."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-65": {
+    "regra": "Kafka: brokers são os servidores que armazenam os dados; mais brokers = mais espaço e escalabilidade.",
+    "certa": "Brokers são os servidores do cluster que persistem as partições; adicionar brokers aumenta armazenamento e escalabilidade.",
+    "alternativas": {
+      "A": "Tópicos são categorias lógicas; não trazem disco novo.",
+      "C": "Partições dividem tópicos, mas ficam nos mesmos discos se não houver novos brokers.",
+      "D": "Producers só publicam eventos.",
+      "E": "Mais réplicas consomem mais espaço, não ampliam."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-73": {
+    "regra": "Transformar valor contínuo em faixas (intervalos) = discretização.",
+    "certa": "Converter TEMPERATURA contínua em intervalos como 35-37 e 38-40 é discretização.",
+    "alternativas": {
+      "A": "Codificação transforma categorias em números (ex.: one-hot).",
+      "B": "Normalização muda a escala (ex.: 0 a 1), mantendo valores contínuos.",
+      "C": "Padronização ajusta para média 0 e desvio 1, mantendo valores contínuos.",
+      "E": "Partição divide registros em conjuntos (treino/teste)."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-76": {
+    "regra": "KDD: com dados já preparados, aplicar algoritmos para achar padrões/anomalias = mineração de dados.",
+    "certa": "Os dados já estão preparados e consolidados; identificar anomalias neles é aplicar algoritmos, ou seja, mineração de dados.",
+    "alternativas": {
+      "A": "Seleção escolhe os dados, e eles já estão consolidados.",
+      "C": "Transformação muda a representação, etapa anterior à busca de padrões.",
+      "D": "Interpretação avalia os padrões já encontrados.",
+      "E": "Pré-processamento limpa dados, e eles já estão preparados."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-77": {
+    "regra": "Rótulo categórico (cachorro, gato...) = classificação; rótulo numérico = regressão.",
+    "certa": "O rótulo é uma categoria (nome do animal), então a tarefa supervisionada é classificação.",
+    "alternativas": {
+      "A": "Regressão prevê valores numéricos contínuos.",
+      "B": "Associação é não supervisionada e busca itens que ocorrem juntos.",
+      "D": "Agrupamento é não supervisionado.",
+      "E": "Redução de dimensionalidade não é tarefa supervisionada de previsão."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-78": {
+    "regra": "Modelo interpretável para dados tabulares com regras de decisão = árvore de decisão.",
+    "certa": "A árvore de decisão gera regras legíveis (se-então) e lida bem com dados tabulares e regras complexas.",
+    "alternativas": {
+      "A": "Naive Bayes supõe independência entre atributos e não gera regras de escolha legíveis.",
+      "C": "k-NN não produz modelo explicável; só compara vizinhos.",
+      "D": "CNN é caixa-preta e voltada a imagens.",
+      "E": "SVM é pouco interpretável, principalmente com kernels."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-77": {
+    "regra": "Word embeddings = vetores densos de baixa dimensão, evitando a alta dimensionalidade esparsa do one-hot/BoW.",
+    "certa": "Embeddings representam palavras em vetores densos de baixa dimensão, contornando a maldição da dimensionalidade das representações esparsas.",
+    "alternativas": {
+      "A": "Embeddings não geram rótulos de sentimento.",
+      "B": "Sobreamostragem é feita por técnicas como SMOTE, não por embeddings.",
+      "D": "Embeddings não eliminam instâncias.",
+      "E": "Reduzir flexões a formas básicas é lematização/stemming."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-78": {
+    "regra": "Forward: h = ReLU(W1·X); y = ReLU(W2·h). Aplique a ReLU em cada camada.",
+    "certa": "W1·X = [−0,3; 0,4; 0,4] → ReLU → [0; 0,4; 0,4]. W2·h = [−0,2+0,04; 0,08−0,04] = [−0,16; 0,04] → ReLU → [0; 0,04].",
+    "alternativas": {
+      "A": "0,11 não sai do cálculo; o primeiro valor é −0,16, zerado pela ReLU.",
+      "C": "Esquece a ReLU da saída, que zera −0,16.",
+      "D": "Erra o cálculo da primeira saída e esquece a ReLU.",
+      "E": "Esquece a ReLU da camada oculta (o −0,3) e erra os produtos."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-79": {
+    "regra": "Matriz de confusão dá acurácia, precisão, recall e F1. AUC exige scores/probabilidades em vários limiares.",
+    "certa": "Com VP, VN, FP e FN calcula-se o F1-score. A AUC precisa da curva ROC, construída com as probabilidades do modelo, que a matriz não traz.",
+    "alternativas": {
+      "A": "Recall = VP/(VP+FN) sai da matriz.",
+      "B": "Precisão = VP/(VP+FP) sai da matriz.",
+      "C": "F1 é calculado com precisão e recall, ambos da matriz.",
+      "E": "AUC não sai da matriz; acurácia sai."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-80": {
+    "regra": "Ótimo nos testes/treino e ruim no mundo real = overfitting (não generaliza).",
+    "certa": "Desempenho alto nos testes e queda forte em dados reais indica modelo superajustado aos exemplos de treino, sem generalização.",
+    "alternativas": {
+      "A": "Underfitting daria desempenho ruim já nos testes.",
+      "C": "Undersampling é técnica de balanceamento, não explica a queda.",
+      "D": "Oversampling também é técnica de balanceamento, não 'excesso de exemplos'.",
+      "E": "Outliers não explicam queda geral e sistemática do desempenho."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-49": {
+    "regra": "Dados faltantes: média, moda, interpolação, KNN e valor aleatório são métodos de imputação.",
+    "certa": "Média, moda, interpolação, KNN e valor aleatório são todos formas de preencher atributos não preenchidos.",
+    "alternativas": {
+      "A": "Há outros tipos (áudio, categóricos), e interpolação não transforma tudo em contínuo.",
+      "C": "A estratificação é recomendada inclusive com k = 10.",
+      "D": "Leave-one-out é caríssimo e evitado em redes profundas.",
+      "E": "Validação ajusta hiperparâmetros; não confirma máximo/mínimo global."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-50": {
+    "regra": "No PCA, autovalor = variância explicada. Dois autovalores iguais = 50% cada; descartar um perde 50%.",
+    "certa": "Autovalores iguais significam que cada componente explica metade da variância. Reduzir para uma dimensão perde 50% da informação: resultado ruim.",
+    "alternativas": {
+      "A": "As dimensões são igualmente importantes, e o resultado é ruim.",
+      "B": "O motivo não é 'dimensões iguais', e sim perder 50% da variância.",
+      "C": "Perde-se 50%, não 100%.",
+      "E": "As dimensões são igualmente importantes, e o resultado é ruim."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-51": {
+    "regra": "Assinale a INCORRETA. Regularização (L1 ou L2) sempre entra para MINIMIZAR a função de custo.",
+    "certa": "E é a incorreta: L1 zera pesos pequenos e L2 mantém os pesos pequenos, mas ambas minimizam a função de custo, não a maximizam.",
+    "alternativas": {
+      "A": "Correta para a banca: o gradiente aponta a direção de descida na função de custo.",
+      "B": "Correta: regularização soma um termo ao custo e favorece pesos pequenos.",
+      "C": "Correta para a banca: momento acumula atualizações anteriores, estabiliza e acelera em regiões planas.",
+      "D": "Correta para a banca: Adam usa média exponencial dos gradientes, com objetivo análogo ao momento."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-52": {
+    "regra": "K-means: atribua cada ponto ao centro mais próximo e recalcule cada centro como média do grupo.",
+    "certa": "x2, x5 ficam mais perto de x1; x3, x6 mais perto de x4. G1 = {x1, x2, x5} → média (2,3,4). G2 = {x3, x4, x6} → média (8,6,2).",
+    "alternativas": {
+      "A": "x3 está muito mais perto de x4 (dist² 9) que de x1 (77).",
+      "B": "Foram dados 2 centros iniciais; não há 3 grupos.",
+      "D": "x3 vai para o grupo de x4 e x5 para o de x1.",
+      "E": "x1 e x4 são os próprios centros e não podem ficar no mesmo grupo."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-54": {
+    "regra": "Minkowski é DISTÂNCIA, não distribuição. Anomalias: fraude, intrusão, saúde; métodos por densidade, clusters, RNN, bayesianas, HMM.",
+    "certa": "I, II e IV corretos: exemplos e métodos de detecção de anomalias estão certos, e precisão, sensibilidade e F1 avaliam esses métodos. III é falso: 'distribuição de Minkowski' não existe; Minkowski é métrica de distância.",
+    "alternativas": {
+      "A": "Omite o IV, também correto.",
+      "B": "Inclui o III, falso, e omite I e IV.",
+      "C": "Inclui o III, que cita a inexistente 'distribuição de Minkowski'.",
+      "E": "Inclui o III, falso, e omite o II, correto."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-55": {
+    "regra": "Fine-tuning = parte do modelo pré-treinado e atualiza todos os parâmetros. CNN: primeiras camadas = baixo nível; últimas = alto nível.",
+    "certa": "No ajuste fino, inicia-se com o modelo pré-treinado e atualizam-se todos os parâmetros para a nova tarefa, praticamente retreinando a rede.",
+    "alternativas": {
+      "A": "Transferência exige atenção ao formato e tipo dos dados de entrada.",
+      "C": "CNN depende de estrutura espacial; vetores simples de features perdem essa estrutura.",
+      "D": "Inverteu: primeiras camadas pegam bordas e linhas; as últimas, detalhes de alto nível.",
+      "E": "Pooling reduz dimensão/resumo espacial; não extrai características mais detalhadas."
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "fgv-tcego-2024-analista-ti-75": [
+    {"p": "Em qual camada OSI atua a ponte (bridge)?", "o": ["Enlace", "Física", "Rede"], "porque": "Hub/repetidor = física; switch e ponte = enlace (MAC); roteador = rede (IP)."}
+  ],
+  "fgv-tcego-2024-analista-ti-76": [
+    {"p": "O BGP é protocolo de gateway interior ou exterior?", "o": ["Exterior, entre sistemas autônomos", "Interior, dentro do AS", "Ambos, conforme a configuração"], "porque": "BGP aplica políticas entre AS; OSPF (estado de enlace) e RIP (vetor distância) são interiores."}
+  ],
+  "fgv-tcego-2024-analista-ti-77": [
+    {"p": "Qual grupo da MIB-II guarda o mapeamento IP-MAC (tabela ARP)?", "o": ["at (address translation)", "if (interfaces)", "ip", "sys"], "porque": "at = tradução de endereços; if = interfaces; sys = dados do sistema."}
+  ],
+  "fgv-tcego-2024-analista-ti-78": [
+    {"p": "Em que camada atua o protocolo SIP?", "o": ["Aplicação", "Transporte", "Rede"], "porque": "SIP é sinalização de aplicação; H.323 (ITU) liga telefonia pública e Internet."}
+  ],
+  "fgv-tcego-2024-analista-ti-80": [
+    {"p": "Quantos níveis no máximo tem a árvore de nomes do DNS?", "o": ["128", "64", "256"], "porque": "Árvore invertida com raiz no topo, níveis 0 a 127; FQDN inclui todos até a raiz."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-8": [
+    {"p": "Qual faixa privada IPv4 tem mais endereços?", "o": ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "127.0.0.0/8"], "porque": "10/8 tem ~16,7 milhões; 127/8 é loopback, não faixa privada."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-13": [
+    {"p": "Qual o tamanho máximo de um nome de domínio completo no DNS?", "o": ["255 caracteres", "63 caracteres", "1024 caracteres"], "porque": "Cada rótulo vai até 63; o DNS é hierárquico, distribuído e não diferencia maiúsculas."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-51": [
+    {"p": "Qual meio sem fio exige antenas alinhadas com precisão?", "o": ["Micro-ondas", "Infravermelho", "Rádio omnidirecional"], "porque": "Micro-ondas são direcionais, em linha reta (visada direta)."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-52": [
+    {"p": "Quantos enlaces tem uma malha completa com n nós?", "o": ["n(n−1)/2", "2n", "n−1"], "porque": "Cada par de nós tem um enlace: 28 nós dão 378 conexões."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-53": [
+    {"p": "Em quais camadas OSI ficam IP e TCP?", "o": ["IP na rede, TCP no transporte", "IP no enlace, TCP na rede", "IP no transporte, TCP na rede"], "porque": "IP: camada 3; TCP e UDP: camada 4."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-54": [
+    {"p": "Qual protocolo descobre o MAC a partir do IPv4?", "o": ["ARP", "ICMP", "RTP"], "porque": "ARP: IP → MAC; RARP faz o inverso; ICMP é erro e diagnóstico."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-55": [
+    {"p": "Como a ponte transparente aprende os endereços MAC?", "o": ["Recebendo todos os quadros em modo promíscuo", "Consultando tabelas de roteamento IP", "Por configuração manual do administrador"], "porque": "Opera no enlace, aprende MACs e filtra ou encaminha quadros."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-57": [
+    {"p": "Qual mensagem SNMP o agente envia espontaneamente ao gerente?", "o": ["TRAP", "GET", "SET", "GETNEXT"], "porque": "GET/GETNEXT/GETBULK leem e SET altera, sempre a pedido do gerente."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-58": [
+    {"p": "O ATM pode entregar células fora de ordem?", "o": ["Não, nunca fora de ordem", "Sim, frequentemente", "Sim, se usar fibra"], "porque": "Orientado a conexão (VPI/VCI): pode perder células, mas mantém a ordem; células de 53 bytes."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-59": [
+    {"p": "Qual técnica usa muitas subportadoras ortogonais em paralelo?", "o": ["OFDM", "FHSS", "DSSS"], "porque": "FHSS salta de frequência em sequência conhecida; DSSS espalha com chips."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-45": [
+    {"p": "Qual protocolo reporta erros como destino inalcançável ou TTL expirado?", "o": ["ICMP", "IP", "TCP", "RARP"], "porque": "O IP não reporta erros; usa o ICMP para isso."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-46": [
+    {"p": "Qual protocolo de enlace é orientado a bits?", "o": ["HDLC", "PPP", "BISYNC", "DDCMP"], "porque": "HDLC usa flag 01111110 e bit stuffing; PPP é orientado a bytes."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-47": [
+    {"p": "Como se chama receber o pacote inteiro antes de encaminhá-lo?", "o": ["Store-and-forward", "Stop-and-wait", "Cut-through"], "porque": "Na comutação de pacotes, cada nó armazena o pacote completo e depois o repassa."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-49": [
+    {"p": "O OSPF suporta enlaces ponto a ponto?", "o": ["Sim, além de broadcast e NBMA", "Não, só redes broadcast", "Não, só redes NBMA"], "porque": "OSPF também faz balanceamento por custos iguais e hierarquia em áreas."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-50": [
+    {"p": "Num switch, acrescentar um host reduz o desempenho de todos?", "o": ["Não necessariamente; cada porta tem banda própria", "Sim, a banda é compartilhada", "Sim, como em um hub"], "porque": "Switch dedica banda por porta e se interliga a outros formando redes grandes."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-51": [
+    {"p": "Qual técnica divide uma LAN em redes lógicas e restringe o broadcast?", "o": ["VLAN", "LAN física", "Anycast"], "porque": "Cada segmento recebe um VLAN ID; o broadcast fica limitado à VLAN."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-56": [
+    {"p": "Quais são as três categorias de transição IPv4/IPv6?", "o": ["Pilha dupla, tunelamento e tradução", "Piggybacking, NAT e DNS64", "Fragmentação, NAT e túnel"], "porque": "NAT64, DNS64 e 464XLAT são técnicas específicas, não categorias."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-57": [
+    {"p": "Quais modos de duplex o Fast e o Gigabit Ethernet suportam?", "o": ["Half-duplex e full-duplex", "Só full-duplex", "Ad hoc e infraestrutura"], "porque": "Half-duplex usa CSMA/CD; na prática quase sempre se usa full. Ad hoc é de Wi-Fi."}
+  ],
+  "fgv-sjc-2024-analista-ti-30": [
+    {"p": "Qual protocolo traduz o nome do servidor numa URL em IP?", "o": ["DNS", "DHCP", "NTP", "NNTP"], "porque": "DHCP atribui IP; NTP sincroniza hora; NNTP é para notícias."}
+  ],
+  "fgv-sjc-2024-analista-ti-68": [
+    {"p": "Quais componentes formam a MCU do H.323?", "o": ["Controlador e processadores multiponto", "Gateway e gatekeeper", "Terminal e controlador de um ponto"], "porque": "H.323 tem terminais, gateways, gatekeepers e MCU (MC + MPs)."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-41": [
+    {"p": "Quantas vezes o espaço IPv6 é maior que o IPv4?", "o": ["2^96 vezes", "96 vezes", "4 vezes"], "porque": "128 bits contra 32: diferença de 96 bits, ou seja, 2^96."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-42": [
+    {"p": "Quantos endereços tem um bloco /29?", "o": ["8", "16", "4"], "porque": "Sobram 3 bits de host: blocos começam em múltiplos de 8 (ex.: .16 a .23)."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-44": [
+    {"p": "Qual destes protocolos usa UDP?", "o": ["NTP", "HTTP", "SSH", "HTTPS"], "porque": "TCP: HTTP, HTTPS, SSH, FTP, SMTP. UDP: DNS, DHCP, NTP, SNMP, TFTP."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-45": [
+    {"p": "Em qual faixa opera o 802.11ac (Wi-Fi 5)?", "o": ["Só 5 GHz", "Só 2,4 GHz", "2,4 e 5 GHz"], "porque": "Passa de 1 Gbps, mas tem alcance menor que o 802.11g de 2,4 GHz."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-56": [
+    {"p": "Qual fibra serve longas distâncias com DWDM e Tbps?", "o": ["Monomodo", "Multimodo", "Multimodo índice degrau"], "porque": "Multimodo é para distâncias curtas."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-73": [
+    {"p": "Em que porta UDP o agente SNMP recebe GET e SET?", "o": ["161", "162", "143"], "porque": "TRAP e INFORM vão do agente ao gerente na porta 162."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-45": [
+    {"p": "O que o OFDM faz com o fluxo de bits?", "o": ["Divide em fluxos lentos em subportadoras paralelas", "Troca de portadora por sequência pseudoaleatória", "Separa canal de envio e de recepção"], "porque": "As subportadoras são ortogonais; trocar de frequência por sequência é FHSS."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-45": [
+    {"p": "Qual camada OSI estabelece, gerencia e encerra sessões entre aplicações?", "o": ["Sessão", "Transporte", "Apresentação"], "porque": "Apresentação converte e cifra dados; transporte entrega entre processos."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-46": [
+    {"p": "Qual a função do ICMP?", "o": ["Mensagens de erro e diagnóstico", "Retransmitir pacotes perdidos", "Alocar IPs dinamicamente"], "porque": "Usado por ping e traceroute; retransmissão é do TCP, alocação é do DHCP."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-50": [
+    {"p": "Qual tipo de rede interliga LANs de cidades ou países diferentes?", "o": ["WAN", "LAN", "WLAN"], "porque": "WAN não é só sem fio: usa fibra, cobre, satélite."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-37": [
+    {"p": "Qual registro DNS cria um apelido para outro nome?", "o": ["CNAME", "MX", "NS", "SRV"], "porque": "MX = servidor de e-mail; NS = servidor de nomes; SRV = serviço com host e porta."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-41": [
+    {"p": "Como se chama a árvore geradora com menor soma de custos?", "o": ["Árvore geradora mínima", "Árvore de diâmetro mínimo", "Árvore geradora máxima"], "porque": "Diâmetro trata do maior caminho entre nós, não da soma dos custos."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-42": [
+    {"p": "No BGP, qual local-pref vence o desempate?", "o": ["O mais alto", "O mais baixo", "O igual ao AS-PATH"], "porque": "Ordem: maior local-pref, menor AS-PATH, next-hop mais próximo, identificador BGP."},
+    {"p": "No BGP, empatados local-pref e AS-PATH, qual o próximo critério?", "o": ["Next-hop mais próximo (batata quente)", "Identificador BGP", "Escolha aleatória"], "porque": "O identificador BGP só desempata depois do custo até o next-hop."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-43": [
+    {"p": "Que operação o CRC usa na aritmética módulo 2?", "o": ["XOR", "OR", "Multiplicação inteira"], "porque": "CRC é código polinomial; o checksum da Internet soma palavras de 16 bits."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-44": [
+    {"p": "O que o servidor TCP faz ao aceitar um novo cliente?", "o": ["Cria um socket de conexão novo", "Reusa o socket de boas-vindas", "Compartilha um socket entre clientes"], "porque": "O socket de boas-vindas só acolhe o contato inicial; cada cliente ganha um socket próprio."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-45": [
+    {"p": "O DNSSEC oferece sigilo dos dados?", "o": ["Não; só autenticidade e integridade", "Sim, cifra as respostas", "Sim, distribui chaves privadas"], "porque": "Dados do DNS são públicos; o DNSSEC prova origem e distribui chaves públicas (KEY, SIG, CERT)."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-48": [
+    {"p": "Qual método SIP registra a localização do usuário?", "o": ["REGISTER", "OPTIONS", "INVITE"], "porque": "INVITE inicia a sessão (TCP ou UDP); OPTIONS consulta capacidades."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-50": [
+    {"p": "Qual chave o registro KEY do DNSSEC armazena?", "o": ["A chave pública", "A chave privada", "A chave de sessão"], "porque": "SIG traz hash assinado dos registros; TTL é em segundos (86400 s = 1 dia)."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-44": [
+    {"p": "Rede interna aberta de forma controlada a parceiros externos é:", "o": ["Extranet", "Intranet", "Internet"], "porque": "Intranet é só para funcionários; Internet é pública."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-41": [
+    {"p": "Em qual camada OSI fica o HTTP?", "o": ["Aplicação", "Transporte", "Sessão"], "porque": "HTTP, FTP, SMTP e DNS são de aplicação; o HTTP usa o TCP do transporte."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-42": [
+    {"p": "No 802.11, o ponto de acesso conecta o BSS a quê?", "o": ["Ao sistema de distribuição", "Ao SSID", "A outras estações ad hoc"], "porque": "SSID é só o nome da rede, não algo a que o AP se conecta."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-43": [
+    {"p": "Qual camada OSI faz controle de diálogo e sincronização?", "o": ["Sessão", "Enlace", "Transporte"], "porque": "Transporte faz fluxo fim a fim; enlace entrega linha sem erros."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-44": [
+    {"p": "O que o RMON permite na gerência de redes?", "o": ["Monitoramento proativo por sondas contínuas", "Roteamento dinâmico de pacotes", "Envio de traps pelo gerente"], "porque": "Sondas coletam estatísticas continuamente e detectam tendências antes de falhas."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-45": [
+    {"p": "Qual campo do IPv6 equivale ao TTL do IPv4?", "o": ["Hop Limit", "Flow Label", "Traffic Class"], "porque": "IPv6 tem 128 bits, não tem broadcast e suporta autoconfiguração."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-46": [
+    {"p": "Qual destes protocolos usa UDP?", "o": ["DHCP", "IMAP", "SMTP", "SSH"], "porque": "DHCP usa UDP 67/68; o cliente ainda não tem IP e usa broadcast."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-54": [
+    {"p": "Qual máscara atende exatamente 30 hosts?", "o": ["255.255.255.224 (/27)", "255.255.255.240 (/28)", "255.255.255.192 (/26)"], "porque": "Hosts úteis = 2^n − 2: /27 dá 32 − 2 = 30."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-58": [
+    {"p": "Qual padrão 10 Gigabit alcança cerca de 40 km em monomodo?", "o": ["10GBASE-ER", "10GBASE-LR", "10GBASE-SR", "10GBASE-CX4"], "porque": "SR ≈ 300 m multimodo; LR ≈ 10 km; ER ≈ 40 km; CX4 e T são cobre."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-60": [
+    {"p": "Quem faz a busca recursiva pelos servidores DNS?", "o": ["O resolvedor local", "O stub resolver", "O servidor raiz"], "porque": "O stub só encaminha a pergunta; servidores superiores respondem iterativamente."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-69": [
+    {"p": "Qual flag TCP avisa o transmissor de congestionamento (ECN)?", "o": ["ECE", "CWR", "URG", "PSH"], "porque": "ECE pede redução da taxa; CWR confirma que a janela foi reduzida."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-72": [
+    {"p": "No CSMA não persistente, o que a estação faz com o canal ocupado?", "o": ["Espera tempo aleatório e tenta de novo", "Fica escutando até liberar", "Transmite com probabilidade p"], "porque": "Escutar continuamente é 1-persistente; probabilidade p é p-persistente."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-75": [
+    {"p": "Sinais refratados que chegam fora de fase e cancelam o sinal causam:", "o": ["Enfraquecimento por múltiplos caminhos", "Perda no caminho", "Multiplexação"], "porque": "Perda no caminho é a atenuação natural com a distância."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-76": [
+    {"p": "Qual ataque envenena o cache DNS adivinhando IDs com respostas forjadas?", "o": ["Ataque de Kaminsky", "Envenenamento de ARP", "Sequestro de conexão"], "porque": "Muitas consultas e respostas falsas tentam acertar o ID e dominar a zona inteira."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-78": [
+    {"p": "Qual dispositivo tem um domínio de colisão por porta?", "o": ["Switch", "Hub", "Repetidor"], "porque": "Hub e repetidor formam um domínio de colisão único, com velocidade única."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-79": [
+    {"p": "Qual padrão Wi-Fi usa canais de 160 MHz, 256-QAM e ~7 Gbps teóricos?", "o": ["802.11ac", "802.11n", "802.11g"], "porque": "802.11n vai a 40 MHz e 600 Mbps; 802.11ax usa 1024-QAM."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-43": [
+    {"p": "Quantos bits tem um endereço IPv6?", "o": ["128", "64", "32", "256"], "porque": "8 grupos × 4 dígitos hex × 4 bits = 128."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-46": [
+    {"p": "Em qual camada OSI atua o hub?", "o": ["Física (1)", "Enlace (2)", "Rede (3)"], "porque": "Hub repete sinal; switch encaminha por MAC; roteador decide por IP."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-47": [
+    {"p": "A camada de aplicação do TCP/IP engloba quais camadas OSI?", "o": ["Sessão, apresentação e aplicação", "Só a aplicação", "Transporte e aplicação"], "porque": "TCP/IP: aplicação, transporte, internet e acesso à rede."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-51": [
+    {"p": "Qual a velocidade do Fast Ethernet?", "o": ["100 Mbps", "10 Mbps", "1 Gbps"], "porque": "Ethernet = 10 Mbps; Fast = 100 Mbps; Gigabit = 1 Gbps."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-52": [
+    {"p": "Qual tipo de roteamento ajusta rotas automaticamente via protocolo?", "o": ["Dinâmico", "Estático", "Padrão"], "porque": "Estático tem rotas manuais e fixas; dinâmico usa RIP, OSPF, BGP."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-53": [
+    {"p": "O último endereço de uma sub-rede pode ser o gateway?", "o": ["Não, é o broadcast", "Sim, é o padrão recomendado", "Sim, se for /29"], "porque": "Em /29 (blocos de 8), .7 é broadcast do bloco .0 a .7."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-55": [
+    {"p": "Para que serve o ARP?", "o": ["Descobrir o MAC a partir do IP", "Criar conexões seguras entre redes", "Proteger a rede contra ataques"], "porque": "Permite entregar quadros a dispositivos da mesma LAN."}
+  ],
+  "fgv-alema-2023-analista-sistemas-45": [
+    {"p": "No SNMP, quem atende GET e SET no dispositivo gerenciado?", "o": ["O agente", "A MIB", "A SMI"], "porque": "MIB é a base de objetos; SMI define estruturas e nomes."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-26": [
+    {"p": "Qual cabo barato leva 1 Gbps com sinal diferencial e imunidade a ruído?", "o": ["Par trançado Cat 5/5e", "Fibra monomodo", "Fibra multimodo"], "porque": "O trançado cancela ruído; 1000BASE-T roda em Cat 5. Fibra transmite luz."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-27": [
+    {"p": "Numa rede /20, de quanto em quanto anda o terceiro octeto?", "o": ["16", "8", "32"], "porque": "Ex.: 10.9.80.0/20 vai até 10.9.95.255, que é o broadcast."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-28": [
+    {"p": "Qual camada interconecta redes heterogêneas?", "o": ["Rede", "Enlace", "Física"], "porque": "Trata endereçamento, roteamento e fragmentação de pacotes de tamanhos diferentes."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-29": [
+    {"p": "Qual crítica clássica se faz ao modelo TCP/IP frente ao OSI?", "o": ["Não distingue serviço, interface e protocolo", "Separa demais física e enlace", "É genérico demais"], "porque": "Só descreve a própria pilha e mistura física com enlace."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-32": [
+    {"p": "Qual mecanismo de verificação o UDP possui?", "o": ["Checksum", "Retransmissão", "Janela deslizante"], "porque": "Calculado sobre cabeçalho, dados e pseudocabeçalho IP; sem controle de fluxo."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-34": [
+    {"p": "Quantos bits emprestar para criar 16 sub-redes?", "o": ["4", "3", "5"], "porque": "2^4 = 16; um /20 vira /24."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-35": [
+    {"p": "Qual faixa é privada (RFC 1918)?", "o": ["192.168.0.0/16", "169.254.0.0/16", "127.0.0.0/8"], "porque": "169.254 é APIPA (link-local); 127 é loopback."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-36": [
+    {"p": "Quais protocolos atuam na camada de rede do TCP/IP?", "o": ["IP, ICMP e NAT", "TCP e UDP", "HTTP e SSH"], "porque": "TCP e UDP são transporte; HTTP e SSH são aplicação."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-37": [
+    {"p": "Qual máscara dá exatamente 126 hosts?", "o": ["255.255.255.128 (/25)", "255.255.255.192 (/26)", "255.255.255.0 (/24)"], "porque": "2^7 − 2 = 126; /26 dá 62 e /24 dá 254."}
+  ]
+}

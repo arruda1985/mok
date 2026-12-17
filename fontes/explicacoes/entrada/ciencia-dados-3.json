@@ -1,0 +1,1230 @@
+[
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-77",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma unidade de auditoria pretende utilizar um grande modelo de linguagem (LLM) para auxiliar na elaboração de resumos textuais a partir de informações fornecidas pelos auditores.\n\nNesse contexto, a utilização de um LLM caracteriza-se principalmente pela capacidade de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "processar instruções e informações em linguagem natural e produzir uma resposta textual relacionada ao contexto apresentado."
+   },
+   {
+    "letra": "B",
+    "texto": "organizar registros sem classificação prévia em grupos formados exclusivamente por semelhança entre seus valores."
+   },
+   {
+    "letra": "C",
+    "texto": "armazenar documentos com estruturas variáveis em um banco de dados NoSQL orientado a documentos."
+   },
+   {
+    "letra": "D",
+    "texto": "executar automaticamente uma ação no banco de dados após a ocorrência de um evento previamente definido."
+   },
+   {
+    "letra": "E",
+    "texto": "representar entidades e seus relacionamentos por meio de uma estrutura de banco de dados orientada a grafos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-78",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Contas pretende utilizar um grande modelo de linguagem (LLM) para apoiar a análise preliminar de documentos de fiscalização. A solução deverá\n\n• elaborar um resumo exclusivamente com base nos documentos fornecidos;\n\n• separar a resposta em fatos identificados, possíveis inconsistências e informações ausentes;\n\n• indicar, para cada conclusão, o trecho do documento que lhe dá suporte;\n\n• declarar expressamente quando os dados forem insuficientes;\n\n• submeter o resultado à revisão de um auditor.\n\nAlém disso, pretende-se utilizar um agente, entendido, nessa solução, como um componente capaz de coordenar uma sequência previamente definida de ações e acionar os recursos autorizados em cada etapa.\n\nAssinale a opção que apresenta a aplicação mais adequada da engenharia de prompt e do agente nesse cenário.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Formular um prompt breve, solicitando apenas “analise os documentos”, e permitir que o agente complete livremente informações ausentes para produzir uma conclusão definitiva."
+   },
+   {
+    "letra": "B",
+    "texto": "Formular um prompt com o objetivo da análise e permitir que o agente selecione fontes externas não autorizadas sempre que considerar os documentos insuficientes, dispensando a revisão humana."
+   },
+   {
+    "letra": "C",
+    "texto": "Formular um prompt que especifique o contexto, as tarefas, as restrições, o formato da resposta e o tratamento de informações insuficientes; e utilizar o agente para coordenar o recebimento dos documentos, o envio das instruções ao LLM, a verificação da presença das seções exigidas e o encaminhamento do resultado ao auditor."
+   },
+   {
+    "letra": "D",
+    "texto": "Formular um prompt contendo apenas o formato final da resposta e utilizar o agente para determinar, sem restrições, quais fatos e conclusões devem ser acrescentados ao conteúdo produzido pelo LLM."
+   },
+   {
+    "letra": "E",
+    "texto": "Formular prompts diferentes a cada execução, sem critérios previamente definidos, e utilizar o agente somente para armazenar a resposta final, sem coordenar as etapas do processo."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-79",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.95
+   },
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Contas recebe continuamente grandes volumes de dados provenientes de sistemas financeiros, contratos, notas fiscais, documentos e registros de diferentes órgãos públicos.\n\nEsses dados apresentam formatos e estruturas variados.\n\nPara apoiar as atividades de fiscalização, a equipe pretende\n\nI. tratar esse cenário de grande volume, variedade de fontes e produção contínua de dados;\n\nII. manter os dados recebidos em um repositório que permita armazená-los em seus formatos originais, antes de tratamentos destinados a análises específicas;\n\nIII. executar um processo que obtenha os dados das fontes, realize as transformações necessárias e os carregue no ambiente definido para utilização.\n\nOs conceitos que correspondem às situações I, II e III são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ETL, Big Data e data lake."
+   },
+   {
+    "letra": "B",
+    "texto": "data lake, ETL e Big Data."
+   },
+   {
+    "letra": "C",
+    "texto": "Big Data, ETL e data lake."
+   },
+   {
+    "letra": "D",
+    "texto": "Big Data, data lake e ETL."
+   },
+   {
+    "letra": "E",
+    "texto": "data lake, Big Data e ETL."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-80",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.85
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Contas recebeu registros de pagamentos para análise. De acordo com as regras de qualidade da base:\n\n• cada id_pagamento deve aparecer apenas uma vez;\n• o campo valor deve estar preenchido e conter número maior que zero;\n• após o tratamento dos dados, os registros válidos devem ser agrupados segundo a proximidade entre seus valores.\n\nPara realizar o procedimento, foi elaborado o seguinte código em Python, que implementa uma forma simplificada de agrupamento por centroides:\n\n```\ndados = [\n    {\"id_pagamento\": 101, \"valor\": 100},\n    {\"id_pagamento\": 102, \"valor\": None},\n    {\"id_pagamento\": 101, \"valor\": 100},\n    {\"id_pagamento\": 103, \"valor\": 120},\n    {\"id_pagamento\": 104, \"valor\": 900},\n    {\"id_pagamento\": 105, \"valor\": 1000},\n    {\"id_pagamento\": 106, \"valor\": 110},\n]\n\nidentificadores = set()\nvalidos = []\nproblemas = []\n\nfor registro in dados:\n    identificador = registro[\"id_pagamento\"]\n    valor = registro[\"valor\"]\n\n    if identificador in identificadores:\n        problemas.append((identificador, \"duplicidade\"))\n    elif valor is None or valor <= 0:\n        problemas.append((identificador, \"valor inválido\"))\n    else:\n        identificadores.add(identificador)\n        validos.append(registro)\n\ncentroides = [100.0, 1000.0]\n\nfor _ in range(2):\n    grupos = {0: [], 1: []}\n\n    for registro in validos:\n        valor = registro[\"valor\"]\n\n        distancias = [\n            abs(valor - centroide)\n            for centroide in centroides\n        ]\n\n        grupo = distancias.index(min(distancias))\n        grupos[grupo].append(registro)\n\n    centroides = [\n        sum(\n            registro[\"valor\"]\n            for registro in grupos[indice]\n        )\n        / len(grupos[indice])\n        for indice in range(2)\n    ]\n\ngrupo_maior_valor = centroides.index(max(centroides))\n\nselecionados = [\n    registro[\"id_pagamento\"]\n    for registro in grupos[grupo_maior_valor]\n]\n```\n\nA respeito da execução do código e das etapas de qualidade e mineração de dados, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O código registra somente o pagamento 102 como problema, calcula os centroides 107,5 e 950 e seleciona os pagamentos 104 e 105."
+   },
+   {
+    "letra": "B",
+    "texto": "O código registra os pagamentos 101 e 102 como inválidos, calcula os centroides 110 e 1.000 e seleciona somente o pagamento 105."
+   },
+   {
+    "letra": "C",
+    "texto": "O código mantém as duas ocorrências do pagamento 101, calcula os centroides 107,5 e 950 e seleciona os pagamentos 104 e 105."
+   },
+   {
+    "letra": "D",
+    "texto": "O código registra a duplicidade e o valor ausente, mas não realiza mineração de dados, pois os grupos são formados exclusivamente por regras de validação."
+   },
+   {
+    "letra": "E",
+    "texto": "O código registra o pagamento 102 como inválido e a segunda ocorrência do pagamento 101 como duplicada, calcula os centroides 110 e 950 e seleciona os pagamentos 104 e 105."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-66",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.7
+   },
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista de dados recebeu a tarefa de estimar os consumidores de uma rede de lojas de varejo digital que têm maior probabilidade de voltar a adquirir determinado produto. A empresa disponibilizou tabelas contendo, respectivamente, a lista de consumidores com seus dados demográficos, os resultados de vendas de cada loja e os dados básicos como endereço e área ocupada por cada loja. Para alimentar sua ferramenta de mineração de dados é necessário agregar as tabelas repassadas em um único banco de dados.\n\nConsiderando o modelo de referência CRISP-DM, esse analista encontra-se na etapa de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "avaliação."
+   },
+   {
+    "letra": "B",
+    "texto": "modelagem."
+   },
+   {
+    "letra": "C",
+    "texto": "entender os dados."
+   },
+   {
+    "letra": "D",
+    "texto": "entender o negócio."
+   },
+   {
+    "letra": "E",
+    "texto": "preparação dos dados."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-67",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.85
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No campo da mineração de dados existem alguns problemas fundamentais que costumam aparecer com frequência em variados cenários de aplicação. O estudo desses problemas fornece ferramentas ao analista de dados que são aplicáveis em diferentes projetos de mineração de dados. Nesse conjunto se encontram os problemas de determinação de padrões, classificação de dados, segmentação de dados (clustering) e detecção de valores discrepantes (outliers).\n\nConsiderando os problemas citados, analise as afirmativas a seguir.\n\nI. Em uma tabela binária esparsa, que representa uma base de dados de transações de clientes, em que as colunas representam cada produto e as linhas cada transação, verifica-se que, frequentemente, três das colunas apresentam simultaneamente o valor 1 para vários registros.\n\nEste tipo de análise é um problema de detecção de valores discrepantes.\n\nII. A identificação de consumidores que são similares entre si, para uso no contexto de aplicação de promoções orientadas, constitui um problema de segmentação de dados.\n\nIII. O problema de classificação de dados pode ser considerado como supervisionado, pelo fato das relações entre as classes definidas e os demais atributos dos dados serem “aprendidas” pelo modelo.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-68",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um conceito fundamental na modelagem probabilística de sequências de palavras é o de n-grama. Com relação a esse conceito, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Um modelo bigrama assume a aproximação de que a probabilidade da próxima palavra em uma frase, considerando todas as palavras anteriores, é dada pela probabilidade condicional apenas da palavra imediatamente anterior.\n\n( ) O modelo trigrama é também conhecido como modelo de Markov de terceira ordem.\n\n( ) O cálculo de probabilidades em modelos n-grama é geralmente realizado utilizando logaritmos para evitar o fenômeno do underflow numérico.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-69",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A popularização da Internet permitiu que grande parcela da população pudesse expressar suas opiniões na forma de fóruns, blogs, avaliações de produtos, entre outros. Assim, deixou de ser necessário que empresas conduzam enquetes ou pesquisas para que possam saber a opinião dos consumidores sobre seus produtos ou de concorrentes. O volume de textos opinativos disponíveis é tal, que a tarefa de ler, sumarizar e organizar de forma útil essas informações é desafiadora. O campo da análise de sentimento, no processamento de linguagem natural, trata justamente dessa necessidade, da automatização da descoberta e da sumarização de opiniões.\n\nConsiderando este tema, avalie as afirmativas a seguir.\n\nI. A análise de sentimentos pode ser tratada como um problema de classificação de textos, onde é importante definir se o texto é objetivo ou subjetivo. Textos subjetivos são os de principal interesse nesse campo de pesquisa.\n\nII. A análise de sentimentos pode ser usada para a identificação de avaliações falsas em sites de e-commerce. Uma limitação para essa aplicação é a dificuldade de obtenção de dados para treinamento de modelos, uma vez que a marcação manual de avaliações com opiniões falsas ou enganosas é muitas vezes difícil.\n\nIII. Um exemplo de algoritmo supervisionado de análise de sentimentos para avaliações de produtos pode ser resumido nos seguintes passos: extração de frases com padrões predeterminados de opinião; cálculo de um indicador de orientação de cada frase; obtenção da orientação média da avaliação como um todo; e determinação se é positiva ou negativa.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-70",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao ajuste de dados e a aplicação de modelos preditivos de aprendizado de máquina, analise os itens a seguir.\n\nI. O subajuste (underfitting) indica baixa capacidade preditiva do modelo para os dados de treinamento.\n\nII. O superajuste (overfitting) impacta negativamente a capacidade de generalização do modelo.\n\nIII. A presença de ruído nos dados favorece a ocorrência de superajuste (overfitting) do modelo.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-71",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere a matriz de confusão M dada abaixo, obtida depois da aplicação de um método de classificação em um certo conjunto de dados, para um problema com três classes.\n\n```\n    ( 15   3   2 )\nM = (  5  23   6 )\n    (  7   4  35 )\n```\n\nSeja a acurácia do classificador definida como a proporção de previsões corretas, em relação ao total de previsões do modelo. Logo, a acurácia do classificador, com base na matriz M, é dada por",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,67."
+   },
+   {
+    "letra": "B",
+    "texto": "0,70."
+   },
+   {
+    "letra": "C",
+    "texto": "0,73."
+   },
+   {
+    "letra": "D",
+    "texto": "0,75."
+   },
+   {
+    "letra": "E",
+    "texto": "0,76."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-72",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.8
+   },
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às técnicas de redução de dimensionalidade, no contexto de aprendizado de máquina, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) As técnicas de agregação formam novos atributos, por meio da combinação de grupos dos atributos originais.\n\n( ) As técnicas de seleção de atributos descartam parte dos atributos originais.\n\n( ) Técnicas de seleção de atributos embutidas são aplicadas na etapa de pré-processamento.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-73",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.95
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código abaixo, escrito na linguagem de programação Python (versão 3.10.12), com uso da biblioteca sklearn (scikit-learn) versão 1.5.2.\n\n```\n1  from sklearn.metrics import precision_score\n2  y0 = [[0, 0, 0], [1, 0, 0], [0, 1, 1]]\n3  y1 = [[0, 1, 0], [1, 0, 1], [1, 1, 0]]\n4  s0 = precision_score(y0, y1, average=None)\n5  s1 = precision_score(y1, y0, average=None)\n6  s2 = precision_score(y0, y0, average=None)\n```\n\nCom relação ao código acima, analise os itens a seguir.\n\nI. O valor atribuído a s0 (na linha 4) será ou True ou False.\n\nII. O valor atribuído a s1 (na linha 5) será diferente de s0.\n\nIII. A operação na linha 6 causa erro do tipo ValueError.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-74",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código abaixo, escrito na linguagem de programação Python (versão 3.10.12). As versões das bibliotecas NumPy e Pandas são 1.26.4 e 2.2.2, respectivamente.\n\n```\n1 import numpy as np\n2 import pandas as pd\n3 x = np.arange(3)\n4 y = pd.DataFrame(x)\n5 z = pd.Series([3,4])\n6 w = pd.concat([y, z.to_frame().T], ignore_index=True)\n7 print(w[0][1])\n```\n\nCom a execução do comando print na linha 7, o valor a ser escrito na tela é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1."
+   },
+   {
+    "letra": "B",
+    "texto": "2."
+   },
+   {
+    "letra": "C",
+    "texto": "3."
+   },
+   {
+    "letra": "D",
+    "texto": "4."
+   },
+   {
+    "letra": "E",
+    "texto": "nan."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-75",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere a biblioteca sklearn (scikit-learn), versão 1.5.2, da linguagem de programação Python.\n\nO atributo da classe sklearn.linear_model.LinearRegression, que retorna o termo independente no modelo linear, quando os parâmetros estão configurados no modo padrão (default), é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "fit_"
+   },
+   {
+    "letra": "B",
+    "texto": "coef_"
+   },
+   {
+    "letra": "C",
+    "texto": "predict_"
+   },
+   {
+    "letra": "D",
+    "texto": "intercept_"
+   },
+   {
+    "letra": "E",
+    "texto": "independent_"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-86",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com a diversificação das aplicações que empregam conjuntos de dados classificados como Big Data, foram desenvolvidos frameworks, heurísticas e metodologias para armazenar, acessar e processá-los sem comprometer o desempenho dos sistemas envolvidos. Duas soluções que se destacam nesse contexto são o Apache Hadoop e o Apache Spark.\n\nA respeito dessas soluções, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O GraphX é um componente do Hadoop permite visualizar e analisar dados com gráficos."
+   },
+   {
+    "letra": "B",
+    "texto": "O Apache Spark copia os dados para a RAM antes de processá-los em vez de acessar dados do armazenamento externo."
+   },
+   {
+    "letra": "C",
+    "texto": "O Yet Another Resource Negotiator (YARN) é um componente do Spark que aloca recursos para a execução de aplicações."
+   },
+   {
+    "letra": "D",
+    "texto": "O Apache Spark não tem bibliotecas de machine learning integradas, enquanto o Apache Spark dispõe da biblioteca de machine learning MLlib."
+   },
+   {
+    "letra": "E",
+    "texto": "O Apache Hadoop conta com uma tecnologia especial de processamento de dados chamada Conjunto de Dados Distribuídos Resiliente (RDD)."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-87",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Certas aplicações, por sua natureza, demandam o envio e o recebimento de volumes variados de dados de localização, eventos e sensores para análises em tempo real e visibilidade de diversos aspectos de suas atividades.\n\nEsse processamento pode ser em lotes ou por meio de transmissão por streaming, conforme as características da aplicação.\n\nAssinale a opção que apresenta uma característica inerente ao processamento de stream.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Dados analíticos complexos."
+   },
+   {
+    "letra": "B",
+    "texto": "Latências em minutos para horas."
+   },
+   {
+    "letra": "C",
+    "texto": "Registros individuais ou microlotes compostos de alguns registros."
+   },
+   {
+    "letra": "D",
+    "texto": "Preferencial em caso de operações repetitivas, em ordem sequencial."
+   },
+   {
+    "letra": "E",
+    "texto": "Consultas ou processamento de todos ou da maioria dos dados no conjunto de dados."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-88",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um sistema de informações deve ser implementado com a finalidade de compilar dados relacionados à opinião dos usuários sobre uma determinada instituição, considerando as publicações de conteúdos na Web.\n\nA técnica empregada para navegar automaticamente por páginas Web e extrair informações relevantes para o contexto de aplicação recebe o nome de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Mineração de Dados."
+   },
+   {
+    "letra": "B",
+    "texto": "Aprendizado de Máquina."
+   },
+   {
+    "letra": "C",
+    "texto": "Raspagem de Dados em Redes."
+   },
+   {
+    "letra": "D",
+    "texto": "Interface de Programação de Aplicações."
+   },
+   {
+    "letra": "E",
+    "texto": "Descoberta de Conhecimento em Bases de Dados."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-90",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.7
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às técnicas de Detecção de Outliers, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A Distância de Mahalanobis é uma técnica eficaz para detectar outliers em dados multivariados, pois leva em consideração a média e a covariância dos dados, permitindo identificar pontos que são outliers em relação à distribuição conjunta das variáveis.\n\n( ) Modelos de Misturas Gaussianas (GMM) não devem ser utilizados para detectar outliers com distribuições não normais, pois levam em consideração apenas distribuições Gaussianas.\n\n( ) A Transformação Logarítmica é uma técnica comum e eficiente para remover outliers de forma definitiva em conjuntos de dados simétricos e assimétricos.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-65",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Lúcia administra o AKluster, o cluster do Apache Kafka no TCE SP. Lúcia constatou que o espaço disponível no AKluster para o armazenamento de streams de eventos está acabando.\n\nPara expandir a camada de persistência do AKluster, aumentando ainda a escalabilidade, Lúcia deve prover mais espaço de armazenamento ao Apache Kafka mediante novos:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "topics;"
+   },
+   {
+    "letra": "B",
+    "texto": "brokers;"
+   },
+   {
+    "letra": "C",
+    "texto": "partitions;"
+   },
+   {
+    "letra": "D",
+    "texto": "producers;"
+   },
+   {
+    "letra": "E",
+    "texto": "replications."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-73",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.8
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o conjunto de dados da entidade PACIENTE que possui o atributo do tipo contínuo TEMPERATURA com os valores {38.0, 39.5, 36.0, 35.5}. Para alimentar uma tarefa de Mineração de Dados, é necessário transformar os dados do atributo TEMPERATURA em um número finito de intervalos, como: {35-37, 38-40}.\n\nA tarefa de preparação de dados utilizada no atributo TEMPERATURA é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "codificação;"
+   },
+   {
+    "letra": "B",
+    "texto": "normalização;"
+   },
+   {
+    "letra": "C",
+    "texto": "padronização;"
+   },
+   {
+    "letra": "D",
+    "texto": "discretização;"
+   },
+   {
+    "letra": "E",
+    "texto": "partição de dados."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-76",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de Descoberta do Conhecimento em Bancos de Dados - Knowledge Discovery in Database (KDD), o analista de dados João deverá analisar um conjunto de dados preparado e consolidado com dados financeiros sobre transações, saldos de contas e históricos de crédito de clientes ao longo dos últimos anos. O objetivo é identificar possíveis anomalias ou atividades suspeitas que possam indicar fraudes.\n\nPara isso, a fase do processo KDD que João deverá utilizar é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "seleção de dados;"
+   },
+   {
+    "letra": "B",
+    "texto": "mineração de dados;"
+   },
+   {
+    "letra": "C",
+    "texto": "transformação de dados;"
+   },
+   {
+    "letra": "D",
+    "texto": "interpretação de resultados;"
+   },
+   {
+    "letra": "E",
+    "texto": "pré-processamento de dados."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-77",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "João está trabalhando em um projeto de reconhecimento de animais por imagens, em que o conjunto de dados possui um atributo como rótulo, o qual indica o nome do animal retratado, como \"cachorro\", \"gato\", \"pássaro\" e \"peixe\".\n\nPara treinar o modelo de reconhecimento de imagens de animais, a tarefa de aprendizado supervisionado que João deverá utilizar é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "regressão;"
+   },
+   {
+    "letra": "B",
+    "texto": "associação;"
+   },
+   {
+    "letra": "C",
+    "texto": "classificação;"
+   },
+   {
+    "letra": "D",
+    "texto": "agrupamento;"
+   },
+   {
+    "letra": "E",
+    "texto": "redução de dimensionalidade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-78",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "João precisa criar um modelo interpretável de previsão de cancelamento de serviços com base em dados de cliente, demográficos e de tipo de serviço. Para tanto, João deve considerar que o problema é tabular, com vários atributos e regras de escolha complexas.\n\nNo contexto de técnicas de classificação, o tipo de algoritmo que João deverá utilizar é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "naive bayes;"
+   },
+   {
+    "letra": "B",
+    "texto": "árvore de decisão;"
+   },
+   {
+    "letra": "C",
+    "texto": "k-vizinhos mais próximos;"
+   },
+   {
+    "letra": "D",
+    "texto": "rede neural convolucional;"
+   },
+   {
+    "letra": "E",
+    "texto": "máquina de vetores de suporte."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-77",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao ser contratado por uma empresa da área de e-commerce, o cientista de dados Pedro foi alocado a um importante projeto: desenvolver um classificador para análise de sentimentos considerando as opiniões emitidas no Twitter pelos clientes dessa empresa. Para o início do trabalho, Pedro recebeu um pequeno conjunto de dados de tweets parcialmente anotados, que foram coletados da rede social por intermédio de uma API, usando como palavras-chave na busca os nomes de diversas empresas de e-commerce.\n\nComo parte das escolhas de técnicas a serem utilizadas no projeto, Pedro optou pelo uso de word embeddings, com o objetivo de resolver o problema muito comum em processamento de linguagem natural de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "falta de anotação nos tweets, pois essa técnica gera automaticamente a anotação a partir das palavras que compõem o texto;"
+   },
+   {
+    "letra": "B",
+    "texto": "baixa quantidade de instâncias no conjunto de dados, pois essa técnica produz sobreamostragem da classe minoritária do conjunto de dados, incrementando-o;"
+   },
+   {
+    "letra": "C",
+    "texto": "maldição da dimensionalidade, pois essa técnica permite a representação das palavras como vetores de baixa dimensionalidade;"
+   },
+   {
+    "letra": "D",
+    "texto": "presença de outliers, pois essa técnica elimina as instâncias que não apresentam similaridade ao conjunto de dados como um todo;"
+   },
+   {
+    "letra": "E",
+    "texto": "flexão de palavras, pois essa técnica reduz substantivos flexionados em gênero ou número e verbos conjugados às suas formas mais básicas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-78",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma Rede Neural Artificial (RNA) feed-forward sem nenhum bias possui uma camada oculta composta de três neurônios e uma camada de saída composta por dois neurônios. A função de ativação da camada oculta e da camada de saída é a Rectified Linear Unit (ReLU), onde\n\nf(x) = x, se x ≥ 0; f(x) = 0, se x < 0\n\ne as matrizes\n\n```\n     [ 0,1  -0,2 ]\nW1 = [ 0,4   0   ]        W2 = [ 0,3  -0,5   0,1 ]\n     [ 0     0,2 ]             [ 0     0,2  -0,1 ]\n```\n\nrepresentam os pesos entre a camada de entrada e a camada oculta e entre a camada oculta e a camada de saída, respectivamente.\n\nConsiderando um vetor de entrada X = [1; 2] (vetor coluna), o vetor de saída será:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[0,11; 0,04] (vetor coluna);"
+   },
+   {
+    "letra": "B",
+    "texto": "[0; 0,04] (vetor coluna);"
+   },
+   {
+    "letra": "C",
+    "texto": "[−0,16; 0,04] (vetor coluna);"
+   },
+   {
+    "letra": "D",
+    "texto": "[−0,25; 0,04] (vetor coluna);"
+   },
+   {
+    "letra": "E",
+    "texto": "[0,25; 0,12] (vetor coluna)."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-79",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João e Júlio fazem parte da equipe de Ciência de Dados do TCE/ES e estão realizando um estudo para o desenvolvimento de um classificador binário (classes positiva e negativa) usando Naive Bayes. Com o intuito de dividirem suas tarefas, João ficou responsável por treinar o modelo de classificação, e Júlio, por avaliar o desempenho do modelo. Após o treinamento do modelo, João aplicou-o ao conjunto de teste e enviou um e-mail a Júlio com a matriz de confusão resultante.\n\nDessa forma, Júlio poderá calcular:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a acurácia do modelo, mas não o seu recall;"
+   },
+   {
+    "letra": "B",
+    "texto": "o recall do modelo, mas não a sua precisão;"
+   },
+   {
+    "letra": "C",
+    "texto": "a precisão do modelo, mas não o seu F1-score;"
+   },
+   {
+    "letra": "D",
+    "texto": "o F1-score do modelo, mas não a sua AUC;"
+   },
+   {
+    "letra": "E",
+    "texto": "a AUC do modelo, mas não a sua acurácia."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-80",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com o objetivo de minimizar os riscos na concessão de crédito, um banco contratou uma empresa especializada em sistemas digitais para desenvolver um classificador de requisitantes de crédito em bons ou maus pagadores. Ao entregar o modelo de classificação para o banco, a empresa afirmou que o classificador havia obtido nos testes uma precisão de mais de 95%. No entanto, após alguns meses, o banco notou que o desempenho do classificador estava aquém do esperado, ficando abaixo de 60%.\n\nEssa situação apresenta um problema de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "underfitting, que se caracteriza pelo classificador estar subajustado aos exemplos do mundo real;"
+   },
+   {
+    "letra": "B",
+    "texto": "overfitting, que se caracteriza pelo classificador estar superajustado aos exemplos de treinamento;"
+   },
+   {
+    "letra": "C",
+    "texto": "undersampling, que se caracteriza pela quantidade de exemplos do mundo real ser pequena;"
+   },
+   {
+    "letra": "D",
+    "texto": "oversampling, que se caracteriza pela quantidade de exemplos de treinamento ser excessiva;"
+   },
+   {
+    "letra": "E",
+    "texto": "outliers, que se caracteriza pela presença de exemplos do mundo real muito distintos dos exemplos de treinamento."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-49",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   },
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre a divisão e o tratamento de dados, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os dados coletados podem ser de três tipos: numéricos, texto e imagem; assim, os algoritmos de aprendizagem de máquina são capazes de lidar com todos os tipos de dados, bastando que os dados sejam transformados para dados contínuos utilizando técnicas como interpolação."
+   },
+   {
+    "letra": "B",
+    "texto": "Média da coluna, interpolação de vizinhos mais próximos, moda da coluna, vizinhos mais próximos (KNN) e valor aleatório são métodos para tratamento de dados faltantes, ou seja, atributos não preenchidos na base de dados."
+   },
+   {
+    "letra": "C",
+    "texto": "Validação cruzada é um método de divisão dos dados em que os dados são divididos por k partes em que, a cada rodada, uma das partes é o conjunto de teste e o restante é utilizado para treino; a divisão dos conjuntos estratificada para validação cruzada não é aconselhada caso o valor de k seja igual a 10."
+   },
+   {
+    "letra": "D",
+    "texto": "O método de divisão de dados leave-one-out (deixando um de fora) aproveita o máximo dos dados, pois todos os dados, com exceção de um item, são utilizados para treinar a cada execução; essa configuração é a mais utilizada para algoritmos custosos de aprendizado de máquina como as redes neurais profundas."
+   },
+   {
+    "letra": "E",
+    "texto": "A divisão dos dados em 3 conjuntos (treino, validação e teste) é bastante comum para avaliação de algoritmos com muitos parâmetros, como as redes neurais; o conjunto de validação funciona como um conjunto de avaliação de parâmetros e é utilizado para confirmar se o algoritmo encontrou o máximo global."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-50",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que, dado um problema em que os dados são bidimensionais e executamos o algoritmo PCA (Principal Component Analysis – Análise de Componentes Principais) nesses dados para redução de dimensionalidade, o resultado do PCA produza dois autovalores de valores iguais.\n\nA respeito desse resultado, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "As dimensões dos dados não são igualmente importantes; o uso do PCA para a redução de dimensionalidade vai produzir um excelente resultado pois as dimensões possuem 100% da informação."
+   },
+   {
+    "letra": "B",
+    "texto": "As dimensões dos dados são igualmente importantes; o uso do PCA para a redução de dimensionalidade vai produzir um resultado ruim, pois as dimensões são iguais."
+   },
+   {
+    "letra": "C",
+    "texto": "As dimensões dos dados são igualmente importantes; o uso do PCA para redução de dimensionalidade vai produzir um resultado ruim, pois perdemos 100% da explicação dos dados."
+   },
+   {
+    "letra": "D",
+    "texto": "As dimensões dos dados são igualmente importantes; o uso do PCA para redução de dimensionalidade vai produzir um resultado ruim, pois perdemos 50% da explicação dos dados."
+   },
+   {
+    "letra": "E",
+    "texto": "As dimensões dos dados não são igualmente importantes; o uso do PCA para redução de dimensionalidade vai produzir um excelente resultado pois as dimensões possuem 50% da informação."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-51",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre modelos de otimização de redes neurais, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O gradiente descendente é um algoritmo de otimização de redes neurais em que a derivada da função de otimização leva a direção mais baixa do gráfico da função de custo."
+   },
+   {
+    "letra": "B",
+    "texto": "A ideia da Regularização é adicionar um termo extra à função de custo. Intuitivamente, o efeito da regularização é fazer com que a rede prefira aprender pesos pequenos, minimizando a função de custo."
+   },
+   {
+    "letra": "C",
+    "texto": "O momento acumula pesos anteriores para estabilizar a convergência da rede; o objetivo é ajudar a desviar de mínimos locais e pode acelerar treinamento em regiões muito planas da superfície de erro."
+   },
+   {
+    "letra": "D",
+    "texto": "O algoritmo de otimização ADAM guarda, além dos valores dos pesos passados, o decaimento exponencial da média de gradientes passados e possui o mesmo objetivo do momento."
+   },
+   {
+    "letra": "E",
+    "texto": "A regularização L1 transforma valores pequenos em zeros e, consequentemente, permite reduzir o número de pesos, enquanto a regularização L2 procura manter todos os pesos pequenos de forma que maximiza a função de custo."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-52",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o algoritmo K-Means. Suponha os seguintes pontos: x1=(1,2,5); x2=(3,4,2); x3=(9,5,3); x4=(7,6,1); x5=(2,3,5); x6=(8,7,2). Escolha x1 e x4 como centros iniciais.\n\nAssinale a opção que apresenta corretamente os pontos em que seriam formados os grupos após a primeira iteração e quais seriam os novos centros.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Grupo 1: {x1, x3, x5}, Grupo 2: {x2, x4, x6}. Centros: c1= (4,3,4), c2 = (6,5,1)."
+   },
+   {
+    "letra": "B",
+    "texto": "Grupo 1: {x1, x2}, Grupo 2: {x3, x4}, Grupo 3: {x5, x6}. Centros: c1=(2,3,3), c2 = (8,5,2) , c3 = (5,5,3)."
+   },
+   {
+    "letra": "C",
+    "texto": "Grupo 1: {x1, x2, x5}, Grupo 2: {x3, x4, x6}. Centros: c1= (2,3,4), c2 = (8,6,2)."
+   },
+   {
+    "letra": "D",
+    "texto": "Grupo 1: {x1, x2, x3}, Grupo 2: {x4, x5, x6}. Centros: c1= (4,3,3), c2 = (5,5,2)."
+   },
+   {
+    "letra": "E",
+    "texto": "Grupo 1: {x2, x3, x5}, Grupo 2: {x1, x4, x6}. Centros: c1= (4,4,3), c2 = (5,5,2)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-54",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre detecção de anomalias, analise as afirmativas a seguir.\n\nI. São exemplos de detecção de anomalias: detecção de fraude, detecção de intrusão, monitoramento de sistemas de saúde, qualidade de um produto.\n\nII. São métodos que conseguem lidar com detecção de anomalias: algoritmos baseados em densidade, análise de agrupamento, redes neurais recorrentes, redes bayesianas e modelos de Markov escondidos.\n\nIII. A distribuição normal é a distribuição mais comum dos dados considerados dentro de uma normalidade, porém, podemos obter normalidade também por meio de outros tipos de distribuição como a distribuição de Bernoulli, distribuição uniforme, distribuição binomial e distribuição de Minkowski.\n\nIV. A métrica de avaliação desses métodos pode ajudar na identificação de dados fora do padrão. Portanto, as métricas de precisão, sensibilidade e medida-F1 são exemplos de métricas utilizadas para detecção de anomalias.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II, III e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, II e IV, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, III e IV, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-55",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre as redes neurais convolucionais (CNNs) é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ao treinar CNNs utilizando transferência de aprendizado, começamos com um modelo pré-treinado e executamos numa nova tarefa qualquer, sem precisar se preocupar com o formato e o tipo de dados."
+   },
+   {
+    "letra": "B",
+    "texto": "ao treinar CNNs utilizando transferência de aprendizado para ajuste fino, começamos com um modelo pré-treinado e atualizamos todos os parâmetros do modelo para nossa nova tarefa, basicamente retreinando todo o modelo."
+   },
+   {
+    "letra": "C",
+    "texto": "uma rede neural convolucional pode ser utilizada para reconhecer os mais variados tipos de dados. Por exemplo, textos, imagens e dados de clientes. Para isso, basta que os dados de entrada sejam transformados por alguma técnica de extração de características em simples vetores de características."
+   },
+   {
+    "letra": "D",
+    "texto": "as últimas camadas convolucionais de uma rede neural CNN são capazes de extrair características mais baixo nível dos dados, como linhas, círculos e pontos, enquanto as primeiras camadas extraem características mais alto nível, detalhes mais específicos dos objetos reconhecidos."
+   },
+   {
+    "letra": "E",
+    "texto": "as camadas de pooling das CNNS são capazes de extrair características de médio nível, reconhecendo características que são mais detalhadas que as primeiras camadas convolucionais."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ }
+]

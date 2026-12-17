@@ -1,0 +1,46 @@
+{
+  "fgv-tjdft-2022-analista-suporte-ti-38": [
+    {"p": "Hosts em VLANs diferentes no mesmo switch se comunicam como?", "o": ["Só via roteamento", "Diretamente pela camada 2", "Por broadcast compartilhado"], "porque": "Cada VLAN é um domínio de broadcast separado; roteamento exige roteador ou switch L3."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-41": [
+    {"p": "Qual modulação foi introduzida pelo 802.11ax (Wi-Fi 6)?", "o": ["1024-QAM", "256-QAM", "64-QAM"], "porque": "Wi-Fi 6 opera em 2,4 e 5 GHz, usa OFDMA e é retrocompatível."},
+    {"p": "Canais de 320 MHz pertencem a qual padrão Wi-Fi?", "o": ["802.11be (Wi-Fi 7)", "802.11ax (Wi-Fi 6)", "802.11ac (Wi-Fi 5)"], "porque": "O 802.11ax vai até 160 MHz."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-42": [
+    {"p": "Para onde aponta um registro DNS CNAME?", "o": ["Para o nome canônico do host", "Para um endereço IP", "Para o servidor autoritativo"], "porque": "IP é registro A/AAAA; servidor autoritativo é registro NS."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-43": [
+    {"p": "No VRRP, qual backup assume quando o master cai?", "o": ["O de maior prioridade", "O de menor prioridade", "O de menor IP"], "porque": "Anúncios VRRP vão em multicast; basta um master e um backup."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-45": [
+    {"p": "Qual quadro Ethernet (802.3x) faz controle de fluxo?", "o": ["PAUSE", "Jumbo", "Runt", "STOP"], "porque": "O receptor pede pausa ao emissor; jumbo é quadro grande, runt é curto demais."}
+  ],
+  "fgv-trt16-2022-analista-ti-65": [
+    {"p": "Quantos bits tem um endereço MAC Ethernet?", "o": ["48", "32", "64", "128"], "porque": "6 bytes; IPv4 tem 32 bits e IPv6 tem 128."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-68": [
+    {"p": "Qual faixa 172.x é de endereços IPv4 privados?", "o": ["172.16.0.0 a 172.31.255.255", "172.0.0.0 a 172.255.255.255", "172.16.0.0 a 172.32.255.255"], "porque": "172.16.0.0/12; 172.32.x já é público."},
+    {"p": "Quantos hosts úteis cabem numa sub-rede /26?", "o": ["62", "30", "126"], "porque": "/26 tem 64 endereços menos rede e broadcast; /27 tem só 30 úteis."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-69": [
+    {"p": "No ping do Windows, qual opção define o número de ecos?", "o": ["-n", "-l", "-4", "-t"], "porque": "-n quantidade; -l tamanho do buffer; -4 força IPv4; -6 força IPv6."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-70": [
+    {"p": "Qual combinação é típica de rede corporativa moderna e confiável?", "o": ["Estrela com switches L2/L3 e TCP", "Barramento com hubs e UDP", "Anel com UDP"], "porque": "UDP não garante entrega; hubs e barramento são obsoletos."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-32": [
+    {"p": "Quais campos IPv4 permitem remontar um datagrama fragmentado?", "o": ["Identificação, Flags e Deslocamento", "TTL, Flags e Checksum", "Identificação, TTL e Protocolo"], "porque": "Identificação liga ao datagrama; Flags indica mais fragmentos; Deslocamento dá a posição."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-33": [
+    {"p": "No IPv6, qual protocolo descobre o MAC de um vizinho?", "o": ["NDP (Neighbor Discovery)", "ARP", "Proxy ARP"], "porque": "IPv6 não tem ARP; usa ICMPv6 Neighbor Solicitation/Advertisement."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-34": [
+    {"p": "Qual operação SNMP busca muitos valores numa única requisição?", "o": ["GetBulkRequest", "GetNextRequest", "GetRequest", "InformRequest"], "porque": "Introduzida no SNMPv2, evita várias GetNext seguidas."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-35": [
+    {"p": "No INVITE SIP, onde ficam IP e porta para receber a mídia?", "o": ["No corpo SDP (linhas c= e m=)", "No cabeçalho Call-ID", "No cabeçalho Content-Length"], "porque": "c= traz o IP; m= traz porta, protocolo RTP e codec."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-36": [
+    {"p": "Como configurar a porta que liga dois switches levando várias VLANs?", "o": ["Como trunk (802.1Q)", "Como porta de acesso", "Como porta espelhada"], "porque": "Porta de acesso leva uma VLAN só; portas dos hosts ficam como access."}
+  ]
+}

@@ -1,0 +1,2010 @@
+[
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-41",
+  "topicos": [
+   {
+    "id": "babok",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Business Analysis Core Concept Model™ (BACCM™) é um framework conceitual que serve como alicerce para a prática de análise de negócios. Ele é construído sobre seis conceitos essenciais: Mudança, Necessidade, Solução, Stakeholder, Valor e Contexto.\nCom base no entendimento dos conceitos essenciais do BACCM, avalie as afirmativas a seguir:\nI. O \"Valor\" é considerado apenas em termos monetários, desconsiderando aspectos intangíveis como satisfação do cliente ou melhora da moral dos funcionários.\nII. \"Solução\" é entendida como qualquer intervenção específica destinada a satisfazer uma ou mais necessidades identificadas, podendo ser uma mudança em processos, sistemas ou comportamentos.\nIII. \"Necessidade\" é identificada como um problema ou oportunidade a ser abordado, podendo motivar os stakeholders a buscar mudanças ou ajustar soluções existentes para entregar maior valor.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-42",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na gestão de processos de negócio, os processos podem ser classificados em diferentes categorias, cada uma desempenhando um papel específico dentro da organização. Uma dessas categorias é essencial para a entrega direta de valor ao cliente, envolvendo as atividades principais que resultam em um produto ou serviço entregue ao consumidor final. Este tipo de processo é fundamental para a realização da missão da empresa e geralmente é o mais visível para os clientes externos. Este tipo de processo é conhecido como Processo",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Operacional."
+   },
+   {
+    "letra": "B",
+    "texto": "de Suporte."
+   },
+   {
+    "letra": "C",
+    "texto": "de Gestão."
+   },
+   {
+    "letra": "D",
+    "texto": "Estratégico."
+   },
+   {
+    "letra": "E",
+    "texto": "de Melhoria Contínua."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-43",
+  "topicos": [
+   {
+    "id": "analise-estrategica",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na gestão de projetos e análise de negócios, uma técnica de planejamento estratégico é reconhecida por sua simplicidade e eficiência. Esta técnica emprega um método que consiste na resposta detalhada a sete perguntas-chave: \"O quê\", \"Por quê\", \"Quem\", \"Quando\", \"Onde\", \"Como\" e \"Quanto\". A técnica mencionada é conhecida como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Análise SWOT."
+   },
+   {
+    "letra": "B",
+    "texto": "Matriz GUT."
+   },
+   {
+    "letra": "C",
+    "texto": "Diagrama de Ishikawa."
+   },
+   {
+    "letra": "D",
+    "texto": "5W2H."
+   },
+   {
+    "letra": "E",
+    "texto": "Ciclo PDCA."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-44",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de gestão de processos de negócio, as modelagens AS-IS e TO-BE desempenham papéis fundamentais no diagnóstico e no redesenho de processos, respectivamente. Considerando essas abordagens, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) A modelagem AS-IS é responsável por documentar o processo atual da organização, identificando pontos de ineficiência e áreas de melhoria.\n( ) A modelagem TO-BE ignora o estado atual dos processos e foca exclusivamente na implementação de novas tecnologias para automação.\n( ) A transição do estado AS-IS para o TO-BE requer uma análise detalhada dos processos atuais, envolvendo a identificação de gargalos e a proposição de melhorias específicas.\n( ) Em um projeto de modelagem TO-BE, a participação dos stakeholders é opcional, visto que a ênfase está no uso de melhores práticas de mercado, independentemente do contexto específico da organização.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-45",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para melhorar a eficiência operacional e responder prontamente às demandas do mercado, a XPTO, uma fabricante de bebidas identificou a necessidade de fortalecer a sinergia e o intercâmbio de informações entre seus fornecedores, processos de produção e redes de distribuição. A estratégia adotada deve assegurar um planejamento preciso, execução rápida de pedidos e uma visão completa da cadeia de suprimentos, desde a aquisição de matérias-primas até a entrega dos produtos finais aos consumidores.\nCom base nesse contexto, escolha a opção que representa a solução mais adequada para uma integração efetiva dos processos mencionados, com foco na otimização de custos e eficiência.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Business Process Reengineering (BPR)."
+   },
+   {
+    "letra": "B",
+    "texto": "Enterprise Resource Planning (ERP)."
+   },
+   {
+    "letra": "C",
+    "texto": "Customer Relationship Management (CRM)."
+   },
+   {
+    "letra": "D",
+    "texto": "Enterprise Application Integration (EAI)."
+   },
+   {
+    "letra": "E",
+    "texto": "Supply Chain Management (SCM)."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-46",
+  "topicos": [
+   {
+    "id": "babok",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do Corpo de Conhecimento de Análise de Negócios - Guia BABOK®, a área de conhecimento que tem como uma de suas tarefas planejar o engajamento de stakeholders é a de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Planejamento e Monitoramento da Análise de Negócios."
+   },
+   {
+    "letra": "B",
+    "texto": "Análise de Requisitos."
+   },
+   {
+    "letra": "C",
+    "texto": "Elicitação e Colaboração."
+   },
+   {
+    "letra": "D",
+    "texto": "Gerenciamento do Ciclo de Vida de Requisitos."
+   },
+   {
+    "letra": "E",
+    "texto": "Análise de Estratégia."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-47",
+  "topicos": [
+   {
+    "id": "babok",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a área de conhecimento de \"Elicitação e Colaboração\", conforme descrito no Guia BABOK® V3, analise as afirmações a seguir acerca de suas tarefas:\nI. A \"Preparação para a Elicitação\" envolve a seleção de técnicas de elicitação adequadas e o planejamento de materiais e recursos de apoio, garantindo que os stakeholders estejam prontos e informados sobre as atividades de elicitação a serem realizadas.\nII. Na tarefa \"Confirmar os Resultados da Elicitação\", o analista de negócios deve verificar as informações coletadas durante as sessões de elicitação para assegurar sua precisão e consistência com outras informações coletadas anteriormente.\nIII. \"Comunicar a Informação de Análise de Negócios\" envolve garantir que os stakeholders tenham uma compreensão compartilhada das informações de análise de negócios, utilizando os meios de comunicação mais eficazes baseados nas preferências dos stakeholders e na complexidade das informações.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-48",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na Engenharia de Requisitos, considerando as diversas atividades e técnicas utilizadas para a descoberta, a análise, a especificação e a validação de requisitos em projetos de desenvolvimento de software, avalie as afirmativas a seguir.\nI. A Elicitação de Requisitos é limitada à coleta de informações através de entrevistas e questionários, excluindo métodos como a observação direta ou a integração no ambiente de trabalho dos stakeholders para entender suas necessidades e processos.\nII. Histórias de Usuários, como principais instrumentos da Engenharia de Requisitos em Métodos Ágeis de Desenvolvimento, servem exclusivamente para documentar requisitos funcionais de forma detalhada, sem considerar aspectos não-funcionais ou restrições operacionais.\nIII. O conceito de Produto Mínimo Viável (MVP) é empregado para validar a relevância e viabilidade de um produto em mercados desconhecidos ou incertos, focando-se no desenvolvimento de funcionalidades essenciais para testar hipóteses críticas de negócios.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-49",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante a fase inicial de um projeto de desenvolvimento de software, uma equipe procura empregar uma técnica de elicitação de requisitos que estimule a criatividade e encoraje a participação de todos os stakeholders para gerar um amplo leque de ideias e soluções para problemas potenciais. Essa técnica favorece um ambiente em que todas as sugestões são bem-vindas, sem críticas imediatas, permitindo que a equipe explore possibilidades inovadoras e identifique requisitos que podem não ser evidentes em uma análise inicial. A técnica descrita é conhecida como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "entrevista."
+   },
+   {
+    "letra": "B",
+    "texto": "grupo focal."
+   },
+   {
+    "letra": "C",
+    "texto": "observação"
+   },
+   {
+    "letra": "D",
+    "texto": "brainstorm."
+   },
+   {
+    "letra": "E",
+    "texto": "workshops de requisitos."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-50",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na validação de requisitos de software, acerca das interações entre a Criação de Casos de Teste, Prototipação e Revisão de Requisitos é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a Prototipação deve ser realizada exclusivamente após a Revisão de Requisitos, pois ajustes nos requisitos não afetam os protótipos já desenvolvidos."
+   },
+   {
+    "letra": "B",
+    "texto": "Prototipação e Revisão de Requisitos são técnicas complementares que, juntas, fornecem uma base sólida para a Criação de Casos de Teste eficaz."
+   },
+   {
+    "letra": "C",
+    "texto": "a Criação de Casos de Teste e a Prototipação são etapas independentes e não influenciam a Revisão de Requisitos."
+   },
+   {
+    "letra": "D",
+    "texto": "Revisão de Requisitos é uma pré-condição para a Criação de Casos de Teste, mas não tem relação direta com a Prototipação."
+   },
+   {
+    "letra": "E",
+    "texto": "Criação de Casos de Teste substitui a necessidade de Prototipação e Revisão de Requisitos, sendo suficiente para garantir a qualidade do software."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-52",
+  "topicos": [
+   {
+    "id": "visualizacao-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da Visualização de Dados, relacione os tipos de dados a seguir com sua representação visual adequada:\n1. Séries Temporais\n2. Dados Multivariados\n3. Dados Espaciais\n4. Dados Categóricos\n( ) Matriz de dispersão\n( ) Mapa de Calor\n( ) Gráfico de índice/linha\n( ) Gráfico tipo pizza\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 2 – 3 – 4."
+   },
+   {
+    "letra": "B",
+    "texto": "2 – 1 – 4 – 3."
+   },
+   {
+    "letra": "C",
+    "texto": "2 – 3 – 1 – 4."
+   },
+   {
+    "letra": "D",
+    "texto": "3 – 2 – 1 – 4."
+   },
+   {
+    "letra": "E",
+    "texto": "4 – 1 – 3 – 2."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-54",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da automação de processos, em especial Business Process Management (BPM) e Robotic Process Automation (RPA), avalie as afirmativas a seguir.\nI. BPM e RPA são estratégias mutuamente exclusivas; a implementação de uma impede a da outra.\nII. A implementação de RPA pode ser considerada um componente dentro de uma estratégia de BPM mais ampla, automatizando tarefas específicas dentro de processos otimizados.\nIII. BPM enfatiza a automação de processos de ponta a ponta, enquanto RPA é mais adequado para automatizar tarefas discretas que não requerem julgamento humano ou tomada de decisão complexa.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-55",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "As plataformas no-code e low-code têm transformado o desenvolvimento de software, permitindo que usuários com pouca ou nenhuma habilidade de programação criem aplicativos e soluções digitais. Considerando a emergência e o impacto dessas tecnologias, analise as afirmações a seguir sobre ferramentas no-code e low-code.\nI. Plataformas no-code permitem que profissionais não técnicos desenvolvam aplicativos complexos sem escrever uma única linha de código, utilizando interfaces gráficas e funcionalidades de arrastar e soltar.\nII. Embora as ferramentas low-code reduzam a necessidade de codificação, elas ainda exigem algum conhecimento técnico para a implementação de funcionalidades personalizadas e integração com outros sistemas.\nIII. A escalabilidade e a segurança de soluções desenvolvidas com ferramentas no-code e low-code dependem unicamente das infraestruturas de cloud providas pelos fornecedores dessas plataformas, sem espaço para otimizações específicas ao contexto de uso.\nIV. Embora ferramentas no-code e low-code facilitem a prototipagem e o desenvolvimento rápido, elas exigem uma compreensão detalhada dos processos de negócio para que as aplicações finais atendam efetivamente às necessidades dos usuários sem gerar redundâncias funcionais.\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e IV, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I, II e IV, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II, III e IV, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II, III e IV."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-88",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No mapeamento de um processo de auditoria externa, o Auditor desenha um fluxo onde, após a análise preliminar, duas atividades devem ocorrer simultaneamente, sendo elas: “Notificar o Gestor” e “Publicar Edital”. O elemento do padrão BPMN 2.0, que deve ser utilizado para dividir o fluxo em dois caminhos simultâneos que não dependem de condições lógicas para iniciar, é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Exclusive Gateway (X)."
+   },
+   {
+    "letra": "B",
+    "texto": "Parallel Gateway (+)."
+   },
+   {
+    "letra": "C",
+    "texto": "Inclusive Gateway (O)."
+   },
+   {
+    "letra": "D",
+    "texto": "Event-based Gateway."
+   },
+   {
+    "letra": "E",
+    "texto": "Intermediate Timer Event."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-90",
+  "topicos": [
+   {
+    "id": "visualizacao-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um auditor precisa consolidar dados de 12 planilhas mensais diferentes em um único relatório anual no Excel 365. Ele deseja que, ao atualizar um dado na planilha mensal, o relatório anual seja atualizado automaticamente, sem a necessidade de copiar e colar. O recurso do Excel 365 mais adequado para realizar essa extração e transformação de dados de fontes externas é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a criação de atalhos na área de trabalho para cada arquivo."
+   },
+   {
+    "letra": "B",
+    "texto": "o uso da área de transferência com Colar Especial -> Valores."
+   },
+   {
+    "letra": "C",
+    "texto": "o Power Query."
+   },
+   {
+    "letra": "D",
+    "texto": "a gravação de uma macro para formatar a fonte do cabeçalho."
+   },
+   {
+    "letra": "E",
+    "texto": "a inserção de um gráfico de pizza em cada planilha mensal."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-33",
+  "topicos": [
+   {
+    "id": "analise-estrategica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Paulo precisa avaliar os riscos e condições para execução de um projeto na sua organização.\n\nA respeito do gerenciamento de projetos, assinale a opção que indica a técnica de planejamento estratégico que tem como objetivo identificar as forças e fraquezas da organização, as oportunidades e as ameaças.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Brainstorming."
+   },
+   {
+    "letra": "B",
+    "texto": "Decomposição."
+   },
+   {
+    "letra": "C",
+    "texto": "Prototipagem."
+   },
+   {
+    "letra": "D",
+    "texto": "Análise swot."
+   },
+   {
+    "letra": "E",
+    "texto": "Causa e efeito."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-63",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Business Process Management (BPM) apresenta importantes benefícios para as diferentes partes interessadas.\n\nA melhoria do Planejamento e Projeções é um benefício que impacta, diretamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a organização."
+   },
+   {
+    "letra": "B",
+    "texto": "o cliente."
+   },
+   {
+    "letra": "C",
+    "texto": "a gerência."
+   },
+   {
+    "letra": "D",
+    "texto": "o ator do processo."
+   },
+   {
+    "letra": "E",
+    "texto": "o colaborador."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-64",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito da técnica de mapeamento de processo As-IS, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Demonstra a situação atual dos processos organizacionais."
+   },
+   {
+    "letra": "B",
+    "texto": "Busca indicadores para aperfeiçoamento de processos."
+   },
+   {
+    "letra": "C",
+    "texto": "Implementa uma modelagem técnica de processo."
+   },
+   {
+    "letra": "D",
+    "texto": "Coloca em prática um modelo de processo."
+   },
+   {
+    "letra": "E",
+    "texto": "Redesenha o processo."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-65",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito do Business Process Modeling Notation (BPMN), analise as afirmativas a seguir.\n\nI. Tem objetivo de prover recursos e elementos para modelar os processos de negócio.\n\nII. Deve ser compreendido por analistas de negócio, técnicos, usuários e todos os envolvidos com o processo.\n\nIII. Permite expressar os processos de negócio desde que utilizados vários diagramas de processo.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-66",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito do Robotic Process Automation (RPA), assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Possui baixa precisão nos resultados."
+   },
+   {
+    "letra": "B",
+    "texto": "Executa tarefas humanas de rotina."
+   },
+   {
+    "letra": "C",
+    "texto": "Realiza tarefas desde que envolva cálculos."
+   },
+   {
+    "letra": "D",
+    "texto": "Necessita de customização para interagir com outros sistemas."
+   },
+   {
+    "letra": "E",
+    "texto": "Dispensa a utilização de controlroom (sala de controle)."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-67",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante o processo de mapeamento dos negócios de uma empresa que trabalha com projetos de engenharia, a equipe responsável pela identificação dos processos realizou uma entrevista com os integrantes da área de TI.\n\nNessa entrevista, os integrantes da equipe de TI informaram que seus processos visam prestar apoio a todos os setores da empresa garantindo a continuidade dos serviços de Internet, gerenciar o funcionamento das licenças dos softwares usados pela empresa e realizar a manutenção dos equipamentos.\n\nApós essa entrevista, pode-se concluir que seus processos podem ser classificados como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "gerenciais."
+   },
+   {
+    "letra": "B",
+    "texto": "organizacionais."
+   },
+   {
+    "letra": "C",
+    "texto": "de suporte."
+   },
+   {
+    "letra": "D",
+    "texto": "de negócios."
+   },
+   {
+    "letra": "E",
+    "texto": "finalísticos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-68",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Acerca de modelagens de processos, analise as afirmativas a seguir.\n\nI. A modelagem AS-IS é desenvolvida contemplando as melhorias que devem ser incluídas no processo.\n\nII. A modelagem TO-BE é desenvolvida na fase inicial da modelagem, identificando o processo no seu estado atual.\n\nIII. A modelagem AS-IS, cronologicamente, é anterior à modelagem TO-BE.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-69",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A cada ciclo de contratação de uma empresa hipotética, os novos colaboradores fazem cursos em que são levados a conhecer a história da empresa, sua constante busca pela melhoria dos processos e são apresentados a antigos empregados da empresa que, com seu trabalho e comprometimento, colaboraram para o sucesso e o reconhecimento que ela possui no mercado, atualmente.\n\nNo contexto do gerenciamento BPM, essa prática visa desenvolver",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a governança."
+   },
+   {
+    "letra": "B",
+    "texto": "o método."
+   },
+   {
+    "letra": "C",
+    "texto": "a tecnologia da informação."
+   },
+   {
+    "letra": "D",
+    "texto": "o alinhamento estratégico."
+   },
+   {
+    "letra": "E",
+    "texto": "a cultura organizacional."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-38",
+  "topicos": [
+   {
+    "id": "visualizacao-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que apresenta o Princípio de Gestalt de Percepção Visual, explorado pelo processo de storytelling, e que visa entender como as pessoas percebem que objetos que têm cor, forma, tamanho ou orientação semelhantes são percebidos como relacionados ou pertencentes a um mesmo grupo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Acercamento."
+   },
+   {
+    "letra": "B",
+    "texto": "Proximidade."
+   },
+   {
+    "letra": "C",
+    "texto": "Fechamento."
+   },
+   {
+    "letra": "D",
+    "texto": "Similaridade."
+   },
+   {
+    "letra": "E",
+    "texto": "Reconexão."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-47",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere a modelagem de processos usando BPMN. Seja C um conjunto de construções de fluxo de controle.\n\nP = (N,E, tipo) é um modelo de processo se consistir em um conjunto N de nós e um conjunto E de arestas.\n\nNesse caso, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V).\n\n( ) N = NA ∩ NE ∩ NG, onde NA é um conjunto de modelos de atividades, NE é um conjunto de modelos de eventos e NG é um conjunto de modelos de gateway. Esses conjuntos são mutuamente disjunto.\n\n( ) E é um conjunto de arestas direcionadas entre nós, tal que E ⊆ N × N, representando controle de fluxo.\n\n( ) tipo : NG → C atribui a cada modelo de gateway uma construção de fluxo de controle.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – V – V."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-25",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um projeto de transformação organizacional, uma equipe de melhoria de processos está usando técnicas de mapeamento para identificar gargalos e propor soluções de otimização. Após mapear o processo atual no modelo AS-IS, a equipe propõe mudanças para alcançar o estado ideal (TO-BE). Para garantir uma transição eficaz, o próximo passo adequado para evitar falhas na implementação e apoiar a operação contínua é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "refinar o modelo TO-BE para que corresponda exatamente ao modelo AS-IS, facilitando a aceitação dos colaboradores."
+   },
+   {
+    "letra": "B",
+    "texto": "documentar todas as etapas de transição entre AS-IS e TO-BE e implementar um modelo TO-RUN que inclua práticas de monitoramento e controle de desempenho."
+   },
+   {
+    "letra": "C",
+    "texto": "desenvolver imediatamente o modelo TO-RUN baseado no AS-IS, uma vez que ele reflete o processo real e será mais fácil de implementar."
+   },
+   {
+    "letra": "D",
+    "texto": "realizar treinamentos com os colaboradores utilizando o modelo AS-IS para garantir a compreensão das práticas atuais antes de implementar o TO-BE."
+   },
+   {
+    "letra": "E",
+    "texto": "identificar os indicadores de desempenho para o modelo TO-BE e realizar a implementação sem a necessidade de um modelo TO-RUN."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-28",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise as afirmativas a seguir, sobre a modelagem de processos utilizando Business Process Modelling and Notation (BPMN).\n\nI. Deve-se tentar sempre utilizar o máximo de detalhes possíveis no diagrama para garantir que todos os aspectos do processo sejam visualizados.\n\nII. Ao modelar processos complexos, é recomendado dividir o diagrama em subprocessos para facilitar a visualização e o entendimento do fluxo.\n\nIII. É uma boa prática definir pontos de decisão com gateways para representar alternativas e condições no fluxo do processo, garantindo que as ramificações sejam claras e consistentes.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-33",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "O ciclo PDCA é um método de gestão utilizado para garantir que as metas estabelecidas em um projeto possam ser atingidas. As atividades a serem executadas por este método são divididas em quatro etapas: planejamento (plan), execução (do), verificação (check) e atuação corretiva (action).\n\nAs atividades de “comparação dos resultados com a meta projetada” e “estabelecimento de metas” estão relacionadas, respectivamente às etapas de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "planejamento e execução."
+   },
+   {
+    "letra": "B",
+    "texto": "verificação e planejamento."
+   },
+   {
+    "letra": "C",
+    "texto": "execução e atuação corretiva."
+   },
+   {
+    "letra": "D",
+    "texto": "atuação corretiva e verificação."
+   },
+   {
+    "letra": "E",
+    "texto": "planejamento e atuação corretiva."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-38",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante o levantamento de requisitos para um novo sistema de gerenciamento de projetos, uma instituição identificou requisitos conflitantes entre diferentes departamentos. O departamento financeiro quer que o sistema inclua um nível elevado de controle sobre os gastos, enquanto o departamento de operações prefere um sistema mais flexível, com menos restrições.\n\nSob a visão da engenharia de requisitos, a abordagem mais adequada para resolver esse conflito e garantir que os requisitos sejam claros e completos é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "priorizar o requisito do departamento financeiro, pois o controle de gastos é essencial em qualquer sistema de gerenciamento de projetos, e as restrições adicionais irão beneficiar a instituição."
+   },
+   {
+    "letra": "B",
+    "texto": "realizar um processo de negociação e análise de trade-offs entre os departamentos para encontrar uma solução que balanceie controle e flexibilidade, documentando as decisões e os compromissos alcançados."
+   },
+   {
+    "letra": "C",
+    "texto": "ignorar o conflito temporariamente e incluir ambos os requisitos no sistema, confiando que a equipe de desenvolvimento decidirá como implementá-los de forma adequada."
+   },
+   {
+    "letra": "D",
+    "texto": "priorizar o requisito do departamento de operações, já que a flexibilidade é mais valorizada pelos usuários finais, e as restrições podem ser adicionadas depois, se necessário."
+   },
+   {
+    "letra": "E",
+    "texto": "sugerir uma pesquisa entre os usuários finais para decidir quais funcionalidades são mais relevantes, implementando o sistema de acordo com a preferência majoritária."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-52",
+  "topicos": [
+   {
+    "id": "visualizacao-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Power BI é uma plataforma que agrega diversos serviços e aplicações com o objetivo de adquirir e analisar grandes conjuntos de dados.\n\nSobre o Power BI, assinale a afirmativa correta:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os sistemas de workspaces do Power BI não permitem colaboração entre usuários."
+   },
+   {
+    "letra": "B",
+    "texto": "O Power BI oferece aos usuários a possibilidade de criação de Dashboards, mas não de Key Performance Indicators (KPIs)."
+   },
+   {
+    "letra": "C",
+    "texto": "O Power BI oferece suporte de tratamento de erros, inconsistências e outliers aos usuários, por meio de ferramentas como o Power Query."
+   },
+   {
+    "letra": "D",
+    "texto": "O Power BI não é integrável com outros serviços ou ferramentas, como o OneDrive ou Azure SQL, pois já dispõe das funcionalidades de que necessita em seu ambiente interno."
+   },
+   {
+    "letra": "E",
+    "texto": "O Power BI não possui serviços baseados na computação em nuvem."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-62",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No Business Process Model and Notation 2.0 (BPMN 2.0), diferentes símbolos representam componentes variados de um processo de negócio.\n\nAssinale a opção que descreve corretamente a funcionalidade dos elementos de decisão na notação BPMN 2.0.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os elementos de decisão são representados por retângulos e indicam o término do processo."
+   },
+   {
+    "letra": "B",
+    "texto": "Os elementos de decisão são representados por círculos e indicam o início de um processo."
+   },
+   {
+    "letra": "C",
+    "texto": "Os elementos de decisão são representados por setas e conectam diferentes etapas do processo."
+   },
+   {
+    "letra": "D",
+    "texto": "Os elementos de decisão servem apenas para agrupar tarefas relacionadas e não influenciam o fluxo do processo."
+   },
+   {
+    "letra": "E",
+    "texto": "Os elementos de decisão são representados por losangos e direcionam o fluxo do processo com base em condições específicas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-47",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Gestão de Processos de Negócio (BPM, Business Process Management) promove a melhoria contínua de processos de negócio, integrando a estratégia da organização com as expectativas e as necessidades dos clientes.\n\nConsiderando os conceitos principais do BPM, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) O Mapeamento de Processos visa a identificar os processos de negócio e mapear os detalhes do funcionamento da organização, enquanto a Padronização de Processos busca a criação de uma sequência lógica de atividades, para que todos executem o trabalho da mesma forma.\n\n( ) AS-IS/TO-BE são fases do BPM, em que a primeira busca a transformação dos processos de negócio focalizando na identificação dos pontos fracos no processo e identificação do que pode ser melhorado e, a segunda, busca o mapeamento dos processos da organização, servindo para apresentar as correções indicadas previamente e uma definição futura do processo organizacional considerando as necessidades dos clientes, as melhores práticas e os objetivos estratégicos.\n\n( ) O projeto de melhoria de processo (AS-IS/TO-BE) pode empregar diversas técnicas e metodologias, dentre elas destaca-se o Design Thinking, que se refere à metodologia que mostra exatamente o que é preciso fazer e o que é necessário para executar cada uma das cinco etapas, realizadas em dias sequenciais.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-41",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em engenharia de requisitos, o statechart é uma técnica recomendada para modelagem de requisitos na perspectiva",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "financeira."
+   },
+   {
+    "letra": "B",
+    "texto": "estrutural."
+   },
+   {
+    "letra": "C",
+    "texto": "ergonômica."
+   },
+   {
+    "letra": "D",
+    "texto": "comportamental."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-20",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "João foi direcionado, pela consultoria na qual trabalha, para um novo cliente, a fim de iniciar a elicitação de requisitos. Após analisar alguns documentos e entrevistar alguns gestores, ele resolveu utilizar a técnica de card sorting, na qual contará com a participação de um grupo de 15 usuários. Após a utilização da técnica, João observou que o card sorting:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "envolve muitos custos e não oferece respostas adequadas em tempo viável;"
+   },
+   {
+    "letra": "B",
+    "texto": "é voltado exclusivamente para dados quantitativos;"
+   },
+   {
+    "letra": "C",
+    "texto": "facilita a definição de arquiteturas complexas e de meios de interoperabilidade necessários;"
+   },
+   {
+    "letra": "D",
+    "texto": "ajuda a fornecer informações bem estruturadas;"
+   },
+   {
+    "letra": "E",
+    "texto": "permite apenas a execução de forma presencial."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-67",
+  "topicos": [
+   {
+    "id": "analise-estrategica",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Yanni foi questionada pelo seu chefe sobre qual a metodologia que ela usa para mensuração do desempenho de TI. Ela respondeu que utiliza um sistema de planejamento e gerenciamento estratégico que serve para alinhar atividades de negócio à visão e à estratégia da organização. É correto afirmar que Yanni utiliza:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "RACI;"
+   },
+   {
+    "letra": "B",
+    "texto": "SWOT;"
+   },
+   {
+    "letra": "C",
+    "texto": "value it;"
+   },
+   {
+    "letra": "D",
+    "texto": "gap analysis;"
+   },
+   {
+    "letra": "E",
+    "texto": "balanced scorecard."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-7",
+  "topicos": [
+   {
+    "id": "visualizacao-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista João desenvolveu diversos dashboards na plataforma Microsoft Power BI e solicitou ao programador web Pedro que disponibilizasse aquelas análises no portal de acesso à informação da CVM. Para inserir os dashboards desenvolvidos por João na página web da CVM, o recurso do Power BI que Pedro deve usar é o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Modelo semântico;"
+   },
+   {
+    "letra": "B",
+    "texto": "Relatório Paginado;"
+   },
+   {
+    "letra": "C",
+    "texto": "Conexão com fontes de dados Web;"
+   },
+   {
+    "letra": "D",
+    "texto": "Análise Integrada (Embedded Analytics);"
+   },
+   {
+    "letra": "E",
+    "texto": "Visualização Narrativa Inteligente (Smart Narrative)."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-54",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante o processo de engenharia de requisitos em um projeto de desenvolvimento de software para um sistema bancário, o analista de requisitos identificou que era necessário que a função de saldo de conta passasse a ser realizada em tempo real. Para isso, ele utilizou uma entrevista com o gerente do projeto e uma sessão de brainstorming com a equipe de desenvolvimento. Nesse contexto, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o requisito identificado é funcional, pois descreve uma funcionalidade específica do sistema que o usuário deve ser capaz de executar."
+   },
+   {
+    "letra": "B",
+    "texto": "o requisito identificado é não funcional, pois está relacionado ao desempenho do sistema ao apresentar informações em tempo real."
+   },
+   {
+    "letra": "C",
+    "texto": "a entrevista com o gerente do projeto é um exemplo de técnica de prototipação, uma vez que visa a construção de um modelo para validar os requisitos."
+   },
+   {
+    "letra": "D",
+    "texto": "a sessão de brainstorming com a equipe de desenvolvimento é uma técnica inadequada para elicitação de requisitos, pois deve-se usar apenas entrevistas formais com os usuários finais."
+   },
+   {
+    "letra": "E",
+    "texto": "o processo de engenharia de requisitos geralmente ocorre após a fase de implementação do software, pois é necessário ter o software em funcionamento para capturar as necessidades dos usuários."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-42",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Joana, gestora de processos de negócio, é responsável por otimizar os processos do MPU. Com base no CBOK 4.0, na primeira fase do seu trabalho, Joana definiu a seguinte tarefa: • identificar interfaces entre processos em que o trabalho ou a informação passam de um departamento para outro, o que pode gerar atrasos na execução do processo, além de distorções ou perdas de informações. Para executar essa tarefa, Joana deve identificar:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "as atividades manuais, para transformá-las em atividades automáticas, visando a otimizar e agilizar a execução das tarefas;"
+   },
+   {
+    "letra": "B",
+    "texto": "os repositórios de processos de negócio, para catalogar as tarefas manuais e repetitivas dos departamentos;"
+   },
+   {
+    "letra": "C",
+    "texto": "handoffs utilizando swim lanes, para modelar as interfaces entre os departamentos;"
+   },
+   {
+    "letra": "D",
+    "texto": "as atividades atômicas, limitando as transferências de informação entre departamentos quando possível;"
+   },
+   {
+    "letra": "E",
+    "texto": "Key Performance Indicator (KPI), para avaliar as tarefas que mais atrasam, causam distorções e perdas de informações."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-46",
+  "topicos": [
+   {
+    "id": "visualizacao-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista de Business Intelligence Maria implementou um Dashboard sobre os processos judiciais do MPU por Estado no PowerBI. O usuário João solicitou a Maria que, ao clicar na entidade “Estado”, fosse aberta uma nova página com gráficos exibindo informações com detalhes sobre o “Estado” selecionado. Com a nova página contendo informações apenas do Estado selecionado, João poderia avançar em seu trabalho. No PowerBI, para implementar a solicitação de João, Maria deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "utilizar um slicer hierárquico para filtrar o relatório por “Estado” abrindo uma nova página;"
+   },
+   {
+    "letra": "B",
+    "texto": "criar grupos de visuais no relatório que podem ser exibidos ou ocultados de acordo com a seleção da entidade “Estado”;"
+   },
+   {
+    "letra": "C",
+    "texto": "criar um relatório paginado com parâmetros que filtrem pela entidade “Estado” em uma nova página;"
+   },
+   {
+    "letra": "D",
+    "texto": "implementar um visual, como o TreeMap, que permite a realização da operação drilldown sobre a entidade “Estado”;"
+   },
+   {
+    "letra": "E",
+    "texto": "criar uma página destino com visuais sobre o “Estado” selecionado, configurando a operação drillthrough no relatório de origem."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-32",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A elicitação de requisitos é uma atividade central da engenharia de requisitos. Assinale a técnica de elicitação que extrai informações necessárias para construir um novo sistema a partir do código fonte de um sistema legado.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "arqueologia de sistemas."
+   },
+   {
+    "letra": "B",
+    "texto": "entrevista dos stakeholders."
+   },
+   {
+    "letra": "C",
+    "texto": "leitura baseada em perspectiva."
+   },
+   {
+    "letra": "D",
+    "texto": "mapas mentais."
+   },
+   {
+    "letra": "E",
+    "texto": "observação de campo."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-66",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Grupo de Desenvolvimento de Software (GDS) está trabalhando na especificação de requisitos de um novo aplicativo para dispositivos móveis. Como requisitos não funcionais, o cliente solicitou que o aplicativo atenda às cláusulas de proteção e privacidade de dados em consonância com legislações federais em vigor. Os requisitos não funcionais solicitados pelo cliente devem ser classificados pelo GDS como requisitos:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "externos;"
+   },
+   {
+    "letra": "B",
+    "texto": "de produto;"
+   },
+   {
+    "letra": "C",
+    "texto": "de proteção;"
+   },
+   {
+    "letra": "D",
+    "texto": "de confiança;"
+   },
+   {
+    "letra": "E",
+    "texto": "organizacionais."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-41",
+  "topicos": [
+   {
+    "id": "visualizacao-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Bia está desenvolvendo um relatório no Power BI para exibir dados estruturados multidimensionalmente. Esse relatório deve:\n\nI. exibir dados entre várias dimensões;\nII. agregar automaticamente dados permitindo realizar a operação OLAP Drill Down;\nIII. permitir a seleção de um ou mais elementos de dados para realizar um realce cruzado com outro visual; e\nIV. adicionar ícones condicionais.\n\nO elemento visual do Power BI que Bia deve usar é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Matriz;"
+   },
+   {
+    "letra": "B",
+    "texto": "ScriptsR;"
+   },
+   {
+    "letra": "C",
+    "texto": "Árvore de decomposição;"
+   },
+   {
+    "letra": "D",
+    "texto": "Cartões de múltiplas linhas;"
+   },
+   {
+    "letra": "E",
+    "texto": "Gráfico de combinação e faixa de opções."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-47",
+  "topicos": [
+   {
+    "id": "analise-estrategica",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "OKR é utilizado em diversas organizações. É uma abordagem simples para criar alinhamento e engajamento em torno de metas e resultados mensuráveis. Os tipos de resultados esperados no OKR são classificados como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "teóricos e experimentais."
+   },
+   {
+    "letra": "B",
+    "texto": "regulatórios, estratégicos e táticos."
+   },
+   {
+    "letra": "C",
+    "texto": "textuais, sinalizações visuais e métricas numéricas."
+   },
+   {
+    "letra": "D",
+    "texto": "baseline, milestone, métricas positivas e negativas e threshold."
+   },
+   {
+    "letra": "E",
+    "texto": "financeiros, engineering, operations, resources, saúde e tecnológicos."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-52",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão federal automatizou seu processo de licitações utilizando BPMN e BPMS. O fluxo inclui etapas como análise de documentos, parecer jurídico e homologação, com os seguintes requisitos:\n\n• Licitações acima de R$ 1,5 milhão exigem avaliação paralela pela Controladoria-Geral da União (CGU) e pela Advocacia-Geral da União (AGU);\n\n• Solicitações com pendências devem gerar notificação automática aos responsáveis, com prazo de 48h para correção;\n\n• O sistema deve enviar relatórios em tempo real ao Tribunal de Contas da União (TCU).\n\nAssinale a opção que apresenta a combinação de elementos de BPMN e recursos de BPMS para atender corretamente a todos os requisitos.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Gateway Paralelo para acionar CGU e AGU simultaneamente.\n\nEvento Intermediário de Mensagem acionado após Timer Event de 48h para notificar pendências.\n\nConector REST integrado ao TCU, seguindo o padrão e-PING."
+   },
+   {
+    "letra": "B",
+    "texto": "Gateway Inclusivo (OR) para direcionar licitações à CGU ou AGU, conforme disponibilidade.\n\nEvento Final de Erro para encerrar processos com pendências após 48h.\n\nPool único com Lanes para CGU, AGU e TCU."
+   },
+   {
+    "letra": "C",
+    "texto": "Gateway Exclusivo (XOR) para escolher entre CGU ou AGU, conforme o valor da licitação.\n\nEvento de Temporizador sem ação associada para monitorar prazos.\n\nConector SOAP sem validação de padrões para integração com TCU."
+   },
+   {
+    "letra": "D",
+    "texto": "Gateway Paralelo para avaliação conjunta da CGU e AGU.\n\nTarefa de Serviço para enviar e-mails de notificação sem prazo definido.\n\nDashboard interno para visualização de métricas, sem integração com TCU."
+   },
+   {
+    "letra": "E",
+    "texto": "Gateway Complexo para regras customizadas de aprovação.\n\nEvento de Compensação para reverter ações em caso de atrasos.\n\nSincronização manual de dados com o TCU via planilhas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-62",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Logo no início do processo de engenharia de software, ocorre uma etapa fundamental para a definição precisa do que deverá ser desenvolvido. Nessa fase, são especificadas as características operacionais do sistema, incluindo suas funções, os dados manipulados, os comportamentos esperados e a forma como o software interage com outros componentes do ambiente. Esse estágio compreende diversas atividades, como o entendimento do problema, a avaliação e síntese de informações, a modelagem dos requisitos, sua especificação formal e posterior revisão. Trata-se de uma fase crítica, pois erros ou omissões nesse momento podem levar à construção de um sistema que não atende às necessidades reais do usuário, ocasionando desperdício de tempo e recursos.\n\nA etapa descrita é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Desenho de software."
+   },
+   {
+    "letra": "B",
+    "texto": "Geração de código."
+   },
+   {
+    "letra": "C",
+    "texto": "Análise de requisitos."
+   },
+   {
+    "letra": "D",
+    "texto": "Arquitetura de software."
+   },
+   {
+    "letra": "E",
+    "texto": "Manutenção."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-52",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Tribunal de Contas adotou a notação BPMN para modelar seus processos e utiliza uma plataforma BPMS para automatizar fluxos críticos.\n\nUm dos processos automatizados refere-se à análise e concessão de prazos para defesa de jurisdicionados, e inclui os seguintes elementos:\n\n• uma tarefa manual em que o analista jurídico avalia o pedido do jurisdicionado.\n\n• um gateway exclusivo que decide entre conceder ou negar o prazo solicitado.\n\n• uma tarefa de serviço que consulta automaticamente o histórico processual do jurisdicionado no sistema de controle de processos.\n\n• um evento de mensagem intermediário que aguarda o envio de documentação complementar pelo jurisdicionado.\n\n• indicadores de desempenho mostrando que o tempo médio de resposta dos jurisdicionados compromete o prazo legal para emissão de parecer.\n\nCom base nos conceitos de modelagem BPMN e automação com BPMS, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Apenas tarefas automatizadas, como consultas a sistemas, devem constar no BPMS; tarefas manuais como avaliação jurídica devem ocorrer fora da plataforma."
+   },
+   {
+    "letra": "B",
+    "texto": "O uso de gateway exclusivo no processo é inadequado, pois sempre resulta em atrasos; o correto seria adotar um gateway paralelo para execução simultânea."
+   },
+   {
+    "letra": "C",
+    "texto": "O evento de mensagem intermediário compromete a automação do processo e não deve ser usado em BPMS."
+   },
+   {
+    "letra": "D",
+    "texto": "A modelagem apresentada está alinhada às práticas de BPMN e permite automação parcial e monitoramento eficaz via BPMS."
+   },
+   {
+    "letra": "E",
+    "texto": "Para que o gargalo identificado possa ser tratado, seria necessário modelar o processo como coreografia BPMN, o que não é possível em processos internos."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-68",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa pretende desenvolver uma aplicação de comércio eletrônico com uma interface web amigável utilizando JavaScript (frontend) e um backend desenvolvido em Java (backend). Na fase de especificação, foram definidos requisitos funcionais e não funcionais para assegurar que o sistema seja confiável e de fácil utilização entre os usuários.\n\nEntre eles:\n\nI. Permitir que o cliente se cadastre e faça o login no sistema por meio do navegador web.\n\nII. Garantir que a interface web responda a qualquer interação do usuário em, no máximo, 2 segundos.\n\nIII. Assegurar que a aplicação suporte pelo menos 500 usuários simultâneos sem degradação de desempenho.\n\nÉ (São) requisitos funcionais:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-50",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para automatizar o processo de concessão de diárias, uma autarquia estadual modelou o fluxo na notação BPMN. Em determinado trecho, o processo deve\n\nI. seguir apenas um entre dois caminhos, conforme uma condição estabelecida;\n\nII. iniciar duas atividades que podem ser executadas em paralelo;\n\nIII. ter seu fluxo executado e controlado por uma ferramenta de automação de processos.\n\nOs recursos adequados às situações I, II e III são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "gateway exclusivo, gateway paralelo e BPMN."
+   },
+   {
+    "letra": "B",
+    "texto": "gateway paralelo, gateway exclusivo e BPMS."
+   },
+   {
+    "letra": "C",
+    "texto": "gateway exclusivo, gateway paralelo e BPMS."
+   },
+   {
+    "letra": "D",
+    "texto": "gateway paralelo, gateway exclusivo e BPMN."
+   },
+   {
+    "letra": "E",
+    "texto": "gateway paralelo, gateway paralelo e BPMS."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-63",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em reunião de levantamento de requisitos, a área demandante de um órgão estadual entrega à equipe de desenvolvimento a seguinte especificação para o novo sistema: “o sistema deve ser rápido e fácil de usar”.\n\nSobre a especificação de requisitos não funcionais, é correto afirmar que requisitos não funcionais",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "descrevem as operações que o sistema deve executar e devem ser detalhados por meio de fluxos, casos de uso e regras de negócio."
+   },
+   {
+    "letra": "B",
+    "texto": "devem ser expressos, sempre que possível, por critérios mensuráveis e verificáveis, como tempo de resposta, disponibilidade e taxa de erros dos usuários."
+   },
+   {
+    "letra": "C",
+    "texto": "representam percepções subjetivas sobre o produto e devem permanecer em termos qualitativos, pois sua conversão em métricas reduz a flexibilidade do projeto."
+   },
+   {
+    "letra": "D",
+    "texto": "podem ser adequadamente especificados por expressões como “rápido” e “fácil de usar”, desde que tenham sido aprovadas formalmente pela área demandante."
+   },
+   {
+    "letra": "E",
+    "texto": "incidem apenas sobre componentes específicos do software e, por isso, não costumam influenciar a arquitetura ou o comportamento global do sistema."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-81",
+  "topicos": [
+   {
+    "id": "analise-estrategica",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em relação à gestão estratégica e ao planejamento estratégico de TI, analise as afirmativas a seguir.\n\nI. A análise PESTEL avalia fatores internos (forças e fraquezas) e externos (oportunidades e ameaças), permitindo que a organização identifique áreas de risco e oportunidades no ambiente competitivo.\n\nII. A análise SWOT é uma ferramenta de escaneamento ambiental que monitora mudanças em seis áreas-chave que podem impactar os negócios.\n\nIII. Ferramentas de CRM (Customer Relationship Management) auxiliam a organização a rastrear e gerenciar interações com stakeholders.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III apenas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-97",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Acerca da elicitação e validação de requisitos, ao utilizar a técnica de casos de uso, assinale a opção que indica a prática que pode comprometer principalmente a rastreabilidade dos requisitos.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A construção dos casos de uso baseados somente em entrevistas com os usuários chave."
+   },
+   {
+    "letra": "B",
+    "texto": "A ausência de detalhamento de cenários alternativos e exceções nos diagramas de casos de uso."
+   },
+   {
+    "letra": "C",
+    "texto": "A falta de revisão contínua dos casos de uso pelos desenvolvedores após cada iteração do projeto."
+   },
+   {
+    "letra": "D",
+    "texto": "A utilização de uma linguagem de modelagem que seja amplamente compreendida pelos usuários finais."
+   },
+   {
+    "letra": "E",
+    "texto": "A inclusão de detalhes técnicos no fluxograma de casos de uso, visando a implementação direta pelos desenvolvedores."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-100",
+  "topicos": [
+   {
+    "id": "bpm-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em relação ao gerenciamento de processos de negócios, analise as afirmativas a seguir.\n\nI. A automação dos processos implica eliminação de gargalos e fluxos de trabalho ineficientes.\n\nII. Estabelecer indicadores de desempenho baseados nas metas de longo prazo da organização implica dificuldade para otimizar os processos.\n\nIII. Para uma visão mais próxima da realidade operacional, a análise de Pareto é mais indicada que brainstorming com colaboradores.\n\nÉ correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-51",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O sistema SisBRAVO foi desenvolvido aderente ao preconizado na Lei nº 13.709/2018 – Lei Geral de Proteção de Dados (LGPD). O SisBRAVO solicita autorização para coleta de dados pessoais inseridos pelos usuários.\n\nSendo assim, o SisBRAVO atende requisitos tipificados como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "externos;"
+   },
+   {
+    "letra": "B",
+    "texto": "organizacionais;"
+   },
+   {
+    "letra": "C",
+    "texto": "de confiança;"
+   },
+   {
+    "letra": "D",
+    "texto": "de confidencialidade;"
+   },
+   {
+    "letra": "E",
+    "texto": "de adequação funcional."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-52",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Equipe de Sistemas (ES) de um tribunal está trabalhando na especificação de requisitos para o Sistema de Protocolos (SisProt). O representante do cliente solicitou que o SisProt funcione 24 horas por dia, durante todo o ano, e explicou que será tolerada a interrupção do serviço prestado pelo SisProt por, no máximo, 1 hora por mês, seja para manutenções, seja por motivos extra sistema.\n\nO requisito solicitado pelo representante do cliente é categorizado como um requisito de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "instabilidade;"
+   },
+   {
+    "letra": "B",
+    "texto": "confiabilidade;"
+   },
+   {
+    "letra": "C",
+    "texto": "manutenibilidade;"
+   },
+   {
+    "letra": "D",
+    "texto": "tempo de resposta;"
+   },
+   {
+    "letra": "E",
+    "texto": "responsabilidade (“accountability”)."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-30",
+  "topicos": [
+   {
+    "id": "visualizacao-dados",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Como analista de dados, Joaquim quer comparar os dados de vendas dos produtos de bandeiras e torcidas da sua empresa com os resultados da Copa do Mundo ao longo dos anos. Para isso, Joaquim precisa dos dados dos vencedores das Copas que estão disponíveis em https://pt.wikipedia.org/wiki/Lista_de_finais_da_ Copa_do_Mundo_FIFA.\n\nNo Power BI, para obter os dados disponíveis na URL https://pt.wikipedia.org/wiki/Lista_de_finais_da_Copa_do_Mundo_ FIFA, Joaquim deve selecionar a fonte de dados do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CSV;"
+   },
+   {
+    "letra": "B",
+    "texto": "Web;"
+   },
+   {
+    "letra": "C",
+    "texto": "Excel;"
+   },
+   {
+    "letra": "D",
+    "texto": "Arquivo;"
+   },
+   {
+    "letra": "E",
+    "texto": "Banco de Dados."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-7",
+  "topicos": [
+   {
+    "id": "requisitos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito do requisito não funcional, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) O sistema deve permitir que os usuários criem e editem seus perfis.\n( ) O sistema deve estar disponível na Web e em dispositivos Android.\n( ) O sistema deve ter um recurso de pesquisa que permita aos usuários encontrar informações sobre vendas.\n( ) O sistema deve estar disponível 99,99% do tempo.\n( ) O sistema deve exibir dados de vendas em tempo real.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – F – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – F – F – V."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ }
+]

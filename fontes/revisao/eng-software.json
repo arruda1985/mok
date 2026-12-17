@@ -1,0 +1,28 @@
+{
+  "reclassificar": {},
+  "gabarito_suspeito": {},
+  "texto_com_problema": {
+    "bcb2024-ti-81": "Lixo no fim do enunciado: 'A área de tecnologia da informação e comunicação (TIC)' (início do texto-base do item 82, colado pela extração em colunas). Remover.",
+    "fgv-tcego-2024-analista-ti-71": "Falta o trecho de código React/Bootstrap que a questão manda analisar ('Analise o trecho do código a seguir'); no PDF oficial ele é imagem e não foi extraído. Sem ele a questão não pode ser resolvida (gabarito B é inferível só pelas alternativas).",
+    "fgv-sefmg-2023-auditor-ti-19": "Alternativa E com rodapé colado: 'git discard. Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde'.",
+    "fgv-sefmg-2023-auditor-ti-32": "Alternativa E com lixo de rodapé no fim: '... a partir do código do usuário. e  Tipo Branca – Página 7'.",
+    "fgv-sefmg-2023-auditor-ti-42": "Alternativa E com rodapé/cabeçalho colado: '... Cross-site Scripting Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde Legislação Tributária do Estado de Minas Gerais'. Além disso o código PHP do enunciado está em linha corrida (no PDF está em linhas separadas).",
+    "fgv-tcesc-2026-auditor-ti-75": "Alternativa E com rodapé colado: 'Entrada Externa (EE). AUDITOR FISCAL DE CONTROLE EXTERNO CIÊNCIAS DA COMPUTAÇÃO - DE COMPUTAÇÃO E ENGENHARIA DE SOFTWARE'.",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-18": "Menor: o comando final 'As afirmações são, respectivamente,' ficou colado no 4º item V/F, sem quebra de linha.",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-22": "Menor: 'A relação correta, na ordem apresentada, é:' ficou colado no último item da associação, sem quebra de linha."
+  },
+  "teoria_corrigida": {
+    "engenharia-software/devops-cicd": "CALMS com origem (CAMS de Willis/Edwards + Lean de Humble) e fonte Atlassian, no lugar de 'conferir'; nota do item 77 reescrita como 'a confirmar' (banca sem justificativa); incluída FGV TCE-GO 2024 q.72.",
+    "engenharia-software/arquiteturas": "Acrescentados Publish/Subscribe, Circuit Breaker, linguagem ubíqua do DDD, FaaS open source sobre Kubernetes (HPA, monitoramento com Prometheus), cold start/stateless; citações FGV SEF-MG 2023 q.20/31/32/33, STN 2024 Infra q.70, TCE-SC 2026 q.74 (fonte da q.32 marcada 'a confirmar').",
+    "engenharia-software/desenvolvimento-seguro": "Incluídas FGV SEF-MG 2023 q.21 (eval → XSS) e q.42 (SAST + SQL Injection), com a diferença SAST/DAST/IAST.",
+    "engenharia-software/dlt": "Raft sem a marca 'a conferir' (fato consolidado); Drex atualizado (plataforma de testes desligada em nov/2025, segundo a imprensa), mantido 'a confirmar' por falta de fonte oficial; incluídas FGV STN 2024 q.16/17/18 (halving, oráculo, carteiras/DeFi).",
+    "engenharia-software/git": "Corrigido 'não houve item de Git' (restrito à prova Cebraspe 2024; edital conferido: item 11); incluída FGV SEF-MG 2023 q.19 (git reset --hard origin/<ramo>). Default --ff-only do git pull conferido na documentação oficial.",
+    "engenharia-software/padroes-gof-grasp": "Incluída FGV SEF-MG 2023 q.18 (Abstract Factory → abstração, gabarito D).",
+    "engenharia-software/python-java": "Incluídas FGV TCE-SC 2026 q.80 (set) e STN 2024 Infra q.65 (JBoss Modules).",
+    "engenharia-software/testes-software": "Fonte de Dan North conferida (URL atualizada, removido 'não conferido'; citação 'Test method names should be sentences'); incluídas FGV TCE-SC 2026 q.97 e SEF-MG 2023 q.24 (TDD, com alerta da pegadinha 'regras de negócio').",
+    "engenharia-software/web-services": "Acrescentado WSIL; UDDI 'em desuso' marcado 'a confirmar'; incluídas FGV STN 2024 q.22 (TD) e q.69 (Infra); edital item 9 conferido.",
+    "engenharia-software/transacoes-distribuidas": "Frase truncada/errada sobre 3PC corrigida: quem reduz disponibilidade/escala é o 2PC; o 3PC reduz bloqueio, mas não é seguro sob partição de rede.",
+    "engenharia-software/arquitetura-web": "Incluída FGV TCE-SC 2026 q.98 (HTTPS → TLS/SSL). Demais fatos conferidos sem alteração."
+  },
+  "conferidas": 51
+}

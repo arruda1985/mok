@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-1",
+  "topico": "criptografia-certificacao",
+  "regra": "ICP-Brasil: ACT = carimbo do tempo; AR = interface usuário↔AC; AC = emite/revoga (pública ou privada); AC Raiz/ITI = audita e fiscaliza.",
+  "certa": "A ACT fornece o carimbo do tempo, que, associado a uma assinatura, prova sua existência em determinado momento. É a opção A.",
+  "erradas": {
+   "B": "Essa interface com o usuário é papel da AR, não do PSS.",
+   "C": "AC pode ser entidade pública ou privada.",
+   "D": "Verificar conformidade das ACs cabe à AC Raiz (ITI), não à AR.",
+   "E": "PSBios fazem identificação biométrica; não emitem certificados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-2",
+  "topico": "iso-27001-27002",
+  "regra": "27001: corpo = requisitos do SGSI (cláusulas 4–10); Anexo A = lista de controles de referência (detalhados na 27002).",
+  "certa": "O Anexo A traz a lista de controles de segurança da informação que orientam a implementação, ligados à 27002. É a opção D.",
+  "erradas": {
+   "A": "Certificação digital não é tema do Anexo A.",
+   "B": "Papéis da alta direção estão na cláusula 5 (Liderança).",
+   "C": "Avaliação de riscos está na cláusula 6.",
+   "E": "Escopo do SGSI está na cláusula 4.3."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-3",
+  "topico": "frameworks-seguranca",
+  "regra": "CIS v8: 1 inventário, 3 proteção de dados, 4 configuração segura, 5 contas, 6 acesso, 7 vulnerabilidades, 8 logs, 11 recuperação, 18 pentest.",
+  "certa": "O CIS 3 (Proteção de Dados) trata de identificar, classificar, manipular, reter e descartar dados com segurança. É a única opção com número, nome e descrição batendo.",
+  "erradas": {
+   "A": "CIS 5 é gestão de contas; a descrição de configuração segura é do CIS 4.",
+   "B": "CIS 7 é gestão contínua de vulnerabilidades; a gestão de acesso é o CIS 6.",
+   "C": "CIS 1 é inventário de ativos; a descrição de logs de auditoria é do CIS 8.",
+   "D": "CIS 11 é recuperação de dados; monitoramento de rede é o CIS 13 e pentest o 18."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-4",
+  "topico": "criptografia-certificacao",
+  "regra": "Chave pública: cifra para o dono da privada (sigilo) e verifica o que a privada assinou (autenticidade). Simétrica = rápida; assimétrica troca a chave simétrica.",
+  "certa": "A opção B traz os dois usos da chave pública: verificar mensagem cifrada com a privada (autenticação) e cifrar mensagens que só a privada correspondente decifra.",
+  "erradas": {
+   "A": "Incompleta: a chave pública também cifra (para sigilo), não serve só para decifrar.",
+   "C": "O hash é assinado com a chave privada, não com a pública.",
+   "D": "A assimétrica é mais custosa computacionalmente e não substituiu a simétrica para grandes volumes.",
+   "E": "Inverte: a assimétrica é usada para trocar a chave simétrica."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-5",
+  "topico": "fundamentos-seguranca",
+  "regra": "Hardening = reduzir superfície de ataque: desativar o que não é usado (protocolos de descoberta, serviços), usuários individuais, trocar padrões.",
+  "certa": "Desabilitar protocolos de descoberta de vizinhança (como CDP/LLDP) reduz exposição de informações e tráfego desnecessário. É a boa prática da opção D.",
+  "erradas": {
+   "A": "Conta compartilhada entre administradores impede a rastreabilidade; deve haver contas individuais.",
+   "B": "Usuários devem ter permissões registradas; sem elas não há controle nem auditoria.",
+   "C": "Hardening costuma alterar a porta padrão, não mantê-la.",
+   "E": "Serviços não usados devem ser desativados; honeypot não fica na produção."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-6",
+  "topico": "iso-27001-27002",
+  "regra": "27001: AVALIAÇÃO de riscos = identificar, analisar, avaliar e priorizar. Escolher opções/controles e aprovar risco residual = TRATAMENTO.",
+  "certa": "Na avaliação de riscos (6.1.2), os riscos analisados são avaliados e priorizados para tratamento. É a opção A.",
+  "erradas": {
+   "B": "Determinar controles é tratamento de riscos (6.1.3).",
+   "C": "Aprovar riscos residuais pelos proprietários é tratamento (6.1.3).",
+   "D": "Interfaces e dependências entram na definição do escopo (4.3).",
+   "E": "Selecionar opções de tratamento é tratamento de riscos (6.1.3)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-7",
+  "topico": "iso-27001-27002",
+  "regra": "27002 (testes de auditoria): acesso só leitura, combinado com a gestão, fora do expediente se afetar disponibilidade, monitorado e registrado.",
+  "certa": "A diretriz da 27002 pede que os acessos de auditoria sejam monitorados e registrados para gerar trilha de referência. É a opção D.",
+  "erradas": {
+   "A": "Os requisitos de auditoria são acordados com a gerência apropriada, não definidos pelo proprietário do risco.",
+   "B": "O acesso deve ser somente leitura em produção.",
+   "C": "Testes que afetem a disponibilidade devem ser feitos fora do horário de expediente.",
+   "E": "Prazo de reação a vulnerabilidades é da gestão de vulnerabilidades técnicas, não da auditoria."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-8",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Spear phishing = phishing DIRECIONADO a alvos específicos, com informações personalizadas.",
+  "certa": "O e-mail tinha dados específicos das carreiras dos gerentes e mirava só eles, para roubar credenciais de SSO: phishing direcionado, o spear phishing.",
+  "erradas": {
+   "A": "Spoofing de e-mail falsifica remetente; o ataque descrito é a isca direcionada.",
+   "B": "Ransomware cifra dados e pede resgate.",
+   "C": "Phishing genérico é em massa; a personalização indica spear phishing.",
+   "D": "Pharming redireciona via DNS/hosts, sem depender de link enviado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-9",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Alterar o IP que o servidor DNS associa ao nome (envenenamento de cache) = DNS spoofing.",
+  "certa": "O IP na tabela de nomes do servidor DNS foi alterado para apontar a um site falso, explorando falha do DNS. Isso é DNS spoofing (cache poisoning).",
+  "erradas": {
+   "A": "IP spoofing falsifica o IP de origem dos pacotes, não a resolução de nomes.",
+   "C": "Phishing é isca por mensagem; aqui o desvio ocorreu no DNS.",
+   "D": "Defacement altera o conteúdo do site legítimo.",
+   "E": "Sniffing é captura de tráfego."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-10",
+  "topico": "iso-27001-27002",
+  "regra": "27001 cláusula 4.3: escopo considera questões internas/externas (4.1), requisitos das partes interessadas (4.2) e interfaces/dependências.",
+  "certa": "Para definir o escopo do SGSI, a norma manda considerar as questões internas e externas que afetam os resultados pretendidos. É a opção D.",
+  "erradas": {
+   "A": "Liderança é a cláusula 5, não insumo do escopo.",
+   "B": "Melhoria contínua é a cláusula 10.",
+   "C": "Critérios de aceitação de riscos são do processo de avaliação de riscos (6.1).",
+   "E": "Recursos são a cláusula 7.1."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-11",
+  "topico": "gestao-riscos",
+  "regra": "Tratamento de riscos (27005): modificar (controles), reter, evitar, compartilhar. Incluir, alterar ou remover controles = modificação.",
+  "certa": "Gerenciar o nível de risco incluindo, removendo ou alterando controles até o residual ser aceitável é a definição de modificação do risco.",
+  "erradas": {
+   "B": "Retenção é aceitar o risco sem novos controles.",
+   "C": "Evitar é eliminar a atividade que gera o risco.",
+   "D": "Compartilhar é transferir a terceiros (ex.: seguro).",
+   "E": "Aceitação é decidir conviver com o risco, não alterar controles."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-12",
+  "topico": "solucoes-seguranca",
+  "regra": "Correlacionar eventos e logs de vários ativos para detectar ameaças e disparar respostas = SIEM.",
+  "certa": "A pista é 'correlacionando os eventos de segurança dos ativos por meio da análise de seus logs', que é a função central do SIEM.",
+  "erradas": {
+   "A": "IDS analisa tráfego/host, não correlaciona logs de vários ativos.",
+   "B": "IPS bloqueia tráfego em linha, não correlaciona logs.",
+   "C": "IAM gerencia identidades e acessos.",
+   "D": "Firewall filtra tráfego por regras."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-13",
+  "topico": "solucoes-seguranca",
+  "regra": "Monitora a REDE = network-based (NIDS); compara com comportamento padrão = detecção por ANOMALIA.",
+  "certa": "O IDS monitora a rede, logo é network-based, e compara o tráfego com o comportamento normal, logo detecta por anomalia.",
+  "erradas": {
+   "A": "É baseado em rede, não em host.",
+   "C": "Não é host-based nem por assinatura.",
+   "D": "A detecção é por anomalia, não por assinatura.",
+   "E": "Não é host-based nem por análise de protocolo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-14",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "drool = ferramenta de replay de tráfego DNS (DNS-OARC), usada para testes de carga/DDoS em DNS.",
+  "certa": "O drool reproduz (replay) tráfego DNS capturado contra servidores, permitindo simular a carga de um DDoS em DNS.",
+  "erradas": {
+   "B": "Manuka é honeypot de OSINT/phishing, não replay de DNS.",
+   "C": "Dyninst é biblioteca de instrumentação binária.",
+   "D": "EZTools (Eric Zimmerman) são ferramentas forenses de Windows.",
+   "E": "Sooty é ferramenta de apoio a analista de SOC, não gera tráfego DNS."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-19",
+  "topico": "solucoes-seguranca",
+  "regra": "SPF: -all = Fail (rejeita); ~all = SoftFail (aceita e marca); ?all = Neutral. Não rejeitar IP não autorizado = SoftFail.",
+  "certa": "O SoftFail indica que o IP provavelmente não está autorizado, mas a mensagem não é rejeitada: é aceita e marcada, o que permite técnicas como greylisting.",
+  "erradas": {
+   "A": "Fail (-all) manda rejeitar a mensagem.",
+   "C": "Pass é o resultado para IP autorizado.",
+   "D": "Neutral (?all) não afirma nada sobre o IP, nem que ele não está autorizado.",
+   "E": "TempError é erro temporário na consulta DNS, não configuração de política."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-20",
+  "topico": "solucoes-seguranca",
+  "regra": "DMARC p=: none (só monitora), quarantine (spam/quarentena), reject (rejeita).",
+  "certa": "Mandar para a pasta de spam os e-mails que falham na autenticação é a política p=quarantine.",
+  "erradas": {
+   "A": "none só monitora/relata, sem ação sobre a mensagem.",
+   "B": "Relaxed é modo de alinhamento de domínio, não política.",
+   "D": "Strict é modo de alinhamento de domínio, não política.",
+   "E": "reject recusa a mensagem em vez de mandá-la ao spam."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-22",
+  "topico": "mfa",
+  "regra": "Boa prática em tenant do Microsoft 365: MFA para todos; bloquear auto-forward externo e protocolos legados.",
+  "certa": "Habilitar MFA para todas as contas é a recomendação básica de segurança em tenants do Office 365. É a opção B.",
+  "erradas": {
+   "A": "Senhas fracas reduzem a segurança.",
+   "C": "POP3 é protocolo legado e inseguro; não é recomendado.",
+   "D": "Desativar o Exchange Online inviabiliza o próprio serviço de e-mail migrado.",
+   "E": "Auto-forward externo é vetor de vazamento; deve ser bloqueado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-30",
+  "topico": "iam-sso-saml-oauth",
+  "regra": "Autenticação = provar QUEM você é; autorização = O QUE pode fazer. 'Algo que você tem' = token, cartão, celular.",
+  "certa": "A opção D define autenticação: confirmar a identidade alegada pelo usuário.",
+  "erradas": {
+   "A": "Garantir acesso só ao permitido é autorização.",
+   "B": "Elementos que o usuário possui e conhece são fatores de autenticação, não autorização.",
+   "C": "Senha, PIN e perguntas são 'algo que você sabe'.",
+   "E": "Definir permissões após a identidade é autorização."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-33",
+  "topico": "continuidade-backup",
+  "regra": "Restauração com diferencial = último completo + último diferencial íntegro. Backup feito após a invasão não serve.",
+  "certa": "A invasão começou às 22:15 do dia 4, antes do backup das 23:00, então o diferencial do dia 4 está comprometido. Restaura-se o completo do dia 1 e o diferencial do dia 3, que já contém o do dia 2.",
+  "erradas": {
+   "A": "Inclui o dia 4, já comprometido, e o dia 2, desnecessário no diferencial.",
+   "B": "O dia 2 é desnecessário: o diferencial do dia 3 já tem tudo desde o completo.",
+   "C": "Dia 2 não é o diferencial íntegro mais recente; perde-se um dia além do RPO.",
+   "E": "O backup do dia 4 foi feito após o comprometimento."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-38",
+  "topico": "seguranca-redes",
+  "regra": "EAP-TTLS/PEAP: túnel TLS com certificado SÓ no servidor. EAP-TLS: certificado no cliente E no servidor. EAP-MD5: sem mútua.",
+  "certa": "A pista é 'requerer apenas certificados do lado do servidor', com túnel cifrado e chaves dinâmicas: isso é EAP-TTLS.",
+  "erradas": {
+   "A": "EAP-MD5 não tem autenticação mútua nem túnel, e não gera chaves dinâmicas.",
+   "B": "EAP-TLS exige certificado também no cliente.",
+   "C": "EAP-SIM usa o chip SIM de celular, não túnel TLS.",
+   "D": "EAP-AKA usa credenciais de USIM (3G), não certificados de servidor."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-47",
+  "topico": "solucoes-seguranca",
+  "regra": "Firewall (Stallings) aplica quatro controles: de serviço, de direção, de usuário e de comportamento.",
+  "certa": "Controle de serviço, direção, usuário e comportamento são as quatro técnicas clássicas que um firewall usa para impor a política de acesso.",
+  "erradas": {
+   "A": "IDS detecta intrusões; não impõe esses quatro controles.",
+   "B": "Snort é IDS/IPS, não o equipamento que faz esses controles.",
+   "C": "DNSSEC autentica respostas DNS.",
+   "E": "Proxy de aplicação é um tipo de firewall, mas os quatro controles definem o firewall em geral."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-66",
+  "topico": "gestao-riscos",
+  "regra": "COBIT (PO9): manter e monitorar o plano de ação de risco inclui aprovar ações, aceitar riscos residuais e atribuir ações aos donos dos processos.",
+  "certa": "A opção D reproduz a atividade de manutenção e monitoramento do plano de ação de risco: aprovar ações, aceitar riscos residuais e garantir que os donos dos processos assumam as ações.",
+  "erradas": {
+   "A": "O investimento é balizado pelo apetite e tolerância a risco da organização, não pelo desejo do gerente de TI.",
+   "B": "Nem toda organização, em 'qualquer nível' de governança, tem sistema de riscos operacionais estruturado.",
+   "C": "Descreve a identificação de eventos, não a avaliação de riscos.",
+   "E": "Só interessam impactos que afetem os objetivos da empresa, não 'independente de afetar'."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-6",
+  "topico": "privacidade-por-padrao",
+  "regra": "Adição de ruído = perturbar valores numéricos; supressão = remover; truncagem = cortar parte; generalização = valor mais amplo.",
+  "certa": "A banca considerou adição de ruído no ID (10–13 viraram 2, 4, 6, 8), já que os IDs foram perturbados. Outras colunas também mudaram, o que torna a questão discutível.",
+  "erradas": {
+   "B": "Os nomes não foram truncados; tiveram partes trocadas.",
+   "C": "Profissão foi generalizada ('Profissional de TI'), não encoberta.",
+   "D": "O CEP não foi suprimido: foi truncado/generalizado (manteve os 5 primeiros dígitos).",
+   "E": "A Situação foi substituída por outro atributo, não borrada."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-24",
+  "topico": "privacidade-por-padrao",
+  "regra": "Remover nomes não basta: cruzamento com dados externos reidentifica (ataque de ligação). Mitigação robusta = privacidade diferencial.",
+  "certa": "Mesmo sem nomes, os campos restantes podem ser cruzados com bases externas para reidentificar funcionários. A privacidade diferencial adiciona ruído calibrado que limita essa reidentificação.",
+  "erradas": {
+   "A": "Embaralhar campos destrói a utilidade e não é a mitigação padrão para ligação com dados externos.",
+   "B": "O identificador separa os registros; o problema é reidentificação, e hash dos campos não resolve.",
+   "D": "O número é próprio e arbitrário; não há engenharia reversa dele.",
+   "E": "k-anonimato combate reidentificação, não inferência de atributo; o par problema–medida não corresponde."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-62",
+  "topico": "fundamentos-seguranca",
+  "regra": "Rótulos de segurança comparados com autorizações/habilitações = controle de acesso MANDATÓRIO (MAC).",
+  "certa": "No MAC, cada recurso tem rótulo de sigilo e cada sujeito tem habilitação; o acesso resulta da comparação entre eles, imposta pelo sistema.",
+  "erradas": {
+   "A": "No discricionário, o dono decide quem acessa, sem rótulos.",
+   "C": "'Por entrada confiável' não é modelo clássico de controle de acesso.",
+   "D": "Por papéis usa funções, não rótulos de sigilo.",
+   "E": "Privilégio mínimo é princípio, não política baseada em rótulos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-63",
+  "topico": "seguranca-web",
+  "regra": "OWASP Top 10:2021 inclui A10 = SSRF (falsificação de solicitação do lado do servidor).",
+  "certa": "Server-Side Request Forgery (SSRF) é a categoria A10 do OWASP Top 10:2021.",
+  "erradas": {
+   "B": "'Cadeia de suprimentos' não é categoria de 2021 (lá era componentes vulneráveis e desatualizados).",
+   "C": "Proteção do ambiente de engenharia não é categoria do Top 10.",
+   "D": "Treinamento operacional não é categoria do Top 10.",
+   "E": "Uso de recursos de linguagens/frameworks não é categoria do Top 10."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-64",
+  "topico": "fundamentos-seguranca",
+  "regra": "X.800 específicos: cifração, assinatura, controle de acesso, integridade, troca de autenticação, preenchimento de tráfego, roteamento, notarização. Disseminados: funcionalidade confiável, rótulo, detecção de evento, trilha, recuperação.",
+  "certa": "Preenchimento de tráfego (traffic padding) é mecanismo específico do X.800, incorporado a uma camada para dificultar a análise de tráfego.",
+  "erradas": {
+   "A": "Detecção de evento é mecanismo disseminado (pervasivo).",
+   "B": "Funcionalidade confiável é mecanismo disseminado.",
+   "D": "Rótulo de segurança é mecanismo disseminado.",
+   "E": "Trilha de auditoria é mecanismo disseminado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-48",
+  "topico": "seguranca-redes",
+  "regra": "IPSec: IKE = troca e gerência de chaves/SAs; AH e ESP = proteção dos pacotes; SPD/SPI = estruturas, não protocolos.",
+  "certa": "O IKE negocia as associações de segurança e troca as chaves usadas por AH e ESP.",
+  "erradas": {
+   "A": "ESP protege os dados (cifra/integridade), não troca chaves.",
+   "C": "NAT traduz endereços; não é protocolo do IPSec.",
+   "D": "SPD é a base de políticas de segurança, não protocolo de chaves.",
+   "E": "SPI é um índice que identifica a SA no pacote."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-49",
+  "topico": "criptografia-certificacao",
+  "regra": "Verificar se a mensagem foi alterada com função criptográfica = hash (SHA-1, SHA-2). CRC não é criptográfico.",
+  "certa": "O SHA-1 é função hash criptográfica: gera resumo que muda se a mensagem for alterada, provendo integridade.",
+  "erradas": {
+   "A": "CRC detecta erros acidentais, mas não é função criptográfica.",
+   "B": "DSA é algoritmo de assinatura digital, não a função de resumo.",
+   "C": "L2TP é protocolo de tunelamento.",
+   "D": "PPTP é protocolo de VPN."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-51",
+  "topico": "solucoes-seguranca",
+  "regra": "Comparar pacotes com padrões conhecidos guardados em base = detecção por ASSINATURA; desvio do normal = anomalia.",
+  "certa": "O IDS compara trechos dos pacotes com padrões de código armazenados em banco de dados: detecção por assinaturas.",
+  "erradas": {
+   "A": "Anomalia compara com o comportamento normal, não com base de padrões.",
+   "C": "Análise de protocolo verifica conformidade ao protocolo.",
+   "D": "Reputação avalia a confiabilidade de IPs/domínios.",
+   "E": "Comportamento observa desvios de padrão, não trechos de código armazenados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-52",
+  "topico": "solucoes-seguranca",
+  "regra": "IPS em pontos estratégicos monitorando o tráfego da rede = NIPS; HIPS = no host; WIPS = sem fio; NBA = análise de fluxo.",
+  "certa": "Instalado em pontos estratégicos para inspecionar todo o tráfego de uma rede cabeada: é o IPS de rede, NIPS.",
+  "erradas": {
+   "A": "NBA analisa comportamento por fluxos, não é o IPS em linha descrito.",
+   "B": "'AIPS' não é a classe usada para esse IPS de rede.",
+   "C": "HIPS fica instalado em cada host.",
+   "E": "WIPS é para redes sem fio; a rede é cabeada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-53",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Ciclo BAS: simular ataques → ver resultados → classificar/priorizar vulnerabilidades → corrigir/mitigar.",
+  "certa": "O BAS primeiro simula ataques, depois apresenta os resultados, prioriza as falhas e por fim orienta a correção. É a ordem da opção E.",
+  "erradas": {
+   "A": "Começa configurando defesas e não inclui priorizar e corrigir.",
+   "B": "Põe o relatório antes das simulações.",
+   "C": "Alterar relatórios de resultados não faz parte do ciclo.",
+   "D": "Alterar dados de segurança não é etapa, e falta a correção."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-55",
+  "topico": "privacidade-por-padrao",
+  "regra": "Supressão de atributo = remover o atributo inteiro quando não é necessário ou não pode ser anonimizado de outra forma.",
+  "certa": "A supressão elimina o atributo do conjunto quando ele é desnecessário ou quando nenhuma outra técnica consegue anonimizá-lo adequadamente.",
+  "erradas": {
+   "A": "Para datas e números costuma-se usar generalização ou ruído, não supressão.",
+   "B": "Atributo muito genérico já é pouco identificador; não é motivo para supressão.",
+   "C": "Remover parte da cadeia de caracteres é mascaramento (supressão de caracteres), não do atributo.",
+   "E": "A definição está confusa; o critério da supressão é desnecessidade ou impossibilidade de anonimizar."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-56",
+  "topico": "iso-27001-27002",
+  "regra": "27002:2022 5.24 (planejar a gestão de incidentes): resposta rápida, eficaz, consistente e ordenada, incluindo comunicação.",
+  "certa": "O propósito do controle 5.24 é garantir resposta rápida, eficaz, consistente e ordenada a incidentes, incluindo a comunicação sobre eventos.",
+  "erradas": {
+   "A": "Conformidade com requisitos legais é o propósito de outros controles (5.31 e seguintes).",
+   "B": "Política de segurança operada conforme a organização é o 5.1.",
+   "C": "Gestão de evidências é o controle 5.28 (coleta de evidências).",
+   "D": "Proteger informação durante a disrupção é o 5.29."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-57",
+  "topico": "gestao-riscos",
+  "regra": "ISO 31000: processo de avaliação de riscos = identificação + análise + avaliação. Compreender natureza, fontes, consequências e controles = análise, dentro da avaliação.",
+  "certa": "Compreender a natureza do risco, incertezas, fontes, consequências e eficácia dos controles é a análise de riscos, parte do processo de avaliação de riscos (risk assessment).",
+  "erradas": {
+   "B": "Escopo é definido antes, no estabelecimento do contexto.",
+   "C": "Monitoramento acompanha o processo; não analisa a natureza do risco.",
+   "D": "Selecionar soluções é tratamento.",
+   "E": "Tratamento vem depois da avaliação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-58",
+  "topico": "tratamento-incidentes",
+  "regra": "NIST 800-61: priorizar incidentes por impacto funcional, impacto na informação e RECUPERABILIDADE (tempo e recursos para recuperar).",
+  "certa": "O fator ligado ao tamanho do incidente, aos recursos afetados e ao tempo/recursos para voltar ao normal é a recuperabilidade.",
+  "erradas": {
+   "A": "Sinalização (indicadores) é detecção, não fator de prioridade.",
+   "C": "Preparação é fase do ciclo, não fator de prioridade.",
+   "D": "Impacto da informação trata de confidencialidade/integridade dos dados.",
+   "E": "Impacto funcional trata do efeito nos serviços, não do esforço de recuperação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-69",
+  "topico": "seguranca-nuvem-conteineres",
+  "regra": "PaaS: provedor cuida de rede física, computação, armazenamento, rede virtual e SO; cliente cuida de aplicação, dados e acessos.",
+  "certa": "Em PaaS, o provedor gerencia a infraestrutura até a plataforma: rede física, computação, armazenamento, controles de rede virtual e sistema operacional. É a opção E.",
+  "erradas": {
+   "A": "Dados, aplicativos e acessos de usuários são responsabilidade do cliente.",
+   "B": "Dados internos e aplicativos são do cliente.",
+   "C": "Acessos de usuários e configurações específicas são do cliente.",
+   "D": "Dados, configurações específicas e aplicativos são do cliente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-79",
+  "topico": "iso-27001-27002",
+  "regra": "27001:2022: trabalho remoto (6.7) = pessoas; mídia de armazenamento (7.10) = físico.",
+  "certa": "No Anexo A, trabalho remoto está no tema pessoas (6.7) e mídia de armazenamento no tema físico (7.10).",
+  "erradas": {
+   "B": "Trabalho remoto não é tecnológico.",
+   "C": "Trabalho remoto não é tecnológico, e mídia não é de pessoas.",
+   "D": "Nenhum dos dois é tecnológico ou organizacional.",
+   "E": "Trabalho remoto é de pessoas e mídia é físico."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-80",
+  "topico": "iam-sso-saml-oauth",
+  "regra": "Claims do JWT/ID Token: iat = emitido em; exp = expira em; jti = ID do token.",
+  "certa": "O horário de emissão do ID Token fica na claim 'iat' (issued at).",
+  "erradas": {
+   "A": "jti é o identificador único do token.",
+   "C": "tid é ID de tenant (Azure AD), não horário de emissão.",
+   "D": "'rat' não é a claim padrão de emissão.",
+   "E": "exp é o horário de expiração, não de emissão."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-49",
+  "topico": "politica-normas-gsi",
+  "regra": "Três linhas de defesa: 1ª = gestores/proprietários (operação); 2ª = gestão de riscos/conformidade; 3ª = auditoria interna.",
+  "certa": "A primeira linha é quem possui e gerencia os riscos no dia a dia, ou seja, os gestores e proprietários dos ativos.",
+  "erradas": {
+   "B": "Auditoria interna é a terceira linha.",
+   "C": "Secretaria de controle interno é avaliação independente, não primeira linha.",
+   "D": "Autoridade de proteção de dados atua em supervisão (segunda linha).",
+   "E": "A ETIR trata incidentes; não é quem identifica e controla riscos como dono do processo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-51",
+  "topico": "seguranca-nuvem-conteineres",
+  "regra": "CSA Top Threats: insider → notificação de violações; perda de dados → proteção no projeto e na execução; perfil desconhecido → divulgar logs e dados.",
+  "certa": "As contramedidas da CSA são: para insiders, processos de notificação de violação; para perda/vazamento, analisar proteção em projeto e execução; para perfil de risco desconhecido, divulgar logs e dados correlatos.",
+  "erradas": {
+   "A": "As contramedidas não correspondem: registro rigoroso é para abuso da nuvem, não para insiders.",
+   "B": "Listas negras e criptografia em trânsito não são as contramedidas da ordem pedida.",
+   "D": "Proibir compartilhar credenciais e usar 2FA tratam de sequestro de contas.",
+   "E": "Varreduras e auditorias de configuração tratam de vulnerabilidades de tecnologia compartilhada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-55",
+  "topico": "criptografia-certificacao",
+  "regra": "Transposição colunar: escreva em linhas de 4, leia as colunas na ordem dada pelos números da chave (posição com 1 primeiro).",
+  "certa": "Em 4 colunas: col1 MSIBON, col2 ITOLDI, col3 NEPIAA, col4 IRUCUO. Na chave 4132, a coluna 2 tem rank 1, a 4 rank 2, a 3 rank 3 e a 1 rank 4: ITOLDI IRUCUO NEPIAA MSIBON.",
+  "erradas": {
+   "A": "Lê as colunas na ordem natural 1-2-3-4, ignorando a chave.",
+   "B": "Ordem 4-3-2-1 de colunas; não corresponde à chave 4132.",
+   "D": "Ordem 3-1-2-4 de colunas; errada.",
+   "E": "Ordem 2-1-4-3; não corresponde à chave."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-63",
+  "topico": "fundamentos-seguranca",
+  "regra": "Informação de nível alto indo para canal/caminho de nível mais baixo = problema de controle de FLUXO.",
+  "certa": "O controle de fluxo impede que informação de classificação alta transite para destinos ou caminhos de classificação inferior, que é o problema descrito.",
+  "erradas": {
+   "A": "Controle de acesso regula quem acessa o objeto, não o caminho da informação.",
+   "B": "Controle de inferência evita deduzir dados sigilosos a partir de consultas agregadas.",
+   "C": "Atribuir nível de segurança é rotular, não impedir o fluxo.",
+   "D": "Conceder privilégios é autorização (DAC)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-64",
+  "topico": "criptografia-certificacao",
+  "regra": "ECB: paralelizável, bom para dados curtos e aleatórios (IV, chave), mas vaza padrões. CBC: usa IV e encadeia, ocultando estatísticas. Ambos usam padding.",
+  "certa": "O modo A precisa paralelismo e padding para um valor curto: ECB. O modo B usa o IV recebido, esconde padrões de mensagem de baixa entropia e usa padding: CBC.",
+  "erradas": {
+   "A": "Counter e OFB são modos de fluxo, sem padding.",
+   "B": "OFB e CFB não exigem padding (atuam como fluxo).",
+   "C": "CFB não exige padding e sua cifragem não é paralelizável.",
+   "E": "CFB não usa padding como o enunciado exige para B."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-65",
+  "topico": "criptografia-certificacao",
+  "regra": "Comparar hash de arquivo conhecido: atacante precisa forjar outro arquivo com o MESMO hash de um dado = resistência à 2ª pré-imagem.",
+  "certa": "O atacante tem o arquivo original e precisa criar outro com o mesmo hash armazenado. Isso é segunda pré-imagem; é o mínimo exigido.",
+  "erradas": {
+   "B": "Primeira pré-imagem é achar entrada a partir só do hash; aqui o atacante já conhece o arquivo.",
+   "C": "Sem nenhuma resistência, o atacante forjaria arquivos facilmente.",
+   "D": "Exigir todas é mais que o mínimo pedido.",
+   "E": "Colisão (achar dois arquivos quaisquer iguais) não é o cenário; o arquivo original já está fixado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-66",
+  "topico": "criptografia-certificacao",
+  "regra": "Contra ataque de temporização no RSA: multiplicar o cifrado por número aleatório antes da exponenciação = blinding (cegamento), tratado aqui como ofuscação.",
+  "certa": "Multiplicar o texto cifrado por um aleatório antes de exponenciar mascara os valores e torna o tempo imprevisível. A banca chamou essa técnica (blinding) de ofuscação.",
+  "erradas": {
+   "A": "Tempo constante faz todas as exponenciações durarem o mesmo, sem número aleatório.",
+   "B": "Atraso aleatório soma espera ao tempo, sem alterar o cifrado.",
+   "C": "Análise eletromagnética é tipo de ataque, não contramedida.",
+   "E": "Análise de potência é tipo de ataque, não contramedida."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-68",
+  "topico": "gestao-riscos",
+  "regra": "ISO 31000 princípio INCLUSIVO = envolver partes interessadas de forma apropriada e oportuna.",
+  "certa": "Envolver as partes interessadas para obter conhecimentos e percepções é o princípio 'inclusiva' da ISO 31000.",
+  "erradas": {
+   "A": "Personalizado = adaptar ao contexto e objetivos da organização.",
+   "C": "Dinâmico = antecipar e responder a mudanças.",
+   "D": "Integrado = fazer parte de todas as atividades.",
+   "E": "Fatores humanos e culturais = comportamento e cultura influenciam o risco."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-74",
+  "topico": "gestao-riscos",
+  "regra": "27005: ativos PRIMÁRIOS = processos/atividades de negócio e informação; ativos de SUPORTE = hardware, software, rede, pessoal, local.",
+  "certa": "Processos com procedimentos secretos ou tecnologia proprietária são processos de negócio, ou seja, ativos primários.",
+  "erradas": {
+   "A": "Equipamento de processamento é ativo de suporte (hardware).",
+   "B": "Software é ativo de suporte.",
+   "C": "Pessoal é ativo de suporte.",
+   "E": "Meio físico e interfaces de comunicação são ativos de suporte (rede)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-77",
+  "topico": "seguranca-redes",
+  "regra": "WEP = RC4 (baixo); WPA = TKIP (médio); WPA2 = AES-CCMP (alto), PSK ou 802.1X; WPA3 = SAE.",
+  "certa": "O WPA2 usa AES (CCMP), tem segurança considerada alta e, no modo pessoal, autenticação PSK. É a opção B.",
+  "erradas": {
+   "A": "TKIP com nível médio descreve o WPA.",
+   "C": "RC4 com segurança baixa descreve o WEP; CRC não é método de autenticação.",
+   "D": "SAE é do WPA3.",
+   "E": "EAP-MD5 não é protocolo de criptografia, e o WPA2 não é de nível baixo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-80",
+  "topico": "criptografia-certificacao",
+  "regra": "Âncora de confiança = certificado/chave pública da raiz confiável pré-carregada no navegador/SO.",
+  "certa": "O problema era o navegador não carregar as chaves públicas das raízes principais. Essas raízes são as âncoras de confiança; recarregá-las resolve a validação.",
+  "erradas": {
+   "A": "A cadeia depende da âncora; recarregar a cadeia não resolve a falta da raiz.",
+   "B": "O caminho de certificação é montado a partir da âncora, que é o que faltava.",
+   "C": "A LCR trata de revogação, não da chave pública da raiz.",
+   "D": "Autoridades regionais não são a raiz que faltava."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-41",
+  "topico": "continuidade-backup",
+  "regra": "Completo = copia TUDO o que foi selecionado, mudado ou não; incremental/diferencial = só o alterado.",
+  "certa": "O backup completo copia todos os dados selecionados em cada execução, independentemente de alteração. É a opção B.",
+  "erradas": {
+   "A": "Copiar só modificados é incremental/diferencial.",
+   "C": "Copiar só modificados não é completo.",
+   "D": "Copiar só o alterado desde o último completo é diferencial.",
+   "E": "Não existe política que copie 'só os mais antigos'."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-56",
+  "topico": "criptografia-certificacao",
+  "regra": "known_hosts (cliente) = chaves públicas dos servidores já acessados; authorized_keys (servidor) = chaves públicas dos usuários autorizados.",
+  "certa": "O arquivo known_hosts guarda as chaves públicas dos servidores que o cliente já acessou, para detectar troca de servidor (possível MITM) nas próximas conexões.",
+  "erradas": {
+   "B": "Usuários/chaves autorizados ficam em authorized_keys, no servidor.",
+   "C": "Logs de SSH ficam nos logs do sistema (ex.: auth.log), não no known_hosts.",
+   "D": "Não é lista de servidores disponíveis, só dos já acessados e suas chaves.",
+   "E": "Chaves privadas nunca vão no known_hosts; as do servidor ficam em /etc/ssh."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-47",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "DDoS = ataque de inundação (flood) de tráfego/requisições para esgotar recursos.",
+  "certa": "O DDoS inunda o alvo com tráfego vindo de muitas origens; é um ataque do tipo flood.",
+  "erradas": {
+   "A": "Backdoor é acesso oculto ao sistema.",
+   "C": "Phishing é engenharia social por isca.",
+   "D": "Spoofing é falsificar origem; pode ser usado no DDoS, mas não o define.",
+   "E": "Spyware é malware espião."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-48",
+  "topico": "criptografia-certificacao",
+  "regra": "Blowfish = cifra simétrica de bloco (64 bits) com chave variável (32 a 448 bits). MD5/SHA-2 = hash.",
+  "certa": "O Blowfish cifra blocos de 64 bits com chave de tamanho variável, de 32 a 448 bits.",
+  "erradas": {
+   "B": "Cramer-Shoup é esquema assimétrico.",
+   "C": "MD5 é função hash, não cifra.",
+   "D": "Paillier é criptossistema assimétrico.",
+   "E": "SHA-2 é família de hash."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-52",
+  "topico": "frameworks-seguranca",
+  "regra": "27001:2022: classificação da informação (5.12) = organizacional; criptografia e DLP = tecnológicos; NDA = pessoas; descarte de equipamentos = físico.",
+  "certa": "A classificação da informação é o controle 5.12, do tema organizacional.",
+  "erradas": {
+   "A": "Uso de criptografia (8.24) é tecnológico.",
+   "C": "Prevenção de vazamento de dados (8.12) é tecnológico.",
+   "D": "Acordo de confidencialidade (6.6) é de pessoas.",
+   "E": "Descarte ou reutilização de equipamentos (7.14) é físico."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-53",
+  "topico": "gestao-riscos",
+  "regra": "27005: determinar o nível de risco para TODOS os cenários de incidente relevantes; impacto pode ser qualitativo; fontes externas também entram.",
+  "certa": "A norma recomenda determinar o nível de risco para todos os cenários de incidentes relevantes. É a opção A.",
+  "erradas": {
+   "B": "Consequências temporárias também importam, não 'unicamente' as permanentes.",
+   "C": "O impacto pode ser expresso de forma qualitativa ou quantitativa.",
+   "D": "Modificar, reter e compartilhar são opções de tratamento a considerar, não a evitar.",
+   "E": "Riscos de fontes fora do controle da organização também devem ser identificados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-76",
+  "topico": "fundamentos-seguranca",
+  "regra": "Proteção proporcional à importância/sensibilidade da informação = classificação da informação.",
+  "certa": "A classificação da informação existe para assegurar que a informação receba nível adequado de proteção, conforme sua importância. É a opção B.",
+  "erradas": {
+   "A": "Controle de acesso limita quem acessa; não define o nível de proteção pela importância.",
+   "C": "Responsabilidade pelos ativos trata de inventário e proprietários.",
+   "D": "Gerenciamento de acesso do usuário trata de provisionar e revogar acessos.",
+   "E": "Conformidade legal trata de cumprir leis e contratos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-79",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Site legítimo resolvendo para IP desconhecido com página idêntica = spoofing (DNS spoofing/pharming).",
+  "certa": "Os usuários chegam a uma página com aparência correta, mas em IP desconhecido: houve falsificação da resolução/identidade do site, um ataque de spoofing.",
+  "erradas": {
+   "A": "Backdoor é acesso oculto a um sistema; não redireciona usuários.",
+   "B": "Negação de serviço deixaria o site indisponível, não redirecionado.",
+   "C": "Ransomware cifra dados e pede resgate.",
+   "D": "Cavalo de Troia é malware disfarçado; não explica o redirecionamento de IP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-29",
+  "topico": "seguranca-web",
+  "regra": "Usuário executando ações além do que suas permissões permitem (GET → POST) = Broken Access Control.",
+  "certa": "João tinha permissão só para GET e conseguiu executar POST: falha de autorização, categoria Broken Access Control (A01:2021).",
+  "erradas": {
+   "A": "Não houve injeção de comandos ou dados maliciosos.",
+   "C": "Não houve adulteração de software, atualização ou dados serializados.",
+   "D": "Não se citam componentes desatualizados.",
+   "E": "João autenticou-se legitimamente; a falha foi de autorização."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-56",
+  "topico": "criptografia-certificacao",
+  "regra": "Para só o destinatário ler, cifre com a chave PÚBLICA do destinatário; assinatura é com a privada do remetente.",
+  "certa": "K e AD(M) devem ser lidos só por Bráulio; por isso Ana cifra com a chave pública de Bráulio, e apenas a privada dele decifra.",
+  "erradas": {
+   "A": "Ana não tem a chave privada de Bráulio.",
+   "B": "Cifrar com a privada de Ana permite que qualquer um decifre com a pública dela; não há sigilo.",
+   "C": "A pública de Ana só seria decifrada pela privada de Ana, não por Bráulio.",
+   "E": "Cifrar K com a própria chave secreta não permite a Bráulio decifrá-la."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-57",
+  "topico": "politica-normas-gsi",
+  "regra": "27001:2013 A.9.4 (controle de acesso ao sistema e à aplicação) inclui o sistema de gerenciamento de senhas (A.9.4.3).",
+  "certa": "O controle 'sistema de gerenciamento de senha', interativo e que assegura senhas de qualidade, pertence ao objetivo A.9.4, controle de acesso ao sistema e à aplicação.",
+  "erradas": {
+   "A": "A.9.1 trata da política de controle de acesso.",
+   "C": "A.8.1 trata de inventário e proprietários de ativos.",
+   "D": "A.7 trata de RH.",
+   "E": "A.9.2 trata de registro, provisionamento e revisão de acessos de usuários."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-33",
+  "topico": "seguranca-redes",
+  "regra": "CCMP (WPA2) = AES em modo CTR para sigilo + CBC-MAC para integridade, bloco e chave de 128 bits.",
+  "certa": "O CCMP usa AES com bloco e chave de 128 bits; o CBC-MAC (encadeamento de blocos) garante a integridade. É a opção A.",
+  "erradas": {
+   "B": "XOR com fluxo de cifra descreve RC4/TKIP, não CCMP.",
+   "C": "CRC-32 (ICV) é do WEP.",
+   "D": "CCMP não usa 3DES.",
+   "E": "CCMP não usa DES nem ECB."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-36",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Enganar a pessoa para obter informações (telefonema, pretexto) = engenharia social.",
+  "certa": "O falso funcionário usou um pretexto (pesquisa sanitária) para manipular Marina e obter dados: engenharia social.",
+  "erradas": {
+   "A": "Poisoning é envenenar cache/tabelas (DNS, ARP).",
+   "B": "Flooding é inundar com tráfego.",
+   "D": "Não houve oferta de vantagem; foi enganação.",
+   "E": "Sniffer captura tráfego de rede."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-37",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Malware instalado que dá controle oculto da máquina ao invasor: aqui a banca aponta rootkit.",
+  "certa": "O software instalado deu ao criminoso controle do computador de forma oculta. Entre as opções, só o rootkit é malware que permite controlar e esconder a presença do invasor.",
+  "erradas": {
+   "A": "Phishing foi o e-mail-isca, não o software instalado.",
+   "B": "DoS é ataque de indisponibilidade.",
+   "C": "Ransomware cifra dados e pede resgate, não descrito.",
+   "E": "Sandbox é ambiente isolado de análise, não malware."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-38",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "STRIDE: Spoofing→autenticidade; Tampering→integridade; Repudiation→não repúdio; Information disclosure→confidencialidade; DoS→disponibilidade; Elevation→autorização.",
+  "certa": "No STRIDE, Information Disclosure (vazamento de informação) é a ameaça contra a confidencialidade.",
+  "erradas": {
+   "A": "Spoofing viola a autenticidade.",
+   "B": "Tampering viola a integridade.",
+   "C": "Repudiation viola o não repúdio.",
+   "E": "Elevation of privilege viola a autorização."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-39",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Software automático testando senhas até achar = força bruta; senha forte é a defesa.",
+  "certa": "Ferramentas automáticas que testam combinações para descobrir senhas fracas realizam ataque de força bruta.",
+  "erradas": {
+   "A": "MITM intercepta a comunicação.",
+   "C": "Backdoor é acesso oculto.",
+   "D": "Session hijacking rouba sessão já autenticada.",
+   "E": "XSS injeta script em páginas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-40",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Fuzzing = enviar grande volume de entradas variadas/malformadas e observar falhas.",
+  "certa": "O fuzzing insere muitos dados, em formatos e intervalos diferentes, e verifica como o programa reage (travamentos, erros), revelando vulnerabilidades.",
+  "erradas": {
+   "B": "Adaptar vulnerabilidades antigas não é fuzzing.",
+   "C": "Roubar identidade de desenvolvedor é engenharia social.",
+   "D": "Enganar roteador é spoofing.",
+   "E": "Enviar código por porta aberta é exploração, não fuzzing."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-41",
+  "topico": "frameworks-seguranca",
+  "regra": "Persistência (MITRE ATT&CK) = manter acesso: criar conta, tarefa agendada etc. ADS e packing = evasão.",
+  "certa": "Criar uma conta permite ao invasor voltar ao sistema mesmo após reinícios ou troca de senhas; é técnica clássica de persistência.",
+  "erradas": {
+   "B": "ADS serve para esconder dados (evasão de defesa).",
+   "C": "Exploit é usado para acesso inicial/execução.",
+   "D": "Packing ofusca o binário (evasão de defesa).",
+   "E": "Codificar dados é para comando e controle ou exfiltração."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-42",
+  "topico": "seguranca-web",
+  "regra": "' or '1'='1 em campo de login = SQL injection para burlar a autenticação (condição sempre verdadeira).",
+  "certa": "O payload ' or '1'='1 com comentário /* torna a condição do WHERE sempre verdadeira, permitindo logar sem senha válida: SQL injection para bypass do login.",
+  "erradas": {
+   "A": "Não há tags HTML; é sintaxe SQL.",
+   "C": "O objetivo de 'or 1=1' é validar o login, não gerar erro.",
+   "D": "Não há comandos de sistema operacional.",
+   "E": "Não é command injection, e o objetivo não é gerar erro."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-43",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Google dorks: site: limita ao domínio; inurl: URL; intitle: título; link: links.",
+  "certa": "O operador site:tjdft.jus.br restringe os resultados a páginas dentro desse domínio e subdomínios.",
+  "erradas": {
+   "A": "Páginas com link para o domínio eram buscadas por 'link:'.",
+   "B": "Termo na URL é 'inurl:'.",
+   "C": "site: não busca e-mails.",
+   "D": "Título é 'intitle:'."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-44",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Rainbow table = tabela pré-computada de hash→senha; muito eficaz contra hashes sem salt.",
+  "certa": "Com hashes de senhas em mãos, a rainbow table busca senhas em tabelas pré-computadas, mais rápida que testar tudo do zero.",
+  "erradas": {
+   "A": "Pass the hash reusa o hash para autenticar, sem descobrir a senha.",
+   "C": "Força bruta funciona, mas é mais lenta que a tabela pré-computada.",
+   "D": "Hashcat é ferramenta, não tipo de ataque.",
+   "E": "Password spraying testa poucas senhas em muitas contas online."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-45",
+  "topico": "continuidade-backup",
+  "regra": "Diferencial = alterados desde o último COMPLETO; incremental = desde o último backup de qualquer tipo.",
+  "certa": "Cópias diárias dos dados alterados em relação ao último backup completo definem o backup diferencial.",
+  "erradas": {
+   "A": "Imagem da VM copia a máquina inteira, não só o alterado na pasta.",
+   "C": "Completo copia tudo, alterado ou não.",
+   "D": "Incremental toma como base o último backup de qualquer tipo, não o completo.",
+   "E": "Offline refere-se a mídia desconectada, não ao critério de cópia."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-46",
+  "topico": "continuidade-backup",
+  "regra": "BIA: medir impactos no tempo e fixar o período máximo tolerável de disrupção (MTPD) e prioridades. Estratégia e resposta vêm depois.",
+  "certa": "Na análise de impacto no negócio, identifica-se o período máximo tolerável de disrupção de cada atividade. É a opção D.",
+  "erradas": {
+   "A": "A BIA deve considerar dependências, inclusive fornecedores.",
+   "B": "Definir requisitos para continuar e recuperar é etapa de estratégias/soluções de continuidade.",
+   "C": "Estrutura de resposta e comunicação é dos planos de continuidade.",
+   "E": "Prazos são definidos por atividade conforme o impacto, não um prazo padrão."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-47",
+  "topico": "tratamento-incidentes",
+  "regra": "NC 05: ETIR central + ETIRs distribuídas subordinadas, com a central falando com o CTIR Gov = modelo combinado/misto.",
+  "certa": "Uma ETIR central define estratégias e fala com o CTIR Gov, e as ETIRs regionais executam e reportam a ela: é o modelo 4, combinado ou misto.",
+  "erradas": {
+   "A": "Modelo 1 usa a equipe de TI, sem ETIR dedicada.",
+   "B": "Centralizado tem uma única ETIR, sem secundárias.",
+   "C": "Descentralizado tem equipes espalhadas sem ETIR central coordenando.",
+   "E": "A NC 05 não tem modelo 5 'distribuído'; o modelo 3 já é descentralizado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-49",
+  "topico": "solucoes-seguranca",
+  "regra": "RFC 5424: 3 camadas (conteúdo, aplicação, transporte), transporte independente, severidades 0–7, originador pode enviar a vários coletores.",
+  "certa": "A RFC 5424 permite que um originador envie mensagens a mais de um coletor. É a opção C.",
+  "erradas": {
+   "A": "São três camadas: conteúdo, aplicação e transporte.",
+   "B": "A RFC 5424 não fixa o TCP; o transporte é separado (UDP é o mínimo previsto).",
+   "D": "Originador, relay e coletor podem estar no mesmo equipamento.",
+   "E": "Syslog tem 8 níveis de severidade (0 a 7)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-51",
+  "topico": "fundamentos-seguranca",
+  "regra": "AppArmor e SELinux usam LSM e implementam MAC (obrigatório); KPTI mitiga Meltdown.",
+  "certa": "Só III está certa para a banca: o KPTI isola as tabelas de páginas do kernel e mitiga a exploração do Meltdown (a banca incluiu Spectre). I e II são falsas.",
+  "erradas": {
+   "A": "I é falsa: AppArmor usa o framework LSM.",
+   "B": "II é falsa: com SELinux o controle passa a ser mandatório (MAC), não só discricionário.",
+   "D": "I e II são falsas.",
+   "E": "I é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-52",
+  "topico": "seguranca-web",
+  "regra": "Clickjacking se evita impedindo que a página seja carregada em iframe: X-Frame-Options (ou CSP frame-ancestors).",
+  "certa": "O cabeçalho X-Frame-Options (DENY/SAMEORIGIN) impede que outro site carregue a página em frame invisível, base do clickjacking.",
+  "erradas": {
+   "A": "Expect-CT trata de transparência de certificados.",
+   "C": "HSTS força HTTPS, sem relação com frames.",
+   "D": "Secure faz o cookie trafegar só por HTTPS.",
+   "E": "X-XSS-Protection é filtro (obsoleto) contra XSS refletido."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-55",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Keylogger (teclas) e screenlogger (telas) são tipos de spyware.",
+  "certa": "Keylogger e screenlogger capturam o que o usuário digita ou vê e enviam ao atacante; são formas de spyware.",
+  "erradas": {
+   "A": "Worm se autopropaga pela rede.",
+   "C": "Botnet é rede de máquinas controladas.",
+   "D": "Zumbi é máquina comprometida em botnet.",
+   "E": "RAT dá controle remoto; keylogger e screenlogger são classificados como spyware."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-33",
+  "topico": "fundamentos-seguranca",
+  "regra": "Provar que alguém realizou a ação e impedir que negue = irretratabilidade (não repúdio).",
+  "certa": "Lucas negou as operações; a corretora usou registros de auditoria e garantia de identidade para provar a autoria. Isso é irretratabilidade.",
+  "erradas": {
+   "A": "Confidencialidade é sigilo.",
+   "B": "Autenticidade confirma a identidade, mas o foco aqui é impedir a negação da autoria.",
+   "C": "Integridade é não alteração dos dados.",
+   "D": "Disponibilidade é acesso quando necessário."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-34",
+  "topico": "criptografia-certificacao",
+  "regra": "AES: bloco de 128 bits em matriz 4x4 (state); chaves de 128/192/256 bits com 10/12/14 rodadas.",
+  "certa": "O AES organiza o bloco em matriz quadrada (state), aceita chaves de tamanhos diferentes, e o número de rodadas depende da chave (10, 12 ou 14).",
+  "erradas": {
+   "A": "RSA é assimétrico, sem blocos em matriz nem rodadas.",
+   "C": "DES tem chave fixa de 56 bits e 16 rodadas Feistel.",
+   "D": "3DES não usa matriz quadrada, e suas rodadas não variam com a chave.",
+   "E": "ElGamal é assimétrico."
+  },
+  "discutivel": false
+ }
+]

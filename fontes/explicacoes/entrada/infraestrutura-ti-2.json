@@ -1,0 +1,2534 @@
+[
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-60",
+  "topicos": [
+   {
+    "id": "sistemas-operacionais-arquitetura",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Zeferino está trabalhando em um sistema operacional que necessita de melhorias em seu algoritmo de escalonamento e nas primitivas de sincronização para otimizar o processamento de tarefas em um ambiente de múltiplos processadores. Visando à otimização do sistema em questão, a abordagem que deve ser adotada é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "implementar o algoritmo de escalonamento Round-Robin com quantuns fixos para todos os processos, independentemente de suas prioridades;"
+   },
+   {
+    "letra": "B",
+    "texto": "utilizar semáforos binários para todas as operações de sincronização, aplicando o mesmo valor de inicialização para todos os semáforos;"
+   },
+   {
+    "letra": "C",
+    "texto": "utilizar o algoritmo de escalonamento de Múltiplas Filas com Feedback, ajustando dinamicamente as prioridades dos processos baseado em suas características de execução;"
+   },
+   {
+    "letra": "D",
+    "texto": "implementar um único lock global para gerenciar o acesso a todas as seções críticas, independentemente de sua relevância ou frequência de acesso;"
+   },
+   {
+    "letra": "E",
+    "texto": "priorizar a implementação de algoritmos de escalonamento baseados exclusivamente em prioridades fixas, sem considerar a possibilidade de inversão de prioridades."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-49",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um cenário em que o analista Ken enfrenta o desafio de implementar protocolos de segurança para a transmissão de dados confidenciais em uma organização internacional, ele precisa escolher a opção que descreve a função e aplicação do protocolo SSL (Secure Sockets Layer) no contexto de HTTPS, FTPS e SFTP. Considerando as características e funcionalidades desses protocolos, Ken deve optar por:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SSL, um protocolo de camada de aplicação que facilita a criptografia de páginas da web estáticas, tornando o HTTPS ineficaz para conteúdo dinâmico;"
+   },
+   {
+    "letra": "B",
+    "texto": "FTPS, que utiliza SSL para criptografar apenas os comandos de login, deixando a transferência de arquivos em si desprotegida;"
+   },
+   {
+    "letra": "C",
+    "texto": "SFTP, uma extensão do protocolo Secure Shell (SSH) que não utiliza SSL ou TLS para a criptografia de dados, dependendo exclusivamente de algoritmos de compressão para segurança;"
+   },
+   {
+    "letra": "D",
+    "texto": "HTTPS, uma combinação de HTTP e SSL/TLS que assegura a criptografia de dados entre o navegador do usuário e o servidor web, sendo adequado tanto para conteúdo estático quanto dinâmico;"
+   },
+   {
+    "letra": "E",
+    "texto": "SSL, que foi projetado exclusivamente para o envio seguro de e-mails, tornando-se incompatível com protocolos como HTTPS, FTPS e SFTP."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-53",
+  "topicos": [
+   {
+    "id": "storage-das-nas-san",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um ambiente de alta disponibilidade e escalabilidade, o analista Joabe precisa escolher o sistema de armazenamento para uma aplicação que demanda acesso rápido aos dados, tolerância a falhas e capacidade de escalar horizontalmente. Nesse contexto, Joabe deve optar pelo(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "utilização exclusiva de discos rígidos externos USB conectados em série para garantir a escalabilidade;"
+   },
+   {
+    "letra": "B",
+    "texto": "implementação de fitas magnéticas como solução principal de armazenamento, devido à sua durabilidade e baixo custo;"
+   },
+   {
+    "letra": "C",
+    "texto": "adoção de um sistema RAID 0 com dois discos para maximizar a tolerância a falhas;"
+   },
+   {
+    "letra": "D",
+    "texto": "emprego de armazenamento em nuvem com serviços que ofereçam elasticidade, durabilidade e disponibilidade de dados;"
+   },
+   {
+    "letra": "E",
+    "texto": "configuração de um array de disquetes em paralelo, visando a aumentar a velocidade de acesso e a capacidade de armazenamento."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-15",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Comissão de Valores Mobiliários (CVM) está com um processo licitatório para a aquisição de um Exadata (máquina para uso exclusivo de banco de dados Oracle). Como requisito de segurança, os dados devem estar em uma máquina exclusiva para a CVM. Outro tópico do edital é que a responsabilidade pela infraestrutura continuará com a Oracle, com a CVM no controle do equipamento. Ao término do processo, a CVM fará um contrato de modelo de implantação de nuvem do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pública;"
+   },
+   {
+    "letra": "B",
+    "texto": "privada;"
+   },
+   {
+    "letra": "C",
+    "texto": "comunitária;"
+   },
+   {
+    "letra": "D",
+    "texto": "híbrida;"
+   },
+   {
+    "letra": "E",
+    "texto": "infraestrutura como serviço."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-16",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a situação descrita no texto 1, o tipo de serviço em nuvem ofertado pelo órgão público aos seus clientes internos é o:",
+  "textoBase": "Texto 1\n\nUm órgão público contratou uma solução de computação em nuvem que fica hospedada em seu datacenter para uso exclusivo do órgão. A gerência do hardware é realizada pela empresa contratada. A equipe do órgão é responsável pela gerência do Sistema Gerenciador de Banco de Dados (SGBD) utilizado e pelas tarefas de criação e gestão das bases de dados. Internamente será ofertado o provisionamento de bancos de dados para sistemas corporativos dos clientes internos do órgão.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "IaaS;"
+   },
+   {
+    "letra": "B",
+    "texto": "DaaS;"
+   },
+   {
+    "letra": "C",
+    "texto": "SaaS;"
+   },
+   {
+    "letra": "D",
+    "texto": "PaaS;"
+   },
+   {
+    "letra": "E",
+    "texto": "NaaS."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-17",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a situação descrita no texto 1, a nuvem contratada pelo órgão público é do tipo:",
+  "textoBase": "Texto 1\n\nUm órgão público contratou uma solução de computação em nuvem que fica hospedada em seu datacenter para uso exclusivo do órgão. A gerência do hardware é realizada pela empresa contratada. A equipe do órgão é responsável pela gerência do Sistema Gerenciador de Banco de Dados (SGBD) utilizado e pelas tarefas de criação e gestão das bases de dados. Internamente será ofertado o provisionamento de bancos de dados para sistemas corporativos dos clientes internos do órgão.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "privada;"
+   },
+   {
+    "letra": "B",
+    "texto": "híbrida;"
+   },
+   {
+    "letra": "C",
+    "texto": "on premisse;"
+   },
+   {
+    "letra": "D",
+    "texto": "pública;"
+   },
+   {
+    "letra": "E",
+    "texto": "edge."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-18",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão público contratou serviço de um provedor de computação em nuvem pública no modelo SaaS (Software as a Service), mas, por ter dados sigilosos, contratou também uma solução de nuvem privada para manipulá-los, em consonância com a LGPD (Lei Geral de Proteção de Dados). Os requisitos tecnológicos para ambas as soluções são iguais, porém o órgão possui apenas uma conexão com a internet para intercambiar informações entre as soluções contratadas. Uma vantagem da nuvem privada em relação à nuvem pública contratada é o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "menor demanda de profissionais do órgão para administrar a solução;"
+   },
+   {
+    "letra": "B",
+    "texto": "maior controle na administração e configuração da infraestrutura;"
+   },
+   {
+    "letra": "C",
+    "texto": "maior confiabilidade devido ao maior número de provedores de infraestrutura de comunicação;"
+   },
+   {
+    "letra": "D",
+    "texto": "maior desempenho devido às configurações dos equipamentos tecnológicos;"
+   },
+   {
+    "letra": "E",
+    "texto": "maior elasticidade por causa da maior quantidade de equipamentos envolvidos na solução."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-24",
+  "topicos": [
+   {
+    "id": "puppet-ansible",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Micael está trabalhando em um projeto de automação de infraestrutura para uma grande empresa de tecnologia. Ele decidiu utilizar o Ansible para automatizar a implantação e configuração de servidores na nuvem, visando a melhorar a eficiência e a consistência dos ambientes de computação. Ao configurar seus playbooks no Ansible, ele se deparou com um desafio relacionado à melhor prática para garantir que os scripts sejam idempotentes e reutilizáveis em diferentes ambientes de nuvem. A melhor prática a ser adotada pelo analista Micael é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "utilizar comandos shell e scripts personalizados dentro dos playbooks para instalação de pacotes e serviços;"
+   },
+   {
+    "letra": "B",
+    "texto": "utilizar hardcoding de senhas e chaves de API diretamente nos playbooks do Ansible;"
+   },
+   {
+    "letra": "C",
+    "texto": "evitar o uso de variáveis e templates para configurar os serviços, optando por valores fixos nos playbooks;"
+   },
+   {
+    "letra": "D",
+    "texto": "utilizar módulos específicos de provedores de nuvem para criar e gerenciar recursos, evitando a abstração;"
+   },
+   {
+    "letra": "E",
+    "texto": "empregar roles e variáveis para modularizar os playbooks, facilitando a reutilização e a customização em diferentes ambientes."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-26",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao abordar a configuração de um Tenant no Office 365 para uma organização internacional, o analista Aaron enfatiza a importância de adaptar o ambiente às normativas e exigências locais de cada região de forma direta e eficaz. Nesse contexto, a medida que assegura a conformidade e atende às necessidades específicas de cada localidade é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estabelecer a mesma zona horária para todos os usuários;"
+   },
+   {
+    "letra": "B",
+    "texto": "adotar um único idioma para toda a organização;"
+   },
+   {
+    "letra": "C",
+    "texto": "definir políticas de retenção de dados específicas por região;"
+   },
+   {
+    "letra": "D",
+    "texto": "restringir o acesso aos aplicativos do Office conforme a localização;"
+   },
+   {
+    "letra": "E",
+    "texto": "conceder licenças de usuário com base em um único país."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-27",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Iniciando a configuração de um Tenant no Office 365, a analista Ana Clara destaca uma etapa crucial para habilitar o uso dos serviços pela organização. Nesse contexto, a ação essencial para que Ana Clara comece a utilizar os serviços do Office 365 é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estabelecer um servidor local de Active Directory;"
+   },
+   {
+    "letra": "B",
+    "texto": "criar ao menos um usuário administrador;"
+   },
+   {
+    "letra": "C",
+    "texto": "executar a instalação local de todos os aplicativos do Office;"
+   },
+   {
+    "letra": "D",
+    "texto": "adquirir um certificado SSL;"
+   },
+   {
+    "letra": "E",
+    "texto": "implementar uma VPN."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-28",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.75
+   }
+  ],
+  "comando": null,
+  "enunciado": "Andrew, um analista, foi contratado por uma empresa de contabilidade de médio porte, com 50 funcionários, para solucionar problemas com seu sistema de e-mail baseado em servidor local. Devido ao crescimento da empresa e ao aumento do volume de comunicações, o sistema se tornou insuficiente, apresentando falta de espaço de armazenamento, dificuldades de acesso remoto e vulnerabilidades de segurança. Para modernizar sua infraestrutura de comunicação, a empresa optou por migrar para uma solução de hospedagem de e-mail na nuvem. Nesse contexto, o objetivo de Andrew ao escolher a solução de hospedagem de e-mail na nuvem foi:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "impedir a possibilidade de recuperação de dados em caso de desastres;"
+   },
+   {
+    "letra": "B",
+    "texto": "implementar redundância integrada, o que permitiu a restauração rápida e eficiente dos dados perdidos;"
+   },
+   {
+    "letra": "C",
+    "texto": "instituir protocolos de backups manuais regulares, apesar da infraestrutura de nuvem já em uso;"
+   },
+   {
+    "letra": "D",
+    "texto": "prolongar deliberadamente o processo de recuperação de dados para testar a resiliência organizacional;"
+   },
+   {
+    "letra": "E",
+    "texto": "restringir o acesso aos dados recuperados a locais específicos, visando a aumentar a segurança pós-recuperação."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-29",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para implementar uma solução eficaz na empresa onde trabalha, o analista Ted precisa escolher a melhor definição para serviços de e-mail na nuvem. Um serviço de e-mail na nuvem pode ser corretamente descrito como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "uma plataforma que oferece singularmente armazenamento de e-mails em servidores remotos, acessíveis apenas pela equipe de TI da empresa;"
+   },
+   {
+    "letra": "B",
+    "texto": "um serviço que permite o envio e recebimento de e-mails usando servidores locais, garantindo maior segurança e controle sobre os dados;"
+   },
+   {
+    "letra": "C",
+    "texto": "uma solução baseada na Internet que proporciona a empresas e indivíduos a capacidade de enviar, receber, armazenar e gerenciar e-mails, sem a necessidade de manter a infraestrutura de servidores de e-mail internamente;"
+   },
+   {
+    "letra": "D",
+    "texto": "um tipo de serviço de e-mail que criptografa automaticamente todas as mensagens enviadas e recebidas, tornando-o exclusivo para comunicações governamentais;"
+   },
+   {
+    "letra": "E",
+    "texto": "uma ferramenta que converte e-mails recebidos em mensagens de texto SMS, facilitando o acesso rápido à comunicação sem a necessidade de Internet."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-31",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "O LDAP é utilizado como base de autenticação para vários sistemas de uma organização. Para aumentar a disponibilidade, foi criada uma estrutura com dois servidores master que replicam os dados entre si (master x master ou multimaster) e replicam os dados para 2 servidores slaves (master x slave). Foi utilizada a versão 2.4 do OpenLdap. Sobre a replicação dos dados no LDAP, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os clientes LDAP podem consumir os dados em todos os servidores (master e slave);"
+   },
+   {
+    "letra": "B",
+    "texto": "durante a replicação master x master, ambos os servidores se comportam como fornecedores dos dados simultaneamente;"
+   },
+   {
+    "letra": "C",
+    "texto": "a replicação multimaster permite o balanceamento de carga entre os servidores;"
+   },
+   {
+    "letra": "D",
+    "texto": "na replicação master x slave, os servidores slaves aceitam operações de leitura e escrita;"
+   },
+   {
+    "letra": "E",
+    "texto": "na replicação master x slave, o servidor slave pode ser tornar master, em caso de indisponibilidade do servidor master."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-32",
+  "topicos": [
+   {
+    "id": "storage-das-nas-san",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão adquiriu um novo sistema de circuito fechado de TV (CFTV) para armazenar as imagens das câmeras de monitoramento de seu datacenter. O CFTV é composto por 32 câmeras IP, um servidor e um storage DAS, dedicados ao processamento e armazenamento das imagens. Sobre o storage DAS, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é acessível por meio de um servidor via conexão SCSI ou USB;"
+   },
+   {
+    "letra": "B",
+    "texto": "possui sistema operacional próprio, operando como uma unidade de armazenamento em rede autônoma;"
+   },
+   {
+    "letra": "C",
+    "texto": "pode ser conectado a uma rede por meio de switches ethernet;"
+   },
+   {
+    "letra": "D",
+    "texto": "pode ser conectado a uma rede SAN via fabric switches;"
+   },
+   {
+    "letra": "E",
+    "texto": "precisa de zoneamento para que o servidor acesse o storage."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-34",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão implementou o Zabbix para monitoramento de sua infraestrutura crítica de Tecnologia da Informação (TI). Para incrementar a segurança, foi implementada criptografia usando o Protocolo Transport Layer Security (TLS) v.1.3 na comunicação entre os seus componentes. A criptografia implementada no Zabbix pela equipe de TI permite:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "armazenar as chaves privadas criptografadas em arquivos legíveis pelos componentes do Zabbix durante a inicialização;"
+   },
+   {
+    "letra": "B",
+    "texto": "proteger as comunicações entre o servidor web rodando o frontend Zabbix e a web do usuário navegador;"
+   },
+   {
+    "letra": "C",
+    "texto": "usar diferentes configurações de criptografia nos servidores (proxy) para diferentes anfitriões;"
+   },
+   {
+    "letra": "D",
+    "texto": "abrir uma conexão criptografada com um handshake TLS completo, implementando cache de sessão e tickets;"
+   },
+   {
+    "letra": "E",
+    "texto": "realizar a descoberta de rede de ativos com criptografia ativada."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-35",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Camila trabalha na empresa Z, que presta serviços para a Comissão de Valores Mobiliários (CVM). Na busca por uma solução que faça a orquestração de contêineres para automatizar a implantação, dimensionamento e gerenciamento de aplicativos, a CVM escolheu o Kubernetes. De forma a implantar um cluster kubernetes completo e funcional, alguns componentes precisam ser implementados. Trabalhando na camada de gerenciamento e observando os Pods recém-criados e que ainda não foram atribuídos a um nó, Camila seleciona um nó para executá-los. Camila está trabalhando no componente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "kube-controller-manager;"
+   },
+   {
+    "letra": "B",
+    "texto": "kube-apiserver;"
+   },
+   {
+    "letra": "C",
+    "texto": "etcd;"
+   },
+   {
+    "letra": "D",
+    "texto": "kube-scheduler;"
+   },
+   {
+    "letra": "E",
+    "texto": "cloud-controller-manager."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-36",
+  "topicos": [
+   {
+    "id": "windows-server-servicos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Renata está buscando uma solução para seu negócio de Tecnologia da Informação de forma a ter informações rápidas, de fácil atualização, alta disponibilidade e principalmente muita segurança. Após um estudo de mercado, ela entendeu que o Active Directory pode oferecer todos esses atributos. Com o objetivo de permitir o acesso com segurança usando apenas um conjunto de credenciais, Renata está habilitando o single sign on. Para essa habilitação, Renata deverá atuar no seguinte elemento do Active Directory:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Active Directory Domain Services (ADDS);"
+   },
+   {
+    "letra": "B",
+    "texto": "Active Diretory Certificate Services (ADCS);"
+   },
+   {
+    "letra": "C",
+    "texto": "Active Directory Federation Services (ADFS);"
+   },
+   {
+    "letra": "D",
+    "texto": "Active Directory Lightweight Directry Services (ADLDS);"
+   },
+   {
+    "letra": "E",
+    "texto": "Active Directory Rights Management Services (ADRMS)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-39",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria está trabalhando em um contador de desempenho para sua empresa de forma que ele gere relatórios de desempenho e informe caso se chegue a valores limites. Ela está executando essa atividade a partir de um aplicativo de Serviço Windows que escuta os dados do contador de desempenho, implanta o aplicativo e começa a coleta e a análise de dados. Maria fez uma configuração indicando o que deve acontecer quando o serviço continua o funcionamento normal depois de ter sido colocado em pausa. Para executar essa etapa, Maria fez uso do método:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "OnContinue;"
+   },
+   {
+    "letra": "B",
+    "texto": "OnCustomCommand;"
+   },
+   {
+    "letra": "C",
+    "texto": "OnPowerEvent;"
+   },
+   {
+    "letra": "D",
+    "texto": "OnPause;"
+   },
+   {
+    "letra": "E",
+    "texto": "OnStart."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-40",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.75
+   }
+  ],
+  "comando": null,
+  "enunciado": "Gomes foi contratado pela Comissão de Valores Mobiliários (CVM) para fazer uma alteração nas diretivas do servidor Apache da CVM. Ele solicitou uma modificação na pasta raiz indicando a partir de qual pasta do servidor os arquivos e pastas contidos na URL solicitada serão pesquisados. Desse modo, assumindo o caminho como /opt/www, se a URL solicitada for http://www.cvm.com/9.10/index.html, o arquivo index.html será procurado na pasta /opt/www/9.10. Gomes deverá alterar a configuração na diretiva:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DocumentRoot;"
+   },
+   {
+    "letra": "B",
+    "texto": "DirectoryIndex;"
+   },
+   {
+    "letra": "C",
+    "texto": "ServerRoot /etc/apache2;"
+   },
+   {
+    "letra": "D",
+    "texto": "MaxSpareServers;"
+   },
+   {
+    "letra": "E",
+    "texto": "UserDir public_html."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-9",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O cientista de dados Miguel decidiu buscar um serviço de nuvem que forneça recursos de computação sob demanda, tais como servidores, rede, armazenamento e outros, para construir seu ambiente de análise e exploração de dados, podendo incorporar sistemas operacionais e aplicativos. Para isso, Miguel deve contratar o serviço de nuvem:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DaaS;"
+   },
+   {
+    "letra": "B",
+    "texto": "FaaS;"
+   },
+   {
+    "letra": "C",
+    "texto": "IaaS;"
+   },
+   {
+    "letra": "D",
+    "texto": "PaaS;"
+   },
+   {
+    "letra": "E",
+    "texto": "SaaS."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-46",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um ambiente corporativo, uma empresa de e-commerce precisa garantir a segurança das transações realizadas por seus clientes através de seu site. Para isso, o site utiliza o protocolo HTTPS, que combina o protocolo HTTP com uma camada adicional de segurança. Assinale a opção que apresenta a diferença entre os protocolos SSL e TLS no contexto de sua aplicação em comunicações seguras via HTTPS.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O SSL é mais seguro que o TLS, pois utiliza um algoritmo de criptografia mais avançado."
+   },
+   {
+    "letra": "B",
+    "texto": "O TLS substitui o SSL, corrigindo vulnerabilidades encontradas nas versões anteriores do SSL e implementando melhorias de segurança."
+   },
+   {
+    "letra": "C",
+    "texto": "O TLS e o SSL são intercambiáveis, pois ambos oferecem o mesmo nível de segurança, com a única diferença sendo a compatibilidade de alguns navegadores."
+   },
+   {
+    "letra": "D",
+    "texto": "O HTTPS só funciona com o protocolo SSL, pois foi o primeiro protocolo desenvolvido para essa finalidade."
+   },
+   {
+    "letra": "E",
+    "texto": "O SSL e o TLS são usados conjuntamente para garantir um nível de segurança adicional em transações bancárias, sendo o SSL utilizado para a autenticação e o TLS para a criptografia dos dados."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-62",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa está montando uma arquitetura de nuvem, de modo que possa disponibilizar serviços para terceiros. No caso, a empresa está trabalhando com a configuração do back-end, cuidando dos seus componentes, cujas principais partes são",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "camada de virtualização, infraestrutura híbrida e sistema operacional."
+   },
+   {
+    "letra": "B",
+    "texto": "infraestrutura híbrida, interface com o usuário e tecnologia de acesso."
+   },
+   {
+    "letra": "C",
+    "texto": "hardware do data center, camada de virtualização e camada de aplicativos e serviços."
+   },
+   {
+    "letra": "D",
+    "texto": "hardware do data center, interface com o usuário e sistema operacional."
+   },
+   {
+    "letra": "E",
+    "texto": "hardware do data center, camada de aplicativos e serviços e tecnologia de acesso."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-64",
+  "topicos": [
+   {
+    "id": "iac-automacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma equipe de infraestrutura de nuvem está trabalhando em uma concepção de serviço em nuvem, na qual as informações de configuração da infraestrutura são armazenadas em arquivos padronizados, que podem ser lidos por softwares que mantêm o estado da infraestrutura. Esse mecanismo é o de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "distribuição de carga."
+   },
+   {
+    "letra": "B",
+    "texto": "escalonamento de serviço."
+   },
+   {
+    "letra": "C",
+    "texto": "infraestrutura como código."
+   },
+   {
+    "letra": "D",
+    "texto": "software como serviço."
+   },
+   {
+    "letra": "E",
+    "texto": "virtualização de software básico."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-65",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma agência de MarketPlace está utilizando os serviços disponíveis do Google Cloud. No caso, os administradores do ambiente de nuvem inserido no Google Cloud apagaram um projeto que foi criado e se encontrava ativo. O método da API usado para essa ação foi o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "projects.clean"
+   },
+   {
+    "letra": "B",
+    "texto": "projects.delete"
+   },
+   {
+    "letra": "C",
+    "texto": "projects.erase"
+   },
+   {
+    "letra": "D",
+    "texto": "projects.fade"
+   },
+   {
+    "letra": "E",
+    "texto": "projects.kill"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-66",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa de sistemas de informação deseja montar uma estrutura de nuvem privada no local. Nesse caso, significa que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a infraestrutura da nuvem será hospedada internamente no data center da empresa e gerenciada por sua equipe de TI."
+   },
+   {
+    "letra": "B",
+    "texto": "os recursos de nuvem pública serão de terceiros, inclusive com mando externo na operação de provedor de nuvem."
+   },
+   {
+    "letra": "C",
+    "texto": "os serviços de nuvem serão executados fora da empresa, em servidores de nuvem de um fornecedor terceirizado."
+   },
+   {
+    "letra": "D",
+    "texto": "todos os recursos e serviços da nuvem serão compartilhados entre vários clientes, de forma multilocatária."
+   },
+   {
+    "letra": "E",
+    "texto": "vai-se oferecer computadores da empresa, em um ambiente isolado, mas serão usados recursos compartilhados de infraestrutura de nuvem pública."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-67",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.75
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um administrador de ambiente de nuvem baseado no Microsoft Azure vai instalar uma ferramenta que é um terminal interativo, autenticado e acessível por navegadores, usado para o gerenciamento de recursos do Azure, permitindo maior flexibilidade de controle. Essa ferramenta do Azure é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cloud Explorer."
+   },
+   {
+    "letra": "B",
+    "texto": "Cloud Shell."
+   },
+   {
+    "letra": "C",
+    "texto": "Portal Azure."
+   },
+   {
+    "letra": "D",
+    "texto": "PowerShell Unix."
+   },
+   {
+    "letra": "E",
+    "texto": "Resource Manager CLI."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-68",
+  "topicos": [
+   {
+    "id": "iac-automacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um grupo de desenvolvedores de sistemas de nuvem deseja utilizar um framework de desenvolvimento de software do AWS (Amazon Web Services) para definir a infraestrutura na nuvem em código e provisioná-la por meio do AWS CloudFormation. Esse framework AWS possui a sigla",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "APINF"
+   },
+   {
+    "letra": "B",
+    "texto": "APPR"
+   },
+   {
+    "letra": "C",
+    "texto": "CDK"
+   },
+   {
+    "letra": "D",
+    "texto": "SCS"
+   },
+   {
+    "letra": "E",
+    "texto": "WARC"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-70",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma equipe de implantação de serviços em nuvem está utilizando o Microsoft Azure para implantar serviços de nuvem para uma empresa pública. No momento, eles estão organizando o que se chama no Azure de Grupo de Recursos, que é um",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "banco de dados que funciona como um repositório distribuído dos serviços configurados pelo Azure."
+   },
+   {
+    "letra": "B",
+    "texto": "um contêiner lógico que associa vários recursos para que possam ser gerenciados como uma única entidade, com base no ciclo de vida e na segurança."
+   },
+   {
+    "letra": "C",
+    "texto": "conjunto de aplicações que automatizam a tomada de decisões dentro dos serviços distribuídos pela plataforma."
+   },
+   {
+    "letra": "D",
+    "texto": "elemento associado aos mecanismos de governança dos dados controlados pela plataforma Azure."
+   },
+   {
+    "letra": "E",
+    "texto": "conjunto de máquinas físicas vistas como uma entidade virtual no sistema do Azure."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-73",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Lucas está instalando no MPU a ferramenta Rancher, com o objetivo de facilitar o gerenciamento de contêineres. A fim de escolher a distribuição do Kubernetes que o Rancher irá operar, Lucas estabeleceu as seguintes condições: a distribuição escolhida deve ser compatível com o Rancher, não deve depender de nuvens externas e não deve depender do Docker como runtime de contêineres. Diante dessas condições, o analista deve escolher, entre as distribuições do Kubernetes:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "EKS e K3s;"
+   },
+   {
+    "letra": "B",
+    "texto": "RKE2 e K3s;"
+   },
+   {
+    "letra": "C",
+    "texto": "RKE1 e K3s;"
+   },
+   {
+    "letra": "D",
+    "texto": "RKE1 e EKS;"
+   },
+   {
+    "letra": "E",
+    "texto": "RKE1 e RKE2."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-50",
+  "topicos": [
+   {
+    "id": "storage-das-nas-san",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "João é consultor de uma empresa de armazenamento de dados e foi contratado pela empresa X para buscar a solução mais adequada. João então elaborou um relatório com os requisitos. A empresa X possui um servidor dedicado e um data center. Esse servidor dedicado exige um controle direto sobre o armazenamento e a segurança dos dados, com acesso à camada de hardware do dispositivo. Entretanto, o data center busca uma solução em um sistema especializado especificamente para block storage, com recursos como capturas instantâneas, provisionamento fino e data replication. Com base no relatório de João, a empresa X implementará um storage, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "virtual e físico;"
+   },
+   {
+    "letra": "B",
+    "texto": "definido por software e físico;"
+   },
+   {
+    "letra": "C",
+    "texto": "físico e físico;"
+   },
+   {
+    "letra": "D",
+    "texto": "virtual e definido por software;"
+   },
+   {
+    "letra": "E",
+    "texto": "físico e definido por software."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-52",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Amanda trabalha em uma empresa de desenvolvimento de aplicações que faz uso de Docker na elaboração de seus projetos. Ela identificou alguns erros na aplicação e precisará executar alguns comandos para corrigir o problema. Inicialmente deverá listar os dockers em execução. Após isso, deverá executar alguns comandos em um Docker listado e reiniciá-lo. A alternativa que indica os comandos Docker a serem executados por Amanda na ordem correta é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ps, exec, stop, start;"
+   },
+   {
+    "letra": "B",
+    "texto": "ps, pull, pause, init;"
+   },
+   {
+    "letra": "C",
+    "texto": "network, ls, exec, restart;"
+   },
+   {
+    "letra": "D",
+    "texto": "ls, pull, stop, restart;"
+   },
+   {
+    "letra": "E",
+    "texto": "ps, exec, pause, start."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-67",
+  "topicos": [
+   {
+    "id": "windows-server-servicos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Ministério Público da União (MPU) está substituindo o sistema operacional Ubuntu de suas estações de trabalho pelo Windows. Para manter as estações de trabalho atualizadas, em conjunto, está sendo implementado um servidor WSUS para gerenciar e distribuir as atualizações. O Departamento de Suporte está na segunda etapa, chamada de configuração do WSUS, e está trabalhando na atividade de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "instalação da função de servidor do WSUS;"
+   },
+   {
+    "letra": "B",
+    "texto": "escolha de uma abordagem para atribuir computadores clientes a grupos de computadores;"
+   },
+   {
+    "letra": "C",
+    "texto": "decisão do cenário de implantação do WSUS;"
+   },
+   {
+    "letra": "D",
+    "texto": "configuração do WSUS para aprovar automaticamente a instalação de atualizações para grupos selecionados;"
+   },
+   {
+    "letra": "E",
+    "texto": "definição das configurações da política de grupo para atualizações automáticas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-71",
+  "topicos": [
+   {
+    "id": "iac-automacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Como forma de evitar erros em processos manuais, o Ministério Público da União (MPU) está implementando o gerenciamento e provisionamento da infraestrutura por meio de códigos. A equipe de implementação está utilizando dois tipos de abordagens. A primeira abordagem mantém uma lista do estado atual dos objetos do seu sistema, simplificando o gerenciamento da desativação da infraestrutura. Em outra parte do ambiente, serão definidos comandos específicos necessários para obter a configuração desejada, de forma que, após esse processo, os comandos devam ser executados na ordem correta. Em seu relatório final, a equipe de implementação fez uso das abordagens, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "imperativa - declarativa;"
+   },
+   {
+    "letra": "B",
+    "texto": "declarativa - imperativa;"
+   },
+   {
+    "letra": "C",
+    "texto": "declarativa - subjetiva;"
+   },
+   {
+    "letra": "D",
+    "texto": "subjetiva - imperativa;"
+   },
+   {
+    "letra": "E",
+    "texto": "preditiva - declarativa."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-32",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O prompt de comando (cmd.exe) no sistema operacional Windows (ou superior) é o meio pelo qual podemos executar tarefas sem o uso da interface gráfica. Assinale o comando utilizado para visualizar as configurações de rede.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ifconfig"
+   },
+   {
+    "letra": "B",
+    "texto": "netconfig"
+   },
+   {
+    "letra": "C",
+    "texto": "format"
+   },
+   {
+    "letra": "D",
+    "texto": "systeminfo"
+   },
+   {
+    "letra": "E",
+    "texto": "ipconfig"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-33",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista de suporte realiza a instalação do sistema operacional Windows ou superior, exceto a 11, em um computador com um processador de 64bits e 8Gb de memória RAM; ao fim da instalação notou-se que aproximadamente 4Gb de memória RAM foram reconhecidos pelo sistema operacional, considerando que não há nenhum problema de hardware.\n\nAssinale a opção que indica o procedimento que o analista de suporte deverá fazer para que o sistema operacional reconheça os 8Gb de memória RAM.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Instalar novamente o sistema operacional Windows na versão 64 bits."
+   },
+   {
+    "letra": "B",
+    "texto": "Realizar uma atualização do sistema operacional no Windows Update."
+   },
+   {
+    "letra": "C",
+    "texto": "Realizar uma mudança de configuração no BIOS do computador."
+   },
+   {
+    "letra": "D",
+    "texto": "Após uma mudança configuração no BIOS, reinstalar o sistema operacional."
+   },
+   {
+    "letra": "E",
+    "texto": "Retirar a memória excedente para evitar problemas no funcionamento do Windows."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-34",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um ambiente computacional com o sistema operacional Linux em funcionamento, a opção que caracteriza corretamente a função do comando sudo é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "realizar o gerenciamento de permissões de contas de usuário."
+   },
+   {
+    "letra": "B",
+    "texto": "efetuar elevação de privilégios para execução de comandos como super usuário, ou outro usuário."
+   },
+   {
+    "letra": "C",
+    "texto": "remover arquivos de softwares após sua instalação."
+   },
+   {
+    "letra": "D",
+    "texto": "configurar idiomas do teclado após a instalação do sistema operacional."
+   },
+   {
+    "letra": "E",
+    "texto": "buscar atualizações do sistema operacional no repositório de softwares."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-35",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.4
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da organização e arquitetura de computadores, está correto somente o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a arquitetura von Neumann é baseada no princípio da separação de dados e instruções em duas memórias distintas."
+   },
+   {
+    "letra": "B",
+    "texto": "o protocolo MESI possui quatro estados: Modificada, Escrita, Sincronizada e Inválida."
+   },
+   {
+    "letra": "C",
+    "texto": "a segmentação de instruções ou “pipelining” é uma técnica em que múltiplas instruções são sobrepostas na execução."
+   },
+   {
+    "letra": "D",
+    "texto": "as GPUs (Graphics Processing Units) são exclusivamente utilizadas para processamento gráfico."
+   },
+   {
+    "letra": "E",
+    "texto": "os processadores baseados na arquitetura ARM utilizam o conjunto de instruções CISC (Complete Instruction Set Computer)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-36",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.4
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto dos dispositivos de armazenamento e sistemas de arquivo, assinale a opção que descreve corretamente a principal vantagem do alinhamento 4k.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O alinhamento 4K permite um acesso mais rápido aos dados armazenados, resultando em velocidades de leitura e gravação mais altas."
+   },
+   {
+    "letra": "B",
+    "texto": "O alinhamento 4k aumenta a capacidade de armazenamento dos dispositivos."
+   },
+   {
+    "letra": "C",
+    "texto": "O alinhamento 4K melhora a durabilidade e vida útil das unidades de armazenamento SSD, reduzindo o desgaste durante as operações de leitura e gravação."
+   },
+   {
+    "letra": "D",
+    "texto": "O alinhamento 4K é uma técnica exclusiva dos discos rígidos mecânicos, não sendo aplicável às unidades de armazenamento SSD."
+   },
+   {
+    "letra": "E",
+    "texto": "O alinhamento 4K é uma prática de segurança que protege os dados armazenados em unidades SSD contra acessos não autorizados."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-37",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um arquivo de texto chamado \"dados.txt\" com o seguinte conteúdo:\n\n```\nNome: Joselito\nIdade: 30\nProfissão: Engenheiro\nSalário: 8000\n```\n\nAssinale o comando que irá procurar pela linha que contém “Salário” e, em seguida, imprimir o valor do salário somado a 1000:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "awk '/Salário:/ {s = $4} END {print s + 1000}' dados.txt"
+   },
+   {
+    "letra": "B",
+    "texto": "awk '/Salário:/ {s = $0} END {print s + 1000}' dados.txt"
+   },
+   {
+    "letra": "C",
+    "texto": "awk '/Salário:/ {print $2 + 1000}' dados.txt"
+   },
+   {
+    "letra": "D",
+    "texto": "awk '/Salário:/ {print $3 + 1000}' dados.txt"
+   },
+   {
+    "letra": "E",
+    "texto": "awk '/Salário:/ {print $4 + 1000}' < dados.txt"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-39",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A virtualização desempenha um papel fundamental na infraestrutura de TI moderna, oferecendo uma série de benefícios e vantagens. A importância da virtualização reside principalmente na capacidade de otimizar o uso de recursos de hardware, simplificar a administração de sistemas e fornecer maior flexibilidade e escalabilidade.\n\nNesse contexto, assinale a opção que descreve corretamente a diferença entre um hipervisor tipo 1 e um hipervisor tipo 2.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Um hipervisor tipo 1 é executado diretamente no hardware físico, enquanto um hipervisor tipo 2 é executado como um aplicativo em cima de um sistema operacional hospedeiro."
+   },
+   {
+    "letra": "B",
+    "texto": "Um hipervisor tipo 2 é executado diretamente no hardware físico, enquanto um hipervisor tipo 1 é executado como um aplicativo em cima de um sistema operacional hospedeiro."
+   },
+   {
+    "letra": "C",
+    "texto": "Um hipervisor tipo 1 é projetado exclusivamente para virtualizar servidores, enquanto um hipervisor tipo 2 é projetado para virtualizar desktops e laptops."
+   },
+   {
+    "letra": "D",
+    "texto": "Um hipervisor tipo 1 suporta apenas virtualização completa, enquanto um hipervisor tipo 2 suporta apenas virtualização parcial."
+   },
+   {
+    "letra": "E",
+    "texto": "Um hipervisor tipo 2 pode suportar paravirtualização enquanto o hipervisor tipo 1 não é capaz."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-40",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O RAID (Redundant Array of Independent Disks) é uma tecnologia utilizada para melhorar o desempenho, confiabilidade e capacidade de armazenamento de sistemas de armazenamento de dados. Assinale a opção que contém o número mínimo de discos necessários para implementar um arranjo RAID 5.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 disco"
+   },
+   {
+    "letra": "B",
+    "texto": "2 discos"
+   },
+   {
+    "letra": "C",
+    "texto": "3 discos"
+   },
+   {
+    "letra": "D",
+    "texto": "4 discos"
+   },
+   {
+    "letra": "E",
+    "texto": "5 discos"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-42",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que representa o comando mais adequado para conceder permissão de execução às permissões existentes do arquivo “teste.sh” em um ambiente Linux.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "chmod +x teste.sh"
+   },
+   {
+    "letra": "B",
+    "texto": "chmod 644 teste.sh"
+   },
+   {
+    "letra": "C",
+    "texto": "chmod +e teste.sh"
+   },
+   {
+    "letra": "D",
+    "texto": "chmod 664 teste.sh"
+   },
+   {
+    "letra": "E",
+    "texto": "chmod -c teste.sh"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-44",
+  "topicos": [
+   {
+    "id": "windows-server-servicos",
+    "confianca": 0.6
+   },
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um administrador de redes trabalha em uma corporação que possui em seu escritório sede, uma rede configurada com endereços IPv4 na sub-rede 192.168.10.0/24, sendo que os endereços 192.168.10.0 e 192.168.10.255 são reservados para identificação da rede e para broadcast, respectivamente. Nesse contexto, a forma correta de fornecer endereços IPv4 disponíveis de forma automática aos dispositivos conectados a esta rede é por meio de um servidor:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "NAT."
+   },
+   {
+    "letra": "B",
+    "texto": "DNS."
+   },
+   {
+    "letra": "C",
+    "texto": "FTP."
+   },
+   {
+    "letra": "D",
+    "texto": "HTTP."
+   },
+   {
+    "letra": "E",
+    "texto": "DHCP."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-45",
+  "topicos": [
+   {
+    "id": "windows-server-servicos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma corporação possui uma rede local em funcionamento com a faixa de endereços IPv4 192.168.10.0/24 - 192.168.10.255/24, sendo fixado o endereço 192.168.10.1 para o endereço do gateway e servidor DHCP. Um analista de suporte precisa de 5 endereços de rede desse intervalo para dedicá-los a 3 impressoras de rede e 2 servidores, sendo um servidor de FTP e outro para DNS.\n\nA solução a ser adotada pelo analista de suporte de forma que os endereços IPv4 continuem sendo distribuídos de forma dinâmica é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "reservar uma faixa de endereços IPv4 com o mínimo de 5 endereços na configuração do servidor DHCP, com intervalo entre 192.168.10.2/24 e 192.168.10.254/24."
+   },
+   {
+    "letra": "B",
+    "texto": "reservar uma faixa de endereços IPv4 com o mínimo de 6 endereços na configuração do servidor DHCP, com intervalo entre 192.168.10.0/24 e 192.168.10.255/24."
+   },
+   {
+    "letra": "C",
+    "texto": "não utilizar mais o serviço de DHCP e distribui-los de forma estática."
+   },
+   {
+    "letra": "D",
+    "texto": "reservar uma faixa de endereços IPv4 com o mínimo de 5 endereços na configuração do servidor DHCP, utilizando somente endereços entre 192.168.10.240/24 e 192.168.10.254/24."
+   },
+   {
+    "letra": "E",
+    "texto": "realizar a instalação e configuração de um servidor NAT para fazer a reserva de 5 endereços IPv4."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-48",
+  "topicos": [
+   {
+    "id": "redes-lan-wan-sdn",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As redes de computadores que possuem uma área geográfica extensa, como países ou até mesmo uma extensão global, são classificadas como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "LANs."
+   },
+   {
+    "letra": "B",
+    "texto": "WANs."
+   },
+   {
+    "letra": "C",
+    "texto": "PANs."
+   },
+   {
+    "letra": "D",
+    "texto": "MANs."
+   },
+   {
+    "letra": "E",
+    "texto": "SANs."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-49",
+  "topicos": [
+   {
+    "id": "redes-lan-wan-sdn",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com a norma NBR 14.565, o comprimento máximo admitido para o cabeamento metálico é de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "100m."
+   },
+   {
+    "letra": "B",
+    "texto": "200m."
+   },
+   {
+    "letra": "C",
+    "texto": "400m."
+   },
+   {
+    "letra": "D",
+    "texto": "90m."
+   },
+   {
+    "letra": "E",
+    "texto": "2000m."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-50",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que indica um protocolo utilizado em aplicações de correio eletrônico que permite ao usuário acessar suas mensagens sem a necessidade de realizar o download das mensagens do servidor.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SMTP – Simple Mail Transfer Protocol."
+   },
+   {
+    "letra": "B",
+    "texto": "TCP – Transmision Control Protocol."
+   },
+   {
+    "letra": "C",
+    "texto": "IP – Internet Protocol."
+   },
+   {
+    "letra": "D",
+    "texto": "POP3 – Post Office Protocol – versão 3."
+   },
+   {
+    "letra": "E",
+    "texto": "IMAP – Internet Message Access Protocol"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-54",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.5
+   },
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "José é administrador de um servidor web Apache e percebeu que os visitantes podem visualizar a lista de diretórios disponíveis ao acessar a URL raiz do site. Com base nesse contexto, a diretiva do Apache que deve ser configurada para desativar a exibição dos diretórios é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Options +Indexes"
+   },
+   {
+    "letra": "B",
+    "texto": "Options -Indexes"
+   },
+   {
+    "letra": "C",
+    "texto": "DisableIndexes ON"
+   },
+   {
+    "letra": "D",
+    "texto": "DisableIndexes OFF"
+   },
+   {
+    "letra": "E",
+    "texto": "DenyIndexes"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-58",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir em linguagem Bash Script contido no arquivo calc.sh:\n\n```\n#!/bin/bash\nfor arg in \"$@\"\ndo\nindex=$(echo $arg | cut -f1 -d=)\nval=$(echo $arg | cut -f2 -d=)\ncase $index in\nX) x=$val;;\nY) y=$val;;\n*)\nesac\ndone\nif [ $x -lt $y ];\nthen\nx=y;\nfi\n((result=x+y))\necho \"$result\"\n```\n\nAo executar a linha de comando bash calc.sh X=10 Y=30 em um terminal, será escrito na saída padrão:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "20;"
+   },
+   {
+    "letra": "B",
+    "texto": "30;"
+   },
+   {
+    "letra": "C",
+    "texto": "40;"
+   },
+   {
+    "letra": "D",
+    "texto": "50;"
+   },
+   {
+    "letra": "E",
+    "texto": "60."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-49",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No sistema operacional GNU/Linux, a ferramenta de linha de comando que exibe os processos em execução e o uso de recursos do sistema é denominada",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cal."
+   },
+   {
+    "letra": "B",
+    "texto": "cat."
+   },
+   {
+    "letra": "C",
+    "texto": "df."
+   },
+   {
+    "letra": "D",
+    "texto": "job."
+   },
+   {
+    "letra": "E",
+    "texto": "top."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-50",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "As tecnologias de armazenamento NAS, DAS e SAN são frequentemente utilizadas em datacenters e infraestruturas de TI. Sobre essas tecnologias, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SAN e NAS podem ser equipados com vários hard disks ao passo que DAS é restrito a apenas um HD de alta capacidade."
+   },
+   {
+    "letra": "B",
+    "texto": "NAS transfere os dados em nível de bloco entre servidores e dispositivos de armazenamento."
+   },
+   {
+    "letra": "C",
+    "texto": "DAS possui seu próprio sistema operacional, por isso não depende de um computador para funcionar."
+   },
+   {
+    "letra": "D",
+    "texto": "NAS e DAS são sistemas de armazenamento conectados a redes locais e baseados em memória flash."
+   },
+   {
+    "letra": "E",
+    "texto": "SAN pode usar protocolos como iSCSI ou Fibre Channel para o transporte de dados."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-51",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Márcia precisa adquirir um novo servidor; para se proteger contra possíveis defeitos que possam ocorrer no disco rígido, ela escolheu um modelo de servidor que possui dois HDs e oferece redundância por espelhamento, isto é, os dados são gravados de forma idêntica nas duas unidades de disco rígido.\n\nCaso algum setor de um dos discos venha a falhar, basta recuperar o setor defeituoso copiando os arquivos contidos no segundo disco. Este subsistema de armazenamento composto por dois discos rígidos que implementa o espelhamento é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "RAID 0."
+   },
+   {
+    "letra": "B",
+    "texto": "RAID 1."
+   },
+   {
+    "letra": "C",
+    "texto": "RAID 4."
+   },
+   {
+    "letra": "D",
+    "texto": "RAID 10."
+   },
+   {
+    "letra": "E",
+    "texto": "RAID 50."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-27",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere as seguintes afirmativas sobre a lixeira Windows 10.\nI. Serve para armazenar e recuperar arquivos removidos.\nII. Todos os arquivos da lixeira são removidos definitivamente após trinta dias.\nIII. A lixeira tem uma capacidade limite de armazenagem que não pode ser alterada.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, somente."
+   },
+   {
+    "letra": "B",
+    "texto": "II, somente."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, somente."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, somente."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-30",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sistemas operacionais de computadores de uso geral, como o Windows, são responsáveis pelas seguintes tarefas de controle e gerenciamento importantes para o funcionamento do computador, à exceção de uma. Assinale-a.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Execução de programas, processos e comandos específicos."
+   },
+   {
+    "letra": "B",
+    "texto": "Gerenciamento e compartilhamento de dados."
+   },
+   {
+    "letra": "C",
+    "texto": "Gerenciamento e compartilhamento de dispositivos de entrada/saída e armazenamento."
+   },
+   {
+    "letra": "D",
+    "texto": "Gerenciamento e compartilhamento de memória."
+   },
+   {
+    "letra": "E",
+    "texto": "Operações de login/logout de aplicativos de terceiros."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-32",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sistemas operacionais têm um importante papel no gerenciamento de memória de um computador, especialmente na recuperação de nacos de memória que foram descartados, seja intencionalmente ou pela ocorrência de erros. Essa recuperação é usualmente realizada por um processo denominado",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Garbage collector."
+   },
+   {
+    "letra": "B",
+    "texto": "Kernel."
+   },
+   {
+    "letra": "C",
+    "texto": "Memory Launcher."
+   },
+   {
+    "letra": "D",
+    "texto": "Memory Retrieval."
+   },
+   {
+    "letra": "E",
+    "texto": "Scheduler."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-50",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a função do comando man do Linux.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Acompanhar passo a passo a execução de um comando."
+   },
+   {
+    "letra": "B",
+    "texto": "Documentar os comandos do sistema."
+   },
+   {
+    "letra": "C",
+    "texto": "Executar rotinas do Kernel."
+   },
+   {
+    "letra": "D",
+    "texto": "Executar tarefas de administração de contas/usuários."
+   },
+   {
+    "letra": "E",
+    "texto": "Gerenciar os processos ativos no sistema."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-51",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere as seguintes afirmativas a respeito do caminho para editar o “Registro” (Registry) do Windows 10.\nI. Pesquisar regedit e selecionar Editor de Registro.\nII. Usar o botão direito do mouse em Iniciar, selecionar Executar e digitar “powershell”.\nIII. Abrir o Gerenciador de Tarefas e, na guia Serviços, ativar o serviço RemoteRegistry.\n\nEstá correto somente o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II."
+   },
+   {
+    "letra": "B",
+    "texto": "I."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III."
+   },
+   {
+    "letra": "D",
+    "texto": "II."
+   },
+   {
+    "letra": "E",
+    "texto": "III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-53",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um usuário de um computador com sistema operacional Windows 10 instalou uma nova unidade de disco, que formatou usando o sistema de arquivos FAT32, pois ouviu dizer que conseguiria transferir os arquivos mais rapidamente dessa forma. Considerando a escolha desse usuário, um recurso do sistema que ficará indisponível na unidade de disco instalada é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "registro da data de última modificação dos arquivos;"
+   },
+   {
+    "letra": "B",
+    "texto": "desfragmentação do disco;"
+   },
+   {
+    "letra": "C",
+    "texto": "execução de arquivos de programas de 64 bits;"
+   },
+   {
+    "letra": "D",
+    "texto": "controle de permissões de acesso aos arquivos;"
+   },
+   {
+    "letra": "E",
+    "texto": "transferência de arquivos maiores que 1GB."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-54",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Após comprar um headset bluetooth para usar em videoconferências, um usuário de um computador com sistema operacional Windows 10 ligou o headset, mas este não se conectou automaticamente ao computador. O caminho mais simples que esse usuário pode usar para configurar esse dispositivo é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Botão Iniciar → Configurações → Dispositivos → Bluetooth & outros dispositivos;"
+   },
+   {
+    "letra": "B",
+    "texto": "Botão Iniciar → Configurações → Sistema → Som → Bluetooth;"
+   },
+   {
+    "letra": "C",
+    "texto": "Botão Iniciar → Configurações → Som → Bluetooth & outros dispositivos;"
+   },
+   {
+    "letra": "D",
+    "texto": "Botão Iniciar → Painel de controle → Dispositivos → Comunicação sem fio;"
+   },
+   {
+    "letra": "E",
+    "texto": "Botão Iniciar → Painel de controle → Dispositivos → Som → Bluetooth."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-55",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.7
+   },
+   {
+    "id": "redes-lan-wan-sdn",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista obteve acesso a um terminal Linux para realizar o teste de um sistema, mas não tem certeza se o computador tem acesso à Internet, o que será necessário para o teste. A forma mais simples de o analista verificar a conectividade do computador à Internet é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nc -vzu 127.0.0.1 80;"
+   },
+   {
+    "letra": "B",
+    "texto": "mtr 192.168.0.1;"
+   },
+   {
+    "letra": "C",
+    "texto": "ping 1.1.1.1;"
+   },
+   {
+    "letra": "D",
+    "texto": "nmap -A 127.0.0.1;"
+   },
+   {
+    "letra": "E",
+    "texto": "telnet 10.0.0.255 22."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-56",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um funcionário foi temporariamente alocado em uma mesa com um computador com um sistema operacional Linux. Ele gostaria de editar algumas planilhas que criou usando o software Microsoft Excel. Uma aplicação que atende à necessidade desse usuário é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "GNU Planilhas;"
+   },
+   {
+    "letra": "B",
+    "texto": "LibreOffice Calc;"
+   },
+   {
+    "letra": "C",
+    "texto": "OpenOffice Excel;"
+   },
+   {
+    "letra": "D",
+    "texto": "GIMP;"
+   },
+   {
+    "letra": "E",
+    "texto": "GNU Emacs."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-57",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao receber um novo laptop de trabalho da empresa com um sistema operacional Linux, o funcionário notou que não havia instalada uma suíte de aplicativos de escritório, que ele precisaria para o seu trabalho. Considerando o problema acima descrito, uma forma segura de instalar a aplicação desejada nesse laptop é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "procurar o pacote de instalação na internet e baixar para o computador;"
+   },
+   {
+    "letra": "B",
+    "texto": "transferir o pacote de instalação de um colega, por meio de um pendrive;"
+   },
+   {
+    "letra": "C",
+    "texto": "utilizar o gerenciador de certificados digitais do sistema;"
+   },
+   {
+    "letra": "D",
+    "texto": "procurar um script de instalação automática em um site Linux oficial;"
+   },
+   {
+    "letra": "E",
+    "texto": "utilizar o gerenciador de pacotes do sistema."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-78",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista em TI Tomé implantou a aplicação MPWebApp no servidor web HServer. Para controlar o acesso à MPWebApp, Tomé habilitou em HServer um esquema de autenticação do HTTP (Hypertext Transfer Protocol). O esquema habilitado por Tomé exige que o cliente envie o usuário e a senha de acesso codificados em Base64 diretamente no cabeçalho Authorization da mensagem de requisição. Logo, Tomé habilitou em HServer o esquema de autenticação HTTP:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Digest;"
+   },
+   {
+    "letra": "B",
+    "texto": "Bearer Token;"
+   },
+   {
+    "letra": "C",
+    "texto": "Hawk;"
+   },
+   {
+    "letra": "D",
+    "texto": "OAuth 1.0;"
+   },
+   {
+    "letra": "E",
+    "texto": "Basic."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-51",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista de sistemas Lucas definiu uma nova política para o ciclo de vida de índices, denominada EspacoPolicy, no Elasticsearch. A EspacoPolicy, quando aplicada a um índice B, deve disparar rollover automático de B para um novo índice quando B atingir determinado nível de ocupação de espaço em disco.\n\nEssa condição para o rollover de um índice baseado no nível de espaço em disco ocupado foi definida em EspacoPolicy, por Lucas, para a fase do ciclo de vida de índices:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "hot;"
+   },
+   {
+    "letra": "B",
+    "texto": "warm;"
+   },
+   {
+    "letra": "C",
+    "texto": "cold;"
+   },
+   {
+    "letra": "D",
+    "texto": "frozen;"
+   },
+   {
+    "letra": "E",
+    "texto": "delete."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-52",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de analistas de sistemas do TJDFT desenvolveu o Operator COperator para o servidor OpenShift OSServer do Tribunal a fim de automatizar o gerenciamento da aplicação Kubernetes AppK. Para implantar o COperator no formato Bundle através do OLM (Operator Lifecycle Manager) do OSServer, a equipe precisou definir os metadados referentes a nome e mantenedor do COperator no seu respectivo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "install plan;"
+   },
+   {
+    "letra": "B",
+    "texto": "cluster service version;"
+   },
+   {
+    "letra": "C",
+    "texto": "registry;"
+   },
+   {
+    "letra": "D",
+    "texto": "operator groups;"
+   },
+   {
+    "letra": "E",
+    "texto": "operator conditions."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-30",
+  "topicos": [
+   {
+    "id": "redes-lan-wan-sdn",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A empresa Velote X foi contratada para mensurar o tráfego e identificar a rede local do Tribunal de Justiça. Na verificação das informações, a contratada identificou um serviço de dados de longo alcance de alta velocidade oferecido por operadoras de longa distância, o qual é projetado para dados. Ela também identificou uma interface de hardware especial usada para conectar computadores à rede, que a rede opera a velocidades superiores a 1 Mbit/s e restringe cada pacote para conter até 9.188 bytes de dados.\n\nA conclusão chegada pela contratada é a de que a rede é uma wan do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ATM (Assynchronous Transfer Mode);"
+   },
+   {
+    "letra": "B",
+    "texto": "frame relay;"
+   },
+   {
+    "letra": "C",
+    "texto": "SMDS (Switched Multimegabit Data Service);"
+   },
+   {
+    "letra": "D",
+    "texto": "X.25;"
+   },
+   {
+    "letra": "E",
+    "texto": "ISDN (Integrated Services Digital Network)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-31",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Kátia é uma web designer contratada para fazer uma página web para o Tribunal de Justiça. Ela fará uso do protocolo HTTP, pois este é um protocolo da camada de aplicação, o qual executa sob o TCP e associado à web. As operações nesse protocolo são chamadas de métodos. Kátia, então, testa o envio da página pelo servidor, cria uma coleção de páginas web em um servidor remoto e instrui o servidor a enviar de volta a solicitação.\n\nPara implementar a página web, Kátia deve usar, respectivamente, os métodos:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "POST, HEAD, DELETE;"
+   },
+   {
+    "letra": "B",
+    "texto": "GET, CONNECT, TRACE;"
+   },
+   {
+    "letra": "C",
+    "texto": "PUT, CONNECT, OPTIONS;"
+   },
+   {
+    "letra": "D",
+    "texto": "POST, HEAD, OPTIONS;"
+   },
+   {
+    "letra": "E",
+    "texto": "GET, PUT, TRACE."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-39",
+  "topicos": [
+   {
+    "id": "redes-lan-wan-sdn",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão público possui algumas unidades distantes geograficamente umas das outras e está pesquisando soluções que sejam confiáveis e que suportem criptografia para conectar as unidades entre si.\n\nSobre as tecnologias MPLS (Multi-Protocol Label Switching) e SD-WAN (Software-Defined Wide Area Network), é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "as duas tecnologias podem coexistir numa mesma rede;"
+   },
+   {
+    "letra": "B",
+    "texto": "o desempenho da aplicação é sempre previsível na tecnologia SD-WAN;"
+   },
+   {
+    "letra": "C",
+    "texto": "a tecnologia MPLS opera na camada de transporte da arquitetura TCP/IP;"
+   },
+   {
+    "letra": "D",
+    "texto": "a tecnologia SD-WAN consegue usar criptografia ponta a ponta, mas o MPLS não suporta;"
+   },
+   {
+    "letra": "E",
+    "texto": "em relação ao tráfego de dados, o MPLS distribui os dados por diversos caminhos, e a SD-WAN utiliza sempre o mesmo caminho."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-40",
+  "topicos": [
+   {
+    "id": "redes-lan-wan-sdn",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de Tecnologia da Informação pretende implementar uma rede sem fio para cobrir as áreas de visitantes em um edifício comercial. De acordo com a norma ABNT NBR 14565, o cabeamento horizontal usado para atender às áreas de cobertura sem fio deve ser configurado em uma topologia:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estrela;"
+   },
+   {
+    "letra": "B",
+    "texto": "anel;"
+   },
+   {
+    "letra": "C",
+    "texto": "de árvore;"
+   },
+   {
+    "letra": "D",
+    "texto": "de barramento;"
+   },
+   {
+    "letra": "E",
+    "texto": "ponto a ponto."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-46",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os analistas de Tecnologia da Informação de uma instituição estão planejando modernizar o Centro de Dados da organização. Para isso, estão avaliando os indicadores de disponibilidade de sistemas e componentes, pois os indicadores são importantes para cálculos de desempenho e planejamento da manutenção. Um dos componentes em avaliação possui o tempo médio de operação sem falhas de 500 horas e o tempo médio de reparo é de 5 horas.\n\nCom base nessas informações, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o MTTF é de 5 horas;"
+   },
+   {
+    "letra": "B",
+    "texto": "o MTBF é de 100 horas;"
+   },
+   {
+    "letra": "C",
+    "texto": "o MTBF é de 500 horas;"
+   },
+   {
+    "letra": "D",
+    "texto": "a disponibilidade do componente é de 90%;"
+   },
+   {
+    "letra": "E",
+    "texto": "a disponibilidade do componente é de 95%."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ }
+]

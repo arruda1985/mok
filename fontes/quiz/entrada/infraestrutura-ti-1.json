@@ -1,0 +1,992 @@
+[
+ {
+  "id": "bcb2024-ti-96",
+  "topico": "docker-kubernetes",
+  "regra": "No YAML do Kubernetes, quem diz o que é criado é o campo kind: kind: Service cria Service, não Deployment.",
+  "certa": "O arquivo tem kind: Service e nem cita imagem (não há campo containers/image). Ele só cria um Service do tipo LoadBalancer na porta 80 que aponta para pods com label app: nginx. Para criar Deployment com NGINX seria preciso kind: Deployment e image: nginx.",
+  "erradas": {
+   "C": "Errado marcar Certo: o YAML não cria deployment nem define imagem; apenas expõe pods já existentes com o label app: nginx."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-97",
+  "topico": "iac-automacao",
+  "regra": "Infraestrutura como código = rede, balanceador e VMs descritos em arquivos e provisionados automaticamente, sem clicar em console.",
+  "certa": "É exatamente a proposta de IaC (Terraform, CloudFormation etc.): sub-redes, balanceadores e máquinas virtuais são definidos em código e criados automaticamente, sem configuração manual.",
+  "erradas": {
+   "E": "Errado marcar Errado: IaC serve justamente para criar sub-redes, load balancers e VMs via código, sem passos manuais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-98",
+  "topico": "docker-kubernetes",
+  "regra": "kube-scheduler escolhe em qual nó o pod roda; quem aumenta/diminui réplicas por consumo é o HPA (autoscaler).",
+  "certa": "O item troca as funções: o kube-scheduler apenas atribui pods ainda sem nó a um nó adequado. Escalar a quantidade de pods conforme CPU/memória é papel do Horizontal Pod Autoscaler.",
+  "erradas": {
+   "C": "Errado marcar Certo: controlar o número de pods por consumo é do HPA, não do kube-scheduler."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-99",
+  "topico": "docker-kubernetes",
+  "regra": "Kubernetes usa qualquer runtime compatível com CRI (containerd, CRI-O); Docker não é obrigatório.",
+  "certa": "O Kubernetes conversa com o runtime pela interface CRI. containerd e CRI-O são runtimes CRI, e o suporte direto ao Docker (dockershim) até foi removido. Logo, ele opera sem Docker.",
+  "erradas": {
+   "E": "Errado marcar Errado: Docker não é requisito; containerd e CRI-O são runtimes suportados pelo Kubernetes."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-100",
+  "topico": "observabilidade",
+  "regra": "Grafana = visualização: consulta várias fontes (Prometheus, SQL, Loki...), transforma os dados e monta dashboards.",
+  "certa": "O Grafana se conecta a múltiplos data sources, executa queries em cada um, aplica transformações aos resultados e exibe tudo em painéis de dashboard. O item descreve corretamente sua função.",
+  "erradas": {
+   "E": "Errado marcar Errado: consultar diferentes data sources, transformar e gerar dashboards é exatamente o que o Grafana faz."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-102",
+  "topico": "observabilidade",
+  "regra": "APM monitora a aplicação por dentro: traces de requisições, latência e taxa de erros (ex.: HTTP 500).",
+  "certa": "Ferramentas de APM (Dynatrace, New Relic, Elastic APM) instrumentam a aplicação, capturam traces distribuídos e medem taxa de erros, incluindo respostas HTTP 5xx.",
+  "erradas": {
+   "E": "Errado marcar Errado: capturar traces e medir taxa de erros HTTP 500 são funções básicas de APM."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-103",
+  "topico": "protocolos-aplicacao",
+  "regra": "HTTP serve páginas web; envio de e-mail entre servidores é SMTP (leitura via POP3/IMAP).",
+  "certa": "A primeira parte está certa (HTTP é da camada de aplicação e serve páginas), mas o HTTP não é o protocolo que envia/recebe e-mails conversando com servidores de e-mail: isso é SMTP, POP3 e IMAP. Webmail só usa HTTP entre navegador e site.",
+  "erradas": {
+   "C": "Errado marcar Certo: a comunicação com servidores de e-mail é feita por SMTP/POP3/IMAP, não pelo HTTP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-104",
+  "topico": "protocolos-aplicacao",
+  "regra": "LDAP = protocolo de acesso a diretório; o Active Directory o usa e aplicações autenticam usuários via LDAP (bind).",
+  "certa": "O Active Directory implementa LDAP, e muitos aplicativos autenticam usuários fazendo bind LDAP no diretório. O item está correto.",
+  "erradas": {
+   "E": "Errado marcar Errado: LDAP é base do AD e é amplamente usado para autenticar usuários em aplicações."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-105",
+  "topico": "virtualizacao",
+  "regra": "Live migration = mover VM ligada entre hosts; a técnica pré-cópia copia a memória antes de pausar rapidamente a VM.",
+  "certa": "Na migração viva, a memória da VM é copiada em rodadas enquanto ela continua rodando (pré-cópia); só no fim há uma pausa curtíssima para copiar o resto. Em IaaS isso é recurso comum dos hipervisores.",
+  "erradas": {
+   "E": "Errado marcar Errado: migrar VMs em operação com pré-cópia de memória é exatamente a live migration."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-106",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "IaaS = infraestrutura (VM, rede, disco); plataforma com middleware, banco gerenciado e desenvolvimento = PaaS.",
+  "certa": "O item descreve PaaS: plataforma para desenvolver e executar aplicações, com middleware, BPM e banco de dados como serviço. IaaS entrega apenas recursos de infraestrutura virtualizados.",
+  "erradas": {
+   "C": "Errado marcar Certo: plataforma de desenvolvimento com middleware e banco de dados é característica de PaaS, não de IaaS."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-107",
+  "topico": "tolerancia-falhas",
+  "regra": "Alta disponibilidade = serviço quase sempre no ar: pouco downtime e recuperação rápida de falhas.",
+  "certa": "A definição bate: alta disponibilidade busca operação contínua, minimizando o tempo de indisponibilidade e recuperando rapidamente quando algo falha.",
+  "erradas": {
+   "E": "Errado marcar Errado: pouco downtime e recuperação rápida são justamente o que caracteriza alta disponibilidade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-108",
+  "topico": "tolerancia-falhas",
+  "regra": "Failover = passar para o sistema redundante quando o principal falha; failback = voltar ao principal depois.",
+  "certa": "Alternar para o servidor redundante/standby na falha do ativo é failover. Failback é o retorno ao ativo original após ele ser restaurado. O item trocou os termos.",
+  "erradas": {
+   "C": "Errado marcar Certo: o item descreve failover; failback é o caminho de volta ao sistema original."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-109",
+  "topico": "redes-lan-wan-sdn",
+  "regra": "SDN separa plano de controle e de dados: vantagens são flexibilidade, escalabilidade e gerência centralizada.",
+  "certa": "O item inverte as características: SDN centraliza o controle em software, o que aumenta flexibilidade e escalabilidade e facilita o gerenciamento. Baixa flexibilidade e gerência difícil não são desvantagens típicas de SDN.",
+  "erradas": {
+   "C": "Errado marcar Certo: flexibilidade, escalabilidade e gerência facilitada são vantagens da SDN, não desvantagens."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-110",
+  "topico": "so-windows-linux",
+  "regra": "Windows Admin Center = console de gerenciamento via navegador para servidores, clusters e infraestrutura hiperconvergente.",
+  "certa": "O Windows Admin Center é uma ferramenta web da Microsoft para administrar Windows Server, incluindo criação e gerenciamento de clusters hiperconvergentes (Storage Spaces Direct).",
+  "erradas": {
+   "E": "Errado marcar Errado: o Windows Admin Center é baseado em navegador e gerencia clusters hiperconvergentes."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-111",
+  "topico": "redes-lan-wan-sdn",
+  "regra": "LAN = rede de um mesmo local (cabo ou rádio); WAN = interliga LANs em áreas geográficas amplas.",
+  "certa": "A banca aceitou a definição didática: LAN liga computadores num mesmo local físico, por cabo ou wireless, e WAN interliga várias LANs, pequenas ou grandes.",
+  "erradas": {
+   "E": "Errado marcar Errado: o item traz a definição usual de LAN (local) e WAN (interligação de LANs)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-112",
+  "topico": "so-windows-linux",
+  "regra": "dpkg instala só o .deb indicado e NÃO resolve dependências; quem resolve é o apt/apt-get.",
+  "certa": "O dpkg é a ferramenta de baixo nível: se faltar dependência, a instalação falha ou fica pendente. Resolver e baixar dependências automaticamente é função do apt.",
+  "erradas": {
+   "C": "Errado marcar Certo: dpkg não instala dependências; isso é feito pelo apt/apt-get."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-73",
+  "topico": "so-windows-linux",
+  "regra": "Hard link: só arquivo, mesmo sistema de arquivos, dado persiste enquanto houver link. Symlink: atravessa sistemas de arquivos.",
+  "certa": "I é V: não se cria hard link para diretório (nem, segundo a banca, arquivo especial). II é F: a restrição de mesmo sistema de arquivos é do hard link; symlink aponta para qualquer caminho. III é V: o conteúdo some só quando o último hard link é removido.",
+  "erradas": {
+   "A": "Marca II como V, mas link simbólico pode apontar para outro sistema de arquivos; a restrição é do link físico.",
+   "B": "Erra I e III: link físico não vale para diretório e o dado persiste enquanto houver um link físico.",
+   "C": "Erra a III: excluir o nome original não apaga o conteúdo se outro link físico existir.",
+   "E": "Erra I e II: link físico não serve para diretório, e symlink não exige mesmo sistema de arquivos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-13",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Excelência Operacional = executar e monitorar cargas, obter insights e melhorar processos continuamente.",
+  "certa": "As pistas \"executar cargas com eficácia\", \"obter insights sobre as operações\" e \"melhorar continuamente processos e procedimentos\" são a definição do pilar Excelência Operacional.",
+  "erradas": {
+   "B": "Segurança trata de proteger dados, sistemas e ativos, não de melhorar processos operacionais.",
+   "C": "Confiabilidade é a carga funcionar corretamente e se recuperar de falhas.",
+   "D": "Eficiência de Performance é usar recursos computacionais de forma eficiente conforme a demanda.",
+   "E": "Otimização de Custos é evitar gastos desnecessários, não melhoria de processos operacionais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-14",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Site estático barato e rápido = armazenamento de objetos (S3) + CDN, sem servidor web dedicado.",
+  "certa": "Páginas estáticas não precisam de VM: o S3 (ou similar) serve arquivos estáticos a baixo custo e a CDN faz cache próximo ao usuário, melhorando desempenho sem custos consideráveis.",
+  "erradas": {
+   "A": "VM ainda maior aumenta mais o custo, que é exatamente o problema.",
+   "B": "Vários servidores web em regiões diferentes multiplicam custo; para conteúdo estático é desnecessário.",
+   "C": "Trocar por aplicação dinâmica aumenta complexidade e custo sem necessidade.",
+   "E": "Cluster Kubernetes para servir página estática é complexo e caro demais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-15",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Multicloud = várias nuvens PÚBLICAS de provedores diferentes; híbrida = pública + privada/on-premises.",
+  "certa": "O enunciado fala em uso combinado de diferentes nuvens públicas (AWS, Azure, GCP) para aproveitar o melhor de cada uma: isso é multicloud.",
+  "erradas": {
+   "A": "HCI integra computação, storage e rede num mesmo hardware; não é combinar provedores de nuvem.",
+   "C": "Nuvem híbrida combina nuvem pública com privada/on-premises, não várias públicas.",
+   "D": "Edge é processar perto da origem dos dados, não usar vários provedores.",
+   "E": "Nuvem privada é dedicada a uma organização, oposta ao uso de várias nuvens públicas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-19",
+  "topico": "protocolos-aplicacao",
+  "regra": "SMTP: abre com HELO/EHLO, depois MAIL FROM, RCPT TO, DATA e QUIT.",
+  "certa": "Após a conexão, o cliente se identifica ao servidor com HELO (ou EHLO no ESMTP); esse é o handshake inicial.",
+  "erradas": {
+   "A": "BEGIN não é comando SMTP.",
+   "B": "DATA vem depois, para enviar o corpo da mensagem.",
+   "D": "MAIL (MAIL FROM) indica o remetente, após o HELO.",
+   "E": "RCPT (RCPT TO) indica o destinatário, após o MAIL FROM."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-56",
+  "topico": "so-windows-linux",
+  "regra": "Classe D (multicast) = 224.0.0.0 a 239.255.255.255, ou seja, 224.0.0.0/4 = máscara 240.0.0.0.",
+  "certa": "Os 4 primeiros bits 1110 definem a classe D: rede 224.0.0.0 com máscara 240.0.0.0 cobre 224 a 239, todo o multicast.",
+  "erradas": {
+   "A": "127.0.0.0/8 é loopback, não multicast.",
+   "B": "191.255.0.0 é classe B e a máscara 191.255.0.0 nem é válida.",
+   "C": "192.0.0.0/24 é um bloco classe C, não multicast.",
+   "D": "223.x é classe C e a máscara /8 não corresponde a 224.0.0.0/4."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-60",
+  "topico": "iac-automacao",
+  "regra": "Ansible: playbook (.yml) contém plays, play contém tasks executadas em ordem; sem agente; módulo em qualquer linguagem que devolva JSON.",
+  "certa": "Módulos Ansible podem ser escritos em qualquer linguagem capaz de receber argumentos e devolver JSON (Python, Ruby, bash...).",
+  "erradas": {
+   "A": "O arquivo YAML com uma ou mais plays é o playbook, não a task.",
+   "B": "As tasks de uma play rodam em ordem, de cima para baixo, não aleatoriamente.",
+   "D": "Inventory é a lista de hosts gerenciados, não coleção de módulos.",
+   "E": "Ansible é agentless: usa SSH/WinRM, sem instalar agente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-61",
+  "topico": "so-windows-linux",
+  "regra": "NTFS: journaling, nomes Unicode até 255 caracteres, compressão, criptografia, links simbólicos e arquivos esparsos.",
+  "certa": "O NTFS registra alterações de metadados num journal (log) para recuperar a consistência após falhas, evitando corrupção da estrutura.",
+  "erradas": {
+   "A": "O limite de nome no NTFS é 255 caracteres, não 128.",
+   "C": "No NTFS o arquivo é um conjunto de atributos (fluxos) com metadados, não só sequência de bytes.",
+   "D": "NTFS suporta sim links simbólicos e arquivos esparsos.",
+   "E": "NTFS usa endereços de 64 bits, e partições de 64 bytes é absurdo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-62",
+  "topico": "so-windows-linux",
+  "regra": "cat concatena arquivos; > redireciona a saída para um arquivo (sobrescrevendo).",
+  "certa": "cat trecho.txt fragmento.txt imprime os dois em sequência e > documento.txt grava essa saída no novo arquivo.",
+  "erradas": {
+   "A": "& manda o cp para segundo plano; não junta conteúdos.",
+   "B": "touch só cria/atualiza data do arquivo; não lê entrada nem concatena.",
+   "D": "more é paginador; o pipe faz o segundo more ignorar a saída do primeiro, gravando só trecho.txt.",
+   "E": "tail mostra o fim dos arquivos e ls lista diretórios; nada é gravado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-63",
+  "topico": "so-windows-linux",
+  "regra": "chmod octal: r=4, w=2, x=1; ordem dono-grupo-outros. rw- r-- r-- = 644.",
+  "certa": "Dono lê e edita: 4+2=6. Grupo e demais só leem: 4 e 4. Logo chmod 644.",
+  "erradas": {
+   "A": "200 dá só escrita ao dono e nada aos outros.",
+   "B": "311 dá escrita+execução ao dono e só execução aos outros.",
+   "C": "422 dá só leitura ao dono e só escrita aos outros, invertido.",
+   "D": "533 dá leitura+execução ao dono e escrita+execução aos outros."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-64",
+  "topico": "virtualizacao",
+  "regra": "Hipervisor tipo 1 = bare metal, roda direto no hardware; tipo 2 = roda sobre um SO hospedeiro.",
+  "certa": "O hipervisor tipo 1 é executado diretamente sobre o hardware, sem depender de sistema operacional hospedeiro (ex.: ESXi, Hyper-V, Xen).",
+  "erradas": {
+   "A": "Depender de SO hospedeiro para drivers descreve hipervisor tipo 2.",
+   "C": "Usar SO e sistema de arquivos do hospedeiro é característica do tipo 2.",
+   "D": "Depender das abstrações do SO subjacente é do tipo 2.",
+   "E": "Nenhum hipervisor exige que convidados e hospedeiro tenham o mesmo SO."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-66",
+  "topico": "observabilidade",
+  "regra": "Monitoramento open source: Zabbix, Nagios, Prometheus. Jenkins = CI/CD; Nginx = servidor web/proxy.",
+  "certa": "Zabbix e Nagios são ferramentas de código aberto de monitoramento de infraestrutura. É a única opção em que as duas são de monitoramento.",
+  "erradas": {
+   "A": "Jenkins é servidor de integração contínua, não de monitoramento.",
+   "B": "Prometheus monitora, mas Jenkins é CI/CD.",
+   "D": "Nginx é servidor web/proxy reverso, não ferramenta de monitoramento.",
+   "E": "Zabbix monitora, mas Nginx é servidor web."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-67",
+  "topico": "so-windows-linux",
+  "regra": "cgroups = limitar CPU/memória/I/O de processos; namespaces = isolar visão; chroot = mudar raiz.",
+  "certa": "Control groups (cgroups) são o recurso do kernel que define e contabiliza limites de CPU, memória e I/O por grupo de processos; são base dos contêineres.",
+  "erradas": {
+   "B": "chroot só muda o diretório raiz visto pelo processo; não limita recursos.",
+   "C": "ipcs lista recursos de IPC (filas, semáforos, memória compartilhada).",
+   "D": "seccomp restringe chamadas de sistema permitidas, não consumo de recursos.",
+   "E": "WiMAX é tecnologia de rede sem fio, nada a ver com o kernel."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-68",
+  "topico": "docker-kubernetes",
+  "regra": "kube-scheduler escolhe o nó de pods ainda não atribuídos; kubelet roda os pods no nó; etcd guarda o estado.",
+  "certa": "O kube-scheduler observa pods recém-criados sem nó e seleciona o nó em que vão rodar, considerando recursos e restrições.",
+  "erradas": {
+   "A": "etcd é o armazenamento chave-valor do estado do cluster.",
+   "B": "kube-apiserver expõe a API do Kubernetes; não escolhe nós.",
+   "C": "kube-proxy mantém regras de rede nos nós para os Services.",
+   "E": "kubelet é o agente de cada nó que executa os pods já atribuídos; não é da camada de gerenciamento."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-23",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Picos sazonais com ajuste automático de recursos = escalabilidade + elasticidade.",
+  "certa": "O sistema precisa suportar crescimento de carga (escalabilidade) e aumentar/reduzir recursos automaticamente conforme o pico para otimizar custo (elasticidade).",
+  "erradas": {
+   "A": "Disponibilidade não garante ajuste automático de recursos ao pico.",
+   "C": "Monitoramento apoia, mas não é o conceito exigido; falta escalabilidade.",
+   "D": "Monitoramento e DevOps não tratam do ajuste de capacidade ao pico.",
+   "E": "Inclui conceitos que o caso não exige especificamente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-35",
+  "topico": "docker-kubernetes",
+  "regra": "Assinale a INCORRETA: no Kubernetes quem isola grupos de recursos no cluster é o namespace, não o context.",
+  "certa": "A questão pede a incorreta. Namespaces isolam grupos de recursos dentro do cluster; context é configuração do kubeconfig (cluster + usuário + namespace) usada pelo kubectl.",
+  "erradas": {
+   "A": "Correta: o kube-proxy roda em cada nó e mantém as regras de rede.",
+   "B": "Correta: cada controlador acompanha pelo menos um tipo de recurso.",
+   "D": "Correta: o kubelet é o agente de cada nó e garante os contêineres rodando nos pods.",
+   "E": "Correta: objetos são entidades persistentes que representam o estado do cluster."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-72",
+  "topico": "docker-kubernetes",
+  "regra": "Readiness probe decide se o pod recebe tráfego; liveness probe decide se o contêiner é reiniciado.",
+  "certa": "Para mandar tráfego só a pods que terminaram a inicialização e o carregamento de cache, usa-se readiness probe: até passar, o pod fica fora dos endpoints do Service.",
+  "erradas": {
+   "A": "Liveness probe só reinicia contêineres travados; não controla quando entram no balanceamento.",
+   "B": "Resource Quotas limitam consumo agregado por namespace.",
+   "D": "ConfigMaps armazenam configuração, não controlam tráfego.",
+   "E": "Node Selector define em que nós o pod pode rodar."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-86",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Usuário só consome a aplicação pronta pela web (e-mail, Office 365) = SaaS.",
+  "certa": "No Office 365 o tribunal usa o e-mail como aplicação final, sem gerenciar servidores nem SO: é Software como Serviço.",
+  "erradas": {
+   "A": "Em IaaS o cliente ainda gerenciaria SO e aplicação.",
+   "B": "PaaS é plataforma para desenvolver/implantar aplicações próprias.",
+   "D": "BaaS fornece backend (autenticação, banco) para desenvolvedores de apps.",
+   "E": "On-premises é manter os servidores próprios, o oposto do descrito."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-21",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Mais controle do cliente: IaaS > PaaS > SaaS. Em IaaS o cliente gerencia SO, dados e aplicação.",
+  "certa": "No IaaS o provedor cuida do hardware e da virtualização; o cliente gerencia sistema operacional, middleware, dados e aplicações, tendo a maior autonomia.",
+  "erradas": {
+   "A": "Em SaaS o cliente não gerencia o sistema operacional.",
+   "B": "PaaS dá menos autonomia que IaaS, e a virtualização é do provedor.",
+   "D": "Em SaaS o cliente não gerencia armazenamento físico.",
+   "E": "Em SaaS o cliente não gerencia a virtualização."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-22",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Nuvem privada = recursos dedicados: mais controle e estabilidade. Pública = recursos compartilhados, escala e serviços variados.",
+  "certa": "Como os recursos da nuvem privada não são compartilhados com outros clientes, a organização tem maior controle e estabilidade, em oposição ao modelo multi-inquilino da pública.",
+  "erradas": {
+   "A": "Equipes especializadas das nuvens públicas são ponto forte delas, não justificativa de melhor serviço da privada.",
+   "C": "Data centers distribuídos no mundo dão às públicas melhor contingência, não o contrário.",
+   "D": "Nuvem privada costuma ter maior custo de administração; a pública evita custo inicial alto.",
+   "E": "Nuvens públicas têm catálogo enorme e atualizado; não há escassez de serviços."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-23",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Guardar muito dado por muito tempo, acessando pouco = armazenamento de arquivamento (S3 Glacier).",
+  "certa": "O S3 Glacier é a classe de armazenamento da AWS para arquivamento de longo prazo, com custo muito baixo por GB: ideal para grande volume guardado por muito tempo.",
+  "erradas": {
+   "A": "AWS Batch executa jobs de processamento em lote; não é armazenamento.",
+   "B": "EC2 é máquina virtual (computação), não serviço de arquivamento.",
+   "D": "Comprehend é serviço de processamento de linguagem natural.",
+   "E": "ElastiCache é cache em memória (Redis/Memcached), caro e volátil."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-24",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Bases da nuvem: virtualização + Internet + computação escalável. Bancos de dados, IoT e ERP são usuários, não base.",
+  "certa": "A computação em nuvem só se tornou viável com a virtualização (compartilhar hardware), a Internet (acesso remoto) e a computação escalável (recursos sob demanda).",
+  "erradas": {
+   "B": "Bancos de dados são serviços oferecidos na nuvem, não o que a tornou possível.",
+   "C": "\"Bancos de dados virtuais\" não são um pilar que viabilizou a nuvem.",
+   "D": "Internet das Coisas é posterior e consumidora de nuvem, não sua base.",
+   "E": "ERP é aplicação de negócio, não tecnologia que viabilizou a nuvem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-25",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Quem desenvolve app usa plataforma (PaaS) do provedor; o usuário final que assina recebe software pronto (SaaS).",
+  "certa": "A empresa de streaming desenvolve e roda sua aplicação sobre a plataforma do provedor (PaaS) e entrega ao assinante um software pronto acessado pela internet (SaaS).",
+  "erradas": {
+   "A": "O desenvolvedor não recebe software pronto, e o assinante não recebe plataforma de desenvolvimento.",
+   "B": "O assinante de streaming não recebe infraestrutura (VMs, rede).",
+   "D": "O assinante não recebe infraestrutura; ele usa o software.",
+   "E": "O assinante não recebe IaaS; recebe o serviço pronto, ou seja, SaaS."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-26",
+  "topico": "docker-kubernetes",
+  "regra": "Muitos ambientes isolados a partir de uma mesma imagem, como microsserviços = contêineres orquestrados (Kubernetes).",
+  "certa": "Cada aluno ganha um contêiner criado da mesma imagem, com CPU e memória dedicadas e interface web Python (ex.: Jupyter). O Azure Kubernetes Service orquestra esses contêineres como microsserviços.",
+  "erradas": {
+   "A": "BigQuery é data warehouse analítico do Google, não plataforma para executar ambientes.",
+   "B": "Cosmos DB é banco de dados NoSQL, não executa ambientes de alunos.",
+   "D": "S3 é armazenamento de objetos; não executa código Python.",
+   "E": "Quantum Solutions Lab é programa de computação quântica, fora do contexto."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-52",
+  "topico": "so-windows-linux",
+  "regra": "Se todos são administradores, permissão NTFS não basta (admin pode assumir posse); EFS criptografa para o usuário dono.",
+  "certa": "Todos os usuários são Administradores, então podem retomar a posse e alterar permissões NTFS. Com EFS o arquivo fica criptografado com a chave do administrador, e só ele (ou agente de recuperação) consegue abri-lo.",
+  "erradas": {
+   "A": "Outros administradores podem tomar posse do arquivo e mudar as permissões NTFS.",
+   "B": "Cotas limitam espaço em disco, não acesso a arquivos.",
+   "C": "Permissões de compartilhamento só valem para acesso pela rede, não local, e admins as alteram.",
+   "E": "Mover para uma VM não impede que outros administradores acessem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-53",
+  "topico": "windows-server-servicos",
+  "regra": "Split-scope DHCP: divide-se o escopo de forma desigual, o servidor principal com a maior parte; a banca aceitou 70/30.",
+  "certa": "No split-scope um servidor fica com a maior parte dos endereços e o outro com a menor, como reserva. A banca deu 70/30; a documentação da Microsoft costuma citar 80/20, ausente das opções.",
+  "erradas": {
+   "A": "100/0 não divide nada: o segundo servidor ficaria sem endereços.",
+   "B": "90/10 deixa o servidor secundário com reserva pequena demais segundo a banca.",
+   "D": "60/40 não foi a proporção considerada pela banca.",
+   "E": "50/50 é balanceamento igual, não a divisão principal/reserva recomendada."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-54",
+  "topico": "so-windows-linux",
+  "regra": "No CentOS/RHEL o serviço de firewall é firewalld: start liga agora, enable liga no boot.",
+  "certa": "O daemon se chama firewalld. systemctl start firewalld o inicia imediatamente e systemctl enable firewalld garante a ativação automática nos próximos boots.",
+  "erradas": {
+   "A": "O nome da unidade é firewalld, não firewall.",
+   "B": "rerun não é subcomando do systemctl, e o nome do serviço está errado.",
+   "D": "Serviço com nome errado e opções --flush e –fullsecurity inexistentes no systemctl.",
+   "E": "rerun não existe e opções como --add-service são do firewall-cmd, não do systemctl."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-55",
+  "topico": "so-windows-linux",
+  "regra": "YaST tem interface gráfica (Qt/GTK) e de texto (ncurses); a ncurses é para quem NÃO tem ambiente gráfico, inclusive via SSH.",
+  "certa": "I é correta: YaST gerencia pacotes, impressoras, firewall, FTP e partições. III é correta: a interface ncurses é leve e roda via SSH. II erra ao dizer que a ncurses é para sistemas com servidor X; ela serve justamente para sistemas sem X.",
+  "erradas": {
+   "A": "Esquece a III, que também é correta.",
+   "B": "A II é a falsa: a interface ncurses é para sistemas sem servidor gráfico.",
+   "C": "Esquece a I, que lista corretamente funções do YaST.",
+   "D": "Inclui a II, que está errada, e exclui a III, que está correta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-59",
+  "topico": "virtualizacao",
+  "regra": "Na divisão VMware: gestão/automação gerencia tudo centralmente; infraestrutura virtual gerencia e aloca recursos; virtualização cria as VMs.",
+  "certa": "A banca considerou só a I correta. Pela classificação usada, II e III estão trocadas: os produtos de virtualização é que criam VMs, e os de infraestrutura virtual é que monitoram e alocam recursos entre elas.",
+  "erradas": {
+   "B": "A II atribui à virtualização o papel de monitorar e alocar recursos, que a banca atribui à infraestrutura virtual.",
+   "C": "A III atribui à infraestrutura virtual a criação de VMs, que a banca atribui aos produtos de virtualização.",
+   "D": "Inclui a II, considerada trocada pela banca.",
+   "E": "II e III têm as funções invertidas na classificação usada."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-60",
+  "topico": "virtualizacao",
+  "regra": "Consolidação de servidores = vários servidores em VMs num host: menos espaço, mais utilização, isolamento e disponibilidade.",
+  "certa": "Na visão da banca, consolidar em VMs isola os serviços entre si e facilita recursos como migração e snapshots, aumentando segurança e disponibilidade.",
+  "erradas": {
+   "A": "Consolidação reduz o espaço físico, pois diminui a quantidade de máquinas.",
+   "B": "Consolidar aumenta a taxa de utilização dos servidores, não diminui.",
+   "C": "VMs isoladas favorecem ambientes seguros de desenvolvimento e teste.",
+   "E": "Vários ambientes em VMs aumentam a flexibilidade, não reduzem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-61",
+  "topico": "virtualizacao",
+  "regra": "Virtualização = vários SOs (inclusive diferentes) numa mesma máquina física. Dividir trabalho entre várias máquinas é computação distribuída.",
+  "certa": "A virtualização permite simular/rodar sistemas operacionais em máquinas virtuais sobre uma única máquina física. Só a II está correta.",
+  "erradas": {
+   "A": "A I descreve computação distribuída/grid, não virtualização.",
+   "C": "A III é falsa: a virtualização permite SOs diferentes na mesma máquina física.",
+   "D": "I descreve computação distribuída e III é falsa.",
+   "E": "A III é falsa: vários tipos de SO podem rodar no mesmo hardware."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-62",
+  "topico": "virtualizacao",
+  "regra": "Juntar vários servidores subutilizados em VMs numa só máquina = consolidação de servidores.",
+  "certa": "Máquinas caras trabalhando abaixo da capacidade foram substituídas por uma máquina com todos os servidores em VMs: é a definição de consolidação de servidores.",
+  "erradas": {
+   "A": "Particionar é dividir um recurso, não juntar servidores numa máquina.",
+   "B": "Desfragmentação reorganiza blocos em disco.",
+   "D": "Formatação prepara um disco/sistema de arquivos.",
+   "E": "Indexação organiza dados para busca."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-67",
+  "topico": "docker-kubernetes",
+  "regra": "Docker = cliente-servidor: o cliente fala com o daemon via API REST, por socket UNIX ou rede; o daemon gerencia contêineres.",
+  "certa": "A documentação do Docker descreve exatamente isso: arquitetura cliente-servidor, daemon que constrói, executa e distribui contêineres, comunicação por API REST sobre soquetes UNIX ou interface de rede.",
+  "erradas": {
+   "A": "Docker não é MVC e não usa bluetooth para comunicação cliente-daemon.",
+   "B": "Não é thin client, e não há comunicação via wireless/bluetooth.",
+   "C": "Docker não é serverless nem usa MPI.",
+   "E": "\"Mesh app and service\" não é a arquitetura do Docker e wireless não é o canal."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-68",
+  "topico": "docker-kubernetes",
+  "regra": "Dockerfile começa com FROM (imagem base); RUN, ADD, EXPOSE, WORKDIR vêm depois.",
+  "certa": "Todo Dockerfile válido inicia com FROM, que define a imagem base (só diretivas de parser, comentários e ARG podem antecedê-lo).",
+  "erradas": {
+   "A": "ADD copia arquivos para a imagem; vem após o FROM.",
+   "B": "RUN executa comandos numa camada sobre a imagem base.",
+   "D": "EXPOSE documenta portas; não inicia o Dockerfile.",
+   "E": "WORKDIR define o diretório de trabalho, após o FROM."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-69",
+  "topico": "docker-kubernetes",
+  "regra": "Docker Registry: notificações/integrações (bugsnag, new relic, CORS), vários backends de storage; não guarda contas de usuário em banco local.",
+  "certa": "A configuração do registry tem seções para bugsnag, newrelic e cors (V), suporta drivers de armazenamento como S3, Azure, GCS ou filesystem local (V), e não mantém base local de contas: a autenticação é delegada (F).",
+  "erradas": {
+   "A": "O primeiro é verdadeiro: o registry tem integração com bugsnag, new relic e cors; e o terceiro é falso.",
+   "C": "O registry suporta vários backends de armazenamento, e não guarda contas em banco local.",
+   "D": "O primeiro item é verdadeiro: bugsnag, newrelic e cors existem na configuração do registry.",
+   "E": "O segundo é verdadeiro: o registry aceita storage em nuvem ou filesystem local."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-26",
+  "topico": "so-windows-linux",
+  "regra": "Criptografia de volume inteiro no Windows = BitLocker.",
+  "certa": "O BitLocker criptografa volumes completos e protege os dados de dispositivos perdidos, roubados ou descartados de forma inadequada.",
+  "erradas": {
+   "B": "Regedit é o editor do registro do Windows.",
+   "C": "Espelhamento replica dados, não os criptografa.",
+   "D": "RAID trata de redundância/desempenho de discos, não de criptografia.",
+   "E": "Defrag desfragmenta o disco."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-27",
+  "topico": "so-windows-linux",
+  "regra": "Windows proíbe \\ / : * ? \" < > | em nomes; pasta e arquivo com nome idêntico não coexistem no mesmo local.",
+  "certa": "III é correta: \":\" é caractere proibido em nomes de arquivo no Windows. I é falsa (em nenhum local, nem na área de trabalho, se cria pasta e arquivo com nome idêntico) e II é falsa (não há limite de 256 pastas ou 1024 arquivos).",
+  "erradas": {
+   "A": "I e II são falsas: não há exceção na Área de trabalho nem limites de 256/1024.",
+   "B": "A I é falsa: a Área de trabalho não permite pasta e arquivo com mesmo nome.",
+   "C": "A II é falsa: pastas no Windows não têm limite de 256 subpastas ou 1024 arquivos.",
+   "E": "I e II são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-57",
+  "topico": "docker-kubernetes",
+  "regra": "Docker empacota em unidades padronizadas; Kubernetes serve a qualquer escala; agendar contêineres por recursos no cluster é do Kubernetes.",
+  "certa": "A banca considerou as três falsas. I: Docker empacota software em unidades padronizadas (contêineres), não \"dinâmicas e flexíveis\". II: Kubernetes não é exclusivo de grandes data centers. III: escalonar contêineres num cluster conforme recursos é função do Kubernetes, não do Docker.",
+  "erradas": {
+   "A": "II é falsa: Kubernetes não é exclusivo para grande escala.",
+   "B": "III é falsa: o agendamento de contêineres no cluster é função do orquestrador (Kubernetes).",
+   "C": "II e III são claramente falsas.",
+   "D": "II é falsa: o Kubernetes roda em qualquer escala, até numa máquina local."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-46",
+  "topico": "so-windows-linux",
+  "regra": "Paginação: páginas de tamanho fixo, qualquer página lógica em qualquer quadro livre; sem fragmentação externa (só interna).",
+  "certa": "Como páginas e quadros têm o mesmo tamanho fixo, uma página lógica pode ser colocada em qualquer quadro físico livre; a tabela de páginas faz o mapeamento.",
+  "erradas": {
+   "A": "O tamanho da página é fixo e definido pelo hardware/SO; não muda durante a execução.",
+   "B": "O espaço de endereçamento lógico não depende da memória física instalada; a memória virtual o amplia.",
+   "D": "Paginação elimina a fragmentação externa; pode haver só fragmentação interna na última página."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-47",
+  "topico": "so-windows-linux",
+  "regra": "pwck verifica a integridade de /etc/passwd e /etc/shadow; pwconv gera shadow; passwd troca senha; pwd mostra diretório.",
+  "certa": "pwck (password check) confere se todas as entradas de /etc/passwd e /etc/shadow estão no formato certo e com dados válidos.",
+  "erradas": {
+   "A": "passwd altera a senha de um usuário; não valida os arquivos.",
+   "C": "pwconv cria/sincroniza /etc/shadow a partir de /etc/passwd.",
+   "D": "pwd mostra o diretório de trabalho atual."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-10",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "O que define nuvem privada é atender exclusivamente uma organização, não estar na Internet ou na intranet.",
+  "certa": "As três soluções atendem exclusivamente à CVM, portanto todas são nuvens privadas. Operar pela Internet ou intranet e trocar dados entre si não muda o modelo de implantação.",
+  "erradas": {
+   "B": "Multicloud combina provedores/nuvens diferentes; aqui é um único provedor com nuvens dedicadas.",
+   "C": "Híbrida exige combinar nuvem pública com privada; não há pública aqui.",
+   "D": "Operar na Internet não torna a nuvem pública; A e C são exclusivas da CVM.",
+   "E": "A e B são privadas que trocam dados; sem nuvem pública não há híbrida."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-41",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Tempo real precisa de previsibilidade: filas de mensagens com prioridade garantem que mensagens urgentes sejam tratadas primeiro.",
+  "certa": "Para a banca, filas de mensagens prioritárias atendem ao requisito de tempo real: mensagens críticas passam à frente, com entrega ordenada e previsível, sem exigir sincronização manual.",
+  "erradas": {
+   "A": "Pipes anônimos são FIFO sem prioridade e restritos a processos aparentados.",
+   "B": "Semáforos sincronizam, mas não transportam dados nem priorizam mensagens.",
+   "D": "Memória compartilhada é rápida, mas exige sincronização extra e não prioriza nada.",
+   "E": "Sockets de rede têm latência imprevisível, ruins para tempo real."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-42",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Starvation se resolve com aging: aumentar gradualmente a prioridade de quem espera muito.",
+  "certa": "O problema é prioridade fixa deixando processos esperando indefinidamente. A solução clássica é o envelhecimento (aging): prioridade dinâmica que cresce com o tempo de espera, até o processo ser atendido.",
+  "erradas": {
+   "A": "Round-Robin ignora prioridades; a pista pede reestruturar a lógica de prioridade sem perder eficiência.",
+   "C": "FCFS elimina priorização e pode piorar o tempo de resposta (efeito comboio).",
+   "D": "Previsão de demanda não garante que o processo esquecido seja atendido.",
+   "E": "Cotas fixas ajustadas manualmente não resolvem a espera indefinida automaticamente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-43",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Arquitetura = o que o programador vê (instruções, endereçamento, tipos). Organização = como é implementado (pipeline, cache, sinais).",
+  "certa": "O pipeline de cinco estágios é detalhe de implementação, invisível ao conjunto de instruções: é estritamente organização.",
+  "erradas": {
+   "A": "Modos de endereçamento são parte da arquitetura (ISA).",
+   "B": "Ser CISC é característica do conjunto de instruções, logo arquitetura.",
+   "C": "Ter instruções de ponto flutuante é definido na arquitetura.",
+   "E": "\"Otimização para nuvem\" é vaga, e a matriz de processadores não é o exemplo estrito pedido."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-44",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Ciclo de vida: criação, pronto, executando, bloqueado, terminado. Deadlock = espera circular por recursos retidos.",
+  "certa": "A sequência lógica é criação, pronto, executando, espera/bloqueado e terminado, e o deadlock é bem descrito: processos bloqueados retêm recursos e esperam recursos de outros, formando ciclo.",
+  "erradas": {
+   "B": "A ordem começa por executando, e o SO não resolve deadlock automaticamente por preempção regular.",
+   "C": "Ordem incoerente (criação depois de executando), e prioridade não evita deadlock.",
+   "D": "Ordem incoerente: o processo não começa bloqueado nem é criado após executar.",
+   "E": "Começar por terminado é absurdo, e semáforos podem até causar deadlock."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-47",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Heap e stack crescem conforme a execução; ajustá-los dinamicamente é melhor que tamanhos fixos arbitrários.",
+  "certa": "Heap (alocação dinâmica) e stack (chamadas de função) variam conforme o comportamento do programa; ajustar seus tamanhos em tempo real usa a memória com eficiência.",
+  "erradas": {
+   "A": "Stack fixa e pequena causa stack overflow em programas legítimos.",
+   "B": "O segmento de código tem o tamanho do programa; sobra de espaço não melhora desempenho.",
+   "D": "A BSS deve ter o tamanho que o programa precisa; fixá-la ignora as necessidades.",
+   "E": "Aumentar o segmento de dados não acelera o acesso a variáveis globais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-48",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Memória virtual com paginação sob demanda carrega só o necessário: melhora uso de memória e reduz I/O.",
+  "certa": "Com paginação sob demanda, só as páginas realmente usadas são carregadas, poupando memória e reduzindo transferências desnecessárias de disco: melhora as duas coisas ao mesmo tempo.",
+  "erradas": {
+   "A": "Swapping frequente gera thrashing e muito I/O, degradando o desempenho.",
+   "B": "Memória fixa dedicada a I/O desperdiça memória e não se adapta à carga.",
+   "C": "Spooling intensivo atende só a dispositivos dedicados e não melhora o gerenciamento de memória.",
+   "E": "Interrupções melhoram I/O, mas não tratam do gerenciamento de memória, como pede o enunciado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-51",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Interrupção: pausa o programa, salva o contexto, executa a rotina de tratamento e restaura o estado anterior.",
+  "certa": "A interrupção alerta o processador, que suspende temporariamente o programa, salva o estado, trata o evento e depois restaura o contexto para continuar de onde parou.",
+  "erradas": {
+   "A": "Há interrupções geradas por software (traps, instruções INT).",
+   "B": "Interrupções têm prioridades e podem ser mascaradas ou aninhadas.",
+   "C": "O estado da tarefa é salvo antes do tratamento, senão não seria possível retomá-la.",
+   "D": "Interrupções são essenciais nos sistemas operacionais modernos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-52",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Lei de Amdahl: o ganho do paralelismo é limitado pela parte do código que precisa rodar sequencialmente.",
+  "certa": "Mais processadores melhoram o desempenho até certo ponto; a fração sequencial do código impõe um teto ao speedup, como diz a Lei de Amdahl.",
+  "erradas": {
+   "A": "Eficiência não é simplesmente inversamente proporcional ao número de processadores; há ganho até um limite.",
+   "C": "Multiprocessamento não elimina partes sequenciais do código.",
+   "D": "Troca de contexto e multitarefa não impedem eficiência; a regra é falsa.",
+   "E": "Mais processadores não resolvem gargalos de código ruim ou sequencial."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-54",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Sistema de arquivos distribuído e de alta disponibilidade = HDFS; FAT32, NTFS, ext4 e APFS são locais.",
+  "certa": "O enunciado fala em sistema operacional distribuído e alta disponibilidade. Entre as opções, só o HDFS é distribuído, replicando blocos entre vários nós.",
+  "erradas": {
+   "A": "FAT32 é sistema de arquivos local e simples.",
+   "B": "NTFS é sistema de arquivos local do Windows.",
+   "C": "ext4 é sistema de arquivos local do Linux.",
+   "E": "APFS é sistema de arquivos local da Apple."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-55",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Tempo de resposta inconsistente com threads: priorize as threads críticas no escalonamento.",
+  "certa": "Dar maior prioridade às threads que fazem operações críticas garante que elas sejam escalonadas primeiro nos núcleos, reduzindo a variação no tempo de resposta.",
+  "erradas": {
+   "A": "Mais threads não garantem desempenho; podem aumentar contenção e troca de contexto.",
+   "C": "Prender todas as threads num núcleo desperdiça o paralelismo dos múltiplos núcleos.",
+   "D": "Reescrever para modelo de eventos foge do problema de gerenciamento de threads proposto.",
+   "E": "Reduzir a prioridade do próprio aplicativo tende a piorar seu desempenho."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-56",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Execução especulativa: prevê o desvio, executa adiantado e desfaz os resultados se a previsão errar.",
+  "certa": "Com a unidade de previsão de salto, o processador executa instruções antes de saber se serão necessárias e descarta/reverte os efeitos quando a previsão falha, ganhando desempenho sem perder precisão.",
+  "erradas": {
+   "A": "Execução fora de ordem é justamente não seguir estritamente a ordem do programa, respeitando dependências.",
+   "B": "Esperar todas as instruções anteriores elimina o pipeline e a especulação.",
+   "D": "O processador não para todas as operações para executar uma instrução.",
+   "E": "O processador não analisa o programa inteiro a cada instrução."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-57",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Best Fit = escolhe o MENOR espaço livre que caiba; First Fit = o primeiro; Worst Fit = o maior.",
+  "certa": "A pista \"menor espaço adequado\" define o Best Fit. A banca o considerou solução à fragmentação externa, embora na prática ele a reduza só em parte (pode gerar pequenos buracos).",
+  "erradas": {
+   "A": "First Fit pega o primeiro espaço que caiba, não o menor.",
+   "C": "Worst Fit pega o maior espaço disponível.",
+   "D": "Next Fit é o First Fit continuando da última posição.",
+   "E": "Quick Fit usa listas separadas por tamanhos comuns, não procura o menor espaço."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-58",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Memória virtual usa disco para parecer haver mais RAM, permitindo rodar programas maiores que a memória física.",
+  "certa": "A memória virtual usa armazenamento secundário (swap/paginação) para estender a RAM, permitindo executar programas maiores que a memória física.",
+  "erradas": {
+   "A": "Memória virtual não acelera a CPU nem elimina armazenamento secundário; ela depende dele.",
+   "B": "Não reduz a RAM disponível; aumenta o espaço de endereçamento.",
+   "D": "Não é obsoleta; quase todos os SOs modernos a usam.",
+   "E": "Não tem relação com cloud computing nem acesso remoto a memória."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-60",
+  "topico": "sistemas-operacionais-arquitetura",
+  "regra": "Múltiplas filas com feedback ajusta prioridades dinamicamente pelo comportamento do processo; soluções rígidas e únicas são armadilha.",
+  "certa": "O enunciado pede otimizar escalonamento em multiprocessador. Múltiplas filas com realimentação movem processos entre filas conforme o uso de CPU e I/O, adaptando prioridades dinamicamente.",
+  "erradas": {
+   "A": "Quantum fixo ignorando prioridades não adapta o escalonamento às características dos processos.",
+   "B": "Semáforo binário com mesmo valor para tudo não atende todos os casos de sincronização (ex.: contadores).",
+   "D": "Um lock global único serializa tudo e destrói o paralelismo em multiprocessador.",
+   "E": "Prioridades fixas sem tratar inversão de prioridade causam starvation e bloqueios."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-49",
+  "topico": "protocolos-aplicacao",
+  "regra": "HTTPS = HTTP sobre SSL/TLS; FTPS = FTP sobre SSL/TLS; SFTP = transferência sobre SSH, não usa SSL.",
+  "certa": "HTTPS combina HTTP com SSL/TLS e cifra toda a comunicação entre navegador e servidor, independentemente de o conteúdo ser estático ou dinâmico.",
+  "erradas": {
+   "A": "SSL/TLS cifra qualquer conteúdo; não há restrição a páginas estáticas.",
+   "B": "FTPS pode proteger também o canal de dados, não só o login.",
+   "C": "SFTP usa a criptografia do SSH, não compressão, para garantir segurança.",
+   "E": "SSL não foi feito só para e-mail; é a base do HTTPS e do FTPS."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-53",
+  "topico": "storage-das-nas-san",
+  "regra": "Acesso rápido + tolerância a falhas + escala horizontal = armazenamento em nuvem elástico e durável.",
+  "certa": "Serviços de armazenamento em nuvem oferecem elasticidade (escalam horizontalmente), alta durabilidade por replicação e disponibilidade, atendendo a todos os requisitos.",
+  "erradas": {
+   "A": "HDs USB em série não escalam bem, nem dão tolerância a falhas.",
+   "B": "Fita magnética tem acesso lento e sequencial; serve para backup, não acesso rápido.",
+   "C": "RAID 0 não tem redundância: perde tudo se um disco falhar.",
+   "E": "Disquetes são obsoletos, lentos e de capacidade ínfima."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-15",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Infraestrutura exclusiva de uma organização = nuvem privada, mesmo que o provedor a opere.",
+  "certa": "Os dados ficam numa máquina exclusiva da CVM, com o provedor responsável pela infraestrutura: uso exclusivo de uma organização caracteriza nuvem privada (como o Exadata Cloud@Customer).",
+  "erradas": {
+   "A": "Nuvem pública é compartilhada entre vários clientes, contrariando a exclusividade exigida.",
+   "C": "Comunitária é compartilhada por várias organizações com interesses comuns.",
+   "D": "Híbrida combina pública e privada; aqui só há o ambiente exclusivo.",
+   "E": "IaaS é modelo de serviço, não modelo de implantação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-16",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Oferecer banco de dados pronto para outros desenvolverem sistemas = plataforma (PaaS/DBaaS).",
+  "certa": "O órgão gerencia o SGBD e entrega aos clientes internos bancos de dados provisionados para seus sistemas: eles recebem uma plataforma pronta, sem cuidar de SO ou SGBD, ou seja, PaaS.",
+  "erradas": {
+   "A": "Em IaaS os clientes receberiam VMs/infraestrutura e instalariam o SGBD eles mesmos.",
+   "B": "DaaS (Desktop as a Service) entrega desktops virtuais.",
+   "C": "SaaS seria uma aplicação final pronta, não bancos para sistemas.",
+   "E": "NaaS entrega serviços de rede."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-17",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Nuvem no datacenter do próprio órgão e para uso exclusivo dele = privada, mesmo com hardware gerido por terceiro.",
+  "certa": "A solução fica no datacenter do órgão, para uso exclusivo dele. Quem gerencia o hardware não altera o modelo: é nuvem privada.",
+  "erradas": {
+   "B": "Não há combinação com nuvem pública, logo não é híbrida.",
+   "C": "On-premises descreve local da infraestrutura, não modelo de implantação de nuvem.",
+   "D": "Nuvem pública é compartilhada; aqui o uso é exclusivo.",
+   "E": "Edge é processamento perto da fonte dos dados, não modelo de implantação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-18",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Vantagem típica da nuvem privada: maior controle sobre administração e configuração.",
+  "certa": "Na nuvem privada a organização tem mais controle sobre a infraestrutura, sua configuração e seus dados; no SaaS público ela quase não configura nada.",
+  "erradas": {
+   "A": "Nuvem privada exige mais profissionais do órgão, não menos.",
+   "C": "Só há uma conexão com a internet; não há mais provedores de comunicação.",
+   "D": "Os requisitos tecnológicos são iguais, então não há ganho de desempenho garantido.",
+   "E": "Nuvem pública tende a ser mais elástica, por ter mais recursos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-24",
+  "topico": "puppet-ansible",
+  "regra": "Ansible reutilizável e idempotente = roles + variáveis + módulos (não shell, não valores fixos, não segredos no código).",
+  "certa": "Roles organizam tarefas em módulos reaproveitáveis e variáveis permitem customizar cada ambiente sem reescrever playbooks.",
+  "erradas": {
+   "A": "Comandos shell não são idempotentes por padrão; módulos nativos são preferíveis.",
+   "B": "Senhas e chaves em texto no playbook são falha de segurança; use Ansible Vault.",
+   "C": "Valores fixos impedem a reutilização em ambientes diferentes.",
+   "D": "Módulos específicos de um provedor sem abstração dificultam reusar em outras nuvens."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-26",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Conformidade com leis locais em tenant global = políticas de retenção de dados específicas por região.",
+  "certa": "Normas locais (como LGPD e GDPR) exigem prazos e regras de guarda diferentes; políticas de retenção por região atendem diretamente a essas exigências.",
+  "erradas": {
+   "A": "Fuso horário único ignora as localidades e não trata conformidade.",
+   "B": "Idioma único não atende exigências regulatórias.",
+   "D": "Restringir apps por local não garante conformidade com regras de dados.",
+   "E": "Licenças de um único país não tratam normas locais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-27",
+  "topico": "nuvem-iaas-paas-saas",
+  "regra": "Primeiro passo num tenant do Office 365: ter ao menos uma conta de administrador global.",
+  "certa": "Sem um usuário administrador ninguém consegue configurar domínios, usuários e licenças do tenant; os demais itens não são obrigatórios para começar.",
+  "erradas": {
+   "A": "AD local é opcional; o tenant usa Microsoft Entra ID (Azure AD) na nuvem.",
+   "C": "Os aplicativos podem ser usados na web; instalação local não é pré-requisito.",
+   "D": "O certificado SSL é fornecido pela Microsoft; não precisa ser comprado.",
+   "E": "VPN não é necessária para acessar o Office 365."
+  },
+  "discutivel": false
+ }
+]

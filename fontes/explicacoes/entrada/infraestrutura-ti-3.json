@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-47",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O órgão XPTO do Poder Judiciário está implementando tecnologia em nuvem para prover serviços para outros órgãos. Os serviços ofertados consistirão em um ambiente no qual os clientes receberão máquinas virtuais, com suas áreas de armazenamento definidas (storage) e as interfaces de rede de acordo com os ambientes (produtivos ou não produtivos), nas quais poderão instalar os sistemas operacionais e suas aplicações para disponibilizarem serviços para seus clientes.\n\nDe acordo com a NIST SP 800-145, o modelo de serviço de nuvem implementado pelo órgão XPTO é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "infrastructure as a service;"
+   },
+   {
+    "letra": "B",
+    "texto": "on-demand self-service;"
+   },
+   {
+    "letra": "C",
+    "texto": "software as a service;"
+   },
+   {
+    "letra": "D",
+    "texto": "platform as a service;"
+   },
+   {
+    "letra": "E",
+    "texto": "measured service."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-48",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Centro de Dados (CD) de um órgão público passou por algumas reformas e recebeu o acréscimo de alguns itens à sua infraestrutura para aumentar sua resiliência. Atualmente o CD possui geradores com tanques de combustível externos para reabastecimento, nobreaks e aparelhos de refrigeração redundantes. Apesar dessas redundâncias, os serviços do CD ficam indisponíveis quando há interrupções não planejadas ou falhas graves em seu único sistema de distribuição elétrica.\n\nDe acordo com os níveis de classificação Tier do Uptime Institute, o CD do órgão público está classificado no tier:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0;"
+   },
+   {
+    "letra": "B",
+    "texto": "I;"
+   },
+   {
+    "letra": "C",
+    "texto": "II;"
+   },
+   {
+    "letra": "D",
+    "texto": "III;"
+   },
+   {
+    "letra": "E",
+    "texto": "IV."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-49",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de virtualização de um órgão público administra um cluster VMware composto por 6 hosts esx. Nesse cluster há um sistema de missão crítica que requer alto índice de disponibilidade. Para assegurar a disponibilidade desse sistema, a equipe de virtualização criou 2 máquinas virtuais idênticas e configurou-as para estarem sempre hospedadas em hosts esx diferentes.\n\nO recurso que assegura a configuração aplicada nas máquinas virtuais é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "vCenter high availability;"
+   },
+   {
+    "letra": "B",
+    "texto": "fault tolerance;"
+   },
+   {
+    "letra": "C",
+    "texto": "cluster DRS;"
+   },
+   {
+    "letra": "D",
+    "texto": "distributed power management;"
+   },
+   {
+    "letra": "E",
+    "texto": "vMotion."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-50",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de banco de dados (BD) necessita implementar em sua infraestrutura própria um cluster de BD com 3 nós (3 servidores físicos), os quais irão compartilhar os mesmos discos, que deverão ser apresentados para os 3 nós como raw devices para criação da base de dados. O protocolo utilizado deverá ser o Fibre Channel (FC) e será utilizado um switch com suporte ao FC para permitir que os nós acessem os discos a eles apresentados.\n\nA arquitetura de armazenamento que deve ser utilizada para atender os requisitos de armazenamento para o cluster de BD é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "RAID 1;"
+   },
+   {
+    "letra": "B",
+    "texto": "DAS;"
+   },
+   {
+    "letra": "C",
+    "texto": "NAS;"
+   },
+   {
+    "letra": "D",
+    "texto": "RAID 6;"
+   },
+   {
+    "letra": "E",
+    "texto": "SAN."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-53",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista José gerencia o servidor LServer que executa RHEL (Red Hat Enterprise Linux). O servidor LServer possui o sistema de controle de acesso nativo do RHEL, o SELinux (Security-Enhanced Linux), habilitado no modo Enforcing. José precisa mapear o usuário local user10 do LServer para um dos usuários SELinux nativos do RHEL de forma que o SELinux restrinja os direitos de acesso do user10 ao mínimo necessário. O user10 prescinde de qualquer acesso como superusuário, mas necessita efetuar login no ambiente gráfico. O acesso à rede do user10 se dá apenas com o uso de navegadores web.\n\nPortanto, José deve mapear user10 para o usuário SELinux:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "user_u;"
+   },
+   {
+    "letra": "B",
+    "texto": "staff_u;"
+   },
+   {
+    "letra": "C",
+    "texto": "sysadm_u;"
+   },
+   {
+    "letra": "D",
+    "texto": "system_u;"
+   },
+   {
+    "letra": "E",
+    "texto": "xguest_u."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-54",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Ana precisa implantar o pod LogPod no cluster de Kubernetes KCluster do TJDFT de forma que todos os nós elegíveis do KCluster executem uma cópia do LogPod. Para que o KCluster apresente uma cópia do LogPod em cada nó elegível, de forma automática, Ana deve implantar o LogPod utilizando o recurso do Kubernetes:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ReplicationController;"
+   },
+   {
+    "letra": "B",
+    "texto": "ReplicaSet;"
+   },
+   {
+    "letra": "C",
+    "texto": "StatefulSet;"
+   },
+   {
+    "letra": "D",
+    "texto": "DaemonSet;"
+   },
+   {
+    "letra": "E",
+    "texto": "EndpointSlice."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-55",
+  "topicos": [
+   {
+    "id": "windows-server-servicos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista João administra o domínio Active Directory ad.tj.dft e precisa atribuir novas permissões ao usuário administrador RaizSD_u. O usuário RaizSD_u é membro de um grupo protegido do Active Directory. Sendo assim, para que esta alteração de permissões persista ao longo do tempo, João deve adicionar as novas permissões no objeto de ad.tj.dft:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "AdminSDHolder;"
+   },
+   {
+    "letra": "B",
+    "texto": "IIS_IUSRS;"
+   },
+   {
+    "letra": "C",
+    "texto": "rootDSE;"
+   },
+   {
+    "letra": "D",
+    "texto": "Krbtgt;"
+   },
+   {
+    "letra": "E",
+    "texto": "Replicator."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-56",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Sara modificou alguns arquivos do container Docker TJSiteContainer que se encontra em execução. Para criar uma imagem Docker a partir do estado atual de TJSiteContainer, a fim de persistirem as modificações efetuadas em seus arquivos, Sara deve utilizar o comando:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "docker create"
+   },
+   {
+    "letra": "B",
+    "texto": "docker diff"
+   },
+   {
+    "letra": "C",
+    "texto": "docker export"
+   },
+   {
+    "letra": "D",
+    "texto": "docker image save"
+   },
+   {
+    "letra": "E",
+    "texto": "docker commit"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-57",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Pedro definiu no Logstash do TJDFT um novo pipeline de processamento de dados de nome SPipeline. A saída definida em SPipeline exige que os dados sejam estruturados. No entanto, a entrada definida em SPipeline consiste em um arquivo de texto arbitrário e não estruturado. A fim de estruturar a entrada do SPipeline com o uso de expressões regulares, Pedro deve adicionar ao SPipeline o filtro do Logstash:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "drop;"
+   },
+   {
+    "letra": "B",
+    "texto": "mutate;"
+   },
+   {
+    "letra": "C",
+    "texto": "grok;"
+   },
+   {
+    "letra": "D",
+    "texto": "clone;"
+   },
+   {
+    "letra": "E",
+    "texto": "aggregate."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-38",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João decidiu implementar um sistema RAID por meio de um conjunto de dois discos rígidos e utilizando a técnica de striping para distribuição de dados através de ambos os discos e sem espelhamento. Esse nível de RAID é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "RAID 0."
+   },
+   {
+    "letra": "B",
+    "texto": "RAID 1."
+   },
+   {
+    "letra": "C",
+    "texto": "RAID 10."
+   },
+   {
+    "letra": "D",
+    "texto": "RAID 50."
+   },
+   {
+    "letra": "E",
+    "texto": "RAID 100."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-39",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir escrito em shell script:\n\n```\n#!/bin/bash\n\nvar=\"http://www.website_trt.com.br\"\n\nvar=${var//o/x}\n\n[[ $var ]] && echo ${var:7}\n```\n\nAo executar esse programa em um terminal será escrito na saída padrão:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "www.website_trt.com.br"
+   },
+   {
+    "letra": "B",
+    "texto": "www.website_trt.cxm.br"
+   },
+   {
+    "letra": "C",
+    "texto": "website"
+   },
+   {
+    "letra": "D",
+    "texto": "http://www.website_trt"
+   },
+   {
+    "letra": "E",
+    "texto": "http://www.website_trt.com.br"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-40",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre a ferramenta de monitoramento Prometheus, analise as afirmativas a seguir.\nI. Armazena fundamentalmente todos os dados como séries temporais.\nII. Possui uma linguagem para consulta das métricas armazenadas denominada PromQL.\nIII. Coleta métricas através do protocolo HTTP.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-48",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A porta, configurada por padrão, da console de administração de um servidor Wildfly 26.1 é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "995."
+   },
+   {
+    "letra": "B",
+    "texto": "1433."
+   },
+   {
+    "letra": "C",
+    "texto": "5672."
+   },
+   {
+    "letra": "D",
+    "texto": "8080."
+   },
+   {
+    "letra": "E",
+    "texto": "9990."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-50",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A plataforma Elasticsearch integra diversos produtos compondo a Elastic Stack, cada um desses produtos possui funcionalidades bem definidas. O produto nativo da Stack que permite a visualização de dados é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "dashviewer."
+   },
+   {
+    "letra": "B",
+    "texto": "inforgram."
+   },
+   {
+    "letra": "C",
+    "texto": "tableau."
+   },
+   {
+    "letra": "D",
+    "texto": "kibana."
+   },
+   {
+    "letra": "E",
+    "texto": "x-pack."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-57",
+  "topicos": [
+   {
+    "id": "puppet-ansible",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao Ansible da Red Hat, analise os itens a seguir.\nI. É uma ferramenta de automação que permite configurar sistemas, implantar softwares e orquestrar tarefas avançadas de TI, tais como implantações contínuas ou atualizações contínuas com tempo de inatividade zero.\nII. Ele é centralizado e pode se conectar facilmente com Kerberos, LDAP e outros sistemas de gerenciamento de autenticação descentralizada.\nIII. Sua exposição à segurança é bastante reduzida pois usa a ferramenta OpenSSH para efetuar login remoto com o protocolo SSH.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I e III, apenas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-58",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A infraestrutura recomendada para instalar o Rancher em um cluster Kubernetes K3 de alta disponibilidade é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "dois nós Linux, normalmente máquina virtual, e um banco de dados externo do tipo NoSQL."
+   },
+   {
+    "letra": "B",
+    "texto": "um cluster com Linux com menos dois nós ou quatro nós se Windows Server normalmente máquinas virtuais; com pelos menos 64 GB de memória RAM no provedor de infraestrutura e um banco de dados externo do tipo NoSQL."
+   },
+   {
+    "letra": "C",
+    "texto": "um cluster com Linux de dois nós normalmente máquinas virtuais; com pelos menos 48 GB de memória RAM no provedor de infraestrutura."
+   },
+   {
+    "letra": "D",
+    "texto": "dois nós Linux, normalmente máquinas virtuais; um banco de dados externo do tipo relacional, um balanceador de carga e um registro DNS."
+   },
+   {
+    "letra": "E",
+    "texto": "quatro nós Windows Server, normalmente máquinas virtuais; um banco de dados externo do tipo relacional, um balanceador de carga entre os quatro nós e dois registros DNS como redundância."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-58",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O ElasticSearch é o motor de buscas e análises por trás da Elastic Stack. Ele é capaz de proceder a análises de textos em dois momentos distintos (tempo de indexação e tempo de busca). Os componentes analisadores de texto são denominados",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Filtros Padrão, Filtros de Características e Filtros Personalizados."
+   },
+   {
+    "letra": "B",
+    "texto": "Tokenizadores, Filtros de Log e Filtros Personalizados."
+   },
+   {
+    "letra": "C",
+    "texto": "Filtros de Caracteres, Tokenizadores e Filtros de Tokens."
+   },
+   {
+    "letra": "D",
+    "texto": "Filtros de Log, Filtros de Caracteres e Filtros de Tokens."
+   },
+   {
+    "letra": "E",
+    "texto": "Filtros Personalizados, Filtros de Características e Filtros de Log."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-60",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A ferramenta de desenvolvimento e depuração, utilizada no Kibana 7.0, que permite que um analista faça parser de dados não estruturados presentes em diferentes tipos de arquivos de logs de servidores web ou de banco de dados se denomina",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "logprofiler."
+   },
+   {
+    "letra": "B",
+    "texto": "logstach."
+   },
+   {
+    "letra": "C",
+    "texto": "timelion."
+   },
+   {
+    "letra": "D",
+    "texto": "beats."
+   },
+   {
+    "letra": "E",
+    "texto": "grok."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-63",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O RPM Package Manager é um sistema executado em várias distribuições Linux e UNIX. O conjunto completo de modos básicos de operação do RPM é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "consulta, atualização e instalação de pacotes."
+   },
+   {
+    "letra": "B",
+    "texto": "instalação, atualização, criação e depuração de pacotes."
+   },
+   {
+    "letra": "C",
+    "texto": "valoração, reinstalação, consulta e desinstalação de pacotes."
+   },
+   {
+    "letra": "D",
+    "texto": "instalação, desinstalação, valoração, consulta, monitoramento e depuração de pacotes."
+   },
+   {
+    "letra": "E",
+    "texto": "criação, instalação, desinstalação, atualização, consulta e verificação de pacotes."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-64",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o script abaixo.\n\n```\n#!/bin/bash\nNR=-31;\nuntil [ ${NR} -gt 273 ];\ndo echo \"NR=${NR}\"; NR=$[ ${NR} +49 ];\n     echo \" FIM=${NR}\";\n     echo \" Conta=$((count++))\";\ndone\n```\n\nAssinale a opção que indica quantas linhas serão impressas na tela de um terminal Linux e quais os valores de ${NR} e de count ao término da execução do script.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "7, 273 e 6."
+   },
+   {
+    "letra": "B",
+    "texto": "14, 312 e 7."
+   },
+   {
+    "letra": "C",
+    "texto": "14, 263 e 7."
+   },
+   {
+    "letra": "D",
+    "texto": "21, 361 e 7."
+   },
+   {
+    "letra": "E",
+    "texto": "21, 312 e 6."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-66",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A ferramenta Zabbix 6 é amplamente usada para monitoramento de redes; sua instalação e configuração requer pacotes de terceiros. Com relação aos seus requisitos de instalação, analise os itens a seguir.\nI. O Zabbix é construído em torno de servidores web, servidores de banco de dados e da linguagem de script Python.\nII. Os servidores de bancos de dados suportados, por padrão, são MySQL, PostreSQL ou MS SQL Server.\nIII. O frontend do Zabbix é suportado, por padrão, por servidores Web Apache.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, II e III."
+   },
+   {
+    "letra": "B",
+    "texto": "I apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "III apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-67",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O RAID é um subsistema de armazenamento de dados composto por várias unidades de discos individuais de baixo custo. Com relação ao RAID 6, analise os itens a seguir.\nI. Provê elevada tolerância a falhas e pode sustentar várias falhas simultâneas em suas unidades, efetua dois cálculos independentes de paridades que são armazenados em duas unidades distintas.\nII. Como desvantagem requer controladoras de disco mais complexas, que em geral, possuem alta sobrecarga para computar os endereçamentos das paridades.\nIII. Essa configuração é recomendada para aplicações de missão crítica pois os dados dos usuários são espelhados unidades de disco pareadas.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-68",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O cmdlet do Powershell no Windows 10 capaz de exibir o modelo e o fabricante de uma máquina é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Get-CimInstance - ClassName Win32_QuickFixEngineering - Property HotFixID."
+   },
+   {
+    "letra": "B",
+    "texto": "Get-CimInstance - ClassName Win32_LogonSession."
+   },
+   {
+    "letra": "C",
+    "texto": "Get-CimInstance - ClassName Win32_ComputerSystem."
+   },
+   {
+    "letra": "D",
+    "texto": "Get-CimInstance - ClassName Win32_OperatingSystem | Select-Object - Property BuildNumber, BuildType, OSType, ServicePackMajorVersion, ServicePackMinorVersion."
+   },
+   {
+    "letra": "E",
+    "texto": "Get-CimInstance - ClassName Win32_BIOS."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-53",
+  "topicos": [
+   {
+    "id": "protocolos-aplicacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os logs são fundamentais em TI para monitorar sistemas, detectar falhas e identificar atividades suspeitas. Eles ajudam na auditoria, na segurança e na tomada de decisões técnicas.\n\nA tabela a seguir apresenta 10 registros extraídos dos logs de acesso a um servidor web, contendo informações como IP, horário, endereço solicitado e o código de status HTTP retornado.\n\n```\nIPv4 Solicitante  Horário               Endereço solicitado  Código de Status HTTP\n45.87.21.14       28/Jun/2025 10:14:32  /admin               200\n203.0.13.56       28/Jun/2025 16:45:11  /site                301\n91.18.14.92       29/Jun/2025 02:33:56  /login               200\n18.51.10.88       29/Jun/2025 05:07:13  /docs                403\n23.95.16.4        29/Jun/2025 19:22:12  /config              401\n64.23.16.19       29/Jun/2025 21:55:42  /backup              404\n20.20.10.56       30/Jun/2025 00:12:18  /dashboard           200\n15.19.10.13       30/Jun/2025 03:03:34  /status              302\n34.17.59.81       30/Jun/2025 09:40:57  /.git                403\n13.45.67.89       30/Jun/2025 13:29:14  /test                400\n```\n\nAnalise os dados da tabela e assinale a opção correspondente ao endereço que foi redirecionado permanentemente para outro.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "/admin"
+   },
+   {
+    "letra": "B",
+    "texto": "/site"
+   },
+   {
+    "letra": "C",
+    "texto": "/backup"
+   },
+   {
+    "letra": "D",
+    "texto": "/status"
+   },
+   {
+    "letra": "E",
+    "texto": "/test"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-58",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE-PE tem adotado tecnologias de computação em nuvem como parte de sua estratégia de modernização da infraestrutura de TI, visando maior escalabilidade, eficiência e redução de encargos operacionais. No entanto, a escolha do modelo de serviço adequado impacta diretamente nas responsabilidades da equipe técnica quanto à gestão e à segurança do ambiente.\n\nDessa forma, com base nos modelos de serviço em nuvem e suas implicações para a segurança e a gestão de ambientes, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) No modelo Infrastructure as a Service (IaaS), cabe ao cliente a responsabilidade pela instalação, atualização e segurança do sistema operacional e das aplicações hospedadas.\n\n( ) Em ambientes Software as a Service (SaaS), o cliente pode ser responsável por configurar políticas de acesso, autenticação e permissões de usuários, quando essas opções são disponibilizadas pelo provedor.\n\n( ) No modelo Platform as a Service (PaaS), o provedor é responsável pelo ambiente de execução e pela infraestrutura, enquanto o cliente é responsável pelo código da aplicação e pela segurança das dependências utilizadas.\n\n( ) Considerando os modelos de serviço IaaS, PaaS e SaaS, nessa ordem, a responsabilidade pela gestão da infraestrutura é gradualmente transferida ao provedor da nuvem.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – V –V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-59",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com o crescimento de aplicações baseadas em microserviços, tornou-se comum o uso de ferramentas que automatizam a implantação e a gestão de múltiplos containers. O Docker Compose e o Kubernetes são duas soluções amplamente utilizadas nesse contexto, com propósitos semelhantes, mas características e níveis de complexidade distintos.\n\nAssinale a afirmativa que descreve corretamente essas ferramentas.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Ambos possuem a mesma finalidade, mas o Kubernetes depende do Docker Compose para executar múltiplos containers em ambiente de produção."
+   },
+   {
+    "letra": "B",
+    "texto": "O Docker Compose permite orquestração em larga escala com balanceamento de carga, escalonamento automático e autodescoberta de serviços, enquanto o Kubernetes é mais indicado para aplicações pequenas e testes locais."
+   },
+   {
+    "letra": "C",
+    "texto": "O Kubernetes é uma ferramenta exclusiva para execução de containers em ambientes com sistema operacional Windows, enquanto o Docker Compose é restrito ao Linux."
+   },
+   {
+    "letra": "D",
+    "texto": "O Kubernetes substitui totalmente o Docker Compose, sendo impossível utilizar Compose para testes locais de containers."
+   },
+   {
+    "letra": "E",
+    "texto": "O Docker Compose é usado principalmente para definir e executar containers localmente, enquanto o Kubernetes é uma plataforma de orquestração mais robusta, voltada para ambientes de produção distribuídos."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-60",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A transformação digital tem ampliado o uso de arquiteturas baseadas em computação em nuvem e edge computing. Ambas oferecem vantagens operacionais, mas apresentam diferenças significativas quanto à localização do processamento, latência, controle de dados e impactos regulatórios.\n\nConsiderando essas diferenças, assinale a afirmativa que está de acordo com os princípios da conformidade legal e da soberania digital.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A computação em nuvem tradicional dispensa a análise sobre a transferência internacional de dados quando há adoção de mecanismos de segurança, como a criptografia."
+   },
+   {
+    "letra": "B",
+    "texto": "Em contratos com operadores que utilizam computação em nuvem, a responsabilidade pelas decisões referentes ao tratamento de dados é transferida ao operador, desde que ele implemente medidas técnicas adequadas."
+   },
+   {
+    "letra": "C",
+    "texto": "A arquitetura distribuída do edge computing inviabiliza a rastreabilidade das operações de tratamento e dificulta o cumprimento dos requisitos legais de responsabilização."
+   },
+   {
+    "letra": "D",
+    "texto": "O uso de infraestrutura de nuvem com armazenamento fora do território nacional amplia a proteção dos dados por submetê-los a legislações estrangeiras mais rígidas que a brasileira."
+   },
+   {
+    "letra": "E",
+    "texto": "O edge computing, ao possibilitar o tratamento de dados próximo ao local onde são coletados, pode facilitar o cumprimento das obrigações do controlador quanto à supervisão do tratamento e à conformidade com a LGPD."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-55",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.4
+   }
+  ],
+  "comando": null,
+  "enunciado": "O gestor de informática de uma empresa precisa armazenar os Logs de acesso à internet dos funcionários de sua empresa pelo período mínimo de 3 (três) anos, considerando 365 dias por ano.\n\nEle verificou que a taxa de envio de logs ao sistema de armazenamento de dados era de 100 Kbps (cem kilobits por segundo). Além disso, há a possibilidade de os logs serem armazenados por meio de técnicas de compressão de dados que permitem uma redução do tamanho total armazenado de 30%.\n\nConsiderando que 1 KB = 1000 bytes, 1 MB = 1000 KB, 1 GB = 1000 MB e 1TB = 1000 GB, assinale a opção que apresenta a menor capacidade de armazenamento capaz de comportar esses logs, no período determinado, utilizando a técnica de compressão informada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "500 GB."
+   },
+   {
+    "letra": "B",
+    "texto": "1 TB."
+   },
+   {
+    "letra": "C",
+    "texto": "2 TB."
+   },
+   {
+    "letra": "D",
+    "texto": "5 TB."
+   },
+   {
+    "letra": "E",
+    "texto": "10 TB."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-58",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE-PE busca soluções que otimizem o desenvolvimento de sistemas próprios voltados ao controle externo da administração pública. Nesse contexto, imagine que a equipe técnica do Tribunal precise criar uma nova aplicação institucional com funcionalidades específicas de auditoria e análise de dados. O desenvolvimento será realizado internamente, com integração via APIs, implantação ágil de novas versões e escalabilidade automatizada conforme o uso.\n\nAlém disso, a equipe deseja focar apenas na lógica da aplicação, sem gerenciar diretamente servidores, sistemas operacionais, redes ou demais aspectos da infraestrutura.\n\nConsiderando essas necessidades, o modelo de serviço em nuvem mais adequado para os objetivos descritos é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Platform as a Service (PaaS), pois disponibiliza um ambiente integrado de desenvolvimento, testes e implantação, abstraindo o gerenciamento da infraestrutura subjacente, enquanto oferece suporte à escalabilidade e à integração com APIs externas."
+   },
+   {
+    "letra": "B",
+    "texto": "Software as a Service (SaaS), pois permite que a organização utilize soluções prontas com alto grau de personalização e flexibilidade de desenvolvimento, adequadas para criar aplicações institucionais sob demanda, com controle sobre funcionalidades, código e integração com APIs."
+   },
+   {
+    "letra": "C",
+    "texto": "Infrastructure as a Service (IaaS), porque fornece recursos computacionais sob demanda, permitindo controle sobre servidores e sistemas operacionais, além de suportar integrações com APIs e escalabilidade configurável."
+   },
+   {
+    "letra": "D",
+    "texto": "Platform as a Service (PaaS), já que oferece total autonomia sobre a infraestrutura virtual, permitindo que o desenvolvedor gerencie redes, sistemas operacionais e servidores conforme as necessidades da aplicação desenvolvida."
+   },
+   {
+    "letra": "E",
+    "texto": "Infrastructure as a Service (IaaS), visto que a flexibilidade total sobre o ambiente virtualizado permite que o tribunal se concentre apenas na lógica de negócio, sem necessidade de se preocupar com aspectos operacionais da infraestrutura."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-59",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   },
+   {
+    "id": "virtualizacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com o avanço da virtualização e a busca por maior eficiência no uso de recursos computacionais, os containers se tornaram uma alternativa leve e portátil às tradicionais máquinas virtuais. Essa tecnologia permite a criação de ambientes isolados para execução de aplicações, com vantagens significativas em desempenho, escalabilidade e portabilidade.\n\nConsiderando essas características, analise as afirmativas a seguir.\n\nI. Containers compartilham o kernel do sistema operacional do host, isolando aplicações em ambientes independentes, com consumo reduzido de recursos em comparação às máquinas virtuais tradicionais.\n\nII. Diferentemente dos containers, as máquinas virtuais incluem um sistema operacional completo, exigindo maior capacidade de hardware para iniciar e operar, mesmo que a aplicação executada seja simples.\n\nIII. O uso de containers é restrito a sistemas operacionais baseados em Linux, não sendo possível sua execução em ambientes Windows, mesmo com o uso de ferramentas como Docker.\n\nEstá correto o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-60",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE-PE pretende implantar uma solução de edge computing com virtualização em dispositivos de borda, como parte de sua estratégia de modernização da infraestrutura e aproximação do processamento aos pontos de coleta de dados. Essa abordagem, embora traga ganhos em desempenho e autonomia operacional, exige cuidados adicionais com a conformidade legal e o controle dos dados sensíveis.\n\nCom base na Lei Geral de Proteção de Dados Pessoais (LGPD) e nas boas práticas de soberania digital, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) O uso de edge computing em ambientes públicos não isenta o controlador da obrigação de manter registros das operações de tratamento realizadas em dispositivos de borda.\n\n( ) Em ambientes de edge computing, o operador pode assumir a responsabilidade pelas decisões sobre finalidade e forma do tratamento de dados pessoais.\n\n( ) A adoção de edge computing com processamento local permite ao controlador exercer supervisão direta sobre o tratamento de dados pessoais, ou indireta, por meio do operador, o que contribui para a conformidade com a LGPD.\n\n( ) A adoção de virtualização local em dispositivos de borda exime o controlador da necessidade de aplicar medidas técnicas e administrativas para garantir a segurança dos dados, conforme o nível de risco.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – V – F."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-54",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma secretaria estadual avalia migrar seus sistemas para a nuvem e compara os modelos de serviço definidos pelo NIST na publicação especial SP 800-145: IaaS, PaaS e SaaS.\n\nCom base nessas definições, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "no modelo PaaS, o consumidor implanta aplicações utilizando recursos suportados pelo provedor e controla suas configurações, mas não administra rede, servidores, sistemas operacionais ou armazenamento subjacentes."
+   },
+   {
+    "letra": "B",
+    "texto": "no modelo IaaS, o consumidor administra aplicações, sistemas operacionais e armazenamento, além de controlar diretamente os servidores físicos e os equipamentos de rede mantidos pelo provedor."
+   },
+   {
+    "letra": "C",
+    "texto": "no modelo SaaS, o consumidor utiliza a aplicação disponibilizada pelo provedor, mas permanece responsável pela instalação, atualização e proteção do sistema operacional que a sustenta."
+   },
+   {
+    "letra": "D",
+    "texto": "os modelos IaaS, PaaS e SaaS diferenciam-se principalmente pela localização física dos servidores, mantendo praticamente inalteradas as responsabilidades atribuídas ao consumidor e ao provedor."
+   },
+   {
+    "letra": "E",
+    "texto": "a elasticidade rápida é característica exclusiva das ofertas de IaaS, enquanto os serviços de PaaS e SaaS dependem de capacidade previamente definida e não escalável."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-60",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.95
+   },
+   {
+    "id": "virtualizacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de infraestrutura de um órgão estadual planeja migrar aplicações hospedadas em máquinas virtuais para contêineres orquestrados por Kubernetes, e o gestor da área solicita uma avaliação das diferenças entre as tecnologias.\n\nNesse contexto, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os contêineres compartilham o kernel do sistema hospedeiro, mas o Kubernetes substitui o runtime e executa diretamente as imagens nos nós do cluster."
+   },
+   {
+    "letra": "B",
+    "texto": "as máquinas virtuais executam um sistema operacional completo por instância, e o Kubernetes as utiliza como unidade padrão de implantação e escalabilidade."
+   },
+   {
+    "letra": "C",
+    "texto": "os contêineres empacotam aplicação e dependências, compartilham o kernel do hospedeiro, e o Kubernetes coordena implantação, escalabilidade e recuperação."
+   },
+   {
+    "letra": "D",
+    "texto": "o Kubernetes depende de um runtime nos nós, mas as atualizações devem ser feitas alterando diretamente os contêineres que estão em execução."
+   },
+   {
+    "letra": "E",
+    "texto": "as imagens de contêiner são atualizadas mediante uma nova versão, mas cada contêiner executa kernel exclusivo, como ocorre nas máquinas virtuais."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-90",
+  "topicos": [
+   {
+    "id": "windows-server-servicos",
+    "confianca": 0.8
+   },
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O serviço SAMBA é largamente empregado em redes que possuem máquinas Linux e Windows.\n\nSobre o serviço SAMBA, em sua versão mais recente, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Usa o protocolo NFS para o compartilhamento de arquivos com máquinas Windows."
+   },
+   {
+    "letra": "B",
+    "texto": "Armazena, no modo de segurança de domínio, todas as senhas salvas no arquivo smb.conf."
+   },
+   {
+    "letra": "C",
+    "texto": "Requer que todas as máquinas na rede utilizem o mesmo sistema de arquivos para compatibilidade."
+   },
+   {
+    "letra": "D",
+    "texto": "Usa um arquivo principal de configuração chamado smb.conf, que é criado no diretório /usr/local/samba.conf após a instalação."
+   },
+   {
+    "letra": "E",
+    "texto": "Permite que máquinas Linux se integrem ao Active Directory, aplicando políticas de segurança de forma unificada com os serviços Windows."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-93",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que indica os 3 elementos principais da virtualização.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "VMM, kernel e máquina física."
+   },
+   {
+    "letra": "B",
+    "texto": "Container, hipervisor e bare-metal."
+   },
+   {
+    "letra": "C",
+    "texto": "Guest system, firmware e supervisor."
+   },
+   {
+    "letra": "D",
+    "texto": "Guest monitor, hipervisor e máquina virtual."
+   },
+   {
+    "letra": "E",
+    "texto": "Sistema hospedeiro, hipervisor e sistema virtualizado."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-94",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Contas do Estado do Piauí está planejando migrar o seu parque de servidores com o objetivo de reduzir custos, ter acesso a redes privadas de alto desempenho e ainda ter ganhos consideráveis de escalabilidade, flexibilidade e mobilidade.\n\nAssinale a opção que apresenta a tecnologia mais adequada para atender a essas necessidades.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Blockchain."
+   },
+   {
+    "letra": "B",
+    "texto": "Data Warehouse."
+   },
+   {
+    "letra": "C",
+    "texto": "Edge Computing."
+   },
+   {
+    "letra": "D",
+    "texto": "Computação em Nuvem."
+   },
+   {
+    "letra": "E",
+    "texto": "Virtualização de Servidores."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-95",
+  "topicos": [
+   {
+    "id": "iac-automacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia o trecho a seguir.\n\nEsta tecnologia é uma abordagem da automação da infraestrutura baseada em práticas do desenvolvimento de software. Ela enfatiza rotinas consistentes e repetíveis para provisionar e alterar sistemas e suas configurações. Com ela, as mudanças são feitas através do código, e em seguida, a automação é utilizada para testar e aplicar essas alterações nos sistemas.\n\nA descrição acima corresponde à",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CI/CD – Continuous Integration / Continuous Delivery."
+   },
+   {
+    "letra": "B",
+    "texto": "IaaS – Infrastructure as a Service."
+   },
+   {
+    "letra": "C",
+    "texto": "TDD – Test Driven Development."
+   },
+   {
+    "letra": "D",
+    "texto": "PaaS – Plataform as a Service."
+   },
+   {
+    "letra": "E",
+    "texto": "IaC – Infrastructure as Code."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-96",
+  "topicos": [
+   {
+    "id": "observabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que indica as ferramentas usadas para monitorar, simultaneamente, componentes da infraestrutura de TI, incluindo servidores, máquinas virtuais e serviços.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Glances e SAR."
+   },
+   {
+    "letra": "B",
+    "texto": "Zabbix e Nagios."
+   },
+   {
+    "letra": "C",
+    "texto": "Pingdom e Nagios."
+   },
+   {
+    "letra": "D",
+    "texto": "Glances e Pingdom."
+   },
+   {
+    "letra": "E",
+    "texto": "SAR (System Activity Report) e Zabbix."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-97",
+  "topicos": [
+   {
+    "id": "tolerancia-falhas",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE-PI precisa processar muitas requisições web de usuários simultaneamente, acelerando o processamento no lado do servidor e garantindo que seus serviços continuem funcionando bem, de modo que os computadores que o compõem pareçam um único site lógico para os clientes.\n\nAssinale a opção que indica a tecnologia que pode ser empregada para isso.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "IoT."
+   },
+   {
+    "letra": "B",
+    "texto": "Virtualização."
+   },
+   {
+    "letra": "C",
+    "texto": "Middleware."
+   },
+   {
+    "letra": "D",
+    "texto": "Server Farm."
+   },
+   {
+    "letra": "E",
+    "texto": "Arquitetura peer to peer."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-98",
+  "topicos": [
+   {
+    "id": "virtualizacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Hipervisores são gerenciadores de máquinas virtuais que criam e executam máquinas virtuais, permitindo que múltiplos sistemas operacionais sejam executados simultaneamente em uma única máquina física, cada um em sua própria máquina virtual.\n\nAlguns tipos de hipervisores são executados sobre um sistema operacional hospedeiro e se comportam como aplicações. Eles não se beneficiam do suporte direto ao hardware e, portanto, têm desempenho inferior aos outros.\n\nAssinale a opção que apresenta o hipervisor em questão.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tipo 0."
+   },
+   {
+    "letra": "B",
+    "texto": "Tipo 1."
+   },
+   {
+    "letra": "C",
+    "texto": "Tipo 2."
+   },
+   {
+    "letra": "D",
+    "texto": "Firmware."
+   },
+   {
+    "letra": "E",
+    "texto": "Bare-metal."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-99",
+  "topicos": [
+   {
+    "id": "docker-kubernetes",
+    "confianca": 0.9
+   },
+   {
+    "id": "virtualizacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma das soluções mais interessantes utilizadas nos servidores é a construção de sistemas por intermédio de contêineres.\n\nContêineres são unidades leves e portáteis que empacotam uma aplicação e suas dependências (bibliotecas, configurações etc.), permitindo que ela seja executada de forma consistente em qualquer ambiente.\n\nNesse contexto, assinale a opção que apresenta uma característica específica de máquinas virtuais (VMs) em comparação aos contêineres.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Inicialização mais rápida das instâncias."
+   },
+   {
+    "letra": "B",
+    "texto": "Maior isolamento do sistema operacional."
+   },
+   {
+    "letra": "C",
+    "texto": "Uso mais eficiente dos recursos do sistema."
+   },
+   {
+    "letra": "D",
+    "texto": "Maior portabilidade entre diferentes ambientes."
+   },
+   {
+    "letra": "E",
+    "texto": "Compartilhamento do kernel do sistema operacional do host."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-29",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Wallace, servidor público no Tribunal de Contas do Estado de São Paulo (TCE SP), está implementando um sistema de controle de acesso baseado em políticas. No Linux, o módulo que faz essa implementação é o SELinux. Wallace está atribuindo rótulos de segurança a cada processo e recursos do sistema. Após a aplicação das diretrizes de segurança, Wallace elaborou um relatório com o conteúdo das políticas implementadas e com seus benefícios para a segurança do sistema operacional.\n\nDentre os benefícios, tem-se que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "reduz o risco de comprometimento do sistema por meio de ataques de escalonamento de privilégios, que exploram vulnerabilidades nos processos para obter acesso a recursos públicos;"
+   },
+   {
+    "letra": "B",
+    "texto": "mantém os processos no mesmo domínio, limitando o impacto de uma invasão ou falha em um processo específico;"
+   },
+   {
+    "letra": "C",
+    "texto": "impede a execução de código malicioso ou não autorizado no sistema, como rootkits, backdoors ou scripts;"
+   },
+   {
+    "letra": "D",
+    "texto": "foi configurado para trabalhar em modo Permissive, analisando e aplicando as regras vindas do servidor;"
+   },
+   {
+    "letra": "E",
+    "texto": "isola a auditoria e a conformidade do sistema, registrando as tentativas de violação das regras do SELinux."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-71",
+  "topicos": [
+   {
+    "id": "so-windows-linux",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista João está administrando o servidor LServer do TCE/ES.\n\nO LServer executa um sistema Linux que tem o systemd como gerenciador de serviços. Durante uma manutenção de LServer, João precisou iniciar um novo target do systemd na sessão atual, de forma que permanecessem em execução apenas as units do systemd que dependessem do novo target.\n\nPara executar essa operação em um único comando, João utilizou o comando systemctl:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "bind"
+   },
+   {
+    "letra": "B",
+    "texto": "thaw"
+   },
+   {
+    "letra": "C",
+    "texto": "freeze"
+   },
+   {
+    "letra": "D",
+    "texto": "enable"
+   },
+   {
+    "letra": "E",
+    "texto": "isolate"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-27",
+  "topicos": [
+   {
+    "id": "nuvem-iaas-paas-saas",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "O desenvolvimento de aplicações nativas em nuvem é uma abordagem voltada para a criação, execução e aprimoramento de aplicações com base em tecnologias e técnicas reconhecidas de cloud computing. Uma aplicação nativa em nuvem",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "traz benefícios somente se executado no modelo “Serverless”, em que os desenvolvedores não precisam provisionar servidores ou gerenciar a escala das aplicações."
+   },
+   {
+    "letra": "B",
+    "texto": "é uma maneira de criar e executar aplicações responsivas, escaláveis e tolerantes a falhas, em qualquer ambiente, seja em nuvens públicas, privadas ou híbridas."
+   },
+   {
+    "letra": "C",
+    "texto": "se concentra na modularidade da arquitetura, mas ainda apresenta grande acoplamento e dependência de outros serviços."
+   },
+   {
+    "letra": "D",
+    "texto": "é um conceito revolucionário que pode ajudar muitas empresas a acelerar a inovação, mas necessita de alto investimento financeiro para seu desenvolvimento."
+   },
+   {
+    "letra": "E",
+    "texto": "é um conjunto de serviços fortemente acoplados na nuvem pública, grandes e independentes, projetadas para agregar valor reconhecido aos negócios."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ }
+]

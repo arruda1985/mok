@@ -1,0 +1,1048 @@
+                                                              SECRETARIA DO TESOURO NACIONAL
+                                                                CONCURSO PÚBLICO 2024 – EDITAL Nº 01/2024
+
+
+
+
+                                                                                                         MANHÃ
+                               ÁREA DE TECNOLOGIA DA INFORMAÇÃO
+                                        (TRANSFORMAÇÃO DIGITAL)
+                                                                     NÍVEL SUPERIOR TIPO 3 – AMARELA
+
+          SUA PROVA                                                         INFORMAÇÕES GERAIS
+
+
+    •   Além deste caderno contendo 70 (setenta)                     •   Verifique se seu caderno de questões está completo,
+        questões objetivas, você receberá do fiscal de prova             sem repetição de questões ou falhas. Caso contrário,
+        o cartão de respostas;                                           notifique imediatamente o fiscal da sala, para que sejam
+    •   As questões objetivas têm 5 (cinco) opções de                    tomadas as devidas providências;
+        resposta (A, B, C, D e E) e somente uma delas está           •   Confira seus dados pessoais, especialmente nome,
+        correta.                                                         número de inscrição e documento de identidade e leia
+                                                                         atentamente as instruções para preencher o cartão de
+•
+                                                                         respostas;
+                                                                     •   Para o preenchimento do cartão de respostas, use
+          TEMPO
+                                                                         somente caneta esferográfica, fabricada em material
+                                                                         transparente, com tinta preta ou azul;
+    •   Você dispõe de 4 (quatro) horas para a realização da         •   Assine seu nome apenas no(s) espaço(s) reservado(s) no
+        prova, já incluído o tempo para a marcação do cartão             cartão de respostas;
+        de respostas;
+                                                                     •   Confira seu cargo, cor e tipo do caderno de questões.
+    •   2 (duas) horas após o início da prova, é possível                Caso tenha recebido caderno de cargo ou cor ou tipo
+        retirar-se da sala, sem levar o caderno de questões;             diferente do impresso em seu cartão de respostas, o
+                                                                         fiscal deve ser obrigatoriamente informado para o
+    •   A partir dos 30 (trinta) minutos anteriores ao
+                                                                         devido registro na ata da sala;
+        término da prova é possível retirar-se da sala
+        levando o caderno de questões.                               •   Reserve tempo suficiente para o preenchimento do seu
+                                                                         cartão de respostas. O preenchimento é de sua
+                                                                         responsabilidade e não será permitida a troca do cartão
+                                                                         de respostas em caso de erro cometido por você;
+          NÃO SERÁ PERMITIDO
+                                                                     •   Para fins de avaliação, serão levadas em consideração
+                                                                         apenas as marcações realizadas no cartão de respostas;
+    •   Qualquer tipo de comunicação entre os candidatos             •   A FGV coletará as impressões digitais dos candidatos na
+        durante a aplicação da prova;                                    lista de presença;
+    •   Anotar informações relativas às respostas em                 •   Os candidatos serão submetidos ao sistema de detecção
+        qualquer outro meio que não seja o caderno de                    de metais quando do ingresso e da saída de sanitários
+        questões;                                                        durante a realização das provas.
+    •   Levantar da cadeira sem autorização do fiscal de             •   Boa sorte!
+        sala;
+    •   Usar o sanitário ao término da prova, após deixar a
+        sala.
+SECRETARIA DO TESOURO NACIONAL                                                                                       FGV CONHECIMENTO
+
+
+                                                                     3
+Cultura Digital
+                                                                     No estudo avançado da Inteligência Artificial (IA), pesquisadores e
+                                                                     desenvolvedores exploram as nuances e os potenciais futuros da
+1
+                                                                     tecnologia, distinguindo entre Inteligência Artificial Estreita (ANI),
+No contexto da cultura digital, em especial no que tange às          Geral (AGI) e Superinteligente (ASI). Cada uma dessas categorias
+discussões acerca do futuro da Web, avalie se as afirmativas a       representa um marco distinto no desenvolvimento da IA, com
+seguir são verdadeiras (V) ou falsas (F).                            implicações profundas para a sociedade, economia e filosofia.
+( ) A Web 3.0, conhecida como Web Semântica, tem como                Acerca do tema, avalie se as seguintes afirmações são verdadeiras
+    objetivo principal tornar os dados na internet compreensíveis    (V) ou falsas (F).
+    por máquinas, facilitando uma navegação mais eficiente e         ( ) ANI, embora seja a forma mais comum de IA atualmente,
+    personalizada para os usuários.                                      possui capacidades de aprendizado e adaptação que permitem
+( ) A Web3, um conceito cunhado por Gavin Wood, co-fundador              a transição natural para AGI sem intervenção humana direta,
+    do Ethereum, consiste em uma nova fase da internet, baseada          já que se baseia em algoritmos que podem evoluir
+    em tecnologias descentralizadas, como Blockchain e                   autonomamente.
+    aplicações descentralizadas dApps.                               ( ) AGI representa um ponto de inflexão teórico na pesquisa de
+( ) NFTs (Non-Fungible Tokens) são ativos digitais intercambiáveis       IA, onde máquinas adquirem a habilidade de realizar qualquer
+    que funcionam como criptomoedas, permitindo a troca de               tarefa cognitiva humana, incluindo aquelas que exigem
+    itens digitais de igual valor entre usuários dentro de um            compreensão emocional e social, algo que ainda não foi
+    mercado específico.                                                  alcançado devido às limitações atuais da tecnologia e
+( ) O Metaverso representa um conjunto de espaços virtuais               compreensão da consciência.
+    interconectados onde os usuários podem interagir dentro de       ( ) ASI, como conceito, introduz a possibilidade de uma IA com
+    ambientes tridimensionais, realizar atividades diversas como         capacidades que transcendem amplamente a inteligência
+    jogar, trabalhar, e fazer transações comerciais, sendo uma           humana, incluindo a habilidade de gerar inovações científicas
+    realidade ampliada que pode, mas não necessariamente,                e tecnológicas de forma independente, levantando
+    utilizar a tecnologia blockchain.                                    preocupações éticas e existenciais sobre o controle humano
+As afirmações são, respectivamente,                                      sobre tais entidades.
+(A) V – F – F – F.                                                   As afirmações são, respectivamente,
+(B) V – V – F – V.                                                   (A) F – V – V.
+(C) F – V – V – V.                                                   (B) V – F – F.
+(D) F – F – V – F.                                                   (C) V – V – F.
+(E) F – F – F – V.                                                   (D) F – F – V.
+                                                                     (E) F – V – F.
+2
+Na área de Engenharia de Prompt, várias técnicas são usadas para     4
+melhorar a capacidade de modelos de linguagem em entender e          As tecnologias de Realidade Aumentada (RA) e Realidade Virtual
+responder perguntas complexas ou realizar tarefas específicas.       (RV) estão abrindo novas fronteiras em diversas indústrias, desde
+Com base na compreensão dessas técnicas, avalie se as seguintes      manufatura até saúde e educação, oferecendo oportunidades sem
+afirmações são verdadeiras (V) ou falsas (F).                        precedentes para treinamento, manutenção e análise.
+( ) Zero-Shot Prompting é uma técnica que requer um grande           Considerando as aplicações inovadoras dessas tecnologias, analise
+    conjunto de exemplos específicos para treinar o modelo antes     as afirmativas a seguir.
+    de ser capaz de realizar uma tarefa ou responder a uma           I. Um tablet com um software que utiliza sua câmera para
+    pergunta.                                                             auxiliar na manutenção de equipamentos por meio da
+( ) Chain-of-Thought (COT) envolve instruir o modelo de                   sobreposição de um modelo virtual detalhado em cima do
+    linguagem para decompor um problema complexo em etapas                equipamento a ser consertado, com vista explodida, é um
+    menores e mais gerenciáveis, detalhando o processo de                 exemplo de aplicação de Realidade Aumentada (RA).
+    raciocínio para chegar à resposta.                               II. O uso de ambientes virtuais imersivos para simulação de
+( ) Few-Shot Prompting utiliza apenas alguns exemplos                     evacuação em grandes instalações, permitindo que os
+    selecionados para guiar o modelo na execução de uma tarefa,           ocupantes pratiquem rotas de fuga em situações de
+    demonstrando como realizar a tarefa com um número                     emergência de forma segura e efetiva, é uma aplicação de
+    limitado de referências.                                              Realidade Aumentada (RA) para preparação e resposta a
+( ) Zero-Shot COT combina a técnica de Chain-of-Thought com a             emergências.
+    abordagem Zero-Shot, permitindo que o modelo decomponha          III. Dispositivos do tipo smart glasses ou óculos inteligentes são
+    e resolva problemas complexos sem a necessidade de                    considerados dispositivos de Realidade Virtual (RV).
+    exemplos específicos de treinamento prévio.                      Está correto o que se afirma em
+As afirmativas são, respectivamente,                                 (A) I, apenas.
+(A) V – V – V – F.                                                   (B) II, apenas.
+(B) V – F – F – V.                                                   (C) III, apenas.
+(C) V – F – F – F.                                                   (D) I e II, apenas.
+(D) F – F – V – V.                                                   (E) II e III, apenas.
+(E) F – V – V – V.
+
+
+
+
+    ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                           TIPO AMARELA – PÁGINA 3
+SECRETARIA DO TESOURO NACIONAL                                                                                        FGV CONHECIMENTO
+
+
+5                                                                      7
+No contexto do Processamento de Linguagem Natural, a geração           Na vanguarda da tecnologia da Internet das Coisas (IoT), diversas
+aumentada de recuperação (ou RAG, do inglês Retrieval-                 tecnologias e variados protocolos têm sido desenvolvidos para
+Augmented Generation) é uma técnica que visa a melhorar a              otimizar a comunicação e o gerenciamento de dispositivos IoT
+acurácia e a confiabilidade de modelos de IA Generativa.               espalhados por todo o globo. Essas tecnologias abrangem desde
+O objetivo principal dessa técnica é                                   protocolos de comunicação especializados até sistemas
+(A) facilitar a interação entre modelos de IA generativa e             operacionais robustos projetados para atender às necessidades
+    interfaces de usuário, melhorando a experiência do usuário ao      específicas dos dispositivos IoT.
+    gerar respostas mais interativas.                                  Em relação ao tema, avalie se as seguintes afirmações são
+(B) diminuir o volume de dados necessário para o treinamento de        verdadeiras (V) ou falsas (F).
+    modelos de IA concentrando-se exclusivamente em dados de           ( ) Um RTOS é um sistema operacional projetado para aplicações
+    alta qualidade.                                                        que requerem processamento de dados em tempo real,
+(C) aumentar a capacidade dos modelos de IA generativa de                  garantindo tempos de resposta previsíveis para o
+    produzir conteúdo visual, como imagens e vídeos, a partir de           processamento de tarefas críticas em sistemas embarcados e
+    descrições textuais.                                                   dispositivos IoT.
+(D) integrar técnicas de aprendizado por reforço para permitir que     ( ) O MQTT é um protocolo de mensageria que emprega um
+    modelos de IA generativa aprendam com seus próprios erros              modelo de publicação/assinatura (pub/sub) para otimizar a
+    e sucessos durante a geração de texto.                                 comunicação entre dispositivos IoT, sendo conhecido por sua
+(E) enriquecer os modelos de IA generativa com informações                 leveza e eficiência em ambientes de largura de banda limitada.
+    obtidas de bases de dados externas no momento da geração,          ( ) LoRaWAN é uma tecnologia conhecida por seu baixo consumo
+    elevando a precisão e a riqueza dos textos gerados.                    de energia e capacidade de oferecer altas taxas de dados, o
+                                                                           que o torna ideal para aplicações IoT que demandam
+6                                                                          transmissão intensiva de dados em áreas urbanas densas.
+Em um projeto de pesquisa avançado na área de reabilitação física,     ( ) CoAP é um protocolo de aplicação Web especializado que
+uma equipe multidisciplinar está desenvolvendo uma solução                 suporta interações no modelo RESTful entre dispositivos IoT,
+inovadora baseada em Visão Computacional e IA para auxiliar na             facilitando a interoperabilidade.
+recuperação      de      pacientes     que      sofreram      lesões   As afirmações são, respectivamente,
+musculoesqueléticas.                                                   (A) V – V – F – V.
+A tecnologia precisa capturar e analisar os movimentos do corpo        (B) V – V – F – F.
+humano, avaliando a execução correta dos exercícios e sugerindo        (C) V – F – V – F.
+ajustes para garantir a eficácia da reabilitação. A tecnologia deve,   (D) F – F – V – V.
+ainda, ser capaz de interpretar a complexidade dos movimentos          (E) F – V – F – V.
+humanos, identificando posições e partes específicas do corpo e
+garantindo que os pacientes mantenham a postura adequada               8
+durante toda a sessão de exercícios.
+                                                                       Considerando a Lei nº 14.129, de 29 de março de 2021, que dispõe
+Com base nessas informações, assinale a técnica de visão               sobre princípios, regras e instrumentos para o Governo Digital,
+computacional e Inteligência Artificial fundamental para o             visando ao aumento da eficiência pública por meio da
+desenvolvimento desse sistema.                                         desburocratização, inovação, e participação do cidadão, analise as
+(A) Estimativa de Pose (Pose Estimation).                              afirmações a seguir.
+(B) Detecção de Objeto (Object Detection).                             I. A Lei se aplica aos órgãos da administração pública direta e
+(C) Reconhecimento de Atividade (Activity Recognition).                     indireta federal, incluindo os Poderes Executivo, Legislativo e
+(D) Structure from Motion (SfM).                                            Judiciário, o Tribunal de Contas da União e o Ministério Público
+(E) Localização e Mapeamento Simultâneos (SLAM).                            da União, podendo ser adotada pelos demais entes federados
+                                                                            mediante atos normativos próprios.
+                                                                       II. O estímulo ao uso das assinaturas eletrônicas nas interações
+                                                                            entre órgãos públicos e entre estes e os cidadãos é uma
+                                                                            diretriz estabelecida pela Lei.
+                                                                       III. Um dos princípios fundamentais do Governo Digital é a
+                                                                            desburocratização e a simplificação da relação do poder
+                                                                            público com a sociedade, por meio de serviços digitais
+                                                                            acessíveis, incluindo o uso de dispositivos móveis.
+                                                                       Está correto o que se afirma em
+                                                                       (A) I, apenas.
+                                                                       (B) II, apenas.
+                                                                       (C) I e II, apenas.
+                                                                       (D) I e III, apenas.
+                                                                       (E) I, II e III.
+
+
+
+
+    ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                             TIPO AMARELA – PÁGINA 4
+SECRETARIA DO TESOURO NACIONAL                                                                                      FGV CONHECIMENTO
+
+
+9                                                                      11
+No contexto dos componentes do GovTech Maturity Index (GTMI),          No contexto do OCDE Toolkit para o projeto Going Digital, que
+avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).   fornece uma análise comparativa entre os países membros e não
+( ) O CGSI (Índice de Sistemas Governamentais Centrais) aborda         membros em aspectos cruciais da transformação digital, o Brasil
+    elementos essenciais para uma abordagem integrada de               mostra resultados variados em indicadores de liderança, atraso e
+    governo, incluindo a nuvem governamental e frameworks de           mudança rápida. Esses indicadores revelam áreas nas quais o Brasil
+    interoperabilidade, destacando a importância de plataformas        se destaca, tem oportunidades de avançar e aquelas que estão
+    unificadas.                                                        rapidamente melhorando ou piorando.
+( ) O PSDI (Índice de Prestação de Serviços Públicos) avalia a         Nesse contexto, analise as afirmações a seguir.
+    maturidade de portais de serviços públicos online, enfatizando     I. Um dos indicadores de liderança (leading) para o Brasil é o
+    o design centrado no cidadão e a acessibilidade universal,              número de jovens programadoras, o que destaca o país como
+    refletindo a importância da facilidade de uso e do acesso               um ambiente promissor para o talento feminino na tecnologia.
+    equitativo.                                                        II. Entre os indicadores de liderança (leading), destaca-se a
+( ) O DCEI (Índice de Engajamento do Cidadão Digital) analisa a             quantidade de cartões SIM M2M (machine-to-machine) por
+    participação de cidadãos em redes sociais, empregando dados             100 habitantes, sugerindo um significativo de crescimento na
+    fechados e APIs para uma integração entre sistemas do                   adoção de tecnologias IoT.
+    governo.                                                           III. O número de cartões SIM M2M por 100 habitantes é
+( ) O GTEI (Índice de Habilitadores GovTech) captura aspectos               reconhecido como indicador de atraso (lagging) e, ao mesmo
+    como estratégia, instituições, leis, regulamentações,                   tempo, um indicador de mudança rápida, indicando um campo
+    habilidades digitais e políticas e programas de inovação,               de rápida evolução e adaptação às novas tecnologias.
+    sublinhando os fatores que habilitam e promovem a                  Está correto o que se afirma em
+    tecnologia governamental.
+                                                                       (A) I, apenas.
+As afirmativas são, respectivamente,                                   (B) II, apenas.
+(A) V – V – F – V.                                                     (C) I e II, apenas.
+(B) V – V – F – F.                                                     (D) I e III, apenas.
+(C) V – F – V – F.                                                     (E) I, II e III.
+(D) F – F – V – V.
+(E) F – V – F – V.                                                     12
+                                                                       Em sistemas de blockchain que interagem com o mundo real, uma
+10
+                                                                       questão fundamental surge quando contratos inteligentes
+No dinâmico ecossistema de tecnologias blockchain, diversas            necessitam de dados externos para executar suas funções.
+inovações têm surgido, remodelando a maneira como interagimos          Essa questão representa um desafio significativo na integração
+digitalmente e gerenciamos criptoativos online.                        confiável de informações fora da blockchain.
+Nesse contexto, avalie se as seguintes afirmações são verdadeiras      O nome dado ao problema que descreve a dificuldade inerente em
+(V) ou falsas (F).                                                     acessar informações verídicas e atualizadas do mundo externo,
+( ) Uma carteira (wallet) baseada em hardware caracteriza um           sem comprometer a segurança e a descentralização do sistema
+    exemplo típico de Hot Wallet ou carteira quente.                   blockchain é
+( ) A guarda de criptoativos pode ser feito também por Paper           (A) dupla despesa.
+    Wallets ou carteiras de papel.                                     (B) ataque de 51%.
+( ) O DeFi (Decentralized Finance) é um sistema financeiro que         (C) oráculo.
+    utiliza a tecnologia blockchain para realizar transações           (D) volatilidade.
+    financeiras sem a necessidade de intermediários, como bancos       (E) escalabilidade.
+    ou corretoras.
+( ) As exchanges e corretoras centralizadas oferecem carteiras         13
+    integradas para armazenar ativos, mas a custódia das chaves é      No campo de desenvolvimento de tecnologias para realidade
+    de responsabilidade dos usuários.                                  virtual (VR), a seguinte técnica é empregada para otimizar o
+As afirmações são, respectivamente,                                    processamento gráfico, concentrando os recursos de renderização
+(A) V – F – V – V.                                                     na área da visão onde o olhar do usuário está focado, enquanto
+(B) V – V – F – F.                                                     reduz a qualidade gráfica nas periferias da visão, resultando em
+(C) V – F – F – V.                                                     uma experiência de alta qualidade visual com menor demanda
+(D) F – V – V – F.                                                     computacional:
+(E) F – V – F – F.                                                     (A) Foveated Rendering.
+                                                                       (B) Gaze Tracking.
+                                                                       (C) Ambient Occlusion.
+                                                                       (D) Raytracing.
+                                                                       (E) Global Illumination.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                          TIPO AMARELA – PÁGINA 5
+SECRETARIA DO TESOURO NACIONAL                                                                                     FGV CONHECIMENTO
+
+
+14                                                                   17
+No contexto da computação em nuvem, líderes do setor como            Joselito, recentemente contratado como arquiteto de soluções
+AWS, Microsoft e Google adotam seus próprios Well-Architected        pela Banana Inc., foi incumbido de melhorar a eficiência do serviço
+Frameworks, documentos que orientam a melhor prática na              de hospedagem de páginas web estáticas da empresa,
+arquitetura de soluções na nuvem, em que, apesar das diferenças      originalmente executada em uma configuração mínima de
+individuais, esses frameworks compartilham cinco pilares             máquina virtual (1 vCPU e 512 MiB de RAM).
+fundamentais comuns.                                                 Joselito decidiu então aumentar a configuração da máquina virtual
+Assinale o pilar que inclui a capacidade de oferecer suporte ao      para 208 vCPUs e 2TB de RAM, o que resolveu o problema do
+desenvolvimento e de executar cargas de trabalho com eficácia,       servidor web, porém resultou em custos consideráveis para a
+obter insights sobre as operações e melhorar continuamente           empresa.
+processos e procedimentos de suporte para oferecer valor             Diante deste contexto, para obter a melhoria do serviço, sem
+empresarial.                                                         aumento considerável dos custos, Joselito deveria
+(A) Excelência Operacional.                                          (A) migrar para uma VM ainda maior para antecipar demandas
+(B) Segurança.                                                           futuras.
+(C) Confiabilidade.                                                  (B) usar múltiplos servidores Web em regiões diversas para
+(D) Eficiência de Performance.                                           balanceamento de carga.
+(E) Otimização de Custos.                                            (C) desenvolver uma nova aplicação web dinâmica que substitua
+                                                                         a página estática.
+15                                                                   (D) hospedar a página em um serviço de armazenamento de
+A estratégia de gestão de infraestrutura em tecnologia da                objetos (como o AWS S3) e utilizar uma CDN.
+informação que busca a flexibilidade operacional por meio do uso     (E) implementar um cluster Kubernetes para orquestração do
+combinado de diferentes serviços de nuvem pública, como                  servidor Web.
+Amazon Web Services (AWS), Microsoft Azure e Google Cloud
+Platform, permitindo que uma organização se beneficie das            18
+características únicas de cada serviço, conforme suas necessidades   Na arquitetura orientada a serviços (SOA) e no universo dos Web
+específicas, é conhecida como                                        Services, diversos padrões e protocolos foram desenvolvidos para
+(A) Infraestrutura Hiperconvergente (HCI).                           facilitar a interoperabilidade e a comunicação entre diferentes
+(B) Multi Cloud.                                                     sistemas e aplicações na web.
+(C) Híbrida.                                                         Nesse contexto, relacione os padrões listados a seguir a suas
+(D) Edge.                                                            respectivas funções:
+(E) Privada.                                                         1. SOAP
+                                                                     2. UDDI
+16
+                                                                     3. WSDL
+Na trajetória evolutiva da Inteligência Artificial (IA), diversos    4. WSIL
+marcos e transições têm delineado seu progresso e desafios.          ( ) Define um formato de mensagem para a troca de informações
+Nesse contexto, avalie se as afirmativas a seguir, que                    estruturadas.
+destacam momentos críticos na história da IA, são verdadeiras (V)    ( ) Linguagem usada para inspecionar descrições de serviços web.
+ou falsas (F).                                                       ( ) Linguagem baseada em XML que descreve como acessar
+( ) Os Invernos da IA representam períodos de avanço tecnológico          serviços web.
+    acelerado e investimento maciço em pesquisa de IA, marcados      ( ) Registro baseado em padrões para listar serviços web.
+    pela rápida adoção de tecnologias de IA em diversos setores      A relação correta, na ordem apresentada, é:
+    sem qualquer ceticismo ou crítica.
+                                                                     (A) 1 – 3 – 2 – 4.
+( ) Introduzida em 2012, AlexNet é uma rede neural
+                                                                     (B) 1 – 4 – 3 – 2.
+    convolucional que competiu no desafio ImageNet, marcando
+    um ponto de inflexão significativo para o campo do Deep          (C) 2 – 1 – 3 – 4.
+    Learning ao demonstrar a capacidade das redes neurais            (D) 2 – 3 – 4 – 1.
+    profundas em tarefas de visão computacional.                     (E) 3 – 2 – 4 – 1.
+( ) O aprendizado de máquina (Machine Learning) foi
+    abandonado nos anos 90 e 2000 devido à falta de progresso
+    teórico e prático, com a comunidade de IA se movendo
+    unicamente para o estudo teórico da computação.
+( ) O lançamento do GPT-3 pela OpenAI representou um avanço
+    substancial na geração automática de texto, oferecendo
+    capacidades impressionantes de geração de linguagem natural
+    e abrindo novas possibilidades para a aplicação de IA em
+    diversos domínios.
+As afirmativas são, respectivamente,
+(A) V – V – F – V.
+(B) V – F – V – F.
+(C) F – F – F – V.
+(D) F – V – F – V.
+(E) F – F – V – F.
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                         TIPO AMARELA – PÁGINA 6
+SECRETARIA DO TESOURO NACIONAL                                                                                      FGV CONHECIMENTO
+
+
+19                                                                   22
+No ecossistema do Bitcoin, o halving é um evento programado que      No contexto da Internet das Coisas (IoT), a técnica que possibilita
+ocorre a cada 210.000 blocos, reduzindo pela metade a                a colaboração de vários dispositivos distribuídos no treinamento
+recompensa por bloco que os mineradores recebem por validar          de um modelo de inteligência artificial, enquanto mantém os
+transações e adicionar novos blocos à blockchain.                    dados sensíveis armazenados localmente em cada dispositivo,
+Esse mecanismo tem um impacto significativo na economia do           é conhecida como
+Bitcoin, influenciando a                                             (A) Aprendizado Federado.
+(A) velocidade de transação na rede, aumentando-a                    (B) Aprendizado Colaborativo.
+    significativamente à medida que mais mineradores se juntam       (C) Aprendizado Remoto.
+    à rede em busca de recompensas maiores.                          (D) Aprendizado Supervisionado.
+(B) quantidade total de bitcoins em circulação, duplicando-a         (E) Aprendizado por Reforço.
+    instantaneamente para incentivar a mineração.
+(C) taxa em que novos bitcoins são gerados, diminuindo-a e,          23
+    consequentemente, aumentando a escassez de bitcoin ao            Assinale a opção que corresponde à rede neural especialmente
+    longo do tempo.                                                  projetada para superar o problema do desvanecimento
+(D) segurança da rede Bitcoin, diminuindo-a ao reduzir o número      do gradiente em sequências longas, empregando células
+    de mineradores devido à menor rentabilidade.                     de memória capazes de manter informações por períodos
+(E) capacidade de processamento necessário para a mineração de       extensos, tornando-a ideal para processar e prever eventos em
+    bitcoins, reduzindo-a pela metade e tornando a mineração         dados de série temporal com dependências de longo prazo.
+    acessível a mais pessoas.                                        (A) CNN
+                                                                     (B) LSTM
+20
+                                                                     (C) SVM
+No contexto da Internet das Coisas (IoT), uma abordagem comum        (D) RNN
+para estruturar sistemas é o modelo de três níveis, que organiza a   (E) MLP
+arquitetura de IoT em camadas distintas, cada uma
+desempenhando funções específicas.                                   24
+Relacione as camadas listadas a seguir com suas respectivas          A transformação digital refere-se ao processo de utilização de
+funções.                                                             tecnologias digitais para criar ou modificar processos empresariais,
+1. Sensores                                                          cultura e experiências do cliente, visando a atender às mudanças
+2. Edge                                                              de mercado e expectativas da sociedade.
+3. Cloud                                                             Nesse contexto, em relação ao impacto da transformação digital
+( ) Coleta de dados físicos para conversão em sinais digitais        nas organizações, assinale a afirmativa correta.
+    processáveis.                                                    (A) A transformação digital é primariamente focada na automação
+( ) Centraliza armazenamento e análise de dados.                         de processos empresariais existentes, visando reduzir custos
+( ) Realiza processamento local de dados.                                operacionais.
+Assinale a opção que indica a relação correta, na ordem              (B) É um conceito aplicável apenas a empresas do setor
+apresentada.                                                             tecnológico, tendo impacto limitado em setores tradicionais
+(A) 1 – 2 – 3.                                                           como manufatura, saúde e educação.
+(B) 1 – 3 – 2.                                                       (C) Envolve a reimaginação de como as organizações utilizam
+(C) 2 – 1 – 3.                                                           tecnologia, pessoas e processos para fundamentalmente
+                                                                         mudar o desempenho do negócio.
+(D) 2 – 3 – 1.
+                                                                     (D) Refere-se exclusivamente à adoção de plataformas de mídia
+(E) 3 – 1 – 2.
+                                                                         social por empresas para melhorar o engajamento com o
+21                                                                       cliente e a promoção de produtos.
+                                                                     (E) Limita-se à implementação de novas tecnologias sem
+Ted Nelson é uma figura pioneira no campo da tecnologia da
+                                                                         considerar mudanças na cultura organizacional ou nos
+informação, conhecido por contribuições visionárias que
+                                                                         processos de negócios.
+anteciparam muitos dos conceitos fundamentais da era digital
+moderna.
+Na década de 1960, ele cunhou o seguinte termo que descreve
+uma forma não linear de organizar e acessar informações por
+intermédio de textos interconectados e outros dados em um
+sistema de computador:
+(A) Processador de Texto.
+(B) Internet.
+(C) Hipertexto.
+(D) World Wide Web.
+(E) Browser.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                         TIPO AMARELA – PÁGINA 7
+SECRETARIA DO TESOURO NACIONAL                                                                                     FGV CONHECIMENTO
+
+
+25                                                                    28
+Com o lançamento do Apple Vision Pro, um dispositivo inovador         Entre as dimensões do gerenciamento de serviços introduzidas
+no espectro de XR (Realidade Estendida), a Apple enfrentou            pelo ITIL 4 listadas a seguir, assinale a que abrange funções,
+desafios técnicos significativos para assegurar uma experiência de    responsabilidades, sistemas de autoridade e comunicação de
+usuário imersiva e confortável.                                       modo a apoiar a estratégia global e modelo operacional.
+Esse HMD (Head-Mounted Display) avançado, equipado com                (A) Fluxos de valor e processos.
+câmeras externas, permite aos usuários alternar sem esforço entre     (B) Informação e tecnologia.
+realidade virtual, mista e aumentada, simplesmente girando um         (C) Organizações e pessoas.
+botão. A capacidade de alterar a percepção do ambiente sem            (D) Parceiros e fornecedores.
+induzir desorientação ou desconforto é fundamental,                   (E) Social e ambiental.
+especialmente ao interagir com o mundo real em modo de
+realidade aumentada.                                                  29
+Neste contexto, o aspecto técnico particularmente importante          O Decreto no 7579/2011 dispõe sobre o Sistema de Administração
+para evitar desorientação ou desconforto, de modo a otimizar o        dos Recursos de Tecnologia da Informação - SISP, do Poder
+tempo mínimo necessário para que uma alteração na imagem seja         Executivo federal.
+percebida pelo olho humano, é a(o)
+                                                                      O SISP tem por finalidade
+(A) Latência Fóton-Olho.
+                                                                      (A) assegurar ao governo federal suporte de informação
+(B) Resolução.                                                            adequado, dinâmico, confiável e eficaz.
+(C) Campo de Visão.                                                   (B) inibir adaptações dos mecanismos de gestão dos recursos de
+(D) Taxa de Atualização.                                                  tecnologia da informação da administração pública federal.
+(E) Taxa de Quadros.                                                  (C) promover a formação e o treinamento do corpo discente de
+                                                                          escolas federais na área de tecnologia da informação.
+                                                                      (D) estimular o uso indistinto de recursos federais visando à
+Governança de TI                                                          vanguarda tecnológica e a disseminação de informações.
+                                                                      (E) estorvar aos interessados a obtenção das informações
+26                                                                        disponíveis, resguardados os aspectos de integridade.
+SIAFI é o Sistema Integrado de Administração Financeira do
+                                                                      30
+Governo Federal, o principal instrumento utilizado para registro,
+acompanhamento e controle da execução orçamentária,                   Ao avaliar o uso da TI, de acordo com a edição do ano de 2018 da
+financeira e patrimonial do Governo.                                  norma ABNT NBR ISO/IEC 38500, convém que as estruturas de
+Para se estabelecer uma conexão segura entre o SIAFI Web e o          governança
+sistema cliente, faz-se necessária uma Autenticação Mútua entre       (A) deleguem aos gerentes da organização a responsabilização
+os sistemas.                                                              pelo uso efetivo, eficiente e aceitável da TI.
+Para viabilizar esse canal seguro, o sistema cliente deverá possuir   (B) assegurem a estabilidade das políticas de TI evitando realizar
+um certificado digital                                                    avaliações sempre que as circunstâncias mudam.
+(A) cac digital A3.                                                   (C) examinem e façam julgamentos sobre o uso da TI ignorando os
+(B) e-CNPJ A1.                                                            atuais arranjos internos e externos de fornecimento.
+(C) e-CPF S4.                                                         (D) considerem as pressões externas ou internas que atuam sobre
+                                                                          a organização.
+(D) e-PF T2.
+                                                                      (E) se abstenham de estabelecer a direção dos investimentos em
+(E) equipamento A1.
+                                                                          TI e o que convém que a TI alcance.
+27
+                                                                      31
+No processo de contratação de soluções de tecnologia da
+                                                                      O gráfico de burndown é frequentemente utilizado em
+informação e comunicação disciplinado pela instrução normativa
+                                                                      metodologias ágeis de desenvolvimento de software, como o
+SGD/ME nº 94, de 23 de dezembro de 2022, é permitido
+                                                                      Scrum.
+(A) estabelecer vínculo de subordinação com funcionário de
+                                                                      Esse artefato é uma representação visual
+    empresa prestadora de serviço terceirizado.
+(B) indicar pessoas expressamente nominadas para executar             (A) do trabalho a ser realizado em relação ao tempo necessário
+    direta ou indiretamente o objeto contratado.                          para a sua conclusão.
+(C) aceitar declarações emitidas pela empresa proponente              (B) de todos os requisitos necessários e desejáveis que agregam
+    afirmando que seu próprio produto é exclusivo no mercado.             valor ao produto.
+(D) elaborar estudo técnico preliminar da contratação para definir    (C) dos itens do backlog do produto completados durante as
+    as necessidades de negócio e tecnológicas.                            sprints anteriores.
+(E) definir forma de pagamento mediante exclusivo reembolso           (D) do nível de estresse e exaustão relacionada ao trabalho da
+    dos salários pagos.                                                   equipe.
+                                                                      (E) da lista de impedimentos que impossibilitam a equipe de
+                                                                          entregar o que foi acordado.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                         TIPO AMARELA – PÁGINA 8
+SECRETARIA DO TESOURO NACIONAL                                                                                        FGV CONHECIMENTO
+
+
+32                                                                     36
+De acordo com o PMBOK 7ª Edição, tailoring é                           A norma ABNT NBR ISO/IEC 38500:2018 oferece princípios
+(A) a administração diligente dos recursos da organização que          orientativos para os membros das estruturas de governança das
+    compreende o uso apropriado de autoridade, prestação de            organizações.
+    contas e responsabilidade nas posições de liderança.               Com base nessa norma, assinale a opção que apresenta um
+(B) o conjunto de parâmetros de comportamento e normas de              princípio para o uso efetivo, eficiente e aceitável de TI.
+    trabalho estabelecidos pela equipe do projeto e mantidos pelo      (A) Indivíduos e grupos dentro da organização compreendem e
+    comprometimento pessoal e da equipe do projeto.                        aceitam suas responsabilidades em relação ao fornecimento e
+(C) o procedimento de proteção e segurança que visa limitar o              a demanda por TI.
+    acesso, estabelecer níveis de confidencialidade, proteger          (B) Os planos para o uso da TI se atém estritamente em atender
+    dados e segredos proprietários.                                        às necessidades e capacidades atuais da estratégia de negócios
+(D) a etapa relacionada à percepção e manutenção de benefícios,            da organização.
+    subsequente às entregas do projeto, mas antes do                   (C) As aquisições de TI são feitas com base em análises
+    encerramento formal do projeto.                                        meramente técnicas, preterindo o equilíbrio entre benefícios
+(E) a adaptação deliberada da abordagem, da governança e dos               e oportunidades de negócios.
+    processos de gerenciamento de projetos para torná-los mais         (D) As políticas, práticas e decisões de TI apoiam a organização,
+    adequados a determinado ambiente e ao trabalho a realizar.             fornecendo os níveis de serviço e a qualidade do serviço
+                                                                           desconsiderando o comportamento humano.
+33
+                                                                       (E) Políticas e práticas de governança de TI são definidas e
+O COBIT 2019 tem como princípio que um sistema de governança               implementadas sob demanda conforme exigências
+deve                                                                       manifestadas por investidores e reguladores.
+(A) cobrir a empresa de ponta a ponta e focar apenas nas funções
+    de TI.                                                             37
+(B) ser viável, estático, estável e blindado às mudanças dos fatores   O COBIT 2019 define níveis de maturidade como uma medida de
+    de design.                                                         desempenho das áreas de foco em governança de TI. O menor
+(C) satisfazer as metas de venda da empresa em detrimento dos          nível de maturidade a partir do qual já se observa que os padrões
+    riscos.                                                            corporativos fornecem orientação para toda a empresa é o
+(D) tratar dados como um produto residual para maximizar o valor       (A) nível 1 - inicial.
+    aos stakeholder.                                                   (B) nível 2 - gerenciado.
+(E) distinguir claramente entre atividades de governança e gestão.     (C) nível 3 - definido.
+                                                                       (D) nível 4 - quantitativo.
+34
+                                                                       (E) nível 5 - otimização.
+Em gerenciamento ágil de projetos de software com Scrum, uma
+unidade de documentação que declara cada um dos requisitos da          38
+solução desejada, escritos pela perspectiva dos stakeholders           No ITIL 4, os relatórios de desempenho de serviço para clientes é
+envolvidos, indicando quem quer, o que, e o porquê, é                  um resultado chave da atividade da cadeia de valor de serviço
+denominado                                                             denominada
+(A) use case.                                                          (A) design.
+(B) user story.                                                        (B) build.
+(C) timebox.                                                           (C) engage.
+(D) standups.                                                          (D) support.
+(E) release.                                                           (E) transition.
+35                                                                     39
+A arquitetura ePING define um conjunto mínimo de premissas,            As recomendações do Modelo de Acessibilidade em Governo
+políticas e especificações técnicas que regulamentam a utilização      Eletrônico (eMAG) permitem que a implementação da
+da tecnologia de informação e comunicação na interoperabilidade        acessibilidade digital seja conduzida de forma padronizada, de fácil
+de serviços de Governo Eletrônico.                                     implementação, coerente com as necessidades brasileiras e em
+A ePING estabelece que                                                 conformidade com os padrões internacionais.
+(A) a publicidade dos dados é uma exceção porque a garantia à          De acordo com o eMAG, versão 3.1, é recomendável
+    privacidade de informação é regra fundamental.                     (A) disponibilizar o bloco de menu antes do bloco de conteúdo
+(B) é prioridade o uso de software proprietário para funções de            principal da página.
+    segurança cibernética.                                             (B) evitar que rolagens, movimentações ou animações sejam
+(C) é vedado o uso de taxonomias e ontologias visando facilitar o          disparadas automaticamente sem o controle do usuário.
+    cruzamento de diferentes fontes de informação.                     (C) criar páginas com atualização automática periódica a cada
+(D) devem ser adotados, preferencialmente, padrões abertos nas             30 segundos.
+    especificações técnicas.                                           (D) evitar âncoras que apontem para links que levem direto a um
+(E) os padrões estabelecidos são um fator restritivo para inibir           bloco de conteúdo.
+    alterações de demanda no sistema.                                  (E) abrir novas janelas para acesso a páginas e serviços sem a
+                                                                           solicitação do usuário.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                           TIPO AMARELA – PÁGINA 9
+SECRETARIA DO TESOURO NACIONAL                                                                                    FGV CONHECIMENTO
+
+
+40                                                                  43
+A inteligência emocional é uma habilidade interpessoal              Considerando a área de conhecimento de "Elicitação e
+fundamental em ambientes de equipe de projeto.                      Colaboração", conforme descrito no Guia BABOK® V3, analise as
+Ser empático e empregar a escuta ativa são capacidades do           afirmações a seguir acerca de suas tarefas:
+aspecto da inteligência emocional denominado                        I. A "Preparação para a Elicitação" envolve a seleção de técnicas
+(A) autoconsciência.                                                     de elicitação adequadas e o planejamento de materiais e
+(B) autogerenciamento.                                                   recursos de apoio, garantindo que os stakeholders estejam
+(C) consciência social.                                                  prontos e informados sobre as atividades de elicitação a serem
+                                                                         realizadas.
+(D) habilidade social.
+                                                                    II. Na tarefa "Confirmar os Resultados da Elicitação", o analista
+(E) tomada de decisão.
+                                                                         de negócios deve verificar as informações coletadas durante
+                                                                         as sessões de elicitação para assegurar sua precisão e
+Análise de Negócio                                                       consistência     com    outras      informações      coletadas
+                                                                         anteriormente.
+                                                                    III. "Comunicar a Informação de Análise de Negócios" envolve
+41                                                                       garantir que os stakeholders tenham uma compreensão
+Na gestão de projetos e análise de negócios, uma técnica de              compartilhada das informações de análise de negócios,
+planejamento estratégico é reconhecida por sua simplicidade e            utilizando os meios de comunicação mais eficazes baseados
+eficiência.                                                              nas preferências dos stakeholders e na complexidade das
+Esta técnica emprega um método que consiste na resposta                  informações.
+detalhada a sete perguntas-chave: "O quê", "Por quê", "Quem",       Está correto o que se afirma em
+"Quando", "Onde", "Como" e "Quanto".                                (A) I, apenas.
+A técnica mencionada é conhecida como                               (B) III, apenas.
+(A) Análise SWOT.                                                   (C) I e II, apenas.
+(B) Matriz GUT.                                                     (D) II e III, apenas.
+(C) Diagrama de Ishikawa.                                           (E) I, II e III.
+(D) 5W2H.
+                                                                    44
+(E) Ciclo PDCA.
+                                                                    No contexto da automação de processos, em especial Business
+42                                                                  Process Management (BPM) e Robotic Process Automation (RPA),
+Na validação de requisitos de software, acerca das interações       avalie as afirmativas a seguir.
+entre a Criação de Casos de Teste, Prototipação e Revisão de        I. BPM e RPA são estratégias mutuamente exclusivas;
+Requisitos é correto afirmar que                                         a implementação de uma impede a da outra.
+(A) a Prototipação deve ser realizada exclusivamente após a         II. A implementação de RPA pode ser considerada um
+    Revisão de Requisitos, pois ajustes nos requisitos não afetam        componente dentro de uma estratégia de BPM mais ampla,
+    os protótipos já desenvolvidos.                                      automatizando tarefas específicas dentro de processos
+(B) Prototipação e Revisão de Requisitos são técnicas                    otimizados.
+    complementares que, juntas, fornecem uma base sólida para       III. BPM enfatiza a automação de processos de ponta a ponta,
+    a Criação de Casos de Teste eficaz.                                  enquanto RPA é mais adequado para automatizar tarefas
+(C) a Criação de Casos de Teste e a Prototipação são etapas              discretas que não requerem julgamento humano ou tomada
+    independentes e não influenciam a Revisão de Requisitos.             de decisão complexa.
+(D) Revisão de Requisitos é uma pré-condição para a Criação de      Está correto o que se afirma em
+    Casos de Teste, mas não tem relação direta com a                (A) I, apenas.
+    Prototipação.                                                   (B) II, apenas.
+(E) Criação de Casos de Teste substitui a necessidade de            (C) III, apenas.
+    Prototipação e Revisão de Requisitos, sendo suficiente para     (D) II e III, apenas.
+    garantir a qualidade do software.                               (E) I, II e III.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                      TIPO AMARELA – PÁGINA 10
+SECRETARIA DO TESOURO NACIONAL                                                                                       FGV CONHECIMENTO
+
+
+45                                                                      47
+As plataformas no-code e low-code têm transformado o                    No contexto de Sistemas de Informação Geográfica (GIS) e Cidades
+desenvolvimento de software, permitindo que usuários com                Inteligentes (Smart Cities), os Gêmeos Digitais Geoespaciais
+pouca ou nenhuma habilidade de programação criem aplicativos e          representam uma evolução na modelagem de cidades,
+soluções digitais.                                                      proporcionando uma plataforma para simulação, monitoramento
+Considerando a emergência e o impacto dessas                            e otimização de sistemas urbanos. Essas réplicas virtuais
+tecnologias, analise as afirmações a seguir sobre ferramentas           detalhadas permitem análises preditivas e estratégicas.
+no-code e low-code.                                                     Avalie se as seguintes afirmativas acerca dos Gêmeos Digitais
+I. Plataformas no-code permitem que profissionais não técnicos          Geoespaciais são verdadeiras (V) ou falsas (F).
+     desenvolvam aplicativos complexos sem escrever uma única           ( ) Viabilizam a modelagem e otimização dinâmica de sistemas de
+     linha de código, utilizando interfaces gráficas e                      mobilidade, ajustando-se em tempo real às variações no
+     funcionalidades de arrastar e soltar.                                  comportamento de transporte e na demanda urbana.
+II. Embora as ferramentas low-code reduzam a necessidade de             ( ) Devido à sua função dinâmica e capacidade de simulação,
+     codificação, elas ainda exigem algum conhecimento técnico              existe uma necessidade reduzida de atualização frequente dos
+     para a implementação de funcionalidades personalizadas e               dados.
+     integração com outros sistemas.                                    ( ) Propiciam a automatização total do planejamento urbano,
+III. A escalabilidade e a segurança de soluções desenvolvidas com           eliminando a necessidade de intervenção humana nas
+     ferramentas no-code e low-code dependem unicamente das                 decisões.
+     infraestruturas de cloud providas pelos fornecedores dessas        ( ) Diante de eventos extremos como inundações ou ondas de
+     plataformas, sem espaço para otimizações específicas ao                calor, permitem simulações ajudando no desenvolvimento de
+     contexto de uso.                                                       estratégias proativas de resiliência e adaptação às mudanças
+IV. Embora ferramentas no-code e low-code facilitem a                       climáticas.
+     prototipagem e o desenvolvimento rápido, elas exigem uma           As afirmativas são, respectivamente,
+     compreensão detalhada dos processos de negócio para que as         (A) V – F – F – V.
+     aplicações finais atendam efetivamente às necessidades dos
+                                                                        (B) V – F – V – F.
+     usuários sem gerar redundâncias funcionais.
+                                                                        (C) F – V – V – F.
+Está correto o que se afirma em
+                                                                        (D) F – V – F – V.
+(A) I e IV, apenas.                                                     (E) F – F – F – V.
+(B) II e III, apenas.
+(C) I, II e IV, apenas.                                                 48
+(D) II, III e IV, apenas.                                               No contexto de gestão de processos de negócio, as modelagens
+(E) I, II, III e IV.                                                    AS-IS e TO-BE desempenham papéis fundamentais no diagnóstico
+                                                                        e no redesenho de processos, respectivamente.
+46
+                                                                        Considerando essas abordagens, avalie se as afirmativas a seguir
+Na Engenharia de Requisitos, considerando as diversas atividades        são verdadeiras (V) ou falsas (F).
+e técnicas utilizadas para a descoberta, a análise, a especificação e   ( ) A modelagem AS-IS é responsável por documentar o processo
+a validação de requisitos em projetos de desenvolvimento de                 atual da organização, identificando pontos de ineficiência e
+software, avalie as afirmativas a seguir.                                   áreas de melhoria.
+I. A Elicitação de Requisitos é limitada à coleta de informações        ( ) A modelagem TO-BE ignora o estado atual dos processos e foca
+     através de entrevistas e questionários, excluindo métodos              exclusivamente na implementação de novas tecnologias para
+     como a observação direta ou a integração no ambiente de                automação.
+     trabalho dos stakeholders para entender suas necessidades e        ( ) A transição do estado AS-IS para o TO-BE requer uma análise
+     processos.                                                             detalhada dos processos atuais, envolvendo a identificação de
+II. Histórias de Usuários, como principais instrumentos da                  gargalos e a proposição de melhorias específicas.
+     Engenharia de Requisitos em Métodos Ágeis de                       ( ) Em um projeto de modelagem TO-BE, a participação dos
+     Desenvolvimento, servem exclusivamente para documentar                 stakeholders é opcional, visto que a ênfase está no uso de
+     requisitos funcionais de forma detalhada, sem considerar               melhores práticas de mercado, independentemente do
+     aspectos não-funcionais ou restrições operacionais.                    contexto específico da organização.
+III. O conceito de Produto Mínimo Viável (MVP) é empregado para
+                                                                        As afirmativas são, respectivamente,
+     validar a relevância e viabilidade de um produto em mercados
+     desconhecidos ou incertos, focando-se no desenvolvimento de        (A) V – F – F – V.
+     funcionalidades essenciais para testar hipóteses críticas de       (B) V – F – V – F.
+     negócios.                                                          (C) F – V – V – F.
+Está correto o que se afirma em                                         (D) F – V – F – V.
+(A) I, apenas.                                                          (E) F – F – F – V.
+(B) III, apenas.
+(C) I e II, apenas.
+(D) II e III, apenas.
+(E) I, II e III.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                         TIPO AMARELA – PÁGINA 11
+SECRETARIA DO TESOURO NACIONAL                                                                                      FGV CONHECIMENTO
+
+
+49                                                                    52
+No Design Thinking é fundamental compreender a distinção entre        No contexto do Corpo de Conhecimento de Análise de Negócios -
+tipos de problemas, em especial aqueles denominados Wicked            Guia BABOK®, a área de conhecimento que tem como uma de suas
+Problems (Problemas Perversos).                                       tarefas planejar o engajamento de stakeholders é a de
+Nesse contexto, assinale a opção que melhor descreve a natureza       (A) Planejamento e Monitoramento da Análise de Negócios.
+dos Wicked Problems.                                                  (B) Análise de Requisitos.
+(A) Caracterizam-se pela estabilidade de requisitos e                 (C) Elicitação e Colaboração.
+    previsibilidade, facilitando a aplicação de soluções duradouras   (D) Gerenciamento do Ciclo de Vida de Requisitos.
+    e definitivas.                                                    (E) Análise de Estratégia.
+(B) São marcados por uma complexa rede de fatores
+    interconectados e variáveis, apresentando uma dificuldade         53
+    intrínseca para sua resolução definitiva, onde soluções           Durante a fase inicial de um projeto de desenvolvimento de
+    tentativas podem apenas mitigar o problema sem resolvê-lo         software, uma equipe procura empregar uma técnica de elicitação
+    por completo.                                                     de requisitos que estimule a criatividade e encoraje a participação
+(C) Definem-se pela possibilidade de serem completamente              de todos os stakeholders para gerar um amplo leque de ideias e
+    isolados de outros desafios, permitindo uma análise e solução     soluções para problemas potenciais. Essa técnica favorece um
+    independentes sem considerar o contexto externo ou                ambiente em que todas as sugestões são bem-vindas, sem críticas
+    influências interdisciplinares.                                   imediatas, permitindo que a equipe explore possibilidades
+(D) Destacam-se por não terem objetivos claros ou soluções pré-       inovadoras e identifique requisitos que podem não ser evidentes
+    determinadas, necessitando uma abordagem iterativa que            em uma análise inicial.
+    explore diversas possibilidades sem garantia de sucesso           A técnica descrita é conhecida como
+    imediato.                                                         (A) entrevista.
+(E) Requerem a intervenção exclusiva de uma única disciplina para     (B) grupo focal.
+    alcançar uma solução efetiva, minimizando a necessidade de
+                                                                      (C) observação
+    perspectivas multidisciplinares no processo de solução.
+                                                                      (D) brainstorm.
+50                                                                    (E) workshops de requisitos.
+No contexto da Visualização de Dados, relacione os tipos de dados     54
+a seguir com sua representação visual adequada:
+                                                                      O Business Analysis Core Concept Model™ (BACCM™) é um
+1. Séries Temporais
+                                                                      framework conceitual que serve como alicerce para a prática de
+2. Dados Multivariados                                                análise de negócios. Ele é construído sobre seis conceitos
+3. Dados Espaciais                                                    essenciais: Mudança, Necessidade, Solução, Stakeholder, Valor e
+4. Dados Categóricos                                                  Contexto.
+( ) Matriz de dispersão                                               Com base no entendimento dos conceitos essenciais do BACCM,
+( ) Mapa de Calor                                                     avalie as afirmativas a seguir:
+( ) Gráfico de índice/linha                                           I. O "Valor" é considerado apenas em termos monetários,
+( ) Gráfico tipo pizza                                                     desconsiderando aspectos intangíveis como satisfação do
+Assinale a opção que indica a relação correta, na ordem                    cliente ou melhora da moral dos funcionários.
+apresentada.                                                          II. "Solução" é entendida como qualquer intervenção específica
+(A) 1 – 2 – 3 – 4.                                                         destinada a satisfazer uma ou mais necessidades identificadas,
+(B) 2 – 1 – 4 – 3.                                                         podendo ser uma mudança em processos, sistemas ou
+(C) 2 – 3 – 1 – 4.                                                         comportamentos.
+(D) 3 – 2 – 1 – 4.                                                    III. "Necessidade" é identificada como um problema ou
+(E) 4 – 1 – 3 – 2.                                                         oportunidade a ser abordado, podendo motivar os
+                                                                           stakeholders a buscar mudanças ou ajustar soluções existentes
+51                                                                         para entregar maior valor.
+Na gestão de processos de negócio, os processos podem ser             Está correto o que se afirma em
+classificados em diferentes categorias, cada uma desempenhando        (A) I, apenas.
+um papel específico dentro da organização. Uma dessas categorias      (B) III, apenas.
+é essencial para a entrega direta de valor ao cliente, envolvendo     (C) I e II, apenas.
+as atividades principais que resultam em um produto ou serviço        (D) II e III, apenas.
+entregue ao consumidor final. Este tipo de processo é fundamental     (E) I, II e III.
+para a realização da missão da empresa e geralmente é o mais
+visível para os clientes externos.
+Este tipo de processo é conhecido como Processo
+(A) Operacional.
+(B) de Suporte.
+(C) de Gestão.
+(D) Estratégico.
+(E) de Melhoria Contínua.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                        TIPO AMARELA – PÁGINA 12
+SECRETARIA DO TESOURO NACIONAL                                                                                     FGV CONHECIMENTO
+
+
+55                                                                   56
+Para melhorar a eficiência operacional e responder prontamente       No contexto da tabela IPCA, analise o script SQL de criação da view
+às demandas do mercado, a XPTO, uma fabricante de bebidas            “v1”.
+identificou a necessidade de fortalecer a sinergia e o intercâmbio
+                                                                     create view v1 as
+de informações entre seus fornecedores, processos de produção e
+redes de distribuição. A estratégia adotada deve assegurar um        select ano, mes, salto from (
+planejamento preciso, execução rápida de pedidos e uma visão           select y.ano, y.mes, y.indice anterior,
+completa da cadeia de suprimentos, desde a aquisição de                        x.indice novo, y.indice - x.indice salto
+matérias-primas até a entrega dos produtos finais aos                  from ipca x, ipca y
+consumidores.                                                          where
+Com base nesse contexto, escolha a opção que representa a              ((x.ano = y.ano and y.mes = x.mes + 1)
+solução mais adequada para uma integração efetiva dos processos            Or
+mencionados, com foco na otimização de custos e eficiência.              (y.ano = x.ano + 1 and y.mes = 1 and x.mes = 12))
+                                                                     ) x
+(A) Business Process Reengineering (BPR).
+(B) Enterprise Resource Planning (ERP).                              Admitindo que pode haver empates, assinale o comando SQL que
+(C) Customer Relationship Management (CRM).                          emprega corretamente a view v1 para produzir o ano/mês que
+(D) Enterprise Application Integration (EAI).                        teve o maior salto positivo do índice em relação ao mês anterior,
+(E) Supply Chain Management (SCM).                                   e o valor do salto.
+                                                                     (A) select * from v1
+                                                                          where salto = max(salto)
+Banco de Dados e Gestão da Informação
+                                                                     (B) select ano, mes, salto from v1
+                                                                          where salto = (select max(salto) from v1)
+ATENÇÃO: use a tabela relacional IPCA a seguir para responder
+às quatro próximas questões.                                         (C) select ano, mes, salto from v1
+                                                                     (D) select ano, mes, salto from v1
+                             Tabela IPCA                                  where salto = max(v1.salto)
+
+                     indice      ano       mes                       (E) select ano, mes, salto from v1 where salto > 0
+                      0,56       2023      12
+                      0,28       2023      11
+                      0,24       2023      10
+                      ...        ...       ...
+                      0,2        2003       7
+                     -0,15       2003       6
+                      ...        ...       ...
+                      2,25       2003       1
+                      2,1        2002      12
+                      3,02       2002      11
+                      ...        ...       ...
+                      0,57       2001       1
+
+
+A instância da tabela contém os valores do índice IPCA para todos
+os meses dos anos de 2001 até 2023. Os valores pontilhados
+representam a continuidade mensal da série. Todas as colunas são
+numéricas, e não aceitam valores nulos.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                       TIPO AMARELA – PÁGINA 13
+SECRETARIA DO TESOURO NACIONAL                                                                                  FGV CONHECIMENTO
+
+
+57                                                                  58
+No contexto da tabela IPCA apresentada, o comando SQL a seguir      No contexto da tabela IPCA apresentada, considere que ocorreu
+produz o índice acumulado a cada ano, que é obtido pela             um acidente que fez com que diversas linhas dessa tabela tenham
+multiplicação acumulativa de um conjunto de termos da forma         sido aleatoriamente deletadas, embora todos os índices dos meses
+(1 + i/100), onde i é o valor do índice em cada um dos doze meses   de 2023 tenham permanecido intactos e nenhum dos anos tenha
+de cada ano.                                                        sido completamente deletado.
+select                                                              Analise as três versões de SQL que, pretensamente, poderiam
+  Y.ano,                                                            recompor a tabela corretamente, inserindo os meses deletados
+  (1+ m1.indice/100) * (1+ m2.indice/100) *                         com o valor nulo na coluna indice.
+  (1+ m3.indice/100) * (1+ m4.indice/100) *
+                                                                    I.   insert into IPCA(indice, ano, mes)
+  (1+ m5.indice/100) * (1+ m6.indice/100) *
+                                                                         select NULL, a.ano, a.mes
+  (1+ m7.indice/100) * (1+ m8.indice/100) *
+                                                                         from (select distinct ano, mes from IPCA) a
+  (1+ m9.indice/100) * (1+ m10.indice/100) *                             where not exists
+  (1+ m11.indice/100) * (1+ m12.indice/100) índice                          (select * from IPCA x
+                                                                             where x.ano = a.ano
+from IPCA m1, IPCA m2, IPCA m3, IPCA m4,
+                                                                               and x.mes = a.mes)
+      IPCA m5, IPCA m6, IPCA m7, IPCA m8,
+      IPCA m9, IPCA m10, IPCA m11, IPCA m12,                        II. insert into IPCA(indice, ano, mes)
+      . . . . . . . . Y                                                  select NULL, a.ano, b.mes
+where                                                                    from (select distinct ano from IPCA) a,
+      m12.mes =12 and m11.mes=11 and m10.mes=10                               (select distinct mes from IPCA) b
+ and m9.mes =9 and m8.mes =8 and m7.mes=7                                where not exists
+                                                                            (select * from IPCA x
+ and m6.mes =6 and m5.mes =5 and m4.mes=4
+                                                                             where x.ano = a.ano
+ and m3.mes =3 and m2.mes =2 and m1.mes=1
+                                                                               and x.mes = b.mes)
+ and m12.ano = m11.ano and m11.ano = m10.ano                        III. insert into IPCA(indice, ano, mes)
+ and m10.ano = m9.ano and m9.ano = m8.ano                                select NULL, a.ano, a.mes
+ and m8.ano = m7.ano and m7.ano = m6.ano                                 from IPCA a
+ and m6.ano = m5.ano and m5.ano = m4.ano                                 where a.ano * 100 + a.mes not in
+ and m4.ano = m3.ano and m3.ano = m2.ano                                    (select x.mes + x.ano * 100 from IPCA x)
+ and m2.ano = m1.ano
+ and m1.ano = Y.ano                                                 A respeito da adequação desses comandos ao que se pretende, é
+order by 1
+                                                                    correto concluir que
+                                                                    (A) nenhum seria adequado.
+Assinale o trecho que deve substituir o trecho pontilhado do        (B) somente I seria adequado.
+comando acima, de modo que o cálculo e a apresentação sejam         (C) somente II seria adequado.
+produzidos corretamente.                                            (D) somente III seria adequado.
+(A) (select ano - 2021 as ano from IPCA)                            (E) todos seriam adequados.
+(B) (select ano from IPCA)
+(C) (select distinct ano from IPCA)
+(D) (select distinct ano, mes from IPCA)
+(E) select distinct ano from IPCA
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                     TIPO AMARELA – PÁGINA 14
+SECRETARIA DO TESOURO NACIONAL                                                                                    FGV CONHECIMENTO
+
+
+59                                                                  61
+No contexto da tabela IPCA apresentada, assinale o comando SQL      Com relação aos modelos de dados em aplicações de bancos de
+que produz, corretamente, para cada ano, o mês com o maior          dados, a prática adotada em muitos casos é um modelo
+índice, ou meses, pois pode haver empate entre os índices de dois   progressivo, baseado em níveis de abstração.
+ou mais meses num mesmo ano.                                        Assinale esses níveis, na ordem em que são usualmente
+(A) select *                                                        empregados nessa estratégia.
+     from ipca                                                      (A) Modelo conceitual – Modelo funcional – Modelo físico.
+     where exists                                                   (B) Modelo conceitual – Modelo lógico – Modelo físico.
+         (select mes, ano from ipca x
+                                                                    (C) Modelo funcional – Modelo conceitual – Modelo lógico.
+          where x.ano = ipca.ano
+            and x.indice > ipca.indice                              (D) Modelo funcional – Modelo lógico – Modelo físico.
+          group by ano)                                             (E) Modelo lógico – Modelo físico – Modelo funcional.
+     order by ano, mês
+                                                                    62
+(B) select ano, mes
+                                                                    Com referência à normalização de bancos de dados, considere
+     from ipca
+                                                                    uma tabela relacional T, com colunas A, B, C, D, E, na qual as
+     where not exists
+         (select mes, ano from ipca x
+                                                                    dependências funcionais identificadas são exibidas a seguir.
+          where x.ano = ipca.ano                                                                A   ->   B
+            and x.indice > ipca.indice)                                                         B   ->   A
+     order by ano, mês                                                                          A   ->   C
+                                                                                                B   ->   D
+(C) select ano, mes
+                                                                                                B   ->   E
+     from ipca
+                                                                                                D   ->   B
+     where not exists
+         (select mes, ano from ipca x                               O comando SQL utilizado na criação dessa tabela é exibido a seguir.
+          where x.ano >= ipca.ano                                                         create table T (
+            and x.indice < ipca.indice)                                                     A int not null unique,
+     order by ano, mês                                                                      B int not null unique,
+                                                                                            C int not null unique,
+(D) select ano, mes
+      from ipca                                                                             D int not null unique,
+      where exists                                                                          E int not null )
+         (select * from ipca x                                      Assinale a dependência funcional adicional necessária para
+          where x.ano = ipca.ano
+                                                                    que o esquema acima esteja de acordo com a forma normal Boyce-
+            and x.indice = ipca.indice
+                                                                    Codd.
+          group by mes)
+     order by ano, mês                                              (A) A, B, C, D -> E
+                                                                    (B) C -> D
+(E) select ano, mes                                                 (C) C -> E
+     from ipca
+                                                                    (D) E -> A
+     where exists
+         (select mes, ano from ipca x                               (E) E -> A, B, C D
+          where x.ano = ipca.ano
+                                                                    63
+             or x.indice > ipca.indice)
+                                                                    No contexto da base teórica da normalização em projetos de
+60                                                                  modelagem de bancos de dados, é possível expandir um conjunto
+No contexto de uma Árvore B, estrutura comumente utilizada na       de dependências funcionais por meio de deduções de acordo com
+indexação de tabelas relacionais, considere as seguintes            os Axiomas de Armstrong.
+propriedades numa Árvore B de grau g.                               À luz desses axiomas, assinale a dedução inválida.
+1. Todas as folhas estão no mesmo nível de profundidade na          (A) A,B,C -> B,C
+    árvore.                                                         (B) Se A -> C e C -> D então A -> D
+2. Todos os nós podem conter, no máximo, 2g - 1 chaves.             (C) Se A -> C,D então A -> C e A -> D
+3. Exceto pelo nó raiz, todos os demais nós devem conter, no        (D) Se A,B -> C,D então A,B -> C
+    mínimo, g -1 chaves.                                            (E) Se B -> C então B,A -> C,A
+4. Para uma árvore com N chaves, a complexidade do algoritmo
+    de inserção é O(n).
+5. Para uma árvore com N chaves, a complexidade do algoritmo
+    de inserção é O(log n).
+Estão corretas as afirmativas
+(A) 2, 3 e 4, apenas.
+(B) 1, 2, 3 e 5.
+(C) 1, 2, 4 e 5.
+(D) 2, 3, 4 e 5.
+(E) 1, 3, 4 e 5.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                        TIPO AMARELA – PÁGINA 15
+SECRETARIA DO TESOURO NACIONAL                                                                                         FGV CONHECIMENTO
+
+
+64                                                                      66
+No contexto da lógica de três estados, normalmente usada em             Um exemplo da aplicação do MapReduce bem conhecido é a
+expressões logicas que envolvem valores nulos, considere uma            contagem de palavras num arquivo de texto. A partir de um
+tabela relacional exemplo com colunas A, B, C, com apenas uma           arquivo com linhas de texto, a tarefa é produzir a lista de palavras
+linha, cujos valores das colunas são, respectivamente, 10, 20 e null,   acompanhadas com a frequência que aparecem no texto.
+além do comando SQL a seguir.                                           A sequência mais adequada de aplicação das fases para essa
+         select                                                         tarefa, além das fases de entrada e saída, é:
+         case when     (not C is null or B = 15)                        (A) Mapping – Reducing – Shuffling – Splitting.
+              then 1 else 0 end x1,                                     (B) Splitting – Counting – Mapping – Reducing.
+         case when not (not C is null or B = 15)
+                                                                        (C) Splitting – Mapping – Counting – Reducing.
+              then 1 else 0 end y1,
+                                                                        (D) Splitting – Mapping – Shuffling – Counting;
+         case when     (C = null or B <> null)
+                                                                        (E) Splitting – Mapping – Shuffling – Reducing;
+              then 1 else 0 end x2,
+         case when not (C = null or B <> null)                          67
+              then 1 else 0 end y2,
+                                                                        Em 2023, João experimentou e comprou na loja CenterShoes um
+         case when     (C < A or C > A)
+                                                                        par de sapatos número 48. No fechamento da venda o atendente
+              then 1 else 0 end x3,
+                                                                        da loja indagou se poderia cadastrá-lo no sistema da loja. João
+         case when not (C < A or C > A)
+                                                                        concordou, ditou seu CPF, nome e e-mail. Porém, ao cadastrar os
+              then 1 else 0 end y3                                      dados de João, o atendente incluiu no sistema o número do
+         from exemplo                                                   sapato, sem consentimento. Dois meses depois, a CenterShoes foi
+Assinale os valores do resultado da execução do comando acima,          adquirida por uma concorrente, NewShoes, que incorporou para si
+na ordem da colunas x1, y1, x2, y2, x3, y3.                             o cadastro de clientes da CenterShoes.
+(A) 0, 0, 0, 0, 0, 1                                                    Dois meses depois da aquisição, João recebeu um e-mail da
+(B) 0, 1, 0, 0, 0, 0                                                    NewShoes anunciando uma oferta especial de ponta de estoque
+(C) 0, 1, 0, 1, 0, 1                                                    exclusivamente de calçados de número 48, no âmbito de uma
+(D) 0, 1, 1, 0, 1, 0                                                    campanha comercial baseada nos dados incorporados.
+(E) 0, 1, 1, 1, 0, 0                                                    Nesse contexto, analise as afirmativas a seguir à luz da LGPD.
+                                                                        I. Há violação porque o número do sapato de João é um dado
+65
+                                                                             pessoal sensível.
+Com relação à técnica de clustering (agrupamento) em tarefas de         II. Há violação porque não houve consentimento explicito de
+Data Mining, analise a lista das notas de uma turma de alunos.               João para incluir o número de sapato no cadastro.
+                          Aluno      Nota                               III. Há violação porque o cadastro foi transferido para outra
+                                                                             empresa sem consentimento explícito de João.
+                             A         4
+                                                                        Sobre essas afirmativas, é correto afirmar que
+                             B         2                                (A) nenhuma está correta.
+                             C        10                                (B) somente I e II estão corretas.
+                                                                        (C) somente I e III estão corretas.
+                            D          8
+                                                                        (D) somente II e III estão corretas.
+                             E         7                                (E) todas estão corretas.
+                             F         5
+                                                                        68
+                            G          1
+                                                                        No contexto de análise de dados numéricos em aplicações de Big
+                            H          4                                Data, há casos em que é necessário lidar com a
+À luz do emprego do algoritmo K-means, assinale a distribuição          identificação/isolamento de outliers. Uma das técnicas utilizadas
+dos alunos, de acordo com suas notas, em quatro grupos, G0, G1,         nesses casos é baseada na fórmula a seguir.
+G2 e G3.                                                                                           Z = (x – µ) / σ
+(A) G0(A,E,F,H) G1(C)          G2(D)       G3(B,G)                      Na fórmula, “Z” é um fator (ou escore) que permite estabelecer se
+(B) G0(A,F,H)      G1(C,E)      G2(D)      G3(B,G)                      o valor numérico “x” deve ser considerado um outlier ou não.
+(C) G0(A,E,H)      G1(C,D)     G2(F)       G3(B,G)                      Os símbolos “µ” e “σ” empregados na fórmula significam
+(D) G0(B)          G1(C,D,E) G2(A,F,H) G3(G)                            respectivamente:
+(E) G0(C,D)        G1(E,F)     G2(B,G)     G3(A,H)                      (A) desvio padrão; quantidade de valores avaliados.
+                                                                        (B) média aritmética; variância.
+                                                                        (C) mediana; quantidade de valores avaliados.
+                                                                        (D) média aritmética; desvio padrão.
+                                                                        (E) variância; desvio padrão.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                           TIPO AMARELA – PÁGINA 16
+SECRETARIA DO TESOURO NACIONAL                                                                                  FGV CONHECIMENTO
+
+
+69                                                                 70
+Uma das tarefas executadas por Sistemas Gerenciadores de           Considere as seguintes afirmativas a respeito da diferença entre
+Bancos de Dados, especialmente os relacionais, é a otimização de   data warehouse e data lake.
+consultas e operações SQL. Dada uma expressão lógica,              I. Tipicamente, data warehouses armazenam dados em
+especificada por meio dessa linguagem, os gerenciadores buscam          esquemas definidos, o que permite otimizar consultas em SQL.
+estabelecer a melhor estratégia para executar o comando SQL e      II. Data lakes prestam-se a armazenar dados oriundos de fontes
+produzir o resultado desejado.                                          externas, tais como sensores e mídias sociais, dentre outras,
+No contexto da execução eficiente de uma consulta, assinale a           com formatos diversificados e estruturas não completamente
+definição correta para o conceito de Query Plan (Plano de               definidas.
+Consulta).                                                         III. Embora haja diferenças importantes, ambos são
+(A) A execução monitorada da consulta, de modo a identificar um         implementados e operados por meio de Sistemas Gerenciados
+    padrão de desempenho em termos de recursos e tempo.                 de Bancos de Dados (SGBD) e coletam dados por meio de
+(B) A identificação do conjunto de índices e chaves estrangeiras        ferramentas de ETL.
+    existentes no banco de dados que podem ser empregados na       Está correto somente o que se afirma em
+    execução da consulta.                                          (A) I.
+(C) Um conjunto de informações sobre tabelas, índices e            (B) II.
+    ordenações do banco de dados, que possivelmente podem ser      (C) III.
+    empregadas na execução da consulta.
+                                                                   (D) I e II.
+(D) Uma amostra reduzida e representativa dos dados do banco
+                                                                   (E) II e III.
+    de dados que permite avaliar uma consulta rapidamente.
+(E) Uma sequência de operações para a execução da consulta
+    acompanhada de uma previsão de tempo/espaço com os
+    recursos disponíveis no banco de dados.
+
+
+
+
+     ÁREA DE TECNOLOGIA DA INFORMAÇÃO (TRANSFORMAÇÃO DIGITAL) – MANHÃ                                     TIPO AMARELA – PÁGINA 17
+Realização
+

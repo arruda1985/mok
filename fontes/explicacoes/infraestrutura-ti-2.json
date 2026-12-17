@@ -1,0 +1,705 @@
+{
+ "fgv-cvm-2024-analista-ti-sistemas-tarde-60": {
+  "regra": "Múltiplas filas com feedback ajusta prioridades dinamicamente pelo comportamento do processo; soluções rígidas e únicas são armadilha.",
+  "certa": "O enunciado pede otimizar escalonamento em multiprocessador. Múltiplas filas com realimentação movem processos entre filas conforme o uso de CPU e I/O, adaptando prioridades dinamicamente.",
+  "alternativas": {
+   "A": "Quantum fixo ignorando prioridades não adapta o escalonamento às características dos processos.",
+   "B": "Semáforo binário com mesmo valor para tudo não atende todos os casos de sincronização (ex.: contadores).",
+   "D": "Um lock global único serializa tudo e destrói o paralelismo em multiprocessador.",
+   "E": "Prioridades fixas sem tratar inversão de prioridade causam starvation e bloqueios."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-sistemas-tarde-49": {
+  "regra": "HTTPS = HTTP sobre SSL/TLS; FTPS = FTP sobre SSL/TLS; SFTP = transferência sobre SSH, não usa SSL.",
+  "certa": "HTTPS combina HTTP com SSL/TLS e cifra toda a comunicação entre navegador e servidor, independentemente de o conteúdo ser estático ou dinâmico.",
+  "alternativas": {
+   "A": "SSL/TLS cifra qualquer conteúdo; não há restrição a páginas estáticas.",
+   "B": "FTPS pode proteger também o canal de dados, não só o login.",
+   "C": "SFTP usa a criptografia do SSH, não compressão, para garantir segurança.",
+   "E": "SSL não foi feito só para e-mail; é a base do HTTPS e do FTPS."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-sistemas-tarde-53": {
+  "regra": "Acesso rápido + tolerância a falhas + escala horizontal = armazenamento em nuvem elástico e durável.",
+  "certa": "Serviços de armazenamento em nuvem oferecem elasticidade (escalam horizontalmente), alta durabilidade por replicação e disponibilidade, atendendo a todos os requisitos.",
+  "alternativas": {
+   "A": "HDs USB em série não escalam bem, nem dão tolerância a falhas.",
+   "B": "Fita magnética tem acesso lento e sequencial; serve para backup, não acesso rápido.",
+   "C": "RAID 0 não tem redundância: perde tudo se um disco falhar.",
+   "E": "Disquetes são obsoletos, lentos e de capacidade ínfima."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-15": {
+  "regra": "Infraestrutura exclusiva de uma organização = nuvem privada, mesmo que o provedor a opere.",
+  "certa": "Os dados ficam numa máquina exclusiva da CVM, com o provedor responsável pela infraestrutura: uso exclusivo de uma organização caracteriza nuvem privada (como o Exadata Cloud@Customer).",
+  "alternativas": {
+   "A": "Nuvem pública é compartilhada entre vários clientes, contrariando a exclusividade exigida.",
+   "C": "Comunitária é compartilhada por várias organizações com interesses comuns.",
+   "D": "Híbrida combina pública e privada; aqui só há o ambiente exclusivo.",
+   "E": "IaaS é modelo de serviço, não modelo de implantação."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-16": {
+  "regra": "Oferecer banco de dados pronto para outros desenvolverem sistemas = plataforma (PaaS/DBaaS).",
+  "certa": "O órgão gerencia o SGBD e entrega aos clientes internos bancos de dados provisionados para seus sistemas: eles recebem uma plataforma pronta, sem cuidar de SO ou SGBD, ou seja, PaaS.",
+  "alternativas": {
+   "A": "Em IaaS os clientes receberiam VMs/infraestrutura e instalariam o SGBD eles mesmos.",
+   "B": "DaaS (Desktop as a Service) entrega desktops virtuais.",
+   "C": "SaaS seria uma aplicação final pronta, não bancos para sistemas.",
+   "E": "NaaS entrega serviços de rede."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-17": {
+  "regra": "Nuvem no datacenter do próprio órgão e para uso exclusivo dele = privada, mesmo com hardware gerido por terceiro.",
+  "certa": "A solução fica no datacenter do órgão, para uso exclusivo dele. Quem gerencia o hardware não altera o modelo: é nuvem privada.",
+  "alternativas": {
+   "B": "Não há combinação com nuvem pública, logo não é híbrida.",
+   "C": "On-premises descreve local da infraestrutura, não modelo de implantação de nuvem.",
+   "D": "Nuvem pública é compartilhada; aqui o uso é exclusivo.",
+   "E": "Edge é processamento perto da fonte dos dados, não modelo de implantação."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-18": {
+  "regra": "Vantagem típica da nuvem privada: maior controle sobre administração e configuração.",
+  "certa": "Na nuvem privada a organização tem mais controle sobre a infraestrutura, sua configuração e seus dados; no SaaS público ela quase não configura nada.",
+  "alternativas": {
+   "A": "Nuvem privada exige mais profissionais do órgão, não menos.",
+   "C": "Só há uma conexão com a internet; não há mais provedores de comunicação.",
+   "D": "Os requisitos tecnológicos são iguais, então não há ganho de desempenho garantido.",
+   "E": "Nuvem pública tende a ser mais elástica, por ter mais recursos."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-24": {
+  "regra": "Ansible reutilizável e idempotente = roles + variáveis + módulos (não shell, não valores fixos, não segredos no código).",
+  "certa": "Roles organizam tarefas em módulos reaproveitáveis e variáveis permitem customizar cada ambiente sem reescrever playbooks.",
+  "alternativas": {
+   "A": "Comandos shell não são idempotentes por padrão; módulos nativos são preferíveis.",
+   "B": "Senhas e chaves em texto no playbook são falha de segurança; use Ansible Vault.",
+   "C": "Valores fixos impedem a reutilização em ambientes diferentes.",
+   "D": "Módulos específicos de um provedor sem abstração dificultam reusar em outras nuvens."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-26": {
+  "regra": "Conformidade com leis locais em tenant global = políticas de retenção de dados específicas por região.",
+  "certa": "Normas locais (como LGPD e GDPR) exigem prazos e regras de guarda diferentes; políticas de retenção por região atendem diretamente a essas exigências.",
+  "alternativas": {
+   "A": "Fuso horário único ignora as localidades e não trata conformidade.",
+   "B": "Idioma único não atende exigências regulatórias.",
+   "D": "Restringir apps por local não garante conformidade com regras de dados.",
+   "E": "Licenças de um único país não tratam normas locais."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-27": {
+  "regra": "Primeiro passo num tenant do Office 365: ter ao menos uma conta de administrador global.",
+  "certa": "Sem um usuário administrador ninguém consegue configurar domínios, usuários e licenças do tenant; os demais itens não são obrigatórios para começar.",
+  "alternativas": {
+   "A": "AD local é opcional; o tenant usa Microsoft Entra ID (Azure AD) na nuvem.",
+   "C": "Os aplicativos podem ser usados na web; instalação local não é pré-requisito.",
+   "D": "O certificado SSL é fornecido pela Microsoft; não precisa ser comprado.",
+   "E": "VPN não é necessária para acessar o Office 365."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-28": {
+  "regra": "E-mail na nuvem traz redundância embutida e recuperação rápida; as demais opções são absurdas.",
+  "certa": "Provedores de e-mail em nuvem replicam os dados em vários data centers; essa redundância integrada permite restaurar dados rapidamente, resolvendo o problema do servidor local.",
+  "alternativas": {
+   "A": "Ninguém busca impedir recuperação de dados em desastres.",
+   "C": "Backups manuais vão na contramão dos recursos automáticos da nuvem.",
+   "D": "Prolongar a recuperação de propósito não faz sentido.",
+   "E": "Restringir acesso a locais contraria o objetivo de melhorar o acesso remoto."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-29": {
+  "regra": "E-mail na nuvem = enviar, receber, armazenar e gerenciar e-mail sem manter servidores próprios.",
+  "certa": "A opção define corretamente: serviço via Internet para enviar, receber, armazenar e gerenciar mensagens, sem infraestrutura de servidores interna.",
+  "alternativas": {
+   "A": "Não é só armazenamento, nem acessível apenas à TI.",
+   "B": "Servidores locais são justamente o oposto de nuvem.",
+   "D": "Criptografia automática não é sua definição, nem é exclusivo do governo.",
+   "E": "Não converte e-mails em SMS; depende de Internet."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-31": {
+  "regra": "Na replicação master-slave do LDAP o slave é só leitura, mas pode ser promovido a master se o master cair.",
+  "certa": "Para a banca, a vantagem da estrutura é que, numa falha do master, um slave (consumer) pode ser reconfigurado como master, mantendo a disponibilidade da base de autenticação.",
+  "alternativas": {
+   "A": "Para a banca, clientes não consomem (leem e escrevem) igualmente em todos: slaves só aceitam leitura.",
+   "B": "Para a banca, no OpenLDAP 2.4 os masters não atuam como fornecedores ao mesmo tempo para o mesmo dado.",
+   "C": "Multimaster no OpenLDAP visa alta disponibilidade, não balanceamento de carga: toda escrita é replicada a todos.",
+   "D": "Slaves aceitam só leitura; escritas são recusadas ou redirecionadas ao master."
+  },
+  "confianca": "media"
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-32": {
+  "regra": "DAS = disco ligado direto ao servidor (SCSI, SAS, USB), sem rede. NAS usa Ethernet; SAN usa fabric e zoneamento.",
+  "certa": "O DAS (Direct Attached Storage) se conecta diretamente a um servidor por interfaces como SCSI, SAS ou USB, e só é acessado por meio desse servidor.",
+  "alternativas": {
+   "B": "Ter SO próprio e operar autônomo na rede descreve NAS.",
+   "C": "Conexão por switches Ethernet é característica de NAS/iSCSI, não de DAS.",
+   "D": "Fabric switches pertencem a SAN, não a DAS.",
+   "E": "Zoneamento é configuração de SAN Fibre Channel."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-34": {
+  "regra": "TLS no Zabbix: só entre server, proxy, agent e utilitários; permite configurações diferentes por host; não cobre frontend web.",
+  "certa": "A documentação do Zabbix diz que server e proxy podem usar configurações de criptografia diferentes para hosts distintos (certificado, PSK ou sem criptografia).",
+  "alternativas": {
+   "A": "As chaves privadas ficam em arquivos em texto claro, não criptografados.",
+   "B": "O TLS do Zabbix não cobre frontend-navegador; isso é configurado no servidor web (HTTPS).",
+   "D": "O Zabbix faz handshake completo a cada conexão, sem cache de sessão nem tickets.",
+   "E": "A documentação lista a descoberta de rede entre as funções sem suporte à criptografia."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-35": {
+  "regra": "Pods sem nó atribuído → kube-scheduler escolhe o nó. Controller-manager mantém estado desejado; etcd guarda dados.",
+  "certa": "Observar pods recém-criados sem nó e selecionar um nó para executá-los é exatamente a função do kube-scheduler.",
+  "alternativas": {
+   "A": "O kube-controller-manager roda os controladores que reconciliam o estado do cluster.",
+   "B": "O kube-apiserver expõe a API; não decide posicionamento.",
+   "C": "etcd é o armazenamento chave-valor do estado do cluster.",
+   "E": "O cloud-controller-manager integra o cluster à API do provedor de nuvem."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-36": {
+  "regra": "AD FS = federação e single sign-on entre organizações/aplicações. AD DS = domínio; AD CS = certificados; AD RMS = proteção de documentos.",
+  "certa": "O AD FS fornece identidade federada e single sign-on, permitindo acessar várias aplicações com um único conjunto de credenciais.",
+  "alternativas": {
+   "A": "AD DS é o serviço de domínio (usuários, computadores, políticas), não o componente de SSO federado.",
+   "B": "AD CS emite e gerencia certificados digitais (PKI).",
+   "D": "AD LDS é diretório LDAP leve para aplicações, sem domínio.",
+   "E": "AD RMS protege documentos e e-mails contra uso não autorizado."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-39": {
+  "regra": "Serviço Windows: OnStart inicia, OnPause pausa, OnContinue retoma após pausa, OnStop encerra.",
+  "certa": "O método OnContinue define o que acontece quando o serviço volta ao funcionamento normal depois de pausado.",
+  "alternativas": {
+   "B": "OnCustomCommand trata comandos personalizados enviados ao serviço.",
+   "C": "OnPowerEvent trata mudanças de energia (ex.: suspensão).",
+   "D": "OnPause trata o momento da pausa, não a retomada.",
+   "E": "OnStart executa quando o serviço é iniciado."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-40": {
+  "regra": "Apache: DocumentRoot = pasta raiz dos arquivos servidos pela URL; DirectoryIndex = arquivo padrão; ServerRoot = pasta de configuração.",
+  "certa": "Com DocumentRoot /opt/www, a URL /9.10/index.html é mapeada para /opt/www/9.10/index.html. É essa diretiva que define a raiz de busca dos arquivos.",
+  "alternativas": {
+   "B": "DirectoryIndex define o arquivo padrão de um diretório (ex.: index.html), não a raiz.",
+   "C": "ServerRoot indica onde ficam configuração e módulos do Apache.",
+   "D": "MaxSpareServers controla processos ociosos do servidor.",
+   "E": "UserDir mapeia diretórios pessoais (~usuario/public_html)."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-9": {
+  "regra": "Servidores, rede e armazenamento sob demanda, instalando SO e aplicativos próprios = IaaS.",
+  "certa": "Miguel quer recursos de computação (servidores, rede, armazenamento) e instalar seus próprios sistemas operacionais e aplicativos: é Infraestrutura como Serviço.",
+  "alternativas": {
+   "A": "DaaS entrega desktops virtuais (ou dados como serviço), não infraestrutura.",
+   "B": "FaaS executa funções serverless; não dá controle de SO.",
+   "D": "PaaS esconde o SO; o cliente só implanta aplicações.",
+   "E": "SaaS entrega software pronto."
+  }
+ },
+ "fgv-dataprev-2024-ati-desenvolvimento-46": {
+  "regra": "TLS é o sucessor do SSL (todas as versões de SSL estão obsoletas e inseguras).",
+  "certa": "O TLS evoluiu do SSL 3.0 e o substituiu, corrigindo vulnerabilidades (como POODLE) e melhorando a segurança. Hoje o HTTPS usa TLS.",
+  "alternativas": {
+   "A": "O SSL é menos seguro que o TLS; suas versões foram descontinuadas.",
+   "C": "Não oferecem o mesmo nível de segurança: SSL tem falhas conhecidas.",
+   "D": "HTTPS funciona com TLS, que é o padrão atual.",
+   "E": "Não são usados juntos com papéis separados; o TLS substitui o SSL."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-62": {
+  "regra": "Back-end da nuvem: hardware do data center, virtualização e aplicativos/serviços. Front-end: interface do usuário e tecnologia de acesso.",
+  "certa": "O back-end é o lado do provedor: hardware do data center, camada de virtualização e camada de aplicativos e serviços. Interface e meio de acesso pertencem ao front-end.",
+  "alternativas": {
+   "A": "Infraestrutura híbrida não é componente do back-end.",
+   "B": "Interface com usuário e tecnologia de acesso são do front-end.",
+   "D": "Interface com o usuário é front-end.",
+   "E": "Tecnologia de acesso é front-end."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-64": {
+  "regra": "Infraestrutura descrita em arquivos padronizados, lidos por ferramenta que mantém o estado = infraestrutura como código.",
+  "certa": "Na IaC (ex.: Terraform), a configuração fica em arquivos versionáveis e a ferramenta compara o desejado com o estado real, mantendo a infraestrutura conforme o código.",
+  "alternativas": {
+   "A": "Distribuição de carga reparte tráfego entre servidores.",
+   "B": "Escalonamento ajusta capacidade; não descreve infraestrutura em arquivos.",
+   "D": "SaaS é modelo de serviço de software pronto.",
+   "E": "Virtualização de software básico não envolve arquivos de configuração de estado."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-65": {
+  "regra": "Na API do Google Cloud Resource Manager, apagar projeto = projects.delete (há também projects.undelete).",
+  "certa": "O método da API Resource Manager para excluir um projeto é projects.delete; ele marca o projeto para exclusão.",
+  "alternativas": {
+   "A": "projects.clean não existe na API.",
+   "C": "projects.erase não existe na API.",
+   "D": "projects.fade não existe na API.",
+   "E": "projects.kill não existe na API."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-66": {
+  "regra": "Nuvem privada no local (on-premises) = no data center da própria empresa, gerida pela TI interna.",
+  "certa": "Nuvem privada on-premises fica hospedada no data center da própria empresa e é gerenciada por sua equipe de TI.",
+  "alternativas": {
+   "B": "Recursos de terceiros com controle externo descrevem nuvem pública.",
+   "C": "Executar fora da empresa em servidores de fornecedor é nuvem pública ou privada hospedada, não no local.",
+   "D": "Recursos multilocatários compartilhados são de nuvem pública.",
+   "E": "Usar recursos compartilhados da nuvem pública não é nuvem privada no local."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-67": {
+  "regra": "Terminal interativo, autenticado, no navegador para gerenciar Azure = Azure Cloud Shell (Bash ou PowerShell).",
+  "certa": "O Azure Cloud Shell é um shell interativo, autenticado e acessível pelo navegador, com Bash ou PowerShell, para gerenciar recursos do Azure.",
+  "alternativas": {
+   "A": "Cloud Explorer é extensão do Visual Studio, não terminal no navegador.",
+   "C": "O Portal Azure é interface gráfica, não terminal.",
+   "D": "\"PowerShell Unix\" não é ferramenta do Azure.",
+   "E": "\"Resource Manager CLI\" não é o nome da ferramenta; a CLI é instalada localmente."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-68": {
+  "regra": "AWS CDK = definir infraestrutura em linguagem de programação e provisionar via CloudFormation.",
+  "certa": "O AWS Cloud Development Kit (CDK) permite escrever a infraestrutura em TypeScript, Python etc. e a sintetiza em templates do CloudFormation.",
+  "alternativas": {
+   "A": "APINF não é framework da AWS.",
+   "B": "APPR não é framework da AWS.",
+   "D": "SCS não é o framework de IaC da AWS.",
+   "E": "WARC é formato de arquivo web, não framework AWS."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-70": {
+  "regra": "Resource group no Azure = contêiner lógico de recursos gerenciados juntos (ciclo de vida, permissões).",
+  "certa": "O grupo de recursos agrupa recursos relacionados que compartilham ciclo de vida e controle de acesso, permitindo gerenciá-los como uma unidade.",
+  "alternativas": {
+   "A": "Não é banco de dados nem repositório distribuído.",
+   "C": "Não automatiza decisões; é só agrupamento lógico.",
+   "D": "Não é mecanismo de governança de dados.",
+   "E": "Não agrupa máquinas físicas; agrupa recursos lógicos."
+  }
+ },
+ "fgv-mpu-2025-analista-desenvolvimento-sistemas-73": {
+  "regra": "Rancher sem nuvem e sem Docker: RKE2 e K3s (usam containerd). RKE1 depende de Docker; EKS é da AWS.",
+  "certa": "RKE2 e K3s são distribuições da própria Rancher, rodam on-premises e usam containerd como runtime, cumprindo as três condições.",
+  "alternativas": {
+   "A": "EKS é serviço gerenciado da AWS, dependente de nuvem externa.",
+   "C": "RKE1 roda os componentes em contêineres Docker, dependendo dele.",
+   "D": "RKE1 depende do Docker e EKS da AWS.",
+   "E": "RKE1 depende do Docker."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-50": {
+  "regra": "Acesso direto ao hardware = storage físico; sistema especializado em block storage (snapshots, thin provisioning, replicação) = storage físico dedicado.",
+  "certa": "O servidor dedicado quer controle direto e acesso à camada de hardware: storage físico. O data center quer um sistema especializado em block storage com snapshots, provisionamento fino e replicação: um array físico dedicado. Logo físico e físico.",
+  "alternativas": {
+   "A": "Storage virtual não dá acesso direto à camada de hardware.",
+   "B": "Definido por software não dá acesso direto ao hardware no primeiro caso.",
+   "D": "Virtual não atende ao acesso direto ao hardware exigido.",
+   "E": "O data center pede sistema especializado (appliance), considerado físico pela banca."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-52": {
+  "regra": "Docker: ps lista contêineres em execução; exec roda comando dentro; stop e start reiniciam.",
+  "certa": "docker ps lista os contêineres rodando, docker exec executa comandos no contêiner escolhido, e docker stop seguido de docker start o reinicia.",
+  "alternativas": {
+   "B": "pull baixa imagem e pause só congela processos; init não é comando de reinício.",
+   "C": "network gerencia redes e ls não lista contêineres em execução.",
+   "D": "docker ls não existe para contêineres e pull baixa imagens.",
+   "E": "pause congela o contêiner, não o para; start não retoma de pause (seria unpause)."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-67": {
+  "regra": "WSUS: planejar, instalar a função, CONFIGURAR (grupos de computadores, clientes), depois aprovar atualizações.",
+  "certa": "Na etapa de configuração do WSUS escolhe-se como os computadores clientes serão atribuídos a grupos (pelo console ou por política de grupo). A banca considerou essa a atividade da etapa.",
+  "alternativas": {
+   "A": "Instalar a função de servidor é etapa anterior à configuração.",
+   "C": "Decidir o cenário de implantação é do planejamento, antes da instalação.",
+   "D": "Aprovar automaticamente atualizações é etapa posterior (aprovação e implantação).",
+   "E": "Para a banca, as políticas de grupo dos clientes não eram a atividade em foco; a Microsoft as cita na configuração."
+  },
+  "confianca": "media"
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-71": {
+  "regra": "IaC declarativa = descreve o estado desejado (a ferramenta guarda o estado). Imperativa = lista comandos a executar em ordem.",
+  "certa": "Manter a lista do estado atual dos objetos é típico da abordagem declarativa (ex.: Terraform). Definir comandos específicos executados na ordem correta é a abordagem imperativa.",
+  "alternativas": {
+   "A": "Inverte as definições: guardar estado é declarativo; comandos em ordem é imperativo.",
+   "C": "\"Subjetiva\" não é abordagem de IaC.",
+   "D": "\"Subjetiva\" não existe em IaC; a primeira é declarativa.",
+   "E": "\"Preditiva\" não é abordagem de IaC, e a ordem está trocada."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-32": {
+  "regra": "Configuração de rede no Windows (cmd) = ipconfig; no Linux = ifconfig/ip.",
+  "certa": "No prompt do Windows, ipconfig mostra endereço IP, máscara, gateway e demais configurações das interfaces de rede.",
+  "alternativas": {
+   "A": "ifconfig é comando de Unix/Linux, não do cmd do Windows.",
+   "B": "netconfig não é comando nativo do cmd para ver a configuração de rede.",
+   "C": "format formata discos.",
+   "D": "systeminfo mostra dados gerais do sistema, não é o comando de configuração de rede."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-33": {
+  "regra": "SO de 32 bits enxerga até ~4 GB de RAM; para usar 8 GB, instale a versão 64 bits.",
+  "certa": "Com hardware ok e só ~4 GB reconhecidos, o Windows instalado é de 32 bits, limitado a 4 GB de endereçamento. É preciso reinstalar a versão de 64 bits.",
+  "alternativas": {
+   "B": "Windows Update não converte o sistema de 32 para 64 bits.",
+   "C": "O limite é do sistema operacional, não da BIOS.",
+   "D": "Não há configuração de BIOS envolvida; basta reinstalar em 64 bits.",
+   "E": "Remover memória não resolve; o hardware suporta os 8 GB."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-34": {
+  "regra": "sudo = executar um comando com privilégios de outro usuário, por padrão o root, conforme o /etc/sudoers.",
+  "certa": "O sudo eleva privilégios temporariamente para rodar um comando como superusuário ou outro usuário autorizado.",
+  "alternativas": {
+   "A": "Gerenciar permissões e contas é feito por chmod, chown, usermod, não pelo sudo em si.",
+   "C": "Remover pacotes é tarefa do gerenciador de pacotes (apt remove, dnf remove).",
+   "D": "Layout de teclado se configura com localectl, setxkbmap etc.",
+   "E": "Buscar atualizações é do gerenciador de pacotes (apt update)."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-35": {
+  "regra": "Pipelining sobrepõe etapas de várias instruções. Von Neumann = memória única; ARM = RISC; MESI = Modified, Exclusive, Shared, Invalid.",
+  "certa": "No pipeline, enquanto uma instrução executa, a seguinte é decodificada e outra é buscada: as instruções se sobrepõem na execução.",
+  "alternativas": {
+   "A": "Separar dados e instruções em memórias distintas é a arquitetura Harvard; Von Neumann usa memória única.",
+   "B": "MESI = Modified, Exclusive, Shared, Invalid; não há Escrita nem Sincronizada.",
+   "D": "GPUs também fazem computação geral (IA, científica), não só gráficos.",
+   "E": "ARM é RISC; CISC significa Complex Instruction Set Computer."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-36": {
+  "regra": "Alinhamento 4K: partições alinhadas aos setores físicos de 4 KB evitam leituras/gravações duplas, ganhando velocidade.",
+  "certa": "Com a partição alinhada, cada bloco lógico cai em um único setor físico de 4 KB, evitando operações extras de leitura-modificação-escrita; o resultado é maior velocidade de leitura e gravação.",
+  "alternativas": {
+   "B": "Alinhar não aumenta a capacidade do disco.",
+   "C": "Pode reduzir gravações extras, mas o benefício principal cobrado é desempenho, não durabilidade.",
+   "D": "Aplica-se também a SSDs (páginas de 4 KB), não só a HDs de setor avançado.",
+   "E": "Alinhamento não tem relação com segurança ou controle de acesso."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-37": {
+  "regra": "awk separa campos por espaço: em \"Salário: 8000\", $1 = \"Salário:\" e $2 = 8000; $0 é a linha toda.",
+  "certa": "A linha \"Salário: 8000\" tem dois campos: $1 é \"Salário:\" e $2 é 8000. Logo print $2 + 1000 imprime 9000.",
+  "alternativas": {
+   "A": "$4 não existe nessa linha (vazio), então imprime 1000.",
+   "B": "$0 é a linha inteira \"Salário: 8000\", que vira 0 na soma: imprime 1000.",
+   "D": "$3 não existe nessa linha; imprime 1000.",
+   "E": "$4 não existe; o redirecionamento < não muda isso: imprime 1000."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-39": {
+  "regra": "Tipo 1 = bare metal, direto no hardware. Tipo 2 = aplicativo sobre SO hospedeiro (VirtualBox, VMware Workstation).",
+  "certa": "O hipervisor tipo 1 roda direto no hardware físico; o tipo 2 roda como aplicação sobre um sistema operacional hospedeiro.",
+  "alternativas": {
+   "B": "Inverte os tipos.",
+   "C": "Não há essa restrição de uso: os dois tipos virtualizam qualquer carga.",
+   "D": "Virtualização completa ou parcial não define o tipo do hipervisor.",
+   "E": "Hipervisores tipo 1, como Xen, suportam paravirtualização."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-40": {
+  "regra": "Mínimo de discos: RAID 0 = 2, RAID 1 = 2, RAID 5 = 3, RAID 6 = 4, RAID 10 = 4.",
+  "certa": "RAID 5 distribui dados e paridade entre os discos e precisa de pelo menos 3 para manter dados e paridade em discos distintos.",
+  "alternativas": {
+   "A": "Com 1 disco não há arranjo nem paridade.",
+   "B": "Dois discos permitem RAID 0 ou 1, não RAID 5.",
+   "D": "4 é o mínimo do RAID 6 e do RAID 10.",
+   "E": "5 discos funcionam, mas não são o mínimo."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-42": {
+  "regra": "chmod +x acrescenta execução mantendo as permissões atuais; modo octal substitui tudo.",
+  "certa": "O modo simbólico +x adiciona a permissão de execução sem alterar as demais permissões existentes, exatamente o pedido.",
+  "alternativas": {
+   "B": "644 sobrescreve as permissões e nem dá execução (rw-r--r--).",
+   "C": "Não existe a permissão \"e\" no chmod.",
+   "D": "664 sobrescreve as permissões e não dá execução.",
+   "E": "-c só exibe as mudanças feitas; sem modo, nada é concedido."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-44": {
+  "regra": "Distribuir IPs automaticamente = DHCP; NAT traduz endereços; DNS resolve nomes.",
+  "certa": "O DHCP atribui automaticamente endereços IP (e máscara, gateway, DNS) aos dispositivos da sub-rede.",
+  "alternativas": {
+   "A": "NAT traduz endereços privados para públicos; não distribui IPs.",
+   "B": "DNS traduz nomes em IPs.",
+   "C": "FTP transfere arquivos.",
+   "D": "HTTP transfere páginas web."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-45": {
+  "regra": "Para manter DHCP e garantir IP fixo a alguns equipamentos, reserve/exclua endereços no DHCP dentro da faixa utilizável (.2 a .254).",
+  "certa": "O .1 é do gateway/DHCP e .0/.255 são rede e broadcast. Reservar ao menos 5 endereços entre .2 e .254 no servidor DHCP dá IP fixo às impressoras e servidores sem desligar a distribuição dinâmica.",
+  "alternativas": {
+   "B": "A faixa inclui .0 e .255 (rede e broadcast), que não podem ser atribuídos.",
+   "C": "Abandonar o DHCP contraria a exigência de manter a distribuição dinâmica.",
+   "D": "Limitar a .240–.254 é restrição arbitrária; a banca quis a faixa utilizável inteira.",
+   "E": "NAT não reserva endereços na rede local."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-48": {
+  "regra": "Por alcance: PAN (pessoal) < LAN (local) < MAN (cidade) < WAN (países/global).",
+  "certa": "Redes que cobrem países ou o globo são WANs (Wide Area Networks).",
+  "alternativas": {
+   "A": "LAN cobre um prédio ou campus.",
+   "C": "PAN cobre poucos metros ao redor de uma pessoa.",
+   "D": "MAN cobre uma cidade ou região metropolitana.",
+   "E": "SAN é rede de armazenamento, não classificação por alcance geográfico amplo."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-49": {
+  "regra": "Cabeamento metálico: canal total de 100 m (90 m de enlace permanente + cordões).",
+  "certa": "A NBR 14565 limita o canal de cabeamento metálico (par trançado) a 100 m, sendo 90 m de cabo fixo mais até 10 m de cordões.",
+  "alternativas": {
+   "B": "200 m excede o limite do canal metálico.",
+   "C": "400 m excede o limite do canal metálico.",
+   "D": "90 m é o enlace permanente; o máximo admitido do canal é 100 m.",
+   "E": "2000 m é distância típica de fibra, não de cabo metálico."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-50": {
+  "regra": "IMAP mantém as mensagens no servidor; POP3 baixa (e geralmente apaga); SMTP envia.",
+  "certa": "O IMAP permite ler e organizar as mensagens diretamente no servidor, sem precisar baixá-las.",
+  "alternativas": {
+   "A": "SMTP envia/transfere mensagens; não serve para acessá-las.",
+   "B": "TCP é protocolo de transporte, não de correio.",
+   "C": "IP é protocolo de rede, não de correio.",
+   "D": "POP3 baixa as mensagens para o cliente."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-54": {
+  "regra": "Apache: Options -Indexes desliga a listagem de diretório; +Indexes liga.",
+  "certa": "A diretiva Options -Indexes remove a opção Indexes, impedindo que o Apache gere a listagem do diretório quando não há arquivo de índice.",
+  "alternativas": {
+   "A": "+Indexes habilita a listagem, o oposto do desejado.",
+   "C": "DisableIndexes não é diretiva do Apache.",
+   "D": "DisableIndexes não existe no Apache.",
+   "E": "DenyIndexes não existe no Apache."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-58": {
+  "regra": "Em bash, x=y atribui o texto \"y\"; na aritmética (( )), \"y\" é avaliado como variável, valendo 30.",
+  "certa": "x=10 e y=30; como 10 < 30, executa x=y, ou seja, x recebe a string \"y\". Em ((result=x+y)) o bash avalia x como o nome y, que vale 30. Resultado: 30+30 = 60.",
+  "alternativas": {
+   "A": "20 não sai de nenhuma conta do script.",
+   "B": "30 ignoraria a soma final.",
+   "C": "40 seria 10+30, mas x foi trocado por \"y\", que vale 30.",
+   "D": "50 não corresponde a nenhuma combinação dos valores."
+  }
+ },
+ "fgv-alema-2023-analista-sistemas-49": {
+  "regra": "top mostra processos e uso de CPU/memória em tempo real; df = espaço em disco; cal = calendário; cat = exibe arquivo.",
+  "certa": "O top lista dinamicamente os processos em execução e o consumo de CPU, memória e carga do sistema.",
+  "alternativas": {
+   "A": "cal mostra um calendário.",
+   "B": "cat exibe/concatena arquivos.",
+   "C": "df mostra uso de espaço em disco dos sistemas de arquivos.",
+   "D": "job não é ferramenta padrão; jobs lista tarefas do shell atual."
+  }
+ },
+ "fgv-alema-2023-analista-sistemas-50": {
+  "regra": "SAN = blocos via Fibre Channel ou iSCSI; NAS = arquivos via rede (NFS/SMB); DAS = ligado direto ao servidor.",
+  "certa": "A SAN transporta dados em nível de bloco usando protocolos como Fibre Channel ou iSCSI.",
+  "alternativas": {
+   "A": "DAS pode ter vários discos (gavetas, arrays ligados direto).",
+   "B": "NAS trabalha em nível de arquivo; bloco é SAN.",
+   "C": "Quem tem SO próprio é o NAS; o DAS depende do servidor.",
+   "D": "DAS não é conectado à rede, e nenhum dos dois é necessariamente flash."
+  }
+ },
+ "fgv-alema-2023-analista-sistemas-51": {
+  "regra": "RAID 1 = espelhamento em dois discos; RAID 0 = striping sem redundância; RAID 10 = espelhamento + striping (4 discos).",
+  "certa": "Dois discos com dados gravados de forma idêntica é a definição de RAID 1 (espelhamento).",
+  "alternativas": {
+   "A": "RAID 0 divide dados entre discos sem redundância.",
+   "C": "RAID 4 usa disco dedicado de paridade e exige ao menos 3 discos.",
+   "D": "RAID 10 combina espelhamento e striping com no mínimo 4 discos.",
+   "E": "RAID 50 combina RAID 5 com striping e exige ao menos 6 discos."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-27": {
+  "regra": "Lixeira: guarda arquivos excluídos para recuperar; tamanho máximo configurável; não esvazia sozinha a cada 30 dias por padrão.",
+  "certa": "Só a I está correta: a lixeira guarda arquivos excluídos e permite restaurá-los. Não há remoção automática fixa em 30 dias, e o limite de capacidade pode ser alterado nas propriedades.",
+  "alternativas": {
+   "B": "A II é falsa: a exclusão automática após 30 dias não é regra da lixeira.",
+   "C": "A II é falsa: não há remoção definitiva obrigatória após trinta dias.",
+   "D": "II e III são falsas: o tamanho da lixeira é configurável.",
+   "E": "II e III são falsas."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-30": {
+  "regra": "Assinale a EXCEÇÃO: SO gerencia processos, memória, dados e E/S; login em aplicativos de terceiros não é tarefa dele.",
+  "certa": "A questão pede o que NÃO é tarefa do SO. Controlar login/logout de aplicativos de terceiros é responsabilidade desses próprios aplicativos.",
+  "alternativas": {
+   "A": "Executar programas e processos é tarefa central do SO.",
+   "B": "Gerenciar dados (sistemas de arquivos) é tarefa do SO.",
+   "C": "Gerenciar dispositivos de E/S e armazenamento é tarefa do SO.",
+   "D": "Gerenciar memória é tarefa do SO."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-32": {
+  "regra": "Recuperar memória descartada/não mais referenciada = garbage collector (coletor de lixo).",
+  "certa": "O garbage collector identifica blocos de memória que não são mais usados e os libera para reutilização.",
+  "alternativas": {
+   "B": "Kernel é o núcleo do SO, não o processo específico de recuperação de memória.",
+   "C": "\"Memory Launcher\" não é termo técnico.",
+   "D": "\"Memory Retrieval\" não é o nome do processo.",
+   "E": "Scheduler escolhe qual processo usa a CPU."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-50": {
+  "regra": "man = manual (documentação) dos comandos do sistema.",
+  "certa": "man exibe as páginas de manual que documentam comandos, arquivos de configuração e chamadas do sistema.",
+  "alternativas": {
+   "A": "Acompanhar execução passo a passo é tarefa de depuradores/strace.",
+   "C": "man não executa rotinas do kernel.",
+   "D": "Contas são administradas com useradd, usermod, passwd.",
+   "E": "Processos são gerenciados com ps, top, kill."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-51": {
+  "regra": "Editor do Registro do Windows = regedit. PowerShell e o serviço RemoteRegistry não são o caminho para abri-lo.",
+  "certa": "Pesquisar regedit e abrir o Editor do Registro é o caminho correto. Abrir o PowerShell não abre o editor, e o serviço RemoteRegistry só permite acesso remoto ao registro.",
+  "alternativas": {
+   "A": "A II abre o PowerShell, não o Editor do Registro.",
+   "C": "II e III não abrem o Editor do Registro.",
+   "D": "Digitar powershell abre o shell, não o editor.",
+   "E": "Ativar RemoteRegistry habilita acesso remoto; não abre a edição do registro."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-53": {
+  "regra": "FAT32 não tem permissões (ACL), criptografia nem journaling, e limita arquivos a 4 GB.",
+  "certa": "O FAT32 não guarda listas de controle de acesso; assim, o controle de permissões de acesso aos arquivos, que existe no NTFS, fica indisponível.",
+  "alternativas": {
+   "A": "FAT32 registra data de última modificação.",
+   "B": "Unidades FAT32 podem ser desfragmentadas.",
+   "C": "Executar programas 64 bits não depende do sistema de arquivos.",
+   "E": "O limite do FAT32 é 4 GB por arquivo; 1 GB passa normalmente."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-54": {
+  "regra": "Windows 10: Configurações > Dispositivos > Bluetooth e outros dispositivos.",
+  "certa": "No Windows 10, o pareamento de aparelhos Bluetooth fica em Iniciar > Configurações > Dispositivos > Bluetooth e outros dispositivos.",
+  "alternativas": {
+   "B": "Em Sistema > Som não há a seção Bluetooth para parear.",
+   "C": "Som não é categoria raiz das Configurações e não contém \"Bluetooth e outros dispositivos\".",
+   "D": "Esse caminho não existe no Painel de Controle.",
+   "E": "Esse caminho não existe no Painel de Controle."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-55": {
+  "regra": "Testar Internet = ping para IP público (ex.: 1.1.1.1). 127.0.0.1 é a própria máquina; 192.168/10.x são privados.",
+  "certa": "1.1.1.1 é um IP público na Internet (DNS da Cloudflare). Se o ping responder, há conectividade externa; é o teste mais simples.",
+  "alternativas": {
+   "A": "127.0.0.1 é loopback: testa a própria máquina, não a Internet.",
+   "B": "192.168.0.1 é endereço privado da rede local.",
+   "D": "nmap em 127.0.0.1 varre portas da própria máquina.",
+   "E": "10.0.0.255 é endereço privado (e broadcast), não Internet."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-56": {
+  "regra": "Planilhas Excel no Linux = LibreOffice Calc.",
+  "certa": "O LibreOffice Calc é a planilha da suíte LibreOffice, disponível para Linux e capaz de abrir e editar arquivos .xlsx.",
+  "alternativas": {
+   "A": "\"GNU Planilhas\" não existe (a do GNU é o Gnumeric).",
+   "C": "Não existe \"OpenOffice Excel\"; a planilha do OpenOffice é o Calc.",
+   "D": "GIMP é editor de imagens.",
+   "E": "GNU Emacs é editor de texto."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-57": {
+  "regra": "Instalar software com segurança no Linux = gerenciador de pacotes (repositórios oficiais com assinatura).",
+  "certa": "O gerenciador de pacotes (apt, dnf...) baixa de repositórios confiáveis, verifica assinaturas e resolve dependências: forma segura de instalar.",
+  "alternativas": {
+   "A": "Baixar pacotes avulsos da internet pode trazer software adulterado.",
+   "B": "Pacote via pendrive de colega não tem procedência verificada.",
+   "C": "Gerenciador de certificados não instala aplicações.",
+   "D": "Scripts de instalação automática são menos seguros que o gerenciador de pacotes."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-78": {
+  "regra": "HTTP Basic = usuário:senha em Base64 no cabeçalho Authorization; Digest envia hash; Bearer envia token.",
+  "certa": "No esquema Basic, o cliente envia \"usuario:senha\" codificado em Base64 diretamente no cabeçalho Authorization.",
+  "alternativas": {
+   "A": "Digest envia um hash da senha, não a senha em Base64.",
+   "B": "Bearer envia um token de acesso, não usuário e senha.",
+   "C": "Hawk usa MAC baseado em chave, sem enviar a senha.",
+   "D": "OAuth 1.0 usa tokens e assinaturas, não senha em Base64."
+  }
+ },
+ "fgv-tjdft-2022-analista-sistemas-51": {
+  "regra": "Elasticsearch ILM: rollover só é configurado na fase hot (índice recebendo escrita).",
+  "certa": "A ação rollover, com condições como max_primary_shard_size ou max_size, só existe na fase hot, onde o índice ainda recebe gravações.",
+  "alternativas": {
+   "B": "Na warm o índice já não recebe escrita; rollover não é permitido.",
+   "C": "Fase cold é para dados pouco consultados, sem rollover.",
+   "D": "Fase frozen é para dados raramente consultados, sem rollover.",
+   "E": "A fase delete só apaga o índice."
+  }
+ },
+ "fgv-tjdft-2022-analista-sistemas-52": {
+  "regra": "No OLM, os metadados do Operator (nome, mantenedor, versão, ícone) ficam no ClusterServiceVersion (CSV).",
+  "certa": "O ClusterServiceVersion é o manifesto do bundle que descreve o operator: nome, versão, mantenedores, descrição e permissões.",
+  "alternativas": {
+   "A": "InstallPlan é o plano de instalação/atualização gerado pelo OLM.",
+   "C": "Registry guarda e serve os bundles, não define seus metadados.",
+   "D": "OperatorGroup define os namespaces que o operator observa.",
+   "E": "OperatorCondition comunica condições de estado do operator."
+  }
+ },
+ "fgv-tjdft-2022-analista-seguranca-informacao-30": {
+  "regra": "SMDS: serviço de dados de alta velocidade das operadoras, acima de 1 Mbit/s, pacotes de até 9.188 bytes.",
+  "certa": "O limite de 9.188 bytes de dados por pacote e o serviço de dados de longa distância de alta velocidade são características do SMDS.",
+  "alternativas": {
+   "A": "ATM usa células fixas de 53 bytes.",
+   "B": "Frame Relay não tem o limite de 9.188 bytes como marca.",
+   "D": "X.25 é antigo e de baixa velocidade.",
+   "E": "ISDN é serviço digital de voz e dados em canais de 64 kbit/s."
+  }
+ },
+ "fgv-tjdft-2022-analista-seguranca-informacao-31": {
+  "regra": "HTTP: GET obtém recurso; PUT grava/cria no servidor; TRACE devolve a requisição recebida (eco).",
+  "certa": "Testar o envio da página pelo servidor é GET; criar páginas no servidor remoto é PUT; pedir ao servidor que devolva a própria requisição é TRACE.",
+  "alternativas": {
+   "A": "POST envia dados para processamento, HEAD só pede cabeçalhos e DELETE remove.",
+   "B": "CONNECT abre túnel via proxy, não cria páginas.",
+   "C": "PUT não testa envio; CONNECT abre túnel; OPTIONS lista métodos suportados.",
+   "D": "HEAD não cria páginas e OPTIONS não devolve a requisição."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-39": {
+  "regra": "MPLS e SD-WAN não se excluem: a SD-WAN pode usar MPLS como um dos enlaces junto com internet/4G.",
+  "certa": "É comum a SD-WAN gerenciar vários enlaces, incluindo circuitos MPLS e internet banda larga; as duas tecnologias coexistem na mesma rede.",
+  "alternativas": {
+   "B": "Sobre internet pública, a SD-WAN não garante desempenho sempre previsível.",
+   "C": "MPLS opera entre camadas 2 e 3 (\"camada 2,5\"), não na de transporte.",
+   "D": "Tráfego em MPLS também pode ser criptografado (ex.: IPsec sobre MPLS).",
+   "E": "É o inverso: a SD-WAN distribui tráfego por vários caminhos."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-40": {
+  "regra": "NBR 14565: cabeamento horizontal sempre em topologia estrela, inclusive para pontos de acesso sem fio.",
+  "certa": "A norma determina topologia estrela para o cabeamento horizontal, partindo do distribuidor de piso até cada ponto, inclusive os de cobertura sem fio.",
+  "alternativas": {
+   "B": "Anel não é a topologia prevista para cabeamento horizontal.",
+   "C": "Árvore não é a topologia do cabeamento horizontal na norma.",
+   "D": "Barramento não é previsto no cabeamento estruturado.",
+   "E": "Ponto a ponto não é a topologia definida pela norma."
+  }
+ },
+ "fgv-tjdft-2022-analista-suporte-ti-46": {
+  "regra": "A banca tratou \"tempo médio de operação sem falhas\" como MTBF; MTTR = tempo de reparo; disponibilidade = MTBF/(MTBF+MTTR).",
+  "certa": "Para a banca, o tempo médio de operação sem falhas (500 h) é o MTBF. A rigor, 500 h seria o MTTF e o MTBF seria 505 h; mesmo assim, só C é aceitável.",
+  "alternativas": {
+   "A": "5 horas é o MTTR (reparo), não o MTTF.",
+   "B": "100 horas não sai dos dados fornecidos.",
+   "D": "Disponibilidade ≈ 500/505 ≈ 99%, não 90%.",
+   "E": "Disponibilidade ≈ 99%, não 95%."
+  },
+  "confianca": "media"
+ }
+}

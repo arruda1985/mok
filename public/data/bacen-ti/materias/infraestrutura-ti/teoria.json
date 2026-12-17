@@ -1,0 +1,757 @@
+{
+ "materia": "infraestrutura-ti",
+ "topicos": [
+  {
+   "id": "docker-kubernetes",
+   "status": "revisado",
+   "resumo": "**Docker** empacota aplicações em **contêineres** (processos isolados que compartilham o kernel do host, usando *namespaces* e *cgroups* do Linux) a partir de **imagens** em camadas somente leitura. **Kubernetes (K8s)** orquestra contêineres em um *cluster*: agenda, escala, reinicia e expõe aplicações de forma declarativa (você descreve o estado desejado em YAML e os controladores convergem o estado real).",
+   "conteudo": "## Conceitos\n\n- **Docker – imagem × contêiner**: imagem = modelo imutável em camadas (construída por `Dockerfile`, `docker build`); contêiner = instância em execução da imagem + uma **camada gravável** própria.\n- **Armazenamento Docker**: dados gravados na camada do contêiner **não persistem** quando o contêiner é destruído e são difíceis de extrair por outro processo. A camada gravável depende de um *storage driver* (union filesystem), com desempenho inferior ao de volumes, que gravam direto no host.\n  - **Volumes**: gerenciados pelo Docker (`docker volume create`), persistem após remoção do contêiner — opção recomendada.\n  - **Bind mounts**: montam um caminho do host no contêiner.\n  - **tmpfs**: em memória do host; **não persiste** (perdido ao parar/reiniciar o contêiner).\n- **Comandos Docker**: `docker run`, `ps`, `images`, `pull`, `push`, `build`, `exec`, `logs`, `stop`, `rm`, `rmi`; Docker Compose para aplicações multicontêiner.\n- **Kubernetes – plano de controle (control plane)**:\n  - **kube-apiserver**: expõe a API HTTP; ponto de entrada de todas as operações.\n  - **etcd**: armazenamento chave-valor consistente e altamente disponível de todo o estado do cluster.\n  - **kube-scheduler**: observa Pods **ainda não atribuídos a um nó** e escolhe um nó adequado.\n  - **kube-controller-manager**: executa os controladores (Deployment, ReplicaSet, Node etc.); cada controlador rastreia pelo menos um tipo de recurso.\n  - **cloud-controller-manager** (opcional): integração com o provedor de nuvem.\n- **Kubernetes – nós (workers)**:\n  - **kubelet**: agente em cada nó; garante que os contêineres dos Pods estejam rodando.\n  - **kube-proxy** (opcional): mantém regras de rede no nó para implementar *Services*.\n  - **Container runtime**: compatível com **CRI** (containerd, CRI-O). O *dockershim* foi **removido no K8s 1.24**; imagens construídas com Docker (padrão OCI) continuam funcionando.\n- **Objetos**: \"entidades persistentes\" que representam o estado do cluster (registro de intenção). Principais: **Pod** (menor unidade implantável, 1+ contêineres que compartilham rede/armazenamento), **ReplicaSet**, **Deployment** (réplicas + *rolling update*/rollback), **StatefulSet**, **DaemonSet** (um Pod por nó), **Job/CronJob**, **Service** (ClusterIP, NodePort, LoadBalancer — endereço estável e balanceamento para Pods selecionados por *labels*), **Ingress**, **ConfigMap**, **Secret**, **PersistentVolume/PVC**, **Namespace** (isola grupos de recursos **dentro de um mesmo cluster**).\n- **Manifesto**: `apiVersion`, `kind`, `metadata` (nome, labels), `spec` (estado desejado). `kubectl apply -f arquivo.yaml`, `kubectl get pods --all-namespaces`, `kubectl describe`, `kubectl logs`, `kubectl delete`.\n- **Recursos (requests/limits)**: definidos **por contêiner** (`spec.containers[].resources`); o pedido efetivo do Pod é, em geral, a **soma** dos contêineres (com regras para init containers). CPU em milicores (`500m` = 0,5 core); memória em bytes (`128Mi`).\n- **Probes** (executadas pelo kubelet):\n  - **Liveness**: falhou → kubelet **reinicia** o contêiner.\n  - **Readiness**: falhou → Pod **removido dos endpoints** dos Services (não recebe tráfego); **não reinicia**.\n  - **Startup**: para apps de inicialização lenta; enquanto não passa, liveness/readiness não rodam.\n- **Escalonamento automático**: **HPA** (Horizontal Pod Autoscaler) ajusta o nº de réplicas por métricas (CPU, memória, customizadas) — é um controlador, **não** o kube-scheduler. VPA ajusta recursos dos Pods; Cluster Autoscaler ajusta nº de nós.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Operação de Infraestrutura), Q68**: componente do plano de controle que observa Pods recém-criados sem nó e escolhe um nó → **kube-scheduler** (gabarito D).",
+    "**FGV – SEF-MG 2023 (Auditor TI), Q34** (assinale a incorreta sobre armazenamento Docker): a alternativa D diz que as três opções (volumes, bind, tmpfs) persistem os arquivos após parar o contêiner — **tmpfs não persiste**. Questão **anulada** (justificativa oficial não registrada na base); o ponto cobrado é a persistência de volumes/bind × tmpfs.",
+    "**FGV – SEF-MG 2023, Q35** (incorreta sobre Kubernetes): a alternativa C troca **namespaces** por \"contexts\" (context é configuração do `kubectl`, não isolamento de recursos) → gabarito **C**.",
+    "**FGV – SEF-MG 2023, Q36** (manifesto de Pod, incorreta): a alternativa E afirma que recursos são solicitados por Pod e que vale o maior valor — **falso** (são por contêiner, e o Pod soma). Questão **anulada** (justificativa oficial não registrada na base).",
+    "**FGV – TCE-SC 2026 (Auditor TI), Q72**: HPA cria réplicas, mas tráfego vai para Pods ainda inicializando → ajustar **Readiness Probe** (C).",
+    "**Cebraspe – BCB 2024 (Analista TI)** (referência do órgão): YAML com `kind: Service` **não** cria Deployment (E); kube-scheduler **não** escala Pods — isso é HPA (E); K8s opera sem Docker, com CRI-O e containerd (C)."
+   ],
+   "pegadinhas": [
+    "**kube-scheduler** só decide **em qual nó** o Pod roda; quem escala réplicas é HPA/controladores; quem roda o Pod é o **kubelet**.",
+    "**kube-proxy** ≠ Ingress: kube-proxy implementa Services no nó.",
+    "**Namespace** isola recursos no cluster; **context** (kubeconfig) só seleciona cluster/usuário/namespace no cliente.",
+    "**Readiness** controla tráfego; **liveness** controla reinício.",
+    "`kind: Service` com `type: LoadBalancer` expõe Pods; não cria Pods nem Deployments.",
+    "tmpfs não persiste; volume é o mecanismo preferido de persistência.",
+    "\"Kubernetes deixou de suportar Docker\" é impreciso: deixou de usar o Docker Engine como runtime via dockershim; imagens Docker continuam válidas."
+   ],
+   "fontes": [
+    {
+     "titulo": "Kubernetes Components",
+     "url": "https://kubernetes.io/docs/concepts/overview/components/"
+    },
+    {
+     "titulo": "Objects In Kubernetes",
+     "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/"
+    },
+    {
+     "titulo": "Liveness, Readiness, and Startup Probes",
+     "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/"
+    },
+    {
+     "titulo": "Resource Management for Pods and Containers",
+     "url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+    },
+    {
+     "titulo": "Horizontal Pod Autoscaling",
+     "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
+    },
+    {
+     "titulo": "Dockershim FAQ (Kubernetes blog)",
+     "url": "https://kubernetes.io/blog/2022/02/17/dockershim-faq/"
+    },
+    {
+     "titulo": "Docker - Storage",
+     "url": "https://docs.docker.com/engine/storage/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-96",
+    "bcb2024-ti-98",
+    "bcb2024-ti-99",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-68",
+    "fgv-sefmg-2023-auditor-ti-34",
+    "fgv-sefmg-2023-auditor-ti-35",
+    "fgv-sefmg-2023-auditor-ti-36",
+    "fgv-tcesc-2026-auditor-ti-72",
+    "fgv-sefazam-2022-analista-ti-tarde-26",
+    "fgv-sefazam-2022-analista-ti-tarde-67",
+    "fgv-sefazam-2022-analista-ti-tarde-68",
+    "fgv-sefazam-2022-analista-ti-tarde-69",
+    "fgv-sjc-2024-analista-ti-57",
+    "fgv-cvm-2024-analista-ti-infra-tarde-35",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-73",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-52",
+    "fgv-tjdft-2022-analista-sistemas-52",
+    "fgv-tjdft-2022-analista-suporte-ti-54",
+    "fgv-tjdft-2022-analista-suporte-ti-56",
+    "fgv-trt13-2022-analista-ti-58",
+    "fgv-tcepe-2025-auditor-ti-59",
+    "fgv-tcepe-2025-analista-ti-59",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-60",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-99"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 24,
+    "percentualMateria": 0.12
+   }
+  },
+  {
+   "id": "iac-automacao",
+   "status": "revisado",
+   "resumo": "**Infraestrutura como Código (IaC)** é gerenciar e provisionar infraestrutura (redes, sub-redes, balanceadores, VMs, contêineres) por meio de arquivos de definição versionados, em vez de configuração manual. Traz repetibilidade, versionamento, revisão de código, automação em pipelines CI/CD e redução de *drift* de configuração.",
+   "conteudo": "## Conceitos\n\n- **Declarativo × imperativo**: declarativo descreve o **estado final** desejado e a ferramenta calcula os passos (Terraform, manifestos Kubernetes, CloudFormation); imperativo descreve a **sequência de comandos** (scripts shell).\n- **Provisionamento × gerência de configuração**: provisionar cria recursos (Terraform, CloudFormation, ARM/Bicep); gerenciar configuração instala e configura software nos servidores (Ansible, Puppet, Chef, SaltStack).\n- **Idempotência**: aplicar o mesmo código várias vezes gera o mesmo resultado, sem efeitos colaterais.\n- **Infraestrutura imutável**: em vez de alterar servidores em produção, substitui-se por novos construídos a partir da definição.\n- **Terraform** (HashiCorp): configuração declarativa (HCL); fluxo **write → plan → apply** (`terraform init`, `plan`, `apply`, `destroy`); **state** = registro da infraestrutura real, usado para calcular mudanças; **providers** integram qualquer plataforma com API.\n- **Ansible** (Red Hat, código aberto):\n  - **Agentless**: normalmente não é instalado nos nós gerenciados; usa SSH (ou WinRM) a partir do **control node**.\n  - **Inventory**: lista de nós gerenciados (hosts e grupos).\n  - **Playbook**: arquivo **YAML** que contém uma ou mais **plays**.\n  - **Play**: mapeia hosts a uma **lista ordenada** de tasks.\n  - **Task**: definição de uma ação aplicada ao host; chama um **module**.\n  - **Module**: código copiado e executado no nó; pode ser escrito em **qualquer linguagem que retorne JSON** (oficiais: Python ou PowerShell).\n  - **Handlers**: tasks executadas só quando notificadas por mudança. **Roles** e **Collections**: reuso/distribuição de conteúdo.\n- **Outros**: Puppet/Chef (modelo com agente, em geral), Packer (imagens), GitOps (Git como fonte da verdade, ex.: Argo CD).",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Operação de Infraestrutura), Q60** (Ansible): correta = **C** — módulos podem ser escritos em qualquer linguagem que retorne JSON (Ruby, Python, bash). Erradas: task não é arquivo com plays (isso é playbook); tasks numa play rodam **em ordem**; inventory é lista de hosts, não coleção de módulos; Ansible **não** exige agentes.",
+    "**Cebraspe – BCB 2024 (Analista TI), item 97**: IaC permite implantar sub-redes, balanceadores e VMs via código sem configuração manual → **Certo**."
+   ],
+   "pegadinhas": [
+    "Playbook contém plays; play contém tasks; task chama module. Inverter a hierarquia é erro clássico.",
+    "Ansible é *agentless* (SSH); Puppet/Chef tradicionalmente usam agente.",
+    "Terraform é declarativo e mantém **state**; Ansible é \"declarativo por módulos\", mas executa tasks em ordem (procedural na sequência).",
+    "Idempotência é característica desejada, não garantida por qualquer script."
+   ],
+   "fontes": [
+    {
+     "titulo": "Ansible - Basic concepts",
+     "url": "https://docs.ansible.com/ansible/latest/getting_started/basic_concepts.html"
+    },
+    {
+     "titulo": "Ansible - Developing modules",
+     "url": "https://docs.ansible.com/projects/ansible/latest/dev_guide/developing_modules_general.html"
+    },
+    {
+     "titulo": "What is Terraform?",
+     "url": "https://developer.hashicorp.com/terraform/intro"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-97",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-60",
+    "fgv-dataprev-2024-ati-seguranca-64",
+    "fgv-dataprev-2024-ati-seguranca-68",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-71",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-95",
+    "fgv-cgesc-2023-auditor-computacao-tarde-25"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 7,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "nuvem-iaas-paas-saas",
+   "status": "revisado",
+   "resumo": "Pela definição do **NIST (SP 800-145)**, computação em nuvem tem **5 características essenciais**, **3 modelos de serviço** (IaaS, PaaS, SaaS) e **4 modelos de implantação** (privada, comunitária, pública, híbrida). Bancas cobram classificação de cenários em IaaS/PaaS/SaaS, elasticidade × escalabilidade, multicloud × híbrida e pilares *Well-Architected*.",
+   "conteudo": "## Conceitos\n\n- **Características essenciais (NIST)**: autosserviço sob demanda; amplo acesso à rede; *pooling* de recursos (multi-inquilino, independência de localização); **elasticidade rápida** (provisionar e liberar, às vezes automaticamente, conforme a demanda); serviço medido (pagamento por uso).\n- **Modelos de serviço**:\n  - **IaaS**: consumidor provisiona processamento, armazenamento e rede; gerencia SO e aplicações (ex.: VMs EC2, Compute Engine).\n  - **PaaS**: consumidor implanta aplicações próprias usando linguagens, bibliotecas e ferramentas do provedor; não gerencia SO/infraestrutura (ex.: App Engine, Azure App Service, Elastic Beanstalk). É o modelo de **middleware**, plataforma de desenvolvimento, banco de dados gerenciado.\n  - **SaaS**: consumidor usa aplicações do provedor via navegador ou API (ex.: webmail, Microsoft 365, Google Workspace).\n  - Variações de mercado: FaaS/*serverless*, CaaS, BaaS, DBaaS.\n- **Modelos de implantação (NIST)**: **privada** (uso exclusivo de uma organização, on ou off premises); **comunitária** (organizações com interesses comuns); **pública** (uso aberto, nas instalações do provedor); **híbrida** (composição de duas ou mais infraestruturas distintas ligadas por tecnologia que permite portabilidade, ex.: *cloud bursting*).\n- **Multicloud** (não é modelo NIST): uso combinado de **várias nuvens públicas** (AWS, Azure, GCP) para aproveitar o melhor de cada uma e evitar *lock-in*. Híbrida = privada/on-premises + pública.\n- **Escalabilidade × elasticidade**: escalabilidade é a capacidade de crescer (vertical = *scale up*, maior máquina; horizontal = *scale out*, mais máquinas); elasticidade é ajustar recursos **automaticamente** para cima e para baixo conforme a demanda (picos sazonais, custo otimizado).\n- **Responsabilidade compartilhada**: quanto mais alto o modelo (IaaS → SaaS), mais responsabilidades ficam com o provedor.\n- **Well-Architected (AWS)**: 6 pilares — Excelência Operacional, Segurança, Confiabilidade, Eficiência de Performance, Otimização de Custos e Sustentabilidade (Azure e Google têm frameworks análogos; a questão FGV fala em \"5 pilares comuns\"). **Excelência operacional** = suportar desenvolvimento e executar cargas de trabalho com eficácia, obter *insights* das operações e melhorar continuamente processos e procedimentos.\n- **Site estático**: armazenamento de objetos (ex.: S3) + **CDN** é mais barato e escalável que VM grande.\n- **Outros termos**: *edge computing* (processar perto da fonte), HCI (infraestrutura hiperconvergente: computação+armazenamento+rede integrados por software), *lift-and-shift*, regiões e zonas de disponibilidade.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital), Q13**: pilar que inclui suportar desenvolvimento, executar cargas, obter insights e melhorar continuamente → **Excelência Operacional** (A).",
+    "**FGV – STN 2024, Q14**: site estático em VM super dimensionada → **armazenamento de objetos (S3) + CDN** (D).",
+    "**FGV – STN 2024, Q15**: uso combinado de várias nuvens públicas → **Multi Cloud** (B) (não \"Híbrida\").",
+    "**FGV – SEF-MG 2023 (Auditor TI), Q23**: picos sazonais, otimizar custos e manter recursos automaticamente → conceitos **escalabilidade e elasticidade** → **II e III, apenas** (B).",
+    "**FGV – TCE-SC 2026 (Auditor TI), Q86**: migração do e-mail para Office 365, consumindo a aplicação final via web → **SaaS** (C).",
+    "**Cebraspe – BCB 2024, item 106**: plataforma para middleware, BPM e banco de dados descrita como IaaS → **Errado** (é PaaS)."
+   ],
+   "pegadinhas": [
+    "**Híbrida ≠ multicloud**: híbrida combina tipos (privada + pública); multicloud combina provedores públicos.",
+    "Middleware/plataforma de desenvolvimento = **PaaS**, não IaaS.",
+    "Elasticidade implica **reduzir** também, não só crescer.",
+    "Aumentar a VM é escala **vertical**; adicionar instâncias é **horizontal**.",
+    "O NIST lista **5** características, **3** modelos de serviço e **4** de implantação; multicloud, edge e serverless não fazem parte da definição."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST SP 800-145 - The NIST Definition of Cloud Computing",
+     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+    },
+    {
+     "titulo": "AWS Well-Architected Framework",
+     "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-106",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-13",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-14",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-15",
+    "fgv-sefmg-2023-auditor-ti-23",
+    "fgv-tcesc-2026-auditor-ti-86",
+    "fgv-sefazam-2022-analista-ti-tarde-21",
+    "fgv-sefazam-2022-analista-ti-tarde-22",
+    "fgv-sefazam-2022-analista-ti-tarde-23",
+    "fgv-sefazam-2022-analista-ti-tarde-24",
+    "fgv-sefazam-2022-analista-ti-tarde-25",
+    "fgv-sefazam-2022-analista-ti-tarde-26",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-10",
+    "fgv-cvm-2024-analista-ti-infra-tarde-15",
+    "fgv-cvm-2024-analista-ti-infra-tarde-16",
+    "fgv-cvm-2024-analista-ti-infra-tarde-17",
+    "fgv-cvm-2024-analista-ti-infra-tarde-18",
+    "fgv-cvm-2024-analista-ti-infra-tarde-26",
+    "fgv-cvm-2024-analista-ti-infra-tarde-27",
+    "fgv-cvm-2024-analista-ti-infra-tarde-28",
+    "fgv-cvm-2024-analista-ti-infra-tarde-29",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-9",
+    "fgv-dataprev-2024-ati-seguranca-62",
+    "fgv-dataprev-2024-ati-seguranca-65",
+    "fgv-dataprev-2024-ati-seguranca-66",
+    "fgv-dataprev-2024-ati-seguranca-67",
+    "fgv-dataprev-2024-ati-seguranca-70",
+    "fgv-tjdft-2022-analista-suporte-ti-47",
+    "fgv-tcepe-2025-auditor-ti-58",
+    "fgv-tcepe-2025-auditor-ti-60",
+    "fgv-tcepe-2025-analista-ti-58",
+    "fgv-tcepe-2025-analista-ti-60",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-54",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-94",
+    "fgv-cgesc-2023-auditor-computacao-tarde-27"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 35,
+    "percentualMateria": 0.18
+   }
+  },
+  {
+   "id": "observabilidade",
+   "status": "revisado",
+   "resumo": "**Monitoramento** verifica condições conhecidas (está no ar? CPU acima de 90%?). **Observabilidade** é a capacidade de entender o estado interno de um sistema a partir de suas saídas, sobretudo os **três pilares**: **métricas**, **logs** e **traces** (rastreamento distribuído). Ferramentas típicas: Prometheus, Grafana, Zabbix, Nagios, ELK/Elastic, Jaeger, OpenTelemetry e soluções APM.",
+   "conteudo": "## Conceitos\n\n- **Métricas**: séries numéricas no tempo (CPU, latência, taxa de erros). **Logs**: registros de eventos com carimbo de tempo. **Traces**: percurso de uma requisição entre serviços (spans).\n- **Prometheus** (CNCF, open source): coleta por *pull* (scrape de endpoints `/metrics`), banco de séries temporais, linguagem **PromQL**, Alertmanager.\n  - **Counter**: valor cumulativo que só **aumenta** (ou zera ao reiniciar) — ex.: nº de requisições, erros.\n  - **Gauge**: valor que **sobe e desce** — ex.: temperatura, memória em uso.\n  - **Histogram**: contagem de observações em *buckets* configuráveis + soma (ex.: duração de requisições).\n  - **Summary**: amostra observações e calcula **quantis** em janela deslizante + soma e contagem.\n- **Grafana**: consulta **diversos data sources** (Prometheus, Loki, Elasticsearch, bancos SQL etc.), **transforma** os dados e monta **dashboards** e alertas. Não é banco de métricas.\n- **Zabbix** e **Nagios**: ferramentas **open source** de monitoramento de infraestrutura (hosts, serviços, rede). Zabbix usa agentes, SNMP, IPMI etc.\n- **APM** (Application Performance Monitoring): instrumenta aplicações; captura **traces**, latência, *throughput* e **taxa de erros** (ex.: HTTP 500).\n- **Sinais de ouro (Google SRE)**: latência, tráfego, erros, saturação. Método RED (Rate, Errors, Duration) e USE (Utilization, Saturation, Errors).\n- **SLI/SLO/SLA**: indicador medido; objetivo interno; acordo contratual.\n- **OpenTelemetry**: padrão aberto (CNCF) para gerar e exportar telemetria (métricas, logs, traces).",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Operação de Infraestrutura), Q66**: ferramentas open source de monitoramento de infraestrutura → **Zabbix e Nagios** (C). Distratores: Jenkins (CI/CD) e Nginx (servidor web/proxy).",
+    "**Cebraspe – BCB 2024 (Analista TI)**: Grafana consulta vários data sources, transforma e gera dashboards → **Certo** (item 100); APM captura traces e taxa de erros HTTP 500 → **Certo** (item 102); item 101 (gauge como \"contador único\" para nº de chamadas) foi **anulado** — conceitualmente, contagem de chamadas é **counter**."
+   ],
+   "pegadinhas": [
+    "**Counter** só cresce; **gauge** sobe e desce. Contar requisições = counter.",
+    "Grafana visualiza; Prometheus coleta e armazena.",
+    "Jenkins é CI/CD; Nginx é servidor web — não são monitoramento.",
+    "Monitoramento ≠ observabilidade: observabilidade responde perguntas não previstas a partir da telemetria."
+   ],
+   "fontes": [
+    {
+     "titulo": "Prometheus - Metric types",
+     "url": "https://prometheus.io/docs/concepts/metric_types/"
+    },
+    {
+     "titulo": "Grafana - Data sources",
+     "url": "https://grafana.com/docs/grafana/latest/datasources/"
+    },
+    {
+     "titulo": "Grafana - Transform data",
+     "url": "https://grafana.com/docs/grafana/latest/panels-visualizations/query-transform-data/transform-data/"
+    },
+    {
+     "titulo": "Zabbix (documentação)",
+     "url": "https://www.zabbix.com/documentation/current/en/manual"
+    },
+    {
+     "titulo": "OpenTelemetry - Observability primer",
+     "url": "https://opentelemetry.io/docs/concepts/observability-primer/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-100",
+    "bcb2024-ti-101",
+    "bcb2024-ti-102",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-66",
+    "fgv-cvm-2024-analista-ti-infra-tarde-34",
+    "fgv-tjdft-2022-analista-sistemas-51",
+    "fgv-tjdft-2022-analista-suporte-ti-57",
+    "fgv-trt13-2022-analista-ti-40",
+    "fgv-trt13-2022-analista-ti-50",
+    "fgv-trt16-2022-analista-ti-58",
+    "fgv-trt16-2022-analista-ti-60",
+    "fgv-trt16-2022-analista-ti-66",
+    "fgv-tcepe-2025-analista-ti-55",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-96"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 14,
+    "percentualMateria": 0.07
+   }
+  },
+  {
+   "id": "protocolos-aplicacao",
+   "status": "revisado",
+   "resumo": "Protocolos de **camada de aplicação** (modelo TCP/IP) definem como aplicações trocam mensagens: HTTP/HTTPS (web), SMTP/POP3/IMAP (e-mail), DNS (nomes), DHCP (configuração de IP), FTP/SFTP, SSH, SNMP (gerência), LDAP (diretório), NTP (tempo). A banca cobra função de cada protocolo, portas e comandos básicos (SMTP).",
+   "conteudo": "## Conceitos\n\n- **HTTP** (porta 80; HTTPS = HTTP sobre TLS, 443): requisição/resposta, sem estado. Métodos GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS. Códigos: 1xx informativo, 2xx sucesso, 3xx redirecionamento, 4xx erro do cliente (404, 401, 403), 5xx erro do servidor (500, 503). HTTP/2 multiplexa streams; HTTP/3 roda sobre QUIC (UDP). **Webmail** usa HTTP entre navegador e servidor web, mas a transferência entre servidores de e-mail é **SMTP**.\n- **E-mail**:\n  - **SMTP** (25 entre servidores; 587 submissão; 465 SMTPS): **envio/transferência**. Sessão: cliente envia **EHLO** (ou **HELO**, forma antiga; servidores devem aceitar ambos) → **MAIL FROM** → **RCPT TO** (1+) → **DATA** (mensagem termina com linha contendo apenas \".\") → **QUIT**.\n  - **POP3** (110/995): baixa mensagens (em geral remove do servidor). **IMAP** (143/993): acessa e sincroniza mensagens mantidas no servidor.\n- **LDAP** (389; LDAPS 636): protocolo de acesso a **serviços de diretório** (estrutura hierárquica: DN, OU, CN). Usado pelo **Active Directory**, OpenLDAP; permite **autenticar** usuários (operação *bind*) e consultar atributos.\n- **DNS** (53, UDP e TCP): resolve nomes; registros A, AAAA, CNAME, MX (servidor de e-mail), NS, PTR, TXT, SOA.\n- **DHCP** (UDP 67/68): processo DORA (Discover, Offer, Request, Ack).\n- **Outros**: FTP (20/21), SSH (22), Telnet (23), SNMP (161/162 traps), NTP (123), RDP (3389), Kerberos (88), SMB (445).",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Operação de Infraestrutura), Q19**: comando do handshake inicial SMTP após a conexão → **HELO** (C). (EHLO é a forma estendida/atual; BEGIN não existe; MAIL/RCPT/DATA vêm depois.)",
+    "**Cebraspe – BCB 2024 (Analista TI)**: HTTP acessa páginas web **e** envia/recebe e-mails com servidores de e-mail → **Errado** (item 103: e-mail é SMTP/POP/IMAP); LDAP usado no Active Directory e capaz de autenticar usuários → **Certo** (item 104)."
+   ],
+   "pegadinhas": [
+    "SMTP **envia**; POP3/IMAP **recuperam**. HTTP não é protocolo de transferência de e-mail.",
+    "Ordem SMTP: HELO/EHLO → MAIL → RCPT → DATA → QUIT.",
+    "LDAP é protocolo; Active Directory é o serviço de diretório da Microsoft (usa LDAP e Kerberos).",
+    "DNS usa UDP **e** TCP (transferência de zona e respostas grandes)."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 9110 - HTTP Semantics",
+     "url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+    },
+    {
+     "titulo": "RFC 5321 - Simple Mail Transfer Protocol",
+     "url": "https://www.rfc-editor.org/rfc/rfc5321.html"
+    },
+    {
+     "titulo": "RFC 4511 - LDAP: The Protocol",
+     "url": "https://www.rfc-editor.org/rfc/rfc4511.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-103",
+    "bcb2024-ti-104",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-19",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-49",
+    "fgv-cvm-2024-analista-ti-infra-tarde-31",
+    "fgv-cvm-2024-analista-ti-infra-tarde-40",
+    "fgv-dataprev-2024-ati-desenvolvimento-46",
+    "fgv-alema-2023-analista-suporte-rede-44",
+    "fgv-alema-2023-analista-suporte-rede-50",
+    "fgv-alema-2023-analista-suporte-rede-54",
+    "fgv-mpsc-2022-analista-ti-78",
+    "fgv-tjdft-2022-analista-seguranca-informacao-31",
+    "fgv-trt13-2022-analista-ti-48",
+    "fgv-tcepe-2025-auditor-ti-53"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 14,
+    "percentualMateria": 0.07
+   }
+  },
+  {
+   "id": "puppet-ansible",
+   "status": "rascunho",
+   "resumo": "**Puppet** e **Ansible** são ferramentas de **gerência de configuração e automação** que descrevem o **estado desejado** da infraestrutura como código. O **Puppet** usa arquitetura **cliente-servidor com agente**: o agente envia *facts*, recebe um **catálogo** compilado pelo **primary server** e o aplica. O **Ansible** é **sem agente** (*agentless*): um **control node** executa *playbooks* YAML e envia **módulos** aos nós via SSH/WinRM. Conceitos gerais de IaC (declarativo × imperativo, idempotência, Terraform) estão em *iac-automacao*.",
+   "conteudo": "## Conceitos\n\n- **Puppet**:\n  - Pacotes da plataforma: `puppetserver`, `puppet-agent` (inclui **Facter** e **Hiera**) e `puppetdb` (opcional).\n  - **Arquitetura agente/servidor**: o **primary server** (antigo \"master\") controla a configuração dos nós agentes. Ciclo: o agente envia **facts** (coletados pelo **Facter**: hostname, IP, SO...) e pede o **catálogo** → o servidor **compila** o catálogo do nó (a partir de manifests, módulos, facts e dados externos) → o agente **aplica** o catálogo, corrigindo recursos fora do estado desejado (ou só simula, em modo **no-op**) → envia um **report**.\n  - Comunicação por **HTTPS com certificados SSL**; o Puppet tem **CA própria**, os agentes pedem certificado e o administrador assina (`puppetserver ca`). Porta padrão 8140 e execução periódica do agente (runinterval de 30 min): a confirmar na documentação.\n  - **Linguagem declarativa (DSL própria)**: **resources** (pacote, arquivo, serviço, usuário...) descrevem um aspecto do sistema; **classes** agrupam recursos; **manifests** são arquivos **`.pp`** (UTF-8); **modules** organizam manifests, templates e arquivos (reuso via **Puppet Forge**, desenvolvimento com PDK). O manifest principal é o **site manifest** (`site.pp`). A ordem entre recursos é explícita por relações (`require`, `before`, `subscribe`, `notify`).\n  - **Catálogo**: documento estático com todos os recursos e dependências de um nó. **Hiera**: dados de configuração hierárquicos separados do código. **PuppetDB**: armazena facts, catálogos e relatórios.\n  - Modo `puppet apply` (compilação local, sem servidor) existe, mas a documentação atual não o recomenda como arquitetura principal.\n- **Ansible** (Red Hat, código aberto, escrito em Python):\n  - **Control node**: máquina onde se executam `ansible`, `ansible-playbook`, `ansible-vault` (pode rodar em *Execution Environments*). **Managed nodes** (hosts): alvos; normalmente **o Ansible não é instalado neles** (*agentless*, via SSH ou WinRM).\n  - **Inventory**: lista de nós gerenciados (IPs, variáveis, **grupos**); estático (INI/YAML) ou dinâmico.\n  - **Playbook**: arquivo **YAML** com uma ou mais **plays**. **Play**: mapeia hosts a uma **lista ordenada** de tasks (com variáveis e roles). **Task**: uma ação aplicada ao host, que chama um **module**; pode ser executada isoladamente como comando **ad hoc**. **Handler**: task que só roda quando **notificada** por outra task que resultou em **changed** (ex.: reiniciar serviço após mudar configuração).\n  - **Module**: código copiado e executado no nó; pode ser escrito em **qualquer linguagem que retorne JSON** (oficiais em Python ou PowerShell). **Plugins** estendem o núcleo (*connection*, *filter*, *callback*). **Roles**: pacote reutilizável (tasks, handlers, variáveis, templates, arquivos). **Collections**: formato de distribuição (playbooks, roles, módulos, plugins) via **Ansible Galaxy**.\n  - Modelo *push*: o control node empurra a configuração (o Puppet é tipicamente *pull*: o agente busca o catálogo).\n- **Comparativo**:\n  - Agente: Puppet **sim** (puppet-agent); Ansible **não** (SSH/WinRM).\n  - Modelo: Puppet *pull* (agente periódico); Ansible *push* (sob demanda ou agendado; AWX/Automation Platform para agendamento).\n  - Linguagem: Puppet DSL declarativa (`.pp`); Ansible YAML (playbooks).\n  - Ordem: Puppet por **dependências** declaradas entre recursos; Ansible pela **sequência** das tasks.\n  - Outros da mesma família: Chef (Ruby, *recipes/cookbooks*, com agente), SaltStack (*master/minion*, também *agentless* via salt-ssh).\n- **Idempotência**: aplicar várias vezes leva ao mesmo estado; recursos/módulos verificam o estado atual antes de mudar (relatam `changed` só quando alteram).",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Operação de Infraestrutura), q. 60**: sobre o Ansible comunitário, correta **C**: os *modules* podem ser escritos em qualquer linguagem que retorne JSON (Ruby, Python, bash). Erradas: (A) quem é arquivo YAML com *plays* é o **playbook**, não a task; (B) tasks de uma play rodam **em ordem**, não em paralelo aleatório; (D) inventory é **lista de hosts**, não coleção de módulos; (E) Ansible **não** exige agentes.",
+    "**Não há, na base, questão sobre Puppet.** O tópico está no edital de referência (Infraestrutura em TI, item 11).",
+    "Espere: agentless × agente; hierarquia playbook → play → task → module; handlers; inventory; ciclo facts → catálogo → aplicação → report do Puppet; manifests `.pp`, classes, módulos."
+   ],
+   "pegadinhas": [
+    "Ansible **não** instala agente nos nós; Puppet usa agente (`puppet-agent`).",
+    "No Ansible, **playbook** contém plays, **play** contém tasks, **task** chama module. Inverter essa hierarquia é o erro clássico.",
+    "Handler só executa se **notificado** por task com mudança, e (por padrão) ao fim da play.",
+    "No Puppet, quem **compila** o catálogo é o **primary server**; o agente **aplica**. Facts são coletados pelo **Facter**, no nó.",
+    "Manifests Puppet têm extensão **`.pp`**; playbooks Ansible são **`.yml`/`.yaml`**.",
+    "No Puppet, as relações declaradas (`require`, `before`, `subscribe`, `notify`) mandam na ordem; recursos sem relação seguem, nas versões atuais, a ordem do manifest (configuração `ordering = manifest`, a confirmar). Não confie na posição para dependências reais."
+   ],
+   "fontes": [
+    {
+     "titulo": "Ansible – Basic concepts",
+     "url": "https://docs.ansible.com/ansible/latest/getting_started/basic_concepts.html"
+    },
+    {
+     "titulo": "Ansible – Developing modules",
+     "url": "https://docs.ansible.com/projects/ansible/latest/dev_guide/developing_modules_general.html"
+    },
+    {
+     "titulo": "Puppet – Architecture",
+     "url": "https://help.puppet.com/core/current/Content/PuppetCore/architecture.htm"
+    },
+    {
+     "titulo": "Puppet – Language overview",
+     "url": "https://help.puppet.com/core/current/Content/PuppetCore/intro_puppet_language_and_code.htm"
+    },
+    {
+     "titulo": "Puppet – Platform overview",
+     "url": "https://help.puppet.com/core/8/Content/PuppetCore/puppet_overview.htm"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-60",
+    "fgv-cvm-2024-analista-ti-infra-tarde-24",
+    "fgv-trt13-2022-analista-ti-57"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 3,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "redes-lan-wan-sdn",
+   "status": "revisado",
+   "resumo": "Classificação de redes por abrangência (PAN, LAN, MAN, WAN) e arquiteturas modernas: **SDN** (redes definidas por software), que **separa o plano de controle do plano de dados** e centraliza logicamente o controle em um **controlador** programável; SD-WAN e NFV aplicam ideias semelhantes à WAN e às funções de rede.",
+   "conteudo": "## Conceitos\n\n- **LAN**: rede local, mesma área física (prédio/campus), cabeada (Ethernet, IEEE 802.3) ou sem fio (Wi-Fi, IEEE 802.11). **MAN**: metropolitana. **WAN**: longa distância, interliga LANs/MANs (operadoras, MPLS, Internet). **PAN**: pessoal (Bluetooth). **VLAN** (802.1Q): segmentação lógica da LAN.\n- **SDN (ONF)**:\n  - Separação física do **plano de controle** (decide rotas/políticas) do **plano de encaminhamento/dados** (switches só encaminham conforme regras).\n  - **Controlador** logicamente centralizado (ex.: OpenDaylight, ONOS) com visão global da rede.\n  - **Programabilidade**: aplicações configuram a rede via APIs.\n  - **Interface southbound**: controlador ↔ dispositivos (ex.: **OpenFlow**, padronizado pela ONF). **Northbound**: aplicações ↔ controlador (APIs REST).\n  - **Vantagens**: flexibilidade, agilidade, automação, gerência centralizada, escalabilidade, independência de fornecedor. **Riscos**: controlador como ponto único de falha/alvo de ataque, latência de controle.\n- **NFV** (virtualização de funções de rede): firewalls, roteadores, balanceadores como software em servidores comuns — complementar à SDN.\n- **SD-WAN**: aplicação de SDN à WAN; gerencia múltiplos enlaces (MPLS, banda larga, 4G/5G) com políticas centralizadas.",
+   "pontosCobrados": [
+    "**Não há questão FGV deste tópico na base**; as questões existentes são do Cebraspe (BCB 2024): \"principais desvantagens da SDN são alto custo de manutenção, baixa flexibilidade e escalabilidade e difícil gerenciamento\" → **Errado** (item 109: flexibilidade, escalabilidade e gerência centralizada são **vantagens**); LAN = computadores interligados por cabos ou rádio no mesmo local físico; WAN = interligação de LANs → **Certo** (item 111).",
+    "Para FGV, espere: separação controle/dados, papel do controlador, OpenFlow, SD-WAN, diferenças LAN/MAN/WAN."
+   ],
+   "pegadinhas": [
+    "SDN **não** elimina o plano de dados; separa e centraliza o **controle**.",
+    "OpenFlow é interface **southbound**, não northbound.",
+    "SDN ≠ NFV: SDN separa controle; NFV virtualiza funções (podem coexistir).",
+    "LAN pode ser sem fio (WLAN) — o critério é a abrangência geográfica, não o meio."
+   ],
+   "fontes": [
+    {
+     "titulo": "ONF - Software-Defined Networking (SDN) Definition",
+     "url": "https://opennetworking.org/sdn-definition/"
+    },
+    {
+     "titulo": "ONF - Framework for SDN: Scope and Requirements",
+     "url": "https://opennetworking.org/wp-content/uploads/2014/10/Framework_for_SDN_-Scope_and_Requirements.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-109",
+    "bcb2024-ti-111",
+    "fgv-alema-2023-analista-suporte-rede-48",
+    "fgv-alema-2023-analista-suporte-rede-49",
+    "fgv-mpsc-2022-analista-ti-55",
+    "fgv-tjdft-2022-analista-seguranca-informacao-30",
+    "fgv-tjdft-2022-analista-suporte-ti-39",
+    "fgv-tjdft-2022-analista-suporte-ti-40"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 8,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "sistemas-operacionais-arquitetura",
+   "status": "rascunho",
+   "resumo": "Fundamentos de sistemas operacionais (processos, threads, escalonamento, sincronização, deadlock, memória, E/S e sistemas de arquivos) e de arquitetura/organização de computadores (conjunto de instruções, pipeline, interrupções, paralelismo). A FGV cobra conceitos, quase sempre em cenários longos com uma única alternativa tecnicamente correta.",
+   "conteudo": "## Conceitos\n\n- **Arquitetura × organização**: arquitetura = o que o programador vê (conjunto de instruções, modos de endereçamento, tipos de dados, CISC/RISC); organização = como é implementado (pipeline, cache, sinais de controle, tecnologia de memória).\n- **Estados do processo** (modelo de 5 estados): novo/criação → pronto → executando → bloqueado/espera → terminado.\n- **Escalonamento**: FCFS, SJF, prioridade, Round-Robin (quantum), múltiplas filas com realimentação (*feedback*). **Starvation** em escalonamento por prioridade é resolvido com **envelhecimento** (*aging*): a prioridade de quem espera cresce com o tempo.\n- **Deadlock**: condições de Coffman (exclusão mútua, posse e espera, não preempção, espera circular). Detecção via **grafo de alocação de recursos** (ciclos); prevenção, evitação (algoritmo do banqueiro) ou recuperação.\n- **IPC**: pipes, filas de mensagens, memória compartilhada, sockets, semáforos. Em tempo real, filas de mensagens com **prioridade** dão previsibilidade.\n- **Memória**: áreas do processo (código/texto, dados inicializados, BSS, *heap*, pilha). Alocação contígua: *first fit*, *best fit* (menor espaço que caiba), *worst fit*, *next fit*. **Memória virtual** com paginação sob demanda usa o disco para simular memória maior que a física (Atlas, Manchester, 1962).\n- **E/S**: *polling*, interrupções, **DMA** (a transferência ocorre sem ocupar a CPU), *spooling*, *buffering*.\n- **Interrupções (IRQ)**: podem vir de hardware ou de software; têm prioridades; o processador salva o contexto, executa a rotina de tratamento e retoma o programa.\n- **Processadores modernos**: pipeline, execução fora de ordem, **previsão de desvio e execução especulativa** (com desfazimento se a previsão falhar).\n- **Paralelismo**: **Lei de Amdahl**: o ganho é limitado pela fração sequencial do código.\n- **Sistemas de arquivos**: FAT32, NTFS, ext4, APFS (locais); **HDFS** (distribuído, Hadoop).",
+   "pontosCobrados": [
+    "q. 41: IPC para tempo real → **filas de mensagens prioritárias** (C).",
+    "q. 42: *starvation* → **prioridades dinâmicas/envelhecimento** (B).",
+    "q. 43: característica de organização → **pipeline de cinco estágios** (D).",
+    "q. 44: os cinco estados e a explicação de deadlock como ciclo de dependência (A).",
+    "q. 47: ajuste dinâmico de *heap* e pilha (C). q. 48: memória virtual com paginação sob demanda (D).",
+    "q. 51: funcionamento da IRQ (E). q. 52: **Lei de Amdahl** (B). q. 54: sistema distribuído → **HDFS** (D).",
+    "q. 55: escalonamento de threads por prioridade (B). q. 56: **execução especulativa com previsão de desvio** (C).",
+    "q. 57: gabarito **Best Fit** (B), para o algoritmo que escolhe o menor espaço adequado. q. 58: memória virtual (C). q. 60: múltiplas filas com realimentação (C). q. 59 foi anulada."
+   ],
+   "pegadinhas": [
+    "*Best fit* escolhe o menor bloco livre que caiba, mas tende a deixar fragmentos minúsculos: ele **não elimina** a fragmentação externa (só a compactação ou a paginação eliminam). A FGV, porém, deu Best Fit como resposta à \"solução da fragmentação externa\" (CVM 2024, q. 57).",
+    "Round-Robin sozinho não resolve *starvation* causada por prioridades: o que resolve é o *aging*.",
+    "Arquitetura CISC e modos de endereçamento são **arquitetura**, não organização.",
+    "DMA não elimina a CPU do processo: ela só inicia a transferência e é avisada (por interrupção) no fim."
+   ],
+   "fontes": [
+    {
+     "titulo": "Operating Systems: Three Easy Pieces (Arpaci-Dusseau)",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-41",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-42",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-43",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-44",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-47",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-48",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-51",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-52",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-54",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-55",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-56",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-57",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-58",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-59",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-60"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 15,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "so-windows-linux",
+   "status": "revisado",
+   "resumo": "Tópico de administração de **Linux** (comandos, permissões, links, pacotes, rotas, recursos do kernel) e **Windows Server** (NTFS, Active Directory, ferramentas de gerência). A FGV cobra comandos práticos e características de sistemas de arquivos.",
+   "conteudo": "## Conceitos\n\n- **Permissões Linux**: `rwx` para dono (u), grupo (g), outros (o). Octal: r=4, w=2, x=1. `chmod 644` = rw-r--r--; `755` = rwxr-xr-x; `600` = rw-------. `chown` (dono), `chgrp`, `umask`. Bits especiais: SUID (4), SGID (2), sticky (1, ex.: `/tmp`).\n- **Comandos de arquivo**: `cat a b > c` (concatena em c; `>>` acrescenta), `cp`, `mv`, `rm`, `touch` (cria/atualiza data), `more`/`less`, `head`/`tail`, `grep`, `find`, `ls -l`, `ln`.\n- **Links**:\n  - **Físico (hard link)**: outro nome para o mesmo inode; **não** pode apontar para diretório (EPERM) nem cruzar sistemas de arquivos (EXDEV); o conteúdo permanece enquanto existir ao menos um link. No Linux, `link(2)` só proíbe diretórios: é possível criar hard link para arquivo especial (dispositivo, FIFO, socket).\n  - **Simbólico (`ln -s`)**: arquivo que contém o caminho do alvo; **pode** cruzar sistemas de arquivos e apontar para diretórios; quebra se o alvo for apagado.\n- **Pacotes**: `dpkg` é ferramenta de nível médio (instala `.deb`, **verifica** mas **não resolve/baixa** dependências); `apt`/`apt-get` é o front-end que resolve dependências. RPM: `rpm` × `yum`/`dnf`.\n- **Rotas**: `route add -net 224.0.0.0 netmask 240.0.0.0 dev eth0` direciona todo o multicast (classe D, 224.0.0.0/4) pela eth0 (exemplo da própria man page). Moderno: `ip route add`.\n- **Kernel**: **cgroups** limitam/contabilizam recursos (CPU, memória, E/S) de grupos de processos; **namespaces** isolam visão (PID, rede, mount); juntos são base dos contêineres. `chroot` muda o diretório raiz aparente; `seccomp` filtra chamadas de sistema; `ipcs` lista recursos IPC.\n- **Processos e serviços**: `ps`, `top`, `kill`, `nice`, `systemctl start|enable|status`, `journalctl`.\n- **NTFS** (Windows): **journaling** (log transacional para restaurar consistência após falha), ACLs, cotas, compressão, criptografia (EFS; BitLocker no volume), arquivos esparsos, links simbólicos e *hard links*, nomes longos armazenados em Unicode, com alias 8.3 para compatibilidade (o limite usual de 255 caracteres por nome não aparece explícito na doc atual da Microsoft — a confirmar), caminhos estendidos de ~32.767 caracteres via API Unicode, cluster padrão de 4 KB (volume/arquivo máx. 16 TB) e volumes de até 8 PB (Windows Server 2019+ / Windows 10 1709+, com cluster de 2048 KB; versões anteriores: 256 TB).\n- **Windows Server**: Active Directory (domínios, OUs, GPO), DNS/DHCP, Hyper-V, Failover Clustering, PowerShell. **Windows Admin Center**: gerência **baseada em navegador** de servidores e clusters, incluindo implantar e gerenciar **clusters hiperconvergentes**.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Operação de Infraestrutura)**:",
+    "**FGV – TCE-GO 2024 (Analista TI), Q73** (links): V – F – V (D): hard link não vale para diretório (V pela banca); link simbólico exige mesmo FS (F); conteúdo permanece se houver hard link (V). Atenção: a afirmativa I diz \"nem arquivo especial, apenas arquivos regulares\", o que é impreciso no Linux (hard link para arquivo de dispositivo/FIFO é permitido); a banca a considerou V, e de todo modo F – F – V não está entre as alternativas, então D é a única coerente.",
+    "**Cebraspe – BCB 2024**: Windows Admin Center (navegador, clusters hiperconvergentes) → **Certo** (item 110); `dpkg` instala dependências automaticamente → **Errado** (item 112)."
+   ],
+   "pegadinhas": [
+    "**Hard link** não cruza sistema de arquivos; **simbólico** cruza.",
+    "`dpkg` não resolve dependências; `apt` resolve.",
+    "`>` sobrescreve, `>>` acrescenta; `touch` não copia conteúdo.",
+    "644: dono 6 (rw), grupo 4 (r), outros 4 (r).",
+    "Multicast = 224.0.0.0 a 239.255.255.255 → máscara 240.0.0.0 (/4).",
+    "cgroups **limitam** recursos; namespaces **isolam**; chroot só muda a raiz."
+   ],
+   "fontes": [
+    {
+     "titulo": "man7 - chmod(1)",
+     "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+    },
+    {
+     "titulo": "man7 - route(8)",
+     "url": "https://man7.org/linux/man-pages/man8/route.8.html"
+    },
+    {
+     "titulo": "man7 - link(2)",
+     "url": "https://man7.org/linux/man-pages/man2/link.2.html"
+    },
+    {
+     "titulo": "man7 - cgroups(7)",
+     "url": "https://man7.org/linux/man-pages/man7/cgroups.7.html"
+    },
+    {
+     "titulo": "man7 - dpkg(1)",
+     "url": "https://man7.org/linux/man-pages/man1/dpkg.1.html"
+    },
+    {
+     "titulo": "Microsoft Learn - NTFS overview",
+     "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview"
+    },
+    {
+     "titulo": "Microsoft Learn - Windows Admin Center overview",
+     "url": "https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-110",
+    "bcb2024-ti-112",
+    "fgv-tcego-2024-analista-ti-73",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-56",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-61",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-62",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-63",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-67",
+    "fgv-sefazam-2022-analista-ti-tarde-52",
+    "fgv-sefazam-2022-analista-ti-tarde-54",
+    "fgv-sefazam-2022-analista-ti-tarde-55",
+    "fgv-sjc-2024-analista-ti-26",
+    "fgv-sjc-2024-analista-ti-27",
+    "fgv-pbh-2023-apg-ciencia-computacao-46",
+    "fgv-pbh-2023-apg-ciencia-computacao-47",
+    "fgv-cvm-2024-analista-ti-infra-tarde-39",
+    "fgv-alema-2023-analista-suporte-rede-32",
+    "fgv-alema-2023-analista-suporte-rede-33",
+    "fgv-alema-2023-analista-suporte-rede-34",
+    "fgv-alema-2023-analista-suporte-rede-35",
+    "fgv-alema-2023-analista-suporte-rede-36",
+    "fgv-alema-2023-analista-suporte-rede-37",
+    "fgv-alema-2023-analista-suporte-rede-42",
+    "fgv-alema-2023-analista-suporte-rede-54",
+    "fgv-alema-2023-analista-suporte-rede-58",
+    "fgv-alema-2023-analista-sistemas-49",
+    "fgv-mpgo-2022-analista-informatica-27",
+    "fgv-mpgo-2022-analista-informatica-30",
+    "fgv-mpgo-2022-analista-informatica-32",
+    "fgv-mpgo-2022-analista-informatica-50",
+    "fgv-mpgo-2022-analista-informatica-51",
+    "fgv-mpsc-2022-analista-ti-53",
+    "fgv-mpsc-2022-analista-ti-54",
+    "fgv-mpsc-2022-analista-ti-55",
+    "fgv-mpsc-2022-analista-ti-56",
+    "fgv-mpsc-2022-analista-ti-57",
+    "fgv-tjdft-2022-analista-suporte-ti-53",
+    "fgv-trt13-2022-analista-ti-39",
+    "fgv-trt16-2022-analista-ti-63",
+    "fgv-trt16-2022-analista-ti-64",
+    "fgv-trt16-2022-analista-ti-68",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-90",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-29",
+    "fgv-tcees-2023-auditor-ti-71"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 44,
+    "percentualMateria": 0.22
+   }
+  },
+  {
+   "id": "storage-das-nas-san",
+   "status": "rascunho",
+   "resumo": "Modelos de armazenamento corporativo: **DAS** (ligado diretamente a um servidor), **NAS** (armazenamento de arquivos na rede) e **SAN** (rede dedicada de blocos). Somam-se a eles o armazenamento em nuvem e o **storage definido por software** (SDS). As questões pedem o modelo adequado ao cenário e as características de cada um.",
+   "conteudo": "## Conceitos\n\n- **DAS (Direct-Attached Storage)**: discos/gabinete conectados diretamente a **um servidor** (SAS, SATA, SCSI, USB). Não tem SO próprio nem é acessado pela rede; é simples e barato, mas não se compartilha.\n- **NAS (Network-Attached Storage)**: equipamento com **sistema operacional próprio** que serve **arquivos** pela rede Ethernet/IP (NFS, SMB/CIFS).\n- **SAN (Storage Area Network)**: rede dedicada que entrega **blocos** (LUNs) aos servidores via Fibre Channel (*fabric switches*, **zoneamento**, *LUN masking*) ou iSCSI.\n- **Storage físico × definido por software (SDS)**: o físico é um array dedicado (controle direto do hardware); o SDS abstrai o hardware em software, com recursos como *snapshots*, *thin provisioning* e replicação.\n- **RAID**: 0 (*striping*, sem redundância), 1 (espelhamento), 5 (paridade distribuída), 6 (dupla paridade), 10 (espelho + *striping*).\n- **Nuvem**: armazenamento de objetos/blocos/arquivos com elasticidade, durabilidade e disponibilidade gerenciadas pelo provedor.",
+   "pontosCobrados": [
+    "**FGV CVM 2024, Analista TI — Infraestrutura (tarde), q. 32**: o DAS é acessível por um servidor via conexão **SCSI ou USB** (A). Não opera em rede, não usa *fabric switches* nem zoneamento.",
+    "**FGV MPU 2025, Analista — Suporte e Infraestrutura, q. 50**: servidor dedicado com controle direto do hardware e *data center* que quer um sistema especializado em *block storage* (*snapshots*, *thin provisioning*, replicação). O gabarito oficial é **físico e físico** (C).",
+    "**FGV CVM 2024, Analista TI — Sistemas (tarde), q. 53**: alta disponibilidade, tolerância a falhas e escala horizontal → **armazenamento em nuvem** elástico (D)."
+   ],
+   "pegadinhas": [
+    "Zoneamento e *fabric* são conceitos de **SAN**, não de DAS.",
+    "NAS = arquivos; SAN = blocos.",
+    "RAID 0 **não** oferece tolerância a falhas.",
+    "*Snapshots* e *thin provisioning* existem tanto em arrays físicos quanto em SDS. Leia o cenário: a FGV tratou o \"sistema especializado em block storage\" como storage físico."
+   ],
+   "fontes": [
+    {
+     "titulo": "SNIA — Online Dictionary",
+     "url": "https://www.snia.org/education/online-dictionary"
+    },
+    {
+     "titulo": "IBM — DAS vs NAS vs SAN",
+     "url": "https://www.ibm.com/think/topics/das-vs-nas-vs-san"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-53",
+    "fgv-cvm-2024-analista-ti-infra-tarde-32",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-50"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 3,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "tolerancia-falhas",
+   "status": "revisado",
+   "resumo": "**Tolerância a falhas** é a capacidade de um sistema continuar operando (talvez degradado) apesar da falha de componentes, por meio de **redundância**. **Alta disponibilidade (HA)** busca serviço continuamente disponível, com pouco *downtime* e recuperação rápida. Continuidade de negócios e recuperação de desastres (DR) tratam da retomada após eventos maiores.",
+   "conteudo": "## Conceitos\n\n- **Failover**: comutação (em geral **automática**, sem intervenção humana) para sistema redundante ou *standby* quando o ativo primário falha ou termina anormalmente (definição NIST SP 800-53).\n- **Failback**: **retorno** ao sistema/site primário depois que ele é restaurado.\n- **Switchover**: comutação **planejada/manual** (manutenção).\n- **Arranjos**: ativo-ativo (todos atendem, com balanceamento) × ativo-passivo (standby assume). Standby quente (*hot*), morno (*warm*), frio (*cold*); sites de contingência análogos.\n- **Redundância**: N+1, 2N; RAID (1 espelhamento, 5 paridade distribuída — tolera 1 disco, 6 dupla paridade — tolera 2, 10 espelhamento + striping; **RAID 0 não tem redundância**); fontes duplas, NIC teaming/bonding, múltiplos caminhos (multipath), clusters, balanceadores de carga, replicação de dados (síncrona × assíncrona).\n- **Métricas**: disponibilidade = MTBF / (MTBF + MTTR); \"noves\" (99,9% ≈ 8,76 h/ano parado; 99,99% ≈ 52,6 min/ano). **MTBF** (tempo médio entre falhas), **MTTR** (tempo médio de reparo). **RPO** = perda máxima de dados tolerável (até qual ponto voltar); **RTO** = tempo máximo para restabelecer o serviço.\n- **Backup**: completo, incremental (desde o último backup de qualquer tipo), diferencial (desde o último completo); regra 3-2-1 (3 cópias, 2 mídias, 1 fora do local).\n- **Ponto único de falha (SPOF)**: componente sem redundância cuja falha derruba o sistema.",
+   "pontosCobrados": [
+    "**Não há questão FGV deste tópico na base**; questões do Cebraspe (BCB 2024): alta disponibilidade = serviço continuamente disponível, pouco downtime e recuperação rápida → **Certo** (item 107); alternar para servidor redundante/standby quando o ativo falha chama-se *failback* → **Errado** (item 108: isso é **failover**).",
+    "Para FGV, espere RPO × RTO, tipos de RAID, failover/failback, cálculo de disponibilidade e tipos de backup."
+   ],
+   "pegadinhas": [
+    "**Failover** = ir para o redundante; **failback** = voltar ao primário.",
+    "**RPO** mede dados (tempo de perda); **RTO** mede tempo de indisponibilidade.",
+    "RAID não substitui backup (exclusão/ransomware replicam).",
+    "Incremental: backup rápido, restauração lenta (precisa da cadeia); diferencial: o contrário."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST CSRC Glossary - failover",
+     "url": "https://csrc.nist.gov/glossary/term/failover"
+    },
+    {
+     "titulo": "NIST CSRC Glossary - high availability",
+     "url": "https://csrc.nist.gov/glossary/term/high_availability"
+    },
+    {
+     "titulo": "NIST SP 800-34 Rev. 1 - Contingency Planning Guide",
+     "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-107",
+    "bcb2024-ti-108",
+    "fgv-alema-2023-analista-suporte-rede-40",
+    "fgv-alema-2023-analista-sistemas-50",
+    "fgv-alema-2023-analista-sistemas-51",
+    "fgv-tjdft-2022-analista-suporte-ti-46",
+    "fgv-tjdft-2022-analista-suporte-ti-48",
+    "fgv-tjdft-2022-analista-suporte-ti-50",
+    "fgv-trt13-2022-analista-ti-38",
+    "fgv-trt16-2022-analista-ti-67",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-97"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 11,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "virtualizacao",
+   "status": "revisado",
+   "resumo": "**Virtualização** permite que um único hardware hospede várias **máquinas virtuais (VMs)** isoladas, cada uma com seu SO convidado, controladas por um **hipervisor** (VMM). Base da nuvem IaaS. Contêineres são virtualização no nível do SO (compartilham o kernel do host).",
+   "conteudo": "## Conceitos\n\n- **Hipervisor tipo 1 (nativo/bare metal)**: roda **diretamente sobre o hardware**, sem SO hospedeiro subjacente (ex.: VMware ESXi, Microsoft Hyper-V, Xen, KVM — KVM é integrado ao kernel Linux).\n- **Hipervisor tipo 2 (hospedado)**: roda **sobre um SO hospedeiro** convencional, usando seus drivers, processos e sistema de arquivos (ex.: VirtualBox, VMware Workstation).\n- **Técnicas**: **virtualização total** (SO convidado sem modificação; tradução binária ou suporte de hardware Intel VT-x/AMD-V); **paravirtualização** (SO convidado modificado faz *hypercalls*, ex.: Xen clássico); virtualização assistida por hardware.\n- **Requisitos de Popek e Goldberg (1974)**: um VMM deve garantir **equivalência** (o programa se comporta como na máquina real), **controle de recursos** (o VMM controla totalmente memória, periféricos e processador) e **eficiência** (a maioria das instruções não privilegiadas roda direto no hardware). Teorema: a arquitetura é virtualizável se as instruções sensíveis forem subconjunto das privilegiadas (Popek e Goldberg, CACM, jul. 1974).\n- **Recursos de gerência**: *snapshots*, clonagem, *templates*, *overcommit* de memória/CPU, *ballooning*, alta disponibilidade (reinício em outro host), DRS/balanceamento.\n- **Migração ao vivo (live migration)**: move uma VM **em execução** entre hosts físicos com interrupção mínima. Técnica clássica **pré-cópia** (*pre-copy*): copia iterativamente as páginas de memória enquanto a VM roda, recopiando as páginas \"sujas\", e encerra com breve fase *stop-and-copy* (Clark et al., 2005, no Xen: dezenas a centenas de ms de *downtime*). Alternativa: pós-cópia (*post-copy*).\n- **Outros tipos**: virtualização de armazenamento (SAN, vSAN), de rede (switches virtuais, NFV), de desktop (VDI), de aplicação.\n- **Contêiner × VM**: contêiner compartilha o kernel do host (mais leve, inicia em segundos); VM traz SO completo (isolamento mais forte).",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Operação de Infraestrutura), Q64**: hipervisor tipo 1 → **executado diretamente sobre o hardware (bare metal), sem SO subjacente** (B). As demais alternativas descrevem tipo 2 (usa drivers, processos e arquivos do hospedeiro) ou são falsas (SO convidado e hospedeiro iguais não é exigência).",
+    "**Cebraspe – BCB 2024, item 105**: em nuvens IaaS, migra-se VMs operacionais com pré-cópia de memória (live migration) → **Certo**."
+   ],
+   "pegadinhas": [
+    "Tipo 1 = bare metal; tipo 2 = sobre SO hospedeiro. Hyper-V é baseado em hipervisor (tipo 1) mesmo quando habilitado \"a partir\" do Windows: o hipervisor fica entre o hardware e os SOs, e o Windows passa a rodar na **partição raiz (pai)**, que cria as partições filhas dos convidados (Microsoft Learn, *Hyper-V Architecture*).",
+    "Virtualização **não** exige SO convidado igual ao hospedeiro (exceto contêineres, que compartilham o kernel).",
+    "Paravirtualização exige SO convidado modificado; virtualização total não.",
+    "Live migration ≠ migração a frio (VM desligada)."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST ITL Bulletin (mar/2018) - Security Recommendations for Hypervisor Deployment",
+     "url": "https://csrc.nist.gov/CSRC/media/Publications/Shared/documents/itl-bulletin/itlbul2018-03.pdf"
+    },
+    {
+     "titulo": "NIST SP 800-125 - Guide to Security for Full Virtualization Technologies",
+     "url": "https://csrc.nist.gov/pubs/sp/800/125/final"
+    },
+    {
+     "titulo": "Clark et al. (NSDI 2005) - Live Migration of Virtual Machines",
+     "url": "https://www.usenix.org/legacy/events/nsdi05/tech/full_papers/clark/clark_html/index.html"
+    },
+    {
+     "titulo": "Popek & Goldberg (1974) - Formal Requirements for Virtualizable Third Generation Architectures",
+     "url": "https://course.ece.cmu.edu/~ece845/docs/p412-popek.pdf"
+    },
+    {
+     "titulo": "Microsoft Learn - Hyper-V Architecture",
+     "url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/architecture"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-105",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-64",
+    "fgv-sefazam-2022-analista-ti-tarde-59",
+    "fgv-sefazam-2022-analista-ti-tarde-60",
+    "fgv-sefazam-2022-analista-ti-tarde-61",
+    "fgv-sefazam-2022-analista-ti-tarde-62",
+    "fgv-alema-2023-analista-suporte-rede-39",
+    "fgv-tjdft-2022-analista-suporte-ti-49",
+    "fgv-tcepe-2025-analista-ti-59",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-60",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-93",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-98",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-99"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 13,
+    "percentualMateria": 0.07
+   }
+  },
+  {
+   "id": "windows-server-servicos",
+   "status": "rascunho",
+   "resumo": "No Windows Server, os serviços de rede de uma organização giram em torno do **Active Directory Domain Services (AD DS)**: diretório hierárquico de objetos (usuários, computadores, grupos), com autenticação **Kerberos**, administração por políticas (GPO) e replicação entre **controladores de domínio (DCs)**. O **DNS** é indispensável ao AD (localização de DCs). O **DHCP** distribui configuração IP. O **NPS** é o servidor/proxy **RADIUS** da Microsoft, e o **AD CS** é a PKI (certificados).",
+   "conteudo": "## Conceitos\n\n- **AD DS**:\n  - **Diretório**: armazena objetos (contas de usuário e computador, servidores, impressoras, volumes) e os disponibiliza a usuários e administradores autorizados; segurança integrada por **autenticação de logon** e **controle de acesso** aos objetos.\n  - **Esquema** (*schema*): define classes de objetos e atributos. **Catálogo global** (GC): informação (réplica parcial) de **todos** os objetos da floresta, para buscas entre domínios. Mecanismo de **consulta e índice** e serviço de **replicação**: todos os DCs de um domínio têm cópia completa do diretório do domínio.\n  - **Multimaster**: alterações podem ser feitas em qualquer DC (conflitos: *last writer wins*). Para operações sensíveis existem as 5 funções **FSMO**:\n    - Por **floresta**: **Schema master** (único que altera o esquema) e **Domain naming master** (adiciona/remove domínios).\n    - Por **domínio**: **RID master** (distribui blocos de RIDs para formar SIDs), **PDC emulator** (fonte de **tempo** do domínio para o Kerberos, recebe preferencialmente trocas de senha, processa **bloqueio de conta**) e **Infrastructure master** (atualiza referências entre domínios; não deve ficar em servidor GC, salvo se todos os DCs forem GC).\n  - Estrutura lógica: **floresta** → **árvores** → **domínios** → **unidades organizacionais (OUs)**; relações de **confiança** (*trusts*). Estrutura física: **sites** e DCs. **GPOs** são vinculadas a site, domínio ou OU (ordem de aplicação LSDOU: local, site, domínio, OU, a confirmar na documentação de Group Policy).\n  - **LDAP** é o protocolo de acesso ao diretório (portas 389 / 636 LDAPS; GC 3268/3269).\n- **Kerberos no AD**: protocolo de autenticação v5 com três partes: cliente, serviço e **KDC**, que roda **em todo DC** e usa o banco do AD DS. No logon o cliente obtém um **TGT**; para acessar um serviço, pede ao KDC um **ticket de serviço** e o apresenta ao serviço, que autentica sem consultar o DC a cada conexão. Oferece **SSO**, **delegação** e **autenticação mútua** (o NTLM não autentica o servidor). Depende de **relógios sincronizados**.\n- **DNS no Windows Server**: instalado automaticamente ao criar floresta/domínio; é o mecanismo de **localização de DCs** (registros SRV). Recursos: **zonas integradas ao AD** (atualizações seguras e replicação pelo AD), **atualizações dinâmicas**, **DNSSEC**, **encaminhadores e encaminhadores condicionais**, cache, **políticas de DNS** (por IP do cliente, horário etc.), anycast. Tipos de zona: primária, secundária, *stub*; pesquisa direta e reversa.\n- **DHCP Server**:\n  - Fornece IP, máscara, gateway (opção Router), servidores DNS, nome de domínio etc. por **concessão** (*lease*). Processo **DORA**: Discover, Offer, Request, Ack (UDP 67 servidor / 68 cliente; RFCs 2131/2132, baseado no BOOTP).\n  - **Escopo** (faixa de endereços de uma sub-rede), **exclusões**, **reservas** (IP fixo por MAC/ID do cliente), opções, **políticas** (por MAC, classe de fornecedor/usuário).\n  - **Autorização no AD**: impede servidores DHCP não autorizados (*rogue*). **Agente de retransmissão** (*relay*, `ip helper-address`) dispensa um servidor por sub-rede, já que roteadores não repassam broadcast.\n  - **DHCP failover**: **exatamente dois** servidores por relação; só **DHCPv4** (não IPv6); modos **load balance** (padrão, 50:50 por *hash* do MAC, RFC 3074) e **hot standby** (ativo + reserva, que fica com 5% dos endereços por padrão); usa **MCLT**; comunicação por **TCP 647**; exige relógios sincronizados (diferença máxima de 1 minuto).\n- **RADIUS / NPS**:\n  - **RADIUS** (RFCs 2865/2866): protocolo cliente-servidor de **AAA** (autenticação, autorização e contabilização) para acesso à rede. Os **clientes RADIUS** são os servidores de acesso (APs Wi-Fi, switches 802.1X, VPN, dial-up), **não** os usuários finais. Portas UDP 1812 (autenticação) e 1813 (contabilização).\n  - **NPS** (função NPAS) é a implementação Microsoft de **servidor RADIUS** e **proxy RADIUS**. Usa o AD DS (ou SAM local) para validar credenciais, autoriza por **políticas de rede** e pelas propriedades de discagem da conta e registra contabilização em arquivo ou SQL Server. Como proxy, encaminha pedidos por **políticas de solicitação de conexão** (ex.: pelo *realm* do usuário) a **grupos de servidores RADIUS remotos**, também para balancear carga. **Não está disponível no Server Core.** NAP foi descontinuado (não existe a partir do Windows Server 2016).\n- **AD CS (certificados)**: função que emite e gerencia certificados de PKI. CAs **raiz** e **subordinadas** (tipos *enterprise*, integrada ao AD com modelos, e *standalone*: a confirmar na documentação de tipos de CA), **Web Enrollment**, **Online Responder** (OCSP: responde o status de revogação de um certificado), NDES (certificados para dispositivos de rede sem conta de domínio), atestação de chave TPM, serviços web de inscrição. Usos: S/MIME, Wi-Fi seguro, VPN, IPsec, EFS, logon por *smart card*, SSL/TLS, assinatura digital. GPO pode definir quem recebe que tipo de certificado.",
+   "pontosCobrados": [
+    "**Cebraspe – BCB 2024 (Analista TI), item 104** (classificado em *protocolos-aplicacao*): o LDAP é comumente utilizado em serviços de diretório como o Microsoft Active Directory e é capaz de autenticar usuários em aplicativos → **Certo**.",
+    "**Cebraspe – BCB 2024, item 110** (em *so-windows-linux*): Windows Admin Center = ferramentas com interface web para configurar recursos do Windows Server → **Certo**.",
+    "**Não há, na base, questão FGV classificada neste tópico.** O tema está no edital de referência (Infraestrutura em TI, item 3).",
+    "Espere: funções FSMO e catálogo global; papel do DNS no AD; DORA, reservas, relay e failover DHCP; RADIUS/NPS (AAA, clientes RADIUS, proxy); Kerberos (TGT, KDC no DC); AD CS e OCSP."
+   ],
+   "pegadinhas": [
+    "**Floresta** é a fronteira de segurança do AD; domínio é fronteira de administração/replicação. Schema master e Domain naming master são **um por floresta**; RID, PDC e Infrastructure, **um por domínio**.",
+    "**PDC emulator** é a referência de tempo e de bloqueio de conta, não um \"controlador primário\" único que grava tudo: o AD é multimaster.",
+    "Sem DNS funcionando, clientes não encontram DCs e o logon no domínio falha.",
+    "Cliente RADIUS = equipamento de acesso (AP, switch, VPN), não a estação do usuário.",
+    "DHCP failover: no máximo **2** servidores e **só IPv4**; *load balance* é o modo padrão.",
+    "O NPS **não** roda em Server Core.",
+    "Kerberos exige relógio sincronizado (o PDC emulator da raiz da floresta é a fonte de tempo)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Microsoft Learn – Active Directory Domain Services overview",
+     "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"
+    },
+    {
+     "titulo": "Microsoft Learn – FSMO roles",
+     "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/fsmo-roles"
+    },
+    {
+     "titulo": "Microsoft Learn – Kerberos authentication overview",
+     "url": "https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-authentication-overview"
+    },
+    {
+     "titulo": "Microsoft Learn – DNS in Windows and Windows Server",
+     "url": "https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-overview"
+    },
+    {
+     "titulo": "Microsoft Learn – What is DHCP Server in Windows Server?",
+     "url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top"
+    },
+    {
+     "titulo": "Microsoft Learn – DHCP failover",
+     "url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-failover"
+    },
+    {
+     "titulo": "Microsoft Learn – Network Policy Server (NPS) overview",
+     "url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-top"
+    },
+    {
+     "titulo": "Microsoft Learn – Active Directory Certificate Services overview",
+     "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/active-directory-certificate-services-overview"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-sefazam-2022-analista-ti-tarde-53",
+    "fgv-cvm-2024-analista-ti-infra-tarde-36",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-67",
+    "fgv-alema-2023-analista-suporte-rede-44",
+    "fgv-alema-2023-analista-suporte-rede-45",
+    "fgv-tjdft-2022-analista-suporte-ti-55",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-90"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 7,
+    "percentualMateria": 0.04
+   }
+  }
+ ]
+}

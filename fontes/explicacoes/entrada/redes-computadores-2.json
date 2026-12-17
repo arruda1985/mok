@@ -1,0 +1,890 @@
+[
+ {
+  "id": "fgv-alema-2023-analista-sistemas-45",
+  "topicos": [
+   {
+    "id": "gerencia-snmp",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O SNMP (Simple Network Management Protocol) oferece um padrão de arquitetura para monitoramento de ativos de rede.\n\nDe acordo com este modelo de gerenciamento, o agente SNMP é o componente arquitetural que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "especifica as estruturas comuns e esquemas de identificação dos elementos de rede."
+   },
+   {
+    "letra": "B",
+    "texto": "representa a base de dados de objetos que residem no dispositivo de rede."
+   },
+   {
+    "letra": "C",
+    "texto": "define o caminho que os pacotes de dados devem percorrer a partir do elemento de rede até as estações de gerência."
+   },
+   {
+    "letra": "D",
+    "texto": "atua como interface para o gerente humano num sistema de gerenciamento de rede."
+   },
+   {
+    "letra": "E",
+    "texto": "recebe mensagens para recuperar ou modificar variáveis no elemento de rede monitorado."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-26",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Justiça contratou a empresa Rede X para efetuar a troca dos cabos coaxiais antigos usados no tráfego de rede. A Rede X informou que conseguiria entregar a velocidade de 1 Gigabit por segundo (Gbps) com menor custo utilizando cabos que transmitem a partir da diferença de potencial elétrico e possuem boa imunidade a ruído com um bom desempenho. Para entregar o serviço, a empresa fará uso de cabo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "de condução pela rede elétrica;"
+   },
+   {
+    "letra": "B",
+    "texto": "de fibra óptica monomodo;"
+   },
+   {
+    "letra": "C",
+    "texto": "de fibra óptica multimodo;"
+   },
+   {
+    "letra": "D",
+    "texto": "coaxial categoria 3;"
+   },
+   {
+    "letra": "E",
+    "texto": "par trançado categoria 5."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-27",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.9
+   },
+   {
+    "id": "roteamento-interconexao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A divisão de conectividade está implementando um novo segmento de rede local para um novo departamento que está sendo criado no Tribunal de Justiça. Durante esse processo foi alocado o endereço 10.9.80.0/20 para a rede do novo departamento. Para que a divisão de conectividade termine sua tarefa, os endereços do último host válido e seu endereço de broadcast são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "10.9.93.254 - 10.9.93.255;"
+   },
+   {
+    "letra": "B",
+    "texto": "10.9.94.254 - 10.9.94.255;"
+   },
+   {
+    "letra": "C",
+    "texto": "10.9.95.254 - 10.9.95.255;"
+   },
+   {
+    "letra": "D",
+    "texto": "10.9.96.254 - 10.9.96.255;"
+   },
+   {
+    "letra": "E",
+    "texto": "10.9.97.254 - 10.9.97.255;"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-28",
+  "topicos": [
+   {
+    "id": "roteamento-interconexao",
+    "confianca": 0.8
+   },
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Renan trabalha na infraestrutura de um posto avançado do Tribunal de Justiça do Distrito Federal e precisa efetuar a conexão com a rede local do tribunal. Ao buscar informações sobre as redes, Renan identificou que a arquitetura utilizada é o modelo OSI em ambos os lados, porém os protocolos, endereçamentos e tamanhos de pacotes que trafegam nas redes são diferentes. Para permitir que essas redes heterogêneas sejam interconectadas, Renan deve tratar essa conexão na camada de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "redes;"
+   },
+   {
+    "letra": "B",
+    "texto": "enlace;"
+   },
+   {
+    "letra": "C",
+    "texto": "física;"
+   },
+   {
+    "letra": "D",
+    "texto": "apresentação;"
+   },
+   {
+    "letra": "E",
+    "texto": "aplicação."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-29",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O administrador de rede local do Tribunal de Justiça (TJ) está executando um processo licitatório de forma a obter uma consultoria sobre a arquitetura da sua rede. O objetivo do certame é identificar os problemas existentes na arquitetura em uso e o modelo utilizado. A consultoria notou que o modelo da arquitetura não consegue descrever outra pilha de protocolo senão a existente, não faz distinção entre as camadas físicas e de enlace de dados, e não diferencia claramente os conceitos de serviço, interface e protocolo.\n\nA consultoria identificou que o modelo de rede do TJ é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "TCP/IP;"
+   },
+   {
+    "letra": "B",
+    "texto": "OSI;"
+   },
+   {
+    "letra": "C",
+    "texto": "bluetooh;"
+   },
+   {
+    "letra": "D",
+    "texto": "X.25;"
+   },
+   {
+    "letra": "E",
+    "texto": "UDP/IP."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-32",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O site do Tribunal de Justiça está na fase de pré-produção, ou seja, faltam apenas pequenos ajustes para disponibilizá-lo. Durante os últimos testes foi verificado que não estava conseguindo cadastrar o serviço de DNS para o site, pois o tráfego do protocolo UDP estava com alguns problemas.\n\nPara que o protocolo funcione corretamente, a equipe de rede deve implementar a funcionalidade de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "envio de uma quantidade de mensagens maior que o TCP;"
+   },
+   {
+    "letra": "B",
+    "texto": "checksum do cabeçalho, dos dados e de um pseudocabeçalho conceituais do IP;"
+   },
+   {
+    "letra": "C",
+    "texto": "controle de congestionamento a partir do protocolo de janela deslizante;"
+   },
+   {
+    "letra": "D",
+    "texto": "controle de retransmissão utilizando o jitter em sua verificação;"
+   },
+   {
+    "letra": "E",
+    "texto": "controle de fluxo para que não haja a perda de pacotes e que, caso ocorra, solicite a retransmissão."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-34",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.9
+   },
+   {
+    "id": "roteamento-interconexao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Justiça está mudando a sua sede para um novo endereço. Nesse processo, a equipe de redes está distribuindo os endereços IPs de forma que fiquem com a mesma quantidade por departamento. Foi fornecido o endereço 10.210.114.0/20 para a nova sede. Para cumprir seu objetivo e atender aos 16 departamentos, a equipe de redes necessita da máscara:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "255.255.254.0;"
+   },
+   {
+    "letra": "B",
+    "texto": "255.255.255.128;"
+   },
+   {
+    "letra": "C",
+    "texto": "255.255.252.0;"
+   },
+   {
+    "letra": "D",
+    "texto": "255.255.255.192;"
+   },
+   {
+    "letra": "E",
+    "texto": "255.255.255.0."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-35",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A empresa World Coorp está com problemas de alocação de endereços IPs em sua rede local. A intenção é reduzir o número de IPs sendo utilizado e a técnica selecionada foi o NAT (Network Address Translation). Isso permite que uma máquina da rede local tenha um endereço privado, também conhecido como não roteável que, ao sair para a Internet, deve ser convertido para um endereço roteável.\n\nPara que a empresa possa utilizar o NAT, a faixa de endereços da rede interna deve ser:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "127.0.0.1/16;"
+   },
+   {
+    "letra": "B",
+    "texto": "169.254.0.0/16;"
+   },
+   {
+    "letra": "C",
+    "texto": "186.45.123.69/24;"
+   },
+   {
+    "letra": "D",
+    "texto": "192.168.0.0/16;"
+   },
+   {
+    "letra": "E",
+    "texto": "198.133.219.25/24."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-36",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A arquitetura TCP/IP é um conjunto de protocolos de comunicação entre computadores, e seu modelo de referência se divide em algumas camadas. Os protocolos e técnicas pertencentes à camada de rede são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "TCP e UDP;"
+   },
+   {
+    "letra": "B",
+    "texto": "TCP e IP;"
+   },
+   {
+    "letra": "C",
+    "texto": "IP, ICMP e NAT;"
+   },
+   {
+    "letra": "D",
+    "texto": "IP, IPSec, ICMP e SSH;"
+   },
+   {
+    "letra": "E",
+    "texto": "UDP, HTTP e NAT."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-37",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.9
+   },
+   {
+    "id": "roteamento-interconexao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "João trabalha na área de Tecnologia da Informação de um Tribunal de Justiça e ficou responsável por atribuir as faixas de endereçamento IP de 4 novas varas cíveis, que necessitarão de 126 endereços de hosts cada. Sabe-se que a rede 10.112.0.0/20 está disponível.\n\nPara realizar a distribuição com o mínimo de desperdício de endereços, João deve dividir a rede da seguinte forma:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nas sub-redes 10.112.0.0 com máscara 255.255.128.0, 10.112.0.128 com máscara 255.255.128.0, 10.112.1.0 com máscara 255.255.128.0 e 10.112.1.128 com máscara 255.255.128.0;"
+   },
+   {
+    "letra": "B",
+    "texto": "nas sub-redes 10.112.0.0 com máscara 255.255.255.0, 10.112.1.0 com máscara 255.255.255.0, 10.112.2.0 com máscara 255.255.255.0 e 10.112.3.0 com máscara 255.255.255.0;"
+   },
+   {
+    "letra": "C",
+    "texto": "nas sub-redes 10.112.0.0 com máscara 255.255.255.128, 10.112.0.128 com máscara 255.255.255.128, 10.112.1.0 com máscara 255.255.255.128 e 10.112.1.128 com máscara 255.255.255.128;"
+   },
+   {
+    "letra": "D",
+    "texto": "nas sub-redes 10.112.0.0/26, 10.112.0.128/26, 10.112.1.0/26 e 10.112.1.128/26;"
+   },
+   {
+    "letra": "E",
+    "texto": "a rede disponível não atende a demanda de endereços necessária."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-38",
+  "topicos": [
+   {
+    "id": "enlace-ethernet",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de redes de um órgão público precisa segmentar sua rede local para hospedar seus ambientes produtivos e não produtivos, de forma que o tráfego de uma rede não impacte o outro, devido aos seus distintos comportamentos. Para assegurar a comunicação segura e estável entre ambos os ambientes, a equipe decidiu segmentar a rede por meio de VLANs. A implementação das VLANs assegura:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o roteamento entre diferentes comutadores;"
+   },
+   {
+    "letra": "B",
+    "texto": "que os hosts estejam fisicamente separados;"
+   },
+   {
+    "letra": "C",
+    "texto": "a segmentação de redes com, no mínimo, dois comutadores;"
+   },
+   {
+    "letra": "D",
+    "texto": "a restrição do tráfego do segmento a um único comutador;"
+   },
+   {
+    "letra": "E",
+    "texto": "que hosts conectados em portas com VID diferentes em um comutador estejam em domínios de broadcast diferentes."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-41",
+  "topicos": [
+   {
+    "id": "redes-sem-fio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma instituição pretende instalar uma rede Wi-Fi nas suas dependências e está analisando os padrões disponíveis no mercado. O responsável pela análise descobriu que cada geração de redes sem fio Wi-Fi possui características intrínsecas da tecnologia adotada.\n\nEm função das características dos novos celulares que foram distribuídos para os colaboradores, a instituição decidiu instalar a rede Wi-Fi baseada no padrão 802.11ax que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "opera somente na faixa de 5 GHz;"
+   },
+   {
+    "letra": "B",
+    "texto": "também é conhecido como Wi-Fi de 5ª geração;"
+   },
+   {
+    "letra": "C",
+    "texto": "é incompatível com os outros padrões de Wi-Fi;"
+   },
+   {
+    "letra": "D",
+    "texto": "pode operar por meio de um canal de 320 MHz;"
+   },
+   {
+    "letra": "E",
+    "texto": "pode operar usando modulação de amplitude de quadratura QAM-1024."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-42",
+  "topicos": [
+   {
+    "id": "dns",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Andréa administra o DNS (Domain Name System) do órgão onde trabalha e precisa gerenciar vários registros de domínio para um endereço único de domínio. De forma a permitir esse tipo de apontamento, Andréa configurou um registro CNAME, apontando-o para o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nome real do hospedeiro;"
+   },
+   {
+    "letra": "B",
+    "texto": "endereço IP do hospedeiro;"
+   },
+   {
+    "letra": "C",
+    "texto": "endereço IP do servidor DNS autoritativo daquele registro;"
+   },
+   {
+    "letra": "D",
+    "texto": "nome do cliente DNS utilizado na consulta;"
+   },
+   {
+    "letra": "E",
+    "texto": "nome do servidor DNS autoritativo daquele registro."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-43",
+  "topicos": [
+   {
+    "id": "roteamento-interconexao",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de Tecnologia da Informação de um Tribunal deseja melhorar a disponibilidade de sua rede interna, por isso está pesquisando soluções de redundância para os seus dispositivos de conectividade. Uma das soluções pesquisadas adota o VRRP (Virtual Router Redundancy Protocol) para eliminar o ponto único de falha inerente ao ambiente estático roteado por padrão.\n\nUma característica que também é inerente à solução pesquisada é que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "todas as mensagens são executadas usando datagrama multicast IPv4 ou IPv6;"
+   },
+   {
+    "letra": "B",
+    "texto": "um roteador VRRP não pode associar um roteador virtual ao seu endereço real em uma interface;"
+   },
+   {
+    "letra": "C",
+    "texto": "existe uma restrição contra a reutilização de um mesmo VRID com um mapeamento de endereço diferente em LANs diferentes;"
+   },
+   {
+    "letra": "D",
+    "texto": "para que sua operação seja possível, deve haver no mínimo um roteador Master e dois roteadores Backup;"
+   },
+   {
+    "letra": "E",
+    "texto": "se o roteador Master ficar indisponível, o roteador Backup de menor prioridade será eleito Master e fará o escoamento do tráfego."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-45",
+  "topicos": [
+   {
+    "id": "enlace-ethernet",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As interfaces dos equipamentos de uma rede local podem atuar com diferentes velocidades de transmissão. Contudo, se o emissor transmitir em velocidade muito superior à do receptor poderá sobrecarregar o buffer do receptor. Para controle de fluxo, no padrão Ethernet é implementado o mecanismo de quadros:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "STOP;"
+   },
+   {
+    "letra": "B",
+    "texto": "REDUCING;"
+   },
+   {
+    "letra": "C",
+    "texto": "PAUSE;"
+   },
+   {
+    "letra": "D",
+    "texto": "JUMBO;"
+   },
+   {
+    "letra": "E",
+    "texto": "RUNT."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-65",
+  "topicos": [
+   {
+    "id": "enlace-ethernet",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O tamanho em bits dos campos de endereços de origem ou de destino de um frame ethernet é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "32."
+   },
+   {
+    "letra": "B",
+    "texto": "48."
+   },
+   {
+    "letra": "C",
+    "texto": "64."
+   },
+   {
+    "letra": "D",
+    "texto": "128."
+   },
+   {
+    "letra": "E",
+    "texto": "1500."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-68",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.85
+   },
+   {
+    "id": "roteamento-interconexao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de infraestrutura do TCE-PI está planejando a implementação de um novo ambiente de rede interna, que será composto por estações de trabalho, servidores e switches gerenciáveis, conforme a seguinte distribuição de IPs: 40 estações de trabalho, 5 servidores internos e 2 switches gerenciáveis.\n\nConsiderando a necessidade total de endereços IPv4 e a alocação de IPs privados, assinale a opção que apresenta a faixa de rede apropriada para atender exatamente a essa demanda.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "192.168.1.0/27"
+   },
+   {
+    "letra": "B",
+    "texto": "172.32.15.192/26"
+   },
+   {
+    "letra": "C",
+    "texto": "192.168.0.0/27"
+   },
+   {
+    "letra": "D",
+    "texto": "172.29.15.192/26"
+   },
+   {
+    "letra": "E",
+    "texto": "10.1.1.0/27"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-69",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um administrador de infraestrutura está analisando a conectividade em sua rede utilizando o comando ping em um prompt de comando (cmd) Windows. Para isso, ele utilizou o seguinte comando: ping -n 5 -l 128 -4 exemplo.com Assinale a opção que descreve corretamente a execução desse comando.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O comando enviará 5 solicitações de eco, cada uma com o tamanho padrão de buffer de 128 bytes, usando o protocolo IPv6."
+   },
+   {
+    "letra": "B",
+    "texto": "O comando enviará 5 solicitações de eco de 128 bytes cada para o endereço IPv4 do exemplo.com, utilizando o protocolo IPv4."
+   },
+   {
+    "letra": "C",
+    "texto": "O comando enviará 5 solicitações de eco de 128 bytes para exemplo.com, mas não garantirá que a comunicação ocorra exclusivamente via IPv4."
+   },
+   {
+    "letra": "D",
+    "texto": "O comando enviará 5 solicitações de eco de 128 bytes usando o protocolo IPv6 para o endereço exemplo.com, independentemente da opção de forçar IPv4."
+   },
+   {
+    "letra": "E",
+    "texto": "O comando enviará 5 solicitações de eco para o endereço exemplo.com, cada uma com um tamanho de 128 bytes, forçando o uso do IPv4, sem considerar as especificações de tamanho de buffer."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-70",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.8
+   },
+   {
+    "id": "enlace-ethernet",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE-PI está realizando uma modernização completa de sua infraestrutura interna de rede para garantir maior segurança, desempenho e escalabilidade.\n\nDurante o projeto, serão analisadas diversas topologias de rede, modelos de referência, como o OSI e TCP/IP, e a escolha de equipamentos adequados para suportar as novas demandas. A eficiência da comunicação dependerá de uma integração harmoniosa entre protocolos de camada de transporte, dispositivos de conectividade e a arquitetura de rede subjacente.\n\nConsiderando a modernização da infraestrutura de rede do TCE-PI, assinale a opção que oferece a melhor combinação de topologia, equipamentos e protocolos para maximizar a eficiência e a segurança dessa nova rede corporativa.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Implementar uma topologia em estrela utilizando switches de camadas 2 e 3 para segmentar as redes e aplicar o protocolo TCP no transporte, para garantir a entrega confiável dos dados."
+   },
+   {
+    "letra": "B",
+    "texto": "Utilizar uma topologia em malha, para garantir a redundância na rede, combinando roteadores e switches, e aplicar o protocolo UDP para garantir uma maior confiabilidade nas transmissões dos dados."
+   },
+   {
+    "letra": "C",
+    "texto": "Adotar uma topologia em barramento com switches de camada 3, integrando o protocolo TCP/IP para fornecer maior controle sobre o roteamento, e utilizar hubs para reduzir a complexidade da estrutura."
+   },
+   {
+    "letra": "D",
+    "texto": "Implementar uma topologia híbrida (estrela e malha) utilizando switches de camada 2 e hubs, com protocolos de roteamento dinâmico e um sistema de controle de fluxos utilizando a camada de enlace."
+   },
+   {
+    "letra": "E",
+    "texto": "Adotar a topologia em anel com roteadores de camada 3 para isolar diferentes redes e utilizar o protocolo UDP para reduzir a latência nas transmissões, garantindo maior eficiência e entrega confiável em aplicações críticas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-32",
+  "topicos": [
+   {
+    "id": "roteamento-interconexao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um determinado roteador está interligando diversos enlaces, cada um rodando diferentes protocolos da camada de enlace com diferentes MTUs. Ao receber um datagrama IPv4 de um enlace, o roteador identificou que o enlace de saída tem uma MTU menor do que o comprimento do datagrama IP.\n\nNesse cenário, o roteador deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "descartar o datagrama IP e solicitar à origem que envie novamente o datagrama com a MTU correta;"
+   },
+   {
+    "letra": "B",
+    "texto": "descartar o datagrama IP, alterar a MTU do enlace e solicitar à origem que envie novamente o datagrama;"
+   },
+   {
+    "letra": "C",
+    "texto": "ajustar a MTU do enlace de saída, igualando à MTU do enlace de entrada, para suportar o datagrama IP enviado e os demais com mesmo tamanho;"
+   },
+   {
+    "letra": "D",
+    "texto": "fragmentar os dados do datagrama IP em dois ou mais datagramas IP menores e reconstruí-los utilizando os campos ID, Deslocamento e Flag;"
+   },
+   {
+    "letra": "E",
+    "texto": "fragmentar os dados do datagrama IP em dois ou mais datagramas IP menores e reconstruí-los utilizando os campos ID, Deslocamento e TTL."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-33",
+  "topicos": [
+   {
+    "id": "fundamentos-redes",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista João identificou que a máquina ALFA com IPv6 ::ffff:c0a8:acf5 está gerando um tráfego anômalo e necessita identificar o endereço MAC da máquina ALFA para tomar as medidas necessárias.\n\nConsiderando a utilização do IPv6, João deve utilizar:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "VPN;"
+   },
+   {
+    "letra": "B",
+    "texto": "NDP;"
+   },
+   {
+    "letra": "C",
+    "texto": "leasing;"
+   },
+   {
+    "letra": "D",
+    "texto": "deering;"
+   },
+   {
+    "letra": "E",
+    "texto": "proxy ARP."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-34",
+  "topicos": [
+   {
+    "id": "gerencia-snmp",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O SNMP é usado para transmitir informações e comandos entre uma entidade gerenciadora e um agente que os executa em nome da entidade dentro de um dispositivo de rede gerenciado.\n\nEm alguns casos, ocorre uma sobrecarga devido às múltiplas mensagens que devem ser enviadas.\n\nPara evitar essa sobrecarga, deve ser utilizada a PDU:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "GetRequest;"
+   },
+   {
+    "letra": "B",
+    "texto": "InformRequest;"
+   },
+   {
+    "letra": "C",
+    "texto": "GetBulkRequest;"
+   },
+   {
+    "letra": "D",
+    "texto": "GetNextRequest;"
+   },
+   {
+    "letra": "E",
+    "texto": "InformBulkRequest."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-35",
+  "topicos": [
+   {
+    "id": "voip",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Luiza deseja iniciar uma chamada VoIP com João. Então sua mensagem SIP foi:\n\n```\nINVITE sip: joao@domain.com SIP/2.0\nVia: SIP/2.0/UDP 167.180.112.24\nFrom: sip:luiza@dominio.com\nTo: sip:joao@domain.com\nCALL-ID: a2a2a@pigeon.dominio.com\nContent-Type: application/sdp\nContent-Length: 885\n\nc=IN IP4 167.180.112.24\nm=audio 38060 RTP/AVP 0\n```\n\nAcerca da mensagem acima, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um dispositivo SIP anexou um cabeçalho Via, que indica o IP de João;"
+   },
+   {
+    "letra": "B",
+    "texto": "a linha Content-Length indica o comprimento em bits do conteúdo da mensagem;"
+   },
+   {
+    "letra": "C",
+    "texto": "o CALL-ID identifica o endereço do gerenciador da chamada e sua identificação;"
+   },
+   {
+    "letra": "D",
+    "texto": "a linha INVITE inclui a versão do SIP, assim como uma mensagem de requisição RTP;"
+   },
+   {
+    "letra": "E",
+    "texto": "o conteúdo fornece informações sobre o IP de Luiza e como ela quer receber o áudio."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-36",
+  "topicos": [
+   {
+    "id": "enlace-ethernet",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Marcos, analista do TCE SP, foi informado de que o estagiário Mário não consegue enviar um arquivo para o seu encarregado, Jair. Após alguns testes, Marcos identificou que:\n\n• As máquinas que estão conectadas no mesmo comutador já se comunicam entre si;\n• A máquina do Mário está na Vlan 20, no switch Alfa e porta 8;\n• A máquina do Jair se conecta através da porta 10, do switch Bravo e Vlan 20;\n• Ambos os switches possuem máquinas na Vlan 20 e Vlan200; e\n• A porta para interligação entre os switches é a porta 24 de cada equipamento.\n\nPara resolver o problema, Marcos deve configurar a porta:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "24 de ambos os comutadores como porta de acesso;"
+   },
+   {
+    "letra": "B",
+    "texto": "24 de ambos os comutadores como porta de tronco;"
+   },
+   {
+    "letra": "C",
+    "texto": "8 do comutador Alfa e a porta 10 do comutador Bravo como porta de tronco;"
+   },
+   {
+    "letra": "D",
+    "texto": "8 do comutador Alfa como porta de acesso e a porta 10 do comutador Bravo como porta de tronco;"
+   },
+   {
+    "letra": "E",
+    "texto": "8 do comutador Alfa como porta de tronco e a porta 10 do comutador Bravo como porta de acesso."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ }
+]

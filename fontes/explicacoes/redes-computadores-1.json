@@ -1,0 +1,703 @@
+{
+ "fgv-tcego-2024-analista-ti-75": {
+  "regra": "Hub/repetidor = camada física; switch e ponte = enlace (MAC); roteador = rede (IP).",
+  "certa": "Hub só repete sinais (física, 1). Roteador decide por endereço IP (rede, 3). Switch e ponte encaminham quadros por endereço MAC (enlace, 2). Sequência: 1-3-2-2.",
+  "alternativas": {
+   "B": "Põe o roteador na camada de enlace e a ponte na de rede, trocando os dois.",
+   "C": "Hub não atua no enlace e ponte não atua na física.",
+   "D": "Hub é físico, roteador é de rede e ponte é de enlace.",
+   "E": "Hub é físico e ponte é de enlace, não de rede."
+  }
+ },
+ "fgv-tcego-2024-analista-ti-76": {
+  "regra": "Interior (dentro do AS): OSPF (estado de enlace), RIP (vetor distância). Exterior (entre AS): BGP, baseado em políticas.",
+  "certa": "Só a III está correta: protocolos de gateway exterior, como o BGP, foram feitos para aplicar políticas de roteamento entre sistemas autônomos.",
+  "alternativas": {
+   "A": "I é falsa (BGP é exterior) e II é falsa (OSPF é estado de enlace).",
+   "B": "I e II são falsas.",
+   "C": "A I é falsa: BGP é protocolo de gateway exterior, não interior.",
+   "D": "A I é falsa e a III, que é verdadeira, ficou de fora."
+  }
+ },
+ "fgv-tcego-2024-analista-ti-77": {
+  "regra": "MIB-II: grupo at (address translation) = tabela ARP (IP ↔ MAC); if = interfaces; ip = IP; sys = sistema.",
+  "certa": "O grupo at (Address Translation) da MIB-II guarda o mapeamento entre endereços de rede e físicos, ou seja, a tabela ARP.",
+  "alternativas": {
+   "A": "sys (system) traz descrição, uptime e contato do dispositivo.",
+   "B": "if (interfaces) traz dados e contadores das interfaces.",
+   "D": "ip traz estatísticas e tabelas de roteamento IP, não o mapeamento ARP do grupo at.",
+   "E": "icmp traz contadores de mensagens ICMP."
+  }
+ },
+ "fgv-tcego-2024-analista-ti-78": {
+  "regra": "SIP é protocolo de camada de APLICAÇÃO (sinalização); H.323 é padrão ITU que liga telefonia pública e Internet.",
+  "certa": "I é correta: VoIP é aplicação interativa em tempo real. III é correta: o H.323 (ITU) permite comunicação entre telefones da rede pública e computadores na Internet. II é falsa: SIP é da camada de aplicação.",
+  "alternativas": {
+   "A": "A II é falsa: SIP não é protocolo de transporte.",
+   "B": "Inclui a II, que põe o SIP na camada de transporte.",
+   "D": "A II é falsa e a I é verdadeira.",
+   "E": "A II é justamente a afirmativa falsa."
+  }
+ },
+ "fgv-tcego-2024-analista-ti-80": {
+  "regra": "DNS = árvore invertida, raiz no topo, até 128 níveis; FQDN inclui todos os níveis até a raiz; UDP até 512 bytes.",
+  "certa": "O espaço de nomes do DNS é uma árvore invertida com o nó raiz no topo e no máximo 128 níveis (0 a 127).",
+  "alternativas": {
+   "A": "Os tipos de registro são de pergunta e de recurso (RR), não \"consulta e resposta\".",
+   "B": "Isso descreve a resolução recursiva; na iterativa o cliente consulta vários servidores.",
+   "C": "FQDN inclui todos os níveis até a raiz; o que não inclui é o PQDN.",
+   "D": "O limite clássico para UDP é 512 bytes, não 1024."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-8": {
+  "regra": "Faixas privadas: 10.0.0.0/8 (maior), 172.16.0.0/12, 192.168.0.0/16. 127/8 é loopback.",
+  "certa": "10.0.0.0/8 tem 24 bits de hosts, cerca de 16,7 milhões de endereços: é a faixa privada com mais endereços.",
+  "alternativas": {
+   "A": "127.0.0.0/8 é loopback, não faixa privada para NAT.",
+   "B": "172.16.0.0/12 é privada, mas tem só cerca de 1 milhão de endereços.",
+   "C": "192.168.0.0/16 é privada, mas tem só 65.536 endereços.",
+   "E": "194.24.16.0/20 é endereço público."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-13": {
+  "regra": "DNS: hierárquico, distribuído, não diferencia maiúsculas/minúsculas, nome completo até 255 caracteres, usa UDP e TCP.",
+  "certa": "O DNS usa nomenclatura hierárquica, e um nome de domínio completo não pode passar de 255 caracteres (cada rótulo até 63).",
+  "alternativas": {
+   "A": "As consultas DNS usam principalmente UDP; TCP é para respostas grandes e transferências de zona.",
+   "C": "O DNS é um banco de dados distribuído, não centralizado.",
+   "D": "Zonas não se sobrepõem e o DNS não diferencia maiúsculas de minúsculas.",
+   "E": "DNS mapeia nomes para endereços IP, não para números de série de placas."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-51": {
+  "regra": "Micro-ondas = visada direta, antenas precisamente alinhadas. Infravermelho não atravessa paredes; laser sofre com chuva e neblina.",
+  "certa": "A transmissão de micro-ondas é direcional e em linha reta, por isso as antenas transmissora e receptora precisam estar alinhadas com precisão.",
+  "alternativas": {
+   "A": "Infravermelho tem curto alcance e não atravessa paredes.",
+   "C": "Laser é prejudicado por chuva, neblina e correntes de convecção.",
+   "D": "O sinal enfraquece com a distância, nunca aumenta.",
+   "E": "Satélites têm retardo significativo (GEO ≈ 250–270 ms) por causa da distância."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-52": {
+  "regra": "Malha completa com n nós: n(n−1)/2 enlaces.",
+  "certa": "Com 28 computadores: 28 × 27 / 2 = 378 conexões.",
+  "alternativas": {
+   "A": "56 é 2n, não a fórmula da malha completa.",
+   "B": "94 não corresponde a n(n−1)/2.",
+   "C": "122 não corresponde a n(n−1)/2.",
+   "E": "440 não corresponde a n(n−1)/2."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-53": {
+  "regra": "OSI: IP = camada 3 (rede); TCP e UDP = camada 4 (transporte).",
+  "certa": "O IP faz endereçamento e roteamento (camada de rede) e o TCP faz comunicação fim a fim confiável (camada de transporte).",
+  "alternativas": {
+   "A": "IP não é de enlace e TCP não é de rede.",
+   "B": "TCP não é de enlace.",
+   "D": "Inverte as camadas.",
+   "E": "IP não é de enlace."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-54": {
+  "regra": "ARP: IP → MAC. (RARP: MAC → IP.) ICMP = erros/diagnóstico.",
+  "certa": "O ARP descobre dinamicamente o endereço MAC correspondente a um endereço IPv4 na rede local.",
+  "alternativas": {
+   "B": "ICMP envia mensagens de erro e diagnóstico (ping).",
+   "C": "IMAP é para acessar e-mail.",
+   "D": "RTP transporta mídia em tempo real.",
+   "E": "XMPP é protocolo de mensagens instantâneas."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-55": {
+  "regra": "Ponte transparente: camada de enlace, modo promíscuo, aprende MACs e filtra/encaminha quadros.",
+  "certa": "A ponte transparente opera em modo promíscuo, recebendo todos os quadros de cada LAN conectada para aprender endereços MAC e decidir se encaminha.",
+  "alternativas": {
+   "B": "Examinar endereços de rede para rotear é função de roteador.",
+   "C": "Conectar redes com protocolos de transporte diferentes é função de gateway.",
+   "D": "Traduzir IPv6 para IPv4 é função de dispositivo de camada de rede (NAT64).",
+   "E": "Amplificar sinal na camada física é função de repetidor/hub."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-57": {
+  "regra": "SNMP: TRAP = aviso espontâneo do agente ao gerente; GET/GETNEXT/GETBULK leem; SET altera.",
+  "certa": "Para avisar ao gerente sobre um evento inesperado, sem ter sido consultado, o agente envia uma TRAP (porta UDP 162).",
+  "alternativas": {
+   "A": "GET é pedido do gerente para ler valor.",
+   "B": "GETBULK é pedido do gerente para ler muitos valores.",
+   "C": "GETNEXT é pedido do gerente para percorrer a MIB.",
+   "D": "SET é pedido do gerente para alterar valor."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-58": {
+  "regra": "ATM: células fixas de 53 bytes, orientado a conexão (VPI/VCI); não garante entrega, mas nunca entrega fora de ordem.",
+  "certa": "Por ser orientado a circuito virtual, o ATM pode perder células, mas as que chegam mantêm a ordem de envio: nunca são entregues fora de ordem.",
+  "alternativas": {
+   "A": "O ATM não garante entrega de todas as células; pode descartá-las.",
+   "C": "As células ATM têm tamanho fixo de 53 bytes.",
+   "D": "Os campos VPI/VCI identificam a conexão de cada célula.",
+   "E": "O ATM funciona também sobre fibra óptica (SONET/SDH)."
+  }
+ },
+ "fgv-stn-2024-auditor-ti-operacao-infraestrutura-59": {
+  "regra": "OFDM = muitas subportadoras ortogonais em paralelo; FHSS = salto de frequência em sequência conhecida pelos dois lados.",
+  "certa": "OFDM divide a banda em muitas subportadoras ortogonais, cada uma levando parte dos dados de forma independente.",
+  "alternativas": {
+   "A": "Dividir em canais estreitos e slots de tempo é FDMA/TDMA; CDMA usa códigos.",
+   "B": "No FHSS a sequência é pseudoaleatória e conhecida por transmissor e receptor.",
+   "C": "DSSS espalha o sinal com uma sequência de chips; não divide em canal de envio e de recepção.",
+   "E": "HR-DSSS usa codificação CCK para taxas mais altas, não transmissão difusa."
+  }
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-45": {
+  "regra": "Erros e eventos inesperados no processamento de pacotes são reportados por ICMP.",
+  "certa": "O ICMP é usado pelos roteadores para relatar ao transmissor problemas como destino inalcançável ou TTL expirado.",
+  "alternativas": {
+   "A": "O IP transporta datagramas, mas não reporta erros; ele usa o ICMP para isso.",
+   "B": "TCP é transporte fim a fim, não reporte de erros de roteador.",
+   "C": "SSH é acesso remoto seguro.",
+   "D": "RARP descobre IP a partir do MAC."
+  }
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-46": {
+  "regra": "HDLC = protocolo de enlace orientado a bits; BISYNC e DDCMP são orientados a caracteres/bytes; PPP é orientado a bytes.",
+  "certa": "O HDLC delimita quadros com a flag 01111110 e usa inserção de bits (bit stuffing): é o clássico orientado a bits.",
+  "alternativas": {
+   "B": "PPP é orientado a bytes (byte stuffing).",
+   "C": "DDCMP é orientado a contagem de bytes.",
+   "D": "BISYNC é orientado a caracteres.",
+   "E": "\"Internet\" não é protocolo de enlace."
+  }
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-47": {
+  "regra": "Comutação de pacotes = store-and-forward: recebe o pacote inteiro, armazena e só então encaminha.",
+  "certa": "Na comutação de pacotes, cada nó armazena o pacote completo e depois o repassa ao próximo enlace: estratégia store-and-forward.",
+  "alternativas": {
+   "A": "\"Stay-and-go\" não é termo técnico.",
+   "C": "\"Stop-and-transmit\" não é a estratégia; não confunda com stop-and-wait.",
+   "D": "\"Share-and-send\" não é termo técnico.",
+   "E": "\"Seek-and-retransmit\" não é termo técnico."
+  }
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-48": {
+  "regra": "Serviços da camada de rede: datagrama (sem conexão) e circuito virtual (com conexão).",
+  "certa": "O enunciado é confuso, mas a banca queria o par que representa os tipos de serviço da camada de rede: datagrama (não orientado) e circuito virtual (orientado à conexão). As outras opções misturam termos sem sentido.",
+  "alternativas": {
+   "A": "IPv4 é protocolo, e \"UCP\" não é tipo de serviço.",
+   "B": "IPv6 é protocolo e roteamento é função, não tipo de serviço.",
+   "C": "\"Stream e circuito fixo\" não são os tipos clássicos de serviço da camada de rede.",
+   "E": "Roteamento é função, e \"circuito digital\" não é tipo de serviço."
+  },
+  "confianca": "media"
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-49": {
+  "regra": "OSPF: balanceamento por custos iguais (ECMP), hierarquia em áreas e suporte a ponto a ponto, broadcast e NBMA.",
+  "certa": "I correta: rotas de mesmo custo repartem o tráfego. II correta: o domínio é dividido em áreas. III falsa: OSPF suporta enlaces ponto a ponto, além de broadcast e redes sem broadcast.",
+  "alternativas": {
+   "A": "A II também está correta: áreas criam hierarquia adicional.",
+   "C": "A III é falsa: OSPF suporta enlaces ponto a ponto.",
+   "D": "A III é falsa e a I é verdadeira.",
+   "E": "A III é falsa."
+  }
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-50": {
+  "regra": "Switch: banda dedicada por porta; novo host não derruba o desempenho dos demais. Switches se interligam formando redes grandes.",
+  "certa": "I correta: o switch repassa pacotes pelo endereço de destino. III correta: switches ligados por enlaces ponto a ponto formam redes amplas. II falsa: no switch cada porta tem banda própria; acrescentar um host não reduz necessariamente o desempenho de todos.",
+  "alternativas": {
+   "A": "A III também está correta.",
+   "B": "A II é falsa: a inclusão não reduz necessariamente o desempenho.",
+   "C": "A I também está correta.",
+   "D": "A II é falsa."
+  }
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-51": {
+  "regra": "VLAN: divide uma LAN em várias lógicas por identificador; broadcast fica restrito à VLAN.",
+  "certa": "A técnica é a Virtual LAN: cada segmento recebe um identificador (VLAN ID), pacotes só passam entre segmentos da mesma VLAN, e o broadcast fica limitado a ela.",
+  "alternativas": {
+   "A": "\"Leap ahead\" não é técnica de LAN, e anycast não é o tráfego limitado.",
+   "B": "\"Logical LAN\" e \"staticast\" não são os termos corretos.",
+   "C": "LAN física é o oposto da técnica descrita.",
+   "E": "Late binding não tem relação com particionar LANs."
+  }
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-56": {
+  "regra": "Transição IPv4/IPv6 em três categorias: pilha dupla, tunelamento e tradução.",
+  "certa": "As técnicas de coexistência são classificadas em pilha dupla (dual stack), tunelamento (IPv6 encapsulado em IPv4 ou o contrário) e tradução (NAT64 etc.).",
+  "alternativas": {
+   "A": "Piggybacking não é categoria de transição IPv6.",
+   "B": "São técnicas específicas, não as categorias por funcionalidade.",
+   "D": "\"Fila simples\" e \"brokering32to64\" não são categorias; 464XLAT é técnica específica.",
+   "E": "Desempacotamento não é categoria, e DNS64 é técnica específica."
+  }
+ },
+ "fgv-sefazam-2022-analista-ti-tarde-57": {
+  "regra": "Fast e Gigabit Ethernet operam em half-duplex ou full-duplex (na prática, quase sempre full).",
+  "certa": "Os padrões Fast Ethernet e Gigabit Ethernet admitem os modos half-duplex (com CSMA/CD) e full-duplex.",
+  "alternativas": {
+   "B": "\"Fast-duplex\" e \"full-mutex\" não existem.",
+   "C": "Mutex é conceito de sincronização; broadcast é tipo de endereçamento.",
+   "D": "Ad hoc é modo de Wi-Fi, não de Ethernet.",
+   "E": "Ad hoc é de Wi-Fi e mutex é de sincronização."
+  }
+ },
+ "fgv-sjc-2024-analista-ti-30": {
+  "regra": "Nome → IP = DNS; IP automático = DHCP; hora = NTP; notícias = NNTP.",
+  "certa": "O DNS resolve o nome do servidor contido na URL em seu endereço IP, permitindo a conexão.",
+  "alternativas": {
+   "A": "DHCP atribui endereço IP ao cliente, não resolve nomes.",
+   "C": "BOOTP é antecessor do DHCP.",
+   "D": "NNTP é para grupos de notícias (Usenet).",
+   "E": "NTP sincroniza relógios."
+  }
+ },
+ "fgv-sjc-2024-analista-ti-68": {
+  "regra": "H.323: terminais, gateways, gatekeepers e MCU (controlador multiponto + processadores multiponto).",
+  "certa": "I e II estão corretas: H.323 especifica terminais e gateways. III erra ao chamar o MC de \"controlador de um ponto\": a MCU tem um controlador multiponto (MC) e processadores multiponto (MP).",
+  "alternativas": {
+   "A": "A III é falsa: o componente é controlador multiponto, não \"de um ponto\".",
+   "B": "A III é falsa e I e II são verdadeiras.",
+   "D": "A II também é correta: gateways fazem parte do H.323.",
+   "E": "A III é falsa e a I é verdadeira."
+  }
+ },
+ "fgv-seplagniteroi-2024-appgg-ti-41": {
+  "regra": "IPv6 tem 2^96 vezes mais endereços que o IPv4 (não 96 vezes). NAT compartilha poucos IPs públicos.",
+  "certa": "Só a II está correta: o NAT permite que vários hosts internos acessem a Internet compartilhando um pequeno conjunto de IPs públicos.",
+  "alternativas": {
+   "A": "I é falsa: o espaço do IPv6 é 2^96 vezes maior, não 96 vezes.",
+   "C": "I é falsa: além do erro de 96 vezes, IPv6 também usa CIDR.",
+   "D": "I e III são falsas.",
+   "E": "III é falsa: o PAT traduz vários IPs privados para um IP público, diferenciando por portas."
+  }
+ },
+ "fgv-seplagniteroi-2024-appgg-ti-42": {
+  "regra": "/29 = blocos de 8 endereços; ache o múltiplo de 8: 21.16.35.16/29 vai de .16 a .23.",
+  "certa": "Com /29 sobram 3 bits de host (8 endereços). O bloco começa em .16 e termina em .23. Só .18 e .20 estão nesse intervalo.",
+  "alternativas": {
+   "A": ".13 fica fora do bloco (.16–.23).",
+   "B": ".28 fica fora do bloco (.16–.23).",
+   "D": ".252 e .254 estão fora do bloco.",
+   "E": ".230 e .254 estão fora do bloco."
+  }
+ },
+ "fgv-seplagniteroi-2024-appgg-ti-44": {
+  "regra": "TCP: HTTP, HTTPS, SSH, FTP, SMTP. UDP: DNS (consultas), DHCP, NTP, SNMP, TFTP.",
+  "certa": "HTTP (2) e HTTPS (2) usam TCP; NTP (1) e DHCP (1) usam UDP; SSH (2) usa TCP. Sequência 2-2-1-1-2.",
+  "alternativas": {
+   "A": "HTTP usa TCP, não UDP.",
+   "B": "HTTP usa TCP e NTP usa UDP.",
+   "C": "HTTPS e SSH usam TCP, e DHCP usa UDP.",
+   "E": "DHCP usa UDP e SSH usa TCP."
+  }
+ },
+ "fgv-seplagniteroi-2024-appgg-ti-45": {
+  "regra": "802.11ac (Wi-Fi 5): só 5 GHz, Gbps; alcance menor que o 802.11g (2,4 GHz). ax = Wi-Fi 6; be = Wi-Fi 7.",
+  "certa": "O 802.11ac opera só em 5 GHz e passa de 1 Gbps; por usar frequência mais alta, tem alcance menor que o 802.11g, de 2,4 GHz.",
+  "alternativas": {
+   "A": "11 Mbps é o 802.11b, uma das primeiras gerações.",
+   "B": "O 802.11ac é anterior ao 802.11ax (Wi-Fi 6), não evolução dele.",
+   "C": "6 GHz e Wi-Fi 7 são do 802.11be (e 6 GHz chega no 6E).",
+   "D": "O ac não opera em 2,4 GHz; dual-band é característica do 802.11n/ax."
+  }
+ },
+ "fgv-seplagniteroi-2024-appgg-ti-56": {
+  "regra": "Longas distâncias, várias lambdas (DWDM) e Tbps = fibra MONOmodo. Multimodo = curtas distâncias.",
+  "certa": "I correta: fibras são meios guiados de vidro/plástico, em vários tipos de cabo. II correta: cada tipo tem aplicação conforme sua capacidade. III falsa: longas distâncias com muitos comprimentos de onda e terabits usam fibra monomodo.",
+  "alternativas": {
+   "A": "A II também está correta.",
+   "C": "A III é falsa: o cenário exige monomodo.",
+   "D": "A III é falsa e a I é verdadeira.",
+   "E": "A III é falsa."
+  }
+ },
+ "fgv-seplagniteroi-2024-appgg-ti-73": {
+  "regra": "SNMP: gerente faz GET/SET para o agente na UDP 161 e recebe RESPONSE; TRAP/INFORM vão do agente ao gerente na UDP 162.",
+  "certa": "Para alterar um valor, o gerente envia SET ao agente na porta UDP 161, e o agente devolve RESPONSE confirmando a alteração.",
+  "alternativas": {
+   "A": "GET só lê valores, e TRAP não é confirmação de alteração.",
+   "B": "GET-BULK lê vários valores; não altera nada.",
+   "C": "Agente escuta na 161, não 162, e GET-NEXT não é resposta.",
+   "E": "TRAP é enviada pelo agente ao gerente, não o contrário."
+  }
+ },
+ "fgv-pbh-2023-apg-ciencia-computacao-45": {
+  "regra": "OFDM: divide o fluxo de bits em vários fluxos lentos, transmitidos em subportadoras ortogonais paralelas.",
+  "certa": "O OFDM divide os bits em vários fluxos de taxa menor, cada um enviado por um subcanal (subportadora) em paralelo.",
+  "alternativas": {
+   "B": "Trocar de portadora por sequência pseudoaleatória é FHSS.",
+   "C": "Não separa em canal de envio e canal de recepção.",
+   "D": "As subportadoras do OFDM são justamente ortogonais."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-sistemas-tarde-45": {
+  "regra": "OSI camada 5 (sessão) = estabelecer, gerenciar e encerrar sessões entre aplicações (diálogo, sincronização).",
+  "certa": "A camada de sessão controla o estabelecimento, a manutenção e o término do diálogo entre aplicações.",
+  "alternativas": {
+   "A": "Transmissão de bits brutos é a camada física.",
+   "B": "Conectividade e seleção de caminho é a camada de rede.",
+   "C": "Entrega entre processos é a camada de transporte.",
+   "E": "Conversão de dados e criptografia é a camada de apresentação."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-sistemas-tarde-46": {
+  "regra": "ICMP = mensagens de erro e diagnóstico (ping, traceroute); não transporta dados nem retransmite.",
+  "certa": "O ICMP serve para diagnóstico e para relatar erros na rede, como destino inalcançável e tempo excedido.",
+  "alternativas": {
+   "A": "Mídia em tempo real usa RTP sobre UDP.",
+   "B": "Retransmissão de pacotes perdidos é função do TCP.",
+   "C": "Alocação dinâmica de IP é feita pelo DHCP.",
+   "D": "Fragmentação e remontagem são funções do IP."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-sistemas-tarde-50": {
+  "regra": "WAN interliga LANs em grandes distâncias; LAN é local; WLAN suporta criptografia (WPA2/3); P2P dispensa servidor central.",
+  "certa": "WANs conectam redes menores, como LANs de diferentes locais, cidades ou países, cobrindo grandes áreas geográficas.",
+  "alternativas": {
+   "A": "Áreas extensas são cobertas por MAN/WAN; LAN é local.",
+   "B": "WAN não é exclusivamente sem fio; usa fibra, cobre, satélite etc.",
+   "C": "WLANs suportam criptografia (WPA2, WPA3).",
+   "D": "Em P2P os pares se comunicam diretamente, sem servidor central obrigatório."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-37": {
+  "regra": "CNAME = nome alternativo (apelido) que aponta para o nome canônico; MX = servidor de e-mail; NS = servidor de nomes.",
+  "certa": "Virgínia quer criar um nome alternativo que aponte para o seu nome já conhecido: isso é um registro CNAME (canonical name), que cria um apelido para outro nome.",
+  "alternativas": {
+   "A": "NS indica os servidores autoritativos de um domínio.",
+   "C": "MX indica o servidor de correio do domínio, não cria nome alternativo.",
+   "D": "SOA traz os dados de autoridade da zona.",
+   "E": "SRV localiza serviços (host e porta) de um protocolo."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-41": {
+  "regra": "Árvore geradora de menor soma de custos = spanning tree mínima (MST).",
+  "certa": "Entre todas as árvores geradoras, a de menor custo total (soma dos custos dos enlaces) é a árvore geradora mínima.",
+  "alternativas": {
+   "B": "Máxima seria a de maior custo total.",
+   "C": "Diâmetro mínimo trata do maior caminho entre nós, não da soma dos custos.",
+   "D": "Diâmetro máximo também não trata da soma de custos.",
+   "E": "Esse termo não define a árvore de custo mínimo."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-42": {
+  "regra": "BGP desempata nesta ordem: maior local-pref → menor AS-PATH → next-hop mais próximo (batata quente) → identificador BGP.",
+  "certa": "Empatados local-pref e AS-PATH, o critério seguinte é o roteamento batata quente: escolher a rota cujo next-hop tem o menor custo de caminho a partir do roteador.",
+  "alternativas": {
+   "A": "Com local-pref igual, vence o AS-PATH mais curto, não o mais longo.",
+   "B": "Vence o local-pref mais alto, não o mais baixo.",
+   "C": "O identificador BGP só é usado depois do critério de custo do next-hop.",
+   "E": "Com tudo empatado, decide-se pelo identificador BGP, não aleatoriamente."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-43": {
+  "regra": "CRC = código polinomial, aritmética módulo 2 (XOR); detecta rajadas ≤ r bits; checksum da Internet SOMA palavras de 16 bits.",
+  "certa": "O CRC trata a sequência de bits como polinômio com coeficientes 0 e 1, por isso também é chamado de código polinomial.",
+  "alternativas": {
+   "B": "Nenhuma técnica garante detectar sempre todos os erros.",
+   "C": "A probabilidade de detectar rajadas maiores é 1 − 0,5^r, não 2 − 0,5r.",
+   "D": "Na aritmética módulo 2, soma e subtração equivalem ao XOR, não ao OR.",
+   "E": "O checksum soma inteiros de k bits; não multiplica."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-44": {
+  "regra": "TCP: o servidor roda antes e tem um socket de boas-vindas (listen); para cada cliente cria um socket de conexão novo.",
+  "certa": "Como no UDP, o servidor TCP precisa estar em execução antes do contato do cliente e ter um socket especial (de boas-vindas) que acolhe o contato inicial de qualquer cliente.",
+  "alternativas": {
+   "A": "Ao ouvir a batida, o servidor cria um socket novo dedicado àquele cliente, não compartilhado.",
+   "B": "O socket TCP é identificado por IP e porta de origem e de destino, não só pela porta.",
+   "C": "Quem inicia a conexão é o cliente, especificando o socket de boas-vindas do servidor.",
+   "E": "O TCP garante entrega dos bytes na ordem em que foram enviados."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-45": {
+  "regra": "DNSSEC: prova de origem, distribuição de chave PÚBLICA, autenticação de transação; sem sigilo. Novos registros KEY, SIG e CERT.",
+  "certa": "Além de KEY e SIG, o DNSSEC admite o registro CERT, que pode armazenar certificados (X.509, por exemplo).",
+  "alternativas": {
+   "A": "DNSSEC não oferece sigilo: as informações do DNS são consideradas públicas.",
+   "C": "Distribui chaves públicas, não privadas.",
+   "D": "O algoritmo usado pelo SIG é o indicado no registro KEY, não em um registro \"ALG\".",
+   "E": "O agrupamento se chama RRSet, não \"RRreg\"."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-48": {
+  "regra": "SIP: texto (estilo HTTP); INVITE sobre TCP ou UDP; REGISTER = informar localização; OPTIONS = consultar capacidades.",
+  "certa": "Para iniciar a sessão, o chamador envia INVITE por uma conexão TCP ou por um pacote UDP.",
+  "alternativas": {
+   "B": "URLs SIP podem conter números de telefone reais.",
+   "C": "O SIP é protocolo de texto ASCII, não \"texto binário\".",
+   "D": "Localizar usuário fora de casa é função do REGISTER, não do OPTIONS.",
+   "E": "Consultar recursos de uma máquina é função do OPTIONS; REGISTER registra a localização."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-49": {
+  "regra": "Escolha a menor sub-rede que caiba hosts + gateway, dentro do bloco disponível: 5 IPs pedem /29 (6 hosts úteis).",
+  "certa": "A inteligência tem 4 máquinas em rede + gateway = 5 IPs. Um /29 dá 6 hosts. 172.16.14.248/29 está no bloco 172.16.0.0/20, vai de .248 a .255, e o gateway .249 é válido.",
+  "alternativas": {
+   "A": "/30 tem só 2 hosts úteis, e 172.16.14.1 nem pertence ao bloco 172.16.14.248/30.",
+   "C": "Um /24 tem 254 hosts: não cabem 255 notebooks mais o gateway.",
+   "D": "172.17.16.0 está fora do range disponível 172.16.0.0/20.",
+   "E": "TI tem 400 dispositivos; um /24 comporta só 254."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-infra-tarde-50": {
+  "regra": "DNSSEC: KEY = chave PÚBLICA; SIG = hash assinado dos registros pelo servidor de nível superior. TTL em segundos (86400 s = 1 dia).",
+  "certa": "Na abordagem do DNSSEC (como em Tanenbaum), o SIG traz o hash dos registros A e KEY assinado pelo servidor de nível superior, garantindo sua autenticidade.",
+  "alternativas": {
+   "A": "O registro KEY guarda a chave pública, não a privada.",
+   "B": "Registro A contém só IPv4; IPv6 vai no registro AAAA.",
+   "D": "TTL é em segundos: 86400 s equivalem a 1 dia, não 60 dias.",
+   "E": "86400 s equivalem a 24 horas, não 60 horas."
+  }
+ },
+ "fgv-dataprev-2024-ati-desenvolvimento-44": {
+  "regra": "Internet = pública; intranet = interna, só funcionários; extranet = intranet aberta de forma controlada a parceiros externos.",
+  "certa": "A extranet usa tecnologias da Internet para dar acesso controlado a informações da organização a usuários internos e a parceiros externos autorizados.",
+  "alternativas": {
+   "A": "Rede pública global é a Internet, não a intranet.",
+   "B": "Acesso só interno por funcionários descreve a intranet.",
+   "C": "Portal interno não é público para clientes e fornecedores.",
+   "D": "A Internet é pública; rede restrita da organização é a intranet."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-41": {
+  "regra": "HTTP, FTP, SMTP, DNS = camada de aplicação (OSI 7).",
+  "certa": "O HTTP é protocolo de aplicação usado por navegadores e servidores web, correspondendo à camada de aplicação do OSI.",
+  "alternativas": {
+   "B": "Enlace trata de quadros e MAC (Ethernet).",
+   "C": "Rede trata de endereçamento e roteamento (IP).",
+   "D": "Sessão gerencia diálogos, não é a camada do HTTP.",
+   "E": "Transporte é onde fica o TCP, que o HTTP usa."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-42": {
+  "regra": "Assinale a EXCEÇÃO: o AP conecta um BSS (suas estações) ao sistema de distribuição; SSID é só o nome da rede.",
+  "certa": "Pede-se a característica que NÃO vale. O ponto de acesso liga o BSS ao sistema de distribuição; SSID é um identificador (nome da rede), não algo a que o AP se conecta.",
+  "alternativas": {
+   "A": "Verdadeira: a estação precisa usar o mesmo SSID do AP para se associar.",
+   "B": "Verdadeira: no modo ad hoc as estações se comunicam diretamente.",
+   "C": "Verdadeira: estações são agrupadas em BSS.",
+   "D": "Verdadeira: o 802.11 permite mobilidade (roaming) das estações."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-43": {
+  "regra": "Sessão (OSI 5) = controle de diálogo e sincronização; transporte = fluxo fim a fim; enlace = linha sem erros; rede = rotas.",
+  "certa": "A camada de sessão oferece controle de diálogo (quem transmite quando) e sincronização (pontos de verificação para retomar transmissões).",
+  "alternativas": {
+   "A": "Rotas entre origem e destino são da camada de rede.",
+   "B": "Controle de fluxo fim a fim é típico da camada de transporte.",
+   "C": "Protocolos para os usuários (HTTP, SMTP) são da camada de aplicação.",
+   "E": "Transformar o canal em linha sem erros é função da camada de enlace."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-44": {
+  "regra": "RMON = monitoramento remoto com sondas que coletam estatísticas continuamente, permitindo gerência proativa. SNMP usa UDP 161/162.",
+  "certa": "O RMON coloca sondas que coletam e analisam o tráfego continuamente, permitindo detectar tendências e agir antes de falhas: gerenciamento proativo.",
+  "alternativas": {
+   "A": "SNMP usa UDP 161 (agente) e 162 (traps), não TCP 121.",
+   "B": "SNMP é protocolo de troca de informações; não diagnostica o problema.",
+   "D": "RMON não é restrito a redes \"baseadas em UDP\"; é extensão da MIB.",
+   "E": "Traps são enviadas espontaneamente pelo agente, sem solicitação do gerente."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-45": {
+  "regra": "IPv6: 128 bits, sem broadcast, autoconfiguração (SLAAC), anycast para o mais próximo de vários com o MESMO endereço, campo Hop Limit.",
+  "certa": "O campo Hop Limit do cabeçalho IPv6 limita quantos roteadores o pacote pode atravessar, como o TTL do IPv4.",
+  "alternativas": {
+   "A": "Endereços IPv6 têm 128 bits, não 64.",
+   "B": "IPv6 suporta autoconfiguração; não exige configuração manual.",
+   "C": "Anycast entrega a um de vários nós que compartilham o MESMO endereço.",
+   "D": "IPv6 não tem broadcast; usa multicast."
+  }
+ },
+ "fgv-dataprev-2024-ati-seguranca-46": {
+  "regra": "DHCP usa UDP (portas 67/68); IMAP, POP3, SMTP e SSH usam TCP.",
+  "certa": "O DHCP roda sobre UDP, pois o cliente ainda nem tem IP configurado e usa broadcast.",
+  "alternativas": {
+   "B": "IMAP usa TCP (143/993).",
+   "C": "POP3 usa TCP (110/995).",
+   "D": "SMTP usa TCP (25/587).",
+   "E": "SSH usa TCP (22)."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-54": {
+  "regra": "Hosts úteis = 2^n − 2. Para 30 hosts, /27 (255.255.255.224) dá exatamente 30.",
+  "certa": "Cada rede precisa de 30 endereços de host. O /27 tem 32 endereços e 30 utilizáveis, sem desperdício. Como as duas redes têm 30 hosts, ambas usam 255.255.255.224.",
+  "alternativas": {
+   "A": "/28 (.240) tem só 14 hosts; não atende uma das redes.",
+   "C": "/26 desperdiça endereços e /28 não comporta 30 hosts.",
+   "D": "/25 desperdiça e /29 (.248) tem só 6 hosts.",
+   "E": "/24 desperdiça muito e /30 tem só 2 hosts."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-58": {
+  "regra": "10GBASE: SR ≈ 300 m (multimodo), LR ≈ 10 km, ER ≈ 40 km (monomodo), CX4 e T = cobre.",
+  "certa": "Para segmentos acima de 15 km, o padrão de fibra adequado é o 10GBASE-ER, que alcança cerca de 40 km em fibra monomodo.",
+  "alternativas": {
+   "A": "SR alcança só centenas de metros em multimodo.",
+   "B": "LR alcança cerca de 10 km, menos que os 15 km exigidos.",
+   "D": "CX4 é cabo de cobre de cerca de 15 metros.",
+   "E": "10GBASE-T é par trançado de cobre, até 100 m."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-59": {
+  "regra": "Camada de sessão: coordenar o diálogo e gerenciar sessões. Conversão de formato = apresentação; segmentação = transporte; roteamento = rede.",
+  "certa": "A banca considerou D por citar coordenação do fluxo de dados entre os nós e gerenciamento de sessões, funções da camada de sessão. Note que criptografia é, classicamente, da camada de apresentação.",
+  "alternativas": {
+   "A": "Converter formato dos dados é função da camada de apresentação.",
+   "B": "Segmentação e controle de fluxo fim a fim são da camada de transporte.",
+   "C": "Detecção de erros por rompimento de cabo envolve enlace e física.",
+   "E": "Roteamento e fragmentação/remontagem são da camada de rede."
+  },
+  "confianca": "media"
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-60": {
+  "regra": "Stub resolver só pergunta; quem faz a busca recursiva pelos servidores DNS é o resolvedor local (recursivo).",
+  "certa": "A aplicação passa o nome ao stub, que consulta o resolvedor local; este faz a pesquisa recursiva (raiz, TLD, autoritativo). Se o IP correto não volta, a falha está no resolvedor local.",
+  "alternativas": {
+   "A": "O stub resolver apenas encaminha a pergunta; não faz a busca recursiva.",
+   "B": "gethostbyname é a chamada da aplicação que aciona o stub, e a aplicação já enviava corretamente.",
+   "C": "Servidores de nível superior respondem consultas iterativas, não fazem a recursão.",
+   "D": "Registrantes são donos de domínios, não resolvedores."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-69": {
+  "regra": "ECN no TCP: ECE avisa o transmissor para reduzir a taxa; CWR confirma a redução.",
+  "certa": "O bit ECE (ECN-Echo) é usado pelo receptor para avisar o transmissor de congestionamento sinalizado na rede, pedindo redução da velocidade.",
+  "alternativas": {
+   "A": "ACK indica que o campo de confirmação é válido.",
+   "B": "URG indica dados urgentes.",
+   "C": "PSH pede entrega imediata à aplicação.",
+   "D": "RST reinicia/aborta a conexão."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-72": {
+  "regra": "CSMA não persistente: canal ocupado → espera tempo aleatório e tenta de novo, sem ficar escutando. 1-persistente: escuta continuamente.",
+  "certa": "Transmitir se livre e, se ocupado, não continuar escutando mas aguardar um tempo aleatório antes de tentar de novo é o CSMA não persistente.",
+  "alternativas": {
+   "B": "No 1-persistente a estação fica escutando e transmite assim que o canal libera.",
+   "C": "No p-persistente transmite com probabilidade p em cada slot após o canal livre.",
+   "D": "CSMA/CD acrescenta detecção de colisão; a regra descrita é a não persistente.",
+   "E": "ALOHA transmite sem escutar o canal."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-75": {
+  "regra": "Ondas refratadas que chegam atrasadas ou fora de fase e cancelam o sinal = enfraquecimento (fading) por múltiplos caminhos.",
+  "certa": "Parte do sinal é refratada nas camadas baixas da atmosfera e chega atrasada ou fora de fase, cancelando o sinal direto: é o enfraquecimento por múltiplos caminhos.",
+  "alternativas": {
+   "A": "Perda no caminho é a atenuação natural com a distância.",
+   "B": "Óptica do espaço livre é transmissão por laser/luz, não o problema descrito.",
+   "C": "Modulação é a técnica de codificar dados no sinal.",
+   "D": "Multiplexação é compartilhar o meio entre vários sinais."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-76": {
+  "regra": "Ataque Kaminsky: inúmeras consultas e respostas forjadas adivinhando o ID para envenenar o cache DNS e dominar a zona inteira.",
+  "certa": "Enviar muitas consultas e respostas falsas fingindo ser o servidor de nível seguinte, tentando adivinhar o ID, envenenando o cache e atacando a zona inteira, é o ataque de Kaminsky.",
+  "alternativas": {
+   "B": "Spoofing de conexão forja origem de conexões, não envenena cache DNS de uma zona.",
+   "C": "Sequestro de conexão toma uma sessão TCP já estabelecida.",
+   "D": "Envenenamento de ARP atua na LAN (IP ↔ MAC), não no DNS.",
+   "E": "Canal lateral explora efeitos físicos (tempo, consumo), não respostas DNS forjadas."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-78": {
+  "regra": "Switch: cada porta é um domínio de colisão e pode ter velocidade própria. Hub/repetidor: um domínio de colisão único e velocidade única.",
+  "certa": "Antes, cada porta era um domínio de colisão e tinha velocidade própria: comportamento de switch. Depois, um único domínio de colisão e mesma velocidade em todas as portas: comportamento de hub/repetidor.",
+  "alternativas": {
+   "A": "Roteador não une domínios de colisão como descrito.",
+   "B": "O comportamento inicial descrito, com domínio de colisão por porta e velocidades distintas, é o típico do switch, não do roteador.",
+   "D": "Hub já tem um único domínio de colisão; não houve mudança.",
+   "E": "Switch tem domínio de colisão por porta, o oposto do estado final."
+  }
+ },
+ "fgv-mpu-2025-analista-suporte-infraestrutura-79": {
+  "regra": "802.11ac (Wi-Fi 5): canais de 80/160 MHz, 256-QAM, MU-MIMO até 8 fluxos, ~7 Gbps teóricos.",
+  "certa": "Canais de 80 e 160 MHz, 256-QAM, MU-MIMO com até 8 fluxos espaciais e limite teórico de cerca de 7 Gbps são as especificações do 802.11ac.",
+  "alternativas": {
+   "A": "802.11b chega a 11 Mbps.",
+   "B": "802.11g chega a 54 Mbps.",
+   "C": "802.11n usa canais de até 40 MHz, 64-QAM, até 600 Mbps.",
+   "E": "802.11ax usa 1024-QAM e OFDMA, chegando a cerca de 9,6 Gbps."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-31": {
+  "regra": "Converta octeto por octeto: 192 = 11000000, 168 = 10101000, 10 = 00001010, 50 = 00110010.",
+  "certa": "192 = 128+64; 168 = 128+32+8; 10 = 8+2; 50 = 32+16+2. Resultado: 11000000.10101000.00001010.00110010.",
+  "alternativas": {
+   "A": "11000010 é 194, não 192.",
+   "B": "11000010 é 194 e 10101010 é 170.",
+   "C": "00110011 é 51, não 50.",
+   "E": "10101010 é 170 e 00110011 é 51."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-43": {
+  "regra": "IPv6: 8 grupos × 4 dígitos hex × 4 bits = 128 bits.",
+  "certa": "Cada dígito hexadecimal vale 4 bits: 8 grupos × 4 dígitos × 4 bits = 128 bits.",
+  "alternativas": {
+   "B": "256 bits é o dobro do tamanho real.",
+   "C": "32 bits é o tamanho do IPv4.",
+   "D": "64 bits é só a metade (prefixo ou ID de interface).",
+   "E": "16 bits é o tamanho de cada grupo."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-46": {
+  "regra": "Roteador = camada 3; hub = camada 1; switch = camada 2.",
+  "certa": "Roteador decide por IP (camada 3), hub só repete sinal (camada 1) e switch encaminha por MAC (camada 2).",
+  "alternativas": {
+   "A": "Roteador é camada 3 e switch é camada 2.",
+   "B": "Roteador não é camada 1, hub não é 2 e switch não é 3.",
+   "C": "Hub não é camada 3 e switch não é camada 1.",
+   "D": "Hub é camada 1 e switch é camada 2."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-47": {
+  "regra": "TCP/IP: aplicação (= OSI 5, 6 e 7), transporte, internet e acesso à rede/enlace.",
+  "certa": "A camada de aplicação do TCP/IP engloba as camadas de sessão, apresentação e aplicação do OSI.",
+  "alternativas": {
+   "A": "Enlace corresponde às camadas física e de enlace do OSI.",
+   "B": "Transporte corresponde à camada 4 do OSI.",
+   "C": "Rede/Internet corresponde à camada 3 do OSI.",
+   "E": "Internet corresponde à camada de rede do OSI."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-51": {
+  "regra": "Ethernet = 10 Mbps; Fast Ethernet = 100 Mbps; Gigabit Ethernet = 1 Gbps.",
+  "certa": "Ethernet clássica opera a 10 Mbps, Fast Ethernet a 100 Mbps e Gigabit Ethernet a 1 Gbps.",
+  "alternativas": {
+   "A": "Desloca uma geração: 100 Mbps é Fast, e 10 Gbps não é Gigabit.",
+   "B": "Valores sem relação com os padrões.",
+   "D": "Valores das gerações posteriores (1, 10, 100 Gbps).",
+   "E": "Fast Ethernet não é 10 Gbps, nem Gigabit."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-52": {
+  "regra": "Estático = rotas manuais e fixas. Dinâmico = protocolo (RIP, OSPF, BGP) aprende e ajusta rotas automaticamente.",
+  "certa": "No roteamento estático o administrador configura as rotas manualmente; no dinâmico, protocolos de roteamento aprendem e atualizam as rotas sozinhos.",
+  "alternativas": {
+   "A": "Inverte: atualização automática é do dinâmico.",
+   "B": "Inverte: adaptação a mudanças é do dinâmico.",
+   "D": "Algoritmos avançados estão no dinâmico; o estático é configuração fixa.",
+   "E": "Inverte: estático serve a redes pequenas e estáveis; dinâmico, a grandes."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-53": {
+  "regra": "/29 = blocos de 8: o último endereço do bloco é broadcast e não pode ser gateway.",
+  "certa": "220.42.17.6/29 pertence ao bloco .0 a .7. O .7 é o endereço de broadcast da sub-rede, que não pode ser usado como gateway padrão.",
+  "alternativas": {
+   "A": ".6 é endereço de host válido no bloco .0–.7.",
+   "B": "O .7 está na mesma sub-rede; o problema é ser o broadcast.",
+   "D": "A falha está na própria configuração local, não no provedor.",
+   "E": "Nada indica defeito físico; é erro de endereçamento."
+  }
+ },
+ "fgv-alema-2023-analista-suporte-rede-55": {
+  "regra": "ARP: descobre o MAC a partir do IP, na mesma LAN.",
+  "certa": "O ARP traduz endereços IP em endereços MAC, permitindo entregar quadros a dispositivos na mesma rede local.",
+  "alternativas": {
+   "A": "Conexões seguras entre redes são função de VPN/IPsec.",
+   "B": "Gerenciar e otimizar tráfego é função de QoS, não do ARP.",
+   "C": "Compartilhar arquivos e impressoras é função de SMB/NFS.",
+   "E": "Proteger a rede contra ataques é função de firewall."
+  }
+ }
+}

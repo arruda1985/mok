@@ -1,0 +1,272 @@
+{
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-28": {
+    "regra": "OSCIP = pessoa jurídica privada SEM fins lucrativos com no mínimo 3 anos de funcionamento regular; sociedade comercial nunca.",
+    "certa": "A Lei 9.790/1999 (art. 1º) exige entidade sem fins lucrativos constituída e em funcionamento regular há pelo menos três anos. Só Charlie cumpre: Alfa tem seis meses e Beta é sociedade comercial, excluída pelo art. 2º.",
+    "alternativas": {
+      "A": "Alfa não tem 3 anos de funcionamento e Beta, sociedade comercial com fins lucrativos, não pode ser OSCIP.",
+      "B": "Beta é sociedade comercial; entidade com fins lucrativos não pode ser qualificada como OSCIP, mesmo com dez anos.",
+      "C": "Alfa funciona há só seis meses; a lei exige no mínimo três anos de funcionamento regular.",
+      "D": "Beta é a única que certamente não pode: sociedade comercial é expressamente excluída da qualificação."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-29": {
+    "regra": "LAI, art. 33 (entidade privada): advertência, multa, rescisão, suspensão/impedimento até 2 anos, inidoneidade. Não confunda com Lei Anticorrupção.",
+    "certa": "O art. 33 da Lei 12.527/2011 prevê, para entidade privada com vínculo com o poder público, a declaração de inidoneidade até a reabilitação perante a própria autoridade que aplicou a penalidade.",
+    "alternativas": {
+      "B": "Na LAI, a suspensão e o impedimento de contratar são por prazo não superior a 2 anos, não 4.",
+      "C": "Publicação extraordinária da decisão condenatória é sanção da Lei Anticorrupção (12.846/2013), não da LAI.",
+      "D": "Suspensão ou interdição parcial de atividades é sanção judicial da Lei Anticorrupção, não da LAI.",
+      "E": "Dissolução compulsória da pessoa jurídica é sanção judicial da Lei Anticorrupção, não da LAI."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-30": {
+    "regra": "Lei 13.303, art. 54: menor preço, MAIOR desconto, técnica e preço, melhor técnica, conteúdo artístico, maior oferta, maior retorno, melhor destinação.",
+    "certa": "Maior oferta de preço e melhor técnica estão no rol do art. 54 da Lei 13.303/2016; \"menor desconto\" não existe como critério (o critério é maior desconto). Por isso a exclusão está correta.",
+    "alternativas": {
+      "A": "Maior oferta de preço é critério expressamente admitido no art. 54 da Lei 13.303/2016.",
+      "B": "Melhor combinação de técnica e preço é critério expressamente admitido no art. 54 da Lei 13.303/2016.",
+      "C": "Maior oferta de preço é critério admitido; a exclusão feita na alternativa é falsa.",
+      "D": "Maior oferta de preço é critério admitido; a exclusão feita na alternativa é falsa."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-59": {
+    "regra": "LGPD: case cada situação com a base legal própria (art. 7º e 11); a pegadinha é trocar a hipótese.",
+    "certa": "Estudo por órgão de pesquisa, garantida a anonimização sempre que possível, é exatamente a hipótese do art. 7º, IV, da LGPD.",
+    "alternativas": {
+      "B": "Programa social instituído em lei se ampara na execução de políticas públicas (art. 7º, III), não na proteção da vida.",
+      "C": "Dado sensível não admite legítimo interesse; o caso se ampara na proteção da vida ou tutela da saúde (art. 11).",
+      "D": "Cumprir obrigação prevista em lei é a hipótese de obrigação legal (art. 7º, II), não execução de contrato.",
+      "E": "Análise de risco de crédito se ampara na proteção do crédito (art. 7º, X), não na tutela da saúde."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-51": {
+    "regra": "Dupla garantia (STF, Tema 940): vítima processa o Estado (objetiva); o agente só responde em regresso, com dolo ou culpa (subjetiva).",
+    "certa": "Pelo art. 37, §6º, da CF e Tema 940 do STF, Ana deve acionar o Estado. João não pode ser réu direto; responde só em ação regressiva, e sua responsabilidade depende de dolo ou culpa.",
+    "alternativas": {
+      "A": "O agente não pode ser demandado diretamente, e sua responsabilidade é subjetiva, não objetiva.",
+      "B": "A responsabilidade de João é subjetiva, mas ele não pode ser demandado diretamente pela vítima.",
+      "C": "Em regresso a responsabilidade do agente é subjetiva (dolo ou culpa), não objetiva.",
+      "E": "Não cabe litisconsórcio com o agente; ele só responde em regresso e de forma subjetiva."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-52": {
+    "regra": "TCE fiscaliza quem gere recursos do próprio Estado; ente federal vai ao TCU; OAB não se sujeita a Tribunal de Contas.",
+    "certa": "Fundação estadual, Ministério Público estadual e Secretário ordenador de despesas lidam com recursos do Estado do Piauí, logo sujeitos ao TCE-PI. Empresa pública federal é controlada pelo TCU, e o STF afastou a OAB do controle das Cortes de Contas.",
+    "alternativas": {
+      "A": "Empresa pública federal é fiscalizada pelo TCU, não pelo TCE, ainda que sediada no Piauí.",
+      "B": "Nem a empresa pública federal (TCU) nem a OAB (STF afastou controle) se sujeitam ao TCE-PI.",
+      "D": "Inclui a empresa pública federal, que é do TCU, e omite o Secretário ordenador de despesas.",
+      "E": "Inclui a empresa federal e a OAB, que não se sujeitam ao TCE-PI, e omite o Secretário."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-53": {
+    "regra": "Lei 13.019: com repasse, proposta da Administração = termo de colaboração; proposta da OSC = termo de fomento; sem repasse = acordo de cooperação.",
+    "certa": "A iniciativa é do Município, que define o programa e transfere recursos às OSCs. Plano proposto pela Administração com transferência de recursos é termo de colaboração (art. 2º, VII, da Lei 13.019/2014).",
+    "alternativas": {
+      "B": "Termo de fomento é usado quando a proposta parte da própria organização da sociedade civil, não da Administração.",
+      "C": "\"Termo de pactuação\" não é instrumento previsto na Lei 13.019/2014.",
+      "D": "\"Acordo de finanças\" não existe na Lei 13.019/2014.",
+      "E": "\"Acordo de divulgação\" não existe; sem repasse de recursos seria acordo de cooperação."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-54": {
+    "regra": "Solução inovadora a definir com licitantes = diálogo competitivo; preços para compras futuras = registro de preços; contratação simultânea de vários = credenciamento.",
+    "certa": "I: inovação tecnológica com soluções definidas durante o certame é diálogo competitivo (art. 32). II: registro formal de preços para contratações futuras é SRP. III: chamamento para contratar vários simultaneamente em condições padronizadas é credenciamento (art. 79).",
+    "alternativas": {
+      "A": "Concurso escolhe trabalho técnico/artístico com prêmio; pregão não registra preços; diálogo competitivo não serve para chamamento simultâneo.",
+      "B": "Pré-qualificação apenas habilita previamente; o item I pede diálogo competitivo e o III, credenciamento.",
+      "C": "O item III (contratação simultânea e padronizada) é credenciamento, não pregão.",
+      "D": "A ordem está trocada: I é diálogo competitivo, II é registro de preços e III é credenciamento."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-55": {
+    "regra": "LINDB, art. 20, parágrafo único: motivação deve mostrar necessidade e adequação da medida, inclusive diante das alternativas possíveis.",
+    "certa": "A alternativa reproduz o parágrafo único do art. 20 da LINDB: a motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação, inclusive em face das possíveis alternativas.",
+    "alternativas": {
+      "A": "O art. 20 proíbe decidir com base em valores jurídicos abstratos sem considerar as consequências práticas.",
+      "C": "O art. 22 manda considerar as dificuldades do gestor \"sem prejuízo dos direitos dos administrados\".",
+      "D": "O art. 21 exige indicar as consequências jurídicas E administrativas da invalidação.",
+      "E": "O art. 23 exige regime de transição quando indispensável, inclusive na esfera administrativa e controladora."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-50": {
+    "regra": "LGPD: quem decide sobre o tratamento = controlador; quem executa em nome dele = operador; encarregado = canal de comunicação.",
+    "certa": "A SisPesSoft foi contratada para desenvolver o software conforme as decisões do TCE-SP. Quem trata dados em nome do controlador é operador (art. 5º, VII, da LGPD).",
+    "alternativas": {
+      "B": "Controlador é quem toma as decisões sobre o tratamento; aqui é o próprio TCE-SP, não a contratada.",
+      "C": "Encarregado é o canal de comunicação entre controlador, titulares e ANPD, não quem desenvolve o sistema.",
+      "D": "Órgão de pesquisa realiza estudos e pesquisa; não é o caso de empresa contratada para desenvolver software.",
+      "E": "Autoridade nacional é a ANPD, órgão público fiscalizador, não uma empresa contratada."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-49": {
+    "regra": "PPP vedada se valor < R$ 10 milhões, prazo < 5 anos ou objeto único mão de obra, equipamentos ou obra; prazo máximo 35 anos.",
+    "certa": "A Lei 11.079/2004 admite prazo de vigência entre 5 e 35 anos, compatível com a amortização dos investimentos (art. 5º, I). Trinta anos está dentro desse limite.",
+    "alternativas": {
+      "A": "O art. 2º, §4º, III, veda PPP cujo objeto único seja o fornecimento de mão de obra.",
+      "B": "O art. 2º, §4º, III, veda PPP cujo objeto único seja fornecimento e instalação de equipamentos.",
+      "C": "O art. 2º, §4º, III, veda PPP cujo objeto único seja a execução de obra pública.",
+      "D": "O valor mínimo do contrato de PPP é R$ 10 milhões; um milhão está abaixo do piso."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-50": {
+    "regra": "Enriquecimento ilícito (art. 9º LIA): suspensão de direitos políticos e proibição de contratar até 14 anos; particular que concorre dolosamente também responde.",
+    "certa": "Receber propina é enriquecimento ilícito (art. 9º). O primo concorreu dolosamente, respondendo como terceiro (art. 3º). O art. 12, I, prevê suspensão dos direitos políticos até 14 anos para ambos.",
+    "alternativas": {
+      "B": "João também responde, e no art. 9º a suspensão dos direitos políticos vai até 14 anos, não 8.",
+      "C": "Particular que induz ou concorre dolosamente para o ato responde por improbidade (art. 3º da LIA).",
+      "D": "José também comete improbidade, e a multa no art. 9º equivale ao valor do acréscimo, não ao triplo.",
+      "E": "No enriquecimento ilícito a proibição de contratar com o poder público vai até 14 anos, não 8."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-51": {
+    "regra": "Lei 14.133, art. 8º, §2º: em bens/serviços especiais, agente de contratação pode virar comissão de no mínimo 3 membros, com responsabilidade solidária.",
+    "certa": "Como o objeto envolve serviços especiais, o art. 8º, §2º, permite substituir o agente por comissão de contratação de pelo menos três membros, que respondem solidariamente, salvo quem registrar divergência fundamentada em ata.",
+    "alternativas": {
+      "A": "A lei prevê comissão de contratação para bens e serviços especiais e permite equipe de apoio ao agente.",
+      "B": "A lei não fixa equipe de apoio com cinco membros; a exceção por indução a erro não torna a equipe obrigatória.",
+      "C": "Há previsão legal de comissão de contratação (art. 8º, §2º) para bens e serviços especiais.",
+      "D": "O agente pode ser substituído por comissão, e a solidariedade é dos membros da comissão, não do agente com auxiliar."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-52": {
+    "regra": "Supervisão ministerial = tutela = controle finalístico: entre pessoas jurídicas diferentes, sem hierarquia, só nos limites da lei.",
+    "certa": "A tutela administrativa, exercida pela Administração direta sobre entidades da indireta, é também chamada de controle finalístico, porque verifica o cumprimento das finalidades fixadas em lei.",
+    "alternativas": {
+      "B": "Supervisão ministerial ocorre entre pessoas jurídicas distintas (direta sobre indireta); na mesma pessoa jurídica há controle hierárquico.",
+      "C": "Não há hierarquia entre a Administração direta e a entidade vinculada; há só vinculação.",
+      "D": "Tutela não decorre do poder de polícia, que incide sobre particulares, e sim da lei que cria a vinculação.",
+      "E": "A tutela depende de lei e ocorre entre entes distintos, não dentro de uma mesma entidade."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-53": {
+    "regra": "Lei 9.784: delegação é revogável e vale de colegiado para presidente; não se delegam atos normativos, recursos e competência exclusiva (\"CE-NO-RE\").",
+    "certa": "O art. 12, parágrafo único, da Lei 9.784/1999 manda aplicar a regra de delegação também à delegação de competência dos órgãos colegiados aos respectivos presidentes.",
+    "alternativas": {
+      "A": "O ato de delegação é revogável a qualquer tempo pela autoridade delegante (art. 14, §2º).",
+      "B": "Edição de atos de caráter normativo não pode ser delegada (art. 13, I).",
+      "C": "Decisão de recursos administrativos não pode ser delegada (art. 13, II).",
+      "E": "Matérias de competência exclusiva do órgão ou autoridade não podem ser delegadas (art. 13, III)."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-54": {
+    "regra": "Lei 14.133, art. 169: 1ª linha = agentes e gestores; 2ª = jurídico e controle interno do órgão; 3ª = controle central e TC.",
+    "certa": "As três linhas de defesa descritas reproduzem fielmente os incisos I, II e III do art. 169 da Lei 14.133/2021. Todas estão corretas.",
+    "alternativas": {
+      "A": "As linhas II e III também estão corretamente descritas no art. 169.",
+      "B": "As linhas I e II também estão corretamente descritas no art. 169.",
+      "C": "A terceira linha (controle interno central e tribunal de contas) também está correta.",
+      "D": "A segunda linha (assessoria jurídica e controle interno do órgão) também está correta."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-26": {
+    "regra": "Conselho de usuários (Lei 13.460, art. 18): acompanha, avalia, propõe melhorias, contribui com diretrizes e avalia o ouvidor; não pede serviço por usuário.",
+    "certa": "Acompanhar a prestação dos serviços e contribuir na definição de diretrizes para o adequado atendimento ao usuário são atribuições listadas no art. 18 da Lei 13.460/2017.",
+    "alternativas": {
+      "A": "Solicitar serviços em nome de usuários não é atribuição do conselho de usuários.",
+      "C": "Solicitar serviços em nome de usuários com solicitação inviabilizada não consta entre as atribuições do conselho.",
+      "D": "A segunda parte (solicitar serviços em nome de usuários) não é atribuição legal do conselho.",
+      "E": "Nenhuma das duas é atribuição do conselho; a composição é definida em regulamento, não pelo próprio conselho."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-27": {
+    "regra": "Recurso à CGU (LAI, art. 16) só vale para negativa no Poder Executivo FEDERAL; cuidado com alternativas que incluem estados e municípios.",
+    "certa": "O art. 16 da LAI permite recorrer à CGU quando órgão do Executivo federal nega informação não sigilosa ou nega informação sigilosa sem indicar a autoridade classificadora, entre outras hipóteses.",
+    "alternativas": {
+      "A": "Não é exclusivo de prazos, e a CGU só aprecia recursos contra órgãos do Executivo federal.",
+      "B": "Inclui Executivo estadual e municipal; o recurso à CGU é restrito ao Executivo federal.",
+      "C": "Não é exclusivo; também cabe por sigilosa sem autoridade classificadora, classificação irregular e prazos descumpridos.",
+      "D": "Não é exclusivo; o art. 16 prevê outras hipóteses além da inobservância dos procedimentos de classificação."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-40": {
+    "regra": "STF Tema 1199: fim da improbidade culposa NÃO retroage sobre coisa julgada nem execução de penas; vale só para processos sem trânsito.",
+    "certa": "João foi condenado com trânsito em julgado em 2020. O STF (Tema 1199) decidiu que a revogação da modalidade culposa pela Lei 14.230/2021 é irretroativa e não atinge a coisa julgada nem a execução das penas.",
+    "alternativas": {
+      "A": "Após a Lei 14.230/2021 nenhum ato de improbidade é culposo; o art. 10 também exige dolo.",
+      "C": "O STF negou retroatividade sobre condenações transitadas em julgado, que é o caso de João.",
+      "D": "Para processos em andamento sem trânsito em julgado a nova lei se aplica; o erro é estender a irretroatividade a eles.",
+      "E": "O STF não aplicou in dubio pro reo para desfazer coisa julgada; a tese de João não prospera."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-41": {
+    "regra": "Delegação pode ser horizontal (sem subordinação); avocação é sempre vertical, de órgão hierarquicamente inferior, e temporária.",
+    "certa": "A Lei 9.784/1999 permite delegar a órgãos não subordinados (art. 12) e só permite avocar competência de órgão hierarquicamente inferior, temporariamente (art. 15). Logo, a verticalidade é necessária apenas na avocação.",
+    "alternativas": {
+      "A": "A competência pode ser delegada, salvo nas vedações legais (art. 12 da Lei 9.784/1999).",
+      "B": "A competência é irrenunciável (art. 11); delegação e avocação não são renúncia.",
+      "C": "O ato de delegação deve especificar as matérias e poderes transferidos; delegação genérica não é admitida.",
+      "D": "Atos normativos, recursos administrativos e competência exclusiva são justamente o que não se pode delegar."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-42": {
+    "regra": "STF, Tema 532: lei pode delegar consentimento, fiscalização e sanção a estatal majoritariamente pública, de serviço próprio do Estado, sem concorrência.",
+    "certa": "Beta preenche os requisitos do STF (RE 633.782): capital majoritariamente público, serviço público próprio do Estado e regime não concorrencial. Por lei, pode receber consentimento, fiscalização e sanção, inclusive multas de trânsito.",
+    "alternativas": {
+      "B": "A ordem de polícia (função legislativa) é indelegável, e não serve qualquer entidade, só as que cumprem os requisitos.",
+      "C": "O STF admite delegar três fases do ciclo (consentimento, fiscalização, sanção) a estatal que cumpra os requisitos.",
+      "D": "O STF admitiu exatamente essas três fases para estatal com o perfil de Beta.",
+      "E": "A delegação é feita por lei, e a fase de ordem de polícia nunca pode ser delegada."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-43": {
+    "regra": "LINDB, art. 30: regulamentos, súmulas administrativas e respostas a consultas VINCULAM o órgão a que se destinam até ulterior revisão.",
+    "certa": "O parágrafo único do art. 30 da LINDB dá caráter vinculante a esses instrumentos em relação ao órgão ou entidade a que se destinam, até ulterior revisão.",
+    "alternativas": {
+      "B": "Os instrumentos são vinculantes, não meras recomendações, e não há prazo de 5 anos.",
+      "C": "O art. 27 permite impor compensação por benefícios indevidos ou prejuízos anormais ou injustos.",
+      "D": "O art. 29 permite (e estimula) consulta pública prévia à edição de atos normativos.",
+      "E": "O art. 24 manda considerar as orientações da época e veda invalidar situações plenamente constituídas por mudança posterior."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-44": {
+    "regra": "Pós-EC 103/2019: União = 62 (mulher) e 65 (homem); estados, DF e municípios fixam idade por emenda à Constituição/Lei Orgânica.",
+    "certa": "O art. 40, §1º, III, da CF, com redação da EC 103/2019, fixa 62/65 anos no âmbito da União e remete aos demais entes a idade mínima por emenda às Constituições e Leis Orgânicas.",
+    "alternativas": {
+      "A": "A compulsória ocorre aos 70 anos ou aos 75, na forma de lei complementar; não é \"necessariamente\" aos 70.",
+      "B": "A aposentadoria por incapacidade exige servidor INsuscetível de readaptação, não suscetível.",
+      "C": "Reproduz regra anterior à EC 103/2019 (65 homem e 60 mulher na redação antiga), não o texto atual.",
+      "D": "Reproduz regra revogada pela EC 103/2019 (60/35 e 55/30); nem os números conferem com o texto antigo."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-45": {
+    "regra": "Assinale a EXCEÇÃO. LGPD, art. 7º, VIII: tutela da saúde EXCLUSIVAMENTE em procedimento por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+    "certa": "A opção D troca \"exclusivamente\" por \"sem exclusivamente\" e fala em saúde \"em sentido amplo\". A LGPD restringe essa base a procedimentos feitos por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+    "alternativas": {
+      "A": "Proteção da vida ou incolumidade física é hipótese do art. 7º, VII; não é a exceção.",
+      "B": "Cumprimento de obrigação legal ou regulatória é hipótese do art. 7º, II; não é a exceção.",
+      "C": "Estudos por órgão de pesquisa com anonimização é hipótese do art. 7º, IV; não é a exceção.",
+      "E": "Execução de contrato a pedido do titular é hipótese do art. 7º, V; não é a exceção."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-52": {
+    "regra": "Assinale a EXCEÇÃO. LAI, art. 3º: divulgar informações de interesse público INDEPENDENTEMENTE de solicitação (transparência ativa).",
+    "certa": "O art. 3º, II, da LAI manda divulgar informações de interesse público independentemente de solicitações. Condicionar a divulgação ao pedido contraria a diretriz, por isso E é a exceção.",
+    "alternativas": {
+      "A": "Desenvolvimento do controle social é diretriz do art. 3º, V; não é a exceção.",
+      "B": "Publicidade como regra e sigilo como exceção é diretriz do art. 3º, I; não é a exceção.",
+      "C": "Fomento à cultura de transparência é diretriz do art. 3º, IV; não é a exceção.",
+      "D": "Uso de meios viabilizados pela tecnologia da informação é diretriz do art. 3º, III; não é a exceção."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-53": {
+    "regra": "LAI, art. 33, §1º: advertência, rescisão e suspensão/impedimento podem ser aplicadas junto com MULTA.",
+    "certa": "O §1º do art. 33 da LAI diz que as sanções de advertência, rescisão do vínculo e suspensão/impedimento podem ser aplicadas juntamente com a multa (inciso II).",
+    "alternativas": {
+      "B": "Reclusão é pena criminal; a LAI prevê sanções administrativas.",
+      "C": "Suspensão temporária é sanção autônoma da LAI; a lei diz que é ela que pode ser cumulada com multa, não o inverso.",
+      "D": "Impedimento de contratar integra a mesma sanção do inciso IV; a cumulação prevista no §1º é com a multa.",
+      "E": "Inidoneidade não está entre as sanções que o §1º manda aplicar juntamente; a cumulação prevista é com multa."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-60": {
+    "regra": "Origem racial/étnica e convicção religiosa são dados sensíveis; dados de crianças/adolescentes exigem melhor interesse; transparência não autoriza expor.",
+    "certa": "O pedido envolve dados sensíveis (origem racial, religião, art. 5º, II, da LGPD) de alunos, muitos menores. Divulgá-los ao público viola os princípios da necessidade e da não discriminação (art. 6º).",
+    "alternativas": {
+      "A": "Dados pessoais de alunos não são públicos; a LAI e a LGPD protegem informações pessoais.",
+      "B": "Maioridade não autoriza a exposição; dados sensíveis continuam protegidos para qualquer titular.",
+      "C": "Não há exceção da LGPD para esse caso; o tratamento por órgão público segue a lei.",
+      "E": "Banco de dados público não torna públicas informações pessoais; a LAI restringe acesso a elas (art. 31)."
+    }
+  }
+}

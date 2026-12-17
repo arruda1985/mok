@@ -1,0 +1,239 @@
+{
+  "bcb2024-ti-113": [
+    {"p": "Para que serve o sharding em bancos de dados?", "o": ["Distribuir dados entre nós e escalar horizontalmente", "Replicar todos os dados em cada nó", "Normalizar tabelas até a 3FN", "Compactar dados para reduzir espaço"], "porque": "Cada shard guarda parte dos dados; cada nó atende só parte das requisições."}
+  ],
+  "bcb2024-ti-114": [
+    {"p": "Quantas subconsultas um único SELECT pode conter?", "o": ["Várias, inclusive aninhadas", "No máximo uma", "Uma no WHERE e nenhuma no FROM", "Apenas uma por cláusula, sem aninhar"], "porque": "Subqueries cabem no SELECT, FROM, WHERE e HAVING, e podem ficar dentro de outras."}
+  ],
+  "bcb2024-ti-115": [
+    {"p": "O que a 3FN elimina em relação à 2FN?", "o": ["Dependências transitivas", "Dependências multivaloradas", "Grupos repetidos", "Dependências parciais da chave"], "porque": "3FN: não chave não depende de não chave. Multivalorada é 4FN; grupos repetidos, 1FN."}
+  ],
+  "bcb2024-ti-116": [
+    {"p": "Por que deadlock não é preocupação central em data warehouse?", "o": ["Cargas em lote e uso quase só leitura", "DW não usa bloqueios de forma alguma", "DW tem mais transações concorrentes que OLTP", "DW só roda em um único usuário"], "porque": "Carga periódica via ETL e consultas; poucas escritas concorrentes disputando bloqueios, ao contrário do OLTP."}
+  ],
+  "fgv-tcego-2024-analista-ti-70": [
+    {"p": "Ao revogar só UPDATE de quem tinha SELECT e UPDATE WITH GRANT OPTION, o que resta?", "o": ["SELECT, ainda com direito de repassar", "Nenhum privilégio", "SELECT, mas sem GRANT OPTION", "UPDATE sem GRANT OPTION"], "porque": "REVOKE retira só o privilégio citado; os demais continuam como foram concedidos."}
+  ],
+  "fgv-tcego-2024-analista-ti-89": [
+    {"p": "Em qual etapa do ETL os dados são limpos, filtrados e agregados?", "o": ["Transformação (T)", "Extração (E)", "Carga (L)", "Apresentação ao usuário"], "porque": "E extrai das fontes, T aplica regras de negócio, L carrega no destino."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-56": [
+    {"p": "Como filtrar as linhas cujo valor é o máximo da tabela?", "o": ["WHERE x = (SELECT MAX(x) FROM t)", "WHERE x = MAX(x)", "WHERE MAX(x) > 0", "HAVING x > 0 sem GROUP BY"], "porque": "Agregação não pode no WHERE; use subconsulta escalar, que ainda traz os empates."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-57": [
+    {"p": "Qual padrão SQL obtém o máximo de cada grupo, incluindo empates?", "o": ["NOT EXISTS de linha do grupo com valor maior", "EXISTS de linha do grupo com valor maior", "EXISTS da própria linha no grupo", "OR entre mesmo grupo e valor maior"], "porque": "Se não existe ninguém maior no mesmo grupo, a linha é o máximo daquele grupo."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-58": [
+    {"p": "O que é exigido de uma subconsulta usada no FROM (tabela derivada)?", "o": ["Ficar entre parênteses e receber um alias", "Ter obrigatoriamente GROUP BY", "Usar ORDER BY interno", "Retornar só uma coluna"], "porque": "Tabela derivada: (SELECT ...) alias. DISTINCT evita multiplicar linhas na junção."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-59": [
+    {"p": "Como inserir as combinações ano/mês que faltam numa tabela?", "o": ["Produto cartesiano anos x meses com NOT EXISTS", "NOT EXISTS sobre os pares já existentes", "SELECT nos pares da própria tabela", "DELETE seguido de INSERT das mesmas linhas"], "porque": "Gere todos os pares possíveis e filtre os ausentes; partir das linhas existentes nunca gera os faltantes."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-60": [
+    {"p": "Qual é a condição para uma relação estar na BCNF?", "o": ["Todo determinante é superchave", "Toda coluna UNIQUE é chave estrangeira", "Não há dependências multivaloradas", "Não há grupos repetidos"], "porque": "BCNF é mais forte que 3FN: qualquer X → Y não trivial exige X superchave."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-62": [
+    {"p": "Em SQL, qual o resultado de NOT (x = NULL)?", "o": ["UNKNOWN", "TRUE", "FALSE", "NULL convertido em 0"], "porque": "Comparação com NULL dá UNKNOWN, e negar UNKNOWN continua UNKNOWN."},
+    {"p": "Como CASE WHEN trata uma condição UNKNOWN?", "o": ["Como falsa, indo para o próximo ramo", "Como verdadeira", "Gera erro de execução", "Retorna sempre NULL no CASE inteiro"], "porque": "Só TRUE ativa o ramo; UNKNOWN cai no ELSE, como no WHERE."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-67": [
+    {"p": "O que é o plano de consulta (query plan)?", "o": ["Sequência de operações escolhida, com custo estimado", "Monitoramento da consulta em execução", "Lista de índices e chaves disponíveis", "Estatísticas de tabelas do catálogo"], "porque": "O otimizador define acessos, junções e ordenações antes de executar, estimando custo."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-68": [
+    {"p": "Como se compara data warehouse e data lake quanto ao esquema?", "o": ["DW: schema-on-write; data lake: schema-on-read", "DW: schema-on-read; data lake: schema-on-write", "Ambos exigem esquema antes da carga", "Nenhum dos dois usa esquema"], "porque": "DW define estrutura antes; data lake guarda dados brutos variados e estrutura na leitura."},
+    {"p": "Data lake costuma usar qual abordagem de integração?", "o": ["ELT, sobre armazenamento de objetos", "ETL, sempre dentro de um SGBD", "Apenas replicação síncrona", "OLTP normalizado"], "porque": "Data lake carrega bruto em arquivos/objetos e transforma depois; não necessariamente SGBD."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-69": [
+    {"p": "Qual a complexidade da inserção numa árvore B?", "o": ["O(log n)", "O(n)", "O(n²)", "O(1)"], "porque": "Árvore B é balanceada, folhas no mesmo nível; inserir percorre só a altura."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-70": [
+    {"p": "Qual a ordem dos níveis de modelagem de dados?", "o": ["Conceitual, lógico, físico", "Funcional, lógico, físico", "Lógico, conceitual, físico", "Conceitual, funcional, físico"], "porque": "Do independente de tecnologia (MER) às tabelas e depois ao SGBD. 'Funcional' não é nível."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-36": [
+    {"p": "Mínimo por grupo via subconsulta correlacionada com '=' retorna quantas linhas por grupo?", "o": ["Ao menos uma, mais se houver empates", "Exatamente uma sempre", "Nenhuma, se houver empate", "Todas as linhas do grupo"], "porque": "Todas as linhas iguais ao mínimo passam no filtro; empates geram linhas extras."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-37": [
+    {"p": "SELECT AVG(v) FROM t GROUP BY mes, com 12 meses distintos, retorna o quê?", "o": ["12 linhas com uma coluna", "1 linha com uma coluna", "12 linhas com duas colunas", "Erro, pois mes não está no SELECT"], "porque": "GROUP BY gera uma linha por grupo; só aparecem as colunas listadas no SELECT."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-38": [
+    {"p": "Pode-se misturar MIN(col) com colunas comuns no SELECT sem GROUP BY?", "o": ["Não; use subconsulta escalar com FROM", "Sim, sempre", "Sim, se houver ORDER BY", "Só em subconsultas sem FROM"], "porque": "Agregação sem GROUP BY colapsa em uma linha; para cada linha, use (SELECT MIN(col) FROM t)."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-39": [
+    {"p": "Como apagar só as cópias de linhas totalmente idênticas?", "o": ["Criar identificador e apagar as de id maior", "DELETE ... EXCEPT ONE", "DELETE com EXISTS de linha idêntica, sem id", "DELETE DISTINCT"], "porque": "Sem identificador as cópias são indistinguíveis; EXISTS apagaria o grupo inteiro."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-40": [
+    {"p": "Uma coluna UNIQUE que não determina as demais pode coexistir com BCNF?", "o": ["Não; ela deve determinar a linha toda", "Sim, UNIQUE dispensa dependências", "Sim, desde que não seja nula", "Só se for chave estrangeira"], "porque": "UNIQUE implica chave candidata, logo deve determinar todos os atributos para o esquema ser coerente."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-41": [
+    {"p": "Qual é o jeito correto de testar se uma coluna é nula?", "o": ["col IS NULL", "col = NULL", "col <> NULL", "NOT col = NULL"], "porque": "Comparar com NULL dá UNKNOWN e o WHERE descarta a linha."},
+    {"p": "Qual o resultado de TRUE OR UNKNOWN?", "o": ["TRUE", "UNKNOWN", "FALSE", "NULL"], "porque": "OR basta um verdadeiro; já FALSE OR UNKNOWN resulta UNKNOWN."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-42": [
+    {"p": "Quais são técnicas típicas de mineração de dados?", "o": ["Associação, agrupamento e regressão", "Extração, transformação e carga", "Limpeza e apresentação", "Carga e indexação"], "porque": "Mineração descobre padrões; ETL e limpeza são preparação dos dados."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-43": [
+    {"p": "No SQL Server, qual banco de sistema é recriado a cada inicialização?", "o": ["tempdb", "master", "model", "msdb"], "porque": "tempdb nasce do model a cada start; model é obrigatório e master precisa de backup."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-44": [
+    {"p": "No SQL Server, onde listar tabelas de usuário e sua data de alteração?", "o": ["sys.tables, type = 'U', modify_date", "DICTIONARY", "model.information", "view.tables, type = 'USER'"], "porque": "sys.tables é visão de catálogo; DICTIONARY é do Oracle."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-45": [
+    {"p": "Quais três medidas o estimator do otimizador Oracle calcula?", "o": ["Seletividade, cardinalidade e custo", "Junção, projeção e seleção", "Memória, índices e partições", "Índices, junções e tamanho"], "porque": "Seletividade é fração de linhas, cardinalidade o número delas, custo os recursos."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-46": [
+    {"p": "Qual protocolo garante commit atômico de transação distribuída?", "o": ["Two-Phase Commit (2PC)", "Two-Phase Locking (2PL)", "Memória compartilhada entre nós", "Timestamp ordering"], "porque": "2PC: todos confirmam ou todos abortam. 2PL trata concorrência e serializabilidade."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-47": [
+    {"p": "No Oracle, o que ADMIN_OPTION => FALSE faz ao conceder privilégio de sistema?", "o": ["Impede o usuário de repassá-lo", "Revoga o privilégio", "Concede ao banco inteiro", "Dá privilégio de administrador"], "porque": "O privilégio é concedido, mas sem direito de concedê-lo a outros."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-48": [
+    {"p": "O que faz 'pg_dump banco > saida.sql'?", "o": ["Backup lógico em script SQL", "Restaura o banco a partir do arquivo", "Gera o log de transações (WAL)", "Monitora o desempenho de comandos"], "porque": "pg_dump gera comandos que recriam o banco; restaurar é psql ou pg_restore."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-49": [
+    {"p": "Numa árvore B de grau mínimo g, quantas chaves tem no mínimo um nó não raiz?", "o": ["g − 1", "3, fixo", "2g − 1", "g + 1"], "porque": "Mínimo g − 1 e máximo 2g − 1 chaves; a raiz é exceção ao mínimo."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-25": [
+    {"p": "No modelo de Kimball, onde fica o contexto quem, o quê, onde e quando?", "o": ["Nas tabelas de dimensão", "Na tabela fato", "Na área de staging", "Nos metadados de ETL"], "porque": "Fato guarda métricas numéricas; dimensões descrevem o contexto do evento."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-30": [
+    {"p": "No Oracle, qual memória é privada de cada sessão/processo?", "o": ["PGA", "SGA", "Buffer cache", "Shared pool"], "porque": "PGA: ordenação, variáveis de sessão. SGA: compartilhada, alocada ao subir a instância."},
+    {"p": "Java pool e streams pool pertencem a qual área de memória Oracle?", "o": ["SGA", "PGA", "UGA", "Área de ordenação"], "porque": "Pools compartilhados e dimensionáveis da instância ficam na SGA."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-77": [
+    {"p": "Na partição de rede, o sistema segue aceitando escritas mesmo inconsistente. Qual escolha CAP?", "o": ["AP: disponibilidade e tolerância a partição", "CP: consistência e tolerância a partição", "CA: consistência e disponibilidade", "AD: atomicidade e durabilidade"], "porque": "Com partição, escolhe-se C ou A; aceitar escrita inconsistente é priorizar disponibilidade."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-89": [
+    {"p": "Qual recurso SQL isola um cálculo intermediário nomeado antes da consulta principal?", "o": ["CTE (WITH nome AS (...))", "CURSOR", "CROSS JOIN", "DATEDIFF"], "porque": "A CTE deixa a consulta legível; cursor processa linha a linha e é lento."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-43": [
+    {"p": "Qual character set o instalador Oracle recomenda por padrão?", "o": ["AL32UTF8", "WE8DEC", "JA16SJIS", "UNICODE_OR"], "porque": "AL32UTF8 é o Unicode UTF-8 do Oracle, cobre vários idiomas."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-44": [
+    {"p": "Quais opções o DBCA oferece no passo final de criação?", "o": ["Criar banco, salvar template, gerar scripts", "Criar banco vazio e temporário", "Criar a partir de backup", "Criar banco com dados aleatórios"], "porque": "Creation Options: Create Database, Save as Database Template, Generate Creation Scripts."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-45": [
+    {"p": "Qual a ferramenta nativa do Oracle para backup e recuperação física?", "o": ["RMAN", "Data Pump", "SQL*Loader", "Export"], "porque": "Data Pump/Export são cópias lógicas; SQL*Loader carrega arquivos em tabelas."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-46": [
+    {"p": "Em trigger Oracle, a cláusula WHEN só vale para qual tipo?", "o": ["Row-level (FOR EACH ROW)", "Statement-level", "Triggers de DDL", "Triggers INSTEAD OF apenas"], "porque": "WHEN é avaliada por linha; 'OF coluna' restringe ao UPDATE daquela coluna."},
+    {"p": "Em trigger Oracle, para quais eventos :OLD tem valor?", "o": ["UPDATE e DELETE", "Somente INSERT", "INSERT e UPDATE", "Somente DELETE"], "porque": "No INSERT não existe valor antigo; OLD fica nulo."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-47": [
+    {"p": "Se A → B e A não é chave, o que garante a BCNF?", "o": ["Declarar UNIQUE em A sozinho", "UNIQUE composto (A, C)", "Chave composta com A", "Nada; já está em BCNF"], "porque": "Cada determinante precisa ser superchave individualmente; composto não basta."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-49": [
+    {"p": "Em PL/SQL, como se declara um cursor?", "o": ["CURSOR nome IS SELECT ...", "CURSOR nome GET ...", "CURSOR nome READ FROM ...", "CURSOR nome IMPORT FROM ..."], "porque": "As colunas do SELECT casam, em ordem, com as variáveis do FETCH INTO."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-50": [
+    {"p": "FULL OUTER JOIN por chave única entre tabelas de 20 e 30 linhas gera quantas linhas?", "o": ["Entre 30 e 50", "Exatamente 20", "Exatamente 30", "600"], "porque": "Linhas = 20 + 30 − casamentos; casamentos vão de 0 a 20."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-51": [
+    {"p": "Por que LIKE '%texto' tende a ser lento em tabela grande?", "o": ["Curinga inicial impede uso de índice", "LIKE sempre ordena a tabela", "LIKE bloqueia a tabela inteira", "LIKE exige subconsulta correlacionada"], "porque": "Sem prefixo fixo o índice não ajuda; o SGBD varre e compara string a string."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-52": [
+    {"p": "O que caracteriza um índice clusterizado?", "o": ["Registros ordenados fisicamente pela chave", "Registros espalhados longe uns dos outros", "Uso raro por gastar muito espaço", "Existe só em tabelas sem chave primária"], "porque": "Valores próximos ficam juntos; buscar itens de um pedido lê poucas páginas."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-28": [
+    {"p": "Como é o esquema de dados semiestruturados?", "o": ["Definido a posteriori, irregular e heterogêneo", "Rígido e definido antes dos dados", "Regular e completo", "Sempre relacional normalizado"], "porque": "A estrutura vem embutida e se mistura ao conteúdo; o esquema é inferido depois."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-34": [
+    {"p": "Quais são as três propriedades do teorema CAP?", "o": ["Consistência, disponibilidade, tolerância a partição", "Consistência, atomicidade, tolerância a partição", "Consistência, disponibilidade, performance", "Atomicidade, disponibilidade, durabilidade"], "porque": "Atomicidade é do ACID; performance não entra no CAP."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-35": [
+    {"p": "Segundo Turban, quais são os componentes da arquitetura de BI?", "o": ["DW, business analytics, BPM e interface", "Data lake, big data e dashboards", "ETL, data mart e relatórios", "Ciência de dados, DW e BPM"], "porque": "Turban: data warehouse, análise de negócios, gestão de desempenho e interface do usuário."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-36": [
+    {"p": "Um saldo bancário em tabela fato é que tipo de medida?", "o": ["Semiaditiva", "Aditiva", "Não aditiva", "Derivada de hierarquia"], "porque": "Saldo soma entre contas, mas não ao longo do tempo. Percentual é não aditivo."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-65": [
+    {"p": "Em consulta distribuída, permutar operações entre fragmentos é qual etapa?", "o": ["Otimização global", "Otimização local", "Mapeamento para esquema global", "Localização dos dados"], "porque": "Ordem: mapeamento global, localização em fragmentos, otimização global, otimização local."}
+  ],
+  "fgv-sjc-2024-analista-ti-43": [
+    {"p": "Qual a diferença entre ETL e ELT?", "o": ["ELT carrega bruto e transforma no destino", "ETL carrega bruto e transforma no destino", "ELT transforma em área de staging antes", "São sinônimos"], "porque": "ETL transforma antes de carregar; ELT transforma depois, comum em data lake."}
+  ],
+  "fgv-sjc-2024-analista-ti-44": [
+    {"p": "Segundo o DMBOK, qual o propósito de DW/BI?", "o": ["Dados integrados e históricos para decisão", "Processar transações operacionais em tempo real", "Substituir os sistemas de origem", "Armazenar só dados não estruturados"], "porque": "DW/BI apoia trabalhadores do conhecimento com contexto histórico, regras e metadados."}
+  ],
+  "fgv-sjc-2024-analista-ti-48": [
+    {"p": "Qual a diferença entre spinlock e lock?", "o": ["Spinlock espera em loop; lock suspende a thread", "Lock espera em loop; spinlock suspende", "Ambos cedem a CPU imediatamente", "Spinlock só existe em bancos NoSQL"], "porque": "Spinlock é espera ativa, bom para proteções curtíssimas; lock cede a CPU."}
+  ],
+  "fgv-sjc-2024-analista-ti-49": [
+    {"p": "Quais níveis de consistência bancos NoSQL distribuídos podem oferecer?", "o": ["Forte ou eventual", "Apenas forte", "Apenas eventual", "Somente ACID relacional"], "porque": "Eventual tolera inconsistência temporária entre réplicas; alguns oferecem consistência forte."},
+    {"p": "Qual destes NÃO é tipo de banco NoSQL?", "o": ["Relacional", "Chave-valor", "Documento", "Grafo"], "porque": "NoSQL: chave-valor, documento, colunar e grafo; relacional é justamente o oposto."}
+  ],
+  "fgv-sjc-2024-analista-ti-50": [
+    {"p": "Qual nível de isolamento impede leitura fantasma e anomalia de serialização?", "o": ["Serializable", "Read committed", "Read uncommitted", "Repeatable read sem locks"], "porque": "Read uncommitted e read committed permitem fantasma; serializable impede todos os fenômenos."}
+  ],
+  "fgv-sjc-2024-analista-ti-53": [
+    {"p": "Qual produto Oracle integra a linguagem R ao banco?", "o": ["OML4R (Oracle Machine Learning for R)", "Exadata", "Hyperion", "OAPI4R"], "porque": "OML4R, antigo Oracle R Enterprise, executa código R dentro do Oracle Database."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-48": [
+    {"p": "Um data warehouse pode ser hospedado por terceiros, como em nuvem?", "o": ["Sim, não há impedimento", "Não, deve ser on-premises", "Só se for data mart", "Só para dados não sensíveis"], "porque": "BI transforma dados em informação; onde o DW é hospedado não muda isso."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-59": [
+    {"p": "Qual nível de abstração descreve o banco inteiro com estruturas simples?", "o": ["Nível lógico", "Nível físico", "Nível de visão", "Nível de busca"], "porque": "Físico: como armazena. Lógico: o que armazena. Visão: partes para cada usuário."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-60": [
+    {"p": "Como se chama a marcação no log que limita o trabalho da recuperação?", "o": ["Checkpoint", "Trigger", "Savepoint", "Rollback segment"], "porque": "Antes do checkpoint, transações confirmadas não precisam ser refeitas. Trigger é disparo por evento."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-61": [
+    {"p": "Para o que o projeto lógico mapeia o esquema conceitual?", "o": ["Modelo de implementação (ex.: relacional)", "Modelo físico de armazenamento", "Requisitos funcionais", "Modelo de visões de usuário"], "porque": "Lógico gera tabelas e relacionamentos; o físico define armazenamento e acesso."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-54": [
+    {"p": "Na paginação de sombra, o que acontece com o diretório de sombra durante a transação?", "o": ["Não é modificado", "Recebe todas as alterações", "É apagado no início", "É substituído pelo log"], "porque": "Alterações vão ao diretório corrente; a sombra preserva o estado anterior. É NO-UNDO/NO-REDO."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-69": [
+    {"p": "DROP, UPDATE e GRANT pertencem, respectivamente, a quais grupos SQL?", "o": ["DDL, DML e DCL", "DML, DDL e DCL", "DDL, DML e TCL", "DCL, DML e DDL"], "porque": "COMMIT, ROLLBACK e SAVEPOINT são TCL, não DCL."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-70": [
+    {"p": "Qual restrição limita os valores possíveis de um atributo?", "o": ["Restrição de domínio", "Restrição de chave", "Integridade de entidade", "Integridade referencial"], "porque": "Domínio: tipo e faixa válidos. Entidade: PK não nula. Referencial: FK aponta para existente."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-51": [
+    {"p": "Qual benefício do particionamento Oracle evita ler partições desnecessárias?", "o": ["Partition pruning", "Execução paralela só de DDL", "Operar só na tabela inteira", "Desnormalização automática"], "porque": "Particionar permite gerenciar por partição e paralelizar consultas e DML, não só DDL."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-53": [
+    {"p": "Que junção retorna linhas da esquerda sem correspondência à direita?", "o": ["Anti-join (NOT EXISTS/NOT IN)", "Semi-join", "Self-join", "Inner join"], "porque": "Semi-join = EXISTS/IN; self-join = tabela com ela mesma; outer join estende o inner."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-54": [
+    {"p": "No Oracle, como se chama o trigger com cláusula WHEN avaliada por linha?", "o": ["Trigger condicional", "Trigger crossedition", "Trigger de sistema", "Trigger composto obrigatório"], "porque": "Trigger em tabela ou visão é DML; seus comandos não têm prioridade sobre outros."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-56": [
+    {"p": "Bancos de dados de grafos suportam integridade e índices?", "o": ["Sim, ambos", "Não suportam nenhum dos dois", "Só índices", "Só integridade"], "porque": "Operam sobre caminhos e adjacências, com tipos, restrições e índices para achar nós."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-57": [
+    {"p": "Na arquitetura de DW em três camadas, o que é a primeira camada?", "o": ["Cliente (front-end: BI, OLAP)", "Servidor de banco (back-end)", "Servidor de ETL", "Sistemas operacionais de origem"], "porque": "1ª: cliente; 2ª: servidor de aplicação/OLAP; 3ª: servidor de banco do DW."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-58": [
+    {"p": "Num banco de documentos, quem garante a estrutura dos dados?", "o": ["A aplicação, pois não há esquema prévio", "O SGBD, via integridade referencial", "Um esquema fixo obrigatório", "Chaves estrangeiras entre documentos"], "porque": "Documentos têm pares atributo-valor aninhados, sem esquema nem integridade referencial."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-59": [
+    {"p": "Quais os três tipos de tabela fato de Kimball?", "o": ["Transação, snapshot periódico, snapshot acumulado", "Estrela, floco de neve, constelação", "Surrogate, natural, composta", "Estática, dinâmica, transitória"], "porque": "Estrela e floco de neve são esquemas, não tipos de fato."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-60": [
+    {"p": "Quais as camadas da arquitetura medalhão?", "o": ["Bronze, Prata e Ouro", "Bronze, Ouro e Platina", "Prata, Ouro e Diamante", "Ouro, Prata e Bronze, com brutos no Ouro"], "porque": "Bronze: bruto. Prata: limpo e integrado. Ouro: pronto para consumo."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-44": [
+    {"p": "Qual operação OLAP vai de ano para mês e de mês para dia?", "o": ["Drill-down", "Roll-up", "Slice", "Pivot"], "porque": "Drill-down desce ao detalhe; roll-up sobe agregando; slice fixa valor; pivot gira eixos."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-57": [
+    {"p": "No Oracle, uma tablespace pode ser renomeada?", "o": ["Sim, com ALTER TABLESPACE ... RENAME TO", "Não, nunca", "Só se estiver offline", "Só recriando a tablespace"], "porque": "Desde o 10g é possível renomear; também pode ficar READ ONLY ou OFFLINE."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-58": [
+    {"p": "Para que serve o BULK INSERT no SQL Server?", "o": ["Carregar rápido um arquivo numa tabela", "Configurar o modelo de log", "Reconstruir índices", "Gerenciar permissões"], "porque": "Importa dados de arquivo externo em lote para tabela ou view."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-59": [
+    {"p": "Num RIGHT JOIN, quais linhas sempre aparecem?", "o": ["Todas as da tabela da direita", "Todas as da tabela da esquerda", "Só as com correspondência", "Todas as das duas tabelas"], "porque": "Junções encadeadas se resolvem da esquerda para a direita; o RIGHT preserva o lado direito."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-60": [
+    {"p": "Em outer join, quando uma coluna do resultado nunca fica nula?", "o": ["Vem do lado preservado e não tem nulos", "Vem do lado não preservado", "É chave estrangeira", "É usada no ORDER BY"], "porque": "O lado não preservado recebe nulos nas linhas sem correspondência."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-15": [
+    {"p": "Uma CTE definida com WITH pode ser usada por outra consulta depois?", "o": ["Não, só existe no próprio comando", "Sim, até o fim da sessão", "Sim, se for recursiva", "Sim, até o próximo COMMIT"], "porque": "A CTE é escopo do comando; referenciá-la em outro comando dá erro."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-36": [
+    {"p": "Como consultar pacientes atendidos por TODOS os médicos?", "o": ["Divisão relacional com NOT EXISTS duplo", "idmedico = ANY (...)", "idmedico = ALL (...)", "COUNT de atendimentos"], "porque": "Não existe médico que não o tenha atendido. Contar atendimentos engana com repetições."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-51": [
+    {"p": "Qual tipo Oracle exibe o horário no fuso da sessão de quem consulta?", "o": ["TIMESTAMP WITH LOCAL TIME ZONE", "TIMESTAMP WITH TIME ZONE", "TIMESTAMP", "LOCALTIMESTAMP"], "porque": "Normaliza ao gravar e converte ao ler. WITH TIME ZONE guarda o fuso original."}
+  ]
+}

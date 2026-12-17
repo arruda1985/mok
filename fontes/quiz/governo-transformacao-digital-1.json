@@ -1,0 +1,97 @@
+{
+  "fgv-stn-2024-auditor-ti-transformacao-digital-1": [
+    {"p": "Transformação digital envolve repensar quais elementos da organização?", "o": ["Tecnologia, pessoas e processos", "Apenas automação de processos existentes", "Somente presença em redes sociais"], "porque": "Vai além de automatizar: inclui cultura e processos; desconfie de \"apenas\"."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-3": [
+    {"p": "Quem cunhou o termo hipertexto, nos anos 1960?", "o": ["Ted Nelson", "Tim Berners-Lee", "Vint Cerf"], "porque": "Ted Nelson (Projeto Xanadu) criou \"hipertexto\"; Berners-Lee criou a WWW em 1989."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-4": [
+    {"p": "O que caracteriza um NFT em relação a criptomoedas?", "o": ["É único e não intercambiável", "É fungível como moeda", "É divisível em frações iguais"], "porque": "NFT = Non-Fungible Token; criptomoedas são fungíveis."},
+    {"p": "A Web 3.0 é associada a qual conceito?", "o": ["Web semântica", "Redes sociais", "Páginas estáticas"], "porque": "Web 3.0 = semântica; Web3 (Gavin Wood) = web descentralizada."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-5": [
+    {"p": "Na arquitetura IoT, qual camada processa os dados localmente, perto da origem?", "o": ["Edge (borda)", "Cloud (nuvem)", "Sensores"], "porque": "Sensores coletam; edge processa localmente; nuvem centraliza armazenamento e análise."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-6": [
+    {"p": "Qual a taxa de dados típica do LoRaWAN?", "o": ["Baixa, com longo alcance e baixo consumo", "Alta, para transmissão intensiva", "Alta, com curto alcance"], "porque": "LoRaWAN troca velocidade por alcance e economia de energia."},
+    {"p": "Qual protocolo IoT leve segue o modelo publish/subscribe?", "o": ["MQTT", "CoAP", "LoRaWAN"], "porque": "MQTT = pub/sub leve; CoAP = estilo REST para IoT."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-7": [
+    {"p": "Qual técnica treina um modelo em vários dispositivos sem retirar os dados de cada um?", "o": ["Aprendizado federado", "Aprendizado por reforço", "Aprendizado supervisionado"], "porque": "Cada dispositivo treina localmente e envia só parâmetros; os dados ficam no aparelho."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-19": [
+    {"p": "Sobrepor um modelo virtual ao equipamento real pela câmera do tablet é:", "o": ["Realidade aumentada", "Realidade virtual", "Metaverso"], "porque": "RA sobrepõe o virtual ao real; RV é ambiente totalmente imersivo."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-21": [
+    {"p": "Qual técnica renderiza em alta qualidade só a região onde o olhar foca?", "o": ["Foveated rendering", "Gaze tracking", "Ray tracing", "Ambient occlusion"], "porque": "Foveated reduz qualidade na periferia; gaze tracking só rastreia o olhar."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-23": [
+    {"p": "A Lei 14.129/2021 (Governo Digital) aplica-se a estados e municípios?", "o": ["Sim, se adotarem por ato próprio", "Não, nunca", "Sim, obrigatoriamente"], "porque": "Vale para a União (três Poderes, TCU, MPU) e entes que a adotarem por ato próprio."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-25": [
+    {"p": "No índice GTMI do Banco Mundial, o que mede o DCEI?", "o": ["Engajamento digital do cidadão via dados abertos", "Sistemas centrais de governo", "Leis e estratégias habilitadoras"], "porque": "CGSI = sistemas centrais; PSDI = serviços online; DCEI = engajamento; GTEI = habilitadores."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-36": [
+    {"p": "Que certificado ICP-Brasil um sistema cliente usa para autenticação mútua com outro sistema?", "o": ["Certificado de equipamento A1", "e-CPF", "e-CNPJ"], "porque": "Quem se autentica é a máquina, não pessoa física ou jurídica."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-37": [
+    {"p": "Que tipo de padrão a ePING manda adotar preferencialmente?", "o": ["Padrões abertos", "Padrões proprietários", "Padrões de um único fornecedor"], "porque": "Proprietários só de forma transitória; a ePING também recomenda ontologias e taxonomias."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-38": [
+    {"p": "O eMAG permite animações e rolagens automáticas sem controle do usuário?", "o": ["Não, devem ser controláveis pelo usuário", "Sim, se forem curtas", "Sim, em páginas iniciais"], "porque": "Nada automático sem controle: animação, atualização periódica ou nova janela."},
+    {"p": "Segundo o eMAG, no código da página, o bloco de conteúdo vem antes ou depois do menu?", "o": ["Antes do menu", "Depois do menu", "Tanto faz"], "porque": "Conteúdo antes do menu, com âncoras levando aos blocos."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-40": [
+    {"p": "Qual a finalidade do SISP pelo Decreto 7.579/2011?", "o": ["Dar ao governo suporte de informação adequado e confiável", "Formar alunos de escolas federais", "Promover uso indistinto de recursos de TI"], "porque": "Suporte de informação adequado, dinâmico, confiável e eficaz ao governo federal."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-53": [
+    {"p": "Um gêmeo digital urbano substitui a decisão humana?", "o": ["Não, apoia a decisão humana", "Sim, decide sozinho", "Sim, se tiver dados em tempo real"], "porque": "Simula e otimiza em tempo real com dados atualizados, mas apoia, não substitui, gestores."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-27": [
+    {"p": "Qual sistema registra a execução orçamentária, financeira e patrimonial da União?", "o": ["SIAFI", "Tesouro Direto", "SISP"], "porque": "SIAFI = execução orçamentária; Tesouro Direto = títulos públicos para pessoas físicas."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-28": [
+    {"p": "A ePING proíbe totalmente padrões proprietários?", "o": ["Não, admite-os de forma transitória", "Sim, sem exceção", "Não, prefere-os aos abertos"], "porque": "Proprietários só transitoriamente ou sem alternativa aberta, com migração planejada."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-29": [
+    {"p": "Pelo eMAG, um link para arquivo PDF deve oferecer o quê?", "o": ["Alternativa em HTML ou ODF, com extensão e tamanho", "Apenas o PDF", "Somente uma versão HTML"], "porque": "PDF não é universalmente acessível; o link informa formato e tamanho."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-30": [
+    {"p": "Quais órgãos integram o SISP?", "o": ["Administração direta, autárquica e fundacional", "Exclusivamente a administração direta", "Apenas empresas estatais"], "porque": "Não é só a direta: autarquias e fundações também integram o SISP."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-17": [
+    {"p": "Pelo eMAG, links adjacentes devem ser separados como?", "o": ["Por mais que simples espaços", "Por apenas um espaço", "Por cores diferentes"], "porque": "Evita confusão em leitores de tela; cor nunca é o único meio de informação."},
+    {"p": "O eMAG admite tabelas para diagramação da página?", "o": ["Não, só para dados tabulares", "Sim, é o recomendado", "Sim, em layouts simples"], "porque": "Tabela é para dados; layout se faz com CSS."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-27": [
+    {"p": "Na escala 5 estrelas de dados abertos, dados estruturados em formato não proprietário (CSV) valem:", "o": ["3 estrelas", "2 estrelas", "4 estrelas"], "porque": "1 licença aberta; 2 estruturado; 3 não proprietário; 4 URI/RDF; 5 linkado."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-63": [
+    {"p": "A dimensão semântica da ePING trata de quê?", "o": ["Ontologias e padrões de modelagem de dados", "Total privacidade dos dados abertos", "Protocolos de rede"], "porque": "Semântica = vocabulários controlados, ontologias e modelagem de dados."}
+  ],
+  "fgv-sjc-2024-analista-ti-54": [
+    {"p": "Qual componente do Azure IoT Operations fornece broker MQTT?", "o": ["Azure IoT MQ", "Azure IoT Edge", "Mosquitto"], "porque": "IoT MQ é o broker MQTT do Azure; Mosquitto é open source da Eclipse."}
+  ],
+  "fgv-sjc-2024-analista-ti-67": [
+    {"p": "Na gestão de mudança organizacional, o que garante liderança comprometida?", "o": ["Gestão de patrocinadores", "Comunicação", "Empoderamento"], "porque": "Urgência = objetivos claros; comunicação = boa vontade; patrocinadores = liderança; empoderamento = participantes preparados."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-47": [
+    {"p": "Qual o principal desafio da interconexão de dispositivos IoT em cidades inteligentes?", "o": ["Aumento do risco de ataques", "Ausência de dados em tempo real", "Fim da infraestrutura de rede"], "porque": "IoT traz benefício (mobilidade em tempo real) e desafio (segurança)."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-70": [
+    {"p": "Estados de dispositivos IoT mudando com o contexto (ligado, em movimento) é qual característica?", "o": ["Mudanças dinâmicas", "Heterogeneidade", "Interconectividade"], "porque": "Heterogeneidade = plataformas diferentes; interconectividade = ligar-se à infraestrutura global."}
+  ],
+  "fgv-alema-2023-analista-sistemas-56": [
+    {"p": "No W3C, qual a relação entre WAI e WCAG?", "o": ["WAI é a iniciativa; WCAG, as diretrizes", "WCAG é a iniciativa; WAI, as diretrizes", "São nomes do mesmo documento"], "porque": "Web Accessibility Initiative produz as Web Content Accessibility Guidelines."},
+    {"p": "O eMAG recomenda avaliar acessibilidade com validadores automáticos?", "o": ["Sim, junto com avaliação manual", "Não, só avaliação manual", "Sim, dispensando a manual"], "porque": "Validadores automáticos e revisão manual se complementam."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-26": [
+    {"p": "No Google, o que faz o sinal de menos antes de um termo (-termo)?", "o": ["Exclui resultados com o termo", "Torna o termo obrigatório", "Dá ênfase ao termo"], "porque": "\"-\" exclui; filetype: restringe o tipo; site: limita o domínio."}
+  ],
+  "fgv-tcepe-2025-analista-ti-19": [
+    {"p": "A norma de participação universal da Open Knowledge Foundation permite exigir identificação do usuário?", "o": ["Não, ninguém pode ser discriminado", "Sim, para fins de segurança", "Sim, para uso comercial"], "porque": "Normas OKF: disponibilidade e acesso; reuso e redistribuição; participação universal."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-22": [
+    {"p": "O CGI.br é uma agência reguladora?", "o": ["Não, é um comitê multissetorial", "Sim, regula a internet", "Sim, vinculada à Anatel"], "porque": "Reúne governo, empresas, terceiro setor e academia; criado/organizado pelo Decreto 4.829/2003."}
+  ]
+}

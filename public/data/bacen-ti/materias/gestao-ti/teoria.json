@@ -1,0 +1,600 @@
+{
+ "materia": "gestao-ti",
+ "topicos": [
+  {
+   "id": "cobit",
+   "status": "revisado",
+   "resumo": "COBIT (ISACA) é o framework de **governança e gestão de informação e tecnologia (I&T)** da empresa inteira. A versão cobrada nas provas é o **COBIT 2019**: 40 objetivos de governança e gestão em 5 domínios, sistema de governança feito de componentes e ajustado por fatores de design. A ISACA lançou o **COBIT 7** em nov/2026; as provas e o edital ainda falam em COBIT 2019.",
+   "conteudo": "## Conceitos\n\n- **Governança × gestão** (distinção central):\n  - **Governança**: avaliar, direcionar e monitorar (**EDM**). É papel do conselho/alta direção.\n  - **Gestão**: planejar, construir, executar e monitorar (**PBRM**), alinhada à direção dada pela governança.\n- **5 domínios / 40 objetivos**:\n  - Governança: **EDM** (Evaluate, Direct and Monitor).\n  - Gestão: **APO** (Align, Plan and Organize), **BAI** (Build, Acquire and Implement), **DSS** (Deliver, Service and Support), **MEA** (Monitor, Evaluate and Assess).\n  - O COBIT 5 tinha 37 processos; o COBIT 2019 tem 40 objetivos (comparação ISACA).\n- **6 princípios do sistema de governança** (o COBIT 5 tinha 5):\n  1. prover valor às partes interessadas;\n  2. abordagem holística (componentes de vários tipos);\n  3. sistema de governança dinâmico (reage a mudanças nos fatores de design);\n  4. governança distinta da gestão;\n  5. ajustado às necessidades da empresa (fatores de design);\n  6. sistema de governança de ponta a ponta (a empresa toda, não só a área de TI).\n  - A redação exata está no \"COBIT 2019 Framework: Introduction and Methodology\" (texto oficial a confirmar).\n- **3 princípios do framework de governança**:\n  - baseado em modelo conceitual;\n  - aberto e flexível;\n  - alinhado a padrões, frameworks e regulamentos.\n- **Componentes** (substituem os \"habilitadores\" do COBIT 5): processos; estruturas organizacionais; princípios, políticas e procedimentos; informação; cultura, ética e comportamento; pessoas, habilidades e competências; serviços, infraestrutura e aplicações.\n- **11 fatores de design**: estratégia da empresa, metas da empresa, perfil de risco, questões relacionadas a I&T, cenário de ameaças, requisitos de conformidade, papel da TI, modelo de sourcing de TI, métodos de implementação de TI, estratégia de adoção de tecnologia e **porte da empresa**. Servem para customizar o sistema de governança.\n  - O COBIT 2019 Design Guide traz 11 fatores; textos que listam 10 costumam omitir o porte da empresa.\n- **Cascata de metas**: necessidades das partes interessadas → metas da empresa → metas de alinhamento → objetivos de governança e gestão.\n- **Gestão de desempenho (CPM)**: baseada no CMMI.\n  - Escala de **capacidade** (0–5) para processos.\n  - Escala de **maturidade** (0–5) para áreas de foco: 0 incompleto, 1 inicial, 2 gerenciado, **3 definido** (padrões corporativos orientam toda a empresa), 4 quantitativo, 5 otimização.\n- **COBIT 7 (nov/2026)**: mantém 5 domínios e 40 objetivos (segundo a ISACA); acrescenta cenários de risco de IA, um modelo de avaliação em três níveis, um fluxo de desenho em 3 passos (antes 4) e 2 novos fatores de design (contexto de saúde organizacional; estratégias de gestão de informação/dados). Os detalhes devem ser conferidos se o edital mudar.",
+   "pontosCobrados": [
+    "**STN 2024 q.28**: princípio do sistema de governança → **E** \"distinguir claramente entre atividades de governança e gestão\".",
+    "**STN 2024 q.31**: o menor nível de maturidade em que padrões corporativos orientam toda a empresa → **C** nível 3 (definido).",
+    "**TCE-SC 2026 q.71**: EDM × PBRM corresponde a **Governança e Gestão** (alternativa **B**).",
+    "**TCE-GO 2024 q.61/66** (ver `frameworks-governanca`): COBIT = governança de TI/riscos de TI, em contraste com ITIL e PMBOK."
+   ],
+   "pegadinhas": [
+    "Distratoras de STN 2024 q.28: o COBIT **não** se restringe ao departamento de TI (ponta a ponta) e **não** é estático.",
+    "**EDM é o único domínio de governança.** MEA (\"monitorar, avaliar e analisar\") é de **gestão**, mesmo tendo \"monitorar\" no nome.",
+    "Capacidade (processo) ≠ maturidade (área de foco). As duas escalas vão de 0 a 5 no COBIT 2019; o COBIT 5 usava ISO/IEC 33000 (SPICE).",
+    "O COBIT não é norma certificável nem \"guia de auditoria\" apenas (distratora de TCE-GO 2024 q.66)."
+   ],
+   "fontes": [
+    {
+     "titulo": "ISACA – COBIT (página oficial)",
+     "url": "https://www.isaca.org/resources/cobit"
+    },
+    {
+     "titulo": "ISACA – COBIT 2019 and COBIT 5 Comparison",
+     "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison"
+    },
+    {
+     "titulo": "ISACA – lançamento do COBIT 7 (press release 2026)",
+     "url": "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+    },
+    {
+     "titulo": "Help Net Security – COBIT 7 adds AI risk scenarios",
+     "url": "https://helpnetsecurity.com/2026/11/23/isaca-cobit-7-released"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-28",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-31",
+    "fgv-tcesc-2026-auditor-ti-71",
+    "fgv-sefazam-2022-analista-ti-manha-35",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-26",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-30",
+    "fgv-seplagniteroi-2024-appgg-ti-71",
+    "fgv-cvm-2024-analista-ti-infra-tarde-65",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-69",
+    "fgv-alema-2023-analista-sistemas-37",
+    "fgv-tjdft-2022-analista-sistemas-53",
+    "fgv-tjdft-2022-analista-seguranca-informacao-53",
+    "fgv-trt13-2022-analista-ti-45",
+    "fgv-tcepe-2025-analista-ti-50",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-87",
+    "fgv-cgesc-2023-auditor-computacao-tarde-20",
+    "fgv-cgesc-2023-auditor-computacao-tarde-31",
+    "fgv-cgesc-2023-auditor-computacao-tarde-32"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 18,
+    "percentualMateria": 0.11
+   }
+  },
+  {
+   "id": "frameworks-governanca",
+   "status": "revisado",
+   "resumo": "As provas da FGV comparam os frameworks pelo **foco** de cada um:\n\n| Framework | Foco |\n|---|---|\n| COBIT | governança e gestão de I&T da empresa |\n| ITIL | gestão de serviços de TI |\n| PMBOK | gestão de projetos em geral, não específica de TI |\n| ISO/IEC 38500 | princípios de governança de TI para o órgão de governança |\n| ISO/IEC 20000 | requisitos certificáveis de um sistema de gestão de serviços |\n\nOs frameworks são complementares: usam-se integrados, e não como alternativas.",
+   "conteudo": "## Conceitos\n\n- **COBIT 2019**:\n  - \"o quê\" da governança e da gestão de I&T;\n  - 40 objetivos (EDM, APO, BAI, DSS, MEA);\n  - separa governança de gestão.\n- **ITIL 4**:\n  - \"como\" entregar e gerir serviços de TI;\n  - Sistema de Valor de Serviço, 4 dimensões, 34 práticas.\n  - A gestão de riscos aparece como prática de gestão geral.\n- **PMBOK**:\n  - padrão do PMI para projetos de qualquer área;\n  - 7ª ed. (2021): princípios e domínios de desempenho;\n  - 8ª ed. (2025) — ver `pmbok`.\n  - O risco aparece como domínio \"Incerteza\" na 7ª ed. e \"Riscos\" na 8ª.\n- **ISO/IEC 38500**: 6 princípios e o modelo Avaliar-Dirigir-Monitorar, para o conselho/alta direção.\n- **ISO/IEC 20000-1**: requisitos de um SGS, certificável. As práticas do ITIL ajudam a atendê-la.\n- **Ágeis (Scrum/Kanban)**: métodos de trabalho, não frameworks de governança.\n- **Integração**:\n  - COBIT dá direção e controle (o que deve ser feito e medido);\n  - ITIL operacionaliza os serviços;\n  - PMBOK conduz os projetos que entregam as mudanças.",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.61** (gestão de riscos nos três frameworks) → **A**: COBIT foca governança de riscos gerais de TI; ITIL, riscos nos serviços de TI; PMBOK, gestão de projetos em geral sem especialização em TI.",
+    "**TCE-GO 2024 q.66** → **A**: \"COBIT 2019 centrado na governança de TI, ITIL v4 na gestão de serviços de TI e PMBOK na gestão de projetos tradicionais\".",
+    "**TCE-GO 2024 q.64** (atribuição de funções sob COBIT/ITIL/PMBOK) → **B**: designar equipes diferentes para gerenciamento de incidentes e de problemas.",
+    "**TCE-GO 2024 q.63** (PETI): integração COBIT + ITIL para apoiar objetivos estratégicos → ver `peti`."
+   ],
+   "pegadinhas": [
+    "Palavras absolutas (\"exclusivamente\", \"equivalentes e intercambiáveis\", \"não inclui\") quase sempre marcam a alternativa errada.",
+    "O PMBOK **não é ágil nem específico de TI**. O ITIL **não é de desenvolvimento de software**. O COBIT **não é só auditoria**.",
+    "ISO 38500 (princípios para dirigentes) ≠ COBIT (framework detalhado) ≠ ISO 20000 (requisitos certificáveis)."
+   ],
+   "fontes": [
+    {
+     "titulo": "ISACA – COBIT",
+     "url": "https://www.isaca.org/resources/cobit"
+    },
+    {
+     "titulo": "ITSM.tools – ITIL 4 Explained",
+     "url": "https://itsm.tools/itil-4-explained/"
+    },
+    {
+     "titulo": "PMI – PMBOK Guide",
+     "url": "https://www.pmi.org/pmbok-guide-standards/foundational/PMBOK"
+    },
+    {
+     "titulo": "ISO/IEC 38500 (notícia ISO)",
+     "url": "https://www.iso.org/news/2008/06/Ref1135.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-61",
+    "fgv-tcego-2024-analista-ti-64",
+    "fgv-tcego-2024-analista-ti-66",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-29",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-66",
+    "fgv-tcepe-2025-analista-ti-49",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-49",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-88",
+    "fgv-tcees-2023-auditor-ti-64"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 9,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "governanca-dados",
+   "status": "revisado",
+   "resumo": "Governança de dados é o exercício de autoridade, controle e tomada de decisão compartilhada (planejamento, monitoramento e imposição) sobre a gestão dos ativos de dados. No **DAMA-DMBOK2** ela fica no **centro da \"roda\"** de áreas de conhecimento. No governo federal, o tema é regido pelo **Decreto 13.201/2026**, que revogou o Decreto 10.046/2019, e pela política de **dados abertos** (Decreto 8.777/2016).",
+   "conteudo": "## Conceitos\n\n- **DAMA-DMBOK2**: a roda tem governança de dados ao centro e as demais áreas em volta.\n  - Áreas: arquitetura; modelagem e design; armazenamento e operações; segurança; integração e interoperabilidade; documentos e conteúdo; dados mestres e de referência; data warehousing e BI; metadados; qualidade de dados.\n  - São **11 áreas de conhecimento** no total: governança (centro) + as 10 acima.\n- **Governança ≠ gestão de dados**:\n  - governança define políticas, papéis e direitos decisórios e supervisiona;\n  - gestão (ex.: operações, ciclo de vida até arquivamento ou descarte) executa.\n- **Papéis típicos**: patrocinador/conselho de governança de dados, *data owner*, *data steward* (curador), custodiante (TI).\n- **MDM**: dados mestres e de referência produzem o *golden record*, que é área própria do DMBOK, não \"governança\".\n- **5 estrelas dos dados abertos** (Berners-Lee):\n  1. ★ qualquer formato na web, com licença aberta;\n  2. ★★ estruturado (ex.: planilha em vez de imagem escaneada);\n  3. ★★★ **formato não proprietário** (ex.: CSV em vez de Excel);\n  4. ★★★★ URIs para identificar itens (RDF/SPARQL);\n  5. ★★★★★ dados ligados a outros dados (*linked data*).\n- **Decreto 8.777/2016**:\n  - dados abertos: acessíveis ao público, legíveis por máquina, com licença aberta;\n  - formato aberto: não proprietário, com especificação pública;\n  - Plano de Dados Abertos em cada órgão;\n  - gestão da política coordenada pela CGU (redação dada pelo Decreto 9.903/2019; o Decreto 13.201/2026, art. 54, I, revogou parte dessa alteração — situação atual a confirmar).\n- **Decreto 13.201, de 9/12/2026** (DOU de 10/12/2026), Política de Governança de Dados do Executivo federal:\n  - estrutura: SGD, Comitê Central de Governança de Dados e órgãos;\n  - em cada órgão: instância estratégica, executivo de dados, curadores;\n  - instrumentos: Política Interna de Governança de Dados, Estratégia de Dados e Plano de Implementação;\n  - preferência pela interoperabilidade;\n  - registros de referência;\n  - dados em \"ambiente externo\" (nuvem privada ou exterior): regra é **não hospedar**, com exceção cumulativa para dado sem restrição de acesso, decisão do Comitê de Governança Digital com análise de risco e backup no Brasil (art. 44, parágrafo único; pelo art. 47, vale para contratos firmados após 180 dias da publicação, prazo prorrogável pela SGD);\n  - revoga os Decretos 10.046/2019, 10.403/2020, 11.266/2022 e 11.574/2023, entre outros dispositivos (art. 54).\n  - Detalhes conferidos apenas em fonte secundária: confirmar no Planalto.\n- **Decreto 10.046/2019 (histórico, revogado)**: níveis de compartilhamento **amplo, restrito e específico**; Cadastro Base do Cidadão.",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.91**: 3 estrelas = disponível na internet \"**de maneira estruturada e formato não proprietário**\" → **C**.",
+    "**SEFMG 2023 q.27** (conceito DAMA de governança de dados): gabarito **A** (\"função central da gestão, exercício da autoridade e do controle\").",
+    "**BCB 2024 (Cebraspe) q.119**: \"entender as necessidades estratégicas de dados e desenvolver/manter uma estratégia de dados\" são objetivos do planejamento da gestão de dados → **Certo**."
+   ],
+   "pegadinhas": [
+    "Formato aberto ≠ licença aberta. Excel (xls) é estruturado, mas proprietário: vale 2 estrelas, não 3.",
+    "Governança de dados não \"mantém os dados até a eliminação\" (isso é gestão/operações) e não é \"arquitetura\" nem \"segurança\".",
+    "Questões antigas citam o Decreto 10.046/2019 (níveis amplo, restrito e específico), **revogado pelo Decreto 13.201/2026**."
+   ],
+   "fontes": [
+    {
+     "titulo": "Atlan – DAMA DMBOK Framework",
+     "url": "https://atlan.com/dama-dmbok-framework/"
+    },
+    {
+     "titulo": "Dataversity – What is the DMBOK",
+     "url": "https://www.dataversity.net/articles/what-is-the-data-management-body-of-knowledge-dmbok/"
+    },
+    {
+     "titulo": "5-Star Open Data (Tim Berners-Lee)",
+     "url": "https://5stardata.info/pt-BR/"
+    },
+    {
+     "titulo": "Decreto 8.777/2016 – Política de Dados Abertos",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm"
+    },
+    {
+     "titulo": "Decreto 10.046/2019 (revogado em 2026)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10046.htm"
+    },
+    {
+     "titulo": "Decreto 13.201/2026 – Política de Governança de Dados (resumo Lex)",
+     "url": "https://www.lex.com.br/decreto-no-13-201-de-9-de-dezembro-de-2026/"
+    },
+    {
+     "titulo": "Convergência Digital – decreto e nuvem",
+     "url": "https://convergenciadigital.com.br/governo/decreto-muda-servico-de-nuvem-no-governo-e-impede-dados-armazenados-fora-do-brasil/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-119",
+    "fgv-tcego-2024-analista-ti-91",
+    "fgv-sefmg-2023-auditor-ti-27",
+    "fgv-sjc-2024-analista-ti-45",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-55",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-50",
+    "fgv-tcepe-2025-auditor-ti-50",
+    "fgv-cgesc-2023-auditor-computacao-tarde-18"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 8,
+    "percentualMateria": 0.05
+   }
+  },
+  {
+   "id": "iso-20000",
+   "status": "revisado",
+   "resumo": "ISO/IEC 20000 é a família de normas de **gestão de serviços (de TI)**. A **Parte 1 (ISO/IEC 20000-1:2018)** traz os **requisitos** para estabelecer, implementar, manter e melhorar continuamente um **Sistema de Gestão de Serviços (SGS/SMS)** e é a parte **certificável**. A **Parte 2 (ISO/IEC 20000-2:2019)** dá **orientação** sobre como aplicar a Parte 1. A norma se originou da britânica **BS 15000** (BSI).",
+   "conteudo": "## Conceitos\n\n- **20000-1:2018**:\n  - requisitos cobrindo planejamento, desenho, transição, entrega e melhoria dos serviços;\n  - substituiu a edição de 2011;\n  - revisada e confirmada em 2023; existe uma emenda de fev/2024 (Amd 1:2024, \"climate action changes\"), comum às normas de sistemas de gestão, que manda a organização considerar se as mudanças climáticas são relevantes no seu contexto (cl. 4.1/4.2);\n  - é independente de frameworks específicos: pode ser atendida com ITIL ou outro.\n- **Outras partes**:\n  - 20000-2: orientação de aplicação;\n  - 20000-3: orientação sobre definição de escopo;\n  - 20000-6: requisitos para organismos de certificação;\n  - 20000-10: conceitos e vocabulário.\n- **Estrutura de alto nível** (Anexo SL), comum às normas de sistemas de gestão (ISO 9001, 27001): contexto, liderança, planejamento, suporte, operação, avaliação de desempenho, melhoria (PDCA).\n- **ITIL × ISO 20000**:\n  - o ITIL é guia de boas práticas, não certificável para organizações;\n  - a ISO 20000 é norma de requisitos, certificável para organizações.\n- **ISO 20000 × ISO 27001**: normas distintas e integráveis (serviços × segurança). Uma não substitui a outra.",
+   "pontosCobrados": [
+    "**STN 2024 (Infra) q.21** → **C**: a 20000-1 descreve os requisitos do sistema de gestão (de serviços) e a 20000-2 as boas práticas/orientações para a gestão de serviços."
+   ],
+   "pegadinhas": [
+    "Requisitos = Parte **1**; orientação = Parte **2**. Inverter as duas é a armadilha clássica.",
+    "A ISO 20000 tem **mais de duas partes**. A questão da FGV simplificou (\"dividida em duas partes\"), mas foi o gabarito.",
+    "A norma vale internacionalmente, para qualquer porte ou setor e para provedores internos ou externos.",
+    "ISO 31000 = riscos; ISO 27001 = SGSI; ISO 38500 = governança de TI."
+   ],
+   "fontes": [
+    {
+     "titulo": "ISO/IEC 20000-1:2018 (ISO)",
+     "url": "https://www.iso.org/standard/70636.html"
+    },
+    {
+     "titulo": "ISO/IEC JTC1/SC40 – ISO/IEC 20000-2:2019",
+     "url": "https://committee.iso.org/sites/jtc1sc40/home/projects/wg-2/published-wg2/content-left-area/list-of-publications/isoiec-20000-2-2019.html"
+    },
+    {
+     "titulo": "BSI – BS ISO/IEC 20000-2:2019",
+     "url": "https://bsigroup.com/en-IE/standards/bs-isoiec-20000-22019--bs-isoiec-20000-32019"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-21"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 1,
+    "percentualMateria": 0.01
+   }
+  },
+  {
+   "id": "iso-38500",
+   "status": "revisado",
+   "resumo": "A ISO/IEC 38500 (edição internacional de 2015; no Brasil, **ABNT NBR ISO/IEC 38500:2018**) traz **princípios, definições e um modelo** para que os **órgãos de governança** (conselho, alta direção) **avaliem, dirijam e monitorem** o uso da TI. Trata de **governança**, não de gestão. Existe uma edição ISO/IEC 38500:2024; o impacto dela no edital e na ABNT está a confirmar.",
+   "conteudo": "## Conceitos\n\n- **Modelo E-D-M**:\n  - **Avaliar**: o uso atual e futuro da TI, considerando pressões externas e internas;\n  - **Dirigir**: preparação e implementação de planos e políticas;\n  - **Monitorar**: desempenho e conformidade.\n- **6 princípios** (comportamentos preferidos):\n  1. **Responsabilidade**: indivíduos e grupos entendem e aceitam suas responsabilidades pela oferta e pela demanda de TI.\n  2. **Estratégia**: a estratégia de negócio considera as capacidades atuais **e futuras** da TI; os planos de TI atendem às necessidades atuais **e contínuas** da estratégia.\n  3. **Aquisição**: aquisições feitas por razões válidas, com análise apropriada e contínua e decisão clara e transparente, equilibrando benefícios, oportunidades, custos e riscos.\n  4. **Desempenho**: a TI apoia a organização com os níveis e a qualidade de serviço necessários.\n  5. **Conformidade**: atende a legislação, regulamentos e políticas internas.\n  6. **Comportamento humano**: políticas, práticas e decisões **respeitam** o comportamento humano.\n- A responsabilização (*accountability*) **não se delega**: os dirigentes podem delegar tarefas, mas continuam responsáveis pelo uso da TI.\n- A edição ISO/IEC 38500:2024 (3ª ed.) adotou os princípios de governança da **ISO 37000**, com orientação de como aplicá-los à governança de TI. As questões da FGV citadas abaixo seguem a ABNT NBR ISO/IEC 38500:2018 (6 princípios acima). Lista exata dos princípios da edição 2024: a confirmar.",
+   "pontosCobrados": [
+    "**STN 2024 q.26** (qual é um princípio) → **A**: \"indivíduos e grupos compreendem e aceitam suas responsabilidades em relação ao fornecimento e à demanda por TI\" (Responsabilidade).",
+    "**STN 2024 q.29** (ao avaliar o uso da TI) → **D**: considerar as pressões externas ou internas que atuam sobre a organização."
+   ],
+   "pegadinhas": [
+    "O modelo é E-D-M (avaliar, dirigir, monitorar), não PDCA.",
+    "\"Atuais\" sozinho é armadilha: a norma fala em capacidades/necessidades **atuais e futuras/contínuas**.",
+    "Avaliação é **contínua**, inclusive quando as circunstâncias mudam.",
+    "A norma é para quem governa, não para gerentes operacionais."
+   ],
+   "fontes": [
+    {
+     "titulo": "ISO – notícia ISO/IEC 38500",
+     "url": "https://www.iso.org/news/2008/06/Ref1135.html"
+    },
+    {
+     "titulo": "IT Governance Publishing – ISO/IEC 38500 cap. 4 (princípios e modelo)",
+     "url": "https://www.oreilly.com/library/view/isoiec-38500-a/9781787781702/xhtml/Chapter_04.html"
+    },
+    {
+     "titulo": "IEC Webstore – prévia ISO/IEC 38500 ed. 2.0",
+     "url": "https://vde-verlag.de/iec-normen/preview-pdf/info_isoiec38500{ed2.0}en.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-26",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-29",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-29",
+    "fgv-tcepe-2025-analista-ti-49",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-49"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 5,
+    "percentualMateria": 0.03
+   }
+  },
+  {
+   "id": "itil4",
+   "status": "revisado",
+   "resumo": "O ITIL 4 (Axelos/PeopleCert, 2019) organiza a gestão de serviços em torno da **cocriação de valor**. Seus pilares são o **Sistema de Valor de Serviço (SVS)** e o **modelo das 4 dimensões**. O SVS é formado por princípios orientadores, governança, cadeia de valor de serviço, práticas e melhoria contínua. O ITIL 4 substituiu o ciclo de vida do ITIL v3. Em fev/2026 foi lançado o **ITIL (Version 5)**, mas as provas cobram o ITIL 4.",
+   "conteudo": "## Conceitos\n\n- **SVS**: converte **oportunidade/demanda** em **valor**. Componentes:\n  - princípios orientadores;\n  - governança;\n  - cadeia de valor de serviço;\n  - práticas;\n  - melhoria contínua.\n- **4 dimensões** (consideradas em todo serviço, sob fatores externos PESTLE):\n  1. **Organizações e pessoas**: estrutura, papéis, responsabilidades, sistemas de autoridade e comunicação, cultura;\n  2. **Informação e tecnologia**;\n  3. **Parceiros e fornecedores**;\n  4. **Fluxos de valor e processos**.\n- **7 princípios orientadores**:\n  1. foque no valor;\n  2. **comece onde você está** (avalie o que já existe e reaproveite);\n  3. progrida iterativamente com feedback;\n  4. colabore e promova visibilidade;\n  5. pense e trabalhe holisticamente;\n  6. mantenha simples e prático;\n  7. otimize e automatize.\n- **Cadeia de valor**, 6 atividades:\n  - **planejar**;\n  - **melhorar**;\n  - **engajar**: relação com as partes interessadas; produz, por exemplo, os **relatórios de desempenho de serviço para clientes**;\n  - **desenho e transição**;\n  - **obter/construir**;\n  - **entregar e suportar**.\n- **34 práticas** em 3 grupos:\n  - **14 de gestão geral**: inclui gestão de riscos, segurança da informação, conhecimento, fornecedores, portfólio, mudança organizacional, melhoria contínua;\n  - **17 de gestão de serviços**: inclui central de serviço, incidente, problema, habilitação de mudança, requisição de serviço, nível de serviço, capacidade e desempenho, disponibilidade, configuração, ativos;\n  - **3 técnicas**: implantação; infraestrutura e plataforma; desenvolvimento e gestão de software.\n- **Incidente**: restaurar o serviço normal o mais rápido possível.\n  - Prioridade = **impacto × urgência**.\n  - Categorização para direcionar e analisar tendências.\n  - Base de conhecimento.\n- **Problema**: reduzir a probabilidade e o impacto de incidentes identificando **causas reais** e gerindo **soluções de contorno** e erros conhecidos. Fases: identificação, controle de problema, controle de erro.\n- **Gestão de riscos** (prática geral): entender e tratar riscos de forma eficaz; integra-se a outras práticas, como a gestão de nível de serviço.\n- **Capacidade e desempenho**: garantir o desempenho acordado de forma custo-efetiva. Em nuvem, cuida de escalabilidade e elasticidade.",
+   "pontosCobrados": [
+    "**STN 2024 q.27**: os relatórios de desempenho de serviço para clientes são resultado-chave da atividade **engajar** → **C**.",
+    "**STN 2024 q.30**: a dimensão que abrange funções, responsabilidades, sistemas de autoridade e comunicação → **C** Organizações e pessoas.",
+    "**STN 2024 (Infra) q.22**: o modelo que reúne organizações e pessoas, informação e tecnologia, parceiros e fornecedores e fluxos de valor e processos é o das **4 dimensões** → **D**.",
+    "**STN 2024 (Infra) q.23**: avaliar e aproveitar as práticas e ferramentas já existentes → **A** Comece onde você está.",
+    "**STN 2024 (Infra) q.24** → **A** (só I): a cadeia de valor transforma demanda em valor.",
+    "**STN 2024 (Infra) q.25** → **D** (II e III):",
+    "**STN 2024 (Infra) q.26** (ITIL e nuvem) → **B**: ajustar o gerenciamento de capacidade para escalabilidade e flexibilidade do IaaS.",
+    "**TCE-SC 2026 q.85**: identificar a causa raiz e gerenciar soluções de contorno é a **Gestão de Problemas** (alternativa **B**).",
+    "**TCE-SC 2026 q.87**: o conjunto de componentes e atividades que facilitam a criação de valor é o **SVS** (alternativa **C**).",
+    "**BCB 2024 (Cebraspe) q.120**: gestão de riscos ligada à gestão de nível de serviço (identificar e reportar riscos aos níveis de serviço) → **Certo**."
+   ],
+   "pegadinhas": [
+    "\"Ciclo de Vida do Serviço\" (estratégia, desenho, transição, operação, melhoria contínua) é do **ITIL v3**, distratora frequente.",
+    "Atividades da cadeia de valor ≠ estágios do v3.",
+    "Incidente restaura o serviço; problema trata a causa. Mudança ≠ problema.",
+    "Prioridade não é só impacto: inclui urgência.",
+    "A 4ª \"dimensão\" não é \"social e ambiental\"; esses entram como fatores externos (PESTLE)."
+   ],
+   "fontes": [
+    {
+     "titulo": "ITSM.tools – ITIL 4 Explained",
+     "url": "https://itsm.tools/itil-4-explained/"
+    },
+    {
+     "titulo": "InvGate – The Service Value Chain in ITIL 4",
+     "url": "https://blog.invgate.com/service-value-chain"
+    },
+    {
+     "titulo": "ManageEngine – ITIL 4 practices",
+     "url": "https://www.manageengine.com/products/service-desk/itil/itil-4-practices-processes.html"
+    },
+    {
+     "titulo": "Axelos – ITIL 4 practice guides",
+     "url": "https://axelos.com/resource-hub/practice/measurement-and-reporting-management-itil-4-practice-guide"
+    },
+    {
+     "titulo": "ITSM.tools – ITIL (Version 5)",
+     "url": "https://itsm.tools/itil-version-5-explained/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-120",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-27",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-30",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-22",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-23",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-24",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-25",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-26",
+    "fgv-tcesc-2026-auditor-ti-85",
+    "fgv-tcesc-2026-auditor-ti-87",
+    "fgv-sefazam-2022-analista-ti-manha-36",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-27",
+    "fgv-seplagniteroi-2024-appgg-ti-52",
+    "fgv-seplagniteroi-2024-appgg-ti-68",
+    "fgv-pbh-2023-apg-ciencia-computacao-48",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-68",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-69",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-70",
+    "fgv-cvm-2024-analista-ti-infra-tarde-68",
+    "fgv-cvm-2024-analista-ti-infra-tarde-69",
+    "fgv-cvm-2024-analista-ti-infra-tarde-70",
+    "fgv-dataprev-2024-ati-seguranca-60",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-47",
+    "fgv-alema-2023-analista-sistemas-39",
+    "fgv-tjdft-2022-analista-seguranca-informacao-54",
+    "fgv-tjdft-2022-analista-suporte-ti-52",
+    "fgv-trt13-2022-analista-ti-46",
+    "fgv-tcepe-2025-auditor-ti-49",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-51",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-85",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-86",
+    "fgv-cgesc-2023-auditor-computacao-tarde-24",
+    "fgv-cgesc-2023-auditor-computacao-tarde-29",
+    "fgv-cgesc-2023-auditor-computacao-tarde-30"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 34,
+    "percentualMateria": 0.21
+   }
+  },
+  {
+   "id": "kanban",
+   "status": "revisado",
+   "resumo": "Kanban é \"uma estratégia para otimizar o fluxo de valor através de um processo\" (Kanban Guide, versão atual v2025.5, de maio/2025; práticas, DoW e métricas abaixo conferidas nela). Funciona como **sistema puxado**, baseado em **visualização do fluxo**, **controle do WIP** e **melhoria contínua**. Não prescreve papéis nem cerimônias, e é usado sozinho ou combinado com Scrum.",
+   "conteudo": "## Conceitos\n\n- **3 práticas** (aplicadas juntas):\n  1. definir e visualizar o fluxo de trabalho;\n  2. gerenciar ativamente os itens no fluxo;\n  3. melhorar o fluxo.\n- **Definição de Fluxo de Trabalho (DoW)**, elementos mínimos:\n  - unidades de valor (itens);\n  - pontos de início e fim;\n  - estados intermediários;\n  - **como o WIP é controlado**;\n  - políticas explícitas;\n  - **SLE**: expectativa de nível de serviço, um prazo com probabilidade, baseada no tempo de ciclo histórico.\n- **4 métricas de fluxo obrigatórias**:\n  - **WIP**: iniciados e não terminados;\n  - **Throughput**: itens concluídos por unidade de tempo;\n  - **Work Item Age**: tempo desde o início, para itens em andamento;\n  - **Cycle Time**: do início ao fim.\n- **Controle de WIP** cria o sistema puxado: só se puxa novo trabalho quando há sinal de capacidade.\n- **Quadro Kanban**: colunas = estados. Os limites de WIP por coluna expõem gargalos.\n- Lead time (do pedido à entrega) ≠ cycle time (do início do trabalho ao fim). O CFD (diagrama de fluxo cumulativo) mostra WIP e gargalos.\n- O Scrum Guide 2020 cita *burn-downs*, *burn-ups* e fluxo cumulativo como práticas de previsão; o Kanban é usado para dar visibilidade ao progresso da sprint.",
+   "pontosCobrados": [
+    "**BCB 2024 (Cebraspe) q.118**: \"O Kanban é uma ferramenta que prevê o progresso de uma sprint no Scrum\" → **Certo** (gabarito definitivo; o preliminar era E e foi alterado após recursos, com a justificativa \"o Kanban é uma ferramenta que prevê o progresso de uma sprint no Scrum\").",
+    "Não há questão FGV específica de Kanban na base. Espere cobrança conceitual: WIP, sistema puxado, métricas de fluxo, diferença em relação ao Scrum."
+   ],
+   "pegadinhas": [
+    "Kanban **não** tem sprints, papéis nem eventos obrigatórios; as revisões podem ser contínuas.",
+    "Limitar WIP **aumenta** o fluxo e a previsibilidade (lei de Little: tempo de ciclo ≈ WIP / throughput). Iniciar mais trabalho não acelera a entrega.",
+    "Cycle time ≠ lead time ≠ work item age (este último vale só para itens ainda em andamento)."
+   ],
+   "fontes": [
+    {
+     "titulo": "The Kanban Guide (Vacanti & Coleman)",
+     "url": "https://kanbanguides.org/english/"
+    },
+    {
+     "titulo": "The Scrum Guide 2020",
+     "url": "https://scrumguides.org/scrum-guide.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-118",
+    "fgv-sefazam-2022-analista-ti-manha-31",
+    "fgv-tjdft-2022-analista-dados-57",
+    "fgv-tjdft-2022-analista-sistemas-32",
+    "fgv-tcepe-2025-auditor-ti-61",
+    "fgv-tcepe-2025-auditor-ti-63",
+    "fgv-tcepe-2025-analista-ti-61",
+    "fgv-tcepe-2025-analista-ti-64",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-62"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 9,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "peti",
+   "status": "revisado",
+   "resumo": "O **PETI** (Planejamento Estratégico de TI) traduz a estratégia da organização em objetivos, iniciativas e investimentos de TI, buscando o **alinhamento estratégico TI–negócio**. No governo federal, o instrumento correspondente é o **PDTIC** (Plano Diretor de TIC). As contratações de TIC devem estar em consonância com ele (IN SGD/ME 94/2022, art. 6º, I).",
+   "conteudo": "## Conceitos\n\n- **Alinhamento estratégico**:\n  - a TI apoia e viabiliza a estratégia de negócio, em vez de ser um fim em si;\n  - nasce do planejamento estratégico institucional (PEI), desdobrado em PETI/PDTIC e depois em planos táticos e operacionais.\n- **Etapas típicas**:\n  - diagnóstico: situação atual, SWOT, inventário de necessidades;\n  - definição de objetivos e metas;\n  - priorização de necessidades;\n  - plano de ações, investimentos, pessoal e riscos;\n  - acompanhamento.\n- **Guia de PDTIC do SISP**:\n  - processo em Preparação → Diagnóstico → Planejamento, mais o acompanhamento (v2.0/2.1);\n  - a IN SGD/ME 94/2022 (art. 2º, XXV), como a IN 1/2019 antes dela, define o PDTIC como \"instrumento de diagnóstico, planejamento e gestão dos recursos e processos de TIC\", para um período determinado.\n- **Ferramentas**: BSC (perspectivas financeira, clientes, processos internos, aprendizado e crescimento), SWOT, GUT, cascata de metas do COBIT.\n- **Governança**: comitê de governança digital/TI, que prioriza o portfólio e aprova o PDTIC.\n- O PDTIC liga-se ao Plano de Contratações Anual (Lei 14.133, art. 12, VII) e à Estratégia de Governo Digital (IN 94, art. 6º, II).",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.63**: a ação que garante o alinhamento TI–negócio e apoia a governança é a **integração dos frameworks COBIT e ITIL para estabelecer processos que suportem os objetivos estratégicos de negócios e TI** → **E**.",
+    "**STN 2024 (Infra) q.31, item I**: contratações de TIC em consonância com o PDTIC → correto (ver `contratacao-tic`)."
+   ],
+   "pegadinhas": [
+    "PETI/PDTIC é **instrumento de alinhamento e de governança**, não plano operacional de infraestrutura.",
+    "A alternativa certa costuma conter \"objetivos estratégicos de negócio\" e \"alinhamento\". Desconfie de \"centralização\" e de foco só em operação.",
+    "PDTIC ≠ ETP: o PDTIC planeja a TI do órgão no médio prazo; o ETP planeja **uma** contratação."
+   ],
+   "fontes": [
+    {
+     "titulo": "Guia de PDTIC do SISP v2.0",
+     "url": "https://tic.fiocruz.br/sites/default/files/2020-05/Guia_de_PDTIC_do_SISP_v2.0.pdf"
+    },
+    {
+     "titulo": "Metodologia PDTIC UFPel (cita Guia SISP v2.1)",
+     "url": "https://wikigovernanca.ufpel.edu.br/_media/metodologia.pdtic_2023-2027_.v2.pdf"
+    },
+    {
+     "titulo": "IN SGD/ME 94/2022 (texto reproduzido)",
+     "url": "https://ronnycharles.com.br/?p=9124"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-63",
+    "fgv-sefazam-2022-analista-ti-manha-42",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-31",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-32",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-65",
+    "fgv-cvm-2024-analista-ti-infra-tarde-67",
+    "fgv-tcepe-2025-auditor-ti-51",
+    "fgv-tcepe-2025-analista-ti-51",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-82"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 9,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "pmbok",
+   "status": "revisado",
+   "resumo": "O PMBOK é o padrão do PMI para **gestão de projetos em geral**, não específico de TI.\n\n- A **7ª edição (2021)** trocou a estrutura por processos por **12 princípios** e **8 domínios de desempenho** e enfatiza valor e adaptação (*tailoring*).\n- A **8ª edição (2025)**, segundo o site do PMI, tem **6 princípios** e **7 domínios** (governança, escopo, cronograma, finanças, partes interessadas, recursos, riscos) e retoma processos. Os detalhes estão a confirmar.\n- As questões cobram também técnicas clássicas: EVM, EAP e caminho crítico.",
+   "conteudo": "## Conceitos\n\n- **7ª ed., domínios de desempenho**: partes interessadas, equipe, abordagem de desenvolvimento e ciclo de vida, planejamento, trabalho do projeto, entrega, medição, incerteza.\n- **7ª ed., princípios (12)**: administração (*stewardship*) diligente; equipe colaborativa; partes interessadas; valor; pensamento sistêmico; liderança; **tailoring**; qualidade; complexidade; risco; adaptabilidade e resiliência; mudança.\n- **Tailoring**: adaptação deliberada da abordagem, da governança e dos processos para torná-los mais adequados ao ambiente e ao trabalho.\n- **Inteligência emocional** (Goleman, citada no PMBOK 7):\n  - autoconsciência;\n  - autogerenciamento;\n  - **consciência social** (empatia, escuta ativa);\n  - habilidade social.\n- **EVM (valor agregado)**:\n  - CV = VA − CR; SV = VA − VP;\n  - **CPI = VA/CR**; **SPI = VA/VP**;\n  - valores menores que 1 indicam acima do custo / atrasado;\n  - EAC = ONT/CPI (caso típico).\n- **EAP**: decomposição hierárquica do escopo até pacotes de trabalho. **Regra dos 100%**: o nível pai = soma exata do trabalho dos filhos.\n- **Caminho crítico**: o caminho mais longo, com folga total zero. Folga = LS − ES.\n- **8ª ed. (2025)**:\n  - princípios: visão holística, foco em valor, qualidade incorporada, liderança responsável, sustentabilidade integrada, equipes empoderadas;\n  - fonte: busca no site do PMI; confirmar a tradução oficial.",
+   "pontosCobrados": [
+    "**STN 2024 q.32**: tailoring = **E** \"adaptação deliberada da abordagem, da governança e dos processos...\".",
+    "**STN 2024 q.33**: empatia e escuta ativa = **C** consciência social.",
+    "**TCE-SC 2026 q.79** (VP=500k, VA=400k, CR=450k):",
+    "**TCE-SC 2026 q.81** (filhos somam menos que o pai): a EAP está incompleta; pela regra dos 100%, o pai = soma exata dos subordinados → alternativa **C**.",
+    "**TCE-SC 2026 q.95** (A = 4 dias e B = 6 dias em paralelo; C = 2 dias depois de ambos):",
+    "**TCE-GO 2024 q.61/66**: PMBOK = gestão de projetos em geral (ver `frameworks-governanca`)."
+   ],
+   "pegadinhas": [
+    "CPI e SPI usam **VA no numerador**. Inverter gera 1,12 e 1,25, a distratora clássica.",
+    "O PMBOK 7 **não** é metodologia ágil nem só para TI; ele abarca abordagens preditivas, adaptativas e híbridas.",
+    "Tailoring ≠ *stewardship*. Consciência social ≠ habilidade social (esta trata de gerir relacionamentos e influenciar).",
+    "Folga zero ⇒ caminho crítico. O nível pai da EAP **não** esconde reserva."
+   ],
+   "fontes": [
+    {
+     "titulo": "PMI – PMBOK Guide",
+     "url": "https://www.pmi.org/pmbok-guide-standards/foundational/PMBOK"
+    },
+    {
+     "titulo": "PMI – PMBOK Guide (página 8ª edição)",
+     "url": "https://www.pmi.org/PMBOK-guide"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-32",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-33",
+    "fgv-tcesc-2026-auditor-ti-79",
+    "fgv-tcesc-2026-auditor-ti-81",
+    "fgv-tcesc-2026-auditor-ti-95",
+    "fgv-sefazam-2022-analista-ti-manha-27",
+    "fgv-sefazam-2022-analista-ti-manha-32",
+    "fgv-sefazam-2022-analista-ti-manha-41",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-21",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-22",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-24",
+    "fgv-seplagniteroi-2024-appgg-ti-72",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-61",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-62",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-63",
+    "fgv-cvm-2024-analista-ti-infra-tarde-61",
+    "fgv-cvm-2024-analista-ti-infra-tarde-62",
+    "fgv-cvm-2024-analista-ti-infra-tarde-63",
+    "fgv-cvm-2024-analista-ti-infra-tarde-64",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-61",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-62",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-63",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-64",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-65",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-66",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-67",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-68",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-69",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-70",
+    "fgv-dataprev-2024-ati-desenvolvimento-70",
+    "fgv-dataprev-2024-ati-seguranca-61",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-48",
+    "fgv-alema-2023-analista-sistemas-42",
+    "fgv-tjdft-2022-analista-dados-56",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-83",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-84",
+    "fgv-tcees-2023-auditor-ti-69"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 37,
+    "percentualMateria": 0.23
+   }
+  },
+  {
+   "id": "scrum",
+   "status": "revisado",
+   "resumo": "Scrum é um framework leve e **empírico** (pilares: transparência, inspeção e adaptação) para gerar valor em problemas complexos. O **Guia Scrum 2020** define:\n\n- um **Scrum Team**: Product Owner, Scrum Master e Developers, normalmente com 10 pessoas ou menos;\n- **5 eventos**;\n- **3 artefatos**, cada um com seu **compromisso**.",
+   "conteudo": "## Conceitos\n\n- **Valores**: compromisso, foco, abertura, respeito, coragem.\n- **Responsabilidades (accountabilities)**:\n  - **Product Owner**:\n    - maximiza o valor do produto;\n    - gerencia e ordena o Product Backlog;\n    - é **uma pessoa**, não um comitê;\n    - quem quer mudar o backlog deve convencer o PO.\n  - **Scrum Master**:\n    - responde pela eficácia do time e promove o Scrum;\n    - remove impedimentos;\n    - serve ao PO, aos Developers e à organização.\n  - **Developers**:\n    - criam o plano da Sprint (Sprint Backlog);\n    - decidem **como** transformar itens em Incremento;\n    - respondem pela qualidade (aderência à DoD).\n- **Eventos**, com timeboxes máximos para uma Sprint de 1 mês:\n  - Sprint ≤ 1 mês;\n  - Sprint Planning ≤ 8h: **por quê** (Sprint Goal), **o quê** e **como**; o \"como\" é dos Developers;\n  - Daily Scrum = 15 min, dos Developers;\n  - Sprint Review ≤ 4h;\n  - Retrospectiva ≤ 3h.\n- **Artefatos e compromissos**:\n  - Product Backlog → **Product Goal**;\n  - Sprint Backlog → **Sprint Goal**;\n  - Incremento → **Definition of Done**.\n- **Durante a Sprint**:\n  - nenhuma mudança que ponha em risco a Sprint Goal;\n  - a qualidade não diminui;\n  - o escopo pode ser renegociado com o PO.\n  - Só o **PO pode cancelar** a Sprint, e só se a Sprint Goal ficar obsoleta.\n- **DoD**: o item que não a atende não pode ser liberado nem apresentado na Review e volta ao Product Backlog.\n- **Fora do Guia** (práticas complementares):\n  - *user story* (\"como <papel>, quero <objetivo>, para <benefício>\");\n  - velocidade, story points, planning poker;\n  - o burndown: o Guia 2020 apenas cita *burn-downs* e *burn-ups* como práticas de previsão.",
+   "pontosCobrados": [
+    "**STN 2024 q.34**: burndown = representação visual do **trabalho restante em relação ao tempo** → **A**.",
+    "**STN 2024 q.35**: o requisito escrito pela perspectiva do stakeholder (quem, o quê, por quê) é a **user story** → **B**.",
+    "**SEFMG 2023 q.17**: quem prioriza o backlog e maximiza o valor entregue é o **Product Owner** (alternativa **D**).",
+    "**TCE-SC 2026 q.83** (diretor pede funcionalidade no meio da Sprint): o Scrum Master orienta o diretor a falar com o **PO** para priorizar no Product Backlog → alternativa **C**.",
+    "**TCE-SC 2026 q.94** (ignorar a DoD para cumprir prazo): cria **dívida técnica oculta**, mascara o progresso real e encarece a manutenção → alternativa **B**.",
+    "**BCB 2024 (Cebraspe) q.117**: \"na Sprint Planning o PO define como será executado o trabalho\" → **Errado**; quem decide o \"como\" são os Developers."
+   ],
+   "pegadinhas": [
+    "O PO decide o **quê/valor**; os Developers decidem o **como**; o Scrum Master **não** inclui itens nem cancela a Sprint.",
+    "Só o PO cancela a Sprint. O Scrum Master não \"interrompe\" a Sprint por pedido da diretoria.",
+    "\"Software funcionando mais que documentação abrangente\" **não** autoriza ignorar a DoD.",
+    "O Guia 2020 trocou o \"Time de Desenvolvimento\" por \"Developers\" e \"papéis\" por \"responsabilidades\"; não fala em \"auto-organizado\" e sim em \"autogerenciável\".",
+    "User story, velocity e story points **não** estão no Guia Scrum."
+   ],
+   "fontes": [
+    {
+     "titulo": "The Scrum Guide 2020",
+     "url": "https://scrumguides.org/scrum-guide.html"
+    },
+    {
+     "titulo": "Scrum Guide 2020 (PT-BR, PDF)",
+     "url": "https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-117",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-34",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-35",
+    "fgv-sefmg-2023-auditor-ti-17",
+    "fgv-tcesc-2026-auditor-ti-83",
+    "fgv-tcesc-2026-auditor-ti-94",
+    "fgv-sefazam-2022-analista-ti-manha-28",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-37",
+    "fgv-seplagniteroi-2024-appgg-ti-61",
+    "fgv-pbh-2023-apg-ciencia-computacao-43",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-19",
+    "fgv-dataprev-2024-ati-desenvolvimento-53",
+    "fgv-dataprev-2024-ati-desenvolvimento-68",
+    "fgv-dataprev-2024-ati-desenvolvimento-69",
+    "fgv-dataprev-2024-ati-seguranca-59",
+    "fgv-mpsc-2022-analista-ti-73",
+    "fgv-tjdft-2022-analista-sistemas-54",
+    "fgv-trt13-2022-analista-ti-55",
+    "fgv-tcepe-2025-auditor-ti-61",
+    "fgv-tcepe-2025-auditor-ti-63",
+    "fgv-tcepe-2025-auditor-ti-64",
+    "fgv-tcepe-2025-analista-ti-61",
+    "fgv-tcepe-2025-analista-ti-63",
+    "fgv-tcepe-2025-analista-ti-64",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-61",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-62",
+    "fgv-cgesc-2023-auditor-computacao-tarde-4",
+    "fgv-cgesc-2023-auditor-computacao-tarde-5"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 28,
+    "percentualMateria": 0.17
+   }
+  },
+  {
+   "id": "segregacao-terceirizacao",
+   "status": "revisado",
+   "resumo": "A **segregação de funções** separa atividades conflitantes (solicitar/autorizar, executar/aprovar, desenvolver/operar, desenvolver/auditar) para **reduzir conflitos de interesse, erros e fraudes**. É princípio explícito da Lei 14.133/2021.\n\nA **terceirização (execução indireta)** de TI exige **análise prévia de necessidade e impacto**, e há limites legais: o Decreto 9.507/2018 e a IN SGD/ME 94/2022.",
+   "conteudo": "## Conceitos\n\n- **Lei 14.133/2021**:\n  - **art. 5º** lista a \"segregação de funções\" entre os princípios;\n  - **art. 7º, §1º**: veda designar o mesmo agente para funções simultâneas mais suscetíveis a riscos, \"de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes\".\n- **Segregação em TI**: desenvolvimento × produção (operação); requisitante × aprovador de mudança; desenvolvedor × revisor/auditor; quem concede acesso × quem usa. Em times pequenos, controles compensatórios (logs, revisão independente).\n- **Decreto 9.507/2018, art. 3º**: não podem ser objeto de execução indireta na administração direta, autárquica e fundacional os serviços que:\n  - envolvam tomada de decisão ou posicionamento institucional (planejamento, coordenação, supervisão e controle);\n  - sejam **estratégicos**, cuja terceirização comprometa o controle de processos, conhecimentos e tecnologias;\n  - estejam ligados a poder de polícia, regulação, outorga e sanção;\n  - sejam inerentes a cargos do órgão.\n  - Serviços auxiliares, instrumentais ou acessórios podem ser terceirizados, sem transferir a responsabilidade.\n- **Decreto 9.507/2018, art. 7º** veda nos editais:\n  - indexação por índices gerais (quando há dedicação de mão de obra);\n  - objeto como mero fornecimento de mão de obra;\n  - reembolso de salários;\n  - pessoalidade e subordinação direta.\n- **IN SGD/ME 94/2022**:\n  - **art. 3º** veda contratar mais de uma solução de TIC num único contrato e os serviços do art. 3º do Decreto 9.507 (ex.: gestão de processos e de segurança da informação). Admite apoio técnico ao planejamento sob supervisão exclusiva de servidores.\n  - **art. 4º**: quem presta a solução não pode ser quem a avalia, mede ou apoia sua fiscalização.\n  - **art. 5º** veda subordinação, pessoas nominadas e reembolso de salários (ver `contratacao-tic`).\n- **Antes de terceirizar**:\n  - análise de necessidades, custos (TCO), riscos e impacto em processos e pessoas;\n  - definição de SLAs;\n  - plano de transição e saída (lock-in, transferência de conhecimento).",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.65**: o objetivo principal da segregação de funções é **minimizar conflitos de interesse e prevenir fraudes** → **B**.",
+    "**TCE-GO 2024 q.62**: a etapa crítica antes de terceirizar é **conduzir uma análise detalhada das necessidades da empresa e do impacto da terceirização no ambiente de TI e nos funcionários** → **C**.",
+    "**TCE-GO 2024 q.64**: equipes distintas para incidente e problema; não concentrar desenvolvimento+operação nem mudança+liberação → **B** (ver `frameworks-governanca`)."
+   ],
+   "pegadinhas": [
+    "Segregação **não** visa eficiência, rapidez nem redução de custo/pessoal: as distratoras de q.65 usam exatamente isso.",
+    "Cortar pessoal antes de contratar ou \"focar em tendências de mercado\" não é etapa prévia válida.",
+    "A terceirização transfere a execução, **não a responsabilidade**. A gestão e a fiscalização ficam com a Administração.",
+    "A empresa que executa não pode ser a mesma que mede ou fiscaliza (IN 94, art. 4º)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Lei 14.133/2021 (arts. 5º e 7º)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+    },
+    {
+     "titulo": "Decreto 9.507/2018 (execução indireta)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9507.htm"
+    },
+    {
+     "titulo": "IN SGD/ME 94/2022 (texto reproduzido)",
+     "url": "https://ronnycharles.com.br/?p=9124"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-62",
+    "fgv-tcego-2024-analista-ti-65"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.01
+   }
+  }
+ ]
+}

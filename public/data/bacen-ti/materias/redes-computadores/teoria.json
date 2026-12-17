@@ -1,0 +1,417 @@
+{
+ "materia": "redes-computadores",
+ "topicos": [
+  {
+   "id": "dns",
+   "status": "revisado",
+   "resumo": "DNS é um banco de dados **distribuído e hierárquico** (árvore invertida a partir da raiz \".\") que mapeia nomes em registros (IP, servidores de e-mail etc.). O espaço de nomes é dividido em **zonas** delegadas a servidores **autoritativos**; *resolvers* recursivos fazem a busca e mantêm cache (TTL). Usa porta **53**, **UDP** para consultas comuns e **TCP** para transferência de zona e respostas grandes/truncadas.",
+   "conteudo": "## Conceitos\n\n- **Hierarquia**: raiz → TLDs (gTLD `.com`, ccTLD `.br`) → domínios de 2º nível → subdomínios. **FQDN**: nome completo até a raiz (ex.: `www.bcb.gov.br.`) — inclui **todos** os níveis.\n- **Limites (RFC 1035)**: rótulo ≤ **63** octetos; nome ≤ **255** octetos; mensagem UDP ≤ **512** octetos (sem EDNS); TTL inteiro de 32 bits. Comparações de nomes **não diferenciam maiúsculas/minúsculas**. Livros (Forouzan) citam árvore com no máximo **128 níveis** (0 a 127) — consequência dos 255 octetos.\n- **Transporte**: UDP/53 recomendado para consultas; resposta > 512 bytes → bit **TC** (truncado) e cliente repete via **TCP**; **EDNS(0)** permite UDP maior; transferência de zona (AXFR/IXFR) usa TCP. RFC 7766 tornou o suporte a TCP obrigatório.\n- **Resolução recursiva**: o cliente pede a um servidor que resolve tudo e devolve a resposta final. **Iterativa**: cada servidor consultado devolve a melhor referência (próximo servidor) e quem pergunta segue consultando.\n- **Registros (RR)**: A (IPv4), AAAA (IPv6), CNAME (apelido), MX (e-mail, com preferência), NS (servidor autoritativo), PTR (reverso, `in-addr.arpa`/`ip6.arpa`), SOA (início de autoridade, serial, timers), TXT (SPF, DKIM, DMARC), SRV, CAA. Mensagens DNS: **consulta e resposta** usam o mesmo formato (cabeçalho, pergunta, resposta, autoridade, adicional).\n- **Servidores**: primário/mestre e secundário/escravo (cópias via transferência de zona), cache-only, *forwarders*; 13 identidades de servidores raiz (A–M) com anycast.\n- **Segurança**: *cache poisoning*, amplificação DDoS, tunelamento DNS; **DNSSEC** (assinaturas RRSIG, DNSKEY, DS — integridade/autenticidade, **sem** confidencialidade); DoT (853) e DoH (443) para privacidade.",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.80** — correta: DNS é árvore invertida com raiz no topo e **máximo de 128 níveis** (**E**). Erradas: \"dois tipos de registros (consulta e resposta)\" (são tipos de **mensagem**; registros são A, MX...); B descreve resolução **recursiva**, não iterativa; FQDN **inclui** todos os níveis; limite do UDP é **512** bytes, não 1024.",
+    "**STN 2024 q.13** — esquema hierárquico de nomes que **não podem exceder 255 caracteres** (**B**). Erradas: usa TCP para converter nomes (usa principalmente UDP); banco **centralizado** (é distribuído); zonas **superpostas** e sensível a maiúsculas (zonas não se sobrepõem; é case-insensitive); mapeia nome a número de série da placa de rede (mapeia a IP)."
+   ],
+   "pegadinhas": [
+    "Recursiva = servidor faz o trabalho; iterativa = cliente segue as referências.",
+    "DNS é **case-insensitive**; distribuído (não centralizado).",
+    "512 bytes (UDP clássico), 63 por rótulo, 255 por nome.",
+    "MX aponta para **nome** de host, não IP; CNAME não pode coexistir com outros registros no mesmo nome."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 1034 (Domain Names – Concepts and Facilities)",
+     "url": "https://www.rfc-editor.org/rfc/rfc1034"
+    },
+    {
+     "titulo": "RFC 1035 (Domain Names – Implementation and Specification)",
+     "url": "https://www.rfc-editor.org/rfc/rfc1035"
+    },
+    {
+     "titulo": "RFC 6891 (EDNS(0))",
+     "url": "https://www.rfc-editor.org/rfc/rfc6891"
+    },
+    {
+     "titulo": "RFC 7766 (DNS Transport over TCP)",
+     "url": "https://www.rfc-editor.org/rfc/rfc7766"
+    },
+    {
+     "titulo": "RFC 4033 (DNSSEC Introduction)",
+     "url": "https://www.rfc-editor.org/rfc/rfc4033"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-80",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-13",
+    "fgv-sjc-2024-analista-ti-30",
+    "fgv-cvm-2024-analista-ti-infra-tarde-37",
+    "fgv-cvm-2024-analista-ti-infra-tarde-45",
+    "fgv-cvm-2024-analista-ti-infra-tarde-50",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-60",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-76",
+    "fgv-tjdft-2022-analista-suporte-ti-42"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 9,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "enlace-ethernet",
+   "status": "revisado",
+   "resumo": "A camada de enlace entrega quadros entre nós vizinhos: enquadramento, endereçamento físico (MAC), detecção de erros (CRC/FCS) e controle de acesso ao meio. **Ethernet (IEEE 802.3)** domina as LANs; **pontes/switches** (camada 2) aprendem MACs e encaminham quadros; **ARP** mapeia IPv4 → MAC; **STP** evita laços; **VLAN (802.1Q)** segmenta logicamente. Tecnologias de WAN legadas (ATM, Frame Relay) ainda aparecem em prova.",
+   "conteudo": "## Conceitos\n\n- **Subcamadas**: LLC (802.2) e MAC.\n- **Quadro Ethernet**: preâmbulo (7) + SFD (1) + MAC destino (6) + MAC origem (6) + Tipo/Comprimento (2) + dados (**46–1500**) + FCS/CRC-32 (4). Quadro mínimo 64 bytes; MTU 1500.\n- **MAC**: 48 bits (24 bits OUI do fabricante); broadcast `FF:FF:FF:FF:FF:FF`.\n- **CSMA/CD**: Ethernet half-duplex (hubs) — detecta colisão e usa *backoff* exponencial binário. Em full-duplex com switch não há colisão.\n- **ARP** (RFC 826): mapeamento **dinâmico** IPv4 → MAC; *request* em broadcast, *reply* em unicast; cache ARP. **RARP** (inverso, obsoleto), **ARP gratuito**; no IPv6 isso é feito pelo **NDP** (ICMPv6).\n- **Ponte transparente** (802.1D): opera em **modo promíscuo** (aceita todos os quadros de todas as LANs conectadas), aprende por **backward learning** (MAC de origem → porta), encaminha/filtra pelo MAC de destino, inunda (*flood*) destinos desconhecidos; transparente aos hosts. **STP** (802.1D)/RSTP (802.1w) elimina laços elegendo ponte raiz e bloqueando portas.\n- **Switch** = ponte multiportas; modos *store-and-forward* (verifica CRC), *cut-through*, *fragment-free*. Cada porta = domínio de colisão; VLAN = domínio de broadcast.\n- **VLAN 802.1Q**: tag de 4 bytes com VID de 12 bits (até 4094 VLANs úteis); portas *access* × *trunk*.\n- **Dispositivos por camada**: hub/repetidor (física), ponte/switch (enlace), roteador (rede).\n- **ATM**: **células de tamanho fixo de 53 bytes** (5 de cabeçalho + 48 de dados); orientado a conexão (circuitos virtuais identificados por **VPI/VCI** — sabe-se a qual conexão cada célula pertence); **entrega em ordem**, mas **não garante entrega** (células podem ser descartadas); opera sobre fibra (SONET/SDH) e outros meios.\n- **Erros**: paridade, checksum, **CRC**; correção (Hamming). Protocolos de janela: stop-and-wait, Go-Back-N, Selective Repeat.\n- **PPP**: enlace ponto a ponto (LCP, NCP; autenticação PAP/CHAP).",
+   "pontosCobrados": [
+    "**STN 2024 q.54** — mapeamento dinâmico de IPv4 para MAC = **ARP** (**A**). Distratores: ICMP, IMAP, RTP, XMPP.",
+    "**STN 2024 q.55** — ponte transparente \"opera em modo promíscuo, aceitando cada frame transmitido em todas as LANs com que está conectada\" (**A**). Erradas: examina endereços de **rede** (isso é roteador); conecta protocolos de transporte diferentes (gateway); converte IPv6↔IPv4; amplifica sinal (repetidor).",
+    "**STN 2024 q.58** — ATM \"**nunca entrega células fora de ordem**\" (**B**). Erradas: sempre entrega todas (não garante); células de tamanho variável (fixo, 53 B); não permite saber a conexão (VPI/VCI permite); só cobre (não).",
+    "**TCE-GO 2024 q.75** (roteamento-interconexao) — hub: física; roteador: rede; switch e ponte: enlace."
+   ],
+   "pegadinhas": [
+    "ARP resolve IP→MAC; DNS resolve nome→IP; DHCP atribui IP.",
+    "Ponte/switch olham MAC (camada 2); roteador olha IP (camada 3).",
+    "ATM: ordem garantida, entrega não.",
+    "Switch separa domínios de **colisão**, não de **broadcast** (isso exige VLAN/roteador)."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 826 (Ethernet Address Resolution Protocol)",
+     "url": "https://www.rfc-editor.org/rfc/rfc826"
+    },
+    {
+     "titulo": "IEEE 802.3 Ethernet Working Group",
+     "url": "https://www.ieee802.org/3/"
+    },
+    {
+     "titulo": "IEEE 802.1D (MAC Bridges) / 802.1Q",
+     "url": "https://www.ieee802.org/1/"
+    },
+    {
+     "titulo": "ITU-T I.361 (B-ISDN ATM layer specification)",
+     "url": "https://www.itu.int/rec/T-REC-I.361"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-54",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-55",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-58",
+    "fgv-sefazam-2022-analista-ti-tarde-46",
+    "fgv-sefazam-2022-analista-ti-tarde-51",
+    "fgv-sefazam-2022-analista-ti-tarde-57",
+    "fgv-seplagniteroi-2024-appgg-ti-56",
+    "fgv-cvm-2024-analista-ti-infra-tarde-43",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-58",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-72",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-78",
+    "fgv-alema-2023-analista-suporte-rede-51",
+    "fgv-alema-2023-analista-suporte-rede-55",
+    "fgv-tjdft-2022-analista-suporte-ti-38",
+    "fgv-tjdft-2022-analista-suporte-ti-45",
+    "fgv-trt13-2022-analista-ti-41",
+    "fgv-trt16-2022-analista-ti-65",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-70",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-36"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 19,
+    "percentualMateria": 0.17
+   }
+  },
+  {
+   "id": "fundamentos-redes",
+   "status": "revisado",
+   "resumo": "Fundamentos: modelos em camadas (**OSI** com 7 camadas; **TCP/IP** com 4/5), topologias, classificação de redes (PAN, LAN, MAN, WAN), comutação (circuitos × pacotes), endereçamento IPv4/IPv6, sub-redes/CIDR, endereços privados (RFC 1918) e **NAT**.",
+   "conteudo": "## Conceitos\n\n- **OSI** (de baixo para cima): 1 Física, 2 Enlace, 3 **Rede** (IP, ICMP, roteamento), 4 **Transporte** (TCP, UDP), 5 Sessão, 6 Apresentação, 7 Aplicação. **TCP/IP**: Acesso à rede/enlace, Internet, Transporte, Aplicação.\n- **PDUs**: bits (física), quadro (enlace), pacote/datagrama (rede), segmento (TCP)/datagrama (UDP), mensagem (aplicação).\n- **Topologias**: barramento, anel, estrela, árvore, malha. **Malha completa (full-mesh)** com *n* nós: **n(n−1)/2** enlaces (cada nó com n−1 portas).\n- **Endereços privados (RFC 1918)**: **10.0.0.0/8** (10.0.0.0–10.255.255.255, ~16,7 milhões), **172.16.0.0/12** (172.16.0.0–172.31.255.255, ~1 milhão), **192.168.0.0/16** (65.536). Outros especiais: 127.0.0.0/8 (loopback), 169.254.0.0/16 (link-local), 100.64.0.0/10 (CGNAT).\n- **NAT/NAPT** (RFC 3022): traduz endereços privados para públicos; NAPT/PAT usa portas para multiplexar vários hosts em um IP.\n- **CIDR**: prefixo /n → 2^(32−n) endereços (2^(32−n) − 2 hosts utilizáveis em sub-rede tradicional). Classes históricas A (/8), B (/16), C (/24), D (multicast 224/4), E (reservado).\n- **IPv6**: 128 bits, notação hexadecimal com `::`; sem broadcast (usa multicast); cabeçalho fixo de 40 bytes com cabeçalhos de extensão; NDP substitui ARP.\n- **TCP** (orientado a conexão, confiável, *3-way handshake*, controle de fluxo e congestionamento) × **UDP** (sem conexão, sem garantia, baixo overhead).\n- **Portas bem conhecidas**: 20/21 FTP, 22 SSH, 23 Telnet, 25 SMTP, 53 DNS, 67/68 DHCP, 80 HTTP, 110 POP3, 143 IMAP, 161/162 SNMP, 443 HTTPS, 3389 RDP.\n- **Métricas**: largura de banda, vazão (*throughput*), latência, *jitter*, perda.",
+   "pontosCobrados": [
+    "**STN 2024 q.8** — faixa privada com **mais** endereços = **10.0.0.0–10.255.255.255/8** (**D**). Distratores: 127.x (loopback), 172.16/12, 192.168/16, 194.24.16.0/20 (público).",
+    "**STN 2024 q.52** — full-mesh com 28 computadores: 28×27/2 = **378** conexões (**D**).",
+    "**STN 2024 q.53** — no OSI, IP e TCP pertencem às camadas **Rede e Transporte** (**C**)."
+   ],
+   "pegadinhas": [
+    "Full-mesh: não esquecer de dividir por 2 (28×27 = 756 seria contar cada enlace duas vezes).",
+    "127.0.0.0/8 é loopback, não privada para NAT.",
+    "172.16/12 vai até **172.31**, não 172.16.255.255.",
+    "ICMP é camada de rede (mesmo sendo encapsulado no IP); ARP é tratado como enlace/\"2,5\"."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 1918 (Address Allocation for Private Internets)",
+     "url": "https://www.rfc-editor.org/rfc/rfc1918"
+    },
+    {
+     "titulo": "RFC 1122 (Requirements for Internet Hosts)",
+     "url": "https://www.rfc-editor.org/rfc/rfc1122"
+    },
+    {
+     "titulo": "RFC 3022 (Traditional NAT)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3022"
+    },
+    {
+     "titulo": "RFC 6890 (Special-Purpose IP Address Registries)",
+     "url": "https://www.rfc-editor.org/rfc/rfc6890"
+    },
+    {
+     "titulo": "ITU-T X.200 (Modelo de referência OSI)",
+     "url": "https://www.itu.int/rec/T-REC-X.200"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-8",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-52",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-53",
+    "fgv-sefazam-2022-analista-ti-tarde-45",
+    "fgv-sefazam-2022-analista-ti-tarde-47",
+    "fgv-sefazam-2022-analista-ti-tarde-48",
+    "fgv-sefazam-2022-analista-ti-tarde-50",
+    "fgv-sefazam-2022-analista-ti-tarde-56",
+    "fgv-seplagniteroi-2024-appgg-ti-41",
+    "fgv-seplagniteroi-2024-appgg-ti-42",
+    "fgv-seplagniteroi-2024-appgg-ti-44",
+    "fgv-seplagniteroi-2024-appgg-ti-56",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-45",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-46",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-50",
+    "fgv-cvm-2024-analista-ti-infra-tarde-44",
+    "fgv-cvm-2024-analista-ti-infra-tarde-49",
+    "fgv-dataprev-2024-ati-desenvolvimento-44",
+    "fgv-dataprev-2024-ati-seguranca-41",
+    "fgv-dataprev-2024-ati-seguranca-43",
+    "fgv-dataprev-2024-ati-seguranca-45",
+    "fgv-dataprev-2024-ati-seguranca-46",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-54",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-59",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-69",
+    "fgv-alema-2023-analista-suporte-rede-31",
+    "fgv-alema-2023-analista-suporte-rede-43",
+    "fgv-alema-2023-analista-suporte-rede-46",
+    "fgv-alema-2023-analista-suporte-rede-47",
+    "fgv-alema-2023-analista-suporte-rede-53",
+    "fgv-tjdft-2022-analista-seguranca-informacao-26",
+    "fgv-tjdft-2022-analista-seguranca-informacao-27",
+    "fgv-tjdft-2022-analista-seguranca-informacao-28",
+    "fgv-tjdft-2022-analista-seguranca-informacao-29",
+    "fgv-tjdft-2022-analista-seguranca-informacao-32",
+    "fgv-tjdft-2022-analista-seguranca-informacao-34",
+    "fgv-tjdft-2022-analista-seguranca-informacao-35",
+    "fgv-tjdft-2022-analista-suporte-ti-36",
+    "fgv-tjdft-2022-analista-suporte-ti-37",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-68",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-69",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-70",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-33"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 43,
+    "percentualMateria": 0.39
+   }
+  },
+  {
+   "id": "gerencia-snmp",
+   "status": "revisado",
+   "resumo": "Gerência de redes com **SNMP**: um **gerente** (NMS) consulta/configura **agentes** nos dispositivos, que expõem objetos definidos na **MIB** (estruturada pela **SMI**, identificados por **OID** em árvore). Operações: GET/GETNEXT/GETBULK (leitura), SET (escrita), **TRAP/INFORM** (notificações assíncronas do agente). Portas UDP **161** (consultas ao agente) e **162** (traps ao gerente).",
+   "conteudo": "## Conceitos\n\n- **Componentes**: gerente, agente, MIB, protocolo SNMP. **SMI**: regras/tipos para definir objetos (ASN.1). **MIB**: base de objetos gerenciáveis (não é protocolo).\n- **MIB-II (RFC 1213)**, sob `mib-2` (1.3.6.1.2.1): **system (1)**, **interfaces (2)**, **at (3)** — *Address Translation*, tabela que mapeia endereços de rede (IP) a endereços físicos (**tabela ARP**); **ip (4)**, **icmp (5)**, **tcp (6)**, **udp (7)**, **egp (8)**, transmission (10), **snmp (11)**. O grupo **at** é *deprecated* (substituído por `ipNetToMediaTable` no grupo ip).\n- **PDUs (RFC 3416)**: GetRequest, GetNextRequest, **GetBulkRequest** (SNMPv2, varre tabelas grandes), Response, SetRequest, **InformRequest** (notificação **confirmada**), **SNMPv2-Trap** (notificação **não confirmada**), Report. Trap e Inform são originados pelo agente/entidade notificadora, sem solicitação do gerente.\n- **Versões**: **SNMPv1** e **v2c** — autenticação por *community string* em texto claro; **SNMPv3** — **USM** (autenticação e privacidade/cifração por usuário) e **VACM** (controle de acesso por visão).\n- **Modelo FCAPS (ISO)**: Falhas, Configuração, Contabilização (*accounting*), Desempenho (*performance*), Segurança.\n- **RMON**: MIB de monitoramento remoto (estatísticas de segmento). Alternativas modernas: NETCONF/YANG, telemetria, NetFlow/IPFIX (fluxos), syslog.",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.77** — objeto MIB que define informações sobre a **tabela ARP** = **at** (**C**). Distratores: sys(tem), if (interfaces), ip, icmp.",
+    "**STN 2024 q.57** — agente avisa o gerente sobre evento não previsto por **TRAP** (**E**). GET, GETBULK, GETNEXT e SET são iniciados pelo gerente."
+   ],
+   "pegadinhas": [
+    "Trap: agente → gerente, **UDP 162**, sem confirmação; Inform: com confirmação. Get/Set: gerente → agente, **UDP 161**.",
+    "MIB é base de informações, não protocolo (o enunciado da TCE-GO chama de \"protocolo MIB\" — imprecisão da banca).",
+    "GETBULK não existe no SNMPv1.",
+    "*Community string* não é segurança forte; só o SNMPv3 cifra."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 1213 (MIB-II)",
+     "url": "https://www.rfc-editor.org/rfc/rfc1213"
+    },
+    {
+     "titulo": "RFC 3416 (Protocol Operations for SNMPv2)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3416"
+    },
+    {
+     "titulo": "RFC 3411 (Architecture for SNMP Management Frameworks)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3411"
+    },
+    {
+     "titulo": "RFC 3414 (User-based Security Model for SNMPv3)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3414"
+    },
+    {
+     "titulo": "RFC 2578 (SMIv2)",
+     "url": "https://www.rfc-editor.org/rfc/rfc2578"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-77",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-57",
+    "fgv-seplagniteroi-2024-appgg-ti-73",
+    "fgv-dataprev-2024-ati-seguranca-44",
+    "fgv-alema-2023-analista-sistemas-45",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-34"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 6,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "redes-sem-fio",
+   "status": "revisado",
+   "resumo": "Redes sem fio usam ondas eletromagnéticas (rádio, micro-ondas, infravermelho, luz/laser). WLANs seguem **IEEE 802.11** (Wi-Fi), com acesso ao meio **CSMA/CA** e técnicas de transmissão **FHSS, DSSS/HR-DSSS, OFDM** e, nas gerações atuais, **OFDMA/MIMO**. Segurança: WPA2/WPA3 (ver seguranca-redes).",
+   "conteudo": "## Conceitos\n\n- **Meios (Tanenbaum, cap. 2)**: rádio (omnidirecional, atravessa paredes, baixa frequência); **micro-ondas** (viajam em linha reta → antenas **alinhadas com precisão**, visada direta, sofrem com chuva em frequências altas); **infravermelho** (curto alcance, **não atravessa paredes** — útil para controles remotos e evita interferência entre salas); **laser/óptico no espaço livre** (alta banda, mas **não atravessa chuva/neblina** e sofre com correntes de convecção); **ondas milimétricas** (alta banda, alcance curto, sinal **diminui** com a distância). **Satélite**: GEO (~36 mil km, atraso de ida e volta ~250–280 ms), MEO, LEO (baixo atraso) — atraso nunca é nulo.\n- **Técnicas de transmissão**:\n  - **FHSS**: salta de frequência segundo sequência **pseudoaleatória conhecida** por transmissor e receptor (semente compartilhada).\n  - **DSSS**: espalha cada bit por uma sequência de *chips* (802.11 original, 1–2 Mbps); **HR-DSSS** (802.11b, até 11 Mbps, código CCK).\n  - **OFDM**: divide a banda em **múltiplas subportadoras ortogonais** que transmitem dados em paralelo/independente (802.11a/g/n/ac). **OFDMA** (802.11ax): subportadoras repartidas entre usuários.\n  - **CDMA**: todos transmitem ao mesmo tempo na mesma banda, separados por códigos ortogonais (dividir em canais e *slots* de tempo descreve FDMA/TDMA, p.ex. GSM).\n- **Padrões 802.11**: b (2,4 GHz, 11 Mbps, HR-DSSS); a (5 GHz, 54 Mbps, OFDM); g (2,4 GHz, 54 Mbps, OFDM); n = **Wi-Fi 4** (2,4/5 GHz, MIMO); ac = **Wi-Fi 5** (5 GHz, MU-MIMO); ax = **Wi-Fi 6** (2,4/5 GHz; **6E** inclui 6 GHz; OFDMA); be = **Wi-Fi 7** (2,4/5/6 GHz, canais de 320 MHz, 4K-QAM, MLO; certificação desde 2024).\n- **CSMA/CA**: evita colisões (não detecta); usa espera aleatória (*backoff*), ACK e opcionalmente **RTS/CTS** (resolve terminal oculto). DIFS/SIFS.\n- **Arquitetura**: modo infraestrutura (AP, BSS, ESS, SSID) × ad hoc (IBSS). Quadros de gerência (beacon, probe, association), controle (RTS, CTS, ACK) e dados.\n- **Outras**: Bluetooth (802.15.1, PAN, 2,4 GHz, FHSS), Zigbee (802.15.4), WiMAX (802.16), redes celulares (4G LTE, 5G).",
+   "pontosCobrados": [
+    "**STN 2024 q.51** — \"na transmissão de micro-ondas, as antenas de transmissão e recepção devem estar **alinhadas com o máximo de precisão**\" (**B**). Erradas: infravermelho atravessa prédios; laser atravessa chuva/neblina; sinal milimétrico aumenta com a distância; atraso de satélite nulo.",
+    "**STN 2024 q.59** — \"**OFDM** divide a largura de banda em múltiplas portadoras ortogonais que enviam dados de forma independente\" (**D**). Erradas: CDMA com canais e *slots* (FDMA/TDMA); FHSS com sequência \"desconhecida por ambos\" (é conhecida); DSSS com 2 canais; HR-DSSS com \"transmissão difusa\"."
+   ],
+   "pegadinhas": [
+    "Wi-Fi usa CSMA/**CA**; Ethernet clássica usa CSMA/**CD**.",
+    "FHSS: sequência pseudoaleatória **compartilhada** (senão o receptor não acompanharia).",
+    "Infravermelho **não** atravessa paredes; isso é vantagem de segurança/interferência.",
+    "Wi-Fi 5 é só 5 GHz; Wi-Fi 6E/7 usam 6 GHz."
+   ],
+   "fontes": [
+    {
+     "titulo": "IEEE 802.11 Working Group",
+     "url": "https://www.ieee802.org/11/"
+    },
+    {
+     "titulo": "Wi-Fi Alliance – Generational Wi-Fi User Guide",
+     "url": "https://www.wi-fi.org/system/files/Generational_Wi-Fi_User_Guide_202304.pdf"
+    },
+    {
+     "titulo": "IEEE – The Evolution of Wi-Fi Technology and Standards",
+     "url": "https://standards.ieee.org/uncategorized/the-evolution-of-wi-fi-technology-and-standards"
+    },
+    {
+     "titulo": "HPE Aruba – Wi-Fi generations",
+     "url": "https://arubanetworking.hpe.com/techdocs/aos/wifi-design-deploy/generations/overview/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-51",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-59",
+    "fgv-sefazam-2022-analista-ti-tarde-58",
+    "fgv-seplagniteroi-2024-appgg-ti-45",
+    "fgv-pbh-2023-apg-ciencia-computacao-45",
+    "fgv-dataprev-2024-ati-seguranca-42",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-75",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-79",
+    "fgv-tjdft-2022-analista-suporte-ti-41"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 9,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "roteamento-interconexao",
+   "status": "revisado",
+   "resumo": "Roteadores (camada 3) encaminham pacotes por tabelas de roteamento, preenchidas estaticamente ou por **protocolos de roteamento**. A Internet é um conjunto de **sistemas autônomos (AS)**: dentro do AS usam-se **IGPs** (RIP — vetor de distância; **OSPF**/IS-IS — estado de enlace; EIGRP), entre ASes usa-se o **EGP BGP-4** (vetor de caminho, baseado em **políticas**). Multicast usa **IGMP** (host ↔ roteador) e PIM (entre roteadores). Interconexão: hub (física), ponte/switch (enlace), roteador (rede), gateway (aplicação).",
+   "conteudo": "## Conceitos\n\n- **Dispositivos × camada**: repetidor/**hub** (física, regenera sinal); **ponte/switch** (enlace, MAC); **roteador** e switch L3 (rede, IP); gateway de aplicação/proxy (aplicação).\n- **Vetor de distância** (RIP, métrica = saltos, máx. 15; troca tabela completa com vizinhos; Bellman-Ford; problema de contagem ao infinito — mitigado com *split horizon*, *poison reverse*). **Estado de enlace** (**OSPF**, IS-IS: cada roteador inunda LSAs, monta mapa completo e roda **Dijkstra/SPF**; áreas com *backbone* área 0; métrica = custo; converge rápido). **Vetor de caminho** (**BGP**: anuncia o caminho de ASes — AS_PATH — evita laços; eBGP/iBGP sobre **TCP 179**; decisões por políticas/atributos como LOCAL_PREF, AS_PATH, MED).\n- **IGP × EGP**: IGP otimiza métricas dentro de um AS; EGP (BGP) foi projetado para impor **políticas de roteamento** entre ASes (comerciais, políticas, de segurança).\n- **Distância administrativa** (Cisco): conectado 0, estático 1, eBGP 20, OSPF 110, RIP 120 (valores de fabricante — não são padrão IETF).\n- **Encaminhamento**: *longest prefix match*; rota padrão 0.0.0.0/0; TTL decrementado a cada salto; fragmentação no IPv4.\n- **IGMP**: hosts informam a roteadores **vizinhos** os grupos multicast de que participam (o roteador mantém lista de grupos com membros por interface). Mensagens IGMPv2: Membership Query, v2 Membership Report, Leave Group. Enviadas com **TTL = 1** e opção Router Alert (RFC 2236). Relatório não solicitado ao entrar no grupo é repetido \"uma ou duas vezes\" após curtos intervalos (Robustness = 2). IGMPv3 adiciona filtro de origem (SSM); no IPv6 o equivalente é **MLD**.\n- **Outros**: NAT, DHCP (relay), VRRP/HSRP (gateway redundante), MPLS (rótulos), ICMP (ping, traceroute).",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.75** — hub: **1 física**; roteador: **3 rede**; switch: **2 enlace**; ponte: **2 enlace** → **1–3–2–2** (**A**).",
+    "**TCE-GO 2024 q.76** — I (IGP recomendado é BGP) **F** — BGP é EGP; II (OSPF é vetor de distância) **F** — é estado de enlace; III (EGPs foram projetados para impor políticas de roteamento entre ASes) **V** → **E** (III apenas).",
+    "**TCE-GO 2024 q.74** (IGMP) — **anulada**. Itens: I (ajuda roteador multicast a manter lista de membros por interface) — conforme RFC, plausível; II (membership report enviado \"duas vezes\") — a RFC diz repetir \"uma ou duas vezes\"; III (TTL = 2) — **falso**, TTL é **1**. Ambiguidade de I/II provavelmente motivou a anulação (a confirmar)."
+   ],
+   "pegadinhas": [
+    "BGP é o **único** EGP em uso na Internet; não é IGP.",
+    "OSPF = estado de enlace (Dijkstra); RIP = vetor de distância (Bellman-Ford).",
+    "IGMP opera só no **enlace local** (TTL 1); entre roteadores usa-se PIM.",
+    "Ponte e switch são camada 2, mesmo que \"interliguem LANs\"."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 2328 (OSPF Version 2)",
+     "url": "https://www.rfc-editor.org/rfc/rfc2328"
+    },
+    {
+     "titulo": "RFC 4271 (BGP-4)",
+     "url": "https://www.rfc-editor.org/rfc/rfc4271"
+    },
+    {
+     "titulo": "RFC 2453 (RIP Version 2)",
+     "url": "https://www.rfc-editor.org/rfc/rfc2453"
+    },
+    {
+     "titulo": "RFC 2236 (IGMPv2)",
+     "url": "https://www.rfc-editor.org/rfc/rfc2236"
+    },
+    {
+     "titulo": "RFC 3376 (IGMPv3)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3376"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-74",
+    "fgv-tcego-2024-analista-ti-75",
+    "fgv-tcego-2024-analista-ti-76",
+    "fgv-sefazam-2022-analista-ti-tarde-45",
+    "fgv-sefazam-2022-analista-ti-tarde-49",
+    "fgv-sefazam-2022-analista-ti-tarde-56",
+    "fgv-seplagniteroi-2024-appgg-ti-41",
+    "fgv-seplagniteroi-2024-appgg-ti-42",
+    "fgv-cvm-2024-analista-ti-infra-tarde-41",
+    "fgv-cvm-2024-analista-ti-infra-tarde-42",
+    "fgv-alema-2023-analista-suporte-rede-52",
+    "fgv-alema-2023-analista-suporte-rede-53",
+    "fgv-tjdft-2022-analista-seguranca-informacao-27",
+    "fgv-tjdft-2022-analista-seguranca-informacao-28",
+    "fgv-tjdft-2022-analista-seguranca-informacao-34",
+    "fgv-tjdft-2022-analista-suporte-ti-37",
+    "fgv-tjdft-2022-analista-suporte-ti-43",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-68",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-32"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 19,
+    "percentualMateria": 0.17
+   }
+  },
+  {
+   "id": "voip",
+   "status": "revisado",
+   "resumo": "**VoIP** transporta voz (e vídeo) sobre IP — aplicação de **áudio/vídeo interativo em tempo real**, sensível a atraso, *jitter* e perda. Separa-se **sinalização** (**SIP** — IETF; **H.323** — ITU-T) do **transporte de mídia** (**RTP/RTCP** sobre UDP; SRTP para segurança). Codecs (G.711, G.729, Opus) definem compressão; QoS (DiffServ/EF) prioriza o tráfego.",
+   "conteudo": "## Conceitos\n\n- **SIP (RFC 3261)**: \"protocolo de **controle da camada de aplicação** que pode estabelecer, modificar e encerrar sessões multimídia\". Texto, estilo HTTP (requisição/resposta, códigos 1xx–6xx). Métodos básicos: **INVITE**, **ACK**, **BYE**, **CANCEL**, **REGISTER**, **OPTIONS** (extensões: INFO, UPDATE, SUBSCRIBE/NOTIFY, MESSAGE, REFER, PRACK). Elementos: **User Agent** (UAC/UAS), **proxy**, **registrar**, **redirect server**, B2BUA. Endereços `sip:usuario@dominio`. Portas padrão 5060 (UDP/TCP) e 5061 (TLS, URI `sips:`) (RFC 3261, 19.1.1).\n- **SDP**: descreve a sessão (mídia, codec, IP/porta) no corpo das mensagens SIP (modelo oferta/resposta) — SIP **não** descreve a mídia.\n- **H.323 (ITU-T)**: guarda-chuva de padrões para comunicação multimídia em redes de pacotes (H.225 sinalização/RAS, H.245 controle de mídia, codecs G.7xx/H.26x, RTP). Componentes (literatura): **terminais**, **gateways** (interligam à rede telefônica pública — PSTN), **gatekeepers** (admissão, tradução de endereços, banda) e **MCUs** (conferência).\n- **RTP** (RFC 3550): transporta mídia com número de sequência e *timestamp* (reordenação, cálculo de jitter); normalmente sobre **UDP**; **RTCP** traz estatísticas de qualidade. **SRTP**: confidencialidade/autenticação da mídia.\n- **Qualidade**: latência fim a fim recomendada < 150 ms (ITU-T G.114 — a confirmar), *jitter buffer*, perda; MOS (nota de qualidade). Atraso de pacotização e de codec.\n- **Outros**: MGCP/Megaco-H.248 (controle de gateways de mídia), IAX (Asterisk), PBX IP, STUN/TURN/ICE (travessia de NAT), ENUM (número telefônico → URI via DNS).",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.78** — I (VoIP é aplicação de áudio e vídeo interativo em tempo real) **V**; II (SIP é protocolo da camada de **transporte**) **F** — é de **aplicação**; III (H.323 é padrão ITU que permite a um telefone da rede pública se comunicar com computador na Internet) **V** → **C** (I e III)."
+   ],
+   "pegadinhas": [
+    "SIP é **aplicação** (sinalização), não transporte — ele **usa** UDP/TCP/TLS.",
+    "SIP (IETF, texto) × H.323 (ITU-T, binário ASN.1).",
+    "RTP usa UDP (não TCP) porque retransmitir voz atrasada não adianta.",
+    "SIP sinaliza; RTP leva a voz; SDP descreve a mídia."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 3261 (SIP: Session Initiation Protocol)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3261"
+    },
+    {
+     "titulo": "RFC 8866 (SDP: Session Description Protocol)",
+     "url": "https://www.rfc-editor.org/rfc/rfc8866"
+    },
+    {
+     "titulo": "RFC 3550 (RTP/RTCP)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3550"
+    },
+    {
+     "titulo": "RFC 3711 (SRTP)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3711"
+    },
+    {
+     "titulo": "ITU-T H.323 (Packet-based multimedia communications systems)",
+     "url": "https://www.itu.int/rec/T-REC-H.323"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-78",
+    "fgv-sjc-2024-analista-ti-68",
+    "fgv-cvm-2024-analista-ti-infra-tarde-48",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-35"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 4,
+    "percentualMateria": 0.04
+   }
+  }
+ ]
+}

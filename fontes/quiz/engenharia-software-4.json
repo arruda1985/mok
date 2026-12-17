@@ -1,0 +1,115 @@
+{
+  "fgv-tcepe-2025-analista-ti-66": [
+    {"p": "Cópia de um repositório na sua conta, onde você pode dar push, é o quê?", "o": ["Fork", "Branch", "Tag"], "porque": "Branch é ramo dentro do mesmo repositório."}
+  ],
+  "fgv-tcepe-2025-analista-ti-67": [
+    {"p": "Maven, Gradle e Make são ferramentas de quê?", "o": ["Build", "Monitoramento", "Gerência de configuração"], "porque": "Nagios/Grafana monitoram; Puppet gerencia configuração."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-64": [
+    {"p": "Qual o principal custo de adotar microsserviços?", "o": ["Mais complexidade operacional", "Fim dos testes de integração", "Banco único obrigatório"], "porque": "Ganham implantação independente e escala seletiva, mas rede e dados distribuídos complicam."},
+    {"p": "A comunicação em rede entre microsserviços elimina ou adiciona latência?", "o": ["Adiciona", "Elimina", "Não afeta"], "porque": "Chamadas remotas custam mais que chamadas locais."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-65": [
+    {"p": "Reexecutar a suíte existente após cada mudança é qual teste?", "o": ["Regressão", "Aceitação", "Desempenho"], "porque": "Verifica se o que funcionava continua funcionando."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-66": [
+    {"p": "Qual padrão notifica vários interessados, inscritos dinamicamente, sobre mudança de estado?", "o": ["Observer", "Facade", "Adapter"], "porque": "O sujeito não conhece os observadores em tempo de compilação."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-67": [
+    {"p": "Qual comando Git reaplica commits sobre nova base, gerando novos hashes?", "o": ["git rebase", "git merge", "git fetch"], "porque": "merge cria commit de mesclagem; pull = fetch + merge/rebase."},
+    {"p": "O git fetch altera o branch local?", "o": ["Não, só baixa do remoto", "Sim, faz merge", "Sim, faz rebase"], "porque": "Quem integra é o pull."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-68": [
+    {"p": "Versão sempre pronta, mas publicada só com aprovação manual, é o quê?", "o": ["Entrega contínua", "Implantação contínua", "Integração contínua"], "porque": "Implantação contínua publica sem intervenção humana."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-100": [
+    {"p": "Qual prática é princípio central do DevOps?", "o": ["CI/CD com ciclos curtos", "Separar Dev e Ops", "Ciclos de release longos"], "porque": "DevOps une equipes e automatiza integração e entrega."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-89": [
+    {"p": "Ao trocar SOAP com WS-Security por REST, de onde vem a segurança?", "o": ["Do transporte, via HTTPS/TLS", "Do WSDL", "Do formato XML"], "porque": "REST não tem segurança de mensagem embutida como o WS-Security."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-98": [
+    {"p": "No Processo Unificado, escopo e requisitos de alto nível são de qual fase?", "o": ["Concepção", "Elaboração", "Construção"], "porque": "Elaboração = arquitetura; Construção = implementar; Transição = implantar."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-53": [
+    {"p": "Na APF, processo que recebe dados de fora da fronteira e os mantém é o quê?", "o": ["Entrada Externa", "Consulta Externa", "Saída Externa"], "porque": "EE mantém ALI ou altera comportamento com dados vindos de fora."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-55": [
+    {"p": "Em apps móveis, para que reservar janelas modais?", "o": ["Avisos importantes e erros", "Todo conteúdo secundário", "Textos longos"], "porque": "Modais interrompem o fluxo; use pouco texto."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-56": [
+    {"p": "Qual atividade da gerência de configuração avalia custos e impactos antes de aprovar solicitações?", "o": ["Gerência de mudanças", "Gerência de versões", "Gerência de releases"], "porque": "Sommerville: mudanças, versões, construção do sistema e releases."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-58": [
+    {"p": "Qual coleção JS guarda objetos únicos com referência fraca?", "o": ["WeakSet", "Map", "Symbol"], "porque": "O coletor de lixo pode remover itens do WeakSet; Map tem referências fortes."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-59": [
+    {"p": "Qual hook React roda após mudar o DOM e antes da pintura?", "o": ["useLayoutEffect", "useEffect", "useTransition"], "porque": "useEffect roda depois que o navegador pinta a tela."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-60": [
+    {"p": "Para implantar Spring Boot como WAR em servidor externo, a classe principal estende o quê?", "o": ["SpringBootServletInitializer", "SpringServletContainerInitializer", "ServletContextInitializerBeans"], "porque": "Mantém também a execução standalone pelo main."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-61": [
+    {"p": "Qual API embutida no React Native faz requisições baseadas em Promises?", "o": ["Fetch", "axios", "XMLHttpRequest"], "porque": "axios é de terceiros; XMLHttpRequest é baseado em eventos."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-63": [
+    {"p": "Qual merge só avança o ponteiro, sem criar commit novo?", "o": ["Fast-forward", "Three-way merge", "Squash"], "porque": "Mantém histórico linear; exige origem atualizada com o destino."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-64": [
+    {"p": "No GitLab CI, qual palavra-chave define de quais jobs baixar artefatos?", "o": ["dependencies", "needs", "artifacts"], "porque": "needs define ordem de execução (DAG); artifacts, o que o job produz."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-66": [
+    {"p": "Qual padrão compartilha estado comum entre muitos objetos para economizar memória?", "o": ["Flyweight", "Proxy", "Composite"], "porque": "Proxy controla acesso; Composite monta árvores parte-todo."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-67": [
+    {"p": "No DDD, contextos com dependência mútua e equipes coordenando juntas é qual relação?", "o": ["Partnership", "Conformist", "Cliente-fornecedor"], "porque": "Cliente-fornecedor é mão única; Conformist adota o modelo upstream sem negociar."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-68": [
+    {"p": "Na arquitetura hexagonal, novo front-end usando uma porta existente é o quê?", "o": ["Novo adaptador primário", "Nova porta primária", "Novo adaptador secundário"], "porque": "Secundários implementam as saídas da aplicação (banco, serviços)."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-69": [
+    {"p": "Qual padrão monta um objeto complexo por etapas combináveis?", "o": ["Builder", "Mediator", "Singleton"], "porque": "Cada método monta uma parte, gerando variações."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-70": [
+    {"p": "Qual princípio GRASP dá a responsabilidade à classe que tem a informação?", "o": ["Information Expert", "Creator", "Controller"], "porque": "Ex.: a Cesta, que tem os itens, calcula o total."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-71": [
+    {"p": "Em mensageria, qual modelo entrega cada mensagem a vários assinantes de um tópico?", "o": ["Publish-subscribe", "Ponto a ponto", "PAC"], "porque": "Ponto a ponto: fila com um consumidor por mensagem."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-72": [
+    {"p": "Serviço descrito por WSDL e transportado sobre JMS é de qual tipo?", "o": ["SOAP", "REST", "gRPC"], "porque": "SOAP independe do transporte; REST e gRPC não usam WSDL."}
+  ],
+  "fgv-tcees-2023-auditor-ti-61": [
+    {"p": "Na APF estimada (NESMA), qual complexidade se atribui às funções de dados?", "o": ["Baixa", "Média", "Alta"], "porque": "Funções de dados = baixa; funções de transação = média."}
+  ],
+  "fgv-tcees-2023-auditor-ti-66": [
+    {"p": "Em JSON, \"cadastro\": [\"Joao\", \"Ana\"] tem valor de que tipo?", "o": ["Array", "Objeto", "String"], "porque": "Lista entre colchetes é array."}
+  ],
+  "fgv-tcees-2023-auditor-ti-72": [
+    {"p": "Qual diagrama UML estende o metamodelo com estereótipos e restrições?", "o": ["Perfil", "Pacotes", "Componentes"], "porque": "O perfil adapta a UML a um domínio específico."}
+  ],
+  "fgv-tcees-2023-auditor-ti-73": [
+    {"p": "No Processo Unificado, em que fases se faz sobretudo o modelo de projeto?", "o": ["Elaboração e Construção", "Concepção e Transição", "Só na Transição"], "porque": "Começa na Elaboração com a arquitetura e termina na Construção."}
+  ],
+  "fgv-tcees-2023-auditor-ti-74": [
+    {"p": "Especialistas inspecionando a interface contra princípios de usabilidade é qual método?", "o": ["Avaliação heurística", "Percurso cognitivo", "Análise de tarefas"], "porque": "Usa heurísticas reconhecidas, como as de Nielsen."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-1": [
+    {"p": "Qual meta tag torna a página responsiva em dispositivos móveis?", "o": ["name=\"viewport\" com width=device-width", "name=\"responsive\"", "name=\"viewport\" com width=100%"], "porque": "content=\"width=device-width, initial-scale=1.0\"."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-2": [
+    {"p": "Em CSS, 'div p' seleciona quais parágrafos?", "o": ["Descendentes em qualquer nível", "Só filhos diretos", "Só irmãos da div"], "porque": "'div > p' é que restringe a filhos diretos."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-3": [
+    {"p": "Verificar se as partes do sistema funcionam juntas é qual teste?", "o": ["Integração", "Regressão", "Unitário"], "porque": "Unitário isola partes; regressão verifica efeitos de mudanças."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-6": [
+    {"p": "Em REST, qual faixa de código HTTP indica erro do cliente?", "o": ["4xx", "5xx", "2xx"], "porque": "5xx = erro do servidor; nunca use 200/202 para erro."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-8": [
+    {"p": "Em JavaScript, alterar um objeto dentro de forEach muda o objeto original?", "o": ["Sim, objetos são referências", "Não, forEach copia", "Só com return"], "porque": "O array guarda referências aos mesmos objetos."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-9": [
+    {"p": "Qual a estrutura do grid do Bootstrap?", "o": ["container > row > col-*", "grid > row-* > col", "container > grid-* > col"], "porque": "container envolve, row define linhas, col-* as colunas."}
+  ]
+}

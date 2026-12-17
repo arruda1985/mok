@@ -1,0 +1,703 @@
+{
+  "fgv-mpsc-2022-analista-ti-58": {
+    "regra": "Bitmap: cada bit é uma linha; OR entre condições = OR bit a bit dos mapas; conte os bits 1.",
+    "certa": "A=1010 → 000000011 (linhas 8 e 9). B=316 → 000100001 (linhas 4 e 9). OR: 000100011 → linhas 4, 8 e 9. sum(1) conta 3.",
+    "alternativas": {
+      "A": "Há linhas que atendem às condições; o resultado não é zero.",
+      "B": "A linha 9 é comum, mas o OR também inclui as linhas 4 e 8.",
+      "C": "Somar 2 + 2 conta a linha 9 duas vezes; no OR ela conta uma vez.",
+      "E": "sum(1) só dá NULL se nenhuma linha for selecionada, e há 3."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-59": {
+    "regra": "Oracle: PARTITION BY RANGE / HASH / LIST são métodos de particionamento de tabelas.",
+    "certa": "BY RANGE, BY HASH e BY LIST aparecem na cláusula PARTITION BY do CREATE TABLE, definindo tabelas particionadas.",
+    "alternativas": {
+      "A": "Índices clusterizados não usam essas cláusulas.",
+      "B": "Clustered tables (clusters Oracle) usam CLUSTER, não PARTITION BY.",
+      "C": "Tabelas organizadas por índice (IOT) usam ORGANIZATION INDEX.",
+      "D": "Nested tables são coleções, sem PARTITION BY RANGE/HASH/LIST."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-60": {
+    "regra": "Lógica de 3 valores: o desconhecido (?) se propaga, exceto em F AND ? = F e V OR ? = V.",
+    "certa": "Todas as linhas estão corretas: nenhuma tem F AND ? (que daria F) ou V OR ? (que daria V), únicos casos em que o desconhecido não se propaga.",
+    "alternativas": {
+      "A": "As linhas 4 e 5 também estão corretas (NOT ? = ? e ? AND ? = ?).",
+      "B": "A linha 3 também está correta: ? OR ? = ?.",
+      "C": "A linha 2 também está correta: F OR ? = ?.",
+      "D": "A linha 1 também está correta: V AND ? = ?."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-61": {
+    "regra": "LIKE padrão SQL: % (vários) e _ (um) valem igual em SQL Server e MySQL.",
+    "certa": "O operador LIKE e seus curingas % e _ são do padrão SQL e funcionam igual no MySQL; o comando pode ser mantido.",
+    "alternativas": {
+      "A": "MySQL suporta LIKE; REGEXP é opcional.",
+      "C": "'*' não é curinga do LIKE; '%' é o correto nos dois.",
+      "D": "SQL Server não usa '*' no LIKE; não há o que trocar.",
+      "E": "'?' não é curinga do LIKE no SQL Server; o de um caractere já é '_'."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-62": {
+    "regra": "FULL OUTER JOIN mostra todas as linhas de ambos os lados; se nada de TB aparece, TB está vazia.",
+    "certa": "Num FULL OUTER JOIN, cada linha de TB apareceria, casando ou não. Como o resultado só tem linhas de TA com B nulo, TB não tem linha alguma.",
+    "alternativas": {
+      "B": "Linhas de TB sem correspondência apareceriam com A nulo.",
+      "C": "Se os valores de B casassem com A, B não seria NULL nessas linhas.",
+      "D": "Seis linhas de TB apareceriam como linhas com A nulo.",
+      "E": "Um valor casado apareceria com B preenchido."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-63": {
+    "regra": "Armstrong: reflexividade (Y ⊆ X ⇒ X→Y), aumento (X→Y ⇒ XW→YW), transitividade (X→Y, Y→Z ⇒ X→Z).",
+    "certa": "I é a transitividade e III é a reflexividade, ambas válidas. II é falsa: o aumento gera XW → YW, não XW → ZW.",
+    "alternativas": {
+      "A": "III também é válida (reflexividade).",
+      "B": "II é falsa: troca Y por Z no aumento.",
+      "D": "II é falsa e I, válida, ficou de fora.",
+      "E": "II é falsa."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-64": {
+    "regra": "EXISTS correlacionado com a própria tabela sempre acha a própria linha: o DELETE apaga tudo.",
+    "certa": "Toda linha de T encontra pelo menos ela mesma em t1 com A, B e C iguais; o EXISTS é sempre verdadeiro e todas as linhas são removidas, inclusive as não repetidas.",
+    "alternativas": {
+      "A": "Não há como distinguir cópias; o EXISTS vale para todas.",
+      "B": "A paridade de n não importa; todas as linhas são apagadas.",
+      "C": "A paridade de n não importa; todas as linhas são apagadas.",
+      "D": "A linha não repetida (2, 2, 2) também casa consigo mesma e é apagada."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-65": {
+    "regra": "ORDER BY aceita coluna não selecionada, posição e expressão; agregação sem GROUP BY junto de colunas comuns dá erro.",
+    "certa": "I (coluna fora do SELECT), II (posição) e IV (expressão B+C) são aceitos nos três SGBDs. III usa max(C) com colunas não agregadas e sem GROUP BY: erro.",
+    "alternativas": {
+      "A": "IV também é aceito: ORDER BY por expressão é válido.",
+      "B": "III é inválido: agregação misturada com colunas sem GROUP BY.",
+      "D": "III é inválido e II, válido, ficou de fora.",
+      "E": "III é inválido e I, válido, ficou de fora."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-30": {
+    "regra": "Último lugar = NOT EXISTS outro no mesmo páreo com tempo MAIOR.",
+    "certa": "D mantém o cavalo quando não existe, no mesmo páreo, tempo maior que o dele; ou seja, foi o mais lento.",
+    "alternativas": {
+      "A": "'FOR ALL' não existe em SQL.",
+      "B": "EXISTS tempo maior seleciona todos menos o último.",
+      "C": "Compara páreos diferentes com tempo igual; não acha o último.",
+      "E": "'WHERE ALL (subconsulta)' é sintaxe inválida."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-31": {
+    "regra": "Contar quantos têm tempo ≤ o seu no páreo dá a posição; NOT EXISTS posição ≠ 2 = sempre em 2º.",
+    "certa": "xpto é a posição do cavalo em cada páreo. O comando traz quem nunca teve posição diferente de 2. Mandrake foi 2º nos páreos 1 e 2 e é o único sempre em 2º.",
+    "alternativas": {
+      "A": "Capricho foi 3º e 6º, não 2º.",
+      "B": "Escorial foi 5º e 4º.",
+      "C": "Estupenda foi 1º, 1º e 2º; Escorial nunca foi 2º.",
+      "E": "Uramak e Muddy River nunca ficaram em 2º."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-32": {
+    "regra": "Subconsulta escalar no SELECT não agrupa: sai uma linha por linha da tabela externa.",
+    "certa": "Não há GROUP BY nem DISTINCT; o SELECT externo percorre as 13 linhas de TURFE, e a subconsulta só acrescenta a média de cada cavalo. Resultado: 13 linhas.",
+    "alternativas": {
+      "A": "3 é o número de páreos; não há agrupamento por páreo.",
+      "B": "6 é o número de cavalos distintos; sem DISTINCT eles se repetem.",
+      "C": "9 não corresponde a nenhum agrupamento do comando.",
+      "E": "A tabela tem 13 linhas, não 16."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-37": {
+    "regra": "MySQL 8: FULLTEXT em InnoDB e MyISAM; consulta com MATCH() AGAINST(); pode ser criado via ALTER TABLE.",
+    "certa": "Só II: a busca full-text usa MATCH(colunas) AGAINST(expressão [modificador]).",
+    "alternativas": {
+      "A": "I é falsa: InnoDB também aceita FULLTEXT.",
+      "C": "I é falsa.",
+      "D": "I e III são falsas: ALTER TABLE ... ADD FULLTEXT é permitido.",
+      "E": "III é falsa."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-38": {
+    "regra": "Oracle GTT: dados privados da sessão; ON COMMIT DELETE ROWS apaga no commit; tudo some ao fim da sessão.",
+    "certa": "II e III corretas: os dados da sessão desaparecem quando ela termina, e com ON COMMIT DELETE ROWS são apagados a cada commit.",
+    "alternativas": {
+      "A": "I é falsa: cada sessão só vê os próprios dados.",
+      "B": "Incompleta: III também é correta.",
+      "C": "I é falsa.",
+      "D": "I é falsa."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-37": {
+    "regra": "Vencedor = NOT EXISTS outro no mesmo páreo com tempo MENOR.",
+    "certa": "A mantém o cavalo quando não há, no mesmo páreo, tempo menor que o dele; é o mais rápido, o vencedor.",
+    "alternativas": {
+      "B": "EXISTS tempo maior traz todos, menos o último.",
+      "C": "Compara páreos diferentes; não identifica o vencedor.",
+      "D": "EXISTS tempo menor traz todos, menos o vencedor.",
+      "E": "Só retornaria páreos com um único cavalo."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-38": {
+    "regra": "NOT EXISTS (corrida do cavalo com alguém de tempo maior) = em todas as corridas ninguém foi mais lento.",
+    "certa": "O cavalo só aparece se não houver corrida dele em que outro cavalo teve tempo maior; isto é, chegou em último em todas as suas corridas.",
+    "alternativas": {
+      "A": "É o contrário: o comando traz quem foi último em todas as corridas, não quem nunca foi.",
+      "B": "A consulta não testa vitória.",
+      "C": "A consulta compara com tempos maiores, não menores; não trata de vitória.",
+      "E": "Sempre vencer exigiria ausência de tempo menor, não maior."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-39": {
+    "regra": "Subconsulta escalar no SELECT não agrupa: uma linha de resultado por linha da tabela.",
+    "certa": "Sem GROUP BY nem DISTINCT, o resultado tem uma linha para cada uma das 11 linhas de TURFE; a subconsulta só adiciona a média.",
+    "alternativas": {
+      "A": "3 é o número de páreos; não há agrupamento.",
+      "B": "6 é o número de cavalos distintos; sem DISTINCT eles se repetem.",
+      "C": "9 não corresponde a nenhum agrupamento.",
+      "E": "A tabela tem 11 linhas, não 16."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-46": {
+    "regra": "MySQL 8: FULLTEXT só em InnoDB e MyISAM; busca com MATCH AGAINST (não SEARCH FOR); ALTER TABLE pode criar.",
+    "certa": "Só I: FULLTEXT é suportado apenas pelos motores InnoDB e MyISAM.",
+    "alternativas": {
+      "B": "II é falsa: a sintaxe é MATCH(...) AGAINST(...), não SEARCH ... FOR.",
+      "C": "II é falsa.",
+      "D": "III é falsa: ALTER TABLE ... ADD FULLTEXT é permitido.",
+      "E": "II e III são falsas."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-47": {
+    "regra": "Oracle GTT: dados visíveis só na própria sessão e removidos ao fim dela; o padrão é ON COMMIT DELETE ROWS.",
+    "certa": "A banca deu I e II: dados somem ao fim da sessão e só a própria sessão os vê. Porém, sem cláusula ON COMMIT, o padrão Oracle é DELETE ROWS, o que tornaria III também correta.",
+    "alternativas": {
+      "A": "Incompleta: II também é correta.",
+      "B": "Incompleta: I também é correta.",
+      "D": "A banca considerou III falsa, entendendo que os dados não somem no commit.",
+      "E": "A banca considerou III falsa, e I é correta."
+    },
+    "confianca": "media"
+  },
+  "fgv-tjdft-2022-analista-sistemas-48": {
+    "regra": "SQL Server ON DELETE/UPDATE: NO ACTION, CASCADE, SET NULL, SET DEFAULT. Não há RESTRICT nem RAISE ERROR.",
+    "certa": "As opções aceitas pelo SQL Server são CASCADE, NO ACTION, SET DEFAULT e SET NULL.",
+    "alternativas": {
+      "A": "RAISE ERROR não é opção de chave estrangeira.",
+      "B": "RESTRICT existe no MySQL/PostgreSQL, não no SQL Server.",
+      "D": "RAISE ERROR não existe e falta CASCADE.",
+      "E": "RESTRICT não existe no SQL Server e faltam CASCADE e NO ACTION."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-50": {
+    "regra": "Limpar, formatar e derivar atributos antes de minerar = pré-processamento com ferramenta ETL.",
+    "certa": "Limpeza, ajuste de formato, remoção de brancos e criação de atributos derivados são transformações típicas de ferramenta ETL.",
+    "alternativas": {
+      "B": "OLAP serve à análise multidimensional, não ao preparo dos dados.",
+      "C": "Apriori é algoritmo de regras de associação (mineração).",
+      "D": "Data mart é repositório, não ferramenta de preparo.",
+      "E": "Data lake é repositório de dados brutos."
+    }
+  },
+  "fgv-tjdft-2022-analista-suporte-ti-26": {
+    "regra": "Collation: CI/CS = sem/com distinção de maiúsculas; AI/AS = sem/com distinção de acentos.",
+    "certa": "CI_AI ignora caixa e acento: São/Sao Paulo, Rio e os dois Manaus = 5. CI_AS distingue acento: perde Sao Paulo = 4. CS_AI distingue caixa: perde os dois Manaus = 3.",
+    "alternativas": {
+      "A": "A ordem está invertida: o primeiro, mais tolerante, traz 5.",
+      "B": "CI_AI traz 5, pois ignora caixa e acentos.",
+      "C": "CI_AS distingue acento e perde 'Sao Paulo': 4, não 5.",
+      "D": "CI_AS traz 4 e CS_AI traz 3, não o contrário."
+    }
+  },
+  "fgv-tjdft-2022-analista-suporte-ti-27": {
+    "regra": "pg_dump: roda remotamente, faz backup de UM banco e não inclui roles/tablespaces (use pg_dumpall).",
+    "certa": "Só III: roles e tablespaces são objetos do cluster, fora do pg_dump; para eles usa-se pg_dumpall --globals-only.",
+    "alternativas": {
+      "A": "II é falsa: dá para restaurar num banco já existente (no formato texto, ele deve existir).",
+      "C": "I é falsa: pg_dump é cliente e pode rodar de outra máquina.",
+      "D": "I é falsa.",
+      "E": "II é falsa."
+    }
+  },
+  "fgv-tjdft-2022-analista-suporte-ti-28": {
+    "regra": "Carga InnoDB: unique_checks=0 desliga a verificação; dados na ordem da PK carregam mais rápido; util.importTable acelera.",
+    "certa": "II e III corretas: InnoDB usa índice clusterizado pela PK, então dados ordenados pela PK carregam mais rápido; o MySQL Shell tem util.importTable() para importação paralela.",
+    "alternativas": {
+      "A": "Incompleta: III também é correta.",
+      "B": "Incompleta: II também é correta.",
+      "C": "I é falsa: para suspender a verificação usa-se unique_checks=0, não 1.",
+      "D": "I é falsa."
+    }
+  },
+  "fgv-tjdft-2022-analista-suporte-ti-32": {
+    "regra": "PL/SQL: declarar CURSOR nome IS SELECT ...; ler com FETCH nome INTO variáveis.",
+    "certa": "Na seção DECLARE vai CURSOR teste IS SELECT CPF, nome FROM pessoa; no laço, FETCH teste INTO v_CPF, v_nome antes do teste %NOTFOUND.",
+    "alternativas": {
+      "B": "DECLARE ... AS e READ não são sintaxe de cursor PL/SQL.",
+      "C": "SET CURSOR e RETRIEVE não existem em PL/SQL.",
+      "D": "INPUT e NEXT ... INTO não existem em PL/SQL.",
+      "E": "WITH define CTE e GET não lê cursor."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-64": {
+    "regra": "Trigger Oracle: :NEW e :OLD; tabelas inserted/deleted são do SQL Server.",
+    "certa": "No Oracle, os pseudorregistros NEW e OLD dão acesso aos valores novos e antigos da linha processada.",
+    "alternativas": {
+      "A": "AFTER e BEFORE definem o momento do disparo, não acesso a valores.",
+      "B": "inserted e deleted são tabelas do SQL Server; 'updated' não existe.",
+      "D": "PRE e POST não são variáveis de trigger Oracle.",
+      "E": "ROW e COLUMN não dão acesso aos valores."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-65": {
+    "regra": "FT_SEARCH é função nativa de busca full-text do H2.",
+    "certa": "FT_SEARCH('texto', limit, offset) é função nativa do mecanismo full-text do H2; Oracle e PostgreSQL usam outras sintaxes.",
+    "alternativas": {
+      "A": "PostgreSQL usa to_tsvector/to_tsquery, não FT_SEARCH.",
+      "C": "Oracle usa CONTAINS (Oracle Text) e PostgreSQL usa tsquery.",
+      "D": "Oracle usa CONTAINS, não FT_SEARCH.",
+      "E": "PostgreSQL não tem FT_SEARCH nativo."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-66": {
+    "regra": "ETL = Extract, Transform, Load (extração, transformação e carga).",
+    "certa": "ETL é o processo de extrair dados das fontes, transformá-los e carregá-los no repositório analítico.",
+    "alternativas": {
+      "A": "Transações online em produção são OLTP.",
+      "B": "Explorar dados e relacionamentos é mineração/visualização.",
+      "C": "Índices full-text não têm relação com ETL.",
+      "E": "Manobras sobre cubos são operações OLAP."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-67": {
+    "regra": "PL/SQL cursor implícito: SQL%FOUND, SQL%NOTFOUND, SQL%ROWCOUNT após o DML.",
+    "certa": "Após UPDATE, SQL%NOTFOUND indica que nada foi alterado, SQL%FOUND que algo foi, e SQL%ROWCOUNT dá quantas linhas.",
+    "alternativas": {
+      "A": ".EMPTY, .OK e .RECORD_COUNT não existem.",
+      "B": "Falta o prefixo SQL%; .COUNT é método de coleção.",
+      "C": "Atributos usam %, não sublinhado.",
+      "E": "A sintaxe usa SQL% e não SQL:; EMPTY e OK não existem."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-68": {
+    "regra": "Assinale a EXCEÇÃO. SHUTDOWN Oracle: NORMAL, TRANSACTIONAL, IMMEDIATE, ABORT. DISMOUNT não existe.",
+    "certa": "DISMOUNT não é opção do SHUTDOWN; existe como ALTER DATABASE DISMOUNT, outro comando.",
+    "alternativas": {
+      "A": "ABORT é válida: derruba a instância imediatamente.",
+      "C": "IMMEDIATE é válida: faz rollback e desconecta.",
+      "D": "NORMAL é válida: espera os usuários saírem.",
+      "E": "TRANSACTIONAL é válida: espera as transações terminarem."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-69": {
+    "regra": "Subconsulta correlacionada com a própria tabela sempre acha a própria linha: EXISTS verdadeiro, NOT EXISTS falso.",
+    "certa": "No comando 1, a linha casa consigo mesma e é deletada (II). No comando 2, o NOT EXISTS é falso e nada é deletado (III).",
+    "alternativas": {
+      "A": "I é falsa: o comando 1 deleta a linha.",
+      "B": "I e IV são falsas; os efeitos estão trocados.",
+      "D": "IV é falsa: o comando 2 não deleta nada.",
+      "E": "Os comandos são válidos e não geram erro."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-70": {
+    "regra": "PostgreSQL TRUNCATE: não dispara triggers de DELETE, exige privilégio TRUNCATE, aceita RESTART IDENTITY e várias tabelas.",
+    "certa": "As quatro afirmações são verdadeiras: TRUNCATE não aciona ON DELETE, exige privilégio próprio, reinicia sequências com RESTART IDENTITY e aceita várias tabelas no mesmo comando.",
+    "alternativas": {
+      "A": "Todas as quatro características são verdadeiras.",
+      "B": "Todas as quatro características são verdadeiras.",
+      "C": "Todas as quatro características são verdadeiras.",
+      "D": "Também é verdadeira a quarta: TRUNCATE a, b, c funciona."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-49": {
+    "regra": "FK + UNIQUE em Y.A: cada valor de Y aponta para um X distinto, logo |Y| ≤ |X|.",
+    "certa": "Y.A é único e precisa existir em X.A; cada linha de Y corresponde a uma linha diferente de X. Y nunca tem mais linhas que X.",
+    "alternativas": {
+      "A": "X tem chave primária; não admite linhas duplicadas.",
+      "B": "X pode ter linhas sem correspondente em Y, logo pode ter mais.",
+      "C": "Y.A é UNIQUE e é a única coluna; não há duplicatas.",
+      "E": "Podem ter o mesmo número, se toda linha de X tiver par em Y."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-50": {
+    "regra": "FK garante que todo valor do filho existe no pai: 'filho sem pai' é sempre vazio.",
+    "certa": "Toda linha de Y tem A existente em X por causa da FK; a busca por linhas de Y sem correspondente em X sempre dá vazio.",
+    "alternativas": {
+      "A": "X pode ter linhas sem correspondente em Y.",
+      "B": "Se X e Y tiverem uma linha com o mesmo valor, o NOT EXISTS é verdadeiro e retorna linha.",
+      "C": "B aceita nulos; pode retornar linhas.",
+      "E": "Se X tiver só a linha correspondente, não há X.A diferente e a linha de Y retorna."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-51": {
+    "regra": "ON DELETE CASCADE apaga os filhos junto; DELETE que não acha linha não gera erro.",
+    "certa": "I: apagar em X cascateia para Y. II: apaga o filho e depois o pai, sem violar FK. III: apaga X (cascateia Y) e o DELETE em Y só afeta zero linhas, sem erro.",
+    "alternativas": {
+      "B": "II e III também funcionam sem erro.",
+      "C": "I e III também funcionam; o cascade remove Y.",
+      "D": "I e II também funcionam.",
+      "E": "II também funciona: apagar o filho antes do pai é sempre permitido."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-52": {
+    "regra": "Oracle: NEXTVAL incrementa uma vez por linha retornada; DUAL tem uma linha, e o produto de DUALs também.",
+    "certa": "dual × dual × dual continua com uma linha, então NEXTVAL é chamado uma vez e retorna 1. CURRVAL na mesma sessão devolve 1.",
+    "alternativas": {
+      "A": "Sequence começa em 1 por padrão, não em 0.",
+      "C": "Só há uma linha no produto; NEXTVAL incrementou uma vez.",
+      "D": "Três DUALs não geram três linhas; o produto de 1×1×1 é 1.",
+      "E": "Após NEXTVAL na sessão, CURRVAL tem valor definido."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-53": {
+    "regra": "PostgreSQL SERIAL = inteiro autoincrementado por sequence.",
+    "certa": "SERIAL cria uma sequence associada e define o default da coluna como nextval, gerando inteiros crescentes.",
+    "alternativas": {
+      "A": "SERIAL não calcula hash da linha.",
+      "B": "Código aleatório seria UUID, não SERIAL.",
+      "D": "Timestamp de inserção exige DEFAULT now().",
+      "E": "Timestamp de atualização exige trigger."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-54": {
+    "regra": "Operações OLAP: drill-down, roll-up, slice/dice, pivot. ETL não é análise OLAP.",
+    "certa": "Drill-down, pivot, roll-up e slice são operações de análise sobre cubos OLAP.",
+    "alternativas": {
+      "A": "ETL é processo de carga, não análise OLAP.",
+      "B": "ETL é processo de carga, não análise OLAP.",
+      "C": "ETL é processo de carga, não análise OLAP.",
+      "E": "ETL é processo de carga, não análise OLAP."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-55": {
+    "regra": "Sintaxe: CASE expr WHEN valor THEN resultado ... ELSE resultado END.",
+    "certa": "A usa a forma simples correta: CASE genero WHEN 'M' THEN 'Masculino' ELSE 'Feminino' END AS alias.",
+    "alternativas": {
+      "B": "'EQUAL TO' e 'OTHERWISE' não existem no CASE.",
+      "C": "Falta o CASE no início e END no fim; 'case' foi posto no lugar errado.",
+      "D": "'FOR ... CASE' é sintaxe inexistente e falta END.",
+      "E": "Falta THEN e 'OTHERWISE' não existe."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-62": {
+    "regra": "SQL Server: full (banco todo), diferencial (extensões alteradas desde o full), log (registros de log). Não há 'incremental'.",
+    "certa": "Só III: o backup completo representa o banco inteiro no momento em que termina.",
+    "alternativas": {
+      "A": "I é falsa: o SQL Server não tem backup 'incremental de transações'.",
+      "B": "II é falsa: descreve o diferencial, não o backup de log.",
+      "D": "I e II são falsas.",
+      "E": "II é falsa: confunde backup de log com diferencial."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-18": {
+    "regra": "Relacional: esquema rígido, tabelas vinculadas por chaves, uso típico transacional.",
+    "certa": "O banco relacional exige esquema e relacionamento entre tabelas, gerenciando dados estruturados (e alguns semiestruturados), tipicamente em sistemas transacionais.",
+    "alternativas": {
+      "A": "Vetores agrupados por similaridade descrevem banco vetorial.",
+      "B": "Dispensar vínculos e focar escala horizontal descreve NoSQL.",
+      "D": "Pontos de dados como vetores de dimensão fixa é banco vetorial.",
+      "E": "JSON sem esquema descreve banco de documentos."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-69": {
+    "regra": "ACID: durabilidade = o que foi confirmado não se perde, mesmo com falhas.",
+    "certa": "Durabilidade garante que, após o commit, as alterações permanecem no banco mesmo diante de falhas.",
+    "alternativas": {
+      "A": "Log é mecanismo de implementação, não propriedade ACID.",
+      "B": "Isolamento impede interferência entre transações concorrentes.",
+      "C": "Consistência leva o banco de um estado válido a outro.",
+      "E": "Atomicidade é tudo ou nada; não trata de persistência após o commit."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-70": {
+    "regra": "Documento → MongoDB; grafo → Neo4j; chave-valor → Redis/DynamoDB; colunar → Cassandra.",
+    "certa": "MongoDB armazena documentos BSON/JSON e é o representante clássico do modelo orientado a documentos.",
+    "alternativas": {
+      "A": "Neo4j é banco de grafos.",
+      "B": "Cassandra é de família de colunas.",
+      "C": "Redis é chave-valor em memória.",
+      "D": "DynamoDB é principalmente chave-valor; não é o mais indicado para documentos."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-75": {
+    "regra": "ETL integra múltiplas fontes, aplica regras de negócio e carrega no DW, nessa ordem.",
+    "certa": "O ETL extrai dados de várias fontes, aplica transformações e regras de negócio e os carrega num repositório central como o DW.",
+    "alternativas": {
+      "A": "No ETL a carga é a última etapa.",
+      "B": "Transformar não é só converter para JSON e é essencial para qualidade.",
+      "C": "Extração lê das fontes; limpeza é na transformação.",
+      "E": "ETL não é backup em fita; tem fim analítico."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-78": {
+    "regra": "DML = INSERT, UPDATE, DELETE (e SELECT); DDL = CREATE/ALTER; DCL = GRANT/REVOKE.",
+    "certa": "Comando 2 (INSERT), 6 (UPDATE) e 7 (DELETE) manipulam dados: são DML.",
+    "alternativas": {
+      "A": "1, 3 e 4 são CREATE: DDL.",
+      "C": "8 e 10 são GRANT/REVOKE: DCL.",
+      "D": "3, 5 e 9 são CREATE e ALTER: DDL.",
+      "E": "1 é DDL e 10 é DCL."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-80": {
+    "regra": "Grafo brilha em travessias e caminhos entre entidades muito relacionadas.",
+    "certa": "Bancos de grafos percorrem relacionamentos diretamente (nós e arestas), executando consultas de caminho profundas com eficiência.",
+    "alternativas": {
+      "A": "ACID completo em escrita distribuída não é vantagem intrínseca do grafo.",
+      "B": "Inserção em massa sem relacionamentos não exige grafo.",
+      "C": "Estatísticas em nós sem conexão não usam o forte do grafo.",
+      "D": "Grafos não convertem automaticamente para esquema relacional."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-69": {
+    "regra": "SAVEPOINT é controle de transação (TCL); DROP apaga a estrutura; TRUNCATE limpa e mantém a estrutura.",
+    "certa": "1ª V: DELETE apaga registros. 2ª V: REVOKE é DCL, UPDATE é DML e TRUNCATE é DDL. 3ª F: SAVEPOINT é TCL. 4ª F: DROP remove a tabela inteira; limpar mantendo a estrutura é TRUNCATE.",
+    "alternativas": {
+      "B": "A 1ª é verdadeira; a 3ª e a 4ª são falsas.",
+      "C": "A 2ª é verdadeira e a 4ª é falsa.",
+      "D": "A 1ª e a 2ª são verdadeiras e a 3ª é falsa.",
+      "E": "A 4ª é falsa: DROP elimina a estrutura."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-70": {
+    "regra": "Muitas relações complexas, sobretudo muitos-para-muitos = banco de grafos.",
+    "certa": "Bancos de grafos modelam relações como arestas, tornando intuitivas as conexões muitos-para-muitos.",
+    "alternativas": {
+      "A": "Chave-valor não modela relacionamentos.",
+      "C": "Documentos favorecem dados aninhados, não muitas relações.",
+      "D": "Colunar é voltado a grandes volumes por coluna.",
+      "E": "Séries temporais tratam dados indexados por tempo."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-77": {
+    "regra": "Impedir que dados lidos sejam alterados OU que surjam novos (inserção) até o fim = Serializable.",
+    "certa": "O enunciado pede que dados lidos não sejam modificados nem inseridos por outras transações: além de leitura não repetível, evita fantasmas. Só Serializable garante isso.",
+    "alternativas": {
+      "A": "Read Uncommitted permite até leitura suja.",
+      "B": "Read Committed permite leitura não repetível e fantasma.",
+      "C": "Repeatable Read ainda permite inserções (fantasmas) pelo padrão SQL.",
+      "E": "Snapshot não é nível do padrão SQL e não bloqueia inserções."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-78": {
+    "regra": "Estrutura variável por registro → documento; análise de vínculos e conexões → grafo.",
+    "certa": "Perfis com estrutura variável e históricos cabem em documentos flexíveis (Sistema 1). Análise de vínculos societários, contratos e parentesco é típica de grafos (Sistema 2).",
+    "alternativas": {
+      "A": "Colunar não é ideal para perfis variáveis, nem documento para análise de vínculos.",
+      "B": "Ordem invertida: grafo serve ao sistema 2, não ao 1.",
+      "C": "Chave-valor é simples demais para perfis, e documento não serve a vínculos.",
+      "D": "Chave-valor não representa relacionamentos."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-17": {
+    "regra": "'Pelo menos dois órgãos distintos' = COUNT(DISTINCT órgão) ≥ 2, após filtrar ativos e agrupar por servidor.",
+    "certa": "Filtra-se SITUACAO ativa, agrupa-se por ID_SERVIDOR e mantêm-se grupos com COUNT(DISTINCT ID_ORGAO) >= 2.",
+    "alternativas": {
+      "A": "Dois registros podem ser do mesmo órgão; precisa contar órgãos distintos.",
+      "B": "Agrupar por servidor e órgão acha vários vínculos no mesmo órgão, o oposto do pedido.",
+      "C": "Não filtra ativos e compara vínculos com órgãos, sem garantir dois órgãos.",
+      "E": "Agrupar por órgão acha órgãos com vários servidores, não servidores com vários órgãos."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-69": {
+    "regra": "Normalizar = cada entidade em sua tabela, ligadas por chaves estrangeiras; nomes não se repetem nas outras tabelas.",
+    "certa": "Separar MUNICIPIO, ORGAO, AUDITOR e FISCALIZACAO elimina repetição; a fiscalização guarda só as FKs de órgão e auditor, e o órgão aponta para seu município.",
+    "alternativas": {
+      "A": "Mantém a redundância e cria chave composta desnecessária.",
+      "C": "Manter nomes na FISCALIZACAO conserva a redundância e as divergências.",
+      "D": "Nomes como chave são instáveis, e foram justamente os que divergiram.",
+      "E": "Uma tabela por município fragmenta e duplica dados."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-70": {
+    "regra": "ACID: parcial gravado = atomicidade; ler dado não confirmado = isolamento; commit perdido = durabilidade; regra violada = consistência.",
+    "certa": "I: parte da operação ficou gravada (atomicidade). II: leitura de valor não confirmado (isolamento). III: commit perdido após falha (durabilidade). IV: regra de integridade violada (consistência).",
+    "alternativas": {
+      "B": "I é atomicidade, II isolamento, III durabilidade e IV consistência.",
+      "C": "II é isolamento e III é durabilidade; estão trocadas.",
+      "D": "I é atomicidade e II é isolamento; III e IV também estão trocadas.",
+      "E": "Todas as associações estão erradas."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-71": {
+    "regra": "CREATE = DDL; INSERT = DML; GRANT = DCL.",
+    "certa": "CREATE TABLE define estrutura (DDL), INSERT manipula dados (DML) e GRANT controla acesso (DCL).",
+    "alternativas": {
+      "B": "CREATE é DDL e INSERT é DML; estão trocados.",
+      "C": "CREATE não é DCL e GRANT não é DDL.",
+      "D": "INSERT é DML e GRANT é DCL.",
+      "E": "Todas as classificações estão trocadas."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-72": {
+    "regra": "Consulta sem copiar dados = view; rotina com parâmetro chamada sob demanda = procedure; reação automática a alteração = trigger.",
+    "certa": "I: view mostra só as colunas pedidas sem copiar dados. II: procedure recebe o órgão como parâmetro e roda quando chamada. III: trigger registra automaticamente cada alteração.",
+    "alternativas": {
+      "B": "Procedure não é consulta sem cópia; trigger não é chamada com parâmetro.",
+      "C": "Trigger não serve de consulta e view não recebe parâmetro executável.",
+      "D": "Trigger não é chamada sob demanda e procedure não dispara automaticamente.",
+      "E": "View não executa sequência de comandos com parâmetro."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-73": {
+    "regra": "Estruturas variáveis com campos em comum → documentos; conexões diretas e indiretas → grafos.",
+    "certa": "Documentos com campos extras variáveis cabem no modelo de documentos (I); identificar relações entre empresas, sócios e órgãos é típico de grafos (II).",
+    "alternativas": {
+      "B": "Ordem invertida.",
+      "C": "Documentos não são adequados à análise de conexões indiretas.",
+      "D": "Grafo não é o modelo natural para armazenar documentos variáveis.",
+      "E": "Inverte as necessidades e cria combinação obrigatória inexistente."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-91": {
+    "regra": "MVCC mantém versões dos registros: leitores não bloqueiam escritores e vice-versa.",
+    "certa": "No MVCC, cada transação lê uma versão consistente (snapshot) enquanto outras escrevem novas versões, sem bloqueio entre leitura e escrita.",
+    "alternativas": {
+      "A": "MVCC é um mecanismo de controle de concorrência; não o elimina.",
+      "B": "MVCC não impede escrever dados que outros leram.",
+      "C": "MVCC permite execução concorrente, não sequencial.",
+      "E": "Bloqueio de leitura por registro é o que o MVCC evita."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-92": {
+    "regra": "Filtrar linhas = WHERE; remover repetições = DISTINCT; agregação não vai no WHERE.",
+    "certa": "WHERE ValorVenda > 10000 filtra vendas acima do valor, e DISTINCT lista cada vendedor uma vez.",
+    "alternativas": {
+      "A": "Sem DISTINCT, o vendedor se repete a cada venda.",
+      "B": "HAVING com coluna não agregada nem agrupada é inválido.",
+      "C": "SUM no WHERE é inválido e soma não é o critério pedido.",
+      "E": "MAX no WHERE é inválido e o GROUP BY está fora de ordem."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-83": {
+    "regra": "Eliminar linhas repetidas no resultado = DISTINCT.",
+    "certa": "DISTINCT remove linhas duplicadas do resultado da consulta ou subconsulta.",
+    "alternativas": {
+      "A": "INTERSECT traz linhas comuns a duas consultas.",
+      "C": "UNION junta dois resultados (eliminando duplicatas entre eles), não é cláusula de subconsulta única.",
+      "D": "VIEW é objeto, não cláusula de eliminação.",
+      "E": "WITH define CTE."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-dados-84": {
+    "regra": "Funções ST_* (ST_Area etc.) vêm de extensão espacial (ex.: PostGIS); sem ela, a função não existe.",
+    "certa": "ST_AREA é função espacial fornecida por extensão como PostGIS; para a consulta rodar, a extensão precisa estar instalada.",
+    "alternativas": {
+      "A": "Índice espacial acelera, mas não é necessário para executar.",
+      "B": "Não se implementa ST_AREA à mão; ela vem da extensão.",
+      "C": "AREA não é a função espacial padrão.",
+      "D": "Mudar maiúsculas/minúsculas não resolve; nomes de função não diferenciam caixa."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-37": {
+    "regra": "LEFT JOIN conta todas as linhas da esquerda; sem casamento, aparecem uma vez com nulos.",
+    "certa": "TX.B vale 2, 1, 2, 2 e TY.A vale 0 ou NULL; nada casa. O LEFT JOIN mantém as 4 linhas de TX: count = 4.",
+    "alternativas": {
+      "A": "LEFT JOIN nunca retorna menos linhas que a tabela da esquerda.",
+      "B": "Todas as 4 linhas de TX são mantidas.",
+      "C": "Todas as 4 linhas de TX são mantidas.",
+      "E": "Não há casamentos que multipliquem linhas."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-38": {
+    "regra": "NOT IN / IN com NULL: comparação com NULL é UNKNOWN e a linha não passa por essa condição.",
+    "certa": "TX.A = {1,2,3,4}. C NOT IN esse conjunto vale para C = 5 e 6. A IN (...) nunca é verdadeiro (A é 0 ou NULL). Inserem-se (5, NULL) e (6, NULL).",
+    "alternativas": {
+      "A": "C = 5 e 6 não estão em TX.A; há inserção.",
+      "B": "(1, 0): C=1 está em TX.A e A=0 não está; não entra.",
+      "C": "C = 2 e 3 já existem em TX.A; não satisfazem o NOT IN.",
+      "E": "C = 5 também satisfaz o NOT IN."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-39": {
+    "regra": "ON DELETE CASCADE: apagar o pai apaga os filhos que o referenciam.",
+    "certa": "DELETE FROM TY apaga as 5 linhas. As 4 linhas de TX referenciam TY.C (1 ou 2) e são apagadas em cascata. Total: 0.",
+    "alternativas": {
+      "B": "Toda linha de TX referencia TY e é removida.",
+      "C": "As 4 linhas de TX não sobrevivem ao cascade.",
+      "D": "TY é esvaziada; não restam 5 linhas.",
+      "E": "O DELETE remove linhas; 9 é o total antes dele."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-40": {
+    "regra": "Bitmap: um vetor de bits por valor distinto; bit i = 1 se a linha i tem aquele valor.",
+    "certa": "B em TX vale 2, 1, 2, 2. Valor 1 → 0100 (só a 2ª linha). Valor 2 → 1011 (linhas 1, 3 e 4).",
+    "alternativas": {
+      "A": "Representa os valores em binário, não um mapa por valor.",
+      "B": "Igual a A, só com pontos; não é bitmap.",
+      "C": "Não corresponde aos valores 1 e 2 nas 4 linhas.",
+      "D": "Lista posições em binário, não presença de valor."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-41": {
+    "regra": "Hash: busca exata O(1), sem intervalo; árvore B: O(log N) e busca por intervalo.",
+    "certa": "Só II: árvores B mantêm as chaves ordenadas e suportam buscas por intervalo.",
+    "alternativas": {
+      "A": "I é falsa: busca em hash é O(1) em média, não O(N/2).",
+      "C": "III é falsa: hash não gerencia várias chaves por objeto sem redundância.",
+      "D": "I é falsa.",
+      "E": "III é falsa."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-42": {
+    "regra": "View atualizável: sem GROUP BY, DISTINCT, UNION, agregações; ORDER BY não impede.",
+    "certa": "ORDER BY só ordena o resultado e não impede mapear cada linha da view para uma linha da tabela base.",
+    "alternativas": {
+      "A": "GROUP BY agrega linhas e impede atualização.",
+      "B": "DISTINCT funde linhas e impede atualização.",
+      "D": "UNION junta fontes e impede atualização.",
+      "E": "Sem fonte atualizável no FROM, a view não pode ser atualizada."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-43": {
+    "regra": "Durabilidade = log e dados em armazenamento estável, com replicação/redundância. Concorrência (2PL, timestamp) é isolamento.",
+    "certa": "Para não perder o que foi confirmado, o SGBD grava log e dados em memória estável, com replicação e redundância.",
+    "alternativas": {
+      "A": "Triggers são regras de negócio, não garantem persistência.",
+      "B": "Timestamp ordering trata isolamento/concorrência.",
+      "C": "Two-phase locking trata isolamento/concorrência.",
+      "D": "A durabilidade é responsabilidade do próprio SGBD."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-62": {
+    "regra": "Agregação com OVER (PARTITION BY ...) é função de janela (window function).",
+    "certa": "A cláusula OVER transforma avg numa window function: calcula a média por partição sem reduzir as linhas.",
+    "alternativas": {
+      "A": "Core functions são funções escalares básicas, sem OVER.",
+      "B": "Math functions são matemáticas (sqrt, sin).",
+      "D": "Função escalar não agrega linhas.",
+      "E": "Sem OVER seria agregação comum; com OVER é janela."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-79": {
+    "regra": "Planejar data marts incrementais com dimensões conformadas = matriz de barramento (Kimball).",
+    "certa": "A matriz de barramento cruza processos de negócio com dimensões compartilhadas, guiando a construção incremental de data marts integrados.",
+    "alternativas": {
+      "A": "Data lake é repositório de dados brutos.",
+      "B": "Pipeline move e processa dados, não planeja dimensões.",
+      "C": "Regras de associação são técnica de mineração.",
+      "E": "Processamento distribuído é técnica de execução."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-80": {
+    "regra": "SCD: tipo 1 sobrescreve; tipo 2 nova linha; tipo 3 nova COLUNA com o valor anterior.",
+    "certa": "Guardar o valor anterior e o atual em colunas diferentes da mesma linha é o SCD tipo 3.",
+    "alternativas": {
+      "A": "Tipo 0 mantém o valor original e não atualiza.",
+      "B": "Tipo 1 sobrescreve e perde o anterior.",
+      "C": "Tipo 2 cria nova linha, não nova coluna.",
+      "E": "Tipo 4 usa tabela de histórico (minidimensão) separada."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-65": {
+    "regra": "Retirar permissão concedida = REVOKE; conceder = GRANT.",
+    "certa": "REVOKE cancela privilégios anteriormente concedidos com GRANT.",
+    "alternativas": {
+      "A": "GRANT concede, não retira.",
+      "C": "UPDATE altera dados.",
+      "D": "DELETE remove linhas.",
+      "E": "TRUNCATE esvazia tabela."
+    }
+  }
+}

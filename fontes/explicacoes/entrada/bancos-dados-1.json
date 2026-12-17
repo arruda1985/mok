@@ -1,0 +1,2430 @@
+[
+ {
+  "id": "bcb2024-ti-113",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a bancos de dados.",
+  "enunciado": "Um dos objetivos do sharding de arquivos em bancos de dados NoSQL é melhorar o balanceamento de carga entre os nós da aplicação.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-114",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a bancos de dados.",
+  "enunciado": "Quando utilizado o comando SELECT, podem-se incluir várias subqueries internas na mesma instrução.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-115",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a bancos de dados.",
+  "enunciado": "Considera-se que uma tabela está na terceira forma normal (3FN) quando não existem dependências multivaloradas, ou seja, campos que se repetem em relação à chave primária.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-116",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os próximos itens, relativos a bancos de dados.",
+  "enunciado": "Em um data warehouse, a ocorrência de deadlocks causados por grande fluxo de dados é um fator crítico para o desempenho.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-69",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O comando EXPLAIN no sistema PostgreSQL, versão 16, desempenha um papel crucial na análise e otimização do desempenho das consultas SQL. Compreender o funcionamento e a saída desse comando é essencial para otimizar o desempenho do sistema. Neste contexto, o comando EXPLAIN",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "exibe informações sobre o histórico de execução de consultas no banco de dados, incluindo detalhes sobre transações anteriores."
+   },
+   {
+    "letra": "B",
+    "texto": "indica ao planejador que escolha como custo estimado de execução de consultas que utilizam a cláusula EXISTS o menor custo inicial em vez do menor custo total."
+   },
+   {
+    "letra": "C",
+    "texto": "modifica, em conjunto com a cláusula ANALYZE e WAL, a estrutura física dos arquivos de dados no disco para otimizar o desempenho das consultas."
+   },
+   {
+    "letra": "D",
+    "texto": "monitora o espaço em disco utilizado por tabelas e índices no banco de dados, permitindo a otimização do armazenamento e reconstrução de índices CLUSTERED."
+   },
+   {
+    "letra": "E",
+    "texto": "oferece uma interface gráfica para criar e modificar tabelas no banco de dados PostgreSQL escritas utilizando a sublinguagem DDL."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-70",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um banco de dados relacional de um tribunal, na qual\nnenhum usuário, a menos do DBA, possua algum privilégio sobre.\nO DBA concedeu direito de criação de tabelas ao usuário\nUSR_0010, que, por sua vez, criou as tabelas DADOS_PROCESSO e\nDADOS_PARTE.\nLogo após a criação, o usuário USR_0010 executou os seguintes\ncomandos da DCL (Data Control Language) da linguagem SQL no\nsistema gerenciador de banco de dados, referentes aos usuários\nUSR_0011 e USR_0100:\nGRANT SELECT, UPDATE ON DADO_PARTE TO USR_0011;\nGRANT SELECT ON DADOS_PARTE TO USR_0100;\nGRANT      SELECT,    INSERT,     DELETE,    UPDATE    ON\nDADOS_PROCESSO TO USR_0011;\nGRANT SELECT, UPDATE ON DADOS_PROCESSO TO USR_0100\nWITH GRANT OPTION;\nNa sequência, o usuário USR_0100 executou o seguinte comando:\nGRANT UPDATE ON DADOS_PROCESSO TO USR_00101;\nPor fim, o DBA executou o comando:\nREVOKE UPDATE ON DADOS_PROCESSO FROM USR_0100;\nConsiderando esse cenário, qual situação é válida para as\npermissões referentes às tabelas DADOS_PROCESSO e\nDADOS_PARTE?",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O usuário USR_0011 tem direito de inserção na tabela DADOS_PARTE."
+   },
+   {
+    "letra": "B",
+    "texto": "O usuário USR_0100 tem direito de atualização na tabela DADOS_PROCESSO, mas sem direito de propagação."
+   },
+   {
+    "letra": "C",
+    "texto": "O usuário USR_0100 tem direito de consulta na tabela DADOS_PROCESSO, com direito de propagação."
+   },
+   {
+    "letra": "D",
+    "texto": "O usuário USR_0101 tem direito de atualização na tabela DADOS_PROCESSO."
+   },
+   {
+    "letra": "E",
+    "texto": "O usuário USR_0101 tem direito de consulta na tabela DADOS_PROCESSO."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-89",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A integração de dados desempenha um papel crucial na gestão da informação em organizações. No contexto dos processos de ETL (Extract, Transform, Load), cada etapa desempenha funções específicas.\nAssinale a opção que descreve corretamente o processo de Transformação (T) no ETL.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Etapa em que os dados são carregados em um data warehouse para armazenamento."
+   },
+   {
+    "letra": "B",
+    "texto": "Fase em que os dados são extraídos de diferentes fontes de dados."
+   },
+   {
+    "letra": "C",
+    "texto": "Momento em que os dados são preparados para serem apresentados aos usuários finais."
+   },
+   {
+    "letra": "D",
+    "texto": "Parte do processo em que os dados são indexados espacialmente para otimizar consultas futuras."
+   },
+   {
+    "letra": "E",
+    "texto": "Passo no qual os dados são limpos, filtrados, agregados ou modificados de acordo com os requisitos de negócios."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-56",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da tabela IPCA, analise o script SQL de criação da view\n“v1”.\ncreate view v1 as\nselect ano, mes, salto from (\nselect y.ano, y.mes, y.indice anterior,\nx.indice novo, y.indice - x.indice salto\nfrom ipca x, ipca y\nwhere\n((x.ano = y.ano and y.mes = x.mes + 1)\nOr\n(y.ano = x.ano + 1 and y.mes = 1 and x.mes = 12))\n) x\nAdmitindo que pode haver empates, assinale o comando SQL que\nemprega corretamente a view v1 para produzir o ano/mês que\nteve o maior salto positivo do índice em relação ao mês anterior,\ne o valor do salto.",
+  "textoBase": "ATENÇÃO: use a tabela relacional IPCA a seguir para responder às quatro próximas questões.\n```\nTabela IPCA\nindice   ano   mes\n0,56     2023  12\n0,28     2023  11\n0,24     2023  10\n...      ...   ...\n0,2      2003  7\n-0,15    2003  6\n...      ...   ...\n2,25     2003  1\n2,1      2002  12\n3,02     2002  11\n...      ...   ...\n0,57     2001  1\n```\nA instância da tabela contém os valores do índice IPCA para todos os meses dos anos de 2001 até 2023. Os valores pontilhados representam a continuidade mensal da série. Todas as colunas são numéricas, e não aceitam valores nulos.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select * from v1 where salto = max(salto)"
+   },
+   {
+    "letra": "B",
+    "texto": "select ano, mes, salto from v1 where salto = (select max(salto) from v1)"
+   },
+   {
+    "letra": "C",
+    "texto": "select ano, mes, salto from v1"
+   },
+   {
+    "letra": "D",
+    "texto": "select ano, mes, salto from v1 where salto = max(v1.salto)"
+   },
+   {
+    "letra": "E",
+    "texto": "select ano, mes, salto from v1 where salto > 0"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-57",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da tabela IPCA apresentada, assinale o comando SQL que produz, corretamente, para cada ano, o mês com o maior índice, ou meses, pois pode haver empate entre os índices de dois ou mais meses num mesmo ano.",
+  "textoBase": "ATENÇÃO: use a tabela relacional IPCA a seguir para responder às quatro próximas questões.\n```\nTabela IPCA\nindice   ano   mes\n0,56     2023  12\n0,28     2023  11\n0,24     2023  10\n...      ...   ...\n0,2      2003  7\n-0,15    2003  6\n...      ...   ...\n2,25     2003  1\n2,1      2002  12\n3,02     2002  11\n...      ...   ...\n0,57     2001  1\n```\nA instância da tabela contém os valores do índice IPCA para todos os meses dos anos de 2001 até 2023. Os valores pontilhados representam a continuidade mensal da série. Todas as colunas são numéricas, e não aceitam valores nulos.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select * from ipca where exists (select mes, ano from ipca x where x.ano = ipca.ano and x.indice > ipca.indice group by ano) order by ano, mês"
+   },
+   {
+    "letra": "B",
+    "texto": "select ano, mes from ipca where not exists (select mes, ano from ipca x where x.ano = ipca.ano and x.indice > ipca.indice) order by ano, mês"
+   },
+   {
+    "letra": "C",
+    "texto": "select ano, mes from ipca where not exists (select mes, ano from ipca x where x.ano >= ipca.ano and x.indice < ipca.indice) order by ano, mês"
+   },
+   {
+    "letra": "D",
+    "texto": "select ano, mes from ipca where exists (select * from ipca x where x.ano = ipca.ano and x.indice = ipca.indice group by mes) order by ano, mês"
+   },
+   {
+    "letra": "E",
+    "texto": "select ano, mes from ipca where exists (select mes, ano from ipca x where x.ano = ipca.ano or x.indice > ipca.indice)"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-58",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da tabela IPCA apresentada, o comando SQL a seguir\nproduz o índice acumulado a cada ano, que é obtido pela\nmultiplicação acumulativa de um conjunto de termos da forma\n(1 + i/100), onde i é o valor do índice em cada um dos doze meses\nde cada ano.\nselect\nY.ano,\n(1+ m1.indice/100) * (1+ m2.indice/100) *\n(1+ m3.indice/100) * (1+ m4.indice/100) *\n(1+ m5.indice/100) * (1+ m6.indice/100) *\n(1+ m7.indice/100) * (1+ m8.indice/100) *\n(1+ m9.indice/100) * (1+ m10.indice/100) *\n(1+ m11.indice/100) * (1+ m12.indice/100) índice\nfrom IPCA m1, IPCA m2, IPCA m3, IPCA m4,\nIPCA m5, IPCA m6, IPCA m7, IPCA m8,\nIPCA m9, IPCA m10, IPCA m11, IPCA m12,\n. . . . . . . . Y\nwhere\nm12.mes =12 and m11.mes=11 and m10.mes=10\nand m9.mes =9 and m8.mes =8 and m7.mes=7\nand m6.mes =6 and m5.mes =5 and m4.mes=4\nand m3.mes =3 and m2.mes =2 and m1.mes=1\nand m12.ano = m11.ano and m11.ano = m10.ano\nand m10.ano = m9.ano and m9.ano = m8.ano\nand m8.ano = m7.ano and m7.ano = m6.ano\nand m6.ano = m5.ano and m5.ano = m4.ano\nand m4.ano = m3.ano and m3.ano = m2.ano\nand m2.ano = m1.ano\nand m1.ano = Y.ano\norder by 1\nAssinale o trecho que deve substituir o trecho pontilhado do\ncomando acima, de modo que o cálculo e a apresentação sejam\nproduzidos corretamente.",
+  "textoBase": "ATENÇÃO: use a tabela relacional IPCA a seguir para responder às quatro próximas questões.\n```\nTabela IPCA\nindice   ano   mes\n0,56     2023  12\n0,28     2023  11\n0,24     2023  10\n...      ...   ...\n0,2      2003  7\n-0,15    2003  6\n...      ...   ...\n2,25     2003  1\n2,1      2002  12\n3,02     2002  11\n...      ...   ...\n0,57     2001  1\n```\nA instância da tabela contém os valores do índice IPCA para todos os meses dos anos de 2001 até 2023. Os valores pontilhados representam a continuidade mensal da série. Todas as colunas são numéricas, e não aceitam valores nulos.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(select ano - 2021 as ano from IPCA)"
+   },
+   {
+    "letra": "B",
+    "texto": "(select ano from IPCA)"
+   },
+   {
+    "letra": "C",
+    "texto": "(select distinct ano from IPCA)"
+   },
+   {
+    "letra": "D",
+    "texto": "(select distinct ano, mes from IPCA)"
+   },
+   {
+    "letra": "E",
+    "texto": "select distinct ano from IPCA"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-59",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da tabela IPCA apresentada, considere que ocorreu\num acidente que fez com que diversas linhas dessa tabela tenham\nsido aleatoriamente deletadas, embora todos os índices dos meses\nde 2023 tenham permanecido intactos e nenhum dos anos tenha\nsido completamente deletado.\nAnalise as três versões de SQL que, pretensamente, poderiam\nrecompor a tabela corretamente, inserindo os meses deletados\ncom o valor nulo na coluna indice.\nI.   insert into IPCA(indice, ano, mes)\nselect NULL, a.ano, a.mes\nfrom (select distinct ano, mes from IPCA) a\nwhere not exists\n(select * from IPCA x\nwhere x.ano = a.ano\nand x.mes = a.mes)\nII. insert into IPCA(indice, ano, mes)\nselect NULL, a.ano, b.mes\nfrom (select distinct ano from IPCA) a,\n(select distinct mes from IPCA) b\nwhere not exists\n(select * from IPCA x\nwhere x.ano = a.ano\nand x.mes = b.mes)\nIII. insert into IPCA(indice, ano, mes)\nselect NULL, a.ano, a.mes\nfrom IPCA a\nwhere a.ano * 100 + a.mes not in\n(select x.mes + x.ano * 100 from IPCA x)\nA respeito da adequação desses comandos ao que se pretende, é\ncorreto concluir que",
+  "textoBase": "ATENÇÃO: use a tabela relacional IPCA a seguir para responder às quatro próximas questões.\n```\nTabela IPCA\nindice   ano   mes\n0,56     2023  12\n0,28     2023  11\n0,24     2023  10\n...      ...   ...\n0,2      2003  7\n-0,15    2003  6\n...      ...   ...\n2,25     2003  1\n2,1      2002  12\n3,02     2002  11\n...      ...   ...\n0,57     2001  1\n```\nA instância da tabela contém os valores do índice IPCA para todos os meses dos anos de 2001 até 2023. Os valores pontilhados representam a continuidade mensal da série. Todas as colunas são numéricas, e não aceitam valores nulos.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nenhum seria adequado."
+   },
+   {
+    "letra": "B",
+    "texto": "somente I seria adequado."
+   },
+   {
+    "letra": "C",
+    "texto": "somente II seria adequado."
+   },
+   {
+    "letra": "D",
+    "texto": "somente III seria adequado."
+   },
+   {
+    "letra": "E",
+    "texto": "todos seriam adequados."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-60",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com referência à normalização de bancos de dados, considere\numa tabela relacional T, com colunas A, B, C, D, E, na qual as\ndependências funcionais identificadas são exibidas a seguir.\nA   ->   B\nB   ->   A\nA   ->   C\nB   ->   D\nB   ->   E\nD   ->   B\nO comando SQL utilizado na criação dessa tabela é exibido a seguir.\ncreate table T (\nA int not null unique,\nB int not null unique,\nC int not null unique,\nD int not null unique,\nE int not null )\nAssinale a dependência funcional adicional necessária para\nque o esquema acima esteja de acordo com a forma normal Boyce-\nCodd.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A, B, C, D -> E"
+   },
+   {
+    "letra": "B",
+    "texto": "C -> D"
+   },
+   {
+    "letra": "C",
+    "texto": "C -> E"
+   },
+   {
+    "letra": "D",
+    "texto": "E -> A"
+   },
+   {
+    "letra": "E",
+    "texto": "E -> A, B, C D"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-62",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da lógica de três estados, normalmente usada em\nexpressões logicas que envolvem valores nulos, considere uma\ntabela relacional exemplo com colunas A, B, C, com apenas uma\nlinha, cujos valores das colunas são, respectivamente, 10, 20 e null,\nalém do comando SQL a seguir.\nselect\ncase when     (not C is null or B = 15)\nthen 1 else 0 end x1,\ncase when not (not C is null or B = 15)\nthen 1 else 0 end y1,\ncase when     (C = null or B <> null)\nthen 1 else 0 end x2,\ncase when not (C = null or B <> null)\nthen 1 else 0 end y2,\ncase when     (C < A or C > A)\nthen 1 else 0 end x3,\ncase when not (C < A or C > A)\nthen 1 else 0 end y3\nfrom exemplo\nAssinale os valores do resultado da execução do comando acima,\nna ordem da colunas x1, y1, x2, y2, x3, y3.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0, 0, 0, 0, 0, 1"
+   },
+   {
+    "letra": "B",
+    "texto": "0, 1, 0, 0, 0, 0"
+   },
+   {
+    "letra": "C",
+    "texto": "0, 1, 0, 1, 0, 1"
+   },
+   {
+    "letra": "D",
+    "texto": "0, 1, 1, 0, 1, 0"
+   },
+   {
+    "letra": "E",
+    "texto": "0, 1, 1, 1, 0, 0"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-67",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma das tarefas executadas por Sistemas Gerenciadores de Bancos de Dados, especialmente os relacionais, é a otimização de consultas e operações SQL. Dada uma expressão lógica, especificada por meio dessa linguagem, os gerenciadores buscam estabelecer a melhor estratégia para executar o comando SQL e produzir o resultado desejado. No contexto da execução eficiente de uma consulta, assinale a definição correta para o conceito de Query Plan (Plano de Consulta).",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A execução monitorada da consulta, de modo a identificar um padrão de desempenho em termos de recursos e tempo."
+   },
+   {
+    "letra": "B",
+    "texto": "A identificação do conjunto de índices e chaves estrangeiras existentes no banco de dados que podem ser empregados na execução da consulta."
+   },
+   {
+    "letra": "C",
+    "texto": "Um conjunto de informações sobre tabelas, índices e ordenações do banco de dados, que possivelmente podem ser empregadas na execução da consulta."
+   },
+   {
+    "letra": "D",
+    "texto": "Uma amostra reduzida e representativa dos dados do banco de dados que permite avaliar uma consulta rapidamente."
+   },
+   {
+    "letra": "E",
+    "texto": "Uma sequência de operações para a execução da consulta acompanhada de uma previsão de tempo/espaço com os recursos disponíveis no banco de dados."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-68",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere as seguintes afirmativas a respeito da diferença entre data warehouse e data lake.\nI. Tipicamente, data warehouses armazenam dados em esquemas definidos, o que permite otimizar consultas em SQL.\nII. Data lakes prestam-se a armazenar dados oriundos de fontes externas, tais como sensores e mídias sociais, dentre outras, com formatos diversificados e estruturas não completamente definidas.\nIII. Embora haja diferenças importantes, ambos são implementados e operados por meio de Sistemas Gerenciados de Bancos de Dados (SGBD) e coletam dados por meio de ferramentas de ETL.\nEstá correto somente o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I."
+   },
+   {
+    "letra": "B",
+    "texto": "II."
+   },
+   {
+    "letra": "C",
+    "texto": "III."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-69",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de uma Árvore B, estrutura comumente utilizada na indexação de tabelas relacionais, considere as seguintes propriedades numa Árvore B de grau g.\n1. Todas as folhas estão no mesmo nível de profundidade na árvore.\n2. Todos os nós podem conter, no máximo, 2g - 1 chaves.\n3. Exceto pelo nó raiz, todos os demais nós devem conter, no mínimo, g -1 chaves.\n4. Para uma árvore com N chaves, a complexidade do algoritmo de inserção é O(n).\n5. Para uma árvore com N chaves, a complexidade do algoritmo de inserção é O(log n).\n\nEstão corretas as afirmativas",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2, 3 e 4, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "1, 2, 3 e 5."
+   },
+   {
+    "letra": "C",
+    "texto": "1, 2, 4 e 5."
+   },
+   {
+    "letra": "D",
+    "texto": "2, 3, 4 e 5."
+   },
+   {
+    "letra": "E",
+    "texto": "1, 3, 4 e 5."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-70",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos modelos de dados em aplicações de bancos de dados, a prática adotada em muitos casos é um modelo progressivo, baseado em níveis de abstração.\nAssinale esses níveis, na ordem em que são usualmente empregados nessa estratégia.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Modelo conceitual – Modelo funcional – Modelo físico."
+   },
+   {
+    "letra": "B",
+    "texto": "Modelo conceitual – Modelo lógico – Modelo físico."
+   },
+   {
+    "letra": "C",
+    "texto": "Modelo funcional – Modelo conceitual – Modelo lógico."
+   },
+   {
+    "letra": "D",
+    "texto": "Modelo funcional – Modelo lógico – Modelo físico."
+   },
+   {
+    "letra": "E",
+    "texto": "Modelo lógico – Modelo físico – Modelo funcional."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-36",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da tabela IPCA apresentada, analise os dois comandos\nSQL a seguir.\nselect mes, ano, indice\nfrom IPCA i\nwhere indice\n= (select min(indice)\nfrom IPCA ii\nwhere ii.mes = i.mes)\norder by ano, mês\nselect ano, indice\nfrom IPCA i\nwhere indice\n= (select min(indice)\nfrom IPCA ii\nwhere ii.ano = i.ano)\norder by ano\nSobre a execução desses comandos, assinale a afirmativa correta.",
+  "textoBase": "ATENÇÃO: use a tabela relacional IPCA a seguir para responder às quatro próximas questões.\n```\nTabela IPCA\nindice   ano   mes\n0,56     2023  12\n0,28     2023  11\n0,24     2023  10\n...      ...   ...\n0,2      2003  7\n-0,15    2003  6\n...      ...   ...\n2,25     2003  1\n2,1      2002  12\n3,02     2002  11\n...      ...   ...\n0,57     2001  1\n```\nA instância da tabela contém os valores do índice IPCA para todos os meses dos anos de 2001 até 2023. Os valores pontilhados representam a continuidade mensal da série. Todas as colunas são numéricas, e não aceitam valores nulos.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O primeiro comando produz no máximo 12 linhas, e o segundo, no máximo 23 linhas."
+   },
+   {
+    "letra": "B",
+    "texto": "O primeiro comando produz no mínimo 12 linhas, e o segundo, no máximo 23 linhas."
+   },
+   {
+    "letra": "C",
+    "texto": "O primeiro comando produz no mínimo 12 linhas, e o segundo, no mínimo 23 linhas."
+   },
+   {
+    "letra": "D",
+    "texto": "Os dois comandos produzem 276 linhas, com diferenças nos índices."
+   },
+   {
+    "letra": "E",
+    "texto": "Os dois comandos produzem os mesmos resultados."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-37",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da tabela IPCA apresentada, analise o comando SQL a\nseguir.\nselect avg(indice)\nfrom IPCA\ngroup by mes\norder by mes\nA execução desse comando gera",
+  "textoBase": "ATENÇÃO: use a tabela relacional IPCA a seguir para responder às quatro próximas questões.\n```\nTabela IPCA\nindice   ano   mes\n0,56     2023  12\n0,28     2023  11\n0,24     2023  10\n...      ...   ...\n0,2      2003  7\n-0,15    2003  6\n...      ...   ...\n2,25     2003  1\n2,1      2002  12\n3,02     2002  11\n...      ...   ...\n0,57     2001  1\n```\nA instância da tabela contém os valores do índice IPCA para todos os meses dos anos de 2001 até 2023. Os valores pontilhados representam a continuidade mensal da série. Todas as colunas são numéricas, e não aceitam valores nulos.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "doze linhas com uma coluna contendo números."
+   },
+   {
+    "letra": "B",
+    "texto": "doze linhas, contendo o valor null na primeira coluna e números na segunda."
+   },
+   {
+    "letra": "C",
+    "texto": "um resultado vazio."
+   },
+   {
+    "letra": "D",
+    "texto": "uma linha com duas colunas, contendo o valor null e a média de todos os índices."
+   },
+   {
+    "letra": "E",
+    "texto": "uma linha com uma coluna, contendo a média de todos os índices."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-38",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale o comando SQL que produz as colunas ano, mes e indice, da tabela IPCA apresentada, ordenadas por ano/mês e precedidas por uma coluna com a numeração sequencial das linhas a partir de 1.",
+  "textoBase": "ATENÇÃO: use a tabela relacional IPCA a seguir para responder às quatro próximas questões.\n```\nTabela IPCA\nindice   ano   mes\n0,56     2023  12\n0,28     2023  11\n0,24     2023  10\n...      ...   ...\n0,2      2003  7\n-0,15    2003  6\n...      ...   ...\n2,25     2003  1\n2,1      2002  12\n3,02     2002  11\n...      ...   ...\n0,57     2001  1\n```\nA instância da tabela contém os valores do índice IPCA para todos os meses dos anos de 2001 até 2023. Os valores pontilhados representam a continuidade mensal da série. Todas as colunas são numéricas, e não aceitam valores nulos.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select 12*(ano-min(ano)) + mes ordem,* from ipca order by ano, mes"
+   },
+   {
+    "letra": "B",
+    "texto": "select 12 x (ano-(select min(ano) from ipca)) + mes ordem from ipca order by ano, mes"
+   },
+   {
+    "letra": "C",
+    "texto": "select 12*(ano-(select min(ano))) + mes ordem,* from ipca order by ano, mes"
+   },
+   {
+    "letra": "D",
+    "texto": "select 12*(ano-min(ano) + mes ordem,* from ipca order by 1,2"
+   },
+   {
+    "letra": "E",
+    "texto": "select 12*(ano-(select min(ano) from ipca)) + mes ordem,* from ipca i order by ano, mes"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-39",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere que um erro de programa na manipulação da tabela IPCA apresentada produziu a inserção de registros duplicados, de modo que algumas linhas da tabela ficaram com valores idênticos em suas colunas. Analise as alternativas SQL que foram consideradas para a remoção das linhas redundantes.\nI. Utilizar o comando delete com a cláusula except one.\nII. Utilizar o comando delete incluindo a cláusula exists, o que faria com que a última linha de cada grupo de repetições não seria removida uma vez que não mais existiria uma outra linha idêntica.\nIII. Introduzir, temporariamente, uma nova coluna na tabela, com valores gerados por meio de um mecanismo de auto increment, ou sequence, e utilizar o uso do comando delete incluindo a cláusula exists.\n\nEm relação a essas alternativas, é correto afirmar que",
+  "textoBase": "ATENÇÃO: use a tabela relacional IPCA a seguir para responder às quatro próximas questões.\n```\nTabela IPCA\nindice   ano   mes\n0,56     2023  12\n0,28     2023  11\n0,24     2023  10\n...      ...   ...\n0,2      2003  7\n-0,15    2003  6\n...      ...   ...\n2,25     2003  1\n2,1      2002  12\n3,02     2002  11\n...      ...   ...\n0,57     2001  1\n```\nA instância da tabela contém os valores do índice IPCA para todos os meses dos anos de 2001 até 2023. Os valores pontilhados representam a continuidade mensal da série. Todas as colunas são numéricas, e não aceitam valores nulos.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nenhuma funcionaria."
+   },
+   {
+    "letra": "B",
+    "texto": "todas funcionariam."
+   },
+   {
+    "letra": "C",
+    "texto": "somente I funcionaria."
+   },
+   {
+    "letra": "D",
+    "texto": "somente II funcionaria."
+   },
+   {
+    "letra": "E",
+    "texto": "somente III funcionaria."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-40",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com referência à normalização de bancos de dados, considere\numa tabela relacional T, com colunas C, H, N, P, na qual as\ndependências funcionais identificadas são exibidas a seguir.\nC   ->   H\nC   ->   P\nC   ->   N\nP   ->   C\nO comando SQL utilizado na criação dessa tabela é exibido a seguir.\ncreate table T (\nC int not null unique,\nH int null unique,\nP int null unique,\nN int not null\n)\nAssinale a dependência funcional adicional necessária para que o\nesquema acima esteja de acordo com a forma normal Boyce-Codd.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "C, H, P -> N"
+   },
+   {
+    "letra": "B",
+    "texto": "H -> P"
+   },
+   {
+    "letra": "C",
+    "texto": "N -> P"
+   },
+   {
+    "letra": "D",
+    "texto": "N -> H"
+   },
+   {
+    "letra": "E",
+    "texto": "P, H -> C"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-41",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da lógica de três estados, normalmente utilizada em expressões lógicas que envolvem valores nulos, considere uma tabela relacional T com colunas X, Y, Z, com apenas uma linha, cujos valores das colunas são, respectivamente, 10, 20 e null.\nAssinale o comando que retornaria o valor 1 no resultado.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select 1 from T where (Z is null or Z = null)"
+   },
+   {
+    "letra": "B",
+    "texto": "select 1 from T where not Z is null or Y = 15"
+   },
+   {
+    "letra": "C",
+    "texto": "select 1 from T where not Z is null or Z = null"
+   },
+   {
+    "letra": "D",
+    "texto": "select 1 from T where Z < X or Z > X"
+   },
+   {
+    "letra": "E",
+    "texto": "select 1 from T where Z = null or Y <> null"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-42",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a lista que contém somente técnicas tipicamente aplicadas em operações de data mining.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Associação, Agrupamento e Regressão."
+   },
+   {
+    "letra": "B",
+    "texto": "Carga, Reconhecimento de padrões, e Árvores de Decisão."
+   },
+   {
+    "letra": "C",
+    "texto": "Extração, Transformação e Carga."
+   },
+   {
+    "letra": "D",
+    "texto": "Limpeza, Agrupamento e Apresentação."
+   },
+   {
+    "letra": "E",
+    "texto": "Modelagem dinâmica, Rastreamento, Classificação."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-43",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de uma instalação MS SQL Server, avalie as afirmativas a seguir a respeito dos bancos de dados pré-definidos master, model, tempdb.\nI. tempdb é recriado sempre quando o SQL Server é iniciado.\nII. model é criado opcionalmente, e pode ser utilizado apenas como read only.\nIII. master não permite operações de backup e/ou recuperação.\nEstá correto o que se afirma apenas em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I."
+   },
+   {
+    "letra": "B",
+    "texto": "II."
+   },
+   {
+    "letra": "C",
+    "texto": "III."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-44",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Numa instalação SQL Server, o administrador do banco de dados precisa identificar as tabelas do banco de dados corporativo da empresa que sofreram alterações nas suas definições num dado intervalo de tempo.\nAssinale o comando que produz corretamente essas informações.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select name, type_desc, modify_date from model.information where type = 'SYSTEM' and modify_date between '01/01/2024' and '31/01/24'"
+   },
+   {
+    "letra": "B",
+    "texto": "select name, type_desc, modify_date from sys.information where modify_date between '01/01/2024' and '31/01/2024'"
+   },
+   {
+    "letra": "C",
+    "texto": "select name, type_desc, modify_date from view.tables where type = 'USER' and modify_date between '01/01/2024' and '31/01/24'"
+   },
+   {
+    "letra": "D",
+    "texto": "select name, type_desc, modify_date from sys.tables where type = 'U' and modify_date between '01/01/2024' and '31/01/24'"
+   },
+   {
+    "letra": "E",
+    "texto": "select name, type_desc, modify_date from DICTIONARY where type = 'SYSTEM' and modify_date between '01/01/2024' and '31/01/24'"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-45",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em bancos de dados relacionais que utilizem a linguagem SQL (não procedural) a otimização de comandos SQL é um fator central no “tuning” de um banco de dados. A otimização foca na determinação do modo mais eficiente para obter o resultado. Nesse contexto, o “estimator” é o componente que avalia o consumo de recursos num certo plano de execução. De acordo com o que é preconizado pela Oracle, os fatores pelos quais o custo é estimado são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cardinality, Cost, Selectivity."
+   },
+   {
+    "letra": "B",
+    "texto": "Disk memory, Indexes, RAM memory."
+   },
+   {
+    "letra": "C",
+    "texto": "Filters, Partitions, Primary keys."
+   },
+   {
+    "letra": "D",
+    "texto": "Indexes, Join operations, Size."
+   },
+   {
+    "letra": "E",
+    "texto": "Joins, Projections, Selection."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-46",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na implementação de bancos de dados distribuídos, assinale a correta distinção/semelhança entre o algoritmo 2-Phase Commit e o algoritmo 2-Phase lock.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O primeiro baseia-se numa memória compartilhada."
+   },
+   {
+    "letra": "B",
+    "texto": "O primeiro é aplicado em sistemas distribuídos visando à execução correta das transações distribuídas."
+   },
+   {
+    "letra": "C",
+    "texto": "O primeiro é aplicado visando aos conflitos entre transações concorrentes em sistema centralizados."
+   },
+   {
+    "letra": "D",
+    "texto": "O segundo é aplicado em sistemas distribuídos visando à execução correta das transações distribuídas."
+   },
+   {
+    "letra": "E",
+    "texto": "Tanto o primeiro como o segundo são aplicados visando aos conflitos entre transações concorrentes, tanto centralizadas como distribuídas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-47",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Num ambiente Oracle, no âmbito do Database Resource Manager, analise o comando a seguir. EXEC DBMS_RESOURCE_MANAGER_PRIVS.GRANT_SYSTEM_PRIVILEGE - (GRANTEE_NAME => 'xxxxx', - PRIVILEGE_NAME => 'ADMINISTER_RESOURCE_MANAGER', - ADMIN_OPTION => FALSE);\nAssinale o efeito desse comando.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O banco de dados “xxxxx” é incluído e pode ser gerenciado de acordo com o pacote DBMS_RESOURCE_MANAGER."
+   },
+   {
+    "letra": "B",
+    "texto": "O banco de dados “xxxxx” passa a ser gerenciado somente por administradores do pacote DBMS_RESOURCE_MANAGER."
+   },
+   {
+    "letra": "C",
+    "texto": "O usuário “xxxxx” é retirado do papel de administrador do pacote DBMS_RESOURCE_MANAGER."
+   },
+   {
+    "letra": "D",
+    "texto": "O usuário “xxxxx” fica impedido de executar todos os procedimentos do pacote DBMS_RESOURCE_MANAGER."
+   },
+   {
+    "letra": "E",
+    "texto": "O usuário “xxxxx” pode executar todos os procedimentos do pacote DBMS_RESOURCE_MANAGER, mas não pode atribuir esse privilégio a outros usuários."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-48",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto da administração de um ambiente PostgreSQL, analise o comando a seguir. pg_dump XXXX > saida.sql O efeito causado pela execução desse comando é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a criação de um backup do banco de dados XXXX gravado num arquivo intitulado saida.sql."
+   },
+   {
+    "letra": "B",
+    "texto": "a criação de um log de transações do banco de dados XXXX gravado num arquivo intitulado saida.sql."
+   },
+   {
+    "letra": "C",
+    "texto": "a criação de um resumo instantâneo de todas as transações não encerradas do banco de dados XXXX gravado num arquivo intitulado saida.sql."
+   },
+   {
+    "letra": "D",
+    "texto": "a gravação da monitoração de todos os comandos SQL executados para o banco de dados XXXX, cobrindo parâmetros de desempenho, gravada num arquivo intitulado saida.sql."
+   },
+   {
+    "letra": "E",
+    "texto": "a recuperação do banco de dados XXXX a partir do arquivo intitulado saida.sql."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-49",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de uma Árvore B, estrutura comumente utilizada na indexação de tabelas relacionais, considere as seguintes propriedades numa árvore B de grau g.\n1. Todas as folhas estão no mesmo nível de profundidade na árvore.\n2. Todos os nós podem conter, no máximo, 2g - 1 chaves.\n3. Exceto pelo nó raiz, todos os demais nós devem conter, no mínimo, 3 chaves.\n4. Para uma árvore com N chaves, a complexidade do algoritmo de inserção é O(n2).\n5. Para uma árvore com N chaves, a complexidade do algoritmo de inserção é O(n). Estão corretas apenas as afirmativas",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 e 2."
+   },
+   {
+    "letra": "B",
+    "texto": "1, 2 e 3."
+   },
+   {
+    "letra": "C",
+    "texto": "1, 2, 3 e 4."
+   },
+   {
+    "letra": "D",
+    "texto": "1, 3, 4 e 5."
+   },
+   {
+    "letra": "E",
+    "texto": "2, 4 e 5."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-25",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Kimball elenca uma série de conceitos fundamentais para a elaboração de um modelo dimensional. Em relação a esses conceitos, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O estabelecimento da granularidade mostra exatamente o que é representado por uma linha na tabela de fato."
+   },
+   {
+    "letra": "B",
+    "texto": "A análise de requisitos de negócio e o conhecimento da realidade em relação aos dados disponíveis nos sistemas de origem é uma etapa essencial."
+   },
+   {
+    "letra": "C",
+    "texto": "Todo o contexto descritivo de um modelo dimensional está pautado nas tabelas de fato, revelando quem, o que, onde, quando, por que, e como."
+   },
+   {
+    "letra": "D",
+    "texto": "Os processos de negócio são eventos usados para gerar métricas de performance que são traduzidas em fatos em uma tabela de fato."
+   },
+   {
+    "letra": "E",
+    "texto": "O processo de design do modelo dimensional em quatro etapas contempla: 1) selecionar os processos de negócio; 2) estabelecer a granularidade; 3) identificar as dimensões; e 4) identificar os fatos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-30",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O sistema de gerenciamento de banco de dados Oracle possui uma arquitetura complexa. Uma das estruturas mais importantes que podemos destacar é a de memória. Duas das principais áreas de memória no Oracle são SGA (System Global Area) e PGA (Program Global Area). Relacione as áreas de memória com a sua respectiva utilização e definição.\n1. PGA\n2. SGA\n( ) Ao executar uma instrução SQL é armazenado: tabelas temporárias, Linhas de classificação, bitmaps de mesclagem, variáveis e pilha de chamadas\n( ) Contém estruturas que podem ser dimensionadas de forma independente\n( ) Está associada a cada sessão e irá variar seu tamanho de acordo com as necessidades de memória da sessão em dado momento.\n( ) Aloca e desaloca a memória do servidor ao iniciar ou desligar a instância.\n( ) Está presente em sua composição além de outras estruturas o stream pool, java pool. Também fazem parte.\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2, 2, 1, 2 e 1."
+   },
+   {
+    "letra": "B",
+    "texto": "1, 1, 2, 2 e 2."
+   },
+   {
+    "letra": "C",
+    "texto": "1, 2, 1, 1 e 1."
+   },
+   {
+    "letra": "D",
+    "texto": "2, 1, 1, 2 e 1."
+   },
+   {
+    "letra": "E",
+    "texto": "1, 2, 1, 2 e 2."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-77",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Auditor fiscaliza a arquitetura de um novo banco de dados NoSQL distribuído para o TCE-SC. O sistema precisa garantir que, em caso de falha na rede entre dois data centers, o sistema continue aceitando gravações, mesmo que os dados fiquem temporariamente inconsistentes entre os nós. De acordo com o Teorema CAP, esse sistema prioriza as propriedades de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Consistência (C) e Disponibilidade (A)."
+   },
+   {
+    "letra": "B",
+    "texto": "Consistência (C) e Tolerância a Partições (P)."
+   },
+   {
+    "letra": "C",
+    "texto": "Disponibilidade (A) e Tolerância a Partições (P)."
+   },
+   {
+    "letra": "D",
+    "texto": "Atomicidade e Durabilidade."
+   },
+   {
+    "letra": "E",
+    "texto": "Apenas Disponibilidade, ignorando partições."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-89",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Auditor do TCE-SC está analisando uma base de dados de pagamentos governamentais para identificar possíveis duplicidades. Ele precisa criar uma consulta que retorne apenas os pagamentos cujo valor seja superior à média de pagamentos daquele mesmo órgão no mês correspondente. Para realizar essa análise de forma otimizada, legível, utilizando o SQL Server (T-SQL), o recurso de linguagem, entre os apresentados a seguir, mais indicado para isolar a lógica da média por órgão antes da consulta principal, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "utilizar uma VIEW temporária indexada."
+   },
+   {
+    "letra": "B",
+    "texto": "utilizar uma Common Table Expression."
+   },
+   {
+    "letra": "C",
+    "texto": "aplicar um CROSS JOIN entre a tabela de pagamentos e a de órgãos."
+   },
+   {
+    "letra": "D",
+    "texto": "criar um CURSOR para iterar sobre cada linha da tabela."
+   },
+   {
+    "letra": "E",
+    "texto": "utilizar a função DATEDIFF dentro de um WHERE simples."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-43",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na criação e manutenção de bancos de dados Oracle, a escolha do conjunto de caracteres (Character Set) requer atenção, especialmente pelo caráter internacional de muitas instalações.\n\nAssinale a opção que apresenta o conjunto que abrange múltiplos padrões de codificação, sendo a escolha default quando usado o Oracle Universal Installer.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "AL32UTF8"
+   },
+   {
+    "letra": "B",
+    "texto": "JA16SJIS"
+   },
+   {
+    "letra": "C",
+    "texto": "UNICODE_OR"
+   },
+   {
+    "letra": "D",
+    "texto": "UFT-16"
+   },
+   {
+    "letra": "E",
+    "texto": "WE8DEC"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-44",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A criação de um banco de dados Oracle, por meio do DBCA, passa por vários passos, nos quais diversos parâmetros são estabelecidos. No passo final, o administrador pode escolher diferentes opções (Creation options) para prosseguir.\n\nAssinale as opções básicas disponíveis nesse passo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Create Database, Create as EmptyDatabase, Generate Database Creation Scripts."
+   },
+   {
+    "letra": "B",
+    "texto": "Create Database, Generate Database Creation Scripts, Create Temporary Only."
+   },
+   {
+    "letra": "C",
+    "texto": "Create Database, Save as Database Template, Create Database From BackUpFiles."
+   },
+   {
+    "letra": "D",
+    "texto": "Create Database, Save as Database Template, Generate Database Creation Scripts."
+   },
+   {
+    "letra": "E",
+    "texto": "Create Database, Save as Database Template, Generate Database Creation Scripts, Create Database as RandomData."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-45",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do Oracle, assinale a opção que apresenta a ferramenta mais indicada para ações de backup e de recuperação de bancos de dados.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "BPC."
+   },
+   {
+    "letra": "B",
+    "texto": "Data Pump."
+   },
+   {
+    "letra": "C",
+    "texto": "Export."
+   },
+   {
+    "letra": "D",
+    "texto": "RMAN."
+   },
+   {
+    "letra": "E",
+    "texto": "SQL*Loader."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-46",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   },
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito dos mecanismos de triggers do Oracle, analise as afirmativas a seguir.\n\nI. A cláusula “OF nome_da_coluna” é usada para disparar o trigger somente quando a coluna específica tiver seu conteúdo alterado (updated).\n\nII. A cláusula “WHEN” pode ser aplicada somente para trigger no nível de linha (row level).\n\nIII. A cláusula “REFERENCING OLD AS …” é aplicada somente para operações de inserção na tabela associada ao trigger.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, somente."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, somente."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, somente."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, somente."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-47",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere uma tabela T de um banco de dados relacional formada pelas colunas A, B, C e D.\n\nSabe-se que as dependências funcionais\n\nA → B\nC → A\nC → D\nD → C\n\nse verificam para qualquer instância de T.\n\nAssinale a declaração de constraints do tipo UNIQUE que deve ser empregada na criação da tabela T de modo que o esquema relacional atenda aos requisitos da Forma Normal Boyce-Codd.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CONSTRAINT ... UNIQUE (A, C)"
+   },
+   {
+    "letra": "B",
+    "texto": "CONSTRAINT ... UNIQUE (A, C, D)"
+   },
+   {
+    "letra": "C",
+    "texto": "CONSTRAINT ... UNIQUE (A, D)"
+   },
+   {
+    "letra": "D",
+    "texto": "CONSTRAINT ... UNIQUE (C)\nCONSTRAINT ... UNIQUE (D)"
+   },
+   {
+    "letra": "E",
+    "texto": "CONSTRAINT ... UNIQUE (A)\nCONSTRAINT ... UNIQUE (C)\nCONSTRAINT ... UNIQUE (D)"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-49",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código Oracle PL/SQL.\n\n```\nDECLARE\n   s_mat aluno.matricula%type;\n   s_nom aluno.nome%type;\n   s_cur aluno.curso%type;\n   CURSOR cur_alunos is\n      ...;\nBEGIN\n   OPEN cur_alunos;\n   LOOP\n      FETCH cur_alunos\n         into s_mat, s_nom, s_cur;\n      EXIT WHEN cur_alunos%notfound;\n      dbms_output.put_line(s_mat || ' ' ||\n                           s_nom || ' ' ||\n                           s_cur);\n   END LOOP;\n   CLOSE cur_alunos;\nEND;\n/\n```\n\nAssinale a opção que apresenta o trecho que deve substitui corretamente os pontos “...” na sexta linha do código.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "GET aluno"
+   },
+   {
+    "letra": "B",
+    "texto": "IMPORT FROM aluno TO cur_alunos"
+   },
+   {
+    "letra": "C",
+    "texto": "READ FROM aluno"
+   },
+   {
+    "letra": "D",
+    "texto": "SELECT matricula, nome, curso FROM aluno"
+   },
+   {
+    "letra": "E",
+    "texto": "WITH * FROM aluno"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-50",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o comando a seguir.\n\n```\nSELECT * FROM T1 FULL OUTER JOIN T2 ON T1.A=T2.A\n```\n\nSabe-se que a coluna A foi definida como chave primária tanto em T1 como em T2, e que T1 e T2 contêm, respectivamente, 20 e 30 linhas.\n\nAssinale a opção que apresenta a estimativa do número de linhas produzidas pela execução do comando acima.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "20, exatamente."
+   },
+   {
+    "letra": "B",
+    "texto": "30, exatamente."
+   },
+   {
+    "letra": "C",
+    "texto": "600, exatamente."
+   },
+   {
+    "letra": "D",
+    "texto": "Entre 20 e 30."
+   },
+   {
+    "letra": "E",
+    "texto": "Entre 30 e 50."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-51",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com referência à otimização de consultas SQL para bancos de dados relacionais, assinale a opção que apresenta a cláusula que potencialmente pode causar maiores problemas de desempenho, por si só, quando são manipuladas tabelas com grande número de registros.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DISTINCT"
+   },
+   {
+    "letra": "B",
+    "texto": "EXISTS"
+   },
+   {
+    "letra": "C",
+    "texto": "LIKE"
+   },
+   {
+    "letra": "D",
+    "texto": "NOT EXISTS"
+   },
+   {
+    "letra": "E",
+    "texto": "ORDER BY"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-52",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito de índices clusterizados em tabelas de bancos de dados relacionais, analise as afirmativas a seguir.\n\nI. Separam completamente as chaves e os registros da tabela indexada.\n\nII. Podem resultar em ganhos significativos de performance na execução de consultas que acessam registros associados a um certo valor, como os itens de uma ordem de compra, por exemplo.\n\nIII. São raramente utilizados, porque demandam mais espaço de armazenagem.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, II e III."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, somente."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, somente."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, somente."
+   },
+   {
+    "letra": "E",
+    "texto": "II, somente."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-28",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.7
+   },
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às características de dados semiestruturados, analise as afirmativas a seguir.\n\nI. Os esquemas de dados semiestruturados são usualmente definidos após a existência dos dados, tendo como base uma investigação de suas estruturas particulares e da análise de diferenças e similaridades. No entanto, isto não significa que sempre existirá um esquema associado a um dado semiestruturado.\n\nII. Devido à natureza evolucionária e regular dos dados semiestruturados, as estruturas de representação implícitas ou explícitas restringem-se a descrever o estado corrente de poucas ocorrências de dados similares. Dessa forma, é possível prescrever esquemas completos existindo poucas restrições de integridade com relação à semântica dos atributos.\n\nIII. Como a estrutura está embutida na descrição dos dados, muitas vezes não é clara a distinção lógica entre a estrutura e o conteúdo. Por exemplo, um endereço representado como um valor atômico em uma ocorrência de dado ou como um tipo pré-definido pelo usuário (com atributos rua, número e complemento) em outra ocorrência. Esta característica dificulta o projeto de banco de dados relacional para tais dados.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I e III, apenas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-34",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao teorema CAP e suas propriedades aplicadas ao contexto de bancos de dados NoSQL na Web, analise as afirmativas a seguir.\n\nI. Consistência é a garantia de o sistema devolverá a resposta correta a cada requisição de dados que atender, ou seja, os dados devolvidos serão os mais atualizados que estejam disponíveis.\n\nII. Atomicidade é a garantia de que toda requisição recebida pelo sistema em um nó não falho, será respondida o mais isoladamente possível.\n\nIII. Performance é a garantia de que o sistema continue operante mesmo no caso da ocorrência de uma falha que isole os nós em grupos, e que os nós não consigam se comunicar com os demais do grupo.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-35",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que apresenta os principais componentes da arquitetura de um sistema de BI.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Data lake, big data e dashboard."
+   },
+   {
+    "letra": "B",
+    "texto": "Data mart, análise de negócio e dashboard."
+   },
+   {
+    "letra": "C",
+    "texto": "Data mart, extração-transformação-carga e interfaces do usuário."
+   },
+   {
+    "letra": "D",
+    "texto": "Data warehouse, análise de negócio, business process management e interfaces do usuário."
+   },
+   {
+    "letra": "E",
+    "texto": "Data warehouse, extração-transformação-carga, ciência de dados, business process management e dashboard."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-36",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   },
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que apresenta os tipos de métricas presentes nas tabelas Fato utilizadas em modelos multidimensionais.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cubo e hipercubo."
+   },
+   {
+    "letra": "B",
+    "texto": "Estrela e floco de neve."
+   },
+   {
+    "letra": "C",
+    "texto": "Boolena, numérica e string."
+   },
+   {
+    "letra": "D",
+    "texto": "Aditiva, não aditiva e semiaditiva."
+   },
+   {
+    "letra": "E",
+    "texto": "Chave surrogate, dimensão e hierarquia."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-65",
+  "topicos": [
+   {
+    "id": "indexacao-otimizacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos estágios do processamento e otimização de consultas SQL em sistemas de bancos de dados distribuídos, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A consulta de entrada em dados distribuídos é especificada formalmente usando uma linguagem de consultas, que depois, é traduzida para uma consulta algébrica em relações globais. A tradução refere-se ao esquema conceitual global e não leva em consideração a distribuição e a replicação de dados.\n\n( ) Em bancos de dados distribuídos, a fragmentação resulta em relações armazenadas em sites separados com alguns fragmentos. Este estágio mapeia a consulta distribuída no esquema global para as consultas separadas em fragmentos individuais, usando informações de distribuição e replicação de dados.\n\n( ) A otimização local da consulta consiste em construir uma estratégia com base em uma lista de candidatas que está mais próxima do ideal. A lista de consultas otimizadas pode ser obtida ao permutar a ordenação das operações em uma consulta de fragmentos geradas em estágios anteriores.\n\nAs afirmativas são, na ordem apresentada, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-43",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao ETL, ELT e suas tecnologias, avalie as afirmativas a seguir e assinale V para a verdadeira e F para a falsa.\n\n( ) ELT utiliza fluxos de trabalho de análise de dados e de aprendizado de máquina. O ELT é frequentemente usado por uma organização para: Extrair dados de sistemas legados, limpar os dados para melhorar sua qualidade e carregar dados em um banco de dados de destino. O ELT transforma dados no trânsito.\n\n( ) ETL copia ou exporta os dados dos locais de origem, mas, em vez de carregá-los em uma área de preparação para transformação, ele carrega os dados em estado brutos diretamente no armazenamento de dados no destino para serem transformados conforme necessário. O ETL não transforma nenhum dado no trânsito.\n\n( ) A ordem das etapas não é a única diferença entre ETL e ELT. No ELT, o armazenamento de dados de destino pode ser um armazém de dados, mas, mais frequentemente, é um data lake, que é um armazenamento central grande projetado para manter tanto dados estruturados quanto não estruturados em grande escala.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – V – F."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-44",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao Data Warehousing e ao Business Intelligence, avalie as afirmativas a seguir e assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) Eles têm como meta construir e manter o ambiente técnico e os processos técnicos e de negócios necessários para fornecer dados integrados em apoio às funções operacionais, requisitos de conformidade e atividades de inteligência de negócios.\n\n( ) Ambos visam apoiar e permitir análises de negócios e tomadas de decisões mais eficazes por parte dos trabalhadores do conhecimento.\n\n( ) O Data Warehousing concentra-se em permitir um contexto de negócios histórico e integrado em dados operacionais, aplicando regras de negócios e mantendo relacionamentos de dados de negócios apropriados. O armazenamento de dados também inclui processos que interagem com repositórios de metadados.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – V – V."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-48",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos spinlock no MS SQL Server 2019, avalie as afirmativas a seguir.\n\nI. Os spinlocks não são uma exclusividade do MS SQL Server. São utilizados pelo sistema operacional quando é necessário obter acesso a uma determinada estrutura de dados somente por um curto intervalo de tempo. Por exemplo, quando uma thread não consegue obter acesso ao tentar adquirir um spinlock, ela é executada de maneira periódica se o recurso está disponível ou não, em vez de fazer uma suspensão imediata. Após algum tempo, a thread que está aguardando o spinlock será suspenso antes de poder adquirir o recurso. A suspensão permite que outras threads em execução na mesma CPU sejam executadas.\n\nII. O MS SQL Server usa spinlocks para proteger o acesso a algumas estruturas internas de dados. Os spinlocks são usados no mecanismo para serializar o acesso a determinadas estruturas de dados de maneira semelhante aos locks.\n\nIII. A principal diferença entre o lock e o spinlock é o fato de que os locks executar um loop por um período verificando a disponibilidade de uma estrutura de dados. Por outro lado, uma thread tentando obter acesso a uma estrutura protegida por spinlock cederá imediatamente se recurso não estiver disponível. A suspensão requer a alternância de contexto de uma thread fora da CPU para que outra thread possa ser executada.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III."
+   },
+   {
+    "letra": "C",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II."
+   },
+   {
+    "letra": "E",
+    "texto": "I e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-49",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos sistemas de bancos de dados NoSQL, avalie as afirmativas a seguir.\n\nI. Estão sujeitos a uma arquitetura de armazenamento de dados massivamente distribuída. Os dados são armazenados em estruturas tabulares diferenciadas, dependendo do tipo de banco de dados.\n\nII. Os sistemas podem ser do tipo chave-valor, orientados a documentos, relacionais ou baseados em grafos e para garantir alta disponibilidade e protegerem- contra falhas os bancos de dados NoSQL adotam diferentes conceitos de replicação de dados.\n\nIII. Nas redes de computadores massivamente distribuídas, conceitos de consistência diferenciados também são suportados pelos sistemas de bancos de dados NoSQL. Por exemplo, consistência forte significa que o sistema garante consistência de dados em todos os momentos. Consistência fraca significa que mudanças ocorridas em nós replicados são toleradas com atraso e podem levar a inconsistências de curto prazo.\n\nEstá correto apenas o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III."
+   },
+   {
+    "letra": "D",
+    "texto": "III."
+   },
+   {
+    "letra": "E",
+    "texto": "II."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-50",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.7
+   },
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O PostgreSQL, versão 15, suporta 4 níveis de isolamento de transações. Com relação níveis de isolamento e aos fenômenos que eles isolam.\n\nEm relação ao tema, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) O nível de isolamento leitura sem compromisso permite a ocorrência de leitura fantasma.\n\n( ) O nível de isolamento leitura confirmada não admite leitura fantasma e anomalia de serialização.\n\n( ) O nível de isolamento mais rigoroso é o serializável, ele não permite a ocorrência de leitura suja, leitura não repetitível, leitura fantasma e anomalia de serialização.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-53",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A integração do sistema ORACLE com a linguagem de programação R foi resultado da adesão da empresa ao R Consortium R/Database.\n\nA integração do R com Oracle Database e Oracle Autonomous Database, promovida por R API (Application Programming Interface) é denominada:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Oracle Exadata"
+   },
+   {
+    "letra": "B",
+    "texto": "Oracle Database API for R (ODAPI4R)"
+   },
+   {
+    "letra": "C",
+    "texto": "Oracle Hyperion"
+   },
+   {
+    "letra": "D",
+    "texto": "Oracle API for R (OAPI4R)"
+   },
+   {
+    "letra": "E",
+    "texto": "Oracle Machine Learning for R (OML4R)"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-63",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Avalie se a ingestão de dados é um processo que consiste em:\n\nI. Extrair dados de uma fonte e carregá-los no destino, sem qualquer transformação.\n\nII. Extrair dados de uma fonte, transformá-los de acordo com as necessidades do sistema e carregá-los no destino.\n\nIII. Transformar dados de uma fonte de acordo com as necessidades do sistema e carregá-los no destino.\n\nEstá correto apenas o que se apresenta em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "II e III."
+   },
+   {
+    "letra": "B",
+    "texto": "II."
+   },
+   {
+    "letra": "C",
+    "texto": "I."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II."
+   },
+   {
+    "letra": "E",
+    "texto": "I e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-48",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Inteligência de Negócios (BI – Business Intelligence) é um termo abrangente que consiste em um conjunto de técnicas, metodologias, processos, ferramentas e arquiteturas com finalidade de aprimorar a gestão estratégica de negócios.\n\nCom relação aos sistemas de Inteligência de Negócios (BI) e suas finalidades, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) Dashboards são interfaces para manipulação de dados que possibilitam exibições visuais detalhadas, utilizadas com frequência por gestores de empresas por sua capacidade de agrupamento de informações em uma mesma tela.\n\n( ) Armazéns de dados (Data Warehouses) não podem ser hospedados, ou seja, desenvolvidos e mantidos por uma empresa terceira, devido a preocupações com a segurança e com o sigilo dos dados, que toda empresa deve possuir.\n\n( ) Um dos objetivos do BI em uma empresa é proporcionar a transformação de dados em informações, que podem contribuir para a tomada de decisões estratégicas pelos líderes e gestores de uma instituição.\n\nAs afirmativas são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V-V-F."
+   },
+   {
+    "letra": "B",
+    "texto": "F-V-F."
+   },
+   {
+    "letra": "C",
+    "texto": "F-F-V."
+   },
+   {
+    "letra": "D",
+    "texto": "V-F-V."
+   },
+   {
+    "letra": "E",
+    "texto": "V-V-V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-59",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.7
+   },
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma importante finalidade de um sistema gerenciador de banco de dados (SGBD) é fornecer aos usuários uma visão abstrata dos dados, classificada em níveis. Em relação ao tema, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O nível lógico de abstração descreve em detalhes estruturas complexas de como os dados são realmente armazenados nos dispositivos."
+   },
+   {
+    "letra": "B",
+    "texto": "O nível lógico descreve o banco de dados inteiro em termos de um pequeno número de estruturas relativamente simples, que podem ser implementadas em estruturas complexas em nível físico, onde o usuário do nível lógico não precisa estar consciente desta complexidade."
+   },
+   {
+    "letra": "C",
+    "texto": "O nível de abstração mais alto é o nível de visão (view). O SGBD pode fornecer várias visões para um mesmo banco de dados, definido de acordo com os mecanismos de busca dos dados."
+   },
+   {
+    "letra": "D",
+    "texto": "Os administradores de banco de dados, que precisam decidir que informações armazenar no banco de dados, usam o nível físico de abstração."
+   },
+   {
+    "letra": "E",
+    "texto": "Para ocultar detalhes do nível lógico do banco de dados, as visões fornecem um mecanismo de recuperação de modo a evitar que usuários acessem certas partes do banco de dados."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-60",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um sistema de computador, como qualquer outro dispositivo, está sujeito a diversos tipos de falhas de diversos motivos. Em qualquer tipo de falha, informações podem ser perdidas. Portanto, o Sistema de Gerenciamento de Banco de Dados (SGBD) precisa tomar ações antecipadamente para garantir a integridade dos dados.\n\nAssim, sobre falha e recuperação em banco de dados, as afirmativas a seguir estão corretas, à exceção de uma. Assinale-a.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Erro lógico é um tipo de falha em que a transação não pode continuar mais com sua execução normal devido a alguma condição interna (por exemplo, dados não encontrados)."
+   },
+   {
+    "letra": "B",
+    "texto": "Erro do sistema é um tipo de falha de transação, onde o sistema entrou em um estado indesejável (por exemplo, impasse), fazendo que sua transação não possa continuar com sua execução normal."
+   },
+   {
+    "letra": "C",
+    "texto": "Os sistemas de backup remoto oferecem alto grau de disponibilidade do banco de dados, mesmo em caso de catástrofes."
+   },
+   {
+    "letra": "D",
+    "texto": "O sistema de recuperação é responsável pela restauração do banco para preservação dos dados que havia antes da ocorrência da falha. Para precaver-se de tais falhas, devem-se preservar as propriedades de atomicidade e durabilidade do banco de dados."
+   },
+   {
+    "letra": "E",
+    "texto": "Na recuperação de bancos de dados é comum utilizar-se o arquivo de log (histórico) que pode conter marcações que denotam que até o momento dessa marcação as transações já confirmadas não precisam ser recuperadas, em caso de falha no banco de dados. A essas marcações atribui-se a denominação de gatilhos (triggers)."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-61",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um projeto de banco de dados é composto de várias etapas (também chamadas de projetos ou subprojetos), como o projeto de esquema de banco de dados, o projeto dos programas que acessam e atualizam os dados e o projeto de segurança para controlar o acesso aos dados. Com relação ao projeto de banco de dados, considere as afirmações abaixo:\n\nI. A fase inicial do projeto é especificar as necessidades de dados dos prováveis usuários do sistema, através de descrições textuais e gráficas.\n\nII. O projeto conceitual traduz as necessidades dos usuários para um esquema conceitual, como por exemplo o modelo entidade-relacionamento. Bem como, nesta fase, é elaborado uma especificação das necessidades funcionais (os usuários descrevem os tipos de operações que serão realizadas sobre os dados.\n\nIII. O projeto lógico mapeia o esquema conceitual de alto nível para um modelo físico do sistema de banco de dados, como definição de tabela e seus relacionamentos.\n\nIV. Na fase do projeto físico, o projetista especifica os recursos físicos do esquema resultante do modelo lógico. Esses recursos incluem a forma de organização do arquivo e as estruturas de armazenamento internas.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, II e IV apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II, III, IV."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-54",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de recuperação de transações em banco de dados, a paginação de sombra é a técnica que mantém as informações originais modificadas por uma transação que foi cancelada.\n\nAssinale a opção que corresponde a um aspecto da paginação de sombra.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Exige o uso de um log em um ambiente monousuário."
+   },
+   {
+    "letra": "B",
+    "texto": "Durante a execução da transação, o diretório de sombra nunca é modificado."
+   },
+   {
+    "letra": "C",
+    "texto": "Como a recuperação envolve desfazer e refazer itens de dados, pode ser classificada como UNDO/REDO."
+   },
+   {
+    "letra": "D",
+    "texto": "Para fins de recuperação, considera a base de dados formada por uma série de páginas de disco de tamanho variável."
+   },
+   {
+    "letra": "E",
+    "texto": "O diretório de sombra nunca é mantido na memória principal."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-69",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que contém comandos SQL dos subconjuntos das linguagens de definição de dados (DDL), de manipulação de dados (DML) e de controle de dados (DCL), respetivamente.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DROP, UPDATE e GRANT."
+   },
+   {
+    "letra": "B",
+    "texto": "INSERT, DROP e COMMIT."
+   },
+   {
+    "letra": "C",
+    "texto": "DELETE, SELECT e REVOKE."
+   },
+   {
+    "letra": "D",
+    "texto": "CREATE, UPDATE e SAVEPOINT."
+   },
+   {
+    "letra": "E",
+    "texto": "TRUNCATE, INSERT e ROLLBACK."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-70",
+  "topicos": [
+   {
+    "id": "modelagem-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As restrições de integridade são fundamentais para garantir a confiabilidade dos dados em um banco de dados. Elas definem regras que os dados devem obedecer, assegurando sua precisão e consistência.\n\nAssinale a opção que indica a restrição de integridade que limita os valores que um atributo pode assumir.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Restrições de Chave."
+   },
+   {
+    "letra": "B",
+    "texto": "Restrições de Valores."
+   },
+   {
+    "letra": "C",
+    "texto": "Restrições de Domínio."
+   },
+   {
+    "letra": "D",
+    "texto": "Restrições de Entidade."
+   },
+   {
+    "letra": "E",
+    "texto": "Restrições de Integridade Referencial."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-51",
+  "topicos": [
+   {
+    "id": "administracao-sgbd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Bancos de dados muito grandes (VLDB) apresentam desafios de administração, porque exigem que os DBA adotem múltiplas estratégias para mantê-los. O particionamento é componente chave dessas estratégias.\n\nCom relação às vantagens do particionamento no banco de dados Oracle v23c, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Permite que operações de gerenciamento de dados, como, por exemplo, carregamento de dados, criação e reconstrução de índices e operações de backup e restore, apenas no nível de tabela inteira. Isso resulta em tempos significativamente reduzidos para executar essas operações.\n\n( ) Melhora o desempenho das consultas SQL. Muitas vezes, os resultados de uma consulta podem ser obtidos acessando um subconjunto de partições, em vez de acessar a tabela inteira. Para algumas consultas, técnica chamada de remoção de partição pode fornecer ganhos de ordem de magnitude no desempenho.\n\n( ) Aumenta a disponibilidade de bancos de dados de missão crítica se tabelas e índices críticos forem divididos em partições para reduzir as janelas de manutenção. A execução paralela de consultas SQL oferece vantagens específicas para otimizar e minimizar os tempos de execução. A execução paralela é suportada exclusivamente para consultas SQL do tipo DDL.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-52",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código abaixo descrito em PL/SQL do Oracle.\n\n```sql\nDECLARE\n  s  PLS_INTEGER := 0;\n  i  PLS_INTEGER := 0;\n  j  PLS_INTEGER;\nBEGIN\n  <<outer_loop>>\n  LOOP\n    i := i + 1;\n    j := 0;\n    <<inner_loop>>\n    LOOP\n      j := j + 1;\n      s := s + i * j;\n      EXIT inner_loop WHEN (j > 5);\n      EXIT outer_loop WHEN ((i * j) > 15);\n    END LOOP inner_loop;\n  END LOOP outer_loop;\n  DBMS_OUTPUT.PUT_LINE\n    ('O resultado é: ' || TO_CHAR(s));\nEND;\n/\n```\n\nO conteúdo impresso é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O resultado é: 24."
+   },
+   {
+    "letra": "B",
+    "texto": "O resultado é: 37."
+   },
+   {
+    "letra": "C",
+    "texto": "O resultado é: 75."
+   },
+   {
+    "letra": "D",
+    "texto": "O resultado é: 166."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-53",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma junção é uma consulta SQL que combina linhas de duas ou mais tabelas, visões ou visões materializadas.\n\nCom relação aos tipos de junção suportadas pelo Oracle, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Uma semi-junção é uma junção de uma tabela a si mesma. Esta tabela aparece duas vezes na FROM cláusula e é seguida por aliases de tabela que qualificam os nomes das colunas na condição de junção. Para realizar uma semi-junção, o Oracle Database combina e retorna linhas da tabela que satisfazem a condição de junção.\n\n( ) Uma junção interna estende o resultado de uma junção simples. Essa junção retorna todas as linhas que satisfazem a condição de junção e retorna algumas ou todas as linhas de uma tabela para as quais nenhuma linha da outra satisfaz a condição de junção.\n\n( ) Uma anti-junção retorna linhas do lado esquerdo do predicado para as quais não há linhas correspondentes no lado direito do predicado. Ou seja, ele retorna linhas que não correspondem (NOT IN) à subconsulta do lado direito.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-54",
+  "topicos": [
+   {
+    "id": "sql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um trigger assemelha-se a um procedimento armazenado que é invocado automaticamente, sempre que ocorre um evento previamente especificado.\n\nSobre os diversos tipos de triggers no PL/SQL do SGBD Oracle, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Se o trigger for criado em uma tabela ou visão, o evento de gatilho será composto de instruções SQL do tipo DDL e será chamado de trigger de transição cruzada.\n\n( ) Um trigger condicional pode ser um trigger do tipo DML ou de sistema que possui uma cláusula WHEN que especifica uma condição SQL que avalia para cada linha afetada pelas instruções presentes no trigger.\n\n( ) Quando um trigger é acionado, as tabelas às quais ele faz referência podem estar passando por alterações feitas por instruções SQL nas transações iniciadas por outros usuários. As instruções SQL executadas com prioridade em relação as instruções SQL independentes.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-56",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere as propriedades dos bancos de dados NoSQL do tipo orientado a grafos, e assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) As manipulações de dados são expressas como transformações em grafos ou operações que abordam diretamente propriedades típicas de grafos (por exemplo, caminhos, adjacência, subgrafos e conexões).\n\n( ) Este tipo de banco de dados não suporta a verificação de restrições de integridade para garantir a consistência dos dados. A definição de consistência está diretamente relacionada às estruturas do grafo (por exemplo, nós, tipos de arestas, domínios de atributos e integridade referencial das arestas).\n\n( ) Diferentemente dos bancos de dados relacionais e dos NoSQL do tipo chave-valor, os bancos de dados orientados a grafos não precisam de índices para garantir um acesso rápido e direto aos nós e as arestas.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-57",
+  "topicos": [
+   {
+    "id": "inteligencia-negocio",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Atualmente, existem vários modelos arquiteturais de data warehousing, comumente chamados de arquiteturas de n camadas. As mais comuns são as arquiteturas de duas e três camadas.\n\nCom relação ao modelo arquitetural de três camadas, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) O servidor que executa o sistema operacional e o banco de dados é a terceira camada, que mantém os dados e demais softwares.\n\n( ) O data warehouse é uma segunda camada; trata-se de um front-end cujo software de ETL computam os dados e metadados de sistemas legados e de fontes externas, consolidando, resumindo e carregando-os no servidor de banco de dados operacional.\n\n( ) A primeira camada inclui todos os softwares do cliente, os mecanismos do business intelligence, sistemas de suporte a decisão e business analytics do back-end; ela permite que os analistas, por meio de processamento OLAP, analisem os dados históricos consolidados nos data warehouses ou data lakes.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-58",
+  "topicos": [
+   {
+    "id": "sgbd-sql-nosql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando as propriedades dos bancos de dados NoSQL do tipo orientados a documentos, analise as afirmativas a seguir.\n\nI. No primeiro nível, os documentos possuem estrutura interna própria, porém o termo documento é totalmente apropriado uma vez que, explicitamente, não podem ser arquivos multimídia ou outros tipos não estruturados. No segundo nível, documentos são armazenados em uma espécie de chave-valor. Para cada chave (ID do documento), um registro pode ser armazenado como valor, sendo que esses registros são chamados de documentos.\n\nII. Os documentos armazenados são completamente livres de esquemas, ou seja, não há necessidade de definir um esquema antes de inserir estruturas de dados. A responsabilidade é, portanto, transferida ao usuário ou ao aplicativo de processamento.\n\nIII. Os documentos contêm estruturas de dados na forma de pares atributo-valor recursivamente aninhados sem integridade referencial; essas estruturas de dados são livres de esquema, ou seja, atributos arbitrários podem ser usados em cada documento sem definir primeiro um esquema.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ }
+]

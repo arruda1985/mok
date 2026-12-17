@@ -1,0 +1,183 @@
+{
+  "fgv-tjdft-2022-analista-suporte-ti-44": [
+    {"p": "Firewall que acompanha o estado das conexões TCP é de que tipo?", "o": ["Filtro de estado (stateful)", "Filtro de pacotes tradicional", "Gateway de aplicação (proxy)"], "porque": "O filtro tradicional analisa cada pacote isolado, sem estado."}
+  ],
+  "fgv-trt13-2022-analista-ti-42": [
+    {"p": "Qual a causa clássica de injeção SQL?", "o": ["Concatenar entrada do usuário na consulta", "Usar ORM com parametrização", "Usar LIMIT nas consultas"], "porque": "Sem parametrização, o atacante altera o comando; ORM e LIMIT ajudam a prevenir."}
+  ],
+  "fgv-trt13-2022-analista-ti-44": [
+    {"p": "Segundo a ISO 27001, o que o processo de avaliação de riscos deve estabelecer?", "o": ["Critérios de aceitação e de avaliação", "Garantia de que riscos se materializem", "Dispensa de proprietários de risco"], "porque": "Os resultados devem ser consistentes, válidos e comparáveis."}
+  ],
+  "fgv-trt13-2022-analista-ti-56": [
+    {"p": "Quais os quatro papéis do OAuth 2.0?", "o": ["Resource owner, resource server, client, authorization server", "Resource user, token server, client, proxy", "Access token, refresh token, client, owner"], "porque": "Tokens e concessões (authorization code, password) são artefatos, não papéis."}
+  ],
+  "fgv-trt13-2022-analista-ti-62": [
+    {"p": "Sequestrar dados e exigir resgate é qual malware?", "o": ["Ransomware", "Scareware", "Rootkit"], "porque": "Scareware assusta com alertas falsos; rootkit esconde o invasor."}
+  ],
+  "fgv-trt13-2022-analista-ti-63": [
+    {"p": "Que estrutura o AES usa?", "o": ["Substituição-permutação (SPN)", "Rede de Feistel", "Cifra de fluxo"], "porque": "AES não é Feistel; DES é que usa Feistel."},
+    {"p": "Qual o tamanho de bloco do AES?", "o": ["128 bits", "64 bits", "256 bits"], "porque": "Bloco fixo de 128 bits; a chave é que varia (128/192/256)."}
+  ],
+  "fgv-trt16-2022-analista-ti-69": [
+    {"p": "Contra o que o firewall NÃO protege?", "o": ["Ameaças internas e ataques que o contornam", "Tráfego que passa por suas regras", "Acessos a portas bloqueadas"], "porque": "Também não barra arquivos infectados transferidos (Stallings)."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-45": [
+    {"p": "Na ISO 27001:2022, descarte seguro de equipamentos é controle de qual tema?", "o": ["Físico", "Organizacional", "Tecnológico"], "porque": "Descarte/reutilização de equipamentos é o 7.14; controle de acesso (5.15) é organizacional."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-47": [
+    {"p": "O que é uma vulnerabilidade de dia zero?", "o": ["Desconhecida e sem correção", "Conhecida e já corrigida", "Corrigida no mesmo dia"], "porque": "Não há patch quando começa a ser explorada."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-54": [
+    {"p": "Na PKI, quem verifica a identidade do solicitante?", "o": ["Autoridade de Registro (AR)", "Autoridade Certificadora (AC)", "Diretório"], "porque": "AR verifica e encaminha; AC emite, assina e revoga."},
+    {"p": "Na PKI, quem informa o status do certificado em tempo real?", "o": ["Módulo de validação (OCSP)", "Diretório", "Autoridade de Registro"], "porque": "O Diretório publica certificados e LCR; o OCSP responde online."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-55": [
+    {"p": "Cancelar a atividade que gera o risco é qual tratamento?", "o": ["Evitar", "Mitigar", "Transferir"], "porque": "Eliminar a fonte elimina a exposição."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-56": [
+    {"p": "Qual porta e protocolo o TFTP usa?", "o": ["UDP 69", "UDP 20 e 21", "TCP 21"], "porque": "20/21 são do FTP, em TCP."},
+    {"p": "Qual porta e protocolo o NTP usa?", "o": ["UDP 123", "TCP 123", "UDP 53"], "porque": "UDP 53 é DNS; NTP usa UDP 123."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-57": [
+    {"p": "Pela LGPD, o dever de segurança acaba com o fim do tratamento?", "o": ["Não, continua após o término", "Sim, termina junto", "Só vale para dados sensíveis"], "porque": "Art. 47: a segurança persiste, inclusive para dados residuais e arquivados."},
+    {"p": "Pela LGPD, desde quando valem as medidas de segurança?", "o": ["Desde a concepção do produto ou serviço", "Só após o primeiro incidente", "Só na fase de execução"], "porque": "Art. 46: privacy by design, da concepção à execução."}
+  ],
+  "fgv-tcepe-2025-analista-ti-45": [
+    {"p": "Na perícia forense, sobre o que se faz a análise?", "o": ["Sobre a cópia, preservando o original", "Sobre o equipamento original", "Sobre o backup mais recente"], "porque": "Preserva-se o original e registra-se a cadeia de custódia."},
+    {"p": "O que registra a cadeia de custódia?", "o": ["Toda a movimentação da evidência", "Só o laudo final", "O valor do equipamento"], "porque": "Documenta quem teve a evidência e quando, garantindo sua validade."}
+  ],
+  "fgv-tcepe-2025-analista-ti-48": [
+    {"p": "Na ISO 27001:2022, proteção contra malware é controle de qual tema?", "o": ["Tecnológico", "Físico", "Organizacional"], "porque": "Malware (8.7) e código-fonte (8.4) são tecnológicos; manutenção de equipamentos é físico."}
+  ],
+  "fgv-tcepe-2025-analista-ti-53": [
+    {"p": "Kerberos provê principalmente qual serviço?", "o": ["Autenticação", "Confidencialidade", "Integridade"], "porque": "Kerberos autentica; 3DES cifra; SHA-1 verifica integridade."},
+    {"p": "O SHA-1 provê qual serviço de segurança?", "o": ["Integridade", "Confidencialidade", "Autenticação de usuário"], "porque": "SHA-1 gera resumo para detectar alteração."}
+  ],
+  "fgv-tcepe-2025-analista-ti-54": [
+    {"p": "Qual a função principal do certificado digital?", "o": ["Vincular chave pública a uma identidade", "Gerar o par de chaves", "Armazenar senhas do usuário"], "porque": "Uma AC atesta o vínculo entre a chave pública e o titular."}
+  ],
+  "fgv-tcepe-2025-analista-ti-56": [
+    {"p": "Par de chaves pública e privada caracteriza qual criptografia?", "o": ["Assimétrica", "Simétrica", "Hash"], "porque": "Simétrica usa uma única chave compartilhada."}
+  ],
+  "fgv-tcepe-2025-analista-ti-57": [
+    {"p": "Pela LGPD, o que a comunicação de incidente deve conter?", "o": ["Natureza dos dados, riscos e medidas", "Só a data do incidente", "Só o nome do controlador"], "porque": "Art. 48 lista natureza dos dados, titulares, riscos e medidas adotadas."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-45": [
+    {"p": "Qual norma é certificável: ISO 27001 ou 27002?", "o": ["Só a 27001", "Só a 27002", "Ambas"], "porque": "27001 traz requisitos do SGSI; 27002 é guia de controles."},
+    {"p": "Controles do Anexo A da ISO 27001 podem ser excluídos?", "o": ["Sim, com justificativa na Declaração de Aplicabilidade", "Não, todos são obrigatórios", "Só com autorização do certificador"], "porque": "A SoA registra quais controles se aplicam e por quê."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-46": [
+    {"p": "Como se calcula a ALE (expectativa de perda anual)?", "o": ["SLE × ARO", "SLE ÷ ARO", "Apenas o SLE"], "porque": "Impacto por ocorrência vezes frequência anual; prioriza-se a maior ALE."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-47": [
+    {"p": "O que é análise dinâmica de malware?", "o": ["Executá-lo em ambiente isolado", "Desmontar o binário sem executar", "Rodá-lo na estação do analista"], "porque": "Estática examina sem rodar; dinâmica observa a execução em sandbox."},
+    {"p": "Packers facilitam a análise estática de malware?", "o": ["Não, dificultam ao ofuscar o código", "Sim, descompactam o código", "Sim, recuperam nomes de variáveis"], "porque": "Packers compactam e ofuscam o binário."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-53": [
+    {"p": "Qual combinação é autenticação multifator?", "o": ["Senha e código do autenticador no celular", "Senha e frase secreta", "Digital e reconhecimento facial"], "porque": "MFA exige categorias diferentes: saber, ter, ser."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-55": [
+    {"p": "No esquema híbrido, o que cifra o volume de dados?", "o": ["Criptografia simétrica (AES)", "Criptografia assimétrica (RSA)", "Função hash"], "porque": "RSA/DH protege a chave de sessão; AES cifra os dados com rapidez."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-56": [
+    {"p": "Na ICP-Brasil, onde fica a chave privada do certificado A1?", "o": ["Em software (arquivo)", "Em token ou cartão", "Em HSM obrigatoriamente"], "porque": "A1 = software; A3 = token, cartão ou HSM, inclusive em nuvem."},
+    {"p": "Certificados A3 dispensam verificação de revogação?", "o": ["Não, nenhum certificado dispensa", "Sim, por usarem hardware", "Sim, se válidos no prazo"], "porque": "A revogação de A1 e A3 é verificada por LCR ou OCSP."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-57": [
+    {"p": "Contratar seguro é qual tratamento de risco?", "o": ["Compartilhamento", "Retenção", "Evitar o risco"], "porque": "Passa parte das consequências à seguradora sem reduzir a probabilidade."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-58": [
+    {"p": "Segundo a ISO 27002, administradores podem alterar logs?", "o": ["Não, logs são protegidos inclusive deles", "Sim, para corrigir erros", "Sim, logs de suas ações"], "porque": "Registros devem ser protegidos contra adulteração por qualquer usuário."},
+    {"p": "Por que sincronizar relógios com fonte confiável?", "o": ["Para correlacionar eventos nos logs", "Para acelerar a rede", "Para cifrar os logs"], "porque": "Sem horário consistente não se reconstrói a sequência dos eventos."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-66": [
+    {"p": "Qual VPN liga redes via roteadores, transparente ao usuário?", "o": ["Site-to-site", "Acesso remoto", "VPN SSL de cliente"], "porque": "Acesso remoto exige cliente no usuário; site-to-site usa equipamentos de rede."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-67": [
+    {"p": "Qual o diferencial do NGFW?", "o": ["IPS integrado e controle por aplicação", "Suporte a NAT", "VPN de acesso remoto"], "porque": "NAT, VPN, logs e QoS já existiam em firewalls tradicionais."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-71": [
+    {"p": "Quantos controles tem o Anexo A da ISO 27001:2022?", "o": ["93", "114", "133"], "porque": "37 organizacionais, 8 de pessoas, 14 físicos e 34 tecnológicos."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-72": [
+    {"p": "Na ISO 27001, qual cláusula trata de Apoio (recursos)?", "o": ["Cláusula 7", "Cláusula 5", "Cláusula 9"], "porque": "4 contexto, 5 liderança, 6 planejamento, 7 apoio, 8 operação, 9 avaliação, 10 melhoria."},
+    {"p": "Na ISO 27001, qual cláusula trata de Liderança?", "o": ["Cláusula 5", "Cláusula 4", "Cláusula 8"], "porque": "A cláusula 4 é contexto; a 8 é operação."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-73": [
+    {"p": "Na ISO 27002, quais são fontes de requisitos de segurança?", "o": ["Riscos, requisitos legais e princípios de negócio", "Só a avaliação de riscos", "Só requisitos contratuais"], "porque": "Valem para todo o ciclo de vida da informação, não só a etapa inicial."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-74": [
+    {"p": "Na ISO 27002:2022, quais os valores do atributo 'tipo de controle'?", "o": ["Preventivo, detectivo, corretivo", "Proativo, prescritivo, normativo", "Físico, lógico, administrativo"], "porque": "Classifica se o controle age antes, durante ou depois do incidente."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-75": [
+    {"p": "Na ISO 27005:2022, quais os ciclos de atualização da gestão de riscos?", "o": ["Estratégico e operacional", "Organizacional e tecnológico", "Estrutural e tático"], "porque": "Estratégico revisa contexto; operacional reavalia cenários e controles."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-76": [
+    {"p": "Servidor que não atende requisições no horário de pico afeta qual princípio?", "o": ["Disponibilidade", "Integridade", "Confidencialidade"], "porque": "Usuários legítimos não conseguem usar o serviço."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-78": [
+    {"p": "Para que serve classificar documentos por confidencialidade?", "o": ["Restringir acesso a usuários autorizados", "Definir prazo de guarda", "Liberar acesso a todos"], "porque": "Temporalidade é gestão documental; classificação por sigilo define quem acessa."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-79": [
+    {"p": "No PDCA do SGSI, quando se implementa o plano de tratamento de riscos?", "o": ["Do (executar)", "Plan (planejar)", "Check (verificar)"], "porque": "Plan define o plano; Do implementa; Check monitora; Act melhora."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-80": [
+    {"p": "Na resposta a incidentes, isolar e limitar o dano é qual fase?", "o": ["Contenção", "Erradicação", "Lições aprendidas"], "porque": "Contenção é medida temporária; erradicação remove a causa."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-89": [
+    {"p": "O que diz a regra de backup 3-2-1?", "o": ["3 cópias, 2 mídias, 1 fora do local", "3 mídias, 2 locais, 1 cópia", "3 backups diários, 2 semanais, 1 mensal"], "porque": "Diversificar mídias e manter uma cópia externa protege contra desastres."},
+    {"p": "Manter todas as cópias de backup na rede principal é seguro?", "o": ["Não, ficam expostas a ransomware", "Sim, facilita restauração", "Sim, se forem diárias"], "porque": "Cópias devem ficar isoladas da rede principal."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-95": [
+    {"p": "No mTLS, o que cada lado prova?", "o": ["Posse da chave privada do certificado", "Só o conhecimento da senha", "Só a chave pública do outro"], "porque": "No mTLS cliente e servidor apresentam certificados e provam posse da privada."},
+    {"p": "Qual o comportamento padrão do ZTNA?", "o": ["Negar por padrão", "Permitir por padrão", "Permitir na rede interna"], "porque": "Concede acesso só com autorização explícita."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-27": [
+    {"p": "Qual backup propaga exclusões da origem para a cópia?", "o": ["Espelhado (mirror)", "Incremental", "Diferencial"], "porque": "O espelho replica o estado atual: apagou na origem, apaga na cópia."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-28": [
+    {"p": "Criptoanalista com texto claro e cifrado escolhidos faz qual ataque?", "o": ["Texto escolhido", "Texto claro conhecido", "Apenas texto cifrado"], "porque": "Texto escolhido combina texto claro escolhido e cifrado escolhido (Stallings)."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-31": [
+    {"p": "Qual protocolo SSH multiplexa o túnel em canais?", "o": ["Connection Protocol", "Transport Layer Protocol", "User Authentication Protocol"], "porque": "Transport cifra e autentica o servidor; User Auth autentica o cliente."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-44": [
+    {"p": "No Zero Trust (NIST 800-207), qual entrada descreve os sujeitos autorizados?", "o": ["Subject database", "Asset database", "Access request"], "porque": "Asset database descreve dispositivos; access request é a solicitação."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-45": [
+    {"p": "Qual recurso do OneDrive exige verificação de identidade e bloqueia por inatividade?", "o": ["Cofre Pessoal (Personal Vault)", "Safe Links", "Restaurar OneDrive"], "porque": "O Cofre Pessoal é pasta protegida com 2FA e bloqueio automático."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-46": [
+    {"p": "No X.800, proteger campos selecionados de um bloco sem conexão é qual serviço?", "o": ["Integridade sem conexão com campo seletivo", "Integridade com conexão e recuperação", "Integridade sem conexão do bloco inteiro"], "porque": "Bloco isolado = sem conexão; campos selecionados = seletivo."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-47": [
+    {"p": "Após aplicar o hardening, qual a etapa seguinte?", "o": ["Verificar a conformidade com ferramentas", "Fazer rollback das mudanças", "Desativar o monitoramento"], "porque": "Ferramentas checam a eficácia e alertam sobre desvios."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-48": [
+    {"p": "Qual WAF é hardware local, de baixa latência e mais caro?", "o": ["WAF baseado em rede", "WAF baseado em host", "WAF em nuvem"], "porque": "Host é software na aplicação; nuvem é serviço barato."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-49": [
+    {"p": "Informação estratégica para grupos restritos, sigilo médio, é classificada como?", "o": ["Restrita", "Confidencial", "Uso interno"], "porque": "Escala: pública < uso interno < restrita < confidencial."}
+  ],
+  "fgv-tcees-2023-auditor-ti-75": [
+    {"p": "Na ISO 27005, quando se decide se o risco residual é satisfatório?", "o": ["Após o tratamento do risco", "Após a análise de riscos", "Após a aceitação do risco"], "porque": "Se não for satisfatório, o processo volta ao início."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-26": [
+    {"p": "Qual a principal forma de restaurar dados após ransomware?", "o": ["Backup adequado, testado e isolado", "Firewall de borda", "Monitorar fluxo de rede"], "porque": "Só o backup recupera os dados sem pagar o resgate."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-34": [
+    {"p": "Gravar dados falsos no lugar dos corretos quebra qual princípio?", "o": ["Integridade", "Confidencialidade", "Autenticidade"], "porque": "Apagar os dados corretos também quebra a disponibilidade; sem vazamento, sem quebra de sigilo."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-35": [
+    {"p": "Como detectar variante de malware inédita, sem assinatura?", "o": ["Análise de comportamento ou heurística", "Antivírus por assinatura", "Atualizar a base de assinaturas"], "porque": "Ameaça dia zero não está na base; o comportamento anômalo a denuncia."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-36": [
+    {"p": "Na ISO 27001, quem assegura a atribuição de responsabilidades de SI?", "o": ["A Alta Direção", "O gestor de SI", "A ETIR"], "porque": "Cláusula 5.3: papéis, responsabilidades e autoridades são dever da Alta Direção."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-37": [
+    {"p": "Na ISO 27005, qual a saída da definição do contexto?", "o": ["Critérios básicos, escopo e limites", "Lista priorizada de riscos", "Lista de ameaças"], "porque": "Inclui também a organização responsável pela gestão de riscos."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-38": [
+    {"p": "Qual mecanismo dá confidencialidade e integridade a e-mails?", "o": ["Chaves assimétricas (S/MIME, PGP)", "AES-CBC como hash", "Mensagens autodestrutivas"], "porque": "Encriptação dá sigilo; assinatura digital dá integridade e autenticidade."}
+  ]
+}

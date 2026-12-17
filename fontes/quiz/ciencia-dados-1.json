@@ -1,0 +1,939 @@
+{
+  "bcb2024-ti-51": [
+    {
+      "p": "O que o bag of words preserva de um texto?",
+      "o": [
+        "Só a frequência das palavras",
+        "A ordem das palavras",
+        "O contexto de cada palavra"
+      ],
+      "porque": "BoW trata o texto como um saco de palavras: conta ocorrências, perde ordem e contexto."
+    }
+  ],
+  "bcb2024-ti-52": [
+    {
+      "p": "Para que serve a validação cruzada?",
+      "o": [
+        "Estimar a generalização e detectar overfitting",
+        "Aumentar o volume de dados de treino",
+        "Rotular dados automaticamente"
+      ],
+      "porque": "Treina e testa em partições alternadas, revelando overfitting e underfitting."
+    }
+  ],
+  "bcb2024-ti-54": [
+    {
+      "p": "No k-fold, quantos folds são usados para teste em cada rodada?",
+      "o": [
+        "1 fold",
+        "k−1 folds",
+        "Metade dos folds"
+      ],
+      "porque": "1 fold testa, k−1 treinam; repete k vezes e tira a média."
+    }
+  ],
+  "bcb2024-ti-57": [
+    {
+      "p": "Clustering é que tipo de aprendizado?",
+      "o": [
+        "Não supervisionado",
+        "Supervisionado",
+        "Por reforço"
+      ],
+      "porque": "Agrupa por similaridade sem usar rótulos."
+    }
+  ],
+  "bcb2024-ti-58": [
+    {
+      "p": "Na transferência de aprendizado transdutiva, o que muda entre origem e alvo?",
+      "o": [
+        "O domínio; a tarefa é a mesma",
+        "A tarefa; o domínio é o mesmo",
+        "Tarefa e domínio ao mesmo tempo"
+      ],
+      "porque": "Transdutiva: mesma tarefa, domínios diferentes. Indutiva: tarefas diferentes."
+    }
+  ],
+  "bcb2024-ti-59": [
+    {
+      "p": "Temperatura alta em um LLM produz respostas como?",
+      "o": [
+        "Mais variadas e criativas",
+        "Mais determinísticas e previsíveis",
+        "Mais curtas"
+      ],
+      "porque": "Temperatura controla a aleatoriedade na escolha dos tokens: alta diversifica, baixa torna previsível."
+    }
+  ],
+  "bcb2024-ti-60": [
+    {
+      "p": "Na API de assistentes, o que é configurado com modelo, instruções e ferramentas?",
+      "o": [
+        "O assistant",
+        "A thread",
+        "A mensagem"
+      ],
+      "porque": "Assistant é a entidade configurada; thread só guarda o histórico da conversa."
+    }
+  ],
+  "bcb2024-ti-62": [
+    {
+      "p": "Qual o alcance da automação num pipeline de MLOps?",
+      "o": [
+        "Da ingestão de dados até o deploy",
+        "Só o treinamento do modelo",
+        "Só a implantação do modelo"
+      ],
+      "porque": "Ingestão, pré-processamento, treino, validação e implantação: o ciclo inteiro."
+    }
+  ],
+  "bcb2024-ti-63": [
+    {
+      "p": "O que se versiona em MLOps para garantir reprodutibilidade?",
+      "o": [
+        "Dados, código e modelos",
+        "Apenas o código-fonte",
+        "Apenas os modelos treinados"
+      ],
+      "porque": "Versionar todos os ativos permite refazer treinamentos e auditar mudanças."
+    }
+  ],
+  "bcb2024-ti-64": [
+    {
+      "p": "Que característica dos algoritmos os princípios de ética em IA defendem?",
+      "o": [
+        "Transparência e explicabilidade",
+        "Opacidade para proteger o modelo",
+        "Sigilo total das decisões"
+      ],
+      "porque": "Governança de IA pede transparência, explicabilidade e responsabilização; opacidade contraria isso."
+    }
+  ],
+  "fgv-tcego-2024-analista-ti-87": [
+    {
+      "p": "De onde vem o 'naive' do Naive Bayes?",
+      "o": [
+        "Supor atributos independentes dada a classe",
+        "Usar força bruta para classificar",
+        "Fazer média ponderada dos atributos"
+      ],
+      "porque": "A suposição ingênua de independência condicional simplifica o cálculo pelo teorema de Bayes."
+    }
+  ],
+  "fgv-tcego-2024-analista-ti-88": [
+    {
+      "p": "Qual o objetivo principal da biblioteca Pandas?",
+      "o": [
+        "Manipular e analisar dados tabulares",
+        "Cálculo numérico com arrays",
+        "Construir redes neurais"
+      ],
+      "porque": "Pandas: DataFrame e Series. Arrays e cálculo numérico são foco do NumPy."
+    }
+  ],
+  "fgv-tcego-2024-analista-ti-90": [
+    {
+      "p": "Qual a diferença central entre aprendizado supervisionado e não supervisionado?",
+      "o": [
+        "Uso de dados rotulados",
+        "Formato dos dados de entrada",
+        "Risco de overfitting"
+      ],
+      "porque": "Supervisionado aprende com rótulos; não supervisionado busca estrutura em dados sem rótulo."
+    }
+  ],
+  "fgv-tcego-2024-analista-ti-92": [
+    {
+      "p": "Quais são paradigmas clássicos de PLN?",
+      "o": [
+        "Simbólico, estatístico e neural",
+        "Sentimental e regressivo",
+        "Sentimental e neural"
+      ],
+      "porque": "Análise de sentimentos é tarefa de PLN, não paradigma."
+    }
+  ],
+  "fgv-tcego-2024-analista-ti-94": [
+    {
+      "p": "Quais são categorias amplas de modelos generativos?",
+      "o": [
+        "VAEs e GANs",
+        "MLP e retropropagação",
+        "ChatGPT e Gemini"
+      ],
+      "porque": "MLP é arquitetura genérica, retropropagação é treino, ChatGPT e Gemini são produtos."
+    }
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-2": [
+    {
+      "p": "O que caracterizou os 'invernos da IA'?",
+      "o": [
+        "Ceticismo e corte de investimentos",
+        "Boom de financiamento em IA",
+        "Explosão do deep learning"
+      ],
+      "porque": "Inverno = retração e descrença."
+    },
+    {
+      "p": "Qual marco de 2012 impulsionou o deep learning?",
+      "o": [
+        "AlexNet vencer o ImageNet",
+        "Lançamento do GPT-3",
+        "Criação do perceptron"
+      ],
+      "porque": "A AlexNet venceu o ImageNet em 2012 e deu impulso ao deep learning."
+    }
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-8": [
+    {
+      "p": "Qual o status atual da AGI (inteligência artificial geral)?",
+      "o": [
+        "Teórica, ainda não alcançada",
+        "Já alcançada pelos LLMs",
+        "Evolui sozinha a partir da ANI"
+      ],
+      "porque": "AGI faria qualquer tarefa cognitiva humana; ANI não vira AGI sozinha."
+    },
+    {
+      "p": "Como se define a ASI (superinteligência artificial)?",
+      "o": [
+        "IA que supera a inteligência humana",
+        "IA voltada a uma tarefa específica",
+        "IA no nível humano geral"
+      ],
+      "porque": "ANI = tarefa específica; AGI = nível humano; ASI = além do humano."
+    }
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-9": [
+    {
+      "p": "Qual rede usa células de memória para evitar o desvanecimento do gradiente?",
+      "o": [
+        "LSTM",
+        "RNN simples",
+        "CNN"
+      ],
+      "porque": "A RNN simples sofre com o gradiente que desaparece; a LSTM resolve com memória e portas."
+    }
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-10": [
+    {
+      "p": "O que faz o RAG (Retrieval-Augmented Generation)?",
+      "o": [
+        "Recupera documentos externos e injeta no contexto",
+        "Retreina o LLM com mais dados",
+        "Usa aprendizado por reforço na resposta"
+      ],
+      "porque": "Busca informação na hora da pergunta, aumentando precisão e reduzindo alucinação."
+    }
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-11": [
+    {
+      "p": "Quantos exemplos o prompt zero-shot fornece?",
+      "o": [
+        "Nenhum",
+        "Poucos",
+        "Muitos"
+      ],
+      "porque": "Zero-shot = zero exemplos; few-shot = poucos exemplos."
+    },
+    {
+      "p": "O que é o zero-shot chain-of-thought?",
+      "o": [
+        "Pedir raciocínio passo a passo sem exemplos",
+        "Dar muitos exemplos resolvidos",
+        "Encadear vários modelos"
+      ],
+      "porque": "CoT decompõe em etapas; zero-shot CoT faz isso sem exemplos."
+    }
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-12": [
+    {
+      "p": "Qual técnica de visão computacional localiza articulações para avaliar postura?",
+      "o": [
+        "Estimativa de pose",
+        "Detecção de objetos",
+        "SLAM"
+      ],
+      "porque": "Pose mapeia partes do corpo; detecção só põe caixas; SLAM é localização de robôs."
+    }
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-64": [
+    {
+      "p": "Qual a ordem das fases do MapReduce?",
+      "o": [
+        "Splitting, Mapping, Shuffling, Reducing",
+        "Mapping, Splitting, Reducing, Shuffling",
+        "Splitting, Counting, Mapping, Reducing"
+      ],
+      "porque": "Divide, mapeia em pares, agrupa por chave, reduz. 'Counting' não é fase."
+    }
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-66": [
+    {
+      "p": "Como se calcula o escore Z?",
+      "o": [
+        "(x − média) / desvio padrão",
+        "(x − mediana) / variância",
+        "(x − média) / número de valores"
+      ],
+      "porque": "µ é a média e σ o desvio padrão; |Z| alto indica possível outlier."
+    }
+  ],
+  "fgv-sefmg-2023-auditor-ti-8": [
+    {
+      "p": "No HDFS, quando um bloco é considerado replicado com segurança?",
+      "o": [
+        "Ao atingir o número mínimo de réplicas",
+        "Só com três réplicas confirmadas",
+        "Ao ser gravado no NameNode"
+      ],
+      "porque": "O critério é o mínimo de réplicas reportadas ao NameNode, não necessariamente três."
+    },
+    {
+      "p": "Quantas réplicas de um mesmo bloco um DataNode do HDFS pode guardar?",
+      "o": [
+        "No máximo uma",
+        "Até três",
+        "Ilimitadas"
+      ],
+      "porque": "Por isso o número máximo de réplicas é limitado pela quantidade de DataNodes."
+    }
+  ],
+  "fgv-sefmg-2023-auditor-ti-10": [
+    {
+      "p": "No Spark, o que dispara a execução das transformações de um RDD?",
+      "o": [
+        "Uma ação",
+        "Qualquer transformação",
+        "A criação do RDD"
+      ],
+      "porque": "Transformações são lazy: só registradas até uma ação pedir resultado ao driver."
+    }
+  ],
+  "fgv-sefmg-2023-auditor-ti-14": [
+    {
+      "p": "No Spark, o que sc.textFile carrega na memória ao ser chamado?",
+      "o": [
+        "Nada; o RDD só aponta para o arquivo",
+        "O arquivo inteiro",
+        "A primeira partição do arquivo"
+      ],
+      "porque": "Por ser lazy, a leitura só ocorre quando uma ação, como reduce, é executada."
+    }
+  ],
+  "fgv-sefmg-2023-auditor-ti-15": [
+    {
+      "p": "Como se chama o ajuste automático de formas entre tensores de dimensões diferentes?",
+      "o": [
+        "Broadcasting",
+        "Replicação",
+        "Reshape"
+      ],
+      "porque": "Broadcasting compatibiliza formas automaticamente em operações entre tensores."
+    }
+  ],
+  "fgv-tcesc-2026-auditor-ti-73": [
+    {
+      "p": "Qual operação do Spark causa shuffle pesado ao mover todos os valores pela rede?",
+      "o": [
+        "groupByKey",
+        "map",
+        "filter"
+      ],
+      "porque": "Prefira reduceByKey, que agrega localmente antes do shuffle; map e filter são estreitas."
+    }
+  ],
+  "fgv-tcesc-2026-auditor-ti-76": [
+    {
+      "p": "No RAG, o que o banco de dados vetorial armazena?",
+      "o": [
+        "Embeddings dos documentos",
+        "O código-fonte do modelo",
+        "O histórico das conversas"
+      ],
+      "porque": "Guarda vetores para busca por similaridade semântica com a pergunta."
+    }
+  ],
+  "fgv-tcesc-2026-auditor-ti-84": [
+    {
+      "p": "O que a fase Map do MapReduce produz?",
+      "o": [
+        "Pares chave-valor intermediários",
+        "A agregação final por chave",
+        "Réplicas de backup dos dados"
+      ],
+      "porque": "Map transforma a entrada em pares; Reduce agrega por chave."
+    }
+  ],
+  "fgv-tcesc-2026-auditor-ti-91": [
+    {
+      "p": "Qual recurso do Spark 3 divide partições desbalanceadas em joins durante a execução?",
+      "o": [
+        "AQE com skew join optimization",
+        "Broadcast hash join",
+        "Predicate pushdown"
+      ],
+      "porque": "O AQE detecta skew em runtime e quebra a partição grande em subtarefas."
+    }
+  ],
+  "fgv-tcesc-2026-auditor-ti-99": [
+    {
+      "p": "Qual métrica priorizar para detectar o máximo de fraudes reais?",
+      "o": [
+        "Recall (revocação)",
+        "Acurácia",
+        "Precisão"
+      ],
+      "porque": "Recall = VP/(VP+FN): penaliza fraudes não detectadas. Acurácia engana em dados desbalanceados."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-29": [
+    {
+      "p": "Qual é a terceira fase do CRISP-DM?",
+      "o": [
+        "Preparação dos dados",
+        "Entendimento dos dados",
+        "Modelagem"
+      ],
+      "porque": "Negócio, dados, preparação, modelagem, avaliação, implantação."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-30": [
+    {
+      "p": "Quais são os 3 Vs originais do Big Data?",
+      "o": [
+        "Volume, velocidade e variedade",
+        "Volume, valor e veracidade",
+        "Valor, variedade e volatilidade"
+      ],
+      "porque": "Veracidade e valor foram acrescentados depois (5 Vs)."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-31": [
+    {
+      "p": "Qual componente do ecossistema Hadoop é armazenamento colunar com consistência forte?",
+      "o": [
+        "Kudu",
+        "Kafka",
+        "Hive"
+      ],
+      "porque": "Kudu armazena em colunas; Kafka é streaming de mensagens."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-32": [
+    {
+      "p": "Qual arquitetura de dados usa um único caminho de streaming?",
+      "o": [
+        "Kappa",
+        "Lambda",
+        "Medallion"
+      ],
+      "porque": "Lambda tem dois caminhos (lote e velocidade); Kappa simplificou para um só, e veio depois."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-37": [
+    {
+      "p": "Como se calcula a confiança da regra X → Y?",
+      "o": [
+        "sup(X ∪ Y) / sup(X)",
+        "sup(X ∪ Y) / N",
+        "sup(X ∪ Y) / sup(Y)"
+      ],
+      "porque": "Fração das transações com X que também têm Y. Dividir por N dá o suporte."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-39": [
+    {
+      "p": "Na regressão logística binária com limiar 0,5, como se classifica p = 0,25?",
+      "o": [
+        "Classe negativa",
+        "Classe positiva",
+        "Caso indeterminado"
+      ],
+      "porque": "Abaixo de 0,5 vai para a classe negativa; o classificador sempre escolhe uma classe."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-40": [
+    {
+      "p": "O que caracteriza o aprendizado profundo?",
+      "o": [
+        "Redes neurais com várias camadas ocultas",
+        "Perceptron de camada única",
+        "Poucos parâmetros treináveis"
+      ],
+      "porque": "Redes profundas têm muitas camadas e frequentemente milhões de parâmetros."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-41": [
+    {
+      "p": "O KNN é que tipo de algoritmo?",
+      "o": [
+        "Supervisionado e não paramétrico",
+        "Não supervisionado",
+        "Supervisionado e paramétrico"
+      ],
+      "porque": "Usa rótulos dos vizinhos e guarda os dados. Não confundir com k-means."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-42": [
+    {
+      "p": "Na validação cruzada, como se relacionam treino e teste em cada rodada?",
+      "o": [
+        "São partes disjuntas dos dados",
+        "O teste contém o treino",
+        "São os mesmos dados"
+      ],
+      "porque": "O erro é medido em dados não vistos, sem sobreposição com o treino."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-43": [
+    {
+      "p": "Como se calcula o índice de Jaccard entre dois conjuntos?",
+      "o": [
+        "Interseção dividida pela união",
+        "Interseção dividida pelo maior conjunto",
+        "União dividida pela interseção"
+      ],
+      "porque": "Conte os elementos comuns e divida pelo total de elementos distintos."
+    }
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-44": [
+    {
+      "p": "No PCA, o que define a primeira componente principal?",
+      "o": [
+        "A direção de máxima variância",
+        "A direção de mínima variância",
+        "A direção com variância igual a 1"
+      ],
+      "porque": "As componentes seguintes têm variância decrescente; a da 1ª é o maior autovalor."
+    }
+  ],
+  "fgv-sjc-2024-analista-ti-41": [
+    {
+      "p": "Qual V do Big Data trata da confiabilidade dos dados?",
+      "o": [
+        "Veracidade",
+        "Velocidade",
+        "Variedade"
+      ],
+      "porque": "Veracidade = confiança; velocidade = rapidez; volume = quantidade; variedade = formatos."
+    }
+  ],
+  "fgv-sjc-2024-analista-ti-42": [
+    {
+      "p": "Na DAMA, qual dimensão de qualidade mede se o dado representa corretamente o mundo real?",
+      "o": [
+        "Accuracy (exatidão)",
+        "Validity (validade)",
+        "Consistency (consistência)"
+      ],
+      "porque": "Validity é conformidade com formato e domínio; accuracy é fidelidade à realidade."
+    }
+  ],
+  "fgv-sjc-2024-analista-ti-51": [
+    {
+      "p": "Como a GPU oculta a latência de memória?",
+      "o": [
+        "Executando muito mais threads que núcleos",
+        "Com caches maiores que os da CPU",
+        "Com mais unidades de controle"
+      ],
+      "porque": "GPU tem muitos núcleos simples e alterna threads; CPU dedica mais área a cache e controle."
+    }
+  ],
+  "fgv-sjc-2024-analista-ti-52": [
+    {
+      "p": "Que detalhes o MapReduce esconde do programador?",
+      "o": [
+        "Paralelização e balanceamento de carga",
+        "Processamento em série",
+        "Balanceamento de memória"
+      ],
+      "porque": "O programador escreve map e reduce; o framework cuida da paralelização e da carga."
+    }
+  ],
+  "fgv-sjc-2024-analista-ti-61": [
+    {
+      "p": "Quais são as etapas básicas da visão computacional?",
+      "o": [
+        "Aquisição, processamento e análise da imagem",
+        "Aquisição, segmentação e análise",
+        "Segmentação, processamento e análise"
+      ],
+      "porque": "Segmentação é técnica dentro do processamento, não etapa básica."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-47": [
+    {
+      "p": "Na ciência de dados, os dados coletados costumam vir como?",
+      "o": [
+        "De várias fontes e com ruído",
+        "Limpos e prontos para uso",
+        "De uma única fonte"
+      ],
+      "porque": "Sensores e apps geram dados com ruído; por isso o pré-processamento é essencial."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-49": [
+    {
+      "p": "Como se chama o desvio nos dados causado por imprecisão do dispositivo de coleta?",
+      "o": [
+        "Ruído",
+        "Redundância",
+        "Inconsistência"
+      ],
+      "porque": "Redundância = repetição; inconsistência = preenchimento incorreto; enviesamento = não representa a realidade."
+    },
+    {
+      "p": "Como se chama o problema de dados que não representam a realidade, gerando modelo preconceituoso?",
+      "o": [
+        "Enviesamento",
+        "Ruído",
+        "Redundância"
+      ],
+      "porque": "Viés na amostra leva o modelo a reproduzir preconceitos."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-51": [
+    {
+      "p": "O que acontece com o suporte ao acrescentar um item a um conjunto?",
+      "o": [
+        "Nunca aumenta",
+        "Sempre aumenta",
+        "Dobra"
+      ],
+      "porque": "Antimonotonia: superconjunto nunca é mais frequente. O Apriori usa isso para podar candidatos."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-56": [
+    {
+      "p": "Qual neurônio de limiar implementa a porta E com duas entradas binárias?",
+      "o": [
+        "w1 = w2 = 1 e limiar 1,5",
+        "w1 = w2 = 1 e limiar 0",
+        "w1 = w2 = 0 e limiar 1"
+      ],
+      "porque": "Só (1,1) soma 2, acima de 1,5. Com limiar 0 vira porta OU."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-57": [
+    {
+      "p": "Por que o k-NN exige normalização dos atributos?",
+      "o": [
+        "É sensível à escala nas distâncias",
+        "Para reduzir o número de vizinhos",
+        "Para escolher k aleatoriamente"
+      ],
+      "porque": "Atributos com escala maior dominam a distância. A escolha de k também afeta muito o resultado."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-58": [
+    {
+      "p": "Que tipo de aprendizagem ajusta pesos para reduzir a diferença entre saída desejada e obtida?",
+      "o": [
+        "Por correção de erro",
+        "Hebbiana",
+        "Competitiva"
+      ],
+      "porque": "O sinal de erro guia o ajuste (regra delta). Hebbiana reforça neurônios ativados juntos."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-65": [
+    {
+      "p": "O que o Naive Bayes supõe sobre os atributos dada a classe?",
+      "o": [
+        "Que são independentes",
+        "Que são dependentes",
+        "Que são normalmente distribuídos"
+      ],
+      "porque": "Independência condicional é a suposição ingênua; redes bayesianas também se baseiam em independência condicional."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-69": [
+    {
+      "p": "Na recuperação de informação, o que faz a análise lexical?",
+      "o": [
+        "Quebra o texto em termos, sem pontuação",
+        "Remove stopwords",
+        "Reduz palavras ao radical"
+      ],
+      "porque": "Análise lexical tokeniza; stopwords, stemming e pesos são etapas seguintes."
+    }
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-70": [
+    {
+      "p": "Num neurônio com limiar, qual é a saída?",
+      "o": [
+        "1 se atingir o limiar; senão 0",
+        "A própria soma ponderada",
+        "O valor do limiar"
+      ],
+      "porque": "A saída é binária: compara Σwi·xi com o limiar T."
+    }
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-55": [
+    {
+      "p": "Entre shuffle hash join e broadcast join, qual custa mais processamento e rede?",
+      "o": [
+        "Shuffle hash join",
+        "Broadcast join",
+        "Custam o mesmo"
+      ],
+      "porque": "Broadcast copia só a tabela pequena a todos os nós; shuffle redistribui as duas."
+    }
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-75": [
+    {
+      "p": "Uma rede feedforward tem retroalimentação?",
+      "o": [
+        "Não, o fluxo vai só para frente",
+        "Sim, entre camadas ocultas",
+        "Sim, da saída para a entrada"
+      ],
+      "porque": "Recorrência é característica das RNNs."
+    },
+    {
+      "p": "O que a ReLU devolve para uma entrada negativa?",
+      "o": [
+        "Zero",
+        "O próprio valor",
+        "−1"
+      ],
+      "porque": "ReLU(x) = max(0, x)."
+    }
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-78": [
+    {
+      "p": "Como se calcula a acurácia a partir da matriz de confusão?",
+      "o": [
+        "(VP + VN) / total",
+        "VP / (VP + FN)",
+        "VP / (VP + FP)"
+      ],
+      "porque": "Acurácia = acertos sobre o total. VP/(VP+FN) é revocação; VP/(VP+FP) é precisão."
+    }
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-79": [
+    {
+      "p": "O que o PCA faz com os dados?",
+      "o": [
+        "Projeta em menos dimensões mantendo máxima variância",
+        "Maximiza a separação entre classes",
+        "Projeta em mais dimensões"
+      ],
+      "porque": "Usa autovetores da covariância. Separar classes é LDA."
+    }
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-80": [
+    {
+      "p": "Árvores de decisão são propensas a overfitting?",
+      "o": [
+        "Sim, bastante",
+        "Não, são imunes",
+        "Só com poucos dados"
+      ],
+      "porque": "Árvores profundas decoram o treino; poda e ensembles ajudam."
+    },
+    {
+      "p": "Numa árvore de decisão, o que costuma ocorrer com o índice Gini do pai para o filho?",
+      "o": [
+        "Diminui",
+        "Aumenta",
+        "Fica igual"
+      ],
+      "porque": "Cada divisão busca reduzir a impureza nos nós filhos."
+    }
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-66": [
+    {
+      "p": "Como RNNs e transformers processam uma sequência?",
+      "o": [
+        "RNN em sequência; transformer em paralelo",
+        "RNN em paralelo; transformer em sequência",
+        "Ambos em paralelo"
+      ],
+      "porque": "A atenção do transformer processa os tokens em paralelo; a RNN passo a passo."
+    },
+    {
+      "p": "O PCA é método de quê?",
+      "o": [
+        "Redução de dimensionalidade",
+        "Reamostragem",
+        "Classificação"
+      ],
+      "porque": "PCA projeta os dados em menos dimensões; não reamostra."
+    }
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-67": [
+    {
+      "p": "Normalização de dados serve para quê?",
+      "o": [
+        "Ajustar a escala dos valores",
+        "Tratar valores ausentes",
+        "Remover duplicatas"
+      ],
+      "porque": "Valores ausentes exigem imputação ou remoção, não normalização."
+    },
+    {
+      "p": "Qual o efeito da criptografia ponta a ponta na deduplicação?",
+      "o": [
+        "Reduz sua eficácia",
+        "Melhora sua eficácia",
+        "Não tem efeito"
+      ],
+      "porque": "Dados iguais cifrados parecem distintos, dificultando identificar duplicatas."
+    }
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-68": [
+    {
+      "p": "Prever uma variável dependente a partir de variáveis independentes é que tipo de aprendizado?",
+      "o": [
+        "Supervisionado (regressão)",
+        "Por reforço",
+        "Não supervisionado"
+      ],
+      "porque": "No reforço, um agente aprende por recompensas, não por rótulos."
+    }
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-69": [
+    {
+      "p": "Como se chama a IA voltada a uma única tarefa específica?",
+      "o": [
+        "IA fraca",
+        "IA forte",
+        "IA generativa"
+      ],
+      "porque": "Fraca = uma tarefa; forte = qualquer tarefa humana; generativa = cria conteúdo novo."
+    },
+    {
+      "p": "O que avalia o teste de Turing?",
+      "o": [
+        "Se a máquina se passa por humano",
+        "Se a máquina gera conteúdo novo",
+        "A velocidade de processamento da IA"
+      ],
+      "porque": "Na conversa, o avaliador não deve distinguir máquina de humano."
+    }
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-70": [
+    {
+      "p": "Como funciona o agrupamento hierárquico aglomerativo?",
+      "o": [
+        "Bottom-up: cada ponto sozinho, vai juntando",
+        "Top-down: tudo junto, vai dividindo",
+        "Escolhe k centroides aleatórios"
+      ],
+      "porque": "Aglomerativo junta (bottom-up); divisivo divide (top-down)."
+    }
+  ],
+  "fgv-cvm-2024-analista-ti-31": [
+    {
+      "p": "Em que etapa do projeto de ciência de dados entra a redução de dimensionalidade?",
+      "o": [
+        "Preparação dos dados",
+        "Treinamento do modelo",
+        "Tuning de hiperparâmetros"
+      ],
+      "porque": "Faz parte da limpeza e preparação, antes da modelagem."
+    }
+  ],
+  "fgv-cvm-2024-analista-ti-32": [
+    {
+      "p": "Como se chama a separação do texto em unidades mínimas?",
+      "o": [
+        "Tokenização",
+        "Sentenciação",
+        "Lematização"
+      ],
+      "porque": "Sentenciação divide em frases; lematização e stemming reduzem palavras."
+    }
+  ],
+  "fgv-cvm-2024-analista-ti-33": [
+    {
+      "p": "Qual método mede a acurácia de um modelo em dados não vistos?",
+      "o": [
+        "Separar dados em treino e teste",
+        "Bagging",
+        "Aprendizado por reforço"
+      ],
+      "porque": "Treina numa parte e avalia na reservada. Bagging melhora o modelo, não o mede."
+    }
+  ],
+  "fgv-cvm-2024-analista-ti-34": [
+    {
+      "p": "Qual componente processa eventos filtrando e agregando à medida que chegam?",
+      "o": [
+        "Stream processing",
+        "Batch processing",
+        "Ingestão em tempo real"
+      ],
+      "porque": "A ingestão só captura e enfileira; batch trabalha com lotes acumulados."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-1": [
+    {
+      "p": "Numa rede neural classificadora, qual o papel da camada de saída?",
+      "o": [
+        "Mapear características aprendidas para as classes",
+        "Extrair características dos pixels",
+        "Ajustar os pesos da rede"
+      ],
+      "porque": "Camadas ocultas extraem features; a retropropagação ajusta os pesos."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-3": [
+    {
+      "p": "Qual a inovação arquitetural da LSTM?",
+      "o": [
+        "Célula de memória com portas",
+        "Mecanismo de atenção",
+        "Conexões de salto (skip)"
+      ],
+      "porque": "Portas de entrada, esquecimento e saída. Atenção é dos transformers; skip das ResNets."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-4": [
+    {
+      "p": "Qual técnica testa todas as combinações de hiperparâmetros de uma grade?",
+      "o": [
+        "Grid Search",
+        "Random Search",
+        "K-fold"
+      ],
+      "porque": "Grid é exaustivo; Random amostra parte do espaço; k-fold só avalia."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-5": [
+    {
+      "p": "Qual algoritmo detecta anomalias isolando pontos com partições aleatórias?",
+      "o": [
+        "Isolation Forest",
+        "LOF",
+        "DBSCAN"
+      ],
+      "porque": "Outliers são isolados com poucos cortes. LOF usa densidade local; DBSCAN é agrupamento."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-8": [
+    {
+      "p": "Preços que demoram a ser atualizados ferem qual dimensão de qualidade de dados?",
+      "o": [
+        "Temporalidade (timeliness)",
+        "Validade",
+        "Unicidade"
+      ],
+      "porque": "Timeliness = dado disponível e atual quando necessário."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-11": [
+    {
+      "p": "Que tipo de dados as soluções de Big Data processam?",
+      "o": [
+        "Heterogêneos, volumosos e de alta velocidade",
+        "Homogêneos e de baixa velocidade",
+        "Apenas dados armazenados localmente"
+      ],
+      "porque": "Variedade, volume e velocidade; o processamento é tipicamente distribuído."
+    }
+  ]
+}

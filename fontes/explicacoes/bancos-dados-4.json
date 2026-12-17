@@ -1,0 +1,172 @@
+{
+  "fgv-tcees-2023-auditor-ti-67": {
+    "regra": "Chave artificial sequencial que substitui chaves naturais no DW = surrogate key.",
+    "certa": "A surrogate key é um inteiro sequencial sem significado de negócio, gerado no ETL para substituir chaves naturais instáveis (CPF, iniciais + data) e integrar as fontes.",
+    "alternativas": {
+      "A": "Chave composta é formada por várias colunas, não é chave artificial.",
+      "B": "Chave estrangeira referencia outra tabela; não substitui chave natural.",
+      "D": "Business key é justamente a chave natural do negócio.",
+      "E": "'Production key' não é conceito de modelagem dimensional."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-11": {
+    "regra": "Analítico = agregado, tendência, estatística; transacional = registro de um evento (ingresso, venda, comprovante).",
+    "certa": "Estatísticas de vendas por estado e tendências de mercado são informações agregadas para análise; ambas são analíticas.",
+    "alternativas": {
+      "A": "Um ingresso de cinema é registro transacional.",
+      "C": "Registro de venda e comprovante são ambos transacionais.",
+      "D": "Um registro de venda é transacional.",
+      "E": "Bilhete de passagem é transacional."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-12": {
+    "regra": "Modelo estrela é desnormalizado de propósito; redundância nas dimensões é aceita para facilitar consultas.",
+    "certa": "No modelo dimensional estrela, a redundância nas dimensões não é problema: a normalização não é objetivo, e sim a simplicidade e o desempenho das consultas.",
+    "alternativas": {
+      "A": "O DW em estrela é desnormalizado; normalização é essencial no transacional.",
+      "B": "É o contrário: análises varrem grandes volumes e transações usam poucos registros.",
+      "D": "Invertido: transacionais são acessados o tempo todo; DW não serve à operação diária.",
+      "E": "Invertido: DW recebe cargas e leituras; transacionais sofrem UPDATE frequente."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-13": {
+    "regra": "Transacional = orientado à aplicação; DW = orientado a assunto (Inmon).",
+    "certa": "O banco transacional atende a uma aplicação de negócio (vendas, folha); o DW é organizado por assuntos de análise (cliente, produto).",
+    "alternativas": {
+      "B": "O DW é usado sobretudo por analistas e gestores; o transacional, por operadores.",
+      "C": "Inverte as orientações.",
+      "D": "As finalidades são diferentes.",
+      "E": "O DW não é ferramenta de uso operacional por todos."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-14": {
+    "regra": "Kimball: componentes do DW = sistemas de origem, ETL, área de apresentação (DW) e aplicações de BI/front-end.",
+    "certa": "Os quatro itens são componentes da arquitetura de DW de Kimball: fontes operacionais, ETL, área de apresentação e aplicações para o usuário final.",
+    "alternativas": {
+      "A": "Faltam o DW e as aplicações de front-end.",
+      "B": "Faltam os sistemas de origem e o ETL.",
+      "C": "Faltam as aplicações de front-end.",
+      "D": "Faltam os sistemas de origem."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-15": {
+    "regra": "PK da fato de venda por item = número da transação (dimensão degenerada) + produto.",
+    "certa": "O grão é cada produto dentro de uma transação. Uma transação tem vários produtos, e cada produto aparece uma vez por transação: IDTransação + ChaveProduto identifica a linha.",
+    "alternativas": {
+      "A": "Uma transação tem vários produtos; IDTransação sozinho se repete.",
+      "B": "O mesmo produto aparece em muitas transações.",
+      "D": "Cliente é único por transação; não distingue os itens do carrinho.",
+      "E": "ChaveCliente é redundante; a chave não seria mínima."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-16": {
+    "regra": "Histórico de dimensão: surrogate key como PK e chave natural mantida como atributo comum (não único).",
+    "certa": "Com chave substituta, o mesmo produto pode ter várias linhas (versões) no tempo; a chave operacional fica como atributo não chave, podendo se repetir.",
+    "alternativas": {
+      "A": "Suprimir a chave operacional impede ligar as versões ao item de origem.",
+      "B": "Chave composta com a chave natural não é a técnica de Kimball.",
+      "C": "Sem a chave operacional, perde-se o vínculo entre versões do mesmo item.",
+      "D": "Se a chave operacional fosse única, não haveria várias versões do item."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-19": {
+    "regra": "Assinale a INCORRETA. O modelo dimensional é flexível para consultas imprevistas, não só para relatórios previsíveis.",
+    "certa": "D é incorreta: o modelo dimensional é feito para suportar consultas ad hoc e imprevisíveis, não apenas os relatórios mais usados.",
+    "alternativas": {
+      "A": "Correta: cobre dados detalhados (grão atômico) e sumarizados.",
+      "B": "Correta: com dimensões conformadas, pode cobrir toda a empresa.",
+      "C": "Correta: é escalável para volumes enormes.",
+      "E": "Correta: integra várias fontes, inclusive externas."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-33": {
+    "regra": "Backup físico = copia arquivos: rápido para criar e restaurar. Lógico = exporta comandos/dados: flexível e lento.",
+    "certa": "Para priorizar velocidade de criação e recuperação, o backup físico é o mais indicado, embora suas ferramentas costumem ser menos amigáveis.",
+    "alternativas": {
+      "A": "Cópia exata de arquivos é backup físico, não lógico.",
+      "B": "Lógico costuma ser mais lento e é mais portável entre versões.",
+      "C": "Formato legível e editável é característica do backup lógico.",
+      "D": "Backup físico copia inclusive páginas corrompidas."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-39": {
+    "regra": "Índice de cobertura: chave na coluna filtrada/ordenada e INCLUDE nas colunas só exibidas.",
+    "certa": "Índice não clusterizado em tdate atende o filtro e a ordenação; INCLUDE (customerid) traz a coluna exibida, então a consulta é respondida só pelo índice.",
+    "alternativas": {
+      "A": "Sem INCLUDE, o índice não cobre customerid explicitamente; C é a opção que garante a cobertura.",
+      "B": "UNIQUE é indevido: tdate repete e a combinação pode repetir.",
+      "D": "Índice clusterizado não aceita INCLUDE, e a tabela já tem PK clusterizada.",
+      "E": "Índice XML serve a colunas XML."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-40": {
+    "regra": "Sorteio aleatório no SQL Server: ORDER BY NEWID() com TOP 1.",
+    "certa": "NEWID() gera um GUID aleatório por linha; ordenar por ele embaralha os clientes, e TOP 1 pega um ao acaso.",
+    "alternativas": {
+      "A": "Sem ORDER BY, TOP 1 pega a linha da ordem física, sempre a mesma.",
+      "B": "'TOP NomeCliente' é sintaxe inválida.",
+      "C": "ROW_NUMBER() exige OVER e não é aleatório.",
+      "E": "Filtra nomes únicos e pega o primeiro, sem aleatoriedade."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-41": {
+    "regra": "Assinale a INCORRETA. Normalização serve ao OLTP; o DW em estrela é desnormalizado.",
+    "certa": "A é incorreta: o modelo estrela é desnormalizado, e a normalização não melhora consultas analíticas no DW.",
+    "alternativas": {
+      "B": "Correta: as etapas 1FN, 2FN e 3FN eliminam dependências por partes.",
+      "C": "Correta: sem repetição, o UPDATE ocorre em um só lugar.",
+      "D": "Correta: evitar repetição economiza espaço.",
+      "E": "Correta segundo a banca: transações operam em escopos menores e específicos."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-43": {
+    "regra": "Especialização total = toda instância está em alguma subclasse; disjunta = em no máximo uma ('ou', não 'e').",
+    "certa": "Disjunta: cada agência está em imóvel próprio OU alugado, nunca ambos. Total: não existe agência fora dessas duas situações.",
+    "alternativas": {
+      "A": "Não descreve a especialização nem as restrições total e disjunta.",
+      "B": "'Próprio e alugado' indica sobreposição, não disjunção.",
+      "C": "Fala em 'e' (sobreposição) e admite agência fora das subclasses (parcial).",
+      "E": "Admite agência fora das subclasses: seria especialização parcial."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-44": {
+    "regra": "View no SQL Server: simplifica, dá segurança, emula esquema antigo e aceita DML que afete uma só tabela base.",
+    "certa": "As quatro estão corretas, conforme a documentação: views focam a visão do usuário, restringem acesso, simulam tabelas cujo esquema mudou e aceitam INSERT/UPDATE/DELETE sobre colunas de uma única tabela base.",
+    "alternativas": {
+      "B": "III também é correta: views mantêm compatibilidade com esquemas antigos.",
+      "C": "I e II também são corretas.",
+      "D": "II também é correta: views são mecanismo de segurança.",
+      "E": "IV também é correta: DML é permitido se afetar uma só tabela base."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-46": {
+    "regra": "Muitos índices encarecem INSERT/UPDATE/DELETE; tabela não precisa ter índice; B+ é o padrão eficiente.",
+    "certa": "1ª V: cada índice precisa ser ajustado em toda alteração. 2ª F: tabelas podem não ter índice (heap). 3ª F: a árvore B+ é eficiente e é a estrutura mais usada em SGBDs.",
+    "alternativas": {
+      "A": "A 3ª é falsa: árvore B+ é eficiente e preferida.",
+      "B": "A 2ª é falsa: nem toda tabela tem índice.",
+      "C": "A 1ª é verdadeira e a 2ª é falsa.",
+      "D": "A 1ª é verdadeira; a 2ª e a 3ª são falsas."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-47": {
+    "regra": "MySQL procedure: parâmetros IN/OUT/INOUT; RETURN só em FUNCTION; precisa trocar o DELIMITER.",
+    "certa": "Só II: parâmetros de procedure no MySQL são IN (entrada), OUT (saída) ou INOUT (ambos).",
+    "alternativas": {
+      "A": "III é falsa: como ';' encerra instruções, é preciso redefinir o DELIMITER para criar a procedure.",
+      "B": "III é falsa e II, correta, ficou de fora.",
+      "C": "I é falsa: RETURN é usado em funções, não em procedures.",
+      "D": "I e III são falsas."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-48": {
+    "regra": "SQL Server: PK cria índice clusterizado por padrão; PK não aceita NULL; FK só no mesmo banco e pode referenciar UNIQUE.",
+    "certa": "1ª V: sem índice clusterizado prévio, a PK cria um. 2ª F: coluna de PK não aceita NULL. 3ª F: FK não referencia tabela de outro banco. 4ª V: FK pode apontar para coluna UNIQUE.",
+    "alternativas": {
+      "A": "A 1ª é verdadeira e a 3ª é falsa.",
+      "B": "A 3ª é falsa (FK entre bancos não é permitida) e a 4ª é verdadeira.",
+      "D": "A 1ª é verdadeira; a 2ª e a 3ª são falsas; a 4ª é verdadeira.",
+      "E": "A 4ª é verdadeira: FK pode referenciar coluna UNIQUE."
+    }
+  }
+}

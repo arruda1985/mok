@@ -1,0 +1,193 @@
+{
+  "fgv-cvm-2024-analista-ti-infra-tarde-70": [
+    {"p": "Qual prática ITIL 4 garante a combinação certa de programas, projetos, produtos e serviços para a estratégia?", "o": ["Gerenciamento de portfólio", "Gerenciamento de estratégia", "Gerenciamento de projetos"], "porque": "Estratégia define o rumo; portfólio escolhe a combinação de investimentos."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-61": [
+    {"p": "No PMBOK 7, quais são aspectos comuns de desenvolvimento da equipe?", "o": ["Visão, papéis, operações, orientação e crescimento", "Valor e benefícios do projeto", "Habilidades interpessoais do gerente"], "porque": "Domínio Equipe: visão e objetivos, papéis, operações da equipe, orientação e crescimento."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-63": [
+    {"p": "Como o PMBOK classifica as dependências entre atividades?", "o": ["Obrigatórias, arbitradas, externas e internas", "Críticas e não críticas", "Lógicas e físicas"], "porque": "Crítico/não crítico refere-se ao caminho crítico, não ao tipo de dependência."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-65": [
+    {"p": "Na análise de valor agregado, quais valores-base são medidos primeiro?", "o": ["VP, VA e CR", "SPI e CPI", "Orçado, gasto e saldo"], "porque": "Índices e variações derivam de valor planejado, valor agregado e custo real."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-66": [
+    {"p": "Com SPI de 0,5 mantido, quanto tempo o projeto levará em relação ao planejado?", "o": ["O dobro do prazo", "Metade do prazo", "O mesmo prazo"], "porque": "SPI = VA/VP: faz-se metade do planejado no período."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-67": [
+    {"p": "Numa organização suportada por projetos, de onde vem a principal receita?", "o": ["Das operações", "Dos projetos", "De parcerias em rede"], "porque": "Suportada por projetos: receita das operações; baseada em projetos: receita dos projetos."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-68": [
+    {"p": "O que faz o nivelamento de recursos no MS Project?", "o": ["Usa folgas para resolver superalocações", "Iguala a carga de todos os recursos", "Calcula os custos por recurso"], "porque": "Atrasa ou divide tarefas dentro das folgas, suavizando picos."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-69": [
+    {"p": "Um projeto interrompido será retomado com recursos e prioridades mudados. Por qual grupo de processos começar?", "o": ["Planejamento", "Iniciação", "Encerramento"], "porque": "O projeto já existe; atualiza-se o plano de gerenciamento."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-70": [
+    {"p": "O caminho crítico é calculado a partir de quê?", "o": ["Durações e sequenciamento das atividades", "Custos das atividades", "Dependências de terceiros apenas"], "porque": "É o caminho mais longo da rede; depender de terceiros não impede o cálculo."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-53": [
+    {"p": "Requisitos mutáveis e entregas incrementais em ciclos com revisões indicam qual framework?", "o": ["Scrum", "Cascata", "Kanban"], "porque": "Scrum organiza sprints com revisão e feedback; Kanban é fluxo contínuo, sem ciclos."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-68": [
+    {"p": "Diante de problema na equipe, qual a postura do Scrum Master?", "o": ["Estimular solução colaborativa e remover impedimentos", "Distribuir as tarefas sozinho", "Assumir a tarefa atrasada"], "porque": "SM facilita sem ferir o autogerenciamento dos Developers."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-69": [
+    {"p": "Na Sprint Planning, quais itens entram na sprint?", "o": ["Os prioritários que cabem na capacidade do time", "Todos os itens do Product Backlog", "Os escolhidos só pelo Scrum Master"], "porque": "Seleção colaborativa respeitando capacidade; sobrecarga compromete a meta."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-70": [
+    {"p": "O que caracteriza uma abordagem ágil híbrida?", "o": ["Combinar práticas ágeis e tradicionais", "Usar exclusivamente Scrum", "Plano fixo sem revisões"], "porque": "Híbrido mistura métodos conforme o projeto e a equipe."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-59": [
+    {"p": "O Product Owner precisa detalhar ao máximo todo o backlog antes de cada sprint?", "o": ["Não, o refinamento é contínuo", "Sim, todos os itens", "Sim, por exigência do Scrum Master"], "porque": "Só os próximos itens precisam estar prontos; refinar é contínuo."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-60": [
+    {"p": "Qual prática ITIL avalia riscos, autoriza e controla alterações em serviços?", "o": ["Habilitação (gestão) de mudanças", "Gestão de incidentes", "Monitoramento de eventos"], "porque": "Maximiza mudanças bem-sucedidas e minimiza impactos negativos."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-61": [
+    {"p": "Identificar riscos (ameaças e vulnerabilidades) pertence a qual grupo de processos?", "o": ["Planejamento", "Execução", "Monitoramento e controle"], "porque": "Planejar o gerenciamento e identificar riscos são processos de planejamento."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-50": [
+    {"p": "Cadastros comuns repetidos em vários sistemas pedem qual área do DAMA?", "o": ["Dados mestres e de referência", "Metadados", "Integração de dados"], "porque": "Dados mestres garantem versão única e consistente (golden record)."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-69": [
+    {"p": "No COBIT 2019, especificar e priorizar requisitos é prática de qual domínio?", "o": ["BAI", "APO", "DSS"], "porque": "BAI02 = Gerenciar definição de requisitos."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-47": [
+    {"p": "No ITIL, qual é o ponto de contato entre o provedor e todos os usuários?", "o": ["Service desk", "Service request", "Service portfolio"], "porque": "Service request é pedido; portfolio é o conjunto de serviços."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-48": [
+    {"p": "No PMBOK 7, a lista ordenada e priorizada do trabalho a fazer é o:", "o": ["Backlog", "Roadmap", "EAP"], "porque": "Roadmap mostra marcos no tempo; EAP decompõe o escopo."}
+  ],
+  "fgv-alema-2023-analista-sistemas-37": [
+    {"p": "Qual destes é fator de design do COBIT 2019?", "o": ["Perfil de risco", "Cultura e comportamento", "Estrutura organizacional"], "porque": "Cultura e estruturas são componentes; fatores incluem estratégia, metas, risco, sourcing, porte."}
+  ],
+  "fgv-alema-2023-analista-sistemas-39": [
+    {"p": "Riscos e incidentes é uma das quatro dimensões do ITIL 4?", "o": ["Não, não é dimensão", "Sim, substituiu parceiros", "Sim, é a quinta dimensão"], "porque": "Dimensões: organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos."}
+  ],
+  "fgv-alema-2023-analista-sistemas-42": [
+    {"p": "Em que estrutura o gerente de projeto divide autoridade com o gerente funcional?", "o": ["Matricial", "Funcional", "Projetizada"], "porque": "Funcional: GP com pouca autoridade; projetizada: GP com autoridade quase total."}
+  ],
+  "fgv-mpsc-2022-analista-ti-73": [
+    {"p": "No Scrum, a lista emergente e ordenada do que é necessário para melhorar o produto é o:", "o": ["Product Backlog", "Incremento", "Sprint Backlog"], "porque": "Incremento é o resultado utilizável; Sprint Backlog é o plano da sprint."}
+  ],
+  "fgv-tjdft-2022-analista-dados-56": [
+    {"p": "Estimar com durações otimista, mais provável e pessimista é qual técnica?", "o": ["Estimativa de três pontos", "Estimativa análoga", "Estimativa bottom-up"], "porque": "Três cenários geram a duração esperada."}
+  ],
+  "fgv-tjdft-2022-analista-dados-57": [
+    {"p": "O Kanban estimula muitas tarefas simultâneas em andamento?", "o": ["Não, ele limita o WIP", "Sim, para ganhar velocidade", "Sim, dentro de ciclos fixos"], "porque": "Kanban visualiza o fluxo, limita WIP e expõe gargalos, sem ciclos fixos."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-32": [
+    {"p": "Não implementar funcionalidades extras não pedidas corresponde a qual princípio Lean?", "o": ["Eliminar desperdícios", "Otimizar o todo", "Adiar comprometimento"], "porque": "Funcionalidade não pedida é o maior desperdício em software."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-53": [
+    {"p": "No COBIT, qual objetivo trata de definir e cumprir acordos de nível de serviço?", "o": ["APO09 – Acordos de serviço gerenciados", "APO08 – Relacionamento", "APO05 – Portfólio"], "porque": "APO09 = Managed Service Agreements."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-53": [
+    {"p": "O sistema de governança do COBIT 2019 deve gerar valor para quem?", "o": ["Para as partes interessadas", "Apenas para a área de TI", "Apenas para os acionistas"], "porque": "Primeiro princípio: atender necessidades dos stakeholders e gerar valor com I&T."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-54": [
+    {"p": "Qual prática ITIL minimiza o impacto de interrupções não planejadas restaurando o serviço rápido?", "o": ["Gerenciamento de incidentes", "Gerenciamento de configuração", "Gerenciamento de riscos"], "porque": "Incidente = restaurar o serviço o mais rápido possível."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-52": [
+    {"p": "Qual prática ITIL define metas de serviço baseadas no negócio e monitora a entrega?", "o": ["Gerenciamento de nível de serviço", "Capacidade e desempenho", "Continuidade de serviço"], "porque": "Nível de serviço fixa metas claras de negócio e acompanha seu cumprimento."}
+  ],
+  "fgv-trt13-2022-analista-ti-45": [
+    {"p": "O COBIT 2019 prescreve ferramentas tecnológicas específicas?", "o": ["Não, define componentes de governança", "Sim, para desenvolvimento", "Sim, para infraestrutura"], "porque": "Define componentes para construir e manter governança e gestão de I&T; é adaptável."}
+  ],
+  "fgv-trt13-2022-analista-ti-46": [
+    {"p": "Qual prática ITIL fornece informações sobre os serviços disponíveis?", "o": ["Gestão do catálogo de serviços", "Gestão de portfólio", "Gestão de configuração"], "porque": "Catálogo informa serviços disponíveis; portfólio decide a combinação de investimentos."}
+  ],
+  "fgv-trt13-2022-analista-ti-55": [
+    {"p": "Qual evento Scrum inspeciona o resultado da sprint com os stakeholders?", "o": ["Sprint Review", "Sprint Retrospective", "Sprint Planning"], "porque": "Planning = trabalho da sprint; Retro = melhoria; Daily = 15 min; Review = resultado."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-49": [
+    {"p": "Qual o objetivo principal da gestão de incidentes?", "o": ["Restaurar o serviço normal o mais rápido possível", "Documentar falhas para análise posterior", "Verificar cumprimento do SLA"], "porque": "Escalar e classificar são atividades; o objetivo é restaurar rápido."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-50": [
+    {"p": "Dados não estruturados podem ser excluídos sem revisão contextual?", "o": ["Não, exige revisão legal e negocial", "Sim, sempre", "Sim, se forem antigos"], "porque": "Ciclo de vida dos dados exige revisão antes do descarte; metadados dão contexto."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-51": [
+    {"p": "Qual plano faz o diagnóstico de TI e embasa a justificativa das contratações?", "o": ["PDTI", "PETI", "Plano de negócios"], "porque": "PETI = estratégia e priorização; PDTI = diagnóstico, necessidades e plano de ações."},
+    {"p": "O PETI deve ser elaborado apenas pela área de TI?", "o": ["Não, deve envolver as áreas de negócio", "Sim, exclusivamente", "Sim, com aprovação do fornecedor"], "porque": "Alinhamento exige participação do negócio."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-61": [
+    {"p": "Comparado a Scrum e Kanban, o modelo cascata é:", "o": ["Menos adaptável a mudanças", "Mais adaptável a mudanças", "Baseado em fluxo contínuo"], "porque": "Cascata = fases sequenciais; Scrum = sprints; Kanban = fluxo contínuo com WIP."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-63": [
+    {"p": "Quando modelos sequenciais como cascata e V são indicados?", "o": ["Com requisitos bem definidos e estáveis", "Com requisitos incertos", "Quando há mudanças frequentes"], "porque": "Requisitos instáveis pedem métodos ágeis."},
+    {"p": "O Kanban de desenvolvimento tem origem em quê?", "o": ["Na manufatura Lean da Toyota", "No Manifesto Ágil", "No modelo cascata"], "porque": "Kanban veio do Sistema Toyota de Produção."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-64": [
+    {"p": "No Scrum, a soma dos itens concluídos, prontos e utilizáveis é o:", "o": ["Incremento", "Sprint Backlog", "Product Backlog"], "porque": "Incremento soma o concluído na sprint e nas anteriores; DoD é seu compromisso."}
+  ],
+  "fgv-tcepe-2025-analista-ti-49": [
+    {"p": "Qual decisão é típica de um comitê de governança de TI?", "o": ["Aprovar orçamento de contingência", "Diagnosticar causa raiz de falha", "Aplicar patches nos servidores"], "porque": "Governança decide e direciona; diagnosticar e corrigir é gestão/operação."}
+  ],
+  "fgv-tcepe-2025-analista-ti-51": [
+    {"p": "O PETI é um plano de nível estratégico ou tático?", "o": ["Estratégico, de longo prazo", "Tático-operacional", "Operacional diário"], "porque": "PETI dá diretrizes de longo prazo; o PDTI detalha a implementação."}
+  ],
+  "fgv-tcepe-2025-analista-ti-61": [
+    {"p": "O Kanban exige escopo completo definido antes de começar?", "o": ["Não, trabalha em fluxo contínuo", "Sim, como na cascata", "Sim, por sprint"], "porque": "Kanban limita WIP e puxa trabalho continuamente; escopo prévio é da cascata."}
+  ],
+  "fgv-tcepe-2025-analista-ti-63": [
+    {"p": "No Scrum, quem cria e comunica os itens do Product Backlog?", "o": ["Product Owner", "Scrum Master", "Stakeholders"], "porque": "PO cuida do backlog; o time define a capacidade e é autogerenciável."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-49": [
+    {"p": "Pela ISO/IEC 38500, o que faz o corpo dirigente na governança de TI?", "o": ["Avalia, dirige e monitora", "Planeja, constrói e executa", "Apenas verifica conformidade"], "porque": "Governança = avaliar, dirigir, monitorar; gestão = planejar, construir, executar."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-51": [
+    {"p": "No ITIL 4, SLAs devem incluir apenas métricas operacionais?", "o": ["Não, também experiência e resultados do usuário", "Sim, só métricas técnicas", "Sim, só disponibilidade"], "porque": "SLA moderno inclui metas de experiência e resultado, não só operacionais."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-61": [
+    {"p": "Em que evento Scrum time e stakeholders inspecionam o incremento e adaptam o Product Backlog?", "o": ["Sprint Review", "Sprint Retrospective", "Daily Scrum"], "porque": "Review = produto; Retrospectiva = processo e time."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-62": [
+    {"p": "Qual a duração máxima de uma sprint no Scrum?", "o": ["Um mês", "Duas semanas", "Três meses"], "porque": "Sprint de até um mês; Kanban usa fluxo contínuo com limite de WIP."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-82": [
+    {"p": "O alinhamento estratégico entre TI e negócio deve ser estático ou dinâmico?", "o": ["Dinâmico e contínuo", "Estático, fixado por dez anos", "Revisto só em auditorias"], "porque": "Alinhamento é mantido por instrumentos de gestão e acompanha mudanças."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-83": [
+    {"p": "No PMBOK 7, os domínios de desempenho são independentes entre si?", "o": ["Não, são interativos e interdependentes", "Sim, totalmente independentes", "Sim, executados em sequência"], "porque": "PMBOK 7: 8 domínios interativos e 12 princípios, como foco no valor."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-84": [
+    {"p": "Escopo bem compreendido e previsível indica qual abordagem de projeto?", "o": ["Preditiva", "Adaptativa", "Iterativa com feedback"], "porque": "Adaptativa serve a requisitos incertos, com iterações para feedback."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-85": [
+    {"p": "O ITIL exige plataforma ou ferramenta específica?", "o": ["Não, é adaptável a qualquer organização", "Sim, ferramenta certificada", "Sim, para grandes empresas"], "porque": "ITIL é conjunto de boas práticas, independente de ferramenta."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-86": [
+    {"p": "Quantas atividades tem a cadeia de valor de serviço do ITIL 4?", "o": ["Seis", "Quatro", "Cinco"], "porque": "Planejar, melhorar, engajar, desenho e transição, obter/construir, entregar e suportar."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-87": [
+    {"p": "O que significa a sigla EDM no COBIT 2019?", "o": ["Avaliar, Dirigir e Monitorar", "Monitorar, Avaliar e Analisar", "Construir, Adquirir e Implementar"], "porque": "EDM = governança; MEA e BAI são domínios de gestão."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-88": [
+    {"p": "Qual nível do CMMI foca melhoria contínua e inovação sobre base estável?", "o": ["Nível 5 – Otimização", "Nível 4 – Quantitativamente gerenciado", "Nível 3 – Definido"], "porque": "Nível 4 mede e controla; nível 5 melhora continuamente."}
+  ],
+  "fgv-tcees-2023-auditor-ti-64": [
+    {"p": "Processos imprevisíveis, pouco controlados e reativos caracterizam qual nível CMMI?", "o": ["Nível 1 – Inicial", "Nível 2 – Gerenciado", "Nível 3 – Definido"], "porque": "Inicial: atrasos e estouros frequentes; Definido: padrões da organização."}
+  ],
+  "fgv-tcees-2023-auditor-ti-69": [
+    {"p": "Qual artefato decompõe hierarquicamente todo o escopo em entregas e pacotes de trabalho?", "o": ["EAP (WBS)", "Estrutura analítica de recursos", "Matriz de rastreabilidade"], "porque": "EAR decompõe recursos; matriz de rastreabilidade liga requisitos a entregas."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-4": [
+    {"p": "Qual o objetivo da Sprint Retrospective?", "o": ["Definir melhorias no modo de trabalhar do time", "Inspecionar o incremento", "Planejar a próxima sprint"], "porque": "Retro olha pessoas, processos e ferramentas; Review olha o produto."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-5": [
+    {"p": "O que indica a Definition of Ready (DoR)?", "o": ["Que a história pode entrar na sprint", "Que a história está concluída", "Que o release pode ser lançado"], "porque": "DoR = pronto para começar; DoD = concluído."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-24": [
+    {"p": "Que benefício traz integrar práticas ágeis e lean ao ITIL 4?", "o": ["Reagir rápido a mudanças e feedback", "Garantir eliminação de todos os problemas", "Lucro imediato garantido"], "porque": "Desconfie de absolutos como \"garante tudo\" ou \"única forma\"."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-29": [
+    {"p": "Qual prática ITIL revisa os serviços para confirmar que atendem às necessidades atuais do negócio?", "o": ["Gerenciamento de nível de serviço", "Gerenciamento de disponibilidade", "Gestão do conhecimento"], "porque": "Revisões de serviço periódicas são parte da gestão de nível de serviço."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-30": [
+    {"p": "Como o ITIL 4 recomenda otimizar o atendimento de requisições de serviço?", "o": ["Padronizar e pré-aprovar requisições", "Não fixar tempos de cumprimento", "Limitar a automação"], "porque": "Requisições padronizadas, com políticas que dispensam aprovação adicional."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-31": [
+    {"p": "O modelo de desempenho do COBIT 2019 (CPM) se alinha a qual referência?", "o": ["CMMI", "ISO/IEC 15504", "TOGAF"], "porque": "COBIT 5 usava a ISO/IEC 15504; o COBIT 2019 adotou o CPM alinhado ao CMMI."}
+  ]
+}

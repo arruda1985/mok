@@ -1,0 +1,24 @@
+{
+  "reclassificar": {
+    "fgv-tcesc-2026-auditor-ti-82": {
+      "materia": "seguranca-informacao",
+      "topico": "fundamentos-seguranca",
+      "motivo": "O que se pergunta são os princípios da tríade (disponibilidade e integridade) segundo a ISO 27002. Backup e redundância só aparecem como contexto do enunciado. O tópico fundamentos-seguranca (CID) é o mais adequado."
+    }
+  },
+  "gabarito_suspeito": {},
+  "texto_com_problema": {
+    "fgv-sefmg-2023-auditor-ti-39": "O rodapé da página foi colado no fim da alternativa E: '... relativa à aceitação do mesmo. e  Tipo Branca – Página 9'. Basta remover ' e  Tipo Branca – Página 9'. A questão está anulada no gabarito definitivo (Tarde, tipo 1).",
+    "fgv-sefmg-2023-auditor-ti-40": "Falta o textoBase. As questões 37 a 41 da prova (Tarde, tipo 1) partem de um cenário comum: diagrama e configurações da empresa XPTO, com Servidor A (BD SQL 10.77.8.10/20), Servidor B (aplicações http/https publicadas na internet), Firewall A etc. O enunciado cita 'Servidor B' sem esse contexto. A questão continua resolvível sem ele. Há também espaço espúrio em 'mensagem =<script>', vindo da quebra de linha do PDF; o certo é 'mensagem=<script>'.",
+    "fgv-tcego-2024-analista-ti-79": "O comando final 'As afirmativas são, respectivamente,' ficou colado ao terceiro item V/F. No PDF ele é uma linha separada, depois dos três itens.",
+    "fgv-tcego-2024-analista-ti-75": "As duas colunas da questão de relacionar foram intercaladas: '( ) Hub / 1. Física / ( ) Roteador / 2. Enlace / ...'. O conteúdo está completo, mas convém separar a coluna de itens (Hub, Roteador, Switch, Ponte) da coluna de camadas (1. Física, 2. Enlace, 3. Rede)."
+  },
+  "teoria_corrigida": {
+    "seguranca-informacao/continuidade-backup": "Corrigida a nota sobre a STN 2024 q.6. O caderno oficial (cns104, tipo 1) traz mesmo '(E) referencial' e o gabarito definitivo é E, então não houve erro de transcrição. A nota agora explica que a FGV usou 'referencial' para o backup completo, que serve de base aos demais tipos, e que esse não é um nome usual.",
+    "seguranca-informacao/tratamento-incidentes": "Modelos de ETIR conferidos no texto da NC 05: 1 equipe de TI, 2 centralizado, 3 descentralizado, 4 combinado ou misto, além do Agente Responsável. Saiu o 'a confirmar' e a NC 05 entrou nas fontes. Lista de serviços da NC 08 (item 7.2) conferida no PDF do GSI. A expressão 'hardware ou software' vem do item 7.3.2.",
+    "seguranca-informacao/frameworks-seguranca": "CIS Controls v8.1 confirmado (jun/2024, alinhamento ao NIST CSF 2.0, nova função Govern). Saiu o 'a confirmar'.",
+    "seguranca-informacao/fundamentos-seguranca": "Removida a observação sobre classificação da TCE-SC q.82, que ficará obsoleta com a reclassificação proposta.",
+    "redes-computadores/voip": "Portas SIP 5060/5061 (RFC 3261) e componentes do H.323 (terminal, gateway, gatekeeper, MCU) confirmados. Saíram as marcações 'a confirmar' ou 'não verificado'."
+  },
+  "conferidas": 55
+}

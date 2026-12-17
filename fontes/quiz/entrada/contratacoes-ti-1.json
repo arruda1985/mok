@@ -1,0 +1,275 @@
+[
+ {
+  "id": "fgv-tcego-2024-analista-ti-95",
+  "topico": "contratacao-tic",
+  "regra": "Banca: especificação que só uma marca atende = inexigibilidade; cuidado: a lei veda preferência por marca no fornecedor exclusivo.",
+  "certa": "A banca entendeu que, se a especificação técnica justificada só é atendida por uma marca, a competição é inviável e cabe inexigibilidade. Porém o art. 74, §1º, da Lei 14.133/2021 veda preferência por marca específica, o que enfraquece o gabarito.",
+  "erradas": {
+   "A": "A banca considerou a competição inviável; concorrência com várias marcas contraria a premissa de marca única.",
+   "B": "Fornecedor exclusivo é hipótese de inexigibilidade (art. 74, I), não de dispensa.",
+   "D": "Contratação direta não depende de autorização judicial; é decisão administrativa motivada.",
+   "E": "Pregão pressupõe competição; com uma única marca possível, não haveria disputa real."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-97",
+  "topico": "contratacao-tic",
+  "regra": "Julgamento objetivo: a comissão confere certificações e amostras contra o que o EDITAL exige, nem mais nem menos.",
+  "certa": "Pelo princípio da vinculação ao edital e do julgamento objetivo, a comissão verifica a validade/relevância das certificações e se as amostras cumprem as especificações técnicas exigidas.",
+  "erradas": {
+   "A": "Cria critério fora do edital (normas internacionais) para descartar amostras que atendem ao edital.",
+   "B": "Documentação incompleta não pode ser ignorada; viola a isonomia e o edital.",
+   "C": "Amostra fora do prazo do edital descumpre exigência do edital; certificação não supre isso.",
+   "E": "Não se pode dispensar exigência do edital (amostras) por suposta superioridade tecnológica."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-98",
+  "topico": "gestao-contratos",
+  "regra": "Descumprimento de SLA: primeiro notificar formalmente o fornecedor para correção; nada de rescisão sumária ou glosa fora do contrato.",
+  "certa": "Diante de falha nos níveis de serviço, a administração deve notificar formalmente o fornecedor, exigindo verificação técnica e os ajustes necessários, garantindo contraditório antes de sanções.",
+  "erradas": {
+   "B": "Rescisão sem aviso formal viola o contraditório e a ampla defesa.",
+   "C": "SLA contratual é obrigatório, não mera diretriz.",
+   "D": "Aguardar a renovação é omissão; a fiscalização deve agir durante a execução.",
+   "E": "Redução de pagamento deve seguir o que o contrato prevê; \"independente do contrato\" está errado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-99",
+  "topico": "gestao-contratos",
+  "regra": "Produto fora da especificação = exigir correção sem custo, com base no contrato/SLA; não aceitar nem perdoar.",
+  "certa": "Como o contrato tem SLA com penalidade e condições de aceite, a empresa deve exigir a revisão do produto sem custos adicionais, protegendo seus interesses e o funcionamento do software.",
+  "erradas": {
+   "A": "Dispensar penalidades por \"esforço\" da contratada viola o contrato e o interesse público.",
+   "C": "Aditivo não é unilateral nem serve para premiar esforço; a contratada é que deve corrigir.",
+   "D": "Aceitar produto que não atende às especificações desrespeita as condições de aceite.",
+   "E": "Rescisão imediata com penalidade máxima é desproporcional; primeiro exige-se a correção."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-100",
+  "topico": "gestao-contratos",
+  "regra": "Fiscal acompanha, registra e notifica irregularidades; quem aplica sanção é a autoridade competente.",
+  "certa": "O fiscal acompanha a execução, registra ocorrências e comunica irregularidades à autoridade competente para que esta tome as providências (inclusive sanções).",
+  "erradas": {
+   "A": "O fiscal representa a Administração, não a contratada; quem representa a contratada é o preposto.",
+   "B": "Aplicar sanções é competência da autoridade competente, não do fiscal.",
+   "C": "O fiscal acompanha toda a execução, não só o recebimento final.",
+   "E": "Elaborar/aplicar sanções não é papel do fiscal; ele só relata as irregularidades."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-39",
+  "topico": "contratacao-tic",
+  "regra": "IN SGD 94/2022: ETP é obrigatório no planejamento; vedados subordinação, indicação de pessoas, exclusividade autodeclarada e pagamento por reembolso de salários.",
+  "certa": "A elaboração do Estudo Técnico Preliminar faz parte da fase de planejamento e serve para definir as necessidades de negócio e tecnológicas da contratação.",
+  "erradas": {
+   "A": "É vedado criar vínculo de subordinação com empregado da contratada.",
+   "B": "É vedado indicar pessoas nominadas para executar o objeto.",
+   "C": "É vedado aceitar declaração de exclusividade emitida pela própria empresa interessada.",
+   "E": "É vedado pagar mediante exclusivo reembolso de salários; paga-se por resultado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-31",
+  "topico": "contratacao-tic",
+  "regra": "IN 94: contratação alinhada ao PDTIC e em 3 fases (planejamento, seleção, gestão); audiência pública NÃO é obrigatória para todas.",
+  "certa": "I e II estão corretas: a contratação deve estar alinhada ao PDTIC e seguir as fases de Planejamento, Seleção do Fornecedor e Gestão do Contrato.",
+  "erradas": {
+   "A": "Omite a II, que também está correta (três fases da contratação).",
+   "B": "Omite a I, que também está correta (alinhamento ao PDTIC).",
+   "C": "A III é falsa: a IN 94 não exige audiência pública para toda contratação de TIC.",
+   "E": "Inclui a III, que é falsa (audiência pública não é obrigatória para todas)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-32",
+  "topico": "contratacao-tic",
+  "regra": "Documento inicial que define necessidade/interesse público e embasa o Termo de Referência = Estudo Técnico Preliminar (ETP).",
+  "certa": "O ETP é o primeiro documento do planejamento: caracteriza o interesse público, identifica a melhor solução e serve de base para o Termo de Referência.",
+  "erradas": {
+   "A": "\"Plano de Necessidades de TIC\" não é o nome do documento previsto na norma.",
+   "B": "O PDTIC é instrumento de planejamento de TI do órgão, não o estudo de uma contratação específica.",
+   "C": "\"Estudo de Viabilidade Técnica e Econômica\" não é o nome usado; o correto é ETP.",
+   "E": "Análise de riscos é outro artefato (Mapa de Riscos), não a base do Termo de Referência."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-33",
+  "topico": "contratacao-tic",
+  "regra": "Nuvem na IN 94: seguir normas de segurança do GSI/PR; não há restrição a fornecedor nacional nem dispensa de avaliação técnica.",
+  "certa": "Só a II está correta: as contratações de nuvem do SISP devem observar as normas de segurança da informação do GSI/PR.",
+  "erradas": {
+   "A": "A I é falsa: não há restrição a fornecedores nacionais.",
+   "C": "A III é falsa: a preferência por nuvem exige avaliação técnica que justifique outras formas.",
+   "D": "Inclui a I, que é falsa (não há restrição a fornecedor nacional).",
+   "E": "I e III são falsas; só a II está correta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-34",
+  "topico": "gestao-contratos",
+  "regra": "Preposto = representante da contratada; Fiscal Técnico = área de TIC; Fiscal Requisitante = área de negócio; Gestor não precisa ser de TI.",
+  "certa": "Só a II está correta: o preposto representa a contratada e é o interlocutor principal junto à contratante.",
+  "erradas": {
+   "A": "A I é falsa: o Gestor do Contrato não precisa ser obrigatoriamente servidor da área de TI.",
+   "C": "A III descreve o Fiscal Requisitante, não o Fiscal Técnico (que é da área de TIC).",
+   "D": "Inclui a III, que troca Fiscal Técnico por Fiscal Requisitante.",
+   "E": "I e III são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-35",
+  "topico": "contratacao-tic",
+  "regra": "Para a IN 94 (gabarito): nuvem e IoT são recursos de TIC; VoIP e CFTV não são.",
+  "certa": "Segundo o gabarito, computação em nuvem e dispositivos IoT são recursos de TIC; VoIP (telefonia) e CFTV ficam fora dessa categoria: S – N – N – S.",
+  "erradas": {
+   "A": "Marca VoIP como recurso de TIC; pela banca, VoIP não é.",
+   "C": "Marca IoT como não-TIC; pela banca, dispositivos IoT são recursos de TIC.",
+   "D": "Inverte nuvem (é TIC), VoIP e CFTV (não são) e IoT (é).",
+   "E": "Nega nuvem e considera CFTV como TIC, ambos errados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-78",
+  "topico": "contratacao-tic",
+  "regra": "Inidoneidade = todos os entes federativos; impedimento = só o ente sancionador (até 3 anos).",
+  "certa": "A sanção que alcança toda a Administração direta e indireta de todos os entes é a declaração de inidoneidade (Lei 14.133, art. 156, §5º). Obs.: o prazo legal dela é de 3 a 6 anos.",
+  "erradas": {
+   "A": "Advertência é a sanção mais leve e não impede licitar ou contratar.",
+   "B": "Multa é sanção pecuniária, sem efeito impeditivo.",
+   "C": "Impedimento vale só no âmbito do ente federativo que aplicou, por até 3 anos.",
+   "E": "Suspensão temporária era da Lei 8.666/93; não existe na Lei 14.133."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-39",
+  "topico": "contratacao-tic",
+  "regra": "IN 4/2010: TR traz justificativa e cronograma físico-financeiro; vedado interferir em pessoal da contratada ou reembolsar despesas dela.",
+  "certa": "O termo de referência deve conter, entre outros, a justificativa da contratação e o cronograma físico-financeiro, o que é permitido e exigido pela IN 4/2010.",
+  "erradas": {
+   "A": "É vedado prever em edital a remuneração dos funcionários da contratada.",
+   "B": "É vedado reembolsar despesas que são de responsabilidade da contratada.",
+   "C": "É vedado indicar pessoas para o quadro da contratada.",
+   "E": "É vedado exigir funcionários certificados no quadro antes da contratação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-53",
+  "topico": "contratacao-tic",
+  "regra": "Para a banca, contratação de TIC adequada exige monitoramento por indicadores de desempenho (KPIs); desconfie de \"exclusivamente\", \"sem licitação\".",
+  "certa": "A banca considerou obrigatório o uso de indicadores de desempenho para monitorar a contratação. Atenção: a IN SEGES/ME 65/2021 trata, na verdade, de pesquisa de preços, não de contratações de TIC; a premissa do enunciado é imprecisa.",
+  "erradas": {
+   "A": "Não há exigência de usar exclusivamente software de código aberto.",
+   "B": "Não existe obrigação de consultar fornecedores internacionais.",
+   "D": "Contratar fornecedores locais sem licitação violaria a isonomia e a lei.",
+   "E": "Não há regra de usar uma única modalidade para todos os serviços."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-46",
+  "topico": "gestao-contratos",
+  "regra": "TCU: capacitação de fiscais é responsabilidade de quem designa; estimativa de volume deve ser justificada; distribuição aleatória obrigatória é falsa.",
+  "certa": "I (V): quem designa servidor não capacitado responde pelo risco. II (F): não há obrigação de sorteio que gere desequilíbrio. III (V): a quantidade deve ser motivada, pois define o porte das licitantes. Logo V – F – V.",
+  "erradas": {
+   "B": "Marca a II como verdadeira; distribuição aleatória obrigatória e desbalanceada não é exigida, e a III é verdadeira.",
+   "C": "Marca a I como falsa; o TCU atribui o risco de designar não capacitados às autoridades que designam.",
+   "D": "Inverte tudo: I e III são verdadeiras e a II é falsa.",
+   "E": "I e III são verdadeiras."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-48",
+  "topico": "gestao-contratos",
+  "regra": "UST só é válida com critérios objetivos (catálogo, complexidade, aceite); pagar por horas/disponibilidade sem vínculo a entregas viola os critérios.",
+  "certa": "Sem métrica objetiva, sem catálogo e sem vínculo entre demanda, aceite e pagamento (valores constantes independentemente das entregas), a sistemática não atende aos critérios de mensurabilidade e rastreabilidade.",
+  "erradas": {
+   "A": "A UST não é vedada; o problema é a falta de critérios objetivos na sua definição.",
+   "B": "Horas e disponibilidade não comprovam entregas; remunerar assim contraria o pagamento por resultado.",
+   "C": "Estar dentro do valor estimado não supre a falta de medição e de vínculo com o serviço prestado.",
+   "E": "A falha existe independentemente de ultrapassar o valor global; falta mensuração e rastreabilidade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-52",
+  "topico": "contratacao-tic",
+  "regra": "Tamanho funcional independente de tecnologia = Pontos de Função; catálogo de serviços = UST; equipe disponível com SLA = posto com níveis de serviço.",
+  "certa": "X mede funcionalidades percebidas pelo usuário, independente da linguagem (Pontos de Função); Y usa catálogo com complexidade e esforço (UST); Z tem equipe permanente remunerada por indicadores (posto de trabalho com níveis de serviço).",
+  "erradas": {
+   "B": "Troca Y e Z: catálogo de serviços é UST e equipe permanente com SLA é posto de trabalho.",
+   "C": "Inverte X e Z: medição funcional é Pontos de Função, não posto de trabalho.",
+   "D": "Troca X e Y: medição funcional é PF e catálogo de serviços é UST.",
+   "E": "Embaralha os três modelos; nenhum casa com seu contrato."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-56",
+  "topico": "contratacao-tic",
+  "regra": "Lei 14.133: serviço comum (padrões objetivos por especificação usual de mercado) = pregão; critério menor preço OU maior desconto.",
+  "certa": "Se os padrões de desempenho e qualidade podem ser objetivamente definidos no edital por especificações usuais de mercado, o objeto é comum e a modalidade obrigatória é o pregão.",
+  "erradas": {
+   "A": "Pregão admite menor preço ou maior desconto; \"necessariamente menor preço\" está errado.",
+   "B": "Não há previsão legal exigindo concorrência para todo serviço de TI; comum vai para pregão.",
+   "D": "Contratação semi-integrada é regime de obras e serviços de engenharia, não de TI.",
+   "E": "A Lei 14.133 admite contratar mais de uma empresa para o mesmo serviço, se não houver prejuízo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-57",
+  "topico": "contratacao-tic",
+  "regra": "IN SGD/ME 1/2019: é vedado contratar mais de uma solução de TIC em um único contrato.",
+  "certa": "O edital pretende reunir soluções distintas (PAD, processos fiscais, folha) num único objeto; a IN 1/2019 veda contratar mais de uma solução de TIC em um único contrato.",
+  "erradas": {
+   "A": "Para TIC, o instrumento usado é justamente o Termo de Referência; não há vedação a ele.",
+   "B": "Não há regra que imponha diálogo competitivo para soluções de TIC.",
+   "C": "É vedado exigir funcionários certificados no quadro antes da contratação.",
+   "D": "É vedado à Administração fixar a remuneração dos funcionários da contratada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-58",
+  "topico": "contratacao-tic",
+  "regra": "IN 1/2019 (riscos): na seleção do fornecedor, o Integrante Administrativo, apoiado pelo Técnico e Requisitante, atualiza o Mapa de Riscos.",
+  "certa": "A IN 1/2019 atribui ao Integrante Administrativo, com apoio dos Integrantes Técnico e Requisitante, o gerenciamento dos riscos e a atualização do Mapa de Gerenciamento de Riscos na fase de Seleção do Fornecedor.",
+  "erradas": {
+   "A": "O Tribunal de Contas não participa nem faz \"análise final\" do risco; é atividade do próprio órgão.",
+   "C": "Na gestão do contrato, quem atualiza o mapa é o Gestor do Contrato, não o Secretário.",
+   "D": "Não há exigência de juntar o mapa mensalmente; ele é atualizado em marcos definidos.",
+   "E": "O foco é o risco da contratação, não a exposição do administrador; e não se fala em projeto básico."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-59",
+  "topico": "gestao-contratos",
+  "regra": "Lei 8.666: contratado mantém preposto aceito pela Administração; corrige vícios de materiais às suas custas; responde por dano com culpa ou dolo.",
+  "certa": "O art. 68 da Lei 8.666/93 exige que o contratado mantenha preposto, aceito pela Administração, no local da obra ou serviço, para representá-lo na execução.",
+  "erradas": {
+   "B": "Correção de vícios por materiais é às expensas do contratado (art. 69), sem revisão de valores.",
+   "C": "O art. 70 exige culpa ou dolo; a responsabilidade não é independente disso.",
+   "D": "Vício corrigível não impõe rescisão imediata, nem revogação do edital já executado.",
+   "E": "A diligência do preposto não exclui nem reduz a responsabilidade do contratado (art. 70)."
+  },
+  "discutivel": false
+ }
+]

@@ -1,0 +1,33 @@
+{
+  "reclassificar": {
+    "fgv-sefmg-2023-auditor-ti-28": {
+      "materia": "bancos-dados",
+      "topico": "sql",
+      "motivo": "Questão sobre subconsultas (single/multiple-row, aninhadas, correlacionadas) no Oracle; é SQL, não modelagem/normalização."
+    }
+  },
+  "gabarito_suspeito": {},
+  "texto_com_problema": {
+    "fgv-sefmg-2023-auditor-ti-26": "Lixo de cabeçalho/rodapé no fim da alternativa E: 'Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde'.",
+    "fgv-sefmg-2023-auditor-ti-28": "Lixo de rodapé na alternativa E: 'e \\uf020 Tipo Branca – Página 6' (o texto correto é só 'IV, apenas.').",
+    "fgv-sefmg-2023-auditor-ti-30": "Lixo de rodapé/cabeçalho na alternativa E: 'Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde Infraestrutura Tecnológica'.",
+    "fgv-sefmg-2023-auditor-ti-8": "Lixo de rodapé no fim da alternativa E: 'Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde'.",
+    "fgv-sefmg-2023-auditor-ti-10": "Lixo de rodapé no fim da alternativa E: 'e  Tipo Branca – Página 3'.",
+    "fgv-sefmg-2023-auditor-ti-11": "Enunciado cita 'como mostra a figura a seguir', mas a figura (fases batching/processing) não está na base. Questão anulada.",
+    "fgv-sefmg-2023-auditor-ti-12": "Lixo de rodapé no fim da alternativa E: 'Auditor Fiscal da Receita Estadual (Tecnologia da Informação) – Tarde'.",
+    "fgv-sefmg-2023-auditor-ti-15": "Lixo de rodapé no fim da alternativa E: 'e  Tipo Branca – Página 4'.",
+    "fgv-tcesc-2026-auditor-ti-99": "Lixo de cabeçalho no fim da alternativa E: 'AUDITOR FISCAL DE CONTROLE EXTERNO CIÊNCIAS DA COMPUTAÇÃO - DE COMPUTAÇÃO E ENGENHARIA DE SOFTWARE'.",
+    "fgv-sefmg-2023-auditor-ti-14": "Leve: o código (3 linhas) e o comando 'Em relação ao código pyspark acima...' ficaram colados na mesma linha; falta quebra de linha antes do comando.",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-39": "Leve: o comando 'Em relação a essas alternativas, é correto afirmar que' ficou colado no fim do item III.",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-69": "Leve: 'Estão corretas as afirmativas' ficou colado ao fim do item 5 (o mesmo acontece em fgv-stn-2024-auditor-ti-operacao-infraestrutura-49).",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-2": "Leve: 'As afirmativas são, respectivamente,' ficou colado à 4ª afirmativa (o mesmo em -8 e -11)."
+  },
+  "teoria_corrigida": {
+    "bancos-dados/sql": "Q70 TCE-GO: removida a afirmação sem base de que 'DADO_PARTE'/'USR_00101' seriam erros propositais; nota sobre o REVOKE emitido por superusuário/dependência (CASCADE).",
+    "ciencia-dados/aprendizado-maquina": "Q63 STN (K-means): explicado que a partição ótima não está entre as opções; E é a de menor inércia entre as alternativas e é ponto fixo do algoritmo.",
+    "ciencia-dados/big-data": "Micro-batch: frase confusa sobre a sobreposição de fases reescrita, com a fonte da banca marcada 'a confirmar'. Q55 Cebraspe: incluídos o gabarito preliminar (C) e a justificativa oficial da anulação.",
+    "ciencia-dados/qualidade-dados": "Definições de consistência e timeliness confirmadas no Government Data Quality Framework (DAMA UK), sem mais 'a confirmar'. Q56: incluídos o gabarito preliminar e a justificativa oficial.",
+    "ciencia-dados/governanca-etica-ia": "AI Act atualizado: Digital Omnibus (Reg. UE 2026/1744, JO 24/07/2026) adiou alto risco para 02/12/2027 (Anexo III) e 02/08/2028 (Anexo I). PL 2338/2023: aprovado no Senado em dez/2024, na Câmara; situação atual 'a confirmar'. Fontes adicionadas."
+  },
+  "conferidas": 84
+}

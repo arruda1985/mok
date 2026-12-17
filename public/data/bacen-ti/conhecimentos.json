@@ -1,0 +1,739 @@
+{
+  "edital": {
+    "versao": "bcb-2024-referencia",
+    "status": "provisorio",
+    "fonte": "Edital nº 1 – BCB/2024 (Cebraspe), atualizado até a retificação nº 4. Usado como base até sair o edital da FGV.",
+    "arquivoOriginal": "fontes/bcb24-cebraspe/pdf/ED_1_BCB_23_ABERTURA_ATUALIZADO_RET_4.PDF"
+  },
+  "cargos": [
+    {
+      "id": "analista-ti",
+      "nome": "Analista — Tecnologia da Informação"
+    },
+    {
+      "id": "auditor",
+      "nome": "Auditor (a definir)"
+    }
+  ],
+  "conhecimentos": [
+    {
+      "id": "basicos",
+      "nome": "Conhecimentos Básicos",
+      "cargos": [
+        "analista-ti",
+        "auditor"
+      ],
+      "materias": [
+        {
+          "id": "lingua-portuguesa",
+          "nome": "Língua Portuguesa",
+          "itensNaProva": 25,
+          "topicos": [
+            {
+              "id": "interpretacao-textos",
+              "nome": "Compreensão e interpretação de textos"
+            },
+            {
+              "id": "tipos-generos-textuais",
+              "nome": "Tipos e gêneros textuais"
+            },
+            {
+              "id": "ortografia",
+              "nome": "Ortografia oficial"
+            },
+            {
+              "id": "coesao-textual",
+              "nome": "Mecanismos de coesão textual"
+            },
+            {
+              "id": "morfossintaxe",
+              "nome": "Estrutura morfossintática do período"
+            },
+            {
+              "id": "reescrita",
+              "nome": "Reescrita de frases e parágrafos"
+            },
+            {
+              "id": "semantica",
+              "nome": "Semântica: significação das palavras e expressões (polissemia, parônimos, sentido figurado)"
+            },
+            {
+              "id": "relacoes-logico-semanticas",
+              "nome": "Relações lógico-semânticas e conectivos (causa, conclusão, alternância…)"
+            },
+            {
+              "id": "crase",
+              "nome": "Crase (acento grave)"
+            },
+            {
+              "id": "morfologia",
+              "nome": "Morfologia: classes, valores e formação de palavras (adjetivo, preposição, particípio, siglas)"
+            },
+            {
+              "id": "regencia-concordancia-pronomes",
+              "nome": "Regência, concordância e emprego de pronomes"
+            },
+            {
+              "id": "variacao-linguistica",
+              "nome": "Variação linguística, adequação e vícios de linguagem"
+            }
+          ]
+        },
+        {
+          "id": "logica-estatistica",
+          "nome": "Noções de Lógica e Estatística",
+          "itensNaProva": 10,
+          "topicos": [
+            {
+              "id": "raciocinio-logico",
+              "nome": "Raciocínio lógico e lógica proposicional"
+            },
+            {
+              "id": "estatistica-descritiva",
+              "nome": "Noções de estatística: posição e dispersão"
+            },
+            {
+              "id": "probabilidade",
+              "nome": "Probabilidade, variável aleatória e distribuições"
+            },
+            {
+              "id": "matematica-basica",
+              "nome": "Matemática básica: aritmética, porcentagem, proporção e geometria"
+            },
+            {
+              "id": "analise-combinatoria",
+              "nome": "Análise combinatória: princípio fundamental, permutações e combinações"
+            },
+            {
+              "id": "inferencia-regressao",
+              "nome": "Inferência estatística (intervalos, testes) e regressão linear"
+            }
+          ]
+        },
+        {
+          "id": "direito-administrativo",
+          "nome": "Direito Administrativo",
+          "itensNaProva": 5,
+          "topicos": [
+            {
+              "id": "principios-administracao",
+              "nome": "Administração pública: princípios, direta e indireta"
+            },
+            {
+              "id": "poderes-administrativos",
+              "nome": "Poderes administrativos"
+            },
+            {
+              "id": "organizacao-administrativa",
+              "nome": "Organização administrativa brasileira"
+            },
+            {
+              "id": "ato-administrativo",
+              "nome": "Ato administrativo"
+            },
+            {
+              "id": "servidores-8112",
+              "nome": "Servidores públicos e Lei 8.112/1990"
+            },
+            {
+              "id": "improbidade",
+              "nome": "Improbidade administrativa"
+            },
+            {
+              "id": "etica-conduta",
+              "nome": "Código de Ética (Decreto 1.171/1994) e Conduta da Alta Administração"
+            },
+            {
+              "id": "conflito-interesses",
+              "nome": "Lei 12.813/2013 — conflito de interesses"
+            },
+            {
+              "id": "lai",
+              "nome": "Lei 12.527/2011 — Acesso à Informação"
+            },
+            {
+              "id": "lgpd",
+              "nome": "Lei 13.709/2018 — LGPD"
+            },
+            {
+              "id": "licitacoes-contratos",
+              "nome": "Licitações e contratos administrativos (Lei 14.133/2021)"
+            },
+            {
+              "id": "anticorrupcao",
+              "nome": "Lei Anticorrupção (Lei 12.846/2013)"
+            },
+            {
+              "id": "servicos-publicos",
+              "nome": "Serviços públicos, concessões e direitos do usuário (Leis 8.987/1995 e 13.460/2017)"
+            },
+            {
+              "id": "responsabilidade-civil-estado",
+              "nome": "Responsabilidade civil do Estado"
+            },
+            {
+              "id": "controle-administracao",
+              "nome": "Controle da Administração Pública (controle externo, LINDB e consensualidade)"
+            },
+            {
+              "id": "processo-administrativo",
+              "nome": "Processo administrativo federal (Lei 9.784/1999)"
+            },
+            {
+              "id": "bens-intervencao",
+              "nome": "Bens públicos e intervenção do Estado na propriedade"
+            }
+          ]
+        },
+        {
+          "id": "micro-macroeconomia",
+          "nome": "Fundamentos de Macroeconomia e Microeconomia",
+          "itensNaProva": 10,
+          "topicos": [
+            {
+              "id": "macro-contas-nacionais",
+              "nome": "Contas nacionais"
+            },
+            {
+              "id": "macro-agregados-monetarios",
+              "nome": "Agregados monetários e multiplicador"
+            },
+            {
+              "id": "macro-balanco-pagamentos",
+              "nome": "Balanço de pagamentos"
+            },
+            {
+              "id": "micro-estrutura-mercado",
+              "nome": "Estrutura de mercado"
+            },
+            {
+              "id": "micro-oferta-demanda",
+              "nome": "Oferta e demanda; elasticidade"
+            },
+            {
+              "id": "micro-consumidor",
+              "nome": "Curvas de indiferença, restrição orçamentária, equilíbrio do consumidor"
+            },
+            {
+              "id": "fundamentos-economia",
+              "nome": "Conceitos fundamentais: escassez, custo de oportunidade, FPP, economia positiva e normativa"
+            },
+            {
+              "id": "micro-producao-custos",
+              "nome": "Teoria da produção e dos custos"
+            },
+            {
+              "id": "micro-falhas-mercado",
+              "nome": "Falhas de mercado: externalidades, bens públicos e informação assimétrica"
+            },
+            {
+              "id": "micro-equilibrio-geral-bem-estar",
+              "nome": "Equilíbrio geral e teoremas do bem-estar"
+            },
+            {
+              "id": "micro-incerteza-jogos",
+              "nome": "Escolha sob incerteza e teoria dos jogos"
+            },
+            {
+              "id": "macro-modelo-keynesiano",
+              "nome": "Modelo keynesiano, multiplicador e IS-LM"
+            },
+            {
+              "id": "macro-politica-fiscal",
+              "nome": "Política fiscal e resultados fiscais"
+            },
+            {
+              "id": "macro-inflacao-desemprego",
+              "nome": "Inflação, desemprego, Curva de Phillips e metas de inflação"
+            },
+            {
+              "id": "macro-crescimento",
+              "nome": "Crescimento econômico (Harrod-Domar e Solow)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos-ti",
+      "nome": "Conhecimentos Específicos — TI",
+      "cargos": [
+        "analista-ti"
+      ],
+      "materias": [
+        {
+          "id": "ciencia-dados",
+          "nome": "Ciência de Dados",
+          "itensNaProva": 14,
+          "topicos": [
+            {
+              "id": "aprendizado-maquina",
+              "nome": "Aprendizado de máquina"
+            },
+            {
+              "id": "deep-learning",
+              "nome": "Deep learning e redes neurais"
+            },
+            {
+              "id": "pln",
+              "nome": "Processamento de linguagem natural"
+            },
+            {
+              "id": "big-data",
+              "nome": "Big data"
+            },
+            {
+              "id": "qualidade-dados",
+              "nome": "Qualidade de dados"
+            },
+            {
+              "id": "tipos-aprendizado",
+              "nome": "Tipos de aprendizado (supervisionado, não supervisionado, por reforço, por transferência)"
+            },
+            {
+              "id": "llm-ia-generativa",
+              "nome": "LLM e IA generativa"
+            },
+            {
+              "id": "mlops",
+              "nome": "MLOps"
+            },
+            {
+              "id": "governanca-etica-ia",
+              "nome": "Governança e ética na IA"
+            },
+            {
+              "id": "ferramentas-python",
+              "nome": "Python para ciência de dados"
+            }
+          ]
+        },
+        {
+          "id": "seguranca-informacao",
+          "nome": "Segurança da Informação",
+          "itensNaProva": 7,
+          "topicos": [
+            {
+              "id": "iam-sso-saml-oauth",
+              "nome": "Gestão de identidades e acesso: SSO, SAML, OAuth2, OpenID Connect"
+            },
+            {
+              "id": "privacidade-por-padrao",
+              "nome": "Privacidade e segurança por padrão"
+            },
+            {
+              "id": "ataques-vulnerabilidades",
+              "nome": "Ataques e vulnerabilidades"
+            },
+            {
+              "id": "seguranca-web",
+              "nome": "Controles e testes de segurança para aplicações web e web services"
+            },
+            {
+              "id": "mfa",
+              "nome": "Múltiplos fatores de autenticação"
+            },
+            {
+              "id": "solucoes-seguranca",
+              "nome": "Firewall, IDS, IPS, SIEM, proxy, IAM, PAM, antivírus, antispam"
+            },
+            {
+              "id": "frameworks-seguranca",
+              "nome": "MITRE ATT&CK, CIS Controls, NIST CSF"
+            },
+            {
+              "id": "tratamento-incidentes",
+              "nome": "Tratamento de incidentes cibernéticos"
+            },
+            {
+              "id": "criptografia-certificacao",
+              "nome": "Assinatura/certificação digital e criptografia"
+            },
+            {
+              "id": "seguranca-nuvem-conteineres",
+              "nome": "Segurança em nuvens e contêineres"
+            },
+            {
+              "id": "seguranca-redes",
+              "nome": "Segurança de redes: IPSec, Wi-Fi (WEP/WPA), firewall"
+            },
+            {
+              "id": "fundamentos-seguranca",
+              "nome": "Fundamentos: CID, ameaças, hardening"
+            },
+            {
+              "id": "gestao-riscos",
+              "nome": "Gestão de riscos (ISO 27005, NC 04 GSI)"
+            },
+            {
+              "id": "politica-normas-gsi",
+              "nome": "POSIC e normas complementares do GSI/PR"
+            },
+            {
+              "id": "continuidade-backup",
+              "nome": "Continuidade, backup, RPO/RTO e redundância"
+            },
+            {
+              "id": "forense-auditoria-ti",
+              "nome": "Forense digital e auditoria de TI"
+            },
+            {
+              "id": "iso-27001-27002",
+              "nome": "ABNT NBR ISO/IEC 27001 e 27002: SGSI e controles"
+            }
+          ]
+        },
+        {
+          "id": "engenharia-software",
+          "nome": "Engenharia de Software",
+          "itensNaProva": 24,
+          "topicos": [
+            {
+              "id": "arquitetura-web",
+              "nome": "Arquitetura de sistemas web: HTTP, gRPC, WebSockets, TLS, cache, DNS, balanceamento"
+            },
+            {
+              "id": "devops-cicd",
+              "nome": "DevOps, DevSecOps, CI/CD"
+            },
+            {
+              "id": "desenvolvimento-seguro",
+              "nome": "Técnicas de desenvolvimento seguro"
+            },
+            {
+              "id": "testes-software",
+              "nome": "Testes: unitários, integração, TDD, BDD"
+            },
+            {
+              "id": "arquiteturas",
+              "nome": "Arquiteturas: camadas, microsserviços, eventos, serverless"
+            },
+            {
+              "id": "ux-ui",
+              "nome": "UX e UI design"
+            },
+            {
+              "id": "programacao-assincrona",
+              "nome": "Programação assíncrona"
+            },
+            {
+              "id": "rest-graphql",
+              "nome": "RESTful e GraphQL"
+            },
+            {
+              "id": "web-services",
+              "nome": "Web services"
+            },
+            {
+              "id": "padroes-gof-grasp",
+              "nome": "Padrões GoF e GRASP"
+            },
+            {
+              "id": "git",
+              "nome": "Git"
+            },
+            {
+              "id": "python-java",
+              "nome": "Python e Java"
+            },
+            {
+              "id": "transacoes-distribuidas",
+              "nome": "Transações distribuídas"
+            },
+            {
+              "id": "dlt",
+              "nome": "Distributed Ledger Technology"
+            },
+            {
+              "id": "uml",
+              "nome": "UML"
+            },
+            {
+              "id": "programacao-fundamentos",
+              "nome": "Fundamentos de programação"
+            },
+            {
+              "id": "frameworks-front-end",
+              "nome": "Frameworks front-end (React, Bootstrap)"
+            },
+            {
+              "id": "metricas-pontos-funcao",
+              "nome": "Métricas de software: pontos de função"
+            },
+            {
+              "id": "processos-desenvolvimento",
+              "nome": "Processos e ciclo de vida de desenvolvimento de software: modelos cascata, iterativo e espiral, métodos ágeis (Manifesto Ágil, XP)"
+            },
+            {
+              "id": "cmmi-mpsbr",
+              "nome": "Qualidade de processo de software: CMMI e MPS.BR"
+            }
+          ]
+        },
+        {
+          "id": "infraestrutura-ti",
+          "nome": "Infraestrutura em TI",
+          "itensNaProva": 17,
+          "topicos": [
+            {
+              "id": "iac-automacao",
+              "nome": "Infraestrutura como código e automação"
+            },
+            {
+              "id": "docker-kubernetes",
+              "nome": "Docker e Kubernetes"
+            },
+            {
+              "id": "windows-server-servicos",
+              "nome": "Serviços de rede Windows Server: DNS, DHCP, Radius, AD"
+            },
+            {
+              "id": "observabilidade",
+              "nome": "Monitoração e observabilidade (Nagios, Prometheus, Grafana, Elastic, APM)"
+            },
+            {
+              "id": "protocolos-aplicacao",
+              "nome": "Protocolos de aplicação: SMTP, HTTP(S), TLS, LDAP, NFS, SMB"
+            },
+            {
+              "id": "tolerancia-falhas",
+              "nome": "Tolerância a falhas e continuidade"
+            },
+            {
+              "id": "nuvem-iaas-paas-saas",
+              "nome": "Serviços de nuvem IaaS/PaaS/SaaS"
+            },
+            {
+              "id": "virtualizacao",
+              "nome": "Virtualização"
+            },
+            {
+              "id": "so-windows-linux",
+              "nome": "Sistemas operacionais Windows Server e Linux"
+            },
+            {
+              "id": "redes-lan-wan-sdn",
+              "nome": "LAN, WAN e SDN"
+            },
+            {
+              "id": "puppet-ansible",
+              "nome": "Orquestração: Puppet e Ansible"
+            },
+            {
+              "id": "sistemas-operacionais-arquitetura",
+              "nome": "Fundamentos de sistemas operacionais e arquitetura de computadores (processos, memória, E/S)"
+            },
+            {
+              "id": "storage-das-nas-san",
+              "nome": "Armazenamento: DAS, NAS, SAN e storage definido por software"
+            }
+          ]
+        },
+        {
+          "id": "bancos-dados",
+          "nome": "Bancos de Dados",
+          "itensNaProva": 4,
+          "topicos": [
+            {
+              "id": "sgbd-sql-nosql",
+              "nome": "SGBDs SQL e NoSQL"
+            },
+            {
+              "id": "modelagem-dados",
+              "nome": "Modelagem: relacional, multidimensional, NoSQL"
+            },
+            {
+              "id": "sql",
+              "nome": "SQL / PL-SQL"
+            },
+            {
+              "id": "inteligencia-negocio",
+              "nome": "DW, DataMart, DataLake, DataMesh"
+            },
+            {
+              "id": "indexacao-otimizacao",
+              "nome": "Indexação (Árvore B) e otimização de consultas"
+            },
+            {
+              "id": "administracao-sgbd",
+              "nome": "Administração de SGBD (SQL Server, Oracle, PostgreSQL)"
+            },
+            {
+              "id": "transacoes-concorrencia",
+              "nome": "Transações, controle de concorrência e recuperação"
+            }
+          ]
+        },
+        {
+          "id": "gestao-ti",
+          "nome": "Gestão em TI",
+          "itensNaProva": 4,
+          "topicos": [
+            {
+              "id": "kanban",
+              "nome": "Kanban"
+            },
+            {
+              "id": "scrum",
+              "nome": "Scrum"
+            },
+            {
+              "id": "governanca-dados",
+              "nome": "Governança de dados"
+            },
+            {
+              "id": "itil4",
+              "nome": "ITIL v4"
+            },
+            {
+              "id": "frameworks-governanca",
+              "nome": "COBIT, ITIL e PMBOK: visão comparativa"
+            },
+            {
+              "id": "cobit",
+              "nome": "COBIT 2019"
+            },
+            {
+              "id": "pmbok",
+              "nome": "PMBOK e gestão de projetos"
+            },
+            {
+              "id": "iso-38500",
+              "nome": "ABNT NBR ISO/IEC 38500 — governança de TI"
+            },
+            {
+              "id": "peti",
+              "nome": "Planejamento estratégico de TI (PETI)"
+            },
+            {
+              "id": "segregacao-terceirizacao",
+              "nome": "Segregação de funções e terceirização de TI"
+            },
+            {
+              "id": "iso-20000",
+              "nome": "ISO/IEC 20000 — gestão de serviços de TI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos-fgv",
+      "nome": "Específicos — inferidos de provas FGV (provisório)",
+      "cargos": [
+        "analista-ti",
+        "auditor"
+      ],
+      "materias": [
+        {
+          "id": "redes-computadores",
+          "nome": "Redes de Computadores",
+          "topicos": [
+            {
+              "id": "roteamento-interconexao",
+              "nome": "Roteamento, multicast (IGMP) e interconexão de redes"
+            },
+            {
+              "id": "gerencia-snmp",
+              "nome": "Gerência de redes: SNMP/MIB"
+            },
+            {
+              "id": "voip",
+              "nome": "VoIP: SIP e H.323"
+            },
+            {
+              "id": "dns",
+              "nome": "DNS"
+            },
+            {
+              "id": "fundamentos-redes",
+              "nome": "Fundamentos: topologias, OSI/TCP-IP, NAT"
+            },
+            {
+              "id": "enlace-ethernet",
+              "nome": "Enlace e Ethernet: ARP, pontes, ATM"
+            },
+            {
+              "id": "redes-sem-fio",
+              "nome": "Redes sem fio"
+            }
+          ]
+        },
+        {
+          "id": "analise-negocios",
+          "nome": "Análise de Negócios e Requisitos",
+          "topicos": [
+            {
+              "id": "babok",
+              "nome": "BABOK"
+            },
+            {
+              "id": "bpm-automacao",
+              "nome": "BPM, RPA, ERP e low-code"
+            },
+            {
+              "id": "requisitos",
+              "nome": "Engenharia de requisitos"
+            },
+            {
+              "id": "design-thinking",
+              "nome": "Design Thinking"
+            },
+            {
+              "id": "visualizacao-dados",
+              "nome": "Visualização de dados"
+            },
+            {
+              "id": "analise-estrategica",
+              "nome": "Planejamento e análise estratégica"
+            }
+          ]
+        },
+        {
+          "id": "contratacoes-ti",
+          "nome": "Contratações de TI",
+          "topicos": [
+            {
+              "id": "contratacao-tic",
+              "nome": "Lei 14.133 e contratação de soluções de TIC"
+            },
+            {
+              "id": "gestao-contratos",
+              "nome": "Gestão e fiscalização de contratos"
+            }
+          ]
+        },
+        {
+          "id": "governo-transformacao-digital",
+          "nome": "Governo Digital e Transformação Digital",
+          "topicos": [
+            {
+              "id": "transformacao-digital",
+              "nome": "Transformação digital"
+            },
+            {
+              "id": "governo-digital",
+              "nome": "Governo digital: Lei 14.129, GTMI, SISP, ePING, eMAG"
+            },
+            {
+              "id": "iot",
+              "nome": "Internet das Coisas"
+            },
+            {
+              "id": "realidade-estendida",
+              "nome": "Realidade virtual, aumentada e estendida"
+            },
+            {
+              "id": "web-cultura-digital",
+              "nome": "Web e cultura digital"
+            },
+            {
+              "id": "smart-cities",
+              "nome": "GIS, gêmeos digitais e cidades inteligentes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

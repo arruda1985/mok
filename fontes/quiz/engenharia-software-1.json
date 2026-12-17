@@ -1,0 +1,241 @@
+{
+  "bcb2024-ti-72": [
+    {"p": "O WebSocket transmite dados como fluxo de quê?", "o": ["Mensagens (frames)", "Bytes contínuos, como o TCP", "Datagramas sem conexão"], "porque": "WebSocket é full-duplex sobre TCP, mas orientado a mensagens; fluxo de bytes é o TCP puro."}
+  ],
+  "bcb2024-ti-73": [
+    {"p": "No modo espera ativa (ativo-passivo), quando o nó reserva assume?", "o": ["Só quando o principal falha", "Sempre, dividindo a carga", "Em rodízio com o principal"], "porque": "Standby fica parado e só entra online no failover do nó principal."}
+  ],
+  "bcb2024-ti-74": [
+    {"p": "Qual versão do HTTP multiplexa vários pedidos simultâneos numa única conexão?", "o": ["HTTP/2", "HTTP/1.1", "HTTP/1.0"], "porque": "HTTP/1.1 tem conexão persistente, mas pedidos em sequência; HTTP/2 multiplexa."}
+  ],
+  "bcb2024-ti-75": [
+    {"p": "O gRPC usa qual transporte e qual formato de serialização?", "o": ["HTTP/2 e Protocol Buffers", "HTTP/1.1 e XML", "UDP e JSON"], "porque": "gRPC = RPC do Google: HTTP/2 (multiplexação, streaming) + Protocol Buffers."}
+  ],
+  "bcb2024-ti-76": [
+    {"p": "No DevSecOps, qual teste ataca a aplicação em execução?", "o": ["DAST", "SAST", "Revisão de código"], "porque": "SAST analisa o código parado; DAST testa a aplicação rodando, guiado por referências OWASP."}
+  ],
+  "bcb2024-ti-77": [
+    {"p": "Integrar segurança em todo o ciclo de vida é marca de qual abordagem?", "o": ["DevSecOps", "DevOps básico", "Integração contínua"], "porque": "Pilares do DevOps: colaboração, automação, CI/CD e feedback; segurança como pilar é DevSecOps."}
+  ],
+  "bcb2024-ti-78": [
+    {"p": "O que significa o código HTTP 429?", "o": ["Too Many Requests", "Unauthorized", "Service Unavailable"], "porque": "429 = excesso de requisições; a defesa é rate limiting/throttling."},
+    {"p": "Qual a defesa típica contra excesso de requisições (HTTP 429)?", "o": ["Rate limiting / throttling", "Aumentar o timeout", "Desabilitar o cache"], "porque": "Limitar a taxa de resposta contém ataques por excesso de requisições."}
+  ],
+  "bcb2024-ti-79": [
+    {"p": "Para o OWASP, XSS e XXE são o quê?", "o": ["Vulnerabilidades", "Controles de segurança", "Boas práticas de codificação"], "porque": "São falhas; controles seriam validação de entrada, codificação de saída, desabilitar entidades externas."}
+  ],
+  "bcb2024-ti-80": [
+    {"p": "Qual prática escreve testes como frases Dado/Quando/Então?", "o": ["BDD", "TDD", "DDD"], "porque": "BDD descreve comportamentos em linguagem natural, próxima das histórias de usuário."}
+  ],
+  "bcb2024-ti-81": [
+    {"p": "No TDD, quando o teste é escrito?", "o": ["Antes do código", "Logo após o código", "Ao final da sprint"], "porque": "Red-Green-Refactor: teste falha, código mínimo passa, depois refatora."}
+  ],
+  "bcb2024-ti-82": [
+    {"p": "No Kubernetes, um nó pode ser máquina física?", "o": ["Sim, físico ou virtual", "Não, só máquina virtual", "Não, só contêiner"], "porque": "Pod sempre roda num nó, e o nó pode ser VM ou máquina física."}
+  ],
+  "bcb2024-ti-83": [
+    {"p": "No Kubernetes, quem gerencia os pods em um nó?", "o": ["O kubelet", "O próprio pod", "O etcd"], "porque": "O kubelet é o agente do nó que gerencia os pods, não o contrário."}
+  ],
+  "bcb2024-ti-84": [
+    {"p": "No serverless, quem provisiona e escala os servidores?", "o": ["O provedor de nuvem", "O cliente", "A equipe de operações do cliente"], "porque": "Servidores existem, mas o provedor os gerencia; o cliente só entrega o código."}
+  ],
+  "bcb2024-ti-85": [
+    {"p": "Como se chama o uso de autenticação, banco e armazenamento prontos via API?", "o": ["BaaS", "FaaS", "IaaS"], "porque": "Backend as a Service: serviços de backend prontos consumidos por API."}
+  ],
+  "bcb2024-ti-86": [
+    {"p": "Funções disparadas por eventos em contêineres stateless e efêmeros são qual modelo?", "o": ["FaaS", "BaaS", "PaaS tradicional"], "porque": "Function as a Service: código sob demanda por eventos, sem estado, gerenciado pelo provedor."}
+  ],
+  "bcb2024-ti-87": [
+    {"p": "Chamar a(), b() e c() em sequência, sem async/callbacks, é código de que tipo?", "o": ["Síncrono", "Assíncrono", "Paralelo"], "porque": "Assíncrono exige async/await, threads ou callbacks; ambiente multithread não basta."}
+  ],
+  "bcb2024-ti-88": [
+    {"p": "Aparência, sensação e interatividade da tela são foco de quê?", "o": ["UI design", "UX design", "Arquitetura da informação"], "porque": "UI = look and feel da tela; UX = experiência global da interação."}
+  ],
+  "bcb2024-ti-89": [
+    {"p": "No GraphQL, quem acessa de fato o banco de dados?", "o": ["Os resolvers do servidor", "A consulta GraphQL executa SQL direto", "O cliente, via SQL"], "porque": "GraphQL é linguagem de consulta para APIs; resolvers buscam os dados."}
+  ],
+  "bcb2024-ti-90": [
+    {"p": "No REST, o servidor guarda estado entre requisições?", "o": ["Não, é stateless", "Sim, em sessão obrigatória", "Só em requisições POST"], "porque": "Cada requisição traz tudo de que precisa e é tratada de forma independente."}
+  ],
+  "bcb2024-ti-91": [
+    {"p": "Qual padrão separa a construção de um objeto complexo da sua representação?", "o": ["Builder", "Facade", "Abstract Factory"], "porque": "Facade apenas oferece interface simplificada a um subsistema."},
+    {"p": "Qual padrão oferece interface simplificada para um subsistema?", "o": ["Facade", "Builder", "Composite"], "porque": "Facade é estrutural e esconde a complexidade do subsistema."}
+  ],
+  "bcb2024-ti-92": [
+    {"p": "Qual padrão acrescenta responsabilidades a um objeto dinamicamente?", "o": ["Decorator", "Composite", "Memento"], "porque": "Composite monta árvores parte-todo; Memento guarda estado."}
+  ],
+  "bcb2024-ti-93": [
+    {"p": "O que é uma DLT?", "o": ["Registro distribuído replicado entre nós", "Tecnologia de criptografia assimétrica", "Banco de dados centralizado"], "porque": "DLT usa criptografia, mas é um livro-razão compartilhado; blockchain é um tipo de DLT."}
+  ],
+  "bcb2024-ti-95": [
+    {"p": "Em Python, len() de um dicionário retorna o quê?", "o": ["Número de pares chave-valor", "Número de caracteres das chaves", "Soma dos valores"], "porque": "len conta caracteres em string, elementos em lista e pares em dicionário."}
+  ],
+  "fgv-tcego-2024-analista-ti-68": [
+    {"p": "Quando usar while em vez de for?", "o": ["Quando o número de iterações é indeterminado", "Quando se percorre uma coleção", "Para ganhar desempenho"], "porque": "for: iterações conhecidas; while: repete enquanto uma condição for verdadeira."}
+  ],
+  "fgv-tcego-2024-analista-ti-71": [
+    {"p": "Para classes do Bootstrap funcionarem no React, o que é necessário?", "o": ["Importar o CSS do Bootstrap", "Trocar className por class", "Evitar o elemento div"], "porque": "Sem importar bootstrap.min.css, classes como btn não têm efeito."}
+  ],
+  "fgv-tcego-2024-analista-ti-72": [
+    {"p": "Deploy automático em produção sem aprovação manual é o quê?", "o": ["Continuous Deployment", "Continuous Delivery", "Integração contínua"], "porque": "Na Continuous Delivery o código fica pronto, mas liberar é decisão manual."},
+    {"p": "Com que frequência a integração contínua integra e testa o código?", "o": ["Várias vezes ao dia", "Só no fim de cada sprint", "Só antes do release"], "porque": "CI integra e testa continuamente, não em lotes no fim da sprint."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-16": [
+    {"p": "Qual o efeito do halving do Bitcoin?", "o": ["Reduz a emissão e aumenta a escassez", "Acelera as transações", "Duplica os bitcoins em circulação"], "porque": "A recompensa por bloco cai pela metade, emitindo menos moedas novas."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-17": [
+    {"p": "Como se chama a dificuldade de levar dados externos confiáveis à blockchain?", "o": ["Problema do oráculo", "Dupla despesa", "Ataque de 51%"], "porque": "Contratos inteligentes dependem de oráculos para acessar o mundo externo."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-18": [
+    {"p": "Carteira de hardware de criptoativos é de que tipo?", "o": ["Fria (offline)", "Quente (online)", "Custodiada pela exchange"], "porque": "Hardware wallet guarda chaves offline; hot wallet fica conectada."},
+    {"p": "Em exchange centralizada, quem custodia as chaves privadas?", "o": ["A exchange", "O usuário", "Um contrato inteligente"], "porque": "Na exchange centralizada a custódia é dela; DeFi dispensa intermediários."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-22": [
+    {"p": "Qual padrão é o registro/diretório para listar web services?", "o": ["UDDI", "WSDL", "WSIL"], "porque": "SOAP = mensagem; WSDL = descrição; UDDI = registro; WSIL = inspeção."},
+    {"p": "Qual padrão permite inspecionar descrições de web services de um site?", "o": ["WSIL", "UDDI", "SOAP"], "porque": "WSIL = Web Services Inspection Language."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-65": [
+    {"p": "No JBoss Modules, como fica o classloader de cada módulo?", "o": ["Cada módulo tem o seu", "Um único compartilhado", "Hierárquico em contêiner isolado"], "porque": "Módulos têm classloader próprio, declaram dependências e podem ser JAR ou diretório."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-69": [
+    {"p": "Qual notação XML descreve um web service e suas operações?", "o": ["WSDL", "SOAP", "XSLT"], "porque": "WSDL descreve o que o serviço faz e como acessá-lo; SOAP é a mensagem."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-70": [
+    {"p": "No Publish/Subscribe, o produtor espera os consumidores?", "o": ["Não, publica mesmo sem assinantes", "Sim, aguarda confirmação", "Só envia quando o consumidor pede"], "porque": "Pub/sub desacopla totalmente: o barramento distribui aos assinantes."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-18": [
+    {"p": "O Abstract Factory permite criar famílias de objetos sem conhecer o quê?", "o": ["As classes concretas", "As interfaces abstratas", "Os métodos públicos"], "porque": "O cliente depende só de fábricas e produtos abstratos."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-19": [
+    {"p": "Qual comando Git descarta commits locais e volta ao estado do remoto?", "o": ["git reset --hard origin/branch", "git revert", "git clean"], "porque": "revert cria commit que desfaz; reset move o ponteiro e descarta."},
+    {"p": "O que faz o git revert?", "o": ["Cria commit que desfaz outro", "Apaga commits do histórico", "Remove arquivos não rastreados"], "porque": "revert preserva o histórico; quem descarta é o reset."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-20": [
+    {"p": "No DDD, onde a linguagem ubíqua deve ser usada?", "o": ["Em conversas, modelo e código", "Só na documentação do domínio", "Só nas reuniões com especialistas"], "porque": "É vocabulário comum entre especialistas e desenvolvedores, presente até no código."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-21": [
+    {"p": "Passar entrada do usuário ao eval() em JavaScript expõe a qual ataque?", "o": ["XSS", "CSRF", "SSRF"], "porque": "eval executa texto como código; entrada maliciosa vira script executado."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-22": [
+    {"p": "Em JavaScript, quanto vale 1 === '1'?", "o": ["false", "true", "1"], "porque": "=== compara valor e tipo sem conversão; == converte e daria true."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-31": [
+    {"p": "Funções serverless guardam estado entre invocações?", "o": ["Não, são stateless", "Sim, são stateful", "Sim, na memória do contêiner"], "porque": "O estado fica em serviços externos; serverless = FaaS + BaaS."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-33": [
+    {"p": "FaaS open source sobre Kubernetes monitoram métricas como?", "o": ["Com ferramentas existentes, como Prometheus", "Com solução própria de métricas", "Não monitoram métricas"], "porque": "Reaproveitam o ecossistema: Ingress, Services, HPA e Prometheus."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-42": [
+    {"p": "Analisar o código-fonte sem executá-lo é qual tipo de teste?", "o": ["SAST", "DAST", "IAST"], "porque": "SAST é estático; DAST e IAST trabalham com a aplicação rodando."},
+    {"p": "Concatenar $_GET direto na consulta SQL gera qual falha?", "o": ["SQL Injection", "XSS", "Buffer overflow"], "porque": "Entrada do usuário sem tratamento vira parte da query."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-74": [
+    {"p": "Qual padrão interrompe chamadas a um serviço falhando para evitar falha em cascata?", "o": ["Circuit Breaker", "Observer", "Adapter"], "porque": "O circuito abre e permite degradação graciosa."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-75": [
+    {"p": "Na APF, tabela só consultada e mantida por outro sistema é o quê?", "o": ["AIE", "ALI", "Consulta Externa"], "porque": "ALI é mantido pela própria aplicação; AIE só é referenciado."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-80": [
+    {"p": "Qual estrutura Python guarda elementos únicos com busca média O(1)?", "o": ["set", "list", "tuple"], "porque": "set usa hash e elimina duplicatas; list e tuple buscam em O(n)."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-93": [
+    {"p": "Qual diagrama UML mostra atores, funcionalidades e limites do sistema?", "o": ["Casos de uso", "Sequência", "Classes"], "porque": "Atores e fronteira do sistema são marca do diagrama de casos de uso."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-97": [
+    {"p": "Qual a ordem do ciclo do TDD?", "o": ["Red, Green, Refactor", "Green, Red, Refactor", "Refactor, Red, Green"], "porque": "Teste que falha, código mínimo para passar, depois melhorar mantendo verde."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-98": [
+    {"p": "Qual camada cifra e autentica o servidor no HTTPS?", "o": ["TLS (antigo SSL)", "UDP", "ICMP"], "porque": "HTTPS = HTTP sobre TLS."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-29": [
+    {"p": "No XP, dois programadores num mesmo computador é qual prática?", "o": ["Programação em par", "Propriedade individual do código", "Revisão ao final"], "porque": "Pareamento dá revisão contínua; XP também prega padrão de código coletivo e CI."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-30": [
+    {"p": "TDD elimina testes de integração e aceitação?", "o": ["Não", "Sim", "Só os de aceitação"], "porque": "TDD escreve testes de unidade antes do código, sem dispensar outros níveis."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-34": [
+    {"p": "Para o Manifesto Ágil, qual a medida primária de progresso?", "o": ["Software funcionando", "Entrega no prazo", "Documentação completa"], "porque": "Princípio literal do Manifesto Ágil."},
+    {"p": "Para o Manifesto Ágil, qual o meio mais eficaz de transmitir informação?", "o": ["Conversa face a face", "Documentação escrita", "E-mail"], "porque": "Princípio do Manifesto; mudanças tardias também são bem-vindas."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-1": [
+    {"p": "Como se cria um array literal em JavaScript?", "o": ["Com colchetes [ ]", "Com chaves { }", "Com parênteses ( )"], "porque": "Colchetes criam array e aceitam tipos mistos; chaves criam objeto."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-2": [
+    {"p": "Qual elemento HTML5 reproduz vídeo?", "o": ["<video>", "<movie>", "<media>"], "porque": "Vídeo = <video>, áudio = <audio>, geralmente com <source>."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-3": [
+    {"p": "Em CSS, qual seletor pega só li filho direto de ul?", "o": ["ul > li", "ul + li", "ul ~ li"], "porque": "> filho direto; espaço descendente; + irmão adjacente; ~ irmãos seguintes."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-4": [
+    {"p": "Qual modificador Java exclui um atributo da serialização padrão?", "o": ["transient", "volatile", "final"], "porque": "volatile trata visibilidade entre threads; final, imutabilidade."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-5": [
+    {"p": "Qual ordenação pega cada elemento e desloca os maiores à direita até achar sua posição?", "o": ["Insertion sort", "Bubble sort", "Selection sort"], "porque": "Insere cada elemento no lugar certo entre os anteriores."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-6": [
+    {"p": "Qual padrão garante uma única instância da classe?", "o": ["Singleton", "Flyweight", "Memento"], "porque": "Singleton = uma instância com ponto global de acesso."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-7": [
+    {"p": "Qual princípio GRASP trata tipos variados de forma uniforme, sem switch por tipo?", "o": ["Polimorfismo", "Pure Fabrication", "Information Expert"], "porque": "Pure Fabrication é classe artificial para coesão; Expert é quem tem a informação."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-9": [
+    {"p": "Qual padrão publica e localiza web services num registro?", "o": ["UDDI", "WSDL", "SOAP"], "porque": "WSDL descreve; SOAP é a mensagem; UDDI é o diretório."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-10": [
+    {"p": "Em JSON, strings usam que delimitador?", "o": ["Aspas duplas", "Aspas simples", "Aspas simples ou duplas"], "porque": "A gramática JSON exige aspas duplas."},
+    {"p": "Em JSON, como se representa ausência de valor?", "o": ["null", "undefined", "NaN"], "porque": "undefined não existe em JSON; objetos JSON também são não ordenados."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-11": [
+    {"p": "Qual teste leva o sistema além dos limites normais de operação?", "o": ["Estresse", "Regressão", "Unidade"], "porque": "Regressão reexecuta testes após mudanças; estresse força o limite."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-12": [
+    {"p": "Qual ferramenta faz inspeção contínua de qualidade por análise estática?", "o": ["SonarQube", "Jenkins", "Maven"], "porque": "Detecta bugs, duplicação e code smells; Jenkins é CI, Maven é build."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-14": [
+    {"p": "O Spring Boot gera código ou exige XML?", "o": ["Não, autoconfigura sem XML", "Sim, gera código", "Sim, exige XML"], "porque": "Gera JAR executável com servidor embutido (Tomcat/Jetty), sem gerar código."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-15": [
+    {"p": "No Node, remover um listener durante um emit vale quando?", "o": ["Só a partir do próximo emit", "Imediatamente no mesmo emit", "Nunca, exige reiniciar"], "porque": "O emit percorre uma cópia da lista de listeners."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-16": [
+    {"p": "No JPA 2.0, qual anotação mapeia java.util.Date com data e hora?", "o": ["@Temporal(TemporalType.TIMESTAMP)", "@Datetime", "@Lob"], "porque": "@Temporal define DATE, TIME ou TIMESTAMP; @Datetime não existe."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-18": [
+    {"p": "No JMS, quantos consumidores recebem cada mensagem de uma fila?", "o": ["Um", "Todos os assinantes", "Nenhum, só tópicos entregam"], "porque": "Fila = ponto a ponto; tópico = publish/subscribe para vários."},
+    {"p": "O JMS pode garantir entrega 'uma vez e só uma vez'?", "o": ["Sim, com modo persistente e transações", "Não, nunca", "Só para tópicos"], "porque": "Entrega persistente com transações dá a garantia exatamente-uma-vez."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-19": [
+    {"p": "No Hibernate, qual método da Session recarrega o estado do banco?", "o": ["refresh()", "reload()", "flush()"], "porque": "flush sincroniza a sessão com o banco; reload não existe."},
+    {"p": "Instância retornada por get() da Session fica em que estado?", "o": ["Persistente", "Transiente", "Destacado"], "porque": "get/load devolvem objetos associados à sessão; detach os destaca."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-20": [
+    {"p": "No Bootstrap 5, qual classe alinha texto à direita?", "o": ["text-end", "text-right", "float-end"], "porque": "No 5, right virou end; float-end flutua o elemento."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-64": [
+    {"p": "Como se chama a taxa de desvio de um relógio frente ao de referência?", "o": ["Drift", "Jitter", "Latência"], "porque": "Jitter é variação de atraso entre mensagens."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-66": [
+    {"p": "Qual camada mascara a heterogeneidade e dá modelo de programação uniforme?", "o": ["Middleware", "Máquina virtual", "Compilador de bytecode"], "porque": "Middleware abstrai RMI, eventos e transações sobre sistemas diferentes."}
+  ],
+  "fgv-sjc-2024-analista-ti-55": [
+    {"p": "Como o Hibernate executa SQL no banco?", "o": ["Via JDBC", "Via ODBC nativo", "Sem SQL, só por arquivos"], "porque": "Hibernate é ORM construído sobre JDBC."}
+  ],
+  "fgv-sjc-2024-analista-ti-58": [
+    {"p": "Em Python, qual bloco executa sempre, com ou sem exceção?", "o": ["finally", "except", "else"], "porque": "finally serve para liberar recursos; except só roda se houver exceção."}
+  ],
+  "fgv-sjc-2024-analista-ti-64": [
+    {"p": "A orientação a objetos segue qual abordagem de construção?", "o": ["Bottom-up", "Top-down", "Sequencial em cascata"], "porque": "Monta o sistema a partir dos objetos; top-down é da programação estruturada."}
+  ],
+  "fgv-sjc-2024-analista-ti-66": [
+    {"p": "Quais são os três pilares do design responsivo?", "o": ["Grade fluida, mídia flexível, media queries", "Grade rígida, mídia fixa, media queries", "Grade fluida, mídia fixa, cookies"], "porque": "Nada de grade ou mídia rígida na responsividade."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-36": [
+    {"p": "Qual teste verifica se o que funcionava quebrou após mudanças?", "o": ["Regressão", "Estresse", "Usabilidade"], "porque": "Ideal: suíte de regressão automatizada a cada iteração."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-43": [
+    {"p": "No modelo cascata, as fases podem correr em paralelo?", "o": ["Não, são sequenciais", "Sim, sempre", "Só codificação e testes"], "porque": "Na cascata os requisitos vêm no início e cada fase segue a anterior."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-44": [
+    {"p": "Tempo de inicialização do software é métrica de que tipo?", "o": ["Dinâmica", "Estática", "De tamanho"], "porque": "Dinâmica exige executar; complexidade ciclomática e tamanho são estáticas."}
+  ]
+}

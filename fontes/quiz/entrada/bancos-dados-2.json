@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-52",
+  "topico": "transacoes-concorrencia",
+  "regra": "Resumo incorreto: agregação lê alguns valores antes e outros depois de uma atualização concorrente.",
+  "certa": "O total de reservas misturava dados de antes e de depois de atualizações feitas por outras transações durante o cálculo: é o problema do resumo incorreto.",
+  "erradas": {
+   "A": "Atualização temporária (leitura suja) é ler dado de transação que depois falha.",
+   "B": "Atualização perdida é uma gravação sobrescrever outra.",
+   "D": "Leitura não repetitiva é ler o mesmo item duas vezes com valores diferentes.",
+   "E": "Bloqueio exclusivo é mecanismo de controle, não problema."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-53",
+  "topico": "indexacao-otimizacao",
+  "regra": "Índice funcional (baseado em função) indexa o resultado de uma expressão, ex.: UPPER(nome).",
+  "certa": "Indexar o resultado de uma função aplicada aos valores, e não os valores em si, é exatamente o índice funcional.",
+  "erradas": {
+   "A": "Índice multitabela (de junção) indexa colunas de várias tabelas, não resultado de função.",
+   "B": "Bitmap usa mapa de bits por valor; não indexa resultado de função.",
+   "D": "Multinível dinâmico (árvore B/B+) indexa valores, não funções.",
+   "E": "Árvore B é estrutura; não se define pelo uso de função."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-54",
+  "topico": "administracao-sgbd",
+  "regra": "Auditoria focada em áreas críticas, fora do ciclo anual, foi chamada pela banca de 'exclusão de riscos'.",
+  "certa": "A banca considerou que a auditoria direcionada às áreas críticas, fora do ciclo tradicional, é a de exclusão de riscos. A classificação usada não é padronizada na literatura.",
+  "erradas": {
+   "A": "A auditoria tradicional é a periódica e abrangente, feita pela empresa X.",
+   "C": "Auditoria de alterações acompanha mudanças no banco, não áreas críticas.",
+   "D": "Análise de desempenho avalia performance, não riscos de segurança.",
+   "E": "Auditoria de integridade verifica a correção dos dados, não o foco em áreas críticas."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-55",
+  "topico": "administracao-sgbd",
+  "regra": "SQL Server Audit: CREATE/ALTER/DROP em objetos de servidor = SERVER_OBJECT_CHANGE_GROUP.",
+  "certa": "SERVER_OBJECT_CHANGE_GROUP registra CREATE, ALTER e DROP em qualquer objeto de servidor.",
+  "erradas": {
+   "B": "Esse grupo registra mudança de dono (ownership), não CREATE/ALTER/DROP.",
+   "C": "SERVER_OPERATION_GROUP registra operações de segurança como alterar configurações.",
+   "D": "Registra impersonação (EXECUTE AS), não alteração de objetos.",
+   "E": "Registra mudanças de estado do serviço (iniciar, parar)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-56",
+  "topico": "administracao-sgbd",
+  "regra": "Oracle: trilha de auditoria fica por padrão na SYSAUX; recomenda-se movê-la para tablespace própria.",
+  "certa": "A trilha de auditoria unificada fica por padrão na SYSAUX, que cresce sem controle; a Oracle recomenda movê-la para uma tablespace dedicada.",
+  "erradas": {
+   "A": "A banca considerou a SYSAUX como tablespace padrão da auditoria, não a SYSTEM.",
+   "B": "USERS é tablespace de dados de usuários, não de auditoria.",
+   "C": "TEMP guarda dados temporários de ordenação.",
+   "E": "UNDO guarda dados para desfazer transações."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-57",
+  "topico": "administracao-sgbd",
+  "regra": "PostgreSQL: tamanho em páginas fica em pg_class.relpages, atualizado por VACUUM/ANALYZE.",
+  "certa": "O catálogo pg_class guarda relpages (número de páginas de disco) por relação, atualizado por VACUUM, ANALYZE e CREATE INDEX; basta filtrar por relname.",
+  "erradas": {
+   "B": "pg_database lista bancos e não tem relsize nem relname.",
+   "C": "pg_relations não é catálogo do PostgreSQL.",
+   "D": "pg_table_size é função, não tabela de catálogo para usar no FROM com WHERE.",
+   "E": "pg_data não é catálogo do sistema."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-58",
+  "topico": "administracao-sgbd",
+  "regra": "GRANT USAGE ON SCHEMA = permite localizar/acessar objetos do esquema (ainda depende dos privilégios de cada objeto).",
+  "certa": "No PostgreSQL, USAGE em esquema permite à role procurar (lookup) e acessar objetos contidos nele.",
+  "erradas": {
+   "B": "currval/nextval dependem de USAGE na SEQUENCE, não no esquema.",
+   "C": "Criar funções numa linguagem exige USAGE na LANGUAGE.",
+   "D": "Definir tipos e domínios exige CREATE no esquema, não USAGE.",
+   "E": "Ler nomes no catálogo não depende do USAGE no esquema."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-59",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Rastrear relações entre itens = banco de grafos: sem esquema fixo e relações armazenadas explicitamente.",
+  "certa": "A rastreabilidade das relações entre documentos pede um banco de grafos, que dispensa esquema e guarda as associações (arestas) direta e explicitamente.",
+  "erradas": {
+   "A": "Esquemas semânticos estruturados descrevem RDF/ontologias, não o modelo NoSQL pedido.",
+   "B": "Células agrupadas em colunas descrevem banco colunar.",
+   "C": "Registros com chaves exclusivas descrevem chave-valor/documento.",
+   "D": "Matriz associativa chave → valor é banco chave-valor."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-60",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Disponibilidade (CAP): toda requisição recebe resposta válida, mesmo com nós falhos sendo ignorados.",
+  "certa": "Responder sempre, em tempo razoável, é disponibilidade; a banca a descreveu como ignorar partes desativadas do banco e seguir respondendo.",
+  "erradas": {
+   "A": "Mesma visão dos dados para todos é consistência.",
+   "B": "Manter cópias visíveis a várias transações é multiversão, não disponibilidade.",
+   "C": "Dado mais recente ou erro é a definição de consistência no CAP.",
+   "E": "Replicar antes de confirmar a gravação garante consistência, não disponibilidade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-31",
+  "topico": "modelagem-dados",
+  "regra": "Modelo relacional formal: domínios atômicos, tuplas sem ordem; integridade de entidade proíbe PK nula.",
+  "certa": "No modelo relacional formal, cada domínio é um conjunto de valores atômicos (indivisíveis) — base da 1FN.",
+  "erradas": {
+   "A": "Não existe 'superchave padrão'; qualquer conjunto que contenha a chave é superchave.",
+   "B": "O estado da relação é um subconjunto do produto cartesiano dos domínios, não reflete sua cardinalidade.",
+   "C": "Tuplas não têm ordem; mudar a ordem não altera a relação.",
+   "E": "PK não nula é integridade de entidade, não referencial."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-32",
+  "topico": "transacoes-concorrencia",
+  "regra": "ACID: durabilidade = efeito confirmado persiste (via log/recuperação) e só muda por outra transação.",
+  "certa": "Durabilidade depende do subsistema de recuperação e do log: o que foi confirmado persiste mesmo após falhas e só é alterado por outra transação futura.",
+  "erradas": {
+   "A": "Desfazer transações incompletas garante atomicidade.",
+   "B": "Respeitar restrições de integridade é consistência.",
+   "D": "Ocultar atualizações até o commit é isolamento.",
+   "E": "Níveis de 0 a 3 são níveis de isolamento, não de durabilidade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-33",
+  "topico": "indexacao-otimizacao",
+  "regra": "Heurística: aplicar seleções cedo reduz TUPLAS; projeções cedo reduzem ATRIBUTOS.",
+  "certa": "O otimizador usa regras heurísticas para executar seleções antes de projeções e junções, diminuindo o número de tuplas processadas nas etapas seguintes.",
+  "erradas": {
+   "A": "Seleção reduz tuplas, não atributos; quem reduz atributos é a projeção.",
+   "B": "Mistura estimativa de custo com objetivo trocado (menos atributos).",
+   "D": "Fazer junções antes das seleções aumenta o volume; é o contrário da otimização.",
+   "E": "Eliminar produto cartesiano é uma regra, mas a assertiva mistura conceitos de forma imprecisa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-34",
+  "topico": "indexacao-otimizacao",
+  "regra": "Campo não chave com repetição: índice secundário com nível extra de indireção (blocos de ponteiros).",
+  "certa": "Já há índice primário; para um campo de pesquisa com valores repetidos cria-se índice secundário, cuja entrada aponta para um bloco com vários ponteiros (indireção extra).",
+  "erradas": {
+   "A": "Chave candidata não repete valores, e o campo do enunciado repete.",
+   "B": "Índice de agrupamento usa o campo de ordenação física, que já é do índice primário.",
+   "C": "Bitmap serve para poucos valores distintos, não grandes variações.",
+   "D": "O campo do índice primário não é o campo de pesquisa citado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-35",
+  "topico": "administracao-sgbd",
+  "regra": "Tablespace PostgreSQL depende do cluster; usuário comum precisa de privilégio CREATE nele.",
+  "certa": "Para usuário comum criar objetos num tablespace, um superusuário (ou o dono) precisa conceder CREATE nesse tablespace.",
+  "erradas": {
+   "A": "O tablespace depende dos metadados do diretório de dados principal.",
+   "B": "Não é coleção autônoma; sem o cluster, seus arquivos são inúteis.",
+   "C": "Não pode ser anexado a outro cluster.",
+   "D": "Não tem backup isolado; faz parte do backup do cluster."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-36",
+  "topico": "inteligencia-negocio",
+  "regra": "Integrar data marts com dimensões conformadas = arquitetura e matriz de barramento (Kimball).",
+  "certa": "A matriz de barramento de Kimball padroniza e compartilha dimensões conformadas entre data marts, permitindo análises integradas.",
+  "erradas": {
+   "A": "Data mart híbrido mistura fontes; não padroniza dimensões entre marts.",
+   "B": "Data mart dependente nasce de um DW central (Inmon); não é a técnica de dimensões conformadas.",
+   "C": "Modelo normalizado é abordagem Inmon, não compartilhamento de dimensões.",
+   "D": "Repositório de metadados mestres não integra as dimensões dos marts."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-37",
+  "topico": "inteligencia-negocio",
+  "regra": "Dimensão multivalorada (fato com vários valores da dimensão) = tabela ponte (bridge).",
+  "certa": "Uma fundação pode ter vários fundadores; a tabela ponte liga o fato a um grupo de fundadores, resolvendo a dimensão multivalorada.",
+  "erradas": {
+   "B": "Fato sem fatos registra eventos sem medidas; não resolve multivaloração.",
+   "C": "Dimensão degenerada é atributo dimensional guardado na fato, sem tabela própria.",
+   "D": "Floco de neve normaliza a dimensão; não trata vários valores por fato.",
+   "E": "Role-playing é a mesma dimensão em papéis diferentes, ex.: datas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-38",
+  "topico": "inteligencia-negocio",
+  "regra": "Kimball, múltiplas moedas: na fato, valor na moeda da transação + valor convertido; dimensão moeda.",
+  "certa": "Kimball recomenda guardar na fato o valor na moeda original e o valor em moeda padrão, com dimensão indicando a moeda da transação.",
+  "erradas": {
+   "B": "Minidimensão serve a atributos que mudam muito, não a valores monetários.",
+   "C": "Snowflake da moeda não dá o valor convertido para análise.",
+   "D": "Dimensão de auditoria registra dados do processo de carga, não moeda.",
+   "E": "Guardar só o valor convertido perde o valor original da transação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-39",
+  "topico": "inteligencia-negocio",
+  "regra": "Slice = fixa uma dimensão; dice = seleciona em duas ou mais dimensões, gerando subcubo.",
+  "certa": "Dice extrai um subcubo selecionando valores em duas ou mais dimensões.",
+  "erradas": {
+   "A": "Slice fixa um valor em uma só dimensão.",
+   "C": "Pivot só reorienta os eixos.",
+   "D": "Roll up agrega para nível menos detalhado.",
+   "E": "Drill down detalha; não seleciona subcubo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-41",
+  "topico": "inteligencia-negocio",
+  "regra": "Dados brutos, de qualquer formato, guardados no original para processar depois = data lake.",
+  "certa": "O data lake armazena dados estruturados, semiestruturados e não estruturados no formato original, para seleção e processamento sob demanda.",
+  "erradas": {
+   "A": "Stage area é área temporária do ETL, não repositório permanente.",
+   "C": "Data mining é técnica de análise, não armazenamento.",
+   "D": "Data warehouse guarda dados estruturados e já transformados.",
+   "E": "ODS guarda dados operacionais integrados, não dados brutos variados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-44",
+  "topico": "sql",
+  "regra": "INNER JOIN traz só os pares que casam; linhas com FK nula ficam fora.",
+  "certa": "O INNER JOIN por ID_A traz Maite–Felipe e Lucca–Stella; Patricia tem ID_A nulo e Maria Clara não audita ninguém, então ficam de fora.",
+  "erradas": {
+   "A": "Retorna só uma coluna e compara ID com nome; não gera o par.",
+   "B": "HAVING sem GROUP BY no lugar do WHERE não faz a junção corretamente.",
+   "D": "Mostra só o nome dos auditores, sem a coluna Auditado.",
+   "E": "UNION empilha todos os nomes numa coluna só."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-45",
+  "topico": "sql",
+  "regra": "LIKE: _ = um caractere, % = vários; trecho entre /* */ é comentário e não é avaliado.",
+  "certa": "'A_A%' casa com 'Ana Luca' (comparação sem diferenciar maiúsculas); 'R%' casa com 'Rosa Flor'; '%F' não casa com nada. As condições '%BEL' e '%T%' estão comentadas.",
+  "erradas": {
+   "B": "Lara Bel só casaria com '%BEL', que está comentado; e falta Ana Luca.",
+   "C": "Tania e Lara dependem dos filtros comentados.",
+   "D": "Antonio não casa com 'A_A%' (3ª letra 't') e Tania depende do filtro comentado.",
+   "E": "Inclui nomes que só casariam com os filtros comentados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-59",
+  "topico": "inteligencia-negocio",
+  "regra": "ETL = extrair das fontes, transformar/padronizar e carregar no DW. Análise e visualização vêm depois.",
+  "certa": "O objetivo do ETL é extrair dados de várias fontes, padronizá-los e torná-los consistentes, e carregá-los no data warehouse.",
+  "erradas": {
+   "A": "Dashboards são da camada de apresentação/BI.",
+   "B": "Análise estatística e preditiva é mineração/analytics.",
+   "C": "Treinar modelos é tarefa de machine learning.",
+   "E": "Controle de acesso é segurança do DW, não do ETL."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-60",
+  "topico": "inteligencia-negocio",
+  "regra": "SAD apoia decisões estruturadas, semiestruturadas e não estruturadas.",
+  "certa": "SADs são flexíveis e apoiam decisões de todos os tipos, dos problemas bem definidos aos que dependem de julgamento.",
+  "erradas": {
+   "A": "SAD não se limita a problemas estruturados.",
+   "B": "SAD não serve apenas a problemas não estruturados.",
+   "C": "Restringe a eficácia aos semiestruturados, e o enunciado pede a amplitude total.",
+   "E": "SAD não é limitado a uma área funcional."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-61",
+  "topico": "inteligencia-negocio",
+  "regra": "Assinale a NÃO recomendada. Coletar tudo sem critério, incluindo dados ruins, prejudica o BI.",
+  "certa": "C é má prática: juntar todas as fontes, mesmo inconsistentes ou irrelevantes, só para ter volume compromete a qualidade.",
+  "erradas": {
+   "A": "Recomendada: entrevistar usuários levanta requisitos reais.",
+   "B": "Recomendada: analisar documentos e sistemas identifica fontes.",
+   "D": "Recomendada: avaliar qualidade garante dados confiáveis.",
+   "E": "Recomendada: documentar fontes apoia governança e auditoria."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-65",
+  "topico": "modelagem-dados",
+  "regra": "Relacional → OLTP (transações); multidimensional → OLAP (análise por dimensões e métricas).",
+  "certa": "A abordagem multidimensional organiza dados em dimensões e medidas, facilitando análise de grandes volumes.",
+  "erradas": {
+   "A": "Para OLTP, o relacional é que é mais eficiente.",
+   "B": "Inverte: o relacional é usado em OLTP e o multidimensional em OLAP.",
+   "D": "Cubos pertencem à abordagem multidimensional.",
+   "E": "A abordagem multidimensional é feita justamente para agregações (somas, médias)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-66",
+  "topico": "sgbd-sql-nosql",
+  "regra": "NoSQL: modelos variados, BASE em vez de ACID estrito, foco em disponibilidade e escala horizontal.",
+  "certa": "Bancos NoSQL foram projetados para escalar horizontalmente e manter alta disponibilidade.",
+  "erradas": {
+   "A": "NoSQL costuma seguir BASE (consistência eventual), não ACID estrito.",
+   "B": "NoSQL justamente não usa o modelo relacional.",
+   "D": "Grafo é apenas um dos tipos; há chave-valor, documento, colunar.",
+   "E": "ERPs e CRMs exigem transações ACID, típicas do relacional."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-67",
+  "topico": "inteligencia-negocio",
+  "regra": "Assinale a INCORRETA. ELT brilha com GRANDES volumes, transformando dentro do destino.",
+  "certa": "D é incorreta: o ELT é vantajoso com grande volume e processa dentro do sistema de destino, não fora dele.",
+  "erradas": {
+   "A": "Correta: no ETL a transformação ocorre antes da carga.",
+   "B": "Correta: DW tradicional usa ETL.",
+   "C": "Correta: ELT usa o poder de processamento do destino.",
+   "E": "Correta: com destino potente, o ELT tende a ser mais rápido."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-43",
+  "topico": "sql",
+  "regra": "SELECT colunas = projeção (π); WHERE = seleção (σ). Lê-se: π colunas (σ condição (tabela)).",
+  "certa": "A condição do WHERE vira σ autor='Maria' ∧ situacao='Ativo' sobre Processos, e a lista do SELECT vira π processo_id aplicada por fora.",
+  "erradas": {
+   "A": "Projeta autor e situacao (deveria ser processo_id) e usa σ com condição sem sentido.",
+   "C": "Troca σ e π: seleção é a condição e projeção é a coluna.",
+   "D": "Usa ∩ (interseção de conjuntos) como E lógico e não projeta processo_id.",
+   "E": "Usa ∪ como OU e junção indevida; não corresponde à consulta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-44",
+  "topico": "sql",
+  "regra": "Cuidado: seleção (σ) da álgebra = WHERE; a cláusula SELECT do SQL corresponde à projeção (π).",
+  "certa": "A seleção filtra tuplas por uma condição, papel da cláusula WHERE.",
+  "erradas": {
+   "B": "A cláusula SELECT escolhe colunas: corresponde à projeção.",
+   "C": "EXISTS é operador de subconsulta, não a seleção.",
+   "D": "LIMIT restringe a quantidade de linhas; não existe na álgebra clássica.",
+   "E": "HAVING filtra grupos após agregação, não tuplas da relação base."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-45",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Relação = tabela (MySQL) = coleção (MongoDB); tupla = linha = documento; atributo = coluna = campo.",
+  "certa": "A relação da álgebra relacional equivale à table no MySQL e à collection no MongoDB.",
+  "erradas": {
+   "A": "Column/field correspondem a atributo, não a relação.",
+   "B": "Row/document correspondem a tupla.",
+   "D": "Tupla e atributo são partes da relação, não a relação.",
+   "E": "Chave estrangeira e hierarquia não equivalem a relação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-47",
+  "topico": "inteligencia-negocio",
+  "regra": "Use só as ferramentas disponíveis no enunciado: ETL (Pentaho) → data mart relacional (PostgreSQL) → dashboard (MicroStrategy).",
+  "certa": "Pentaho faz o ETL do MongoProc para o data mart no PostgreSQL (fato e dimensões), e o MicroStrategy exibe o dashboard: todas ferramentas disponíveis.",
+  "erradas": {
+   "A": "Tableau não está entre as ferramentas disponíveis e minerar não alimenta as tabelas pedidas.",
+   "B": "Flyway é ferramenta de migração de esquema, não de visualização.",
+   "C": "Metadados não transformam os dados nem alimentam fato e dimensões.",
+   "D": "GraphDB não está disponível e não é banco para data mart."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-48",
+  "topico": "sgbd-sql-nosql",
+  "regra": "MongoDB: tamanho exato de array = $size; campo aninhado com notação de ponto entre aspas.",
+  "certa": "find({\"partes.reu\": {$size: 2}}) retorna documentos cujo array partes.reu tem exatamente dois elementos.",
+  "erradas": {
+   "A": "Sintaxe inexistente no MongoDB.",
+   "B": "count com vírgula no lugar de dois-pontos é inválido, e não filtra pelo tamanho.",
+   "C": "dataSize devolve tamanho em bytes da coleção; sintaxe inválida.",
+   "E": "Compara reu com a string \"2\" e apenas conta; não lista os processos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-49",
+  "topico": "sql",
+  "regra": "Remover a tabela inteira (estrutura + dados) = DROP TABLE. DELETE/TRUNCATE só apagam linhas.",
+  "certa": "DROP TABLE remove a tabela do banco, com sua estrutura e dados.",
+  "erradas": {
+   "B": "ALTER modifica a estrutura, não remove a tabela.",
+   "C": "DELETE apaga linhas; a tabela continua.",
+   "D": "UPDATE altera valores de linhas.",
+   "E": "TRUNCATE esvazia a tabela, mas mantém a estrutura."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-53",
+  "topico": "inteligencia-negocio",
+  "regra": "Fato aditivo pode ser somado em todas as dimensões (setor, dia, período).",
+  "certa": "A banca considerou a quantidade de pessoal alocado por dia como medida aditiva, somável por setor e ao longo do período. Ressalva: contagem de pessoal costuma ser tratada como semiaditiva no tempo.",
+  "erradas": {
+   "B": "Fato derivado é calculado a partir de outros fatos; aqui é contagem direta.",
+   "C": "Fato ausente (factless) não tem medida, e aqui há quantidade.",
+   "D": "A banca não considerou a medida semiaditiva no tempo.",
+   "E": "Conformado se aplica a fatos padronizados entre marts, não ao tipo de agregação."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-54",
+  "topico": "inteligencia-negocio",
+  "regra": "Número de documento/transação (ex.: nº do processo) guardado na fato sem tabela própria = dimensão degenerada.",
+  "certa": "num_processo não é métrica nem tem atributos próprios; fica na tabela fato como dimensão degenerada, permitindo voltar ao sistema de origem.",
+  "erradas": {
+   "A": "Não é fato, é atributo identificador.",
+   "B": "Tabela ponte resolve dimensões multivaloradas.",
+   "C": "Drill across é operação OLAP entre fatos, não técnica de modelagem.",
+   "E": "Data mart dependente é tipo de arquitetura, não modelagem de atributo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-56",
+  "topico": "sql",
+  "regra": "VIEW = tabela virtual definida por uma consulta, usada como se fosse tabela.",
+  "certa": "Uma VIEW guarda a consulta e permite acessá-la repetidamente como uma tabela virtual.",
+  "erradas": {
+   "B": "TRIGGER é procedimento disparado por evento.",
+   "C": "DOMAIN define tipo com restrições para colunas.",
+   "D": "SEQUENCE gera números sequenciais.",
+   "E": "FUNCTION retorna valor/conjunto, mas não é a tabela virtual pedida."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-59",
+  "topico": "administracao-sgbd",
+  "regra": "PostgreSQL: alterar estrutura (ALTER TABLE) exige ser dono; controle total = ALTER TABLE ... OWNER TO.",
+  "certa": "Só o dono pode alterar a estrutura da tabela. Transferir a posse com ALTER TABLE processo OWNER TO dadosadm dá controle total.",
+  "erradas": {
+   "A": "Dá acesso a dados, mas não permite alterar estrutura (ALTER TABLE).",
+   "B": "REVOKE retira privilégios.",
+   "C": "ALTER DEFAULT PRIVILEGES vale para objetos futuros, e a sintaxe 'ON processo' é inválida.",
+   "D": "SET TRANSACTION READ WRITE define o modo da transação, não privilégios."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-60",
+  "topico": "sql",
+  "regra": "PostgreSQL: ILIKE compara sem diferenciar maiúsculas/minúsculas; '=' e LIKE diferenciam.",
+  "certa": "O valor gravado é 'Trabalhista' (T maiúsculo). descricao ILIKE 'trabalhista' ignora a caixa e encontra o registro.",
+  "erradas": {
+   "A": "'=' diferencia maiúsculas; 'Trabalhista' ≠ 'trabalhista'.",
+   "C": "Com != os curingas não valem; retorna todas as linhas.",
+   "D": "Sintaxe inválida: IN espera lista, não padrão LIKE.",
+   "E": "POSITION retorna número, não booleano; o WHERE dá erro no PostgreSQL."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-61",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Rede de relacionamentos entre entidades = banco de grafos (nós e arestas).",
+  "certa": "Uma rede social de pessoas e suas relações é modelada naturalmente como grafo: pessoas como nós e relações como arestas.",
+  "erradas": {
+   "A": "Banco colunar serve a análise de grandes volumes por coluna, não a relações.",
+   "B": "Chave-valor não representa relacionamentos.",
+   "C": "Documentos guardam registros aninhados, não redes de relações.",
+   "E": "'Matricial com dimensões hierárquicas' não é tipo NoSQL usual."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-62",
+  "topico": "transacoes-concorrencia",
+  "regra": "Savepoint com nome repetido: o novo esconde o antigo; RELEASE libera o mais recente e o antigo volta a valer.",
+  "certa": "1º ROLLBACK volta ao 2º savepoint e desfaz o registro 3. RELEASE libera esse savepoint, e o nome passa a indicar o 1º. 2º ROLLBACK volta ao 1º e desfaz o registro 2. Fica só o 1.",
+  "erradas": {
+   "B": "O registro 1 foi inserido antes de qualquer savepoint e nunca é desfeito.",
+   "C": "O registro 3 é desfeito no primeiro ROLLBACK TO.",
+   "D": "O registro 2 é desfeito no segundo ROLLBACK TO, que volta ao primeiro savepoint.",
+   "E": "Os registros 2 e 3 são desfeitos; o 1 permanece."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-41",
+  "topico": "administracao-sgbd",
+  "regra": "PostgreSQL: CREATE SCHEMA ... AUTHORIZATION; privilégio para tabelas futuras = ALTER DEFAULT PRIVILEGES; apagar com condição = DELETE.",
+  "certa": "Cria o esquema com dono dadosadm e, via ALTER DEFAULT PRIVILEGES, dá DELETE a ad1 nas tabelas que dadosadm criar; DELETE aceita WHERE.",
+  "erradas": {
+   "A": "'CREATE PRIVILEGES' não existe, e TRUNCATE apaga tudo sem condição.",
+   "B": "SET SCHEMA não cria esquema e USAGE não permite apagar linhas.",
+   "C": "'INSERT SCHEMA' não existe e UPDATE não apaga registros.",
+   "E": "'BEGIN SCHEMA' e 'SET PRIVILEGES' não existem, e REVOKE retira privilégio."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-42",
+  "topico": "indexacao-otimizacao",
+  "regra": "Baixa cardinalidade (poucos valores distintos, ex.: UF) em DW = índice bitmap.",
+  "certa": "O índice bitmap guarda um mapa de bits por valor distinto; é compacto e rápido para colunas com poucos valores, como UF.",
+  "erradas": {
+   "A": "Hash serve a igualdade exata em alta cardinalidade.",
+   "C": "Caching não é tipo de índice.",
+   "D": "Clustered ordena fisicamente; não é o indicado para baixa cardinalidade.",
+   "E": "Non-clustered (árvore B) é ruim para poucos valores distintos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-43",
+  "topico": "inteligencia-negocio",
+  "regra": "Chave artificial no DW, independente das chaves de origem = chave surrogada (gerada pelo ETL).",
+  "certa": "Para evitar conflito entre chaves naturais de várias fontes, o ETL gera chaves surrogadas, inteiros sequenciais sem significado de negócio.",
+  "erradas": {
+   "A": "Controle de versões não gera chaves de dimensão.",
+   "B": "Barramento integra data marts, não cria chaves.",
+   "C": "SCD trata mudanças de atributos; usa surrogate, mas não é a técnica pedida.",
+   "D": "Gerenciador de hierarquias organiza níveis, não chaves."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-45",
+  "topico": "sgbd-sql-nosql",
+  "regra": "MongoDB: junção entre coleções = $lookup no aggregate.",
+  "certa": "O $lookup junta documentos de outra coleção (Endereco) por um campo, gerando o array detalhes_endereco.",
+  "erradas": {
+   "A": "$skip pula documentos.",
+   "B": "$sort ordena.",
+   "C": "$match filtra documentos.",
+   "D": "$group agrupa e agrega."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-46",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Busca por palavras ($text) no MongoDB exige índice do tipo 'text'.",
+  "certa": "$text com $search só funciona com índice de texto; createIndex({\"descricao\":\"text\"}) o cria.",
+  "erradas": {
+   "A": "\"2\" não é tipo de índice válido.",
+   "B": "\"2d\" é índice geoespacial plano.",
+   "D": "\"hashed\" serve a igualdade/sharding, não busca textual.",
+   "E": "2dsphere é geoespacial, e unique impediria descrições repetidas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-53",
+  "topico": "administracao-sgbd",
+  "regra": "Banco estatístico: impedir inferir dados individuais com ruído nos resultados e particionamento.",
+  "certa": "Para liberar só estatísticas sem revelar indivíduos, introduz-se ruído nos resultados e particiona-se o banco, dificultando inferências.",
+  "erradas": {
+   "A": "Bind e escape previnem SQL injection, não inferência estatística.",
+   "B": "Bloquear funções de agregação impede o próprio uso estatístico.",
+   "C": "Criptografar dados não impede inferência por consultas agregadas.",
+   "E": "Classe de segurança por programa é controle obrigatório de acesso, não proteção estatística."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-61",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Fragmentação horizontal = subconjunto de LINHAS; vertical = subconjunto de COLUNAS; replicação = cópias.",
+  "certa": "Na fragmentação horizontal, uma tabela é dividida em subconjuntos de linhas distribuídos pelos nós da rede.",
+  "erradas": {
+   "A": "Copiar os mesmos dados em vários nós é replicação.",
+   "C": "Emitir comando independente do local é transparência de localização.",
+   "D": "Distribuir transação entre nós é transação distribuída.",
+   "E": "Subconjunto de colunas é fragmentação vertical."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-62",
+  "topico": "transacoes-concorrencia",
+  "regra": "Atualização adiada (grava no banco só após commit) = NO-UNDO/REDO.",
+  "certa": "Como as atualizações só iam ao banco após a confirmação, nada precisa ser desfeito; na falha, refazem-se pelo log as transações confirmadas: NO-UNDO/REDO.",
+  "erradas": {
+   "B": "UNDO/REDO é da atualização imediata, que grava antes do commit.",
+   "C": "UNDO/NO-REDO exige gravar tudo antes do commit.",
+   "D": "Write-ahead logging é regra de gravação do log, não o algoritmo descrito.",
+   "E": "Steal/no-force é política de buffer que exige UNDO e REDO."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-73",
+  "topico": "indexacao-otimizacao",
+  "regra": "Heurística: reordenar folhas para executar primeiro as SELEÇÕES mais restritivas, não projeções.",
+  "certa": "O erro está em C: a etapa correta posiciona primeiro as relações com as operações de seleção mais restritivas, não de projeção.",
+  "erradas": {
+   "A": "Etapa correta: desmembrar seleções conjuntivas em cascata.",
+   "B": "Etapa correta: empurrar seleções para baixo na árvore.",
+   "D": "Etapa correta: produto cartesiano seguido de seleção vira junção.",
+   "E": "Etapa correta: empurrar projeções para baixo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-57",
+  "topico": "sql",
+  "regra": "LEFT JOIN mantém todas as linhas da esquerda; só multiplica se houver mais de um casamento.",
+  "certa": "TB_STUDENT_A tem 5 linhas; Maria e João casam com uma linha cada em B, e as outras três vêm com nulos. Total: 5.",
+  "erradas": {
+   "A": "2 seria só os casamentos (INNER JOIN).",
+   "B": "O LEFT JOIN mantém as 5 linhas da tabela A.",
+   "C": "Nenhuma linha de A é perdida.",
+   "E": "Não há casamento duplo; seriam 6 só se algum nome repetisse em B."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-59",
+  "topico": "inteligencia-negocio",
+  "regra": "Elmasri: DW empresarial = projeto imenso; DW virtual = visões materializadas dos bancos operacionais; data mart = departamental.",
+  "certa": "Só II: data mart tem foco específico num setor da organização. I e III trocam as definições de DW empresarial e virtual.",
+  "erradas": {
+   "A": "I descreve DW virtual, não empresarial.",
+   "C": "III descreve DW empresarial, não data mart virtual.",
+   "D": "I é falsa.",
+   "E": "III é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-60",
+  "topico": "inteligencia-negocio",
+  "regra": "Roll-up = agrega (menos detalhe); drill-down = detalha (mais detalhe). Cuidado com inversões.",
+  "certa": "I e II invertem os conceitos: roll-up generaliza e drill-down revela detalhes. III é verdadeira: slice-and-dice faz projeções nas dimensões.",
+  "erradas": {
+   "A": "I e II estão invertidas.",
+   "B": "I e II estão invertidas e III é verdadeira.",
+   "D": "II descreve roll-up, não drill-down.",
+   "E": "III é verdadeira."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-31",
+  "topico": "administracao-sgbd",
+  "regra": "Oracle: tablespace (lógico) ↔ datafiles (físico); SYSTEM é criada automaticamente; não existe tablespace LOG.",
+  "certa": "I e II corretas. III é falsa: redo logs são arquivos próprios (redo log files), não uma tablespace chamada LOG.",
+  "erradas": {
+   "A": "Incompleta: II também é correta.",
+   "B": "Incompleta: I também é correta.",
+   "D": "III é falsa.",
+   "E": "III é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-33",
+  "topico": "indexacao-otimizacao",
+  "regra": "Árvore balanceada = todas as folhas à mesma distância da raiz.",
+  "certa": "Uma árvore B é balanceada quando todas as folhas estão no mesmo nível, ou seja, o caminho de cada folha até a raiz tem o mesmo comprimento.",
+  "erradas": {
+   "A": "Busca logarítmica é consequência do balanceamento, não sua definição.",
+   "B": "Chaves ordenadas valem para qualquer árvore de busca, balanceada ou não.",
+   "C": "Busca por intervalo é recurso, não definição de balanceamento.",
+   "D": "O número de ponteiros varia entre o mínimo e o máximo permitidos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-36",
+  "topico": "sql",
+  "regra": "SQL Server: permissões = GRANT, DENY, REVOKE. Não existem ALLOW nem PERMIT.",
+  "certa": "GRANT concede, DENY nega explicitamente (prevalece) e REVOKE remove uma concessão ou negação.",
+  "erradas": {
+   "A": "Allow e Remove não existem; Create é DDL.",
+   "B": "Allow não é comando do SQL Server.",
+   "C": "Create e Drop são DDL e Permit não existe.",
+   "E": "Drop é DDL e Permit não existe."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-38",
+  "topico": "sql",
+  "regra": "Autoincremento: MySQL AUTO_INCREMENT = SQL Server IDENTITY(início, passo).",
+  "certa": "No SQL Server, IDENTITY(1,1) gera valores automáticos sequenciais, como o AUTO_INCREMENT do MySQL.",
+  "erradas": {
+   "A": "AUTO_NUMBER não existe no SQL Server (AutoNumber é do Access).",
+   "B": "COUNTER é do Access, não do SQL Server.",
+   "D": "INCREMENT não é cláusula de coluna no SQL Server.",
+   "E": "TIMESTAMP (rowversion) é versão binária da linha, não contador."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-39",
+  "topico": "sql",
+  "regra": "Gerar 1..1000 com tabela 1..10: produto cartesiano de três cópias, cada uma como dígito (n−1), e somar 1.",
+  "certa": "(n1−1)*100 + (n2−1)*10 + (n3−1) vai de 0 a 999 sem repetição; somando 1, de 1 a 1000. O ORDER BY 1 ordena.",
+  "erradas": {
+   "B": "Sem o +1, gera 0 a 999.",
+   "C": "Sem subtrair 1, gera valores de 111 em diante, com repetições.",
+   "D": "Usa só n1, gerando 10 linhas.",
+   "E": "Gera de 111 a 1110, com repetições e sem cobrir 1..1000."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-40",
+  "topico": "sql",
+  "regra": "Monte as linhas na ordem do ORDER BY e conte; aplique o WHERE a cada par.",
+  "certa": "n2 = 10 − n1, ordenado por n1: (1,9)=19, (2,8)=28, (3,7)=37, (4,6)=46. A quarta linha é 46.",
+  "erradas": {
+   "A": "45 não surge: n1=4 exige n2=6, dando 46.",
+   "C": "54 não ocorre; n1=5 dá n2=5, que é 55 e é a quinta linha.",
+   "D": "55 é a quinta linha (n1=5).",
+   "E": "64 é a sexta linha (n1=6)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-41",
+  "topico": "sql",
+  "regra": "EXISTS correlacionado: teste cada linha; aqui, quais números de 1 a 10 são a² + b³ com a, b em 1..10.",
+  "certa": "b=1: a²+1 dá 2, 5, 10. b=2: a²+8 dá 9. b≥3 passa de 10. Números: 2, 5, 9, 10 — quatro linhas.",
+  "erradas": {
+   "A": "Há valores que satisfazem a soma, ex.: 2 = 1 + 1.",
+   "B": "Além de 2 e 5, também há 9 e 10.",
+   "C": "São quatro: 2, 5, 9 e 10.",
+   "E": "Nem todos os números de 1 a 10 são a² + b³; 1, 3, 4, 6, 7, 8 não são."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-42",
+  "topico": "modelagem-dados",
+  "regra": "Para BCNF, todo determinante vira chave: cada regra de negócio de unicidade gera um UNIQUE.",
+  "certa": "Cada par mandante×visitante ocorre uma vez: (mandante, visitante). Um time não joga duas vezes no mesmo dia: (mandante, data) e (visitante, data). As três determinam o jogo.",
+  "erradas": {
+   "A": "Faltam (mandante, data) e (visitante, data), que também determinam o jogo.",
+   "B": "Falta (mandante, visitante), pois cada confronto com mando ocorre uma vez.",
+   "C": "Incluir gols torna as chaves não mínimas e não garante a regra de data.",
+   "D": "(visitante, mandante) é o mesmo conjunto de colunas; faltam as restrições com data."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-58",
+  "topico": "indexacao-otimizacao",
+  "regra": "Bitmap: cada bit é uma linha; OR entre condições = OR bit a bit dos mapas; conte os bits 1.",
+  "certa": "A=1010 → 000000011 (linhas 8 e 9). B=316 → 000100001 (linhas 4 e 9). OR: 000100011 → linhas 4, 8 e 9. sum(1) conta 3.",
+  "erradas": {
+   "A": "Há linhas que atendem às condições; o resultado não é zero.",
+   "B": "A linha 9 é comum, mas o OR também inclui as linhas 4 e 8.",
+   "C": "Somar 2 + 2 conta a linha 9 duas vezes; no OR ela conta uma vez.",
+   "E": "sum(1) só dá NULL se nenhuma linha for selecionada, e há 3."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-59",
+  "topico": "administracao-sgbd",
+  "regra": "Oracle: PARTITION BY RANGE / HASH / LIST são métodos de particionamento de tabelas.",
+  "certa": "BY RANGE, BY HASH e BY LIST aparecem na cláusula PARTITION BY do CREATE TABLE, definindo tabelas particionadas.",
+  "erradas": {
+   "A": "Índices clusterizados não usam essas cláusulas.",
+   "B": "Clustered tables (clusters Oracle) usam CLUSTER, não PARTITION BY.",
+   "C": "Tabelas organizadas por índice (IOT) usam ORGANIZATION INDEX.",
+   "D": "Nested tables são coleções, sem PARTITION BY RANGE/HASH/LIST."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-60",
+  "topico": "sql",
+  "regra": "Lógica de 3 valores: o desconhecido (?) se propaga, exceto em F AND ? = F e V OR ? = V.",
+  "certa": "Todas as linhas estão corretas: nenhuma tem F AND ? (que daria F) ou V OR ? (que daria V), únicos casos em que o desconhecido não se propaga.",
+  "erradas": {
+   "A": "As linhas 4 e 5 também estão corretas (NOT ? = ? e ? AND ? = ?).",
+   "B": "A linha 3 também está correta: ? OR ? = ?.",
+   "C": "A linha 2 também está correta: F OR ? = ?.",
+   "D": "A linha 1 também está correta: V AND ? = ?."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-61",
+  "topico": "sql",
+  "regra": "LIKE padrão SQL: % (vários) e _ (um) valem igual em SQL Server e MySQL.",
+  "certa": "O operador LIKE e seus curingas % e _ são do padrão SQL e funcionam igual no MySQL; o comando pode ser mantido.",
+  "erradas": {
+   "A": "MySQL suporta LIKE; REGEXP é opcional.",
+   "C": "'*' não é curinga do LIKE; '%' é o correto nos dois.",
+   "D": "SQL Server não usa '*' no LIKE; não há o que trocar.",
+   "E": "'?' não é curinga do LIKE no SQL Server; o de um caractere já é '_'."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-62",
+  "topico": "sql",
+  "regra": "FULL OUTER JOIN mostra todas as linhas de ambos os lados; se nada de TB aparece, TB está vazia.",
+  "certa": "Num FULL OUTER JOIN, cada linha de TB apareceria, casando ou não. Como o resultado só tem linhas de TA com B nulo, TB não tem linha alguma.",
+  "erradas": {
+   "B": "Linhas de TB sem correspondência apareceriam com A nulo.",
+   "C": "Se os valores de B casassem com A, B não seria NULL nessas linhas.",
+   "D": "Seis linhas de TB apareceriam como linhas com A nulo.",
+   "E": "Um valor casado apareceria com B preenchido."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-63",
+  "topico": "modelagem-dados",
+  "regra": "Armstrong: reflexividade (Y ⊆ X ⇒ X→Y), aumento (X→Y ⇒ XW→YW), transitividade (X→Y, Y→Z ⇒ X→Z).",
+  "certa": "I é a transitividade e III é a reflexividade, ambas válidas. II é falsa: o aumento gera XW → YW, não XW → ZW.",
+  "erradas": {
+   "A": "III também é válida (reflexividade).",
+   "B": "II é falsa: troca Y por Z no aumento.",
+   "D": "II é falsa e I, válida, ficou de fora.",
+   "E": "II é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-64",
+  "topico": "sql",
+  "regra": "EXISTS correlacionado com a própria tabela sempre acha a própria linha: o DELETE apaga tudo.",
+  "certa": "Toda linha de T encontra pelo menos ela mesma em t1 com A, B e C iguais; o EXISTS é sempre verdadeiro e todas as linhas são removidas, inclusive as não repetidas.",
+  "erradas": {
+   "A": "Não há como distinguir cópias; o EXISTS vale para todas.",
+   "B": "A paridade de n não importa; todas as linhas são apagadas.",
+   "C": "A paridade de n não importa; todas as linhas são apagadas.",
+   "D": "A linha não repetida (2, 2, 2) também casa consigo mesma e é apagada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-65",
+  "topico": "sql",
+  "regra": "ORDER BY aceita coluna não selecionada, posição e expressão; agregação sem GROUP BY junto de colunas comuns dá erro.",
+  "certa": "I (coluna fora do SELECT), II (posição) e IV (expressão B+C) são aceitos nos três SGBDs. III usa max(C) com colunas não agregadas e sem GROUP BY: erro.",
+  "erradas": {
+   "A": "IV também é aceito: ORDER BY por expressão é válido.",
+   "B": "III é inválido: agregação misturada com colunas sem GROUP BY.",
+   "D": "III é inválido e II, válido, ficou de fora.",
+   "E": "III é inválido e I, válido, ficou de fora."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-30",
+  "topico": "sql",
+  "regra": "Último lugar = NOT EXISTS outro no mesmo páreo com tempo MAIOR.",
+  "certa": "D mantém o cavalo quando não existe, no mesmo páreo, tempo maior que o dele; ou seja, foi o mais lento.",
+  "erradas": {
+   "A": "'FOR ALL' não existe em SQL.",
+   "B": "EXISTS tempo maior seleciona todos menos o último.",
+   "C": "Compara páreos diferentes com tempo igual; não acha o último.",
+   "E": "'WHERE ALL (subconsulta)' é sintaxe inválida."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-31",
+  "topico": "sql",
+  "regra": "Contar quantos têm tempo ≤ o seu no páreo dá a posição; NOT EXISTS posição ≠ 2 = sempre em 2º.",
+  "certa": "xpto é a posição do cavalo em cada páreo. O comando traz quem nunca teve posição diferente de 2. Mandrake foi 2º nos páreos 1 e 2 e é o único sempre em 2º.",
+  "erradas": {
+   "A": "Capricho foi 3º e 6º, não 2º.",
+   "B": "Escorial foi 5º e 4º.",
+   "C": "Estupenda foi 1º, 1º e 2º; Escorial nunca foi 2º.",
+   "E": "Uramak e Muddy River nunca ficaram em 2º."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-32",
+  "topico": "sql",
+  "regra": "Subconsulta escalar no SELECT não agrupa: sai uma linha por linha da tabela externa.",
+  "certa": "Não há GROUP BY nem DISTINCT; o SELECT externo percorre as 13 linhas de TURFE, e a subconsulta só acrescenta a média de cada cavalo. Resultado: 13 linhas.",
+  "erradas": {
+   "A": "3 é o número de páreos; não há agrupamento por páreo.",
+   "B": "6 é o número de cavalos distintos; sem DISTINCT eles se repetem.",
+   "C": "9 não corresponde a nenhum agrupamento do comando.",
+   "E": "A tabela tem 13 linhas, não 16."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-37",
+  "topico": "administracao-sgbd",
+  "regra": "MySQL 8: FULLTEXT em InnoDB e MyISAM; consulta com MATCH() AGAINST(); pode ser criado via ALTER TABLE.",
+  "certa": "Só II: a busca full-text usa MATCH(colunas) AGAINST(expressão [modificador]).",
+  "erradas": {
+   "A": "I é falsa: InnoDB também aceita FULLTEXT.",
+   "C": "I é falsa.",
+   "D": "I e III são falsas: ALTER TABLE ... ADD FULLTEXT é permitido.",
+   "E": "III é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-38",
+  "topico": "administracao-sgbd",
+  "regra": "Oracle GTT: dados privados da sessão; ON COMMIT DELETE ROWS apaga no commit; tudo some ao fim da sessão.",
+  "certa": "II e III corretas: os dados da sessão desaparecem quando ela termina, e com ON COMMIT DELETE ROWS são apagados a cada commit.",
+  "erradas": {
+   "A": "I é falsa: cada sessão só vê os próprios dados.",
+   "B": "Incompleta: III também é correta.",
+   "C": "I é falsa.",
+   "D": "I é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-37",
+  "topico": "sql",
+  "regra": "Vencedor = NOT EXISTS outro no mesmo páreo com tempo MENOR.",
+  "certa": "A mantém o cavalo quando não há, no mesmo páreo, tempo menor que o dele; é o mais rápido, o vencedor.",
+  "erradas": {
+   "B": "EXISTS tempo maior traz todos, menos o último.",
+   "C": "Compara páreos diferentes; não identifica o vencedor.",
+   "D": "EXISTS tempo menor traz todos, menos o vencedor.",
+   "E": "Só retornaria páreos com um único cavalo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-38",
+  "topico": "sql",
+  "regra": "NOT EXISTS (corrida do cavalo com alguém de tempo maior) = em todas as corridas ninguém foi mais lento.",
+  "certa": "O cavalo só aparece se não houver corrida dele em que outro cavalo teve tempo maior; isto é, chegou em último em todas as suas corridas.",
+  "erradas": {
+   "A": "É o contrário: o comando traz quem foi último em todas as corridas, não quem nunca foi.",
+   "B": "A consulta não testa vitória.",
+   "C": "A consulta compara com tempos maiores, não menores; não trata de vitória.",
+   "E": "Sempre vencer exigiria ausência de tempo menor, não maior."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-39",
+  "topico": "sql",
+  "regra": "Subconsulta escalar no SELECT não agrupa: uma linha de resultado por linha da tabela.",
+  "certa": "Sem GROUP BY nem DISTINCT, o resultado tem uma linha para cada uma das 11 linhas de TURFE; a subconsulta só adiciona a média.",
+  "erradas": {
+   "A": "3 é o número de páreos; não há agrupamento.",
+   "B": "6 é o número de cavalos distintos; sem DISTINCT eles se repetem.",
+   "C": "9 não corresponde a nenhum agrupamento.",
+   "E": "A tabela tem 11 linhas, não 16."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-46",
+  "topico": "administracao-sgbd",
+  "regra": "MySQL 8: FULLTEXT só em InnoDB e MyISAM; busca com MATCH AGAINST (não SEARCH FOR); ALTER TABLE pode criar.",
+  "certa": "Só I: FULLTEXT é suportado apenas pelos motores InnoDB e MyISAM.",
+  "erradas": {
+   "B": "II é falsa: a sintaxe é MATCH(...) AGAINST(...), não SEARCH ... FOR.",
+   "C": "II é falsa.",
+   "D": "III é falsa: ALTER TABLE ... ADD FULLTEXT é permitido.",
+   "E": "II e III são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-47",
+  "topico": "administracao-sgbd",
+  "regra": "Oracle GTT: dados visíveis só na própria sessão e removidos ao fim dela; o padrão é ON COMMIT DELETE ROWS.",
+  "certa": "A banca deu I e II: dados somem ao fim da sessão e só a própria sessão os vê. Porém, sem cláusula ON COMMIT, o padrão Oracle é DELETE ROWS, o que tornaria III também correta.",
+  "erradas": {
+   "A": "Incompleta: II também é correta.",
+   "B": "Incompleta: I também é correta.",
+   "D": "A banca considerou III falsa, entendendo que os dados não somem no commit.",
+   "E": "A banca considerou III falsa, e I é correta."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-48",
+  "topico": "sql",
+  "regra": "SQL Server ON DELETE/UPDATE: NO ACTION, CASCADE, SET NULL, SET DEFAULT. Não há RESTRICT nem RAISE ERROR.",
+  "certa": "As opções aceitas pelo SQL Server são CASCADE, NO ACTION, SET DEFAULT e SET NULL.",
+  "erradas": {
+   "A": "RAISE ERROR não é opção de chave estrangeira.",
+   "B": "RESTRICT existe no MySQL/PostgreSQL, não no SQL Server.",
+   "D": "RAISE ERROR não existe e falta CASCADE.",
+   "E": "RESTRICT não existe no SQL Server e faltam CASCADE e NO ACTION."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-50",
+  "topico": "inteligencia-negocio",
+  "regra": "Limpar, formatar e derivar atributos antes de minerar = pré-processamento com ferramenta ETL.",
+  "certa": "Limpeza, ajuste de formato, remoção de brancos e criação de atributos derivados são transformações típicas de ferramenta ETL.",
+  "erradas": {
+   "B": "OLAP serve à análise multidimensional, não ao preparo dos dados.",
+   "C": "Apriori é algoritmo de regras de associação (mineração).",
+   "D": "Data mart é repositório, não ferramenta de preparo.",
+   "E": "Data lake é repositório de dados brutos."
+  },
+  "discutivel": false
+ }
+]

@@ -1,0 +1,703 @@
+{
+ "fgv-cvm-2024-analista-ti-38": {
+  "regra": "Compare pagamento com consumo de cada uma: diferença dividida pelo que ELA consumiu (base é o consumo individual).",
+  "certa": "Bebel = b, Carla = 0,6b, Anita = 1,2b; total 2,8b, cada uma paga 2,8b/3 ≈ 0,933b. Carla: (0,933 − 0,6)/0,6 = 5/9 a mais.",
+  "alternativas": {
+   "A": "Anita pagou 0,267b a menos sobre 1,2b: 2/9, não 4/9.",
+   "B": "Bebel pagou menos do que consumiu (0,933b < b), 1/15 a menos.",
+   "D": "Anita pagou 2/9 a menos; 1/15 é a diferença de Bebel.",
+   "E": "Bebel pagou 1/15 a menos, não 4/15."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-39": {
+  "regra": "Desconto só no que EXCEDE 3 sacos: 3 a preço cheio, o resto com 40% de desconto.",
+  "certa": "3 · 25 = 75. Os outros 7 saem a 25 · 0,6 = 15: 7 · 15 = 105. Total 75 + 105 = 180 reais.",
+  "alternativas": {
+   "A": "150 = 10 · 15 aplica o desconto em todos os sacos.",
+   "B": "175 não sai de 75 + 7 · 15.",
+   "D": "195 não sai de 3 · 25 + 7 · 15; desconto mal aplicado.",
+   "E": "220 não sai de 75 + 105; desconto mal aplicado."
+  }
+ },
+ "fgv-cvm-2024-analista-ti-40": {
+  "regra": "Elimine possibilidades: quem é mais jovem que alguém não pode ser o mais velho (camiseta branca).",
+  "certa": "Alberto não é branco; Bernardo é mais jovem que Alberto, então não é o mais velho nem branco. Logo Cláudio é branco. Bernardo não é azul ⇒ verde; Alberto fica com azul.",
+  "alternativas": {
+   "A": "O mais velho veste branca, e quem veste branca é Cláudio.",
+   "C": "Cláudio veste branca (é o único que pode ser o mais velho).",
+   "D": "Alberto veste azul; a verde é de Bernardo.",
+   "E": "Cláudio é o mais velho (camiseta branca)."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-15": {
+  "regra": "Número que só identifica (CPF, matrícula) é qualitativo nominal; contagem é quantitativa discreta.",
+  "certa": "CPF é rótulo de identificação (não se faz conta com ele): qualitativo nominal. Sexo: categorias sem ordem, nominal. Quantidade de carros é contagem: quantitativo discreto.",
+  "alternativas": {
+   "B": "Sexo não tem ordem natural: é nominal, não ordinal.",
+   "C": "Quantidade de carros é contagem (valores inteiros): discreta, não contínua.",
+   "D": "CPF não tem ordem com significado: é nominal, não ordinal.",
+   "E": "CPF não é medida quantitativa, e quantidade de carros é discreta."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-46": {
+  "regra": "Calcule cada métrica: L1 = Σ|xᵢ|, L2 = √Σxᵢ², desvio absoluto à mediana, √Σ(xᵢ − x̄)² (sempre ≤ L2).",
+  "certa": "L1 = 9. L2 = √25 = 5. Mediana 0,5: |1,5|+|1,5|+|3,5|+|2,5| = 9. Média 0,75: Σ(xᵢ − x̄)² = 25 − 4·0,5625 = 22,75, raiz ≈ 4,77. Logo 4 é a menor e 1 = 3.",
+  "alternativas": {
+   "A": "1 e 3 coincidem (9), mas são as MAIORES, não as menores.",
+   "B": "3 vale 9 (a maior), e 2 (5) difere de 4 (≈ 4,77).",
+   "C": "1 vale 9, não é a menor; e 2 ≠ 4.",
+   "E": "2 (5) e 4 (≈ 4,77) não coincidem; 4 fica menor porque a média não é zero."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-48": {
+  "regra": "Bayes: P(faixa | inadimplente) = P(faixa)·P(inad | faixa) / Σ das mesmas parcelas.",
+  "certa": "X ~ N(6, σ = 2): P(X < 4) = P(Z < −1) = 0,16; P(X > 7) = P(Z > 0,5) = 0,31; meio = 0,53. P(inad) = 0,032 + 0,212 + 0,186 = 0,43. Resposta: 0,212/0,43 = 106/215.",
+  "alternativas": {
+   "A": "48/215 não corresponde a 0,212/0,43.",
+   "B": "62/215 não corresponde a 0,212/0,43.",
+   "C": "96/215 não corresponde a 0,212/0,43.",
+   "E": "158/215 não corresponde a 0,212/0,43; seria a probabilidade de outra composição de faixas."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-49": {
+  "regra": "Aprovados esperados = n · P(X ≥ 4), com X ~ Binomial(6; 1/4).",
+  "certa": "P(X ≥ 4) = [15·3² + 6·3 + 1]/4⁶ = (135 + 18 + 1)/4096 = 154/4096. 2048 · 154/4096 = 77.",
+  "alternativas": {
+   "B": "85 não sai de 2048 · 154/4096.",
+   "C": "98 não sai de 2048 · 154/4096.",
+   "D": "116 não sai da binomial com p = 1/4.",
+   "E": "128 não sai de 2048 · 154/4096 = 77."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-50": {
+  "regra": "Exponencial: mediana = ln 2/λ (≠ média 1/λ).",
+  "certa": "Metade resgata quando P(T ≤ t) = 0,5: e^(−0,05t) = 0,5 ⇒ t = ln 2/0,05 = 0,7/0,05 = 14 meses.",
+  "alternativas": {
+   "A": "7 meses usa ln 2/0,1; λ é 0,05.",
+   "B": "11 meses não sai de ln 2/0,05.",
+   "D": "18 meses não sai de ln 2/0,05.",
+   "E": "20 meses é a média (1/λ), não a mediana."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-51": {
+  "regra": "Poisson condicional: P(N ≥ 2 | N ≥ 1) = [1 − P(0) − P(1)]/[1 − P(0)]; em 1 hora, λ = 4.",
+  "certa": "λ = 4 por hora. P(0) = e⁻⁴ = 0,018; P(1) = 4e⁻⁴ = 0,072. (1 − 0,09)/(1 − 0,018) = 0,91/0,982 = 455/491.",
+  "alternativas": {
+   "A": "72/910 usa P(1) no lugar errado; a condicional é 0,91/0,982.",
+   "B": "18/125 não sai de 0,91/0,982.",
+   "C": "288/982 usa P(N = 1) no numerador; pede-se N ≥ 2.",
+   "D": "91/100 é P(N ≥ 2) sem condicionar a N ≥ 1."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-52": {
+  "regra": "Método dos momentos: iguale E[X] à média amostral e resolva para o parâmetro.",
+  "certa": "E[X] = ∫(θ+1)x^(θ+1)dx = (θ+1)/(θ+2). Média amostral = 2,0/5 = 0,4. (θ+1)/(θ+2) = 0,4 ⇒ 0,6θ = −0,2 ⇒ θ = −1/3.",
+  "alternativas": {
+   "A": "−2/3 não satisfaz (θ+1)/(θ+2) = 0,4.",
+   "C": "1/3 inverte o sinal; o resultado é −1/3.",
+   "D": "2/5 confunde θ com a média amostral 0,4.",
+   "E": "2/3 não satisfaz (θ+1)/(θ+2) = 0,4."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-53": {
+  "regra": "f(x) = θ²x e^(−θx) é Gama(2, θ): média 2/θ; o EMV é θ̂ = 2/x̄.",
+  "certa": "Log-verossimilhança: 2n ln θ − θΣx + const. Derivando: 2n/θ = Σx ⇒ θ̂ = 2/x̄ = 2/400 = 1/200.",
+  "alternativas": {
+   "A": "1/40 não sai de 2/400.",
+   "B": "1/80 não sai de 2/400.",
+   "C": "1/100 = 4/400 usa fator errado; θ̂ = 2/x̄.",
+   "E": "1/400 = 1/x̄ é o EMV da exponencial; aqui a forma é Gama(2), θ̂ = 2/x̄."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-54": {
+  "regra": "IC da variância: [(n−1)s²/χ²_sup ; (n−1)s²/χ²_inf]. Limite INFERIOR usa o quantil MAIOR (cauda 2,5%).",
+  "certa": "n = 8 ⇒ 7 g.l.; s² = 64. Limite inferior = 7 · 64/16,013 = 448/16,013 ≈ 28.",
+  "alternativas": {
+   "A": "16 não sai de 448/16,013.",
+   "B": "20 não sai de 448/16,013.",
+   "C": "24 não sai de 448/16,013.",
+   "E": "32 não sai de 448/16,013 ≈ 28."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-55": {
+  "regra": "σ desconhecido e n pequeno ⇒ t com n − 1 g.l.; H1 'superior a' ⇒ teste unilateral (cauda de 10%, 5%, 1%).",
+  "certa": "t = (15,85 − 15)/(2/√16) = 0,85/0,5 = 1,7. Com 15 g.l.: 1,341 (10%) < 1,7 < 1,753 (5%). Só rejeita H0 a 10%.",
+  "alternativas": {
+   "A": "σ desconhecido exige t, não Z; com t, 1,7 < 1,753 e não rejeita a 5%.",
+   "B": "Usa valores da normal (1,96; 1,64), e bilaterais; o certo é t unilateral com 15 g.l.",
+   "C": "Usa críticos da normal (1,64; 1,28); com σ desconhecido o teste é t.",
+   "E": "Usa críticos bilaterais (2,947; 2,131; 1,753); o teste é unilateral."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-56": {
+  "regra": "Teste unilateral à esquerda com σ conhecido: rejeita se x̄ ≤ μ0 − z_α·σ/√n (z de 10% = 1,28).",
+  "certa": "σ/√n = 5/4 = 1,25. Crítico: 4 − 1,28 · 1,25 = 4 − 1,6 = 2,4.",
+  "alternativas": {
+   "A": "1,6 é a margem (1,28 · 1,25), não o valor crítico da média.",
+   "B": "1,8 não sai de 4 − 1,28 · 1,25.",
+   "D": "3,6 divide σ por n (5/16) em vez de √n (5/4).",
+   "E": "5,6 = 4 + 1,6 põe o crítico na cauda direita; H1 é 'inferior a 4'."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-58": {
+  "regra": "Cov(β̂0, β̂1) = −x̄·s²/Sxx, com s² = SQRes/(n − 2) (estimador não viciado).",
+  "certa": "s² = (4 + 1 + 1)/(3 − 2) = 6. x̄ = 5/3. Sxx = 9 − 3·(25/9) = 2/3. Cov = −(5/3)·6/(2/3) = −15.",
+  "alternativas": {
+   "A": "−4 não sai de −x̄·s²/Sxx.",
+   "B": "−5 usa s² = SQRes/n = 2; o não viciado divide por n − 2 (s² = 6).",
+   "C": "−10 não sai de −(5/3)·6/(2/3).",
+   "E": "−20 não sai de −(5/3)·6/(2/3) = −15."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-59": {
+  "regra": "AR(1) estacionário: média de longo prazo μ = φ0/(1 − φ1).",
+  "certa": "4 = φ0/(1 − 0,8) ⇒ φ0 = 4 · 0,2 = 0,8.",
+  "alternativas": {
+   "A": "0,2 é 1 − φ1, não φ0.",
+   "B": "0,4 não satisfaz φ0/(1 − 0,8) = 4.",
+   "C": "0,5 não satisfaz φ0/(1 − 0,8) = 4.",
+   "D": "0,6 não satisfaz φ0/(1 − 0,8) = 4."
+  }
+ },
+ "fgv-cvm-2024-analista-ciencia-dados-tarde-60": {
+  "regra": "Engle-Granger: H0 do ADF nos resíduos = raiz unitária. Não rejeitar ⇒ resíduos não estacionários ⇒ NÃO cointegradas.",
+  "certa": "As séries são I(1), não estacionárias. Não rejeitar H0 do ADF significa que os resíduos têm raiz unitária; sem resíduo estacionário, não há cointegração.",
+  "alternativas": {
+   "A": "Séries I(1) não são estacionárias, e os resíduos aqui também não são.",
+   "B": "Séries I(1) não são estacionárias em nível.",
+   "C": "Não rejeitar H0 indica resíduos COM raiz unitária, não estacionários.",
+   "D": "Não rejeitar H0 do ADF significa que os resíduos POSSUEM raiz unitária."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-16": {
+  "regra": "'Certeza' = pior caso: tire primeiro todas as bolas que não servem, depois +1.",
+  "certa": "No pior caso saem as 3 brancas e as 5 vermelhas (8 bolas). A 9ª é obrigatoriamente amarela ou preta: N = 9.",
+  "alternativas": {
+   "A": "Com 8 bolas pode-se tirar só brancas e vermelhas.",
+   "C": "10 garante, mas não é o mínimo.",
+   "D": "11 garante, mas não é o mínimo.",
+   "E": "12 garante, mas não é o mínimo."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-17": {
+  "regra": "União de conjuntos: total = soma − interseções (aqui B∩C = ∅, sem tripla).",
+  "certa": "32 = 20 + 14 + 9 − |A∩B| − |A∩C| ⇒ |A∩B| + |A∩C| = 11. Só A = 20 − 11 = 9.",
+  "alternativas": {
+   "A": "4 não confere: só A = 20 − 11 = 9.",
+   "B": "5 não confere: só A = 20 − 11.",
+   "C": "6 não confere: só A = 20 − 11.",
+   "D": "8 não confere: só A = 20 − 11 = 9."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-18": {
+  "regra": "Em n anos, a soma das idades de 2 filhos cresce 2n; a do pai, n.",
+  "certa": "Filhos x e x + 1: soma 2x + 1; pai 3(2x + 1). Em 22 anos: 6x + 3 + 22 = 2x + 1 + 44 ⇒ x = 5. Pai = 3 · 11 = 33.",
+  "alternativas": {
+   "A": "27 = 3 · 9 não satisfaz a condição dos 22 anos.",
+   "C": "36 não é 3 vezes uma soma ímpar 2x + 1 compatível.",
+   "D": "39 = 3 · 13: em 22 anos pai 61, filhos 57.",
+   "E": "45 = 3 · 15: em 22 anos pai 67, filhos 59."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-19": {
+  "regra": "Restrição primeiro: posicione quem tem restrição, depois permute os demais.",
+  "certa": "Alberto escolhe um dos 4 lugares laterais; os outros 4 se permutam nos 4 restantes: 4 · 4! = 96.",
+  "alternativas": {
+   "A": "48 é metade do correto; Alberto tem 4 lugares possíveis, não 2.",
+   "B": "60 não sai de 4 · 4!.",
+   "C": "72 não sai de 4 · 4!.",
+   "E": "120 = 5! ignora a restrição; dela se tiram 24 com Alberto na cabeceira."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-20": {
+  "regra": "'Se P então Q' equivale à contrapositiva 'se ~Q então ~P'; recíproca e inversa NÃO são equivalentes.",
+  "certa": "Original: não deve ⇒ não teme. Contrapositiva: teme ⇒ deve. 'Quem teme, deve.'",
+  "alternativas": {
+   "A": "É a recíproca (não teme ⇒ não deve), não equivalente.",
+   "B": "É a inversa (deve ⇒ teme), não equivalente.",
+   "D": "Não é equivalente; a negação da frase seria 'alguém não deve e teme'.",
+   "E": "A original equivale a 'deve ou não teme', não a 'teme ou deve'."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-21": {
+  "regra": "Voltar de um aumento: divida por (1 + taxa); não subtraia a taxa do valor reajustado.",
+  "certa": "2772/1,10 = 2520. Conferindo: 2520 · 1,1 = 2772.",
+  "alternativas": {
+   "A": "2072 não é 2772/1,1.",
+   "B": "2494,80 = 2772 · 0,9: tira 10% do valor novo, erro clássico.",
+   "D": "2507,70 não é 2772/1,1.",
+   "E": "2527,20 não é 2772/1,1."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-22": {
+  "regra": "Use a condição da moda para achar x; depois ordene e pegue o termo central.",
+  "certa": "Sem x, 2 e 5 aparecem duas vezes; moda única 2 exige x = 2. Ordenado: 1,2,2,2,3,4,5,5,6,7,8; 6º termo = 4.",
+  "alternativas": {
+   "A": "2 é a moda, não a mediana.",
+   "B": "3 é o 5º termo; com 11 dados a mediana é o 6º.",
+   "D": "5 não é o termo central da lista ordenada.",
+   "E": "6 não é o termo central da lista ordenada."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-23": {
+  "regra": "Condicional falsa ⇔ antecedente verdadeiro e consequente falso.",
+  "certa": "Antecedente V: Pedro é senador e Simone não é deputada. Consequente F: Carlota não é vereadora.",
+  "alternativas": {
+   "B": "Antecedente falso tornaria a condicional verdadeira.",
+   "C": "Consequente verdadeiro (Carlota vereadora) torna a condicional verdadeira.",
+   "D": "Antecedente falso (Pedro não senador) torna a condicional verdadeira.",
+   "E": "Pedro não é senador: antecedente falso, condicional verdadeira."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-24": {
+  "regra": "Caminho de volta: inverta a ORDEM dos passos e troque cada direção pela oposta.",
+  "certa": "NNLNOO invertido fica OONLNN; trocando direções (O→L, N→S, L→O): LLSOSS.",
+  "alternativas": {
+   "A": "Troca as direções mas mantém a ordem original.",
+   "B": "Inverte a ordem mas não troca as direções.",
+   "C": "Mantém O no início; o primeiro passo da volta é para leste.",
+   "D": "Usa N na volta; quem foi para o norte volta para o sul."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-25": {
+  "regra": "Cadeia de dois passos: some os caminhos (amanhã chove ou não) até depois de amanhã.",
+  "certa": "Hoje seco. Amanhã chove 0,1 ou não 0,9. Depois de amanhã seco: 0,1 · 0,4 + 0,9 · 0,9 = 0,04 + 0,81 = 0,85.",
+  "alternativas": {
+   "A": "90% é só um passo (amanhã sem chuva).",
+   "C": "81% considera só o caminho seco-seco; falta 0,1 · 0,4.",
+   "D": "76% não sai de 0,04 + 0,81.",
+   "E": "72% não sai de 0,04 + 0,81."
+  }
+ },
+ "fgv-mpgo-2022-analista-informatica-35": {
+  "regra": "XOR = 'um ou outro, mas não ambos': (P | Q) & ~(P & Q).",
+  "certa": "~(P & Q) & (P | Q) é verdadeira quando pelo menos um é V e não os dois: exatamente a disjunção exclusiva.",
+  "alternativas": {
+   "A": "(~P | Q) & (P | ~Q) é a bicondicional (P ↔ Q), o oposto do XOR.",
+   "B": "Reduz-se a P & Q: só verdadeira com ambos V.",
+   "C": "~(P & ~Q) é P → Q, não XOR.",
+   "E": "~(P & Q) | (P & Q) é sempre verdadeira (tautologia)."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-21": {
+  "regra": "det(kA) = kⁿ·det(A), com n = ordem da matriz.",
+  "certa": "Matriz 4 × 4: det(3A) = 3⁴ · 2 = 81 · 2 = 162.",
+  "alternativas": {
+   "A": "6 = 3 · 2 multiplica por k só uma vez.",
+   "B": "12 não sai de 3⁴ · 2.",
+   "C": "24 = 3 · 4 · 2 não segue kⁿ.",
+   "D": "64 não sai de 3⁴ · 2."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-22": {
+  "regra": "Ache m pela raiz dada; Girard em x³ + bx² + cx + d: produto das raízes = −d.",
+  "certa": "P(2) = 8 + 8 − 10 + m = 0 ⇒ m = −6. Produto das raízes = −m = 6. Outras duas: 6/2 = 3.",
+  "alternativas": {
+   "B": "−3 erra o sinal: produto das três é −d = 6.",
+   "C": "6 é o produto das três raízes; falta dividir por 2.",
+   "D": "−6 é o valor de m, não o produto pedido.",
+   "E": "−4 não sai de Girard com m = −6."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-23": {
+  "regra": "Produto par = complemento de 'ambos ímpares': P = 1 − P(ímpar)·P(ímpar).",
+  "certa": "P(ambos ímpares) = (4/9)·(5/9) = 20/81. P(produto par) = 1 − 20/81 = 61/81.",
+  "alternativas": {
+   "A": "1/2 não considera as composições das urnas.",
+   "B": "4/9 é só P(ímpar) na urna A.",
+   "C": "5/9 é só P(par) na urna A.",
+   "D": "20/81 é P(produto ímpar), o complemento."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-24": {
+  "regra": "'Não juntas' = total − juntas; divida pelas repetições (A e S repetidos).",
+  "certa": "Total: 6!/(2!·2!) = 180. SS juntos como bloco: 5!/2! = 60. Não juntos: 180 − 60 = 120.",
+  "alternativas": {
+   "A": "720 = 6! ignora as letras repetidas e a restrição.",
+   "B": "360 = 6!/2! divide só por uma repetição.",
+   "D": "84 não sai de 180 − 60.",
+   "E": "72 não sai de 180 − 60."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-25": {
+  "regra": "Produto de matrizes não é comutativo: calcule AB e BA separadamente (linha × coluna).",
+  "certa": "AB = [−2 1; 7 4]; BA = [−4 −3; 3 6]. AB − BA = [2 4; 4 −2]. Soma = 8.",
+  "alternativas": {
+   "A": "0 seria o traço de AB − BA, não a soma de todos os elementos.",
+   "B": "2 não confere com [2 4; 4 −2].",
+   "C": "4 não confere com 2 + 4 + 4 − 2 = 8.",
+   "D": "6 não confere com 2 + 4 + 4 − 2 = 8."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-26": {
+  "regra": "Diagonais se cortam ao meio: use o triângulo central com tg(x/2) = (h/2)/(3h/2) = 1/3 e arcos duplos.",
+  "certa": "tg(x/2) = 1/3 ⇒ sen = 1/√10, cos = 3/√10. sen x = 2·3/10 = 0,6; cos x = 9/10 − 1/10 = 0,8. Soma = 1,4.",
+  "alternativas": {
+   "A": "1,2 não sai de 0,6 + 0,8.",
+   "C": "1,5 não sai de 0,6 + 0,8.",
+   "D": "1,6 = 2 · 0,8 duplica o cosseno.",
+   "E": "1,8 não sai de 0,6 + 0,8."
+  }
+ },
+ "fgv-mpsc-2022-analista-ti-27": {
+  "regra": "Sistema simétrico: some todas as equações para achar a + b + c + d, depois isole cada variável.",
+  "certa": "Somando: 6(a + b + c + d) = 48 ⇒ soma = 8. 1ª equação: 2a + 8 = 16 ⇒ a = 4.",
+  "alternativas": {
+   "A": "−1 é o valor de b: 2b + 8 = 6.",
+   "B": "1 não satisfaz 2a + 8 = 16.",
+   "C": "2 é o valor de d: 2d + 8 = 12.",
+   "D": "3 é o valor de c: 2c + 8 = 14."
+  }
+ },
+ "fgv-tjdft-2022-analista-dados-27": {
+  "regra": "Logística: razão de chances = exp(β1); IC = exp(b1 ± z·s1), com z = 1,64 para 90%.",
+  "certa": "O IC de 90% para o coeficiente é b1 ± 1,64·s1; exponenciando os limites obtém-se o IC da razão de chances. Atenção: o enunciado define r = c0/c1, cujo IC seria exp(−b1 ± 1,64·s1).",
+  "alternativas": {
+   "B": "Razão de chances não usa invlogit nem b0; e erros-padrão não se somam.",
+   "C": "Usa invlogit em vez de exp e z = 1,96 (95%, não 90%).",
+   "D": "Usa invlogit, envolve b0 indevidamente e z = 1,96 (95%).",
+   "E": "Forma correta, mas z = 1,96 dá 95%; para 90% usa-se 1,64."
+  },
+  "confianca": "media"
+ },
+ "fgv-tjdft-2022-analista-dados-28": {
+  "regra": "Ache o valor faltante pela média (soma total = n·x̄); amplitude = máximo − mínimo.",
+  "certa": "Soma total = 10 · 4,2 = 42. Soma dos nove = 55,0 ⇒ 10º = −13. Amplitude = 8,8 − (−13) = 21,8.",
+  "alternativas": {
+   "A": "4,2 é a média, não a amplitude.",
+   "B": "5,7 = 8,8 − 3,1 ignora o 10º valor (−13).",
+   "C": "16,1 = 3,1 + 13 usa o mínimo errado como máximo.",
+   "D": "17,2 não sai de 8,8 − (−13)."
+  }
+ },
+ "fgv-tjdft-2022-analista-dados-29": {
+  "regra": "Comparar variabilidade (variâncias) ⇒ teste F = s²₁/s²₂, sempre positivo; teste t compara médias.",
+  "certa": "s²A = 40.000/15 ≈ 2666,7; s²B = 100.000/60 ≈ 1666,7. F = 2666,7/1666,7 = 1,6.",
+  "alternativas": {
+   "A": "Teste t compara médias, não variâncias.",
+   "B": "Teste t compara médias, não variâncias.",
+   "C": "F é razão de variâncias: nunca é negativo.",
+   "D": "0,8 não sai de (40.000/15)/(100.000/60) = 1,6."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-11": {
+  "regra": "Divisão proporcional: total/(soma das partes) = valor de uma parte; multiplique pelo índice.",
+  "certa": "3 + 4 + 5 + 6 + 7 = 25. 1600/25 = 64. Menor parte: 3 · 64 = 192 litros.",
+  "alternativas": {
+   "A": "190 não é múltiplo de 64 · 3.",
+   "C": "194 não é 3 · 64.",
+   "D": "196 não é 3 · 64.",
+   "E": "198 não é 3 · 64."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-12": {
+  "regra": "Use salário 100; aumente só a parte indicada e recalcule o percentual sobre o NOVO total.",
+  "certa": "Antes: 60 + 40. Visitas dobram: 60 + 80 = 140. Escritório: 60/140 ≈ 42,9% ≈ 43%.",
+  "alternativas": {
+   "A": "37% não sai de 60/140.",
+   "B": "39% não sai de 60/140.",
+   "C": "41% não sai de 60/140 ≈ 42,9%.",
+   "E": "45% não sai de 60/140 ≈ 42,9%."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-13": {
+  "regra": "Contando chegada e saída: saída = chegada + (dias − 1). Interseção vai da chegada mais tardia à saída mais cedo.",
+  "certa": "Milton: 27/4 a 5/6. Nei: 3/5 a 8/6. Otávio: 25/4 a 30/5. Juntos de 3/5 a 30/5: 28 dias.",
+  "alternativas": {
+   "A": "27 esquece de contar um dos extremos (3 ou 30 de maio).",
+   "C": "29 erra a saída de Otávio (30/5).",
+   "D": "30 erra o período comum (3/5 a 30/5).",
+   "E": "31 conta o mês de maio inteiro; Nei só chega dia 3 e Otávio sai dia 30."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-14": {
+  "regra": "Elimine: quem é 'mais velho que X' não é X. Depois ordene as idades.",
+  "certa": "Artur é de Patos; Miguel não é o cabedelense ⇒ Santa Rita; Heitor é de Cabedelo. Miguel > Heitor, e Heitor não é o mais novo ⇒ Miguel > Heitor > Artur. O santa-ritense é o mais velho.",
+  "alternativas": {
+   "A": "Miguel é o mais velho; Artur é o mais novo.",
+   "B": "Heitor nasceu em Cabedelo.",
+   "D": "Miguel é mais velho que o cabedelense, por enunciado.",
+   "E": "Artur é o próprio patoense."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-15": {
+  "regra": "Século XX = 1901 a 2000. Para 19XY, soma = 10 + X + Y; precisa ser 14, 21 ou 28.",
+  "certa": "X + Y = 4: 5 anos (1904, 1913, 1922, 1931, 1940). X + Y = 11: 8 anos (1929 a 1992). X + Y = 18: 1999. 2000 soma 2. Total 14.",
+  "alternativas": {
+   "A": "7 esquece casos; há 5 + 8 + 1 = 14.",
+   "B": "10 esquece casos de X + Y = 4 ou 18.",
+   "C": "11 esquece parte dos casos; total 14.",
+   "D": "13 esquece o 1999 (soma 28)."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-16": {
+  "regra": "Ponha em evidência a menor potência (2^2019) no numerador e no denominador.",
+  "certa": "Numerador: 2^2019(8 − 4 − 2 + 1) = 3 · 2^2019. Denominador: 2^2019(2 − 1) = 2^2019. Resultado: 3.",
+  "alternativas": {
+   "A": "5 erra os coeficientes; 8 − 4 − 2 + 1 = 3.",
+   "B": "4 erra os coeficientes; 8 − 4 − 2 + 1 = 3.",
+   "D": "2 erra os coeficientes do numerador.",
+   "E": "1 erra os coeficientes do numerador."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-17": {
+  "regra": "Conte as bases inteiras: maior e menor n com n² no intervalo; total = último − primeiro + 1.",
+  "certa": "10² = 100 não conta (estritamente maior); começa em 11² = 121. 44² = 1936 < 2023 < 45² = 2025. De 11 a 44: 34.",
+  "alternativas": {
+   "A": "28 não sai de 44 − 11 + 1.",
+   "C": "42 não sai de 44 − 11 + 1.",
+   "D": "44 conta os quadrados de 1 a 44, ignorando o mínimo 100.",
+   "E": "48 não sai de 44 − 11 + 1 = 34."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-18": {
+  "regra": "Escreva todas as grandezas em função de uma (Z) e depois forme a razão.",
+  "certa": "X = 6Z, W = (4/3)X = 8Z, Y = 1,5Z. (X + Y)/(Z + W) = 7,5Z/9Z = 5/6.",
+  "alternativas": {
+   "B": "4:7 não sai de 7,5/9.",
+   "C": "3:5 não sai de 7,5/9.",
+   "D": "6:11 não sai de 7,5/9.",
+   "E": "8:11 não sai de 7,5/9."
+  }
+ },
+ "fgv-trt13-2022-analista-ti-19": {
+  "regra": "Tirar o zero final divide por 10: se o menor é a, o maior é 10a e a soma é 11a.",
+  "certa": "11a = 22253 ⇒ a = 2023; maior = 20230. Diferença = 20230 − 2023 = 18207.",
+  "alternativas": {
+   "A": "13222 não sai de 9 · 2023.",
+   "B": "14644 não sai de 9 · 2023.",
+   "C": "15876 não sai de 9 · 2023.",
+   "D": "17732 não sai de 9 · 2023 = 18207."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-11": {
+  "regra": "Simule as trocas passo a passo, acompanhando a posição da pessoa.",
+  "certa": "Fila 12345 → (2↔4) 14325 → (1↔3) 34125 → (2↔5) 35124 → (1↔4) 25134. O antigo 3º está no 4º lugar.",
+  "alternativas": {
+   "A": "Ele foi ao 1º lugar na 2ª troca, mas a última troca o mandou ao 4º.",
+   "B": "No final, o 2º lugar é da pessoa que era a 5ª.",
+   "C": "O 3º lugar final é de quem era o 1º.",
+   "E": "O 5º lugar final é de quem era o 4º."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-12": {
+  "regra": "Desconto percentual = (preço antigo − novo)/preço antigo; cuidado com as casas decimais.",
+  "certa": "0,27/189,90 ≈ 0,00142 ≈ 0,15%.",
+  "alternativas": {
+   "A": "15% exigiria desconto de cerca de R$ 28.",
+   "B": "1,5% exigiria desconto de cerca de R$ 2,85.",
+   "D": "0,015% seria só R$ 0,03 de desconto.",
+   "E": "0,0015% seria menos de um centavo."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-13": {
+  "regra": "'Todo C é M' = C → M; só a contrapositiva (~M → ~C) é garantida; recíproca e inversa não.",
+  "certa": "1 é a recíproca (M → C): F. 2 é a inversa (~C → ~M): F. 3 é a contrapositiva (~M → ~C): V.",
+  "alternativas": {
+   "A": "1 e 2 não decorrem: pode haver magros que não correm.",
+   "B": "2 (inversa) não decorre: não corredor pode ser magro.",
+   "D": "Inverte tudo: 1 e 2 são falsas e 3 é verdadeira.",
+   "E": "1 (recíproca) é falsa e 3 (contrapositiva) é verdadeira."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-14": {
+  "regra": "Divisão proporcional: some as razões, ache o valor da unidade e multiplique pela maior.",
+  "certa": "2 + 5/2 + 7/2 = 8. 1280/8 = 160. Maior: 160 · 7/2 = 560 m².",
+  "alternativas": {
+   "A": "400 = 160 · 5/2 é a parte do meio.",
+   "B": "440 não sai de 160 · 7/2.",
+   "C": "480 não sai de 160 · 7/2.",
+   "D": "520 não sai de 160 · 7/2."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-15": {
+  "regra": "Semana é cíclica: sábado e domingo também são seguidos. Total C(7,2) − 7 pares consecutivos.",
+  "certa": "C(7,2) = 21 pares. Pares consecutivos na semana (incluindo sábado–domingo): 7. 21 − 7 = 14.",
+  "alternativas": {
+   "A": "12 tira pares demais; só 7 são consecutivos.",
+   "C": "15 tira só 6 pares, esquecendo que sábado e domingo são seguidos.",
+   "D": "18 não sai de 21 − 7.",
+   "E": "20 não sai de 21 − 7."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-16": {
+  "regra": "O total P não muda (saem 30, entram 30); monte a equação dos homens.",
+  "certa": "Homens: 0,46P + 30 = 0,61P ⇒ 0,15P = 30 ⇒ P = 200.",
+  "alternativas": {
+   "B": "Com 220: 0,46·220 + 30 = 131,2 ≠ 0,61·220 = 134,2.",
+   "C": "Com 240: 140,4 ≠ 146,4.",
+   "D": "Com 250: 145 ≠ 152,5.",
+   "E": "Com 260: 149,6 ≠ 158,6."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-17": {
+  "regra": "Una razões pelo termo comum (brasileiras): MMC de 7 e 5 = 35.",
+  "certa": "A:B = 3:7 = 15:35; B:F = 5:2 = 35:14. Brasileiras/(americanas + francesas) = 35/(15 + 14) = 35/29.",
+  "alternativas": {
+   "A": "7/5 compara grandezas sem unificar as razões.",
+   "B": "12/7 não sai de 35/29.",
+   "C": "25/19 não sai de 35/29.",
+   "D": "30/23 não sai de 35/29."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-18": {
+  "regra": "Conte os dias de 1º/jan a 1º/mai (mod 7), lembrando fevereiro com 29 dias.",
+  "certa": "31 + 29 + 31 + 30 = 121 dias; 121 = 17·7 + 2. 1º de maio = terça + 2 = quinta. Domingos: 4 e 11. Dia das Mães: 11 de maio.",
+  "alternativas": {
+   "A": "9 de maio é sexta-feira nesse ano.",
+   "B": "10 de maio é sábado nesse ano.",
+   "D": "12 de maio seria o caso de fevereiro com 28 dias.",
+   "E": "13 de maio é terça-feira nesse ano."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-19": {
+  "regra": "Monte 5 + 5k = 20 (k = filhos que têm filhos); sem filhos = filhos sem filhos + todos os netos.",
+  "certa": "5 + 5k = 20 ⇒ k = 3. Sem filhos: 2 filhos + 15 netos = 17.",
+  "alternativas": {
+   "A": "3 é o número de filhos que TÊM filhos.",
+   "B": "6 não sai de 2 + 15.",
+   "C": "9 não sai de 2 + 15.",
+   "D": "15 conta só os netos; faltam os 2 filhos sem filhos."
+  }
+ },
+ "fgv-trt16-2022-analista-ti-20": {
+  "regra": "Princípio da casa dos pombos: 18 bolas em 5 pesos possíveis ⇒ algum peso tem ⌈18/5⌉ = 4 bolas.",
+  "certa": "Pesos inteiros de 20 a 24: 5 valores. Se cada um tivesse no máximo 3 bolas, caberiam só 15. Com 18, algum peso tem pelo menos 4.",
+  "alternativas": {
+   "A": "Pode não haver bola de 22 g (ex.: só 20 e 24).",
+   "B": "Também pode haver bolas de 22 g; nada impede.",
+   "C": "A média depende da distribuição; pode ser bem diferente de 22.",
+   "E": "Com 17 bolas de 20 g e uma de 24 g, a soma é 364 < 396."
+  }
+ },
+ "fgv-tcepe-2025-auditor-ti-7": {
+  "regra": "Mediana: ORDENE primeiro; com n ímpar é o termo (n + 1)/2.",
+  "certa": "17 valores ordenados: 98, 103, 104, 132, 138, 180, 183, 185, 186, 194, … O 9º termo é 186.",
+  "alternativas": {
+   "A": "104 é o 3º menor valor (e o último da lista não ordenada).",
+   "C": "194 é o 10º valor ordenado.",
+   "D": "202 é o 11º valor ordenado.",
+   "E": "203 é o 9º da lista sem ordenar; é preciso ordenar."
+  }
+ },
+ "fgv-tcepe-2025-auditor-ti-8": {
+  "regra": "Com reposição ⇒ binomial: P(X = k) = C(n,k)·pᵏ·(1 − p)ⁿ⁻ᵏ. Não esqueça o C(n,k).",
+  "certa": "C(4,2)·0,1²·0,9² = 6 · 0,01 · 0,81 = 0,0486 ≈ 4,9%.",
+  "alternativas": {
+   "A": "0,1% não sai de 6 · 0,0081.",
+   "B": "1,2% não sai de 6 · 0,0081.",
+   "D": "8,2% não sai de 6 · 0,0081.",
+   "E": "14,8% não sai de 6 · 0,0081."
+  }
+ },
+ "fgv-tcepe-2025-auditor-ti-9": {
+  "regra": "Nível de significância α = probabilidade MÁXIMA tolerada de erro tipo I (rejeitar H0 verdadeira).",
+  "certa": "O pesquisador fixa α como o teto da probabilidade de rejeitar H0 quando ela é verdadeira, ou seja, a maior probabilidade de erro tipo I aceita.",
+  "alternativas": {
+   "B": "Erro tipo II (β) não é fixado por α; relaciona-se ao poder do teste.",
+   "C": "α é o MÁXIMO tolerado, não o mínimo.",
+   "D": "α não se refere ao erro tipo II, e não é mínimo.",
+   "E": "α limita só o erro tipo I, e é um máximo."
+  }
+ },
+ "fgv-tcepe-2025-analista-ti-9": {
+  "regra": "IC com variância conhecida: x̄ ± 1,96·σ/√n; tire a raiz da variância.",
+  "certa": "σ = 4, √100 = 10 ⇒ erro-padrão 0,4. Margem 1,96 · 0,4 ≈ 0,8. IC: (29,2; 30,8).",
+  "alternativas": {
+   "B": "Margem 1,2 não sai de 1,96 · 0,4.",
+   "C": "Margem 1,5 não sai de 1,96 · 0,4.",
+   "D": "Margem 1,9 não sai de 1,96 · 4/10 ≈ 0,8.",
+   "E": "Margem 2,2 não sai de 1,96 · 0,4."
+  }
+ },
+ "fgv-tcepe-2026-auditor-ti-reaplicacao-7": {
+  "regra": "Var(X) = E[X²] − (E[X])².",
+  "certa": "E[X] = 0,3 + 0,9 + 0,8 = 2,0. E[X²] = 0,3 + 2,7 + 3,2 = 6,2. Var = 6,2 − 4 = 2,2.",
+  "alternativas": {
+   "B": "2,8 não sai de 6,2 − 4.",
+   "C": "3,4 não sai de 6,2 − 4.",
+   "D": "4,0 é (E[X])², não a variância.",
+   "E": "4,6 não sai de 6,2 − 4."
+  }
+ },
+ "fgv-tcepe-2026-auditor-ti-reaplicacao-8": {
+  "regra": "Sem reposição: P = C(4,2)·C(6,1)/C(10,3). Veja quem é 'dois' e quem é 'um'.",
+  "certa": "C(4,2)·C(6,1) = 6 · 6 = 36. C(10,3) = 120. P = 36/120 = 0,3.",
+  "alternativas": {
+   "A": "0,1 não sai de 36/120.",
+   "B": "0,2 não sai de 36/120.",
+   "D": "0,4 é a fração de auditores na sala, não a probabilidade pedida.",
+   "E": "0,5 é a chance de dois ANALISTAS e um auditor; inverte os papéis."
+  }
+ },
+ "fgv-tcepe-2026-auditor-ti-reaplicacao-9": {
+  "regra": "Correlação mede dependência LINEAR; sinal indica sentido, módulo indica força; correlação não implica causalidade.",
+  "certa": "III é a definição de ρ. I é falsa: ρ negativo com módulo alto é correlação forte. II é falsa: correlação alta não prova causalidade.",
+  "alternativas": {
+   "B": "I e II são falsas: ρ negativo pode ser forte, e correlação não prova causalidade.",
+   "C": "I é falsa: valores negativos próximos de −1 indicam correlação forte.",
+   "D": "II é falsa: correlação, por maior que seja, não implica causalidade.",
+   "E": "I e II são falsas."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-61": {
+  "regra": "Medida (distância) = quantitativa contínua; categoria com ordem (médio < superior) = ordinal; sim/não = nominal.",
+  "certa": "Distância é medida em escala contínua. Nível médio/superior tem ordem natural: qualitativa ordinal. Ter ou não bagagem é categoria sem ordem: nominal.",
+  "alternativas": {
+   "B": "Distância é contínua; nível é ordinal; bagagem é nominal (está tudo trocado).",
+   "C": "Bagagem (sim/não) é qualitativa nominal, não quantitativa.",
+   "D": "Distância é contínua e nível de escolaridade é ordinal.",
+   "E": "Nível médio/superior tem ordem: é ordinal, não nominal."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-63": {
+  "regra": "Variabilidade RELATIVA = coeficiente de variação: CV = desvio padrão/média (raiz da variância!).",
+  "certa": "CV1 = 2/9 ≈ 0,222; CV2 = 2/10 = 0,20; CV3 = 3/14 ≈ 0,214. O funcionário 2 tem o menor CV.",
+  "alternativas": {
+   "A": "CV1 ≈ 0,222 é o MAIOR dos três.",
+   "C": "CV3 ≈ 0,214 é maior que CV2 = 0,20.",
+   "D": "CV1 ≈ 0,222 > CV3 ≈ 0,214: o 1 varia mais que o 3.",
+   "E": "Mesma variância, médias diferentes: CVs diferentes (0,222 × 0,20)."
+  }
+ },
+ "fgv-tcepi-2025-auditor-ti-infraestrutura-64": {
+  "regra": "Dados agrupados: média = Σxf/n; mediana e quartis pelas frequências acumuladas (posições n/2, n/4, 3n/4).",
+  "certa": "Média = 150/60 = 2,5. Moda = 2. Acumuladas 15, 35, 45, 55, 60: mediana = 2; Q1 (15ª) = 1 e Q3 (45ª) = 3. Amplitude interquartil = 2 = mediana.",
+  "alternativas": {
+   "A": "Média 2,5 difere da mediana e da moda (2).",
+   "B": "Amplitude interquartil 2 ≠ média 2,5.",
+   "D": "Amplitude interquartil (2) é igual à moda, não maior.",
+   "E": "A moda (2) é igual à mediana, não maior."
+  }
+ },
+ "fgv-tcesp-2023-agente-fiscalizacao-ti-15": {
+  "regra": "Decomponha em potências de 2: cada potência usada é um algarismo 1.",
+  "certa": "237 = 128 + 64 + 32 + 8 + 4 + 1 = 11101101₂. Seis algarismos 1.",
+  "alternativas": {
+   "A": "2 uns subestima: são 6 potências de 2 na soma.",
+   "B": "3 uns subestima: 237 = 128 + 64 + 32 + 8 + 4 + 1.",
+   "C": "4 uns subestima: há 6 potências de 2.",
+   "D": "5 uns esquece uma potência (o 1 ou o 4)."
+  }
+ },
+ "fgv-tcesp-2023-agente-fiscalizacao-ti-16": {
+  "regra": "AB é perpendicular à face BCGF; logo ABG é retângulo em B, com BG = diagonal da face (Pitágoras).",
+  "certa": "BG = √(3² + 4²) = 5. Triângulo retângulo em B: área = 8 · 5/2 = 20.",
+  "alternativas": {
+   "A": "10 não sai de 8 · 5/2; BG = √(9 + 16) = 5.",
+   "B": "15 não sai de 8 · 5/2; o cateto BG vale 5.",
+   "C": "18 não sai de 8 · 5/2.",
+   "E": "24 = 8 · 3 é a área da base ABCD, não do triângulo."
+  }
+ },
+ "fgv-tcesp-2023-agente-fiscalizacao-ti-17": {
+  "regra": "Para cair em j: vir de j − 1 e andar 1 (par, 1/2) ou de j − 2 e andar 2 (ímpar, 1/2).",
+  "certa": "Dado: par e ímpar têm 1/2 cada. C(9) = C(8)·1/2 + C(7)·1/2 = (C(7) + C(8))/2.",
+  "alternativas": {
+   "B": "Esquece o fator 1/2 no salto de 2 casas a partir da 7.",
+   "C": "Esquece o fator 1/2 no passo de 1 casa a partir da 8.",
+   "D": "Pesos 2/3 e 1/3 não correspondem a par/ímpar, que têm 1/2 cada.",
+   "E": "Pesos 2/3 e 1/3 não correspondem a par/ímpar, que têm 1/2 cada."
+  }
+ }
+}

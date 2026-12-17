@@ -1,0 +1,266 @@
+{
+  "bcb2024-ti-65": [
+    {"p": "Qual a relação entre OAuth2 e SAML?", "o": ["São padrões independentes", "OAuth2 é uma implementação do SAML", "SAML é uma versão do OAuth2"], "porque": "SAML troca asserções XML de autenticação; OAuth2 trata de autorização delegada."},
+    {"p": "O OAuth2 trata principalmente de quê?", "o": ["Autorização delegada de acesso", "Autenticação via asserções XML", "Cifragem do tráfego HTTP"], "porque": "OAuth2 delega acesso a recursos; asserções XML de autenticação são do SAML."}
+  ],
+  "bcb2024-ti-66": [
+    {"p": "Quais são as três partes de um SSO com SAML?", "o": ["Usuário, provedor de identidade e provedor de serviço", "Usuário, autoridade certificadora e servidor DNS", "Cliente, proxy e firewall"], "porque": "O SP redireciona o usuário ao IdP, que autentica e devolve uma asserção."}
+  ],
+  "bcb2024-ti-67": [
+    {"p": "O que caracteriza o fuzzing?", "o": ["Enviar muitas entradas aleatórias ou malformadas", "Enviar poucos dados não aleatórios", "Ler o código-fonte sem executá-lo"], "porque": "Fuzzing bombardeia o programa com grande volume de entradas para provocar falhas e travamentos."}
+  ],
+  "bcb2024-ti-68": [
+    {"p": "Qual a principal prevenção contra XSS?", "o": ["Validar entradas e codificar a saída", "Usar cookie com flag Secure", "Trocar HTTP por FTP"], "porque": "XSS nasce de entrada não tratada que vira script na página."}
+  ],
+  "bcb2024-ti-69": [
+    {"p": "O que a MFA adaptativa considera para pedir fatores?", "o": ["Contexto e risco do acesso", "Apenas a força da senha", "Somente o horário do servidor"], "porque": "Avalia local, dispositivo, horário e tentativas para decidir quais fatores exigir."}
+  ],
+  "bcb2024-ti-70": [
+    {"p": "O que define a autenticação multifator (MFA)?", "o": ["Fatores de categorias diferentes: saber, ter, ser", "Duas senhas diferentes do mesmo usuário", "Variação criptográfica da senha por chave pública"], "porque": "MFA combina dois ou mais fatores distintos; não exige transformar a senha."}
+  ],
+  "bcb2024-ti-71": [
+    {"p": "Quantas funções tem o núcleo do NIST CSF 2.0?", "o": ["Seis", "Cinco", "Três"], "porque": "A 2.0 acrescentou Governar a Identificar, Proteger, Detectar, Responder e Recuperar."},
+    {"p": "Qual função o NIST CSF 2.0 acrescentou à versão 1.1?", "o": ["Governar", "Recuperar", "Detectar"], "porque": "As cinco antigas permanecem; Governar é a novidade da 2.0."}
+  ],
+  "fgv-tcego-2024-analista-ti-81": [
+    {"p": "Qual o papel do SIEM na segurança da informação?", "o": ["Monitorar e correlacionar eventos e logs", "Definir requisitos para dados pessoais", "Ditar práticas de segurança pessoal"], "porque": "ISO 27001/27002 dão requisitos e controles, LGPD trata dados pessoais, SIEM dá visibilidade operacional."},
+    {"p": "Qual norma ISO trata especificamente de privacidade de dados pessoais?", "o": ["ISO 27701", "ISO 27002", "ISO 31000"], "porque": "27001/27002 são segurança geral; a 27701 estende para privacidade."}
+  ],
+  "fgv-tcego-2024-analista-ti-82": [
+    {"p": "O SSL/TLS pode ser usado para criar VPNs?", "o": ["Sim, é a base da VPN-SSL", "Não, é exclusivo da web", "Só com IPsec junto"], "porque": "SSL/TLS não se limita ao HTTPS; a VPN-SSL usa o TLS para o túnel."},
+    {"p": "O que faz a renegociação TLS?", "o": ["Troca parâmetros sem encerrar a conexão", "Encerra e reabre a conexão TCP", "Revoga o certificado do servidor"], "porque": "A renegociação ajusta parâmetros de segurança na conexão existente."}
+  ],
+  "fgv-tcego-2024-analista-ti-83": [
+    {"p": "Qual a diferença entre IDS e IPS?", "o": ["IDS alerta; IPS bloqueia", "IDS bloqueia; IPS só alerta", "Ambos têm exatamente a mesma função"], "porque": "IDS é passivo; IPS fica em linha e age contra o ataque."},
+    {"p": "O que o NAC verifica antes de liberar acesso à rede?", "o": ["Conformidade do dispositivo", "Velocidade do link", "Assinatura de e-mails"], "porque": "NAC checa se o dispositivo atende às políticas antes de conectá-lo."}
+  ],
+  "fgv-tcego-2024-analista-ti-84": [
+    {"p": "Qual combinação dá Wi-Fi corporativo seguro?", "o": ["WPA2 com EAP/802.1X (Enterprise)", "WPA2 com criptografia WEP", "Só EAP, sem cifragem"], "porque": "WPA2-Enterprise une cifra AES forte e autenticação individual via 802.1X."},
+    {"p": "O EAP cifra o tráfego Wi-Fi?", "o": ["Não, é só framework de autenticação", "Sim, substitui o AES", "Sim, usando WEP"], "porque": "EAP autentica; a cifragem vem do WPA2 (AES/CCMP)."}
+  ],
+  "fgv-tcego-2024-analista-ti-85": [
+    {"p": "Que chave o certificado digital vincula a uma identidade?", "o": ["A chave pública", "A chave privada", "A chave simétrica de sessão"], "porque": "A chave privada nunca vai no certificado."},
+    {"p": "O que a assinatura digital garante?", "o": ["Integridade e autenticidade", "Sigilo do conteúdo", "Disponibilidade do documento"], "porque": "Assinar não cifra o conteúdo; sigilo exige criptografar."}
+  ],
+  "fgv-tcego-2024-analista-ti-86": [
+    {"p": "O que é MFA?", "o": ["Exigir várias formas de provar identidade", "Atribuir permissões por papéis", "Registrar acessos em logs"], "porque": "MFA é autenticação; permissões e logs são autorização e auditoria."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-1": [
+    {"p": "Qual princípio garante que a informação não foi alterada indevidamente?", "o": ["Integridade", "Confidencialidade", "Autenticidade", "Disponibilidade"], "porque": "Integridade = informação mantém seu valor original, sem corrupção."},
+    {"p": "Qual princípio garante a comprovação da origem da informação?", "o": ["Autenticidade", "Integridade", "Conformidade"], "porque": "Autenticidade = origem/emissor comprovados."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-2": [
+    {"p": "Na NC 04/DSIC, em que consiste a aceitação do risco?", "o": ["Verificar resultados do tratamento e aceitá-los", "Identificar, avaliar e priorizar riscos", "Escolher reduzir, evitar ou transferir"], "porque": "Após o tratamento, aceitam-se os resultados ou submetem-se a nova avaliação."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-3": [
+    {"p": "Segundo a NC 04, a gestão de riscos de SIC deve se alinhar a quê?", "o": ["Planejamento estratégico e riscos corporativos", "Apenas à segurança física", "Ao processo disciplinar do órgão"], "porque": "A gestão de riscos de SIC é contínua e integrada à estratégia do órgão."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-4": [
+    {"p": "Na NC 03, quem acompanha investigações de quebras de segurança?", "o": ["Gestor de SIC", "Comitê de SIC", "Ouvidoria do órgão"], "porque": "Gestor acompanha investigações e danos; Comitê assessora e cria grupos de trabalho."},
+    {"p": "Na NC 03, quem constitui grupos de trabalho de SIC?", "o": ["Comitê de SIC", "Gestor de SIC", "Equipe de TI terceirizada"], "porque": "Assessorar e criar grupos de trabalho são atribuições do Comitê."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-5": [
+    {"p": "Segundo a NC 03, como se promove a cultura de SIC?", "o": ["Sensibilização, conscientização, capacitação e especialização", "Divulgação exclusiva a terceirizados", "Apenas punições por violação"], "porque": "A POSIC tem ampla divulgação a todos e programas contínuos de cultura."},
+    {"p": "Quem aprova a POSIC de um órgão?", "o": ["A alta administração", "Os servidores e prestadores", "A equipe de TI"], "porque": "Servidores e prestadores tomam ciência; a aprovação é da alta administração."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-7": [
+    {"p": "Com backup uma vez por dia, qual é o RPO?", "o": ["24 horas", "Igual ao horário do backup", "22 horas"], "porque": "RPO = perda máxima de dados = intervalo entre backups."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-9": [
+    {"p": "Na NC 08, qual é serviço adicional de uma ETIR?", "o": ["Tratamento de vulnerabilidades", "Desenvolvimento de software", "Administração de bancos de dados"], "porque": "Além de incidentes, a ETIR trata artefatos maliciosos, vulnerabilidades e emite alertas."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-10": [
+    {"p": "Como o SSD armazena dados?", "o": ["Em memória flash, sem partes móveis", "Em discos magnéticos giratórios", "Por leitura a laser"], "porque": "SSD usa chips flash não voláteis; magnético é HD/fita, laser é mídia óptica."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-11": [
+    {"p": "Falsificar IP, remetente de e-mail ou DNS é qual ataque?", "o": ["Spoofing", "Sniffing", "Ransomware"], "porque": "Spoofing forja identidade/origem; sniffing apenas captura tráfego."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-12": [
+    {"p": "Muitas máquinas controladas inundando um alvo até esgotá-lo é qual ataque?", "o": ["DDoS", "Worm", "Cavalo de Troia"], "porque": "Negação de serviço distribuída usa vários equipamentos para esgotar recursos do alvo."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-14": [
+    {"p": "Como se classificam DES e RC4?", "o": ["DES de bloco; RC4 de fluxo", "DES de fluxo; RC4 de bloco", "Ambos assimétricos"], "porque": "Ambos são simétricos; DES cifra blocos de 64 bits, RC4 gera fluxo de chave."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-15": [
+    {"p": "Qual regra iptables bloqueia SSH entrante?", "o": ["iptables -I INPUT -p tcp --dport 22 -j DROP", "iptables -D OUTPUT -p tcp --dport 22 -j ACCEPT", "iptables -X OUTPUT -p tcp --dport 22"], "porque": "SSH é TCP/22; tráfego entrante passa pela chain INPUT; DROP descarta."},
+    {"p": "No iptables, o que faz a opção -I?", "o": ["Insere regra no topo da chain", "Apaga uma regra", "Apaga uma chain de usuário"], "porque": "-A anexa no fim, -I insere, -D apaga regra, -X apaga chain."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-16": [
+    {"p": "Na ICP-Brasil, qual entidade faz a interface entre usuário e AC?", "o": ["Autoridade de Registro (AR)", "Autoridade de Carimbo do Tempo", "AC Raiz (ITI)"], "porque": "AR identifica e cadastra; AC emite/revoga; AC Raiz fiscaliza."},
+    {"p": "Na ICP-Brasil, quem emite a LCR?", "o": ["A Autoridade Certificadora (AC)", "A Autoridade de Registro (AR)", "O próprio titular"], "porque": "A AC emite, revoga e publica a lista de certificados revogados."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-17": [
+    {"p": "Como se chama tornar sistemas mais resistentes reduzindo a superfície de ataque?", "o": ["Hardening", "Honeypot", "Wipe"], "porque": "Hardening remove serviços desnecessários e aplica configurações seguras."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-18": [
+    {"p": "Quais os 4 temas de controles da ISO 27002:2022?", "o": ["Organizacionais, pessoas, físicos e tecnológicos", "Físicos, lógicos, legais e humanos", "Preventivos, detectivos, corretivos e legais"], "porque": "Seções 5 (organizacionais), 6 (pessoas), 7 (físicos) e 8 (tecnológicos)."},
+    {"p": "Na ISO 27002:2022, segurança de redes é controle de qual tema?", "o": ["Tecnológico", "Organizacional", "Físico"], "porque": "Segurança de redes é o controle 8.20, do tema tecnológico."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-20": [
+    {"p": "Segundo a NC 14/DSIC, qual informação não pode ser tratada em nuvem?", "o": ["Informação classificada (sigilosa)", "Dados abertos", "Informação pessoal"], "porque": "A vedação é para informação classificada; as demais exigem cuidados, não proibição."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-38": [
+    {"p": "Como eliminar contas órfãs de ex-funcionários?", "o": ["Gestão do ciclo de vida de identidades", "Exigir segundo fator de autenticação", "Expirar senhas a cada seis meses"], "porque": "Reforçar o login não desativa a conta; é preciso revisar e desprovisionar."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-40": [
+    {"p": "Parâmetro com <script> refletido no HTML da página indica qual ataque?", "o": ["Cross-site Scripting (XSS)", "SQL Injection", "Man in the middle"], "porque": "SQL Injection insere SQL; XSS injeta HTML/JavaScript na página."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-41": [
+    {"p": "Qual a defesa adequada contra DDoS volumétrico?", "o": ["Anti-DDoS no provedor e rate limiting", "Trocar IPv4 por IPv6", "Instalar antivírus nos servidores"], "porque": "O provedor filtra o volume antes do link; o firewall limita a taxa."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-82": [
+    {"p": "Acesso oportuno aos dados corresponde a qual princípio?", "o": ["Disponibilidade", "Integridade", "Confidencialidade"], "porque": "Disponibilidade = acesso quando necessário; integridade = exatidão."},
+    {"p": "Backup e redundância garantem quais princípios?", "o": ["Disponibilidade e integridade", "Confidencialidade e autenticidade", "Elasticidade e escalabilidade"], "porque": "Garantem acesso aos dados e preservam-nos contra alteração indevida."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-92": [
+    {"p": "Analisar o Assembly de um binário sem executá-lo é o quê?", "o": ["Disassembly (análise estática)", "Sandboxing", "Fuzzing"], "porque": "Sandbox e fuzzing executam o programa; disassembly não."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-96": [
+    {"p": "O que é o efeito avalanche em funções hash?", "o": ["Mudar 1 bit altera drasticamente o hash", "O hash comprime o arquivo", "Só o último caractere muda"], "porque": "Qualquer alteração mínima gera resumo totalmente diferente, provando integridade."},
+    {"p": "Um hash consegue corrigir dados alterados?", "o": ["Não, só detecta a alteração", "Sim, restaura o original", "Sim, se for SHA-256"], "porque": "Hash serve para verificar integridade, não para recuperar dados."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-100": [
+    {"p": "Na coleta forense, o que capturar primeiro?", "o": ["RAM e tabelas de roteamento", "Logs gravados em disco", "Backups em fita"], "porque": "Ordem de volatilidade: o que some ao desligar vem primeiro."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-37": [
+    {"p": "O que o RPO mede?", "o": ["Quantidade de dados tolerável perder", "Tempo máximo para se recompor", "Tempo médio de reparo"], "porque": "RPO = dados (ponto de recuperação); RTO = tempo; MTTR = reparo médio."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-48": [
+    {"p": "O que garante a irretratabilidade?", "o": ["O autor não pode negar a autoria", "O emissor é quem diz ser", "Só autorizados acessam a informação"], "porque": "Irretratabilidade = não repúdio, obtido por exemplo com assinatura digital."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-53": [
+    {"p": "Para provar autenticidade, com que chave o emissor cifra o hash?", "o": ["Sua chave privada", "Chave pública do receptor", "Chave pública dele mesmo"], "porque": "Assina com a privada do emissor; verifica-se com a pública dele."},
+    {"p": "Cifrar com a chave pública do receptor garante o quê?", "o": ["Sigilo", "Autenticidade do emissor", "Não repúdio"], "porque": "Qualquer um pode usar a pública do receptor; só ele decifra."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-54": [
+    {"p": "A cifra de Vigenère é de que tipo?", "o": ["Substituição polialfabética", "Transposição", "Assimétrica"], "porque": "Substituição troca símbolos; transposição só reordena."},
+    {"p": "Quais os tamanhos de chave do AES?", "o": ["128, 192 ou 256 bits", "56 bits apenas", "64, 128 ou 512 bits"], "porque": "AES é cifra de bloco simétrica com chaves de 128/192/256 bits."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-55": [
+    {"p": "Qual protocolo consulta online se um certificado foi revogado?", "o": ["OCSP", "LDAP", "SNMP"], "porque": "A revogação é divulgada por LCR de cada AC ou consulta em tempo real via OCSP."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-56": [
+    {"p": "Qual a principal defesa contra CSRF?", "o": ["Token anti-CSRF imprevisível", "Cookie com flag HttpOnly", "Desativar o HSTS"], "porque": "O site atacante não conhece o token; HttpOnly protege contra XSS, não CSRF."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-57": [
+    {"p": "Script gravado em postagem que infecta quem a visualiza é qual XSS?", "o": ["XSS armazenado", "XSS refletido", "XSS baseado em DOM"], "porque": "Armazenado fica no servidor; refletido vem na própria requisição."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-58": [
+    {"p": "Controles de segurança atuam sobre o quê?", "o": ["Vulnerabilidades", "Eliminação das ameaças", "Apenas impactos financeiros"], "porque": "Ameaça é externa e não se elimina; reduz-se a exposição atuando nas fraquezas."},
+    {"p": "Espionagem industrial é ameaça ou vulnerabilidade?", "o": ["Ameaça", "Vulnerabilidade", "Controle"], "porque": "Ameaça é agente externo; vulnerabilidade é fraqueza interna."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-59": [
+    {"p": "Aplicação que carrega script externo indicado pelo atacante sofre de quê?", "o": ["Remote File Inclusion (RFI)", "Cross-site Scripting", "XSRF"], "porque": "RFI faz o servidor incluir arquivo remoto; XSS roda no navegador."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-61": [
+    {"p": "No Common Criteria, qual documento define requisitos de um produto específico?", "o": ["Security Target (ST)", "Protection Profile (PP)", "EAL"], "porque": "ST é do alvo concreto (TOE); PP é genérico para uma classe de produtos."},
+    {"p": "No Common Criteria, o que é o EAL?", "o": ["Nível de garantia de 1 a 7", "Documento de requisitos genéricos", "Requisito funcional de segurança"], "porque": "EAL mede garantia da avaliação; não é documento."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-62": [
+    {"p": "O que caracteriza o ataque SSRF?", "o": ["Servidor faz requisições indicadas pelo atacante", "Script executa no navegador da vítima", "Comandos SQL injetados no banco"], "porque": "No SSRF o servidor vulnerável vira intermediário para destinos não autorizados."}
+  ],
+  "fgv-sefazam-2022-analista-ti-tarde-70": [
+    {"p": "Como contêineres obtêm isolamento?", "o": ["Namespaces e cgroups no kernel do host", "Hypervisor, como as VMs", "Kernel próprio por contêiner"], "porque": "Contêiner compartilha o kernel do host; quem usa hypervisor é a VM."}
+  ],
+  "fgv-sjc-2024-analista-ti-32": [
+    {"p": "Um certificado digital pode ser revogado antes de expirar?", "o": ["Sim, via LCR ou OCSP", "Não, só expira na validade", "Só se a chave pública mudar"], "porque": "A revogação antecipada é divulgada por LCR ou OCSP."}
+  ],
+  "fgv-sjc-2024-analista-ti-33": [
+    {"p": "Phishing é o mesmo que spoofing?", "o": ["Não; phishing é isca, spoofing é falsificação", "Sim, são sinônimos", "Não; phishing é negação de serviço"], "porque": "Phishing é engenharia social que pode usar spoofing (falsificar origem)."}
+  ],
+  "fgv-sjc-2024-analista-ti-34": [
+    {"p": "Qual o antimalware nativo do Windows 10 e 11?", "o": ["Microsoft Defender", "Netstat", "Regedit"], "porque": "Defender é o antivírus integrado; Regedit edita registro e Netstat lista conexões."}
+  ],
+  "fgv-sjc-2024-analista-ti-56": [
+    {"p": "No OWASP API Top 10, acessar funções administrativas de outros usuários é qual risco?", "o": ["Broken Function Level Authorization", "Improper Inventory Management", "Broken Authentication"], "porque": "BFLA = falha de autorização em funções; Broken Authentication envolve tokens e identidade."},
+    {"p": "No OWASP API Top 10, falta de controle de hosts e versões de API é qual risco?", "o": ["Improper Inventory Management", "SSRF", "BFLA"], "porque": "Inventory trata do rastreamento de hosts e versões expostas."}
+  ],
+  "fgv-sjc-2024-analista-ti-59": [
+    {"p": "No Brasil, a quem notificar artefatos maliciosos hospedados no país?", "o": ["CERT.br", "SEC.MIL.BR", "CERT RS"], "porque": "O CERT.br recebe notificações, com descrição, forma de detecção e logs."}
+  ],
+  "fgv-sjc-2024-analista-ti-60": [
+    {"p": "Perdeu o dispositivo do 2FA. O que fazer?", "o": ["Removê-lo imediatamente e regerar códigos", "Esperar a apuração do extravio", "Manter até a troca de senha"], "porque": "Dispositivo extraviado deve ser revogado já; códigos de backup, regerados."}
+  ],
+  "fgv-sjc-2024-analista-ti-70": [
+    {"p": "Qual o objetivo de uma política de resposta a incidentes?", "o": ["Detectar, conter e restaurar com plano testado", "Eliminar todas as ameaças externas", "Substituir o plano de backup"], "porque": "Procedimentos estruturados minimizam impacto e restabelecem operações."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-35": [
+    {"p": "Em que se baseia a segurança do RSA?", "o": ["Dificuldade de fatorar produto de primos grandes", "Fatorar números pares grandes", "Uso de chave simétrica compartilhada"], "porque": "RSA é assimétrico e usa dois primos grandes."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-39": [
+    {"p": "Injetar código na página para roubar dados ou redirecionar usuários é qual ataque?", "o": ["Cross-Site Scripting", "Local File Inclusion", "SQL Injection"], "porque": "LFI/RFI incluem arquivos no servidor; SQL Injection ataca o banco."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-40": [
+    {"p": "Na criptografia assimétrica, qual chave é divulgada?", "o": ["Só a chave pública", "Ambas as chaves", "Só a chave privada"], "porque": "A privada fica em sigilo com o titular."},
+    {"p": "O que caracteriza a saída de uma função hash?", "o": ["Tamanho fixo, para verificar integridade", "Tamanho igual ao da entrada", "Reversível com a chave"], "porque": "Hash gera resumo de tamanho fixo e não é reversível."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-42": [
+    {"p": "Na assinatura digital, com que chave o hash é cifrado?", "o": ["Chave privada do signatário", "Chave pública do signatário", "Chave simétrica de sessão"], "porque": "O certificado traz a chave pública, usada para verificar."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-63": [
+    {"p": "Exatidão e ausência de modificação não autorizada definem qual princípio?", "o": ["Integridade", "Disponibilidade", "Não repúdio"], "porque": "Integridade = rigor e confiabilidade da informação."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-68": [
+    {"p": "Na ISO 27001:2022, segurança do cabeamento é controle de qual tema?", "o": ["Físico", "Tecnológico", "Pessoas"], "porque": "Cabeamento (7.12) é físico; filtragem web (8.23) é tecnológico."},
+    {"p": "Na ISO 27001:2022, trabalho remoto é controle de qual tema?", "o": ["Pessoas", "Tecnológico", "Físico"], "porque": "Trabalho remoto é o controle 6.7, do tema pessoas."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-48": [
+    {"p": "Comparada à simétrica, a criptografia assimétrica é como?", "o": ["Mais lenta", "Mais rápida", "Igual em desempenho"], "porque": "Assimétrica serve à assinatura e troca de chaves; simétrica cifra volumes."},
+    {"p": "Qual o ponto fraco da criptografia simétrica?", "o": ["Compartilhar a mesma chave com segurança", "Lentidão para grandes volumes", "Exigir par de chaves"], "porque": "Uma só chave precisa chegar com segurança às duas partes."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-49": [
+    {"p": "Autenticação forte dispensa controle de acesso RBAC?", "o": ["Não, são complementares", "Sim, a substitui", "Sim, se houver MFA"], "porque": "Autenticação prova identidade; RBAC define permissões por papel."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-65": [
+    {"p": "O que a esteganografia faz?", "o": ["Esconde a existência da mensagem", "Cifra a mensagem com chave", "Gera hash da mensagem"], "porque": "Oculta dados em imagem, áudio ou tráfego; útil para exfiltração furtiva."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-66": [
+    {"p": "No PDCA do SGSI, identificar ativos e riscos é qual fase?", "o": ["Plan (planejar)", "Do (fazer)", "Check (checar)"], "porque": "Plan identifica; Do implementa e treina; Check mede; Act melhora."},
+    {"p": "No PDCA do SGSI, medir a eficácia dos controles é qual fase?", "o": ["Check (checar)", "Act (agir)", "Plan (planejar)"], "porque": "Check verifica resultados; Act implementa as melhorias."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-74": [
+    {"p": "Qual o benefício de segurança do traffic shaping?", "o": ["Mitigar DoS por inundação", "Cifrar os pacotes", "Bloquear sites por URL"], "porque": "Ao limitar a taxa de pacotes, reduz o efeito de inundações."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-76": [
+    {"p": "Onde atua o antivírus?", "o": ["Nos endpoints", "No tráfego de rede em linha", "Somente no firewall"], "porque": "Antivírus age no dispositivo; IDS monitora e alerta; IPS bloqueia."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-77": [
+    {"p": "Qual modelo agrupa permissões por papéis/funções?", "o": ["RBAC", "DAC", "MAC", "ABAC"], "porque": "DAC: dono decide; MAC: rótulos; ABAC: atributos; RBAC: papéis."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-71": [
+    {"p": "No Zero Trust, a localização na rede basta para confiar?", "o": ["Não, tudo é autenticado e autorizado", "Sim, se for rede interna", "Sim, se houver VPN"], "porque": "Zero Trust trata a rede como sempre hostil."},
+    {"p": "O Zero Trust recomenda evitar software open source?", "o": ["Não", "Sim, sempre", "Sim, em servidores"], "porque": "Zero Trust pede políticas dinâmicas, sem vedar open source."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-72": [
+    {"p": "Como evoluiu a segurança de endpoint?", "o": ["Do antivírus para proteção multicamadas", "Do EDR para só antivírus", "Do firewall para só senhas"], "porque": "Hoje combina EDR, DLP, firewall e controle de acesso com gestão central."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-73": [
+    {"p": "Ransomware que ameaça publicar os dados da vítima é qual?", "o": ["Doxware (leakware)", "Adware", "Hoax"], "porque": "Doxware extorque pela exposição, não só pela cifragem."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-74": [
+    {"p": "O que é Gestão de Continuidade de Negócios?", "o": ["Manter operações em nível predefinido sob disrupções", "Recuperar apenas dados de backup", "Eliminar todas as ameaças"], "porque": "GCN é capacidade estratégica e tática; o PCN operacionaliza as funções-chave."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-75": [
+    {"p": "Quais são princípios do Zero Trust?", "o": ["Verificação explícita e privilégio mínimo", "Verificação implícita e privilégio flexível", "Confiança na rede interna"], "porque": "Zero Trust: verificar explicitamente, menor privilégio, presumir violação."},
+    {"p": "Como o SIEM correlaciona eventos?", "o": ["Em tempo (quase) real", "Em lotes noturnos", "Só após incidentes"], "porque": "SIEM correlaciona continuamente; não corrige vulnerabilidades."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-76": [
+    {"p": "O que é DLP?", "o": ["Impedir vazamento ou perda de dados", "Proteger dispositivos finais", "Detectar varreduras de portas"], "porque": "Não troque: endpoint protege dispositivos; DLP protege os dados."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-78": [
+    {"p": "Como é a análise qualitativa de riscos?", "o": ["Subjetiva, baseada em escalas", "Puramente numérica e monetária", "Dispensa julgamento de especialistas"], "porque": "Qualitativa usa escalas (alto, médio, baixo); quantitativa usa valores."},
+    {"p": "Selecionar controles é etapa obrigatória de qual fase?", "o": ["Tratamento de riscos", "Identificação de ativos", "Comunicação do risco"], "porque": "Tratar riscos implica escolher os controles adequados."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-79": [
+    {"p": "O monitoramento de comportamento de rede serve para quê?", "o": ["Detectar ameaças e anomalias", "Exclusivamente conformidade", "Cifrar o tráfego"], "porque": "Detecta varreduras e portas indevidas; não serve só para compliance."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-80": [
+    {"p": "Contra que vazamentos a DLP protege?", "o": ["Intencionais ou acidentais, internos ou externos", "Apenas intencionais internos", "Apenas ataques externos"], "porque": "O 'apenas' é a pegadinha: DLP cobre todos os tipos."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-49": [
+    {"p": "Segundo a ISO 27001, o que fazer com mudanças não intencionais?", "o": ["Analisar consequências e mitigar efeitos", "Ignorá-las se não houver incidente", "Eliminar o registro de riscos"], "porque": "A norma exige controlar mudanças planejadas e analisar as não previstas."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-50": [
+    {"p": "Na avaliação de riscos da ISO 27005, o nível do risco é comparado com quê?", "o": ["Critérios de avaliação e de aceitação", "Orçamento anual de TI", "Riscos de outras organizações"], "porque": "A comparação prioriza quais riscos tratar."}
+  ]
+}

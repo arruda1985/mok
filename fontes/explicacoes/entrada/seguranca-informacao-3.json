@@ -1,0 +1,2590 @@
+[
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-56",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.6
+   },
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O acesso remoto SSH permite conexões seguras e criptografadas entre sistemas, permitindo aos usuários controlar e administrar remotamente servidores e dispositivos de rede de forma eficiente e confiável.\n\nAssinale a opção que indica a finalidade do arquivo “known_hosts” no contexto do SSH.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Armazenar as chaves públicas dos servidores remotos que o cliente SSH acessou."
+   },
+   {
+    "letra": "B",
+    "texto": "Registrar os usuários permitidos a se conectar ao servidor ssh"
+   },
+   {
+    "letra": "C",
+    "texto": "Armazenamento dos logs de atividades realizadas através do SSH."
+   },
+   {
+    "letra": "D",
+    "texto": "Manter uma lista dos servidores SSH disponíveis em uma rede local."
+   },
+   {
+    "letra": "E",
+    "texto": "Armazenar as chaves privadas do servidor local."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-46",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As VPNs permitem que empresas utilizem redes de comunicação públicas e não confiáveis para trafegar informações de forma segura. A suíte de protocolos utilizada para configurar conexões VPN e que opera na camada de rede do modelo OSI e provê autenticação em nível da rede, verificação da integridade de dados e transmissão com criptografia é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "atm."
+   },
+   {
+    "letra": "B",
+    "texto": "ppp."
+   },
+   {
+    "letra": "C",
+    "texto": "netbios."
+   },
+   {
+    "letra": "D",
+    "texto": "ipsec."
+   },
+   {
+    "letra": "E",
+    "texto": "tls."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-47",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um ataque de negação de serviço distribuído (DDoS) é um ataque cibernético do tipo",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "backdoor."
+   },
+   {
+    "letra": "B",
+    "texto": "flood."
+   },
+   {
+    "letra": "C",
+    "texto": "phishing."
+   },
+   {
+    "letra": "D",
+    "texto": "spoofing."
+   },
+   {
+    "letra": "E",
+    "texto": "spyware."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-48",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em criptografia, a cifra simétrica que encripta dados em blocos e tem comprimento de chave variável é a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "blowfish."
+   },
+   {
+    "letra": "B",
+    "texto": "cramer."
+   },
+   {
+    "letra": "C",
+    "texto": "md5."
+   },
+   {
+    "letra": "D",
+    "texto": "paillier."
+   },
+   {
+    "letra": "E",
+    "texto": "sha-2."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-52",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.5
+   },
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A norma NBR ISO/IEC 27001:2022 é composta por um conjunto de controles que as organizações interessadas em implementar um sistema de gestão de segurança da informação devem adotar. De acordo com esta norma, um exemplo de controle organizacional é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o uso de criptografia."
+   },
+   {
+    "letra": "B",
+    "texto": "a classificação das informações."
+   },
+   {
+    "letra": "C",
+    "texto": "a prevenção de vazamento de dados."
+   },
+   {
+    "letra": "D",
+    "texto": "o acordo de confidencialidade ou não divulgação."
+   },
+   {
+    "letra": "E",
+    "texto": "o descarte seguro ou reutilização de equipamentos."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-53",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A norma NBR ISO/IEC 27005:2019 fornece diretrizes para a gestão de riscos de segurança da informação em uma organização. De acordo com esta norma, é conveniente que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o nível de risco seja determinado para todos os cenários de incidentes relevantes."
+   },
+   {
+    "letra": "B",
+    "texto": "seja dada atenção unicamente a incidentes que causem consequências de natureza permanente."
+   },
+   {
+    "letra": "C",
+    "texto": "o valor do impacto ao negócio seja sempre expresso de forma quantitativa."
+   },
+   {
+    "letra": "D",
+    "texto": "controles para modificar, reter ou compartilhar os riscos sejam prontamente evitados."
+   },
+   {
+    "letra": "E",
+    "texto": "sejam identificados somente os riscos cujas fontes estejam sob controle da organização."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-76",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.7
+   },
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para tratar os riscos da segurança da informação, uma organização deve definir e aplicar um processo contendo controles sobre seus ativos de informação. Nesse sentido, para assegurar que a informação receba um nível adequado de proteção, de acordo com a sua importância para a organização, deve-se implementar o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "controle de acesso;"
+   },
+   {
+    "letra": "B",
+    "texto": "classificação da informação;"
+   },
+   {
+    "letra": "C",
+    "texto": "responsabilidade pelos ativos;"
+   },
+   {
+    "letra": "D",
+    "texto": "gerenciamento de acesso do usuário;"
+   },
+   {
+    "letra": "E",
+    "texto": "conformidade com requisitos legais e contratuais."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-79",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista em TI Pedro constatou que o site principal do MPSC www.mpsc.mp.br está direcionando os usuários a uma página que apresenta o aspecto visual correto, mas que possui um endereço IP desconhecido pela equipe de infraestrutura de TI do MPSC. Pedro logo concluiu que a infraestrutura de TI do MPSC está sofrendo um ataque do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "backdoor;"
+   },
+   {
+    "letra": "B",
+    "texto": "negação de serviço;"
+   },
+   {
+    "letra": "C",
+    "texto": "ransonware;"
+   },
+   {
+    "letra": "D",
+    "texto": "cavalo de troia;"
+   },
+   {
+    "letra": "E",
+    "texto": "spoofing."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-29",
+  "topicos": [
+   {
+    "id": "seguranca-web",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "PedidosSemEstresse é uma aplicação Web destinada a digitalizar o processo de pedidos de serviços de um órgão da administração pública. A interface de PedidosSemEstresse utilizada pelos usuários faz chamadas a uma API RESTful e não utiliza facilidades de login único (single sign-on – SSO). Recentemente, o usuário interno João utilizou suas próprias credenciais com privilégios somente de execução de métodos GET para explorar vulnerabilidades e teve acesso direto a API RESTful. Assim, João fez chamadas a métodos POST com sucesso.\n\nCom base no OWASP Top Ten, a vulnerabilidade explorada por João é da categoria:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Injection;"
+   },
+   {
+    "letra": "B",
+    "texto": "Broken Access Control;"
+   },
+   {
+    "letra": "C",
+    "texto": "Software and Data Integrity Failures;"
+   },
+   {
+    "letra": "D",
+    "texto": "Vulnerable and Outdated Components;"
+   },
+   {
+    "letra": "E",
+    "texto": "Identification and Authentication Failures."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-56",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ana precisa enviar a mensagem M para Bráulio de forma sigilosa pela rede do Tribunal de Justiça atendendo aos requisitos de segurança: autenticidade, não repúdio, integridade e confidencialidade. Para isso, Ana deve enviar uma chave secreta K para Bráulio e gerar uma assinatura digital AD(M). Considerando que a chave K deve ser conhecida apenas por Ana e Bráulio, após esse processo deve-se cifrar K e AD(M) com a chave:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "privada de Bráulio;"
+   },
+   {
+    "letra": "B",
+    "texto": "privada de Ana;"
+   },
+   {
+    "letra": "C",
+    "texto": "pública de Ana;"
+   },
+   {
+    "letra": "D",
+    "texto": "pública de Bráulio;"
+   },
+   {
+    "letra": "E",
+    "texto": "secreta de Ana."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-57",
+  "topicos": [
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.6
+   },
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante uma auditoria externa contratada pelo Tribunal de Justiça ao departamento de segurança da informação, foram avaliados os sistemas existentes seguindo a Norma ABNT NBR ISO/IEC 27001. Durante a avaliação, houve a necessidade de prover um sistema de gerenciamento de senhas interativo e com qualidade. Para criar o seu sistema, o departamento de segurança deve fazer uso do objetivo de controle:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "requisitos do negócio para controle de acesso;"
+   },
+   {
+    "letra": "B",
+    "texto": "controle de acesso ao sistema e à aplicação;"
+   },
+   {
+    "letra": "C",
+    "texto": "responsabilidade pelos ativos;"
+   },
+   {
+    "letra": "D",
+    "texto": "segurança em recursos humanos;"
+   },
+   {
+    "letra": "E",
+    "texto": "gerenciamento de acesso do usuário."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-33",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Após ser aceita em uma licitação do Tribunal de Justiça, a empresa Seg X foi contratada para implementar a segurança na rede sem fio existente. A empresa identificou que a rede sem fio utilizava o padrão 802.11 com o protocolo WPA2 (wi-fi Protected Access 2) e forneceu, como solução, a utilização do protocolo de segurança CCMP (Counter Mode with Cipher Block Chaining Message Authentication Code Protocol).\n\nA partir do uso do protocolo CCMP, a rede do Tribunal de Justiça obterá:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "criptografia com AES com bloco e chave de 128 bits e garantia de integridade com o modo de encadeamento de blocos de cifras;"
+   },
+   {
+    "letra": "B",
+    "texto": "codificação de dados por confidencialidade, realizando um XOR com a saída de um fluxo de cifras;"
+   },
+   {
+    "letra": "C",
+    "texto": "verificação de integridade das mensagens baseada em um CRC de 32 bits;"
+   },
+   {
+    "letra": "D",
+    "texto": "criptografia com 3DES com chave de 128 bits e autenticação a partir do código de autenticação de mensagens;"
+   },
+   {
+    "letra": "E",
+    "texto": "criptografia com o DES com chave de 56 bits no modo de operação ECB (Eletronic Code Book)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-36",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Marina recebeu uma ligação de um suposto funcionário que dizia estar fazendo uma pesquisa sanitária sobre uma pandemia. Marina passou suas informações pessoais e profissionais, que permitiram ao falso funcionário acessar um sistema com suas credenciais. A técnica empregada pelo falso funcionário para conseguir as informações de Marina é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "poisoning;"
+   },
+   {
+    "letra": "B",
+    "texto": "flooding;"
+   },
+   {
+    "letra": "C",
+    "texto": "engenharia social;"
+   },
+   {
+    "letra": "D",
+    "texto": "suborno;"
+   },
+   {
+    "letra": "E",
+    "texto": "sniffer."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-37",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Carlos recebeu um e-mail que parecia pertencer ao seu banco e, sem perceber, baixou e instalou um software malicioso no seu computador. A partir desse software, um criminoso cibernético passou a ter o controle do computador de Carlos. O software malicioso instalado no computador de Carlos é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "phishing;"
+   },
+   {
+    "letra": "B",
+    "texto": "DoS;"
+   },
+   {
+    "letra": "C",
+    "texto": "ransomware;"
+   },
+   {
+    "letra": "D",
+    "texto": "rootkit;"
+   },
+   {
+    "letra": "E",
+    "texto": "sandbox."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-38",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.7
+   },
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os analistas de segurança da informação estão pesquisando como mitigar riscos e monitorar ameaças que podem surgir no futuro. No modelo de ameaças STRIDE, a ameaça que tenta violar o princípio da confidencialidade é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "spoofing;"
+   },
+   {
+    "letra": "B",
+    "texto": "tampering;"
+   },
+   {
+    "letra": "C",
+    "texto": "repudiation;"
+   },
+   {
+    "letra": "D",
+    "texto": "information disclosure;"
+   },
+   {
+    "letra": "E",
+    "texto": "elevation of privilege."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-39",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Marcelo está elaborando a política de segurança em seu órgão e incluiu orientações sobre criação de senhas fortes para acesso aos sistemas, principalmente aqueles acessados pela internet. A orientação do Marcelo visa proteger seus usuários contra ataques de hackers que utilizam software automático para descobrir senhas fracas. A técnica para obtenção de senhas da qual Marcelo está tentando proteger seus usuários é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "man-in-the-middle;"
+   },
+   {
+    "letra": "B",
+    "texto": "brute force;"
+   },
+   {
+    "letra": "C",
+    "texto": "backdoors;"
+   },
+   {
+    "letra": "D",
+    "texto": "session hijacking;"
+   },
+   {
+    "letra": "E",
+    "texto": "XSS."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-40",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um novo sistema operacional foi instalado nos servidores de um Centro de Dados, e a equipe de segurança recebeu a informação de que o novo sistema pode ter uma vulnerabilidade dia-zero. As vulnerabilidades dia-zero são perigosas porque são desconhecidas e suas correções ainda não foram produzidas. Durante o período de espera pela correção, os usuários ficam sujeitos às tentativas de explorações dessas vulnerabilidades pelos hackers.\n\nUma das formas utilizadas pelos hackers para a descoberta das vulnerabilidades dia-zero é o fuzzing, cujo processo de funcionamento consiste em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "inserir muitos dados em intervalos diferentes e verificar como um programa responde;"
+   },
+   {
+    "letra": "B",
+    "texto": "adaptar vulnerabilidades anteriores a novos programas;"
+   },
+   {
+    "letra": "C",
+    "texto": "roubar a identidade de um desenvolvedor para ter acesso ao código-fonte do programa;"
+   },
+   {
+    "letra": "D",
+    "texto": "confundir um roteador a fim de se passar por um ativo da rede;"
+   },
+   {
+    "letra": "E",
+    "texto": "enviar um código malicioso através de uma porta aberta na aplicação."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-41",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.8
+   },
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ameaças persistentes avançadas (APT) utilizam múltiplos vetores de ataque em explorações personalizadas e complexas. A principal característica desse tipo de ameaça é a persistência de forma oculta por um longo período de tempo, com o objetivo de exfiltrar dados ou conduzir interrupção sustentada das operações de negócios de um alvo. Pode ser considerada uma técnica de persistência:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Criar uma conta;"
+   },
+   {
+    "letra": "B",
+    "texto": "Alternate Data Streams (ADS);"
+   },
+   {
+    "letra": "C",
+    "texto": "Exploit;"
+   },
+   {
+    "letra": "D",
+    "texto": "Program packing;"
+   },
+   {
+    "letra": "E",
+    "texto": "Codificação de dados."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-42",
+  "topicos": [
+   {
+    "id": "seguranca-web",
+    "confianca": 0.9
+   },
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de segurança de um órgão público detectou em seus sistemas de monitoramento a seguinte requisição em direção a um site do órgão:\n\nhttp://www.site.gov.br/index.php?username=1'%20or%20'1'%20=%20'1'))/*&password=t&$t3\n\nO tipo e a técnica de ataque detectados são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "HTML injection, com o objetivo de alterar a página de login;"
+   },
+   {
+    "letra": "B",
+    "texto": "SQL injection, com o objetivo de bypassar a página de login;"
+   },
+   {
+    "letra": "C",
+    "texto": "SQL injection, com o objetivo de forçar o banco de dados a gerar um erro;"
+   },
+   {
+    "letra": "D",
+    "texto": "Command injection, com o objetivo de realizar a execução de código na página de login;"
+   },
+   {
+    "letra": "E",
+    "texto": "Command injection, com o objetivo de forçar o banco de dados a gerar um erro."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-43",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma equipe de segurança de um órgão público foi designada para realizar testes de penetração no âmbito do Tribunal de Justiça do Distrito Federal e dos Territórios. Como parte da etapa de coleta de informações, a seguinte busca foi realizada em fontes abertas:\n\nhttps://www.google.com/search?q=site:tjdft.jus.br\n\nA requisição retornará páginas:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "que contêm o link tjdft.jus.br;"
+   },
+   {
+    "letra": "B",
+    "texto": "com a url tjdft.jus.br;"
+   },
+   {
+    "letra": "C",
+    "texto": "que contêm endereços de e-mail tjdft.jus.br;"
+   },
+   {
+    "letra": "D",
+    "texto": "que contêm o título tjdft.jus.br;"
+   },
+   {
+    "letra": "E",
+    "texto": "dentro do domínio tjdft.jus.br."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-44",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   },
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma equipe de segurança de um órgão público designada para realizar testes de penetração conseguiu obter um arquivo de senhas pré-computadas em seus hashes correspondentes de um servidor de banco de dados. O tipo de ataque mais efetivo para descobrir as senhas a partir desses hashes é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Pass the hash;"
+   },
+   {
+    "letra": "B",
+    "texto": "Rainbow Table;"
+   },
+   {
+    "letra": "C",
+    "texto": "Ataque de força bruta;"
+   },
+   {
+    "letra": "D",
+    "texto": "Hashcat;"
+   },
+   {
+    "letra": "E",
+    "texto": "Password Spraying."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-45",
+  "topicos": [
+   {
+    "id": "continuidade-backup",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de Tecnologia da Informação (TI) de um órgão público recebeu uma solicitação para implementar um backup de uma máquina virtual hospedada em seu cluster de virtualização. O cliente solicitou que fossem realizadas cópias diárias dos dados alterados em relação ao último backup completo da pasta /importante. O tipo de backup a ser implementado pela equipe de TI para atender a solicitação do cliente é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "imagem da máquina virtual;"
+   },
+   {
+    "letra": "B",
+    "texto": "diferencial;"
+   },
+   {
+    "letra": "C",
+    "texto": "completo;"
+   },
+   {
+    "letra": "D",
+    "texto": "incremental;"
+   },
+   {
+    "letra": "E",
+    "texto": "offline."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-46",
+  "topicos": [
+   {
+    "id": "continuidade-backup",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão do Poder Judiciário está realizando a análise de impacto em seu negócio, identificando os efeitos de uma interrupção das suas atividades, a fim de subsidiar o seu processo de gestão de continuidade de negócios. Uma das atividades a ser executada pelo órgão durante o seu processo de análise de impacto de negócio é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "identificar as atividades internas de seus colaboradores, desconsiderando os relacionamentos com os fornecedores;"
+   },
+   {
+    "letra": "B",
+    "texto": "identificar os requisitos para continuar e recuperar as atividades priorizadas dentro do prazo e na capacidade aceitável;"
+   },
+   {
+    "letra": "C",
+    "texto": "implementar e manter uma estrutura de respostas que permita aviso e comunicação oportuna às partes do órgão atingido pela disrupção;"
+   },
+   {
+    "letra": "D",
+    "texto": "identificar o período máximo tolerável de disrupção para as atividades do órgão;"
+   },
+   {
+    "letra": "E",
+    "texto": "estabelecer prazo padrão para recuperação das atividades identificadas na análise."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-47",
+  "topicos": [
+   {
+    "id": "tratamento-incidentes",
+    "confianca": 0.9
+   },
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão público que possui instalações em vários estados do Brasil instituiu a sua Equipe de Tratamento e Resposta a Incidentes (ETIR), de acordo com Norma Complementar nº 05/IN01/DSIC/GSIPR, para gerenciar e tratar seus incidentes de segurança da informação. O órgão implementou a sua estrutura da seguinte forma: estabeleceu uma ETIR central que funciona na sede do órgão em Brasília e várias ETIRs secundárias distribuídas nas outras instalações dos órgãos nos outros estados. A ETIR principal define as estratégias, gerencia os serviços ofertados, centraliza os incidentes ocorridos e é responsável pela comunicação com o CTIR Gov, enquanto as secundárias implementam as estratégias e atuam dentro do escopo de seus estados, notificando seus incidentes sempre à ETIR principal.\n\nO modelo de ETIR implementado pelo órgão é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – utilizando a equipe de tecnologia da informação;"
+   },
+   {
+    "letra": "B",
+    "texto": "2 – centralizado;"
+   },
+   {
+    "letra": "C",
+    "texto": "3 – descentralizado;"
+   },
+   {
+    "letra": "D",
+    "texto": "4 – combinado ou misto;"
+   },
+   {
+    "letra": "E",
+    "texto": "5 – distribuído."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-49",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O administrador de redes de um órgão público implementou uma ferramenta para registrar os eventos (logs) críticos de seus sistemas e ativos, coletando-os e gerenciando-os de forma centralizada. A ferramenta é baseada no padrão Syslog, em conformidade com a RFC 5424 (The Syslog Protocol).\n\nConsiderando as especificações técnicas da RFC 5424 para o protocolo Syslog, a ferramenta para registro de logs atende o requisito:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "arquitetura em 2 camadas: conteúdo e aplicação;"
+   },
+   {
+    "letra": "B",
+    "texto": "entrega confiável de mensagens baseada no protocolo de transporte TCP;"
+   },
+   {
+    "letra": "C",
+    "texto": "envio de mensagens Syslog dos dispositivos (originator) para mais de um coletor;"
+   },
+   {
+    "letra": "D",
+    "texto": "originator, relay e collector não podendo operar no mesmo servidor por questão de segurança;"
+   },
+   {
+    "letra": "E",
+    "texto": "as mensagens Syslog são informativas, não possuindo níveis diferentes de severidade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-51",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em relação às ações de hardening de ambiente Linux, analise as afirmativas a seguir.\nI. AppArmor é um conjunto de patches no kernel do Linux para aprimorar a sua segurança, e não faz uso do framework Linux Security Module (LSM).\nII. O uso de SELinux aumenta consideravelmente a segurança de um ambiente Linux, mas o ambiente final continua sendo baseado em um sistema de controle discricionário.\nIII. A habilitação do Kernel Page-Table Isolation (KPTI) para hardening do Linux permite a mitigação da exploração das vulnerabilidades conhecidas como Meltdown e Spectre.\n\nEstá correto somente o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I;"
+   },
+   {
+    "letra": "B",
+    "texto": "II;"
+   },
+   {
+    "letra": "C",
+    "texto": "III;"
+   },
+   {
+    "letra": "D",
+    "texto": "I e II;"
+   },
+   {
+    "letra": "E",
+    "texto": "I e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-52",
+  "topicos": [
+   {
+    "id": "seguranca-web",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um ataque perigoso para aplicações web é o clickjacking, uma técnica maliciosa que induz o usuário a clicar em algo diferente do que ele enxerga, potencialmente podendo causar ações indesejadas ou revelar informações confidenciais. Uma forma de a aplicação web tentar evitar que esse ataque ocorra é pelo uso do(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "extensão Expect-CT;"
+   },
+   {
+    "letra": "B",
+    "texto": "cabeçalho X-Frame-Options;"
+   },
+   {
+    "letra": "C",
+    "texto": "protocolo Strict-Transport-Security;"
+   },
+   {
+    "letra": "D",
+    "texto": "atributo Secure em cookies;"
+   },
+   {
+    "letra": "E",
+    "texto": "cabeçalho X-Xss-Protection."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-55",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João administra uma rede de computadores com muitos sistemas de informação cujas operações são de acesso restrito, pois contém informações confidenciais. Nos últimos meses, João recebeu diversos relatos de ataques de keylogger e screenlog. Diante desse cenário, João deve proteger a sua rede de ataques do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "worm;"
+   },
+   {
+    "letra": "B",
+    "texto": "spyware;"
+   },
+   {
+    "letra": "C",
+    "texto": "botnet;"
+   },
+   {
+    "letra": "D",
+    "texto": "zumbi;"
+   },
+   {
+    "letra": "E",
+    "texto": "remote access trojan."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-33",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Lucas é um trader profissional que trabalha em uma corretora de valores. Ele efetua muitas operações durante o período em que a bolsa negocia seus ativos. Após fazer uma revisão em suas operações do dia, não validou, como sendo efetuadas por ele, algumas das operações que obtiveram prejuízo. Lucas, então, entrou em contato com a corretora e esta demonstrou, a partir de registros de auditoria e garantia de identidade, que as operações em questão realmente foram executadas por ele.\n\nPara que a corretora prove que foi Lucas quem realmente executou as operações, ela deve fazer uso do conceito de segurança chamado:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "confidencialidade;"
+   },
+   {
+    "letra": "B",
+    "texto": "autenticidade;"
+   },
+   {
+    "letra": "C",
+    "texto": "integridade;"
+   },
+   {
+    "letra": "D",
+    "texto": "disponibilidade;"
+   },
+   {
+    "letra": "E",
+    "texto": "irretratabilidade."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-34",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Caio recebeu a tarefa de melhorar a segurança da rede local do Tribunal de Justiça. A demanda solicitada foi a implementação de um sistema de criptografia que atenda aos requisitos a seguir.\n\n1. receber como entrada um bloco de texto sem formatação;\n2. trabalhar com tamanhos de chaves diferentes;\n3. movimentar o bloco para uma matriz quadrada onde são executadas suas operações;\n4. relacionar o número de rodadas do algoritmo com o tamanho da chave.\n\nPara cifrar as mensagens e atender aos critérios determinados, Caio deve utilizar o algoritmo criptográfico:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "RSA;"
+   },
+   {
+    "letra": "B",
+    "texto": "AES;"
+   },
+   {
+    "letra": "C",
+    "texto": "DES;"
+   },
+   {
+    "letra": "D",
+    "texto": "3DES;"
+   },
+   {
+    "letra": "E",
+    "texto": "ELGAMAL."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-35",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Anderson quer enviar uma mensagem para sua esposa que está em outra cidade sem que ninguém saiba da existência da mensagem. Então, Anderson inseriu a mensagem em uma foto em que ambos estavam, de forma que fez uma pequena redução na qualidade da imagem e inseriu a mensagem nesses bits sobressalentes. Para ocultar a mensagem em uma foto, Anderson utilizou a técnica de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "transposição;"
+   },
+   {
+    "letra": "B",
+    "texto": "substituição;"
+   },
+   {
+    "letra": "C",
+    "texto": "criptoanálise;"
+   },
+   {
+    "letra": "D",
+    "texto": "esteganografia;"
+   },
+   {
+    "letra": "E",
+    "texto": "cifração polialfabética."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-44",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão que lida com muitos documentos sigilosos sinalizou para sua equipe de Tecnologia da Informação (TI) sua preocupação quanto a uma invasão cibernética e roubo desses documentos. Para incrementar a segurança da rede desse órgão, a equipe de TI instalou um equipamento capaz de verificar as conexões TCP em andamento antes de permitir a passagem de um determinado pacote. O equipamento instalado pela equipe de TI utiliza recursos de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "IDS (Intrusion Detection System);"
+   },
+   {
+    "letra": "B",
+    "texto": "gateway VPN;"
+   },
+   {
+    "letra": "C",
+    "texto": "gateway de aplicação;"
+   },
+   {
+    "letra": "D",
+    "texto": "filtro de pacotes tradicionais;"
+   },
+   {
+    "letra": "E",
+    "texto": "filtro de estado."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-42",
+  "topicos": [
+   {
+    "id": "seguranca-web",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com o OWASP, uma aplicação web fica vulnerável a ataques de Injeção quando",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ocorre uso intenso de expressões regulares em operações de validação dados."
+   },
+   {
+    "letra": "B",
+    "texto": "se impõe o menor nível de privilégio para aplicação conectar a bancos de dados ou outros sistemas de suporte."
+   },
+   {
+    "letra": "C",
+    "texto": "ferramentas de mapeamento objeto-relacional são adotadas para reduzir a impedância da programação."
+   },
+   {
+    "letra": "D",
+    "texto": "se utiliza a cláusula LIMIT para especificar o número de linhas que devem ser retornadas no resultado de uma consulta SQL."
+   },
+   {
+    "letra": "E",
+    "texto": "consultas SQL são concatenadas diretamente com os dados fornecidos pelos usuários por meio de formulários web."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-44",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A norma ABNT NBR 27001:2013 especifica os requisitos para estabelecer, implementar, manter e melhorar continuamente um sistema de gestão da segurança da informação dentro do contexto da organização. De acordo com essa norma, a organização deve definir e aplicar um processo de avaliação de riscos de segurança da informação que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "assegure a materialização dos riscos de segurança."
+   },
+   {
+    "letra": "B",
+    "texto": "incluam os critérios de aceitação do risco."
+   },
+   {
+    "letra": "C",
+    "texto": "proíba a distinção do grau de criticidade para tratar o risco."
+   },
+   {
+    "letra": "D",
+    "texto": "desabone aqueles que identificam os responsáveis dos riscos."
+   },
+   {
+    "letra": "E",
+    "texto": "produza resultados padronizados e incomparáveis."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-56",
+  "topicos": [
+   {
+    "id": "iam-sso-saml-oauth",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O protocolo de autorização OAuth 2.0 permite que aplicativos obtenham acesso limitado aos serviços HTTP. As quatro funções (roles) descritas na RFC 6749 para esse protocolo são",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "protected resource, resource user, client e token server."
+   },
+   {
+    "letra": "B",
+    "texto": "access token, HTTP server, client credential e authorization broker."
+   },
+   {
+    "letra": "C",
+    "texto": "resource owner, resource server, client e authorization server."
+   },
+   {
+    "letra": "D",
+    "texto": "authorization resource, authorization code, client e token server."
+   },
+   {
+    "letra": "E",
+    "texto": "resource owner, password credential, access token e refresh token."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-62",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O software malicioso que toma como refém informações pessoais ou corporativas e que depende do pagamento de uma quantia em dinheiro ou bitcoins para a liberação desses se denomina",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "swindling."
+   },
+   {
+    "letra": "B",
+    "texto": "rootkit."
+   },
+   {
+    "letra": "C",
+    "texto": "adware."
+   },
+   {
+    "letra": "D",
+    "texto": "ransomware."
+   },
+   {
+    "letra": "E",
+    "texto": "scareware."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-63",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao padrão criptográfico AES, assinale V para afirmativa verdadeira e F para a falsa.\nI. É uma cifra de bloco cujo objetivo é substituir o DES em aplicações comerciais. Usa um tamanho de bloco de 128 bits e um tamanho de chave de 128, 192 ou 256 bits.\nII. Usa uma estrutura de Feistel a cada rodada completa que consiste em quatro funções distintas: substituição de bytes, permutação, operações aritméticas sobre um corpo finito e operação XOR com uma chave.\nIII. Comparada a cifras de chave pública, como o RSA, a estrutura do AES, e da maioria das cifras simétricas, é muito complexa e não pode ser explicada tão facilmente quanto o RSA e os algoritmos semelhantes.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V, V e V."
+   },
+   {
+    "letra": "B",
+    "texto": "V, F e V."
+   },
+   {
+    "letra": "C",
+    "texto": "V, V e F."
+   },
+   {
+    "letra": "D",
+    "texto": "F, F e V."
+   },
+   {
+    "letra": "E",
+    "texto": "F, V e V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-69",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os firewalls podem ser um meio eficaz de proteger sistemas e redes contra ameaças de segurança. Com relação às suas limitações, analise os itens a seguir.\nI. Não são capazes de proteger contra os ataques que contornam o firewall.\nII. Não protegem contra ameaças internas, como funcionários insatisfeitos ou que cooperam com um atacante externo.\nIII. Não protegem contra a transferência de programas ou arquivos infectados com vírus.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, II e III."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-45",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Samuel é o analista responsável por treinar as equipes de auditoria de TI do Tribunal de Contas do Estado de Pernambuco (TCE-PE) na aplicação da norma ISO/IEC 27001. Durante a capacitação, ele esclarece que a norma contempla diferentes tipos de controles de segurança da informação, incluindo os controles físicos.\n\nConsiderando esse contexto, selecione a opção que apresenta um exemplo de controle físico previsto na ISO/IEC 27001.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Controle de acesso."
+   },
+   {
+    "letra": "B",
+    "texto": "Inteligência de ameaças."
+   },
+   {
+    "letra": "C",
+    "texto": "Descarte ou reutilização segura de equipamentos."
+   },
+   {
+    "letra": "D",
+    "texto": "Segurança da informação para uso de serviços em nuvem."
+   },
+   {
+    "letra": "E",
+    "texto": "Segurança da informação em gerenciamento de projetos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-46",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a norma ISO/IEC 27002:2022, os atributos dos domínios de segurança do controle “Inventário de informações e outros ativos associados” são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "defesa, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "proteção, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "resiliência e defesa, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "governança, ecossistema e proteção, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "confidencialidade, integridade e disponibilidade, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-47",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.85
+   },
+   {
+    "id": "forense-auditoria-ti",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma instituição privada sofreu um ataque por ransomware, no qual dados confidenciais foram sequestrados e bloqueados, com a ameaça de só serem liberados mediante pagamento de resgate ao invasor. Para ajudar a resolver o problema, foi utilizada a técnica de Engenharia Reversa.\n\nCom base no relato, avalie as afirmativas relacionadas ao emprego da Engenharia Reversa e assinale (V) para verdadeira e (F) para falsa.\n\n( ) É um processo técnico útil para resolver o problema, utilizando a análise do sistema para entender sua estrutura, seu funcionamento e sua operação.\n\n( ) Ela atua na análise do sistema de arquivos e na tentativa de recuperar dados que não estão mais acessíveis, promovendo o entendimento de como o malware funciona, identificando suas fraquezas e aperfeiçoando o desenvolvimento de defesas mais eficazes.\n\n( ) Nesse cenário, as vulnerabilidades de dia zero representam uma ameaça específica, pois significam vulnerabilidades conhecidas, documentadas e corrigidas.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-54",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Infraestrutura de Chaves Públicas (PKI) é um conjunto de políticas, procedimentos, tecnologias e entidades responsáveis por gerenciar a emissão, renovação, revogação e uso de certificados digitais. Entre seus principais componentes estão entidades como a Autoridade Certificadora (CA), a Autoridade de Registro (RA), o Diretório e o Módulo de Validação.\n\nA esse respeito, relacione os componentes da Infraestrutura de Chaves Públicas (PKI) listados a seguir às respectivas funções.\n\n1. Autoridade Certificadora\n\n2. Autoridade de Registro\n\n3. Diretório\n\n4. Módulo de Validação ( ) Verifica a identidade dos solicitantes de certificados e encaminha a solicitação.\n\n( ) Armazena e disponibiliza certificados públicos e listas de revogação.\n\n( ) Verifica, em tempo real, o status dos certificados quanto à sua validade ou revogação.\n\n( ) Emite, assina digitalmente e revoga certificados digitais.\n\nA relação correta, segundo a ordem apresentada, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 2 – 3 – 4."
+   },
+   {
+    "letra": "B",
+    "texto": "2 – 3 – 4 – 1."
+   },
+   {
+    "letra": "C",
+    "texto": "3 – 1 – 2 – 4."
+   },
+   {
+    "letra": "D",
+    "texto": "2 – 4 – 3 – 1."
+   },
+   {
+    "letra": "E",
+    "texto": "4 – 2 – 1 – 3."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-55",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa de tecnologia estava planejando lançar um novo serviço de transferência de arquivos em nuvem que envolvia o processamento de dados altamente sensíveis de clientes. Durante a fase de avaliação de segurança deste novo serviço, a equipe identificou uma vulnerabilidade crítica inerente à arquitetura proposta, que não poderia ser mitigada de forma eficaz com as tecnologias atuais e representava um risco inaceitável de vazamento de dados em larga escala. Diante disso, a diretoria decidiu cancelar o desenvolvimento e o lançamento desse serviço específico.\n\nCom base no relato, assinale a opção que identifica corretamente a estratégia de tratamento de risco adotada pela diretoria dessa empresa de tecnologia.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Transferência do risco."
+   },
+   {
+    "letra": "B",
+    "texto": "Mitigação do risco."
+   },
+   {
+    "letra": "C",
+    "texto": "Aceitação do risco."
+   },
+   {
+    "letra": "D",
+    "texto": "Evitar o risco."
+   },
+   {
+    "letra": "E",
+    "texto": "Compartilhamento do risco."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-56",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um equipamento de segurança da informação (firewall) controla os acessos que dispositivos externos, conectados à internet, podem fazer a uma rede de servidores (Net Srv). Esse firewall possui a capacidade de controlar o fluxo de dados até a camada de transporte do modelo OSI e interpreta as regras de filtragem de cima para baixo (Top-Down).\n\nA rede de servidores é composta por três máquinas que operam os seguintes serviços:\n\nI. Servidor de páginas web (Srv Web): provê o serviço web por meio dos protocolos HTTP e HTTPS e permite o envio de arquivos para atualização de páginas web via protocolo TFTP;\n\nII. Servidor de nomes (Srv Nomes): provê a tradução de nomes por meio do sistema DNS;\n\nIII. Servidor de horas (Srv Horas): provê o serviço de horas por meio do protocolo NTP.\n\nAs regras que permitem o acesso entre a internet e a rede de servidores estão apresentadas a seguir.\n\n```\nNr   IP/Rede Origem  IP/Rede Destino  TCP/UDP  Portas Origem  Portas Destino  Ação\nI    Internet        Srv Web          TCP      Todas          80 e 443        Permitir\nII   Internet        Srv Web          UDP      Todas          20 e 21         Permitir\nIII  Internet        Srv Nomes        UDP      Todas          53              Permitir\nIV   Internet        Srv Horas        UDP      Todas          123             Permitir\nV    Net Srv         Internet         Todos    Todas          Todas           Permitir\nVI   Todos           Todos            Todos    Todas          Todas           Negar\n```\n\nAssinale a opção que indica o serviço da rede de servidores que, devido a erros de configuração do firewall, deixará de estar disponível na internet, considerando o comportamento padrão de requisições e respostas desse serviço.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Serviço web por meio do protocolo HTTP."
+   },
+   {
+    "letra": "B",
+    "texto": "Serviço web por meio do protocolo HTTPS."
+   },
+   {
+    "letra": "C",
+    "texto": "Serviço de envio de arquivos para atualização de páginas web por meio do protocolo TFTP."
+   },
+   {
+    "letra": "D",
+    "texto": "Serviço de tradução de nomes por meio do sistema DNS."
+   },
+   {
+    "letra": "E",
+    "texto": "Serviço de horas por meio do protocolo NTP."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-57",
+  "topicos": [
+   {
+    "id": "privacidade-por-padrao",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com base na Lei Geral de Proteção de Dados Pessoais (LGPD), no que se refere à segurança da informação e à estruturação dos sistemas utilizados para o tratamento de dados, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A definição de mecanismos técnicos de segurança utilizados nos processos de tratamento de dados deve considerar, prioritariamente, as demandas do negócio e a eficiência operacional dos sistemas, sendo os princípios da LGPD aplicáveis de forma complementar e adaptativa."
+   },
+   {
+    "letra": "B",
+    "texto": "As medidas técnicas e administrativas de segurança exigidas pela LGPD são aplicáveis às etapas do tratamento e não precisam abranger os processos internos de concepção do produto ou serviço, desde que haja medidas compensatórias na fase de execução."
+   },
+   {
+    "letra": "C",
+    "texto": "A estruturação dos sistemas utilizados para tratamento de dados deve atender aos objetivos específicos do controlador e à arquitetura de dados adotada, sendo os requisitos legais aplicados com flexibilidade, conforme o modelo de governança estabelecido internamente."
+   },
+   {
+    "letra": "D",
+    "texto": "A responsabilidade pela adoção de medidas de segurança, no âmbito da LGPD, se mantém ativa mesmo após o término do tratamento de dados, e deve abranger também situações de armazenamento residual ou arquivamento."
+   },
+   {
+    "letra": "E",
+    "texto": "Em caso de incidente de segurança com dados pessoais, a comunicação à Autoridade Nacional de Proteção de Dados (ANPD) é obrigatória se os dados afetados forem sensíveis ou vinculados a direitos fundamentais que não acarretem risco ou dano relevante aos titulares."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-45",
+  "topicos": [
+   {
+    "id": "forense-auditoria-ti",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um procedimento de análise forense de sistemas, foi solicitada a análise de dados armazenados em notebook apreendido em operação oficial de busca e apreensão.\n\nA respeito do processo, analise as seguintes informações descritivas, documentadas sequencialmente:\n\nI. No momento da operação, o computador estava desligado e foi armazenado de forma adequada após a retirada da bateria, tendo sido, posteriormente, realizada a cópia completa do disco do equipamento, conforme registro cronológico de toda a movimentação;\n\nII. O processo de análise foi realizado no disco original, uma vez que a cópia obtida por duplicação “mídia para arquivo-imagem” havia sido adequadamente armazenada no cofre, para preservação dos dados e da autenticidade;\n\nIII. A perícia foi realizada a pedido da autoridade competente, por servidora concursada plantonista, que é uma profissional experiente e capacitada, com formação de nível médio e portadora de Certificação em Computação Forense de instituição de elevada credibilidade.\n\nEstá correto o procedimento descrito em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-47",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Maria foi incumbida de implementar no TCE-PE um controle previsto na norma ISO/IEC 27002:2022 (trata-se do controle organizacional de contato com as autoridades). Esse controle visa garantir que haja um fluxo adequado de informações em relação à segurança da informação entre a organização e as autoridades legais, regulatórias e de supervisão relevantes.\n\nConsiderando as diretrizes da ISO/IEC 27002:2022, assinale a opção que apresenta corretamente os atributos dos domínios de segurança associados ao controle que será implementado por Maria.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Defesa e resiliência."
+   },
+   {
+    "letra": "B",
+    "texto": "Governança e ecossistema."
+   },
+   {
+    "letra": "C",
+    "texto": "Proteção e cibersegurança."
+   },
+   {
+    "letra": "D",
+    "texto": "Detecção e mitigação de riscos."
+   },
+   {
+    "letra": "E",
+    "texto": "Gestão de riscos e gestão de identidade/acesso."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-48",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A norma ISO/IEC 27001 define diversos tipos de controles de segurança da informação, cujas diretrizes são detalhadas na ISO/IEC 27002. No contexto de uma avaliação realizada no TCE-PE, o analista Jorge está avaliando a implementação de controles tecnológicos no TCE-PE.\n\nCom base nesse cenário, assinale a opção que apresenta apenas controles tecnológicos previstos na norma ISO/IEC 27001.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Prevenção contra vazamento de dados e manutenção de equipamentos."
+   },
+   {
+    "letra": "B",
+    "texto": "Regulação do trabalho remoto e condições de uso de bancos de dados."
+   },
+   {
+    "letra": "C",
+    "texto": "Proteção de dados e direitos de propriedade intelectual."
+   },
+   {
+    "letra": "D",
+    "texto": "Acesso ao código fonte e proteção contra malwares."
+   },
+   {
+    "letra": "E",
+    "texto": "Trabalho em área segura e mesas limpas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-53",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.85
+   },
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A confidencialidade, a autenticidade e a integridade constituem a base da segurança da informação.\n\nConsiderando esses princípios, estabeleça a correlação entre cada um deles e os protocolos ou algoritmos apresentados.\n\nPrincípios:\n\n1. Confidencialidade\n\n2. Autenticidade\n\n3. Integridade Protocolos/Algoritmos:\n\n( ) Kerberos ( ) 3DES (Triple Data Encryption Standard) ( ) SHA-1 (Secure Hash Algorithm 1) Assinale a opção que indica a relação correta, na ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 2 – 3."
+   },
+   {
+    "letra": "B",
+    "texto": "1 – 3 – 2."
+   },
+   {
+    "letra": "C",
+    "texto": "2 – 1 – 3."
+   },
+   {
+    "letra": "D",
+    "texto": "2 – 3 – 1."
+   },
+   {
+    "letra": "E",
+    "texto": "3 – 1 – 2."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-54",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O certificado digital é um componente fundamental da Infraestrutura de Chave Pública (PKI) e desempenha papel fundamental na segurança digital.\n\nAssinale a afirmativa que descreve corretamente a principal função de um certificado digital.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Armazenar senhas de usuários de forma criptografada para acesso a sistemas."
+   },
+   {
+    "letra": "B",
+    "texto": "Gerar chaves de criptografia simétricas e assimétricas para comunicação ponto a ponto em tempo real."
+   },
+   {
+    "letra": "C",
+    "texto": "Associar uma chave pública à identidade de uma pessoa, servidor ou dispositivo, validada por uma Autoridade Certificadora."
+   },
+   {
+    "letra": "D",
+    "texto": "Garantir a integridade de dados transmitidos por meio de assinatura digital com chave privada."
+   },
+   {
+    "letra": "E",
+    "texto": "Criptografar, por meio da função hash, o tráfego de internet de um usuário para garantir seu anonimato."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-56",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.8
+   },
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para proteger dados sensíveis contra acessos não autorizados utilizam-se mecanismos de autenticação, criptografia e certificação digital, entre outras técnicas.\n\nCom relação à segurança da informação, analise as afirmativas a seguir.\n\nI. A autenticação multifator eleva a segurança de sistemas ao exigir a combinação de dois ou mais fatores de autenticação distintos, como algo que o usuário sabe, algo que possui e algo que é.\n\nII. Na criptografia simétrica, cada parte da comunicação usa um par de chaves diferentes - uma pública e uma privada - para criptografar e descriptografar mensagens.\n\nIII. A certificação digital utiliza uma estrutura chamada Infraestrutura de Chaves Públicas (PKI) e serve para associar uma identidade a uma chave pública, por meio de uma Autoridade Certificadora (CA).\n\nEstá correto o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-57",
+  "topicos": [
+   {
+    "id": "privacidade-por-padrao",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando as disposições da Lei Geral de Proteção de Dados Pessoais (LGPD), especialmente no que se refere à segurança da informação e às boas práticas adotadas no tratamento de dados pessoais, analise as afirmativas a seguir.\n\nI. Os agentes de tratamento devem assegurar a proteção dos dados pessoais desde a concepção até a execução dos produtos ou serviços, adotando medidas técnicas e administrativas contra acessos não autorizados e incidentes como destruição, perda ou modificação indevida dos dados.\n\nII. A responsabilidade pela segurança dos dados está vinculada ao período em que o tratamento está em curso, portanto, a fase posterior não exige a manutenção dos padrões de segurança da informação em relação aos dados pessoais utilizados durante a atividade principal, já que serão excluídos e passam a ter menor exposição a riscos operacionais.\n\nIII. Em caso de incidente de segurança com risco ou dano relevante ao titular, a comunicação à autoridade nacional e ao titular deve conter a descrição da natureza dos dados afetados, os riscos envolvidos e as medidas adotadas para mitigar os efeitos do ocorrido.\n\nEstá correto o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-45",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.95
+   },
+   {
+    "id": "forense-auditoria-ti",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em fiscalização de conformidade na área de segurança da informação, a equipe de auditoria do TCE-PE examina o sistema de gestão de segurança da informação (SGSI) de uma autarquia estadual, utilizando como critérios as normas ISO/IEC 27001 e ISO/IEC 27002.\n\nSobre o emprego dessas normas como critérios de auditoria, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a ISO/IEC 27002 contém os requisitos obrigatórios do SGSI, cabendo à ISO/IEC 27001 detalhar as diretrizes práticas para a implementação dos controles."
+   },
+   {
+    "letra": "B",
+    "texto": "a ISO/IEC 27001 estabelece requisitos para um SGSI e pode servir de base para a certificação do SGSI da organização, ao passo que a ISO/IEC 27002 reúne diretrizes para a implementação de controles de segurança da informação e não é uma norma certificável."
+   },
+   {
+    "letra": "C",
+    "texto": "a certificação do SGSI exige a implementação integral dos controles do Anexo A da ISO/IEC 27001, vedada a exclusão de qualquer controle."
+   },
+   {
+    "letra": "D",
+    "texto": "as duas normas são certificáveis, e a escolha entre uma e outra depende do porte da organização auditada e do grau de maturidade do seu sistema de gestão."
+   },
+   {
+    "letra": "E",
+    "texto": "a ISO/IEC 27002 destina-se somente a organizações privadas, devendo os órgãos públicos adotar exclusivamente a ISO/IEC 27001."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-46",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.85
+   },
+   {
+    "id": "forense-auditoria-ti",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Aplicando o método quantitativo (nível 2) da ISSAI 5310 na revisão de segurança dos sistemas de uma entidade estadual, a equipe do TCE-PE levantou os seguintes dados sobre dois sistemas, considerando, para cada um, um evento de ameaça específico:\n\nSistema X soma dos valores financeiros dos impactos do evento:\n\nR$ 400.000,00; frequência anual estimada do evento: 0,25;\n\nSistema Y soma dos valores financeiros dos impactos do evento:\n\nR$ 60.000,00; frequência anual estimada do evento: 3.\n\nSegundo esse método, as contramedidas devem ser dirigidas primeiro ao ativo com maior expectativa anual de perda (ALE), calculada pela combinação do valor dos impactos com a frequência estimada do evento.\n\nAssinale a opção que indica o sistema a ser priorizado e o valor da respectiva ALE.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O Sistema X, com ALE de R$ 400.000,00."
+   },
+   {
+    "letra": "B",
+    "texto": "O Sistema X, com ALE de R$ 100.000,00."
+   },
+   {
+    "letra": "C",
+    "texto": "O Sistema Y, com ALE de R$ 180.000,00."
+   },
+   {
+    "letra": "D",
+    "texto": "O Sistema Y, com ALE de R$ 20.000,00."
+   },
+   {
+    "letra": "E",
+    "texto": "O Sistema X, com ALE de R$ 1.600.000,00."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-47",
+  "topicos": [
+   {
+    "id": "forense-auditoria-ti",
+    "confianca": 0.9
+   },
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No decorrer de fiscalização em um órgão estadual, a equipe de auditoria de TI do TCE-PE encontra, em um servidor de aplicação, um executável sem documentação nem código-fonte disponível, suspeito de desviar pagamentos. A auditora responsável decide submeter o artefato a procedimentos de engenharia reversa.\n\nNessa situação, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A análise dinâmica examina o código do artefato sem executá-lo, apoiando-se em desmontadores e em ferramentas de inspeção de cabeçalhos do binário."
+   },
+   {
+    "letra": "B",
+    "texto": "A análise estática examina o artefato sem executá-lo, com apoio de desmontadores e descompiladores, enquanto a análise dinâmica observa o comportamento do programa em execução, em ambiente controlado."
+   },
+   {
+    "letra": "C",
+    "texto": "A descompilação do executável permite recuperar integralmente o código-fonte original, inclusive nomes de variáveis e comentários inseridos pelo desenvolvedor."
+   },
+   {
+    "letra": "D",
+    "texto": "O uso de empacotadores (packers) pelo autor do programa facilita a análise estática, por reduzir o tamanho do binário a ser examinado."
+   },
+   {
+    "letra": "E",
+    "texto": "A execução do artefato suspeito na própria estação de trabalho da auditora é recomendável, para que o comportamento observado corresponda ao do ambiente real."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-53",
+  "topicos": [
+   {
+    "id": "mfa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A política de controle de acesso de um órgão estadual passou a exigir autenticação multifator (MFA) para o ingresso no sistema de processo eletrônico. Na especificação técnica, a equipe de segurança precisa indicar combinações de mecanismos que efetivamente caracterizem o uso de múltiplos fatores.\n\nAssinale a opção que apresenta uma combinação caracterizadora de autenticação multifator.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Senha pessoal e frase secreta, ambas previamente definidas e memorizadas pelo usuário."
+   },
+   {
+    "letra": "B",
+    "texto": "PIN numérico e resposta de segurança, ambos previamente definidos e conhecidos pelo usuário."
+   },
+   {
+    "letra": "C",
+    "texto": "Impressão digital e reconhecimento facial, ambos baseados em características biométricas do usuário."
+   },
+   {
+    "letra": "D",
+    "texto": "Senha pessoal e código temporário gerado por aplicativo autenticador no celular do usuário."
+   },
+   {
+    "letra": "E",
+    "texto": "Código temporário gerado em um celular e outro código temporário gerado em aparelho distinto."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-55",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para a troca segura de grandes volumes de documentos de fiscalização com seus jurisdicionados, a equipe de infraestrutura de um tribunal projeta uma solução criptográfica híbrida.\n\nSobre os mecanismos criptográficos envolvidos, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "na criptografia assimétrica, remetente e destinatário compartilham previamente uma única chave secreta, utilizada tanto para cifrar quanto para decifrar todo o conteúdo transmitido."
+   },
+   {
+    "letra": "B",
+    "texto": "na criptografia simétrica, utiliza-se um par de chaves relacionadas, sendo a chave pública empregada para cifrar e a chave privada utilizada para recuperar os dados."
+   },
+   {
+    "letra": "C",
+    "texto": "no esquema híbrido, a criptografia assimétrica protege o estabelecimento de uma chave simétrica de sessão, posteriormente utilizada para cifrar o volume principal de dados."
+   },
+   {
+    "letra": "D",
+    "texto": "no esquema híbrido, o algoritmo AES protege a chave de sessão por ser assimétrico, enquanto o RSA cifra os dados por apresentar maior desempenho como algoritmo simétrico."
+   },
+   {
+    "letra": "E",
+    "texto": "no esquema híbrido, uma função de hash substitui a chave simétrica, pois o resumo produzido pode ser revertido para recuperar integralmente o conteúdo original."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-56",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao planejar a aquisição de certificados digitais ICP-Brasil para seus servidores públicos, a equipe de infraestrutura de um órgão estadual discute as diferenças entre os certificados A1 e A3 e os mecanismos utilizados para verificar a situação dos certificados emitidos.\n\nNesse contexto, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "no certificado A1, a chave privada fica exclusivamente em dispositivo criptográfico físico, e sua situação é verificada apenas pelo prazo de validade indicado no certificado."
+   },
+   {
+    "letra": "B",
+    "texto": "no certificado A3, a chave privada fica em arquivo exportável instalado no computador do titular, e sua revogação é verificada exclusivamente pela Autoridade de Registro."
+   },
+   {
+    "letra": "C",
+    "texto": "os certificados A1 e A3 diferem apenas quanto ao prazo de validade, pois ambos armazenam a chave privada em arquivo de software mantido no equipamento do titular."
+   },
+   {
+    "letra": "D",
+    "texto": "no certificado A1, a chave privada fica armazenada em software, enquanto o certificado A3 exige necessariamente token ou cartão, dispensando consulta sobre eventual revogação."
+   },
+   {
+    "letra": "E",
+    "texto": "no certificado A1, a chave privada fica armazenada em software; no A3, fica protegida em dispositivo criptográfico físico ou remoto, e sua situação pode ser verificada por LCR ou OCSP."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-57",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Concluída a análise de riscos de segurança da informação de uma autarquia estadual conforme a ABNT NBR ISO/IEC 27005, a direção decide, quanto ao risco de perdas financeiras decorrentes de interrupção prolongada do data center, contratar apólice de seguro que cubra os prejuízos de eventual concretização do evento, mantendo a operação como está.\n\nNos termos da norma, essa decisão corresponde à opção de tratamento de risco denominada",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ação de evitar o risco, com a descontinuidade da atividade que o origina."
+   },
+   {
+    "letra": "B",
+    "texto": "compartilhamento do risco com terceiros."
+   },
+   {
+    "letra": "C",
+    "texto": "retenção do risco, com base nos critérios de aceitação previamente definidos."
+   },
+   {
+    "letra": "D",
+    "texto": "eliminação da fonte de risco."
+   },
+   {
+    "letra": "E",
+    "texto": "modificação do risco, com redução da probabilidade de ocorrência do evento."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-58",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.85
+   },
+   {
+    "id": "forense-auditoria-ti",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em fiscalização sobre o ambiente de TI que sustenta a folha de pagamento de um jurisdicionado, a equipe do TCE-PE constata que os administradores do sistema conseguem editar e apagar os registros de log das próprias ações e que os relógios dos servidores da aplicação e do banco de dados apresentam defasagem de vários minutos entre si.\n\nConsiderando as diretrizes da ABNT NBR ISO/IEC 27002:2022 para registro e monitoramento, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os administradores podem alterar os registros de suas próprias ações, desde que possuam autorização formal e documentem posteriormente as modificações efetuadas nos arquivos de log."
+   },
+   {
+    "letra": "B",
+    "texto": "a centralização dos registros torna desnecessária a sincronização dos relógios dos sistemas, pois o servidor coletor pode atribuir um horário único aos eventos recebidos."
+   },
+   {
+    "letra": "C",
+    "texto": "as trilhas de auditoria devem priorizar as operações concluídas com sucesso, podendo descartar tentativas rejeitadas quando não produzirem alteração nos dados do sistema."
+   },
+   {
+    "letra": "D",
+    "texto": "os registros devem ser protegidos contra alteração e acesso não autorizado, inclusive por usuários privilegiados, e os relógios dos sistemas devem permanecer sincronizados com fontes confiáveis."
+   },
+   {
+    "letra": "E",
+    "texto": "os registros devem ser mantidos por trinta dias e eliminados após esse período, independentemente dos requisitos legais, contratuais ou operacionais da organização."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-66",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As Redes Privadas Virtuais (VPNs) desempenham um papel fundamental em ambientes corporativos, proporcionando conectividade segura e flexível. Existem diferentes tipos de VPN, cada uma adequada a cenários distintos.\n\nAssinale a opção que descreve corretamente as características de uma VPN site-to-site em comparação com uma VPN de acesso remoto.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tanto a VPN site-to-site quanto a VPN de acesso remoto requerem que os usuários finais instalem software cliente em seus dispositivos para se conectarem às redes."
+   },
+   {
+    "letra": "B",
+    "texto": "A VPN de acesso remoto é mais apropriada para conectar redes de filiais a uma matriz, enquanto a VPN site-to-site é usada para permitir que usuários individuais acessem remotamente os recursos da empresa."
+   },
+   {
+    "letra": "C",
+    "texto": "A VPN site-to-site exige a instalação de software cliente nos dispositivos dos usuários para que se conectem à rede, enquanto a VPN de acesso remoto não necessita dessa instalação, pois é configurada diretamente nos dispositivos de rede."
+   },
+   {
+    "letra": "D",
+    "texto": "A VPN de acesso remoto permite que usuários individuais se conectem à rede corporativa a partir de uma rede pré-configurada, sem a necessidade de interação desses usuários, enquanto a VPN site-to-site conecta redes corporativas em diferentes localidades, mas requer a autenticação de cada usuário para estabelecer e manter a conexão entre as redes."
+   },
+   {
+    "letra": "E",
+    "texto": "A VPN de acesso remoto permite que usuários individuais se conectem à rede corporativa a partir de qualquer local, geralmente usando um software cliente no dispositivo, enquanto a VPN site-to-site conecta diretamente redes de diferentes locais, sem exigir a interação direta de usuários, sendo gerenciada por dispositivos de rede como roteadores e firewalls."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-67",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   },
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de gestão de redes, os firewalls desempenham um papel essencial na segurança, controlando o tráfego de entrada e saída com base em um conjunto de regras de segurança pré-definidas. Os Next-Generation Firewalls (NGFWs), em particular, oferecem funcionalidades avançadas que vão além dos firewalls tradicionais.\n\nNesse sentido, comparando a um firewall tradicional, assinale a opção que apresenta funcionalidades exclusivas e avançadas de um firewall de próxima geração (NGFW).",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Monitorar a largura de banda utilizada e limitar a velocidade de conexão para garantir qualidade de serviço."
+   },
+   {
+    "letra": "B",
+    "texto": "Monitorar o tráfego de rede e realizar logging de eventos, permitindo auditoria e análise das atividades de rede."
+   },
+   {
+    "letra": "C",
+    "texto": "Implementar regras de tradução de endereços de rede (NAT) que permitem que múltiplos dispositivos internos acessem a Internet usando um único endereço IP público."
+   },
+   {
+    "letra": "D",
+    "texto": "Fornecer conectividade VPN segura para acesso remoto de usuários externos à rede corporativa, garantindo comunicação segura entre os dispositivos e a rede interna."
+   },
+   {
+    "letra": "E",
+    "texto": "Detectar e bloquear intrusões e ataques direcionados por meio da análise profunda de pacotes e assinatura de ameaças conhecidas, além de aplicar políticas de segurança baseadas em aplicações, usuários e conteúdo."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-71",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com a NBR ISO/IEC 27001:2022, os controles de segurança da informação são agrupados em áreas de controles",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estruturais, pessoais, químicos e tecnológicos."
+   },
+   {
+    "letra": "B",
+    "texto": "organizacionais, pessoais, físicos e tecnológicos."
+   },
+   {
+    "letra": "C",
+    "texto": "estruturais, de recursos humanos, físicos e técnicos."
+   },
+   {
+    "letra": "D",
+    "texto": "organizacionais, de recursos humanos, físicos e químicos."
+   },
+   {
+    "letra": "E",
+    "texto": "organizacionais, estruturais, de recursos humanos e técnicos."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-72",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A NBR ISO/IEC 27001:2022 fornece os requisitos para estabelecer, implementar, manter e melhorar continuamente um sistema de gestão de segurança da informação (SGSI) no contexto da organização.\n\nCom relação às cláusulas e aos controles descritos nessa norma, analise as afirmativas a seguir.\n\nI. A organização deve determinar e fornecer os recursos necessários para o estabelecimento, implementação, manutenção e melhoria contínua de um SGSI.\n\nII. É obrigatório a implementação de todos os controles listados no Anexo A da norma.\n\nIII. As cláusulas da referida norma estão divididas em contexto da organização, liderança, planejamento, implementação, suporte, operação, manutenção e conclusão.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-73",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às principais fontes de requisitos de segurança da informação, descritas na NBR ISO/IEC 27002:2022, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A avaliação dos riscos para a organização é descrita como uma das principais fontes, levando em consideração a estratégia geral de negócio e os objetivos da organização.\n\n( ) Os requisitos legais, estatutários, regulamentares e contratuais que uma organização e suas partes interessadas devem cumprir, não são considerados fontes relevantes.\n\n( ) O conjunto de princípios, objetivos e requisitos de negócios da etapa inicial do ciclo de vida da informação que uma organização desenvolve para dar suporte às suas operações, é uma fontes primordial.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-74",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Segundo a NBR ISO/IEC 27002:2022, o tipo de controle é um atributo para visualizar os controles da perspectiva de quando e como o controle modifica o risco, com relação à ocorrência de um incidente de segurança da informação.\n\nAssinale a opção que indica, corretamente, os valores de atributo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Proativo, prescritivo e normativo."
+   },
+   {
+    "letra": "B",
+    "texto": "Prescritivo, normativo e corretivo."
+   },
+   {
+    "letra": "C",
+    "texto": "Prescritivo, detectivo e normativo."
+   },
+   {
+    "letra": "D",
+    "texto": "Preventivo, prescritivo e corretivo."
+   },
+   {
+    "letra": "E",
+    "texto": "Preventivo, detectivo e corretivo."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-75",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com a NBR ISO/IEC 27005:2023, o processo de avaliação de risco e o tratamento de riscos devem ser atualizados regularmente e fundamentados em mudanças.\n\nAssinale a opção que indica os dois ciclos de gestão de riscos em que as atualizações podem ser divididas.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Organizacional e operacional."
+   },
+   {
+    "letra": "B",
+    "texto": "Organizacional e estratégico."
+   },
+   {
+    "letra": "C",
+    "texto": "Estratégico e operacional."
+   },
+   {
+    "letra": "D",
+    "texto": "Estratégico e tecnológico."
+   },
+   {
+    "letra": "E",
+    "texto": "Estrutural e tecnológico."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-76",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de TI do TCE-PI constatou que um sistema corporativo, durante a hora de maior movimento, tornava-se instável, pois o servidor não processava todas as requisições que recebia naquele período.\n\nAssinale a opção que indica o principal aspecto de segurança da informação que não está sendo plenamente atendido por esse sistema.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Integridade."
+   },
+   {
+    "letra": "B",
+    "texto": "Não repúdio."
+   },
+   {
+    "letra": "C",
+    "texto": "Autenticidade."
+   },
+   {
+    "letra": "D",
+    "texto": "Disponibilidade."
+   },
+   {
+    "letra": "E",
+    "texto": "Confidencialidade."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-77",
+  "topicos": [
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um órgão público, a partir dos seus objetivos e necessidades organizacionais, deve estabelecer, implementar, manter e melhorar continuamente o Sistema de Gestão de Segurança da Informação (SGSI).\n\nCom relação à política de Segurança da Informação (PSI), que é um dos documentos que compõem o SGSI, analise as afirmativas a seguir.\n\nI. A PSI é elaborada a partir dos riscos levantados durante a elaboração do plano de gestão dos riscos.\n\nII. A PSI estabelece os princípios, diretrizes e atribuições relacionadas à Segurança da Informação de um órgão público.\n\nIII. A PSI tem como objetivo proteger somente dados corporativos que trafegam por sistemas de tecnologia da informação e comunicação.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-78",
+  "topicos": [
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A política de classificação de informação de um Tribunal de Contas estabeleceu os critérios relativos à classificação de documentos em função de sua confidencialidade.\n\nAssinale a opção que apresenta o objetivo desse procedimento.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Regulamentar o armazenamento físico de processos administrativos sigilosos."
+   },
+   {
+    "letra": "B",
+    "texto": "Associar a cada documento corporativo uma temporalidade proporcional à sua relevância."
+   },
+   {
+    "letra": "C",
+    "texto": "Permitir que documentos com informações sensíveis sejam acessados somente por usuários autorizados."
+   },
+   {
+    "letra": "D",
+    "texto": "Garantir a disponibilidade de processos administrativos sigilosos para todos os membros da organização."
+   },
+   {
+    "letra": "E",
+    "texto": "Restringir a alteração de normas internas por pessoas de fora da organização, garantindo assim a sua integridade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ }
+]

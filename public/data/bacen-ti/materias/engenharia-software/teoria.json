@@ -1,0 +1,1139 @@
+{
+ "materia": "engenharia-software",
+ "topicos": [
+  {
+   "id": "arquitetura-web",
+   "status": "revisado",
+   "resumo": "Como uma requisição web funciona de ponta a ponta: HTTP/1.1 vs HTTP/2, protocolos de tempo real (WebSocket, gRPC), TLS, proxies, cache, DNS e balanceamento de carga — e como isso gera escalabilidade e tolerância a falhas.",
+   "conteudo": "## HTTP/1.1, HTTP/2 e HTTP/3\n\n- **HTTP/1.1**: texto; conexões persistentes (*keep-alive*); admite *pipelining*, mas as respostas saem **em ordem**, então na prática cada conexão atende **uma requisição por vez** (*head-of-line blocking* na aplicação). Browsers abrem várias conexões em paralelo para contornar.\n- **HTTP/2**: binário; **multiplexação** — várias requisições/respostas simultâneas (*streams*) em **uma única conexão TCP**; compressão de cabeçalhos (HPACK); *server push* (opcional na especificação, mas pouco usado e removido dos principais navegadores). Ainda sofre head-of-line blocking no nível do **TCP**.\n- **HTTP/3**: roda sobre **QUIC (UDP)**, eliminando o head-of-line blocking do TCP; TLS 1.3 embutido.\n- A semântica (métodos, status, cabeçalhos) é a mesma nas três versões.\n\n## WebSocket\n\n- Conexão **bidirecional e full-duplex** sobre uma única conexão TCP, iniciada por um *handshake* HTTP (`Upgrade: websocket`, resposta `101 Switching Protocols`).\n- Orientado a **mensagens** (frames), não a fluxo de bytes — o TCP embaixo é que é fluxo de bytes. Esse detalhe já foi cobrado.\n- Usos: chat, cotações em tempo real, notificações. Alternativas: *long polling*, *Server-Sent Events* (unidirecional servidor→cliente).\n\n## gRPC\n\n- Framework RPC do Google; contrato definido, **por padrão**, em **Protocol Buffers** (`.proto`), serialização binária compacta.\n- Usa **HTTP/2** como transporte → multiplexação e *streaming* (unário, servidor, cliente e bidirecional).\n- Geração de código para vários idiomas; muito usado entre microsserviços.\n\n## TLS, proxy, cache e DNS\n\n- **TLS** garante confidencialidade, integridade e autenticação do servidor (certificado); no **mTLS** o cliente também se autentica; HTTPS = HTTP sobre TLS.\n- **Proxy direto (forward)**: age pelo cliente (filtragem, cache corporativo). **Proxy reverso**: age pelo servidor (balanceamento, terminação TLS, cache, WAF).\n- **Cache**: `Cache-Control`, `ETag`/`If-None-Match` (resposta `304 Not Modified`), CDN.\n- **DNS**: resolve nome → IP; registros A/AAAA, CNAME, MX, TXT; TTL controla o cache.\n\n## Balanceamento de carga e tolerância a falhas\n\n- Algoritmos: *round robin*, menos conexões, *hash* de IP (afinidade/sticky session), ponderado.\n- **Camada 4** (TCP/UDP) vs **camada 7** (HTTP: roteia por URL, cabeçalho, cookie).\n- **Health checks** retiram nós com falha do pool.\n- Modos de alta disponibilidade: **ativo-ativo** (todos atendem) e **ativo-passivo / espera ativa (standby)** — o reserva só assume quando o principal falha. (Na literatura, *standby* se divide em *hot*, *warm* e *cold*; \"espera ativa\" corresponde a *hot standby*.)\n- Escalabilidade **horizontal** (mais nós; exige aplicação *stateless* ou sessão externa) vs **vertical** (nó maior).\n- O código padronizado para sinalizar *rate limiting* é o **HTTP 429** (RFC 6585), opcionalmente com `Retry-After`; seu uso é opcional (o servidor pode, por exemplo, derrubar a conexão) e a resposta não deve ser armazenada em cache.",
+   "pontosCobrados": [
+    "Diferença **WebSocket (mensagens)** vs **TCP (fluxo de bytes)** — questão trocou os termos.",
+    "**HTTP/2 multiplexa** requisições numa conexão; HTTP/1 atende uma de cada vez por conexão — questão inverteu isso.",
+    "**gRPC usa HTTP/2** como transporte.",
+    "Balanceamento em **modo de espera ativa (standby)**: instância reserva entra online quando o nó principal falha.",
+    "**FGV TCE-SC 2026, q. 98**: a camada de segurança do HTTPS (criptografia e autenticação do site) é o **TLS/SSL** (C).",
+    "Item de 2024 combinou esses protocolos em afirmações curtas de certo/errado: o risco está em **trocar o sujeito** da frase."
+   ],
+   "pegadinhas": [
+    "Inverter HTTP/1 e HTTP/2 (\"HTTP/2 atende uma por vez\" é falso).",
+    "Dizer que WebSocket \"usa fluxo de bytes no lugar de mensagens\".",
+    "Afirmar que HTTP/2 elimina completamente o head-of-line blocking (só no nível HTTP; TCP ainda sofre).",
+    "Confundir **proxy reverso** com **proxy direto**."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 9113 — HTTP/2",
+     "url": "https://www.rfc-editor.org/rfc/rfc9113"
+    },
+    {
+     "titulo": "RFC 6455 — WebSocket",
+     "url": "https://www.rfc-editor.org/rfc/rfc6455"
+    },
+    {
+     "titulo": "gRPC — conceitos principais",
+     "url": "https://grpc.io/docs/what-is-grpc/core-concepts/"
+    },
+    {
+     "titulo": "gRPC — introdução",
+     "url": "https://grpc.io/docs/what-is-grpc/introduction/"
+    },
+    {
+     "titulo": "RFC 6585 — HTTP 429 Too Many Requests",
+     "url": "https://www.rfc-editor.org/rfc/rfc6585"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-72",
+    "bcb2024-ti-73",
+    "bcb2024-ti-74",
+    "bcb2024-ti-75",
+    "fgv-tcesc-2026-auditor-ti-98",
+    "fgv-sefazam-2022-analista-ti-tarde-2",
+    "fgv-sefazam-2022-analista-ti-tarde-3",
+    "fgv-dataprev-2024-ati-desenvolvimento-50",
+    "fgv-alema-2023-analista-suporte-rede-59",
+    "fgv-alema-2023-analista-suporte-rede-60",
+    "fgv-mpgo-2022-analista-informatica-47",
+    "fgv-mpgo-2022-analista-informatica-49",
+    "fgv-mpsc-2022-analista-ti-45",
+    "fgv-mpsc-2022-analista-ti-46",
+    "fgv-mpsc-2022-analista-ti-49",
+    "fgv-tjdft-2022-analista-sistemas-40",
+    "fgv-trt13-2022-analista-ti-36",
+    "fgv-trt16-2022-analista-ti-41",
+    "fgv-trt16-2022-analista-ti-45"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 19,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "arquiteturas",
+   "status": "revisado",
+   "resumo": "Estilos arquiteturais: camadas, cliente-servidor, baseada em serviços, microsserviços (com orquestração e API gateway), orientada a eventos e *serverless* (FaaS/BaaS) — e como o Kubernetes os hospeda.",
+   "conteudo": "## Estilos\n\n- **Em camadas**: apresentação → negócio → dados; cada camada usa a de baixo.\n- **Cliente-servidor**: clientes requisitam, servidores respondem.\n- **SOA clássica**: serviços orquestrados centralmente, geralmente via **ESB**. **Arquitetura baseada em serviços** (Richards/Ford) é um estilo distinto: serviços de granularidade maior, em geral com banco compartilhado. Fowler trata a SOA como muito próxima dos microsserviços e contrapõe o ESB a *smart endpoints, dumb pipes*.\n- **Microsserviços**: serviços pequenos, independentes, implantáveis isoladamente, cada um com seus dados (*database per service*); comunicação via API/mensageria. Exigem observabilidade, automação e lidam com consistência eventual.\n  - **API Gateway**: ponto de entrada único — roteamento/proxy, agregação (*fan-out*), tradução de protocolo, segurança/autenticação e a variante **BFF** (*backend for frontend*); *rate limiting* é prática comum, mas não consta na fonte.\n  - **Orquestração** (um coordenador central dirige o fluxo) × **coreografia** (serviços reagem a eventos).\n- **Orientada a eventos**: produtores publicam eventos; consumidores reagem (Kafka, filas); baixo acoplamento.\n  - **Publish/Subscribe**: o produtor publica em um tópico/canal **sem conhecer os consumidores** e sem depender de quantos são; não espera pedido nem confirmação de cada assinante, e não dita como o evento será processado.\n- **Circuit Breaker**: envolve chamadas a um serviço remoto; após certo número de falhas o circuito \"abre\" e as chamadas falham imediatamente (ou usam *fallback*), evitando falha em cascata; depois de um tempo passa a \"meio aberto\" e testa se o serviço voltou.\n- **DDD (Domain-Driven Design, Evans)**: **linguagem ubíqua** = linguagem comum e rigorosa, compartilhada por desenvolvedores e especialistas do domínio e usada em conversas, documentos **e no código**; *bounded context* delimita onde cada modelo/linguagem vale.\n- **Serverless**: o provedor gerencia servidores e escala automaticamente; cobrança por uso.\n  - **FaaS** (*Function as a Service*): funções acionadas por **eventos**, executadas em contêineres **stateless e efêmeros** gerenciados pelo provedor (AWS Lambda, Azure Functions).\n  - **BaaS** (*Backend as a Service*): serviços de terceiros prontos via API — banco de dados (Firebase), autenticação (Auth0, Cognito), armazenamento; para aplicações *rich client*.\n\n## Kubernetes (contexto das questões)\n\n- **Pod**: menor unidade implantável; um ou mais contêineres que compartilham rede e armazenamento. **Sempre roda em um nó** (*node*), que pode ser máquina **física ou virtual** (esta nuance está na página de Nodes). O pod **não migra**: se o nó falha, é recriado em outro.\n- **Nó**: roda *kubelet* e o *runtime* de contêineres; o **pod não gerencia kubelets** — é o contrário (o kubelet gerencia os pods do nó).\n- *Serverless* sobre Kubernetes (ex.: Knative, OpenFaaS): escala por demanda, inclusive a zero. As plataformas FaaS de código aberto costumam rotear invocações por um *gateway*/Ingress, balancear via *Services* do Kubernetes, escalar com o **HPA** ou com escalonadores próprios (ex.: por requisições simultâneas) e **reaproveitar ferramentas existentes de monitoramento** (ex.: Prometheus), em vez de soluções próprias.\n- **Cold start**: latência para iniciar uma nova instância de função (iniciar a função + carregar o ambiente/bibliotecas + inicialização da aplicação). Funções são **stateless** (o estado fica em serviços externos/BaaS).",
+   "pontosCobrados": [
+    "Um cenário (BCB: aplicativo de transações digitais, contêineres em Kubernetes, modo *serverless*) com itens sobre:",
+    "**FGV SEF-MG 2023** (afirmativa **incorreta**): q. 31 → B (funções de nuvem seriam \"stateless **e stateful**\" — são stateless); q. 32 → A (funções receberiam CPUs, GPUs e TPUs — o texto-base, aparentemente Schleier-Smith et al., *What serverless computing is and should become*, CACM 2021, aponta justamente a falta de aceleradores; **a confirmar**); q. 33 → E (FaaS de código aberto usariam soluções próprias de métricas — em geral reaproveitam Prometheus etc.).",
+    "**FGV SEF-MG 2023, q. 20**: objetivo da linguagem ubíqua no DDD → **D** (criar uma linguagem compartilhada usada durante o desenvolvimento).",
+    "**FGV STN 2024 (Infra), q. 70**: no Publish/Subscribe o produtor envia eventos **independentemente da quantidade de consumidores** → D.",
+    "**FGV TCE-SC 2026, q. 74**: interromper chamadas a serviço que falha, evitando queda em cascata → **Circuit Breaker** (C)."
+   ],
+   "pegadinhas": [
+    "Atribuir ao *serverless* a necessidade de dimensionar servidores/pods manualmente.",
+    "Inverter hierarquia: cluster → nós → pods → contêineres.",
+    "Confundir FaaS (funções) com BaaS (serviços prontos).",
+    "Dizer que microsserviços compartilham o mesmo banco de dados \"por padrão\"."
+   ],
+   "fontes": [
+    {
+     "titulo": "Martin Fowler — Microservices",
+     "url": "https://martinfowler.com/articles/microservices.html"
+    },
+    {
+     "titulo": "microservices.io — API Gateway",
+     "url": "https://microservices.io/patterns/apigateway.html"
+    },
+    {
+     "titulo": "Martin Fowler — Serverless Architectures",
+     "url": "https://martinfowler.com/articles/serverless.html"
+    },
+    {
+     "titulo": "Kubernetes — Pods",
+     "url": "https://kubernetes.io/docs/concepts/workloads/pods/"
+    },
+    {
+     "titulo": "Martin Fowler — Circuit Breaker",
+     "url": "https://martinfowler.com/bliki/CircuitBreaker.html"
+    },
+    {
+     "titulo": "Martin Fowler — Ubiquitous Language",
+     "url": "https://martinfowler.com/bliki/UbiquitousLanguage.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-82",
+    "bcb2024-ti-83",
+    "bcb2024-ti-84",
+    "bcb2024-ti-85",
+    "bcb2024-ti-86",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-70",
+    "fgv-sefmg-2023-auditor-ti-20",
+    "fgv-sefmg-2023-auditor-ti-31",
+    "fgv-sefmg-2023-auditor-ti-32",
+    "fgv-sefmg-2023-auditor-ti-33",
+    "fgv-tcesc-2026-auditor-ti-74",
+    "fgv-sefazam-2022-analista-ti-tarde-18",
+    "fgv-sefazam-2022-analista-ti-tarde-66",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-41",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-49",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-5",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-7",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-9",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-25",
+    "fgv-cvm-2024-analista-ti-infra-tarde-23",
+    "fgv-dataprev-2024-ati-desenvolvimento-43",
+    "fgv-dataprev-2024-ati-desenvolvimento-57",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-71",
+    "fgv-alema-2023-analista-sistemas-36",
+    "fgv-alema-2023-analista-sistemas-38",
+    "fgv-mpsc-2022-analista-ti-69",
+    "fgv-mpsc-2022-analista-ti-72",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-64",
+    "fgv-tcepi-2025-auditor-ti-dados-98",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-67",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-68",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-71"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 32,
+    "percentualMateria": 0.09
+   }
+  },
+  {
+   "id": "cmmi-mpsbr",
+   "status": "rascunho",
+   "resumo": "CMMI e MPS.BR são modelos de **maturidade/capacidade de processo** de software. Eles dizem *o que* a organização deve alcançar em cada nível (resultados/práticas esperados), não *como* implementar. O MPS.BR (MPS-SW, da SOFTEX) é a adaptação brasileira, compatível com o CMMI, mas com mais degraus (níveis G a A) para facilitar a adoção por pequenas e médias empresas.",
+   "conteudo": "## Conceitos\n\n- **CMMI (representação por estágios), níveis de maturidade**:\n  1. **Inicial**: processos imprevisíveis, sucesso depende de heróis.\n  2. **Gerenciado**: projetos gerenciados: requisitos, planejamento, monitoramento, medição, gerência de configuração, garantia da qualidade, fornecedores. Políticas e procedimentos básicos **por projeto**.\n  3. **Definido**: processos padronizados **na organização** e adaptados (*tailoring*) a cada projeto.\n  4. **Quantitativamente gerenciado**: controle estatístico de processo, objetivos quantitativos de qualidade e desempenho.\n  5. **Em otimização**: melhoria contínua, análise de causas, inovação.\n- **MPS.BR (MPS-SW)**, níveis G (mais baixo) → A:\n  - **G (parcialmente gerenciado)**: Gerência de Projetos e Gerência de Requisitos. A *rastreabilidade bidirecional* entre requisitos, atividades e produtos de trabalho é um resultado esperado da Gerência de Requisitos.\n  - **F (gerenciado)**: acrescenta medição, garantia da qualidade, gerência de configuração, aquisição e portfólio.\n  - **E (parcialmente definido)**: processo definido para o projeto a partir dos processos-padrão da organização (adaptação), treinamento, avaliação e melhoria do processo organizacional.\n  - **D, C**: engenharia (requisitos, projeto e construção, integração, V&V), riscos, decisão.\n  - **B, A**: gestão quantitativa e melhoria contínua (equivalem aos níveis 4 e 5 do CMMI).\n- A correspondência aproximada é: G+F ≈ CMMI 2; E+D+C ≈ CMMI 3; B ≈ 4; A ≈ 5.",
+   "pontosCobrados": [
+    "**FGV CVM 2024, Analista TI — Sistemas (tarde), q. 39**: organização com políticas e procedimentos básicos para gerenciar requisitos, recursos, prazos e custos dos projetos → **nível 2 — gerenciado** (B).",
+    "**FGV CVM 2024, Analista TI — Sistemas (tarde), q. 1**: processo geral com ciclo de vida e lista de tarefas; o resultado esperado mínimo citado pela banca é o do **nível G** ligado à **rastreabilidade bidirecional** entre requisitos, atividades e produtos de trabalho (B). (Gabarito oficial B; a redação dos resultados esperados do guia MPS-SW vigente está **a confirmar**.)"
+   ],
+   "pegadinhas": [
+    "Nível 2 do CMMI é \"gerenciado\" (projeto); \"definido\" (nível 3) exige processo-padrão **organizacional**.",
+    "No MPS.BR o nível **G** é o mais baixo e o **A** o mais alto (ordem inversa do alfabeto).",
+    "Validação de requisitos por protótipos e treinamento organizacional **não** são resultados do nível G.",
+    "\"Gerenciado quantitativamente\" (4) ≠ \"em otimização\" (5)."
+   ],
+   "fontes": [
+    {
+     "titulo": "SOFTEX — Programa MPS.BR (guias do modelo MPS-SW)",
+     "url": "https://softex.br/mpsbr/"
+    },
+    {
+     "titulo": "CMMI Institute — CMMI",
+     "url": "https://cmmiinstitute.com/cmmi"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-1",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-39"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.01
+   }
+  },
+  {
+   "id": "desenvolvimento-seguro",
+   "status": "revisado",
+   "resumo": "Práticas para construir software resistente a ataques: validar entradas, controlar acesso, proteger dados, limitar abuso e testar segurança durante o desenvolvimento. A referência-padrão é o **OWASP**.",
+   "conteudo": "## OWASP Top 10 (visão geral)\n\n**Edição 2021** (provável base da prova de 2024): controle de acesso quebrado, falhas criptográficas, **injeção** (SQL, comandos; *XSS* entrou nesta categoria em 2021), design inseguro, configuração incorreta de segurança, componentes vulneráveis e desatualizados, falhas de identificação e autenticação, falhas de integridade de software e dados, falhas de registro e monitoramento, **SSRF**.\n\n**Edição 2025** (vigente no site do OWASP): A01 controle de acesso quebrado (agora inclui **SSRF**), A02 configuração incorreta, A03 **falhas na cadeia de suprimentos de software**, A04 falhas criptográficas, A05 injeção, A06 design inseguro, A07 falhas de autenticação, A08 falhas de integridade de software ou dados, A09 falhas de registro e alertas, A10 **tratamento incorreto de condições excepcionais**. Saiba qual edição o edital cita.\n\n## Práticas de desenvolvimento seguro\n\n- **Validação de entrada** (lista de permitidos) e **codificação de saída** (contra XSS); **consultas parametrizadas** (contra SQL injection).\n- **Mínimo privilégio**, **defesa em profundidade**, *fail secure*, *secure by default*.\n- **Gestão de segredos** fora do código; senhas com *hash* lento e *salt* (Argon2id, scrypt, bcrypt, PBKDF2).\n- **Limitação de taxa (*rate limiting*)** e *throttling*: reduzir a velocidade de resposta / bloquear excesso de requisições mitiga força bruta e negação de serviço; o servidor pode sinalizar com **HTTP 429 Too Many Requests** (RFC 6585; uso opcional, pode trazer `Retry-After`).\n- **Modelagem de ameaças** (STRIDE) no design; **revisão de código**, SAST/DAST/SCA na pipeline.\n- **Logs** sem dados sensíveis; tratamento de erros sem vazar detalhes internos.",
+   "pontosCobrados": [
+    "**Rate limiting / redução de velocidade de resposta** como prevenção de ataques que levam ao **HTTP 429** (item certo).",
+    "**XSS e XXE são vulnerabilidades/ataques, não \"controles e boas práticas\"** — item errado por tratar ataque como boa prática.",
+    "**FGV SEF-MG 2023, q. 21**: `eval()` em JavaScript executa texto como código → associado a **XSS** (C), sobretudo XSS baseado em DOM quando a entrada vem do usuário.",
+    "**FGV SEF-MG 2023, q. 42**: ferramenta que analisa automaticamente o **código-fonte** (sem executar) é **SAST**; concatenar `$_GET['id']` direto na consulta SQL é **SQL Injection** → B. DAST testa a aplicação em execução; IAST instrumenta a aplicação durante a execução.",
+    "Relação entre ataque e **controle** correspondente (XSS → codificação de saída; SQLi → consulta parametrizada; CSRF → *token* anti-CSRF)."
+   ],
+   "pegadinhas": [
+    "Listar uma vulnerabilidade (XSS, XXE, injeção) como se fosse medida de proteção.",
+    "Confundir validação de entrada (no servidor) com validação só no cliente — esta não é segurança."
+   ],
+   "fontes": [
+    {
+     "titulo": "OWASP Top 10 (2025)",
+     "url": "https://top10.owasp.org/2025"
+    },
+    {
+     "titulo": "OWASP Cheat Sheet Series",
+     "url": "https://cheatsheetseries.owasp.org/"
+    },
+    {
+     "titulo": "OWASP ASVS",
+     "url": "https://owasp.org/www-project-application-security-verification-standard/"
+    },
+    {
+     "titulo": "RFC 6585 — HTTP 429",
+     "url": "https://www.rfc-editor.org/rfc/rfc6585"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-78",
+    "bcb2024-ti-79",
+    "fgv-sefmg-2023-auditor-ti-21",
+    "fgv-sefmg-2023-auditor-ti-42",
+    "fgv-seplagniteroi-2024-appgg-ti-64",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-50",
+    "fgv-dataprev-2024-ati-seguranca-54",
+    "fgv-tjdft-2022-analista-sistemas-33"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 8,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "devops-cicd",
+   "status": "revisado",
+   "resumo": "DevOps integra desenvolvimento e operações para entregar software com frequência e confiabilidade; DevSecOps embute segurança em todo o ciclo (\"shift left\"). CI/CD automatiza build, teste e entrega.",
+   "conteudo": "## Conceitos\n\n- **DevOps**: cultura + práticas + automação. Modelo **CALMS**: *Culture*, *Automation*, *Lean*, *Measurement*, *Sharing* — evolução do **CAMS** (John Willis e Damon Edwards, 2010), com o *Lean* acrescentado por Jez Humble (autoria exata é disputada entre as fontes).\n- **Integração contínua (CI)**: integrar o código na linha principal **pelo menos uma vez ao dia** (idealmente várias); cada integração dispara build e testes automáticos.\n- **Entrega contínua (Continuous Delivery)**: todo commit que passa na pipeline **pode** ir para produção; o deploy final é uma **decisão de negócio** (aprovação manual). A entrega contínua é pré-requisito da implantação contínua.\n- **Implantação contínua (Continuous Deployment)**: vai para produção **automaticamente**, sem aprovação humana.\n- **Pipeline típica**: commit → build → testes unitários → análise estática → testes de integração → empacotamento → deploy em homologação → testes → produção.\n- **Estratégias de deploy**: *blue/green*, *canary*, *rolling*, *feature flags*.\n- **Métricas DORA** (5 atualmente): vazão — *change lead time*, frequência de deploy, tempo de recuperação de deploy com falha; instabilidade — taxa de falha de mudanças e *deployment rework rate* (adicionada em 2024). As \"quatro chaves\" clássicas incluíam o *time to restore service*.\n\n## DevSecOps\n\n- **Shift left**: segurança desde o início, não só no fim.\n- Ferramentas na pipeline: **SAST** (análise estática do código), **IAST** (análise interativa, com instrumentação durante a execução), **DAST** (teste dinâmico da aplicação em execução — baseado, por exemplo, nas recomendações do **OWASP**), **SCA** (dependências vulneráveis), varredura de imagens de contêiner, detecção de *secrets*, **IaC scanning**.\n- **SBOM** (lista de componentes) e assinatura de artefatos para cadeia de suprimentos.",
+   "pontosCobrados": [
+    "**DAST apoiado no OWASP** como parte dos testes no DevSecOps (item certo).",
+    "Princípios do DevOps: integração, entrega e implantação contínuas **com segurança em todo o ciclo de vida** (item 77, gabarito **errado**; a banca não publicou justificativa — a leitura mais provável, **a confirmar**, é que \"com segurança em todo o ciclo de vida\" descreve o DevSecOps, e não os princípios básicos do DevOps).",
+    "**FGV TCE-GO 2024, q. 72** (gabarito C — só a III): CI **não** é integrar \"apenas ao final de cada sprint\" (I falsa); *Continuous Delivery* não é parte da filosofia \"Mobile First\" nem dispensa aprovação para chegar ao usuário — isso seria *deployment* (II falsa); DevSecOps integra segurança desde o início sem comprometer a velocidade (III certa).",
+    "Diferença entre **entrega** e **implantação** contínua; papel de cada tipo de teste na pipeline."
+   ],
+   "pegadinhas": [
+    "Trocar *Continuous Delivery* por *Continuous Deployment*.",
+    "Confundir SAST (código parado) com DAST (aplicação rodando).",
+    "Achar que DevOps é só \"ferramentas de CI/CD\" — é cultura e práticas."
+   ],
+   "fontes": [
+    {
+     "titulo": "DORA — métricas e capacidades",
+     "url": "https://dora.dev/"
+    },
+    {
+     "titulo": "OWASP DevSecOps Guideline",
+     "url": "https://owasp.org/www-project-devsecops-guideline/"
+    },
+    {
+     "titulo": "Martin Fowler — Continuous Integration",
+     "url": "https://martinfowler.com/articles/continuousIntegration.html"
+    },
+    {
+     "titulo": "Atlassian — CALMS framework",
+     "url": "https://www.atlassian.com/devops/frameworks/calms-framework"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-76",
+    "bcb2024-ti-77",
+    "fgv-tcego-2024-analista-ti-72",
+    "fgv-sefazam-2022-analista-ti-tarde-12",
+    "fgv-dataprev-2024-ati-desenvolvimento-55",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-72",
+    "fgv-tjdft-2022-analista-sistemas-31",
+    "fgv-tjdft-2022-analista-sistemas-33",
+    "fgv-trt13-2022-analista-ti-34",
+    "fgv-trt16-2022-analista-ti-57",
+    "fgv-tcepe-2025-auditor-ti-67",
+    "fgv-tcepe-2025-analista-ti-67",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-68",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-100",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-56",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-64",
+    "fgv-cgesc-2023-auditor-computacao-tarde-28"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 17,
+    "percentualMateria": 0.05
+   }
+  },
+  {
+   "id": "dlt",
+   "status": "revisado",
+   "resumo": "**DLT (Distributed Ledger Technology)** é um livro-razão replicado e sincronizado entre vários nós, sem autoridade central única, com consenso para validar registros. **Blockchain** é um tipo de DLT.",
+   "conteudo": "## Conceitos\n\n- **Blockchain**: dados em **blocos** encadeados por *hash* criptográfico (cada bloco referencia o hash do anterior) → registros **resistentes a adulteração e com adulteração evidente** (*tamper resistant / tamper evident*). O NIST ressalta que uma blockchain **não é absolutamente imutável** (ex.: blocos recentes, *forks*) — pegadinha clássica.\n- **Nós** mantêm cópias do livro-razão; **consenso** valida novos blocos: *Proof of Work*, *Proof of Stake*; em redes permissionadas também *Round Robin*, *Proof of Authority/Identity* e variações de **PBFT** (tolerância a falhas bizantinas). *Raft* tolera só falhas por queda (*crash*), não bizantinas. *Soft fork* × *hard fork*: mudança de regras compatível × incompatível com os nós antigos.\n- **Criptografia usada**: **funções de hash** (integridade, encadeamento) e **assinatura digital** com par de chaves assimétricas (autoria/autorização de transações). **Chaves assimétricas são um componente, não a definição de DLT.**\n- **Tipos**: pública/sem permissão (Bitcoin, Ethereum), **privada/com permissão** (Hyperledger Fabric, Corda). Nem toda DLT é blockchain (ex.: DAG).\n- **Contratos inteligentes** (*smart contracts*): código executado na rede.\n- **Aplicações**: moedas digitais, registros, **CBDC** (moeda digital de banco central), tokenização e liquidação de ativos.\n- **Drex (Brasil)**: nasceu como piloto de DLT **permissionada** (plataforma Hyperledger Besu; fases 1 e 2, 2023–2025). Segundo reportagens de ago/2025, o BC reformulou o projeto: a primeira entrega (prevista para 2026) seria **sem blockchain**, focada em reconciliação de gravames, com DLT adiada. Reportagens posteriores dizem ainda que a plataforma de testes em blockchain foi desligada em nov/2025. **[a confirmar no site do BCB — só há fontes de imprensa; não encontrei confirmação oficial nem notícia do lançamento efetivo em 2026.]**",
+   "pontosCobrados": [
+    "**Item 93 (2024)** afirmou que DLT é \"uma tecnologia de criptografia de chave assimétrica\" com chaves separadas para proteger livros-razão → **errado**: DLT é uma tecnologia de **registro distribuído**; a criptografia assimétrica é só uma das peças.",
+    "**FGV STN 2024 (Transformação Digital)**: q. 16 — o *halving* (a cada 210.000 blocos) reduz pela metade a recompensa, **diminuindo a taxa de emissão** de novos bitcoins e aumentando a escassez (C); q. 17 — dificuldade de trazer dados externos confiáveis para contratos inteligentes = **problema do oráculo** (C); q. 18 — carteira de *hardware* é **cold wallet**, não *hot* (F); *paper wallet* existe (V); DeFi dispensa intermediários (V); em *exchange* centralizada a **custódia das chaves é da exchange**, não do usuário (F) → F-V-V-F (D).",
+    "Foco provável para o BACEN: consenso, **imutabilidade (não absoluta)**, redes permissionadas e a trajetória do **Drex** (o fato recente de 2025 é candidato a ser cobrado)."
+   ],
+   "pegadinhas": [
+    "Definir DLT por uma técnica criptográfica em vez de pelo registro replicado e consensual.",
+    "Achar que toda DLT é pública ou que blockchain = Bitcoin."
+   ],
+   "fontes": [
+    {
+     "titulo": "Bitcoin: A Peer-to-Peer Electronic Cash System (Nakamoto)",
+     "url": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+     "titulo": "Distributed ledger",
+     "url": "https://en.wikipedia.org/wiki/Distributed_ledger"
+    },
+    {
+     "titulo": "Relatório do piloto Drex, fase 1 (BCB)",
+     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/real_digital_docs/piloto/Relatorio_Drex_piloto_fase_1.pdf"
+    },
+    {
+     "titulo": "NIST — Blockchain Technology Overview (NISTIR 8202)",
+     "url": "https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-93",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-16",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-17",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-18",
+    "fgv-dataprev-2024-ati-desenvolvimento-56"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 5,
+    "percentualMateria": 0.01
+   }
+  },
+  {
+   "id": "frameworks-front-end",
+   "status": "rascunho",
+   "resumo": "**React** é uma biblioteca JavaScript para construir interfaces a partir de **componentes** (funções que retornam JSX), com **estado** local e renderização declarativa. **Bootstrap** é um framework **CSS** (com componentes JS opcionais) para layouts responsivos, *mobile-first*, baseado em um **grid de 12 colunas** e classes utilitárias. Usá-los juntos exige **importar o CSS do Bootstrap** no projeto; as classes são aplicadas em JSX via `className`.",
+   "conteudo": "## Conceitos\n\n- **JSX**: sintaxe parecida com HTML dentro do JavaScript. Regras:\n  1. Retornar **um único elemento raiz** (uma `<div>` ou um **Fragment** `<>...</>`).\n  2. **Fechar todas as tags** (`<img ... />`, `<br />`).\n  3. Atributos em **camelCase**: `className` (pois `class` é palavra reservada do JS), `strokeWidth`, `onClick`. Exceção: `aria-*` e `data-*` mantêm hífen.\n  - Expressões JS entre `{}`; estilo inline como objeto: `style={{ color: 'red' }}`.\n- **Nova JSX transform (React 17+)**: não é mais preciso `import React from 'react'` apenas para usar JSX. Ainda é preciso importar o que se usa (`useState` etc.). A importação antiga continua funcionando.\n- **Componentes e props**: componente = função que começa com maiúscula; *props* são entradas somente leitura passadas pelo pai; fluxo de dados **unidirecional** (pai → filho).\n- **Estado (`useState`)**: `const [valor, setValor] = useState(inicial)`. Chamar o *setter* atualiza o valor e **agenda um re-render**. Variáveis locais comuns não persistem entre renders nem disparam re-render. O estado é **local e privado** a cada instância; para compartilhar, \"eleva-se\" o estado ao ancestral comum.\n- **Regras dos Hooks**: funções que começam com `use`; chamar **só no topo** do componente (ou de outro Hook), nunca dentro de condições, laços ou funções aninhadas: o React associa estados pela **ordem** das chamadas. Outros Hooks: `useEffect` (efeitos colaterais), `useContext`, `useRef`, `useMemo`.\n- **Virtual DOM / reconciliação**: o React calcula as diferenças e atualiza só o necessário no DOM real. Listas exigem `key` estável.\n- **Bootstrap**:\n  - Inclusão: CSS (`bootstrap.min.css`) no `<head>` e JS (`bootstrap.bundle.min.js`, que **já inclui o Popper**) antes de `</body>`. Em projeto com bundler (guia oficial com Vite): `npm i bootstrap @popperjs/core`, importar o SCSS (`@import \"bootstrap/scss/bootstrap\"`) ou o CSS já compilado (`import 'bootstrap/dist/css/bootstrap.min.css'`, forma usual em React; caminho a confirmar na documentação) e, se precisar de componentes JS, `import * as bootstrap from 'bootstrap'`.\n  - Bootstrap 5 **não depende de jQuery** (JS puro).\n  - **Grid**: `container` → `row` → `col-*`; **12 colunas**; *mobile-first* (breakpoints por `min-width`): xs (<576px, `.col-`), **sm** ≥576, **md** ≥768, **lg** ≥992, **xl** ≥1200, **xxl** ≥1400. `.col-md-6` vale de md para cima.\n  - Utilitários: espaçamento `m-*`/`p-*` (`mt-5` = margem superior), texto (`text-center`), cores, display/flex. Componentes: `btn btn-primary`, `navbar`, `card`, `modal`, `alert`.\n  - **React-Bootstrap**: reimplementa os componentes como componentes React (sem o JS do Bootstrap/jQuery), mas ainda requer o CSS.\n- **Outros frameworks**: Angular (framework completo, TypeScript, injeção de dependência), Vue (progressivo), Next.js (React com SSR/SSG).",
+   "pontosCobrados": [
+    "**FGV – TCE-GO 2024 (Analista TI), q. 71**: componente React usa classes do Bootstrap (`container`, `text-center mt-5`, `btn btn-primary`), mas o código não importa o Bootstrap → correto: **é necessário acrescentar a importação do CSS do Bootstrap** (**B**). Erradas: React e Bootstrap são compatíveis; as classes funcionam via `className`; `<div>` é HTML5 válido; a explicação da A (\"a exportação incorpora o React\") é falsa, ainda que, com a nova JSX transform, o `import React` não seja estritamente necessário.",
+    "Espere: regras de JSX (`className`, raiz única), Hooks e estado, props × state, grid e breakpoints do Bootstrap."
+   ],
+   "pegadinhas": [
+    "Em JSX é `className`, não `class`; `htmlFor`, não `for`.",
+    "Classes do Bootstrap **sem o CSS importado** não têm efeito (não dão erro).",
+    "Hooks dentro de `if`/laço quebram a ordem e violam as regras.",
+    "Alterar o estado diretamente (`estado.x = 1`) não provoca re-render: use o *setter*.",
+    "O grid é de **12** colunas, e as classes valem do breakpoint indicado **para cima**.",
+    "`bootstrap.bundle.js` inclui o Popper; `bootstrap.js` sozinho não."
+   ],
+   "fontes": [
+    {
+     "titulo": "React – Writing Markup with JSX",
+     "url": "https://react.dev/learn/writing-markup-with-jsx"
+    },
+    {
+     "titulo": "React – State: A Component's Memory",
+     "url": "https://react.dev/learn/state-a-components-memory"
+    },
+    {
+     "titulo": "React Blog – Introducing the New JSX Transform (2020)",
+     "url": "https://legacy.reactjs.org/blog/2020/09/22/introducing-the-new-jsx-transform.html"
+    },
+    {
+     "titulo": "Bootstrap 5.3 – Get started",
+     "url": "https://getbootstrap.com/docs/5.3/getting-started/introduction/"
+    },
+    {
+     "titulo": "Bootstrap 5.3 – Grid system",
+     "url": "https://getbootstrap.com/docs/5.3/layout/grid/"
+    },
+    {
+     "titulo": "Bootstrap 5.3 – Bootstrap and Vite",
+     "url": "https://getbootstrap.com/docs/5.3/getting-started/vite/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-71",
+    "fgv-sefazam-2022-analista-ti-tarde-1",
+    "fgv-sefazam-2022-analista-ti-tarde-2",
+    "fgv-sefazam-2022-analista-ti-tarde-3",
+    "fgv-sefazam-2022-analista-ti-tarde-13",
+    "fgv-sefazam-2022-analista-ti-tarde-20",
+    "fgv-sjc-2024-analista-ti-66",
+    "fgv-pbh-2023-apg-ciencia-computacao-55",
+    "fgv-pbh-2023-apg-ciencia-computacao-56",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-11",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-34",
+    "fgv-dataprev-2024-ati-desenvolvimento-48",
+    "fgv-dataprev-2024-ati-desenvolvimento-51",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-75",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-77",
+    "fgv-alema-2023-analista-suporte-rede-59",
+    "fgv-alema-2023-analista-suporte-rede-60",
+    "fgv-mpgo-2022-analista-informatica-48",
+    "fgv-mpgo-2022-analista-informatica-49",
+    "fgv-mpsc-2022-analista-ti-44",
+    "fgv-mpsc-2022-analista-ti-46",
+    "fgv-mpsc-2022-analista-ti-49",
+    "fgv-mpsc-2022-analista-ti-52",
+    "fgv-tjdft-2022-analista-sistemas-40",
+    "fgv-trt13-2022-analista-ti-32",
+    "fgv-trt13-2022-analista-ti-33",
+    "fgv-trt16-2022-analista-ti-41",
+    "fgv-trt16-2022-analista-ti-42",
+    "fgv-trt16-2022-analista-ti-43",
+    "fgv-trt16-2022-analista-ti-44",
+    "fgv-tcepe-2025-auditor-ti-65",
+    "fgv-tcepi-2025-auditor-ti-dados-93",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-58",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-59",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-61",
+    "fgv-cgesc-2023-auditor-computacao-tarde-1",
+    "fgv-cgesc-2023-auditor-computacao-tarde-2",
+    "fgv-cgesc-2023-auditor-computacao-tarde-9"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 38,
+    "percentualMateria": 0.11
+   }
+  },
+  {
+   "id": "git",
+   "status": "revisado",
+   "resumo": "Git é um sistema de controle de versão **distribuído**: cada clone tem o histórico completo. Trabalha com *commits* imutáveis, ramos baratos e três áreas (diretório de trabalho, *staging*, repositório).",
+   "conteudo": "## Conceitos\n\n- **Áreas**: *working directory* → `git add` → *staging area/index* → `git commit` → repositório local → `git push` → remoto.\n- **Comandos essenciais**: `init`, `clone`, `status`, `add`, `commit`, `log`, `diff`, `branch`, `switch`/`checkout`, `merge`, `rebase`, `fetch`, `pull` (= `fetch` + integração do ramo remoto), `push`, `stash`, `tag`, `reset`, `revert`, `cherry-pick`.\n- **merge × rebase**: *merge* preserva o histórico e cria *merge commit*; *rebase* reaplica commits sobre outra base, deixando histórico linear (não reescreva histórico já publicado).\n- **reset × revert**: `reset` move o ponteiro do ramo (reescreve histórico). Modos: `--soft` mantém index e diretório de trabalho; `--mixed` (**padrão**) reseta o index e mantém o diretório de trabalho; `--hard` sobrescreve index **e** diretório de trabalho; `revert` cria um **novo commit** que desfaz outro (seguro em ramo compartilhado).\n- **Fluxos**: Git Flow, GitHub Flow, *trunk-based development* (alinhado a CI/CD); *pull/merge request* e revisão de código.\n- Desfazer na área de *staging*: `git restore --staged <arquivo>`, `git rm --cached`. *Fast-forward merge*: avança o ponteiro sem criar *merge commit*.\n- `.gitignore`, *hooks*, submódulos, `HEAD`, conflitos de *merge*.",
+   "pontosCobrados": [
+    "**Não houve item de Git na prova Cebraspe de 2024**; o tópico está no edital de referência (Engenharia de Software, item 11).",
+    "**FGV SEF-MG 2023, q. 19**: descartar commits feitos só localmente e voltar ao estado do remoto → **`git reset`** (A), na forma `git reset --hard origin/<ramo>` (ou `@{u}`). `revert` não descarta: cria commits novos; `clean` remove arquivos não rastreados; `stash` guarda alterações não commitadas; `git discard` não existe.",
+    "Espere questões conceituais (merge × rebase, reset × revert, fetch × pull, áreas do Git) ou ligadas a CI/CD e fluxos de ramificação."
+   ],
+   "pegadinhas": [
+    "`git pull` = `fetch` + integração: classicamente \"fetch + merge\" (é como o Pro Git e as bancas descrevem), mas pode ser `rebase` (`--rebase`/`pull.rebase`) ou *fast-forward* (`--ff-only`, o padrão nas versões atuais, que falha se os históricos divergiram).",
+    "`git revert` não apaga histórico; `reset --hard` descarta alterações locais.",
+    "Git ≠ GitHub/GitLab (esses são plataformas de hospedagem)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Pro Git (PT-BR)",
+     "url": "https://git-scm.com/book/pt-br/v2"
+    },
+    {
+     "titulo": "Documentação oficial do Git",
+     "url": "https://git-scm.com/docs"
+    },
+    {
+     "titulo": "git-pull",
+     "url": "https://git-scm.com/docs/git-pull"
+    },
+    {
+     "titulo": "git-reset",
+     "url": "https://git-scm.com/docs/git-reset"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-sefmg-2023-auditor-ti-19",
+    "fgv-trt13-2022-analista-ti-37",
+    "fgv-trt16-2022-analista-ti-77",
+    "fgv-tcepe-2025-analista-ti-66",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-67",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-56",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-63"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 7,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "metricas-pontos-funcao",
+   "status": "rascunho",
+   "resumo": "A **Análise de Pontos de Função (APF)** mede o **tamanho funcional** do software do ponto de vista do **usuário**, de forma independente de tecnologia e linguagem. É padronizada pelo IFPUG (*Counting Practices Manual*, CPM 4.3.1; norma ISO/IEC 20926:2009) e é a métrica de referência nas contratações de software da APF (Roteiro de Métricas do SISP, hoje na **versão 3.0**). Conta **funções de dados** (ALI, AIE) e **funções transacionais** (EE, SE, CE), cada uma pesada pela complexidade.",
+   "conteudo": "## Conceitos\n\n- **Processo de contagem (CPM 4.3.1)**: reunir documentação → determinar **propósito, escopo, tipo de contagem e fronteira** → contar funções de dados → contar funções transacionais → calcular o tamanho → documentar e reportar.\n- **Tipos de contagem**: projeto de **desenvolvimento** (funcionalidades da primeira versão + conversão de dados); projeto de **melhoria** (incluídas, alteradas, excluídas + conversão); **aplicação** (*baseline*: aplicação já instalada).\n- **Fronteira da aplicação**: limite lógico entre a aplicação medida, os usuários e outras aplicações, definido pela **visão do usuário**, não por tecnologia ou plataforma.\n- **Funções de dados**:\n  - **ALI (Arquivo Lógico Interno)**: grupo de dados logicamente relacionados, reconhecido pelo usuário, **mantido** por processo elementar **da própria aplicação** contada.\n  - **AIE (Arquivo de Interface Externa)**: grupo de dados reconhecido pelo usuário, **mantido por outra aplicação** e apenas **referenciado** pela aplicação contada. Todo AIE é obrigatoriamente **ALI de outra aplicação**.\n  - Complexidade por **DER** (dados elementares referenciados: campos únicos reconhecidos pelo usuário) e **RLR** (registros lógicos referenciados: subgrupos).\n- **Funções transacionais** (cada uma é um **processo elementar**):\n  - **EE (Entrada Externa)**: processa dados ou informação de controle que **entram** pela fronteira; intenção primária: **manter ALI** ou **alterar o comportamento** do sistema.\n  - **CE (Consulta Externa)**: envia dados para fora apenas por **recuperação**; **sem cálculo, sem dado derivado, sem manter ALI, sem alterar comportamento**; referencia no mínimo 1 arquivo.\n  - **SE (Saída Externa)**: envia dados para fora com **processamento adicional**: **cálculo**, **dados derivados**, manutenção de ALI ou alteração de comportamento.\n  - Complexidade por **DER** e **ALR** (arquivos lógicos referenciados: ALI/AIE lidos ou mantidos).\n- **Contribuição (PF) por complexidade baixa / média / alta**:\n  - ALI: **7 / 10 / 15**; AIE: **5 / 7 / 10**.\n  - EE: **3 / 4 / 6**; CE: **3 / 4 / 6**; SE: **4 / 5 / 7**.\n  - Faixas para dados: DER 1–19 / 20–50 / >50 × RLR 1 / 2–5 / >5. Para EE: DER 1–4 / 5–15 / >15 × ALR 0–1 / 2 / >2. Para SE/CE: DER 1–5 / 6–19 / >19 × ALR 0–1 / 2–3 / >3.\n- **SFP (Simple Function Point, IFPUG SPM 2.1)**: não distingue EE/CE/SE nem ALI/AIE e dispensa contar DER/ALR/RLR. **Arquivo Lógico (AL) = 7,0 SFP**; **Processo Elementar (PE) = 4,6 SFP**. O Roteiro SISP 3.0 aceita APF e SFP.\n- **Roteiro SISP 3.0 – projeto de melhoria**: `PF_MELHORIA = PF_INCLUÍDO + (FI × PF_ALTERADO) + (0,50 × PF_EXCLUÍDO) + PF_CONVERSÃO`. Fator de impacto **FI = 63%** quando a funcionalidade foi desenvolvida/mantida pela própria contratada e **84%** quando não foi. Desenvolvimento: `PF_DESENVOLVIMENTO = PF_INCLUÍDO + PF_CONVERSÃO`. O roteiro também traz Story Points Padronizados (SPP) e Horas de Serviço Técnico (HST).\n- **Fator de ajuste (VAF, 14 características gerais do sistema)**: tornou-se opcional no IFPUG (fora do padrão ISO/IEC 20926) e o Roteiro SISP 3.0 não o aplica no cálculo: o tamanho é a soma das contribuições da tabela acima (detalhes a confirmar no CPM).\n- **Outras métricas**: NESMA (contagem indicativa/estimada), COSMIC (ISO 19761), linhas de código (dependem de linguagem), pontos de caso de uso, *story points* (relativos à equipe, não padronizados).",
+   "pontosCobrados": [
+    "**FGV – TCE-SC 2026 (Auditor TI), q. 75**: auditoria encontrou ALI contado para tabelas **apenas referenciadas para consulta e mantidas por outro sistema** → devem ser classificadas como **AIE** (**B**). Contá-las como ALI infla o tamanho (7/10/15 em vez de 5/7/10 PF).",
+    "Espere: classificar funções (ALI × AIE; EE × SE × CE), pesos, tipos de contagem, fronteira, uso de PF em contratos (pagamento por resultado, Roteiro SISP)."
+   ],
+   "pegadinhas": [
+    "O que define ALI × AIE é **quem mantém** os dados, não onde estão fisicamente.",
+    "Consulta com **cálculo** ou **dado derivado** (total, média) é **SE**, não CE.",
+    "Relatório gerado não é automaticamente SE: sem cálculo/derivação, é CE.",
+    "PF mede **tamanho funcional**, não esforço, custo ou qualidade (esses vêm da produtividade aplicada ao tamanho).",
+    "APF é independente de tecnologia: trocar a linguagem não altera a contagem.",
+    "Exclusão em projeto de melhoria entra com **50%** no Roteiro SISP; alteração entra com o **FI**."
+   ],
+   "fontes": [
+    {
+     "titulo": "Roteiro de Métricas de Software do SISP, versão 3.0 (SGD/MGI, 2026)",
+     "url": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/roteiro-de-metricas-3-0.pdf"
+    },
+    {
+     "titulo": "IFPUG – Function Point Analysis",
+     "url": "https://ifpug.org/ifpug-standards/fpa"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-75",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-44",
+    "fgv-seplagniteroi-2024-appgg-ti-63",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-2",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-3",
+    "fgv-dataprev-2024-ati-desenvolvimento-47",
+    "fgv-alema-2023-analista-sistemas-33",
+    "fgv-mpsc-2022-analista-ti-70",
+    "fgv-tcepi-2025-auditor-ti-dados-99",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-53",
+    "fgv-tcees-2023-auditor-ti-61",
+    "fgv-tcees-2023-auditor-ti-63"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 12,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "padroes-gof-grasp",
+   "status": "revisado",
+   "resumo": "**GoF** catalogam 23 padrões de projeto em três categorias (criação, estrutural, comportamental). **GRASP** são 9 princípios (Larman os chama de \"padrões GRASP\") de atribuição de responsabilidades em orientação a objetos.",
+   "conteudo": "## GoF — 23 padrões\n\n**Criação** (como criar objetos):\n- **Abstract Factory**: interface para criar **famílias** de objetos relacionados sem especificar classes concretas.\n- **Builder**: **separa a construção** de um objeto complexo de sua representação, de modo que o mesmo processo de construção crie representações diferentes.\n- **Factory Method**, **Prototype**, **Singleton**.\n\n**Estruturais** (como compor classes/objetos):\n- **Adapter** (compatibiliza interfaces), **Bridge**, **Composite** (árvore parte-todo tratada uniformemente), **Decorator** (**adiciona responsabilidades a um objeto dinamicamente**), **Facade** (interface **simplificada** para um subsistema), **Flyweight**, **Proxy**.\n\n**Comportamentais** (como objetos interagem):\n- **Memento** (**captura e externaliza o estado interno** sem violar o encapsulamento, para restaurar depois), **Observer**, **Strategy**, **State**, **Command**, **Iterator**, **Mediator**, **Template Method**, **Visitor**, **Chain of Responsibility**, **Interpreter**.\n\n## GRASP — 9 princípios\n\nInformation Expert (atribuir a responsabilidade a quem tem a informação), Creator (quem cria instâncias), Controller (recebe e coordena eventos do sistema), Low Coupling, High Cohesion, Polymorphism, Pure Fabrication (classe artificial para preservar coesão/acoplamento), Indirection (intermediário para reduzir acoplamento), Protected Variations (proteger pontos de variação atrás de interfaces).\n\nO GoF também classifica por **escopo**: de classe (ex.: Factory Method, Adapter de classe, Interpreter, Template Method) ou de objeto (os demais).",
+   "pontosCobrados": [
+    "Associar **definição ↔ padrão ↔ categoria**. O item de 2024 trocou definições:",
+    "**FGV SEF-MG 2023, q. 18**: pilar de OO mais usado pelo Abstract Factory → **abstração** (D): o cliente depende só de interfaces abstratas de fábrica e produto, sem conhecer as classes concretas (o polimorfismo é o mecanismo que viabiliza; a banca ficou com abstração).",
+    "Técnica: leia **definição por definição** e identifique de qual padrão ela é."
+   ],
+   "pegadinhas": [
+    "Misturar a definição de um padrão com o nome de outro (Builder × Facade; Decorator × Composite).",
+    "Esquecer a categoria: Singleton, Factory, Builder → criação; Adapter, Decorator, Facade, Proxy, Composite → estrutural; Observer, Strategy, Memento → comportamental."
+   ],
+   "fontes": [
+    {
+     "titulo": "Refactoring Guru — Padrões de projeto",
+     "url": "https://refactoring.guru/pt-br/design-patterns"
+    },
+    {
+     "titulo": "Gamma et al. — Design Patterns (GoF, 1994), livro",
+     "url": "https://en.wikipedia.org/wiki/Design_Patterns"
+    },
+    {
+     "titulo": "GRASP (Larman)",
+     "url": "https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-91",
+    "bcb2024-ti-92",
+    "fgv-sefmg-2023-auditor-ti-18",
+    "fgv-sefazam-2022-analista-ti-tarde-6",
+    "fgv-sefazam-2022-analista-ti-tarde-7",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-34",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-43",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-23",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-74",
+    "fgv-alema-2023-analista-sistemas-34",
+    "fgv-tcepe-2025-auditor-ti-66",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-66",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-66",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-69",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-70"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 15,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "processos-desenvolvimento",
+   "status": "rascunho",
+   "resumo": "Um processo de desenvolvimento organiza as atividades do ciclo de vida do software (requisitos, projeto, construção, testes, implantação e manutenção). Os modelos **prescritivos** (cascata, incremental, espiral) planejam tudo antes. Os **iterativos** repetem ciclos curtos de entrega. Os **métodos ágeis** (Scrum, XP, Kanban), guiados pelo Manifesto Ágil (2001), aceitam mudanças e entregam software funcionando com frequência.",
+   "conteudo": "## Conceitos\n\n- **Cascata (waterfall)**: as fases são sequenciais e cada uma começa quando a anterior termina, com documentação ao fim de cada uma. Os requisitos são levantados no início, na fase de \"engenharia de sistemas/requisitos\". Serve para escopo estável e bem entendido. O cliente quase só participa no começo e no fim, e o software funcionando aparece tarde.\n- **Incremental / iterativo**: o sistema é entregue em partes (incrementos), e cada iteração repete análise, projeto, codificação e testes. Feedback e mudanças de escopo ao longo do projeto são esperados.\n- **Espiral (Boehm)**: ciclos iterativos guiados por **análise de riscos**, e cada volta da espiral passa por planejamento, análise de riscos, engenharia e avaliação.\n- **Manifesto Ágil — 4 valores**: indivíduos e interações mais que processos e ferramentas; **software em funcionamento** mais que documentação abrangente; colaboração com o cliente mais que negociação de contratos; responder a mudanças mais que seguir um plano. O manifesto diz que há valor nos itens à direita, mas valoriza mais os da esquerda.\n- **12 princípios** (os mais cobrados):\n  - entregas frequentes de software funcionando;\n  - mudanças de requisitos são bem-vindas, **mesmo tarde** no desenvolvimento;\n  - pessoas de negócio e desenvolvedores trabalham **juntos diariamente**;\n  - a conversa **face a face** é o método mais eficiente de transmitir informação;\n  - **software funcionando é a medida primária de progresso**;\n  - ritmo sustentável;\n  - atenção contínua à **excelência técnica e ao bom design aumenta a agilidade**;\n  - simplicidade;\n  - equipes auto-organizáveis;\n  - reflexão regular para ajustar o comportamento.\n- **XP (Extreme Programming)**: valores comunicação, simplicidade, feedback, coragem e respeito. Práticas:\n  - **programação em par** (o código é sempre revisado por duas pessoas);\n  - **TDD** (testes antes do código);\n  - **integração contínua** (integrar cedo e com frequência);\n  - **refatoração** constante;\n  - design simples;\n  - **padrão de codificação** comum e propriedade coletiva do código;\n  - releases pequenos e jogo do planejamento;\n  - **cliente presente**, que escreve os testes de aceitação;\n  - semana de 40 horas.\n- **Gestão da qualidade de software** (Sommerville):\n  - **garantia da qualidade**: estabelece procedimentos e padrões organizacionais;\n  - **planejamento da qualidade**: seleciona e adapta esses padrões ao projeto;\n  - **controle da qualidade**: define processos que asseguram que os padrões sejam seguidos.",
+   "pontosCobrados": [
+    "**FGV SEFAZ-AM 2022 (Analista de TI, manhã), q. 29**: prática do XP que contribui para a qualidade é a **programação em par**, porque o código é sempre revisto por duas pessoas (D). As outras alternativas contrariam o XP: cliente fora dos testes de aceitação, estilo de código livre, *merge* adiado e refatoração proibida.",
+    "**FGV SEFAZ-AM 2022, q. 34**: segundo o Manifesto, o método mais eficiente de transmitir informação é a **conversa face a face** (A). É falso que o software \"entregue no prazo\" seja a medida de progresso (a medida é o software **funcionando**) e que a excelência técnica **reduza** a agilidade.",
+    "**FGV SMF Cuiabá 2024 (TI, tarde), q. 43**: no cascata, os **requisitos são determinados na engenharia de sistemas** (C). A interação com o cliente não se restringe a projeto e manutenção, e codificação e testes não correm em paralelo.",
+    "**FGV SMF Cuiabá 2024, q. 45**: garantia (estrutura de procedimentos e padrões organizacionais), planejamento (seleção e adaptação ao projeto) e controle (assegurar que sejam seguidos), na ordem 1-2-3 (A).",
+    "**FGV São José dos Campos 2024 (Analista TI), q. 65**: ciclo de vida em cinco fases; a alternativa incorreta foi a D (implementação: \"sistema validado; documentação convalidada\").",
+    "**FGV PBH 2023 (Auditor — Ciência da Computação), q. 48**: alteração de escopo pode ocorrer no modelo **iterativo** (repetição de ciclos) e no **ágil** (dependência do feedback do cliente) (D). O cascata **não** tem fases iterativas."
+   ],
+   "pegadinhas": [
+    "O cascata **não** é iterativo. Quem é guiado por risco é o **espiral**.",
+    "O Manifesto não \"proíbe\" documentação, contratos ou planos: só dá mais valor aos itens da esquerda.",
+    "No ágil, mudança tardia de requisito é **bem-vinda**. Não confunda isso com a regra do Scrum de não mudar a meta da Sprint em andamento.",
+    "Na programação em par, as duas pessoas trabalham **num único computador**: uma codifica e a outra revisa. Não é divisão de tarefas.",
+    "Planning Poker é técnica de **estimativa** de esforço, comum no Scrum e no XP, mas não é um evento oficial do Guia Scrum."
+   ],
+   "fontes": [
+    {
+     "titulo": "Manifesto para Desenvolvimento Ágil de Software (PT-BR)",
+     "url": "https://agilemanifesto.org/iso/ptbr/manifesto.html"
+    },
+    {
+     "titulo": "Princípios por trás do Manifesto Ágil (PT-BR)",
+     "url": "https://agilemanifesto.org/iso/ptbr/principles.html"
+    },
+    {
+     "titulo": "Extreme Programming — regras e práticas",
+     "url": "http://www.extremeprogramming.org/rules.html"
+    },
+    {
+     "titulo": "SWEBOK — Software Engineering Body of Knowledge (IEEE)",
+     "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-sefazam-2022-analista-ti-manha-29",
+    "fgv-sefazam-2022-analista-ti-manha-34",
+    "fgv-sjc-2024-analista-ti-65",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-43",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-45",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-48"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 6,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "programacao-assincrona",
+   "status": "revisado",
+   "resumo": "Programação assíncrona permite iniciar uma operação demorada (I/O) e continuar o trabalho sem bloquear, retomando quando o resultado chega. Não é sinônimo de paralelismo nem de simplesmente \"chamar funções independentes\".",
+   "conteudo": "## Conceitos\n\n- **Síncrono/bloqueante**: a chamada só retorna quando termina; o código seguinte espera.\n- **Assíncrono**: a chamada devolve controle imediatamente (promessa/*future*/corrotina); o resultado vem depois por *callback*, `await` ou evento.\n- **Concorrência** (várias tarefas progredindo, intercaladas) ≠ **paralelismo** (execução simultânea em vários núcleos).\n- Modelos: *callbacks*, *promises/futures* (`CompletableFuture` — os métodos `*Async` sem `Executor` rodam no `ForkJoinPool.commonPool()`, ou seja, em **outras threads**, ao contrário do *event loop* de thread única do asyncio/JS), **async/await** (`asyncio` em Python, JavaScript), *event loop* de thread única, *threads*, *actors*.\n- Em Python: `async def` define uma corrotina. **Chamá-la só cria o objeto corrotina — ela não é agendada nem executada** até ser aguardada (`await`) ou agendada (`asyncio.run()`, `asyncio.create_task()`, `asyncio.gather()`, `TaskGroup`, mais seguro que `gather`). `await` suspende a corrotina até o resultado e devolve o controle ao *event loop*.\n- Uma chamada **bloqueante** (ex.: `time.sleep`) dentro de uma corrotina **bloqueia o event loop inteiro**.\n- No CPython padrão, o **GIL** limita o paralelismo de *threads* em código CPU-bound (há build opcional *free-threaded*, sem GIL, desde o 3.13; o build com GIL segue como padrão).\n- Quando usar: I/O-bound (rede, disco, banco). Para CPU-bound, use processos/paralelismo.",
+   "pontosCobrados": [
+    "Item de 2024 mostrou três funções Python comuns (`a()`, `b()`, `c()`) chamadas em sequência, cada uma com um `print`, e afirmou que seria \"programação assíncrona\" porque as funções \"não dependem umas das outras\". Gabarito: **errado** — chamar funções independentes em sequência **não** é assíncrono; faltam corrotinas/`await`, *callbacks* ou *futures* e um mecanismo que não bloqueie a chamada."
+   ],
+   "pegadinhas": [
+    "Confundir **independência de dados** entre funções com assincronia.",
+    "Confundir **multithreading** com assíncrono (threads dão concorrência, mas o código sequencial continua sequencial).",
+    "Achar que assíncrono sempre é mais rápido (só ajuda com espera de I/O)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Python — asyncio",
+     "url": "https://docs.python.org/3/library/asyncio.html"
+    },
+    {
+     "titulo": "MDN — Programação assíncrona",
+     "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Extensions/Async_JS"
+    },
+    {
+     "titulo": "Python — Corrotinas e Tasks",
+     "url": "https://docs.python.org/3/library/asyncio-task.html"
+    },
+    {
+     "titulo": "Java — CompletableFuture",
+     "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/CompletableFuture.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-87",
+    "fgv-sefazam-2022-analista-ti-tarde-15",
+    "fgv-mpgo-2022-analista-informatica-47",
+    "fgv-trt13-2022-analista-ti-31",
+    "fgv-trt16-2022-analista-ti-45",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-71"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 6,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "programacao-fundamentos",
+   "status": "rascunho",
+   "resumo": "Fundamentos de programação cobrados pela FGV: estruturas de controle (sequência, seleção, repetição), tipos e operadores, variáveis e escopo, funções/procedimentos, passagem de parâmetros, recursão, vetores/matrizes e noções de orientação a objetos. A cobrança costuma ser conceitual (diferença entre laços) ou de leitura de pequenos trechos de código, inclusive em JavaScript.",
+   "conteudo": "## Conceitos\n\n- **Programação estruturada**: todo programa pode ser escrito com **sequência**, **seleção** (`if/else`, `switch/case`) e **repetição** (laços), sem `goto`, com módulos (funções/procedimentos).\n- **Laços**:\n  - **`for`** (contado): em C/Java, `for (init; condição; incremento)` reúne inicialização, teste e passo. É usado tipicamente quando o **número de iterações é conhecido** de antemão. O teste é feito **antes** de cada iteração.\n  - **`while`** (pré-teste): repete **enquanto** a condição for verdadeira, testada antes de cada iteração; pode executar zero vezes. Usado quando o número de iterações **depende de uma condição**.\n  - **`do...while`** / `repeat...until` (pós-teste): executa **ao menos uma vez**.\n  - Em **Python**, o `for` \"itera sobre os itens de qualquer sequência\" (lista, string), não sobre uma progressão aritmética como em C/Pascal; `range(n)` gera `0..n-1` (**fim exclusivo**). `break` sai do laço mais interno; `continue` vai para a próxima iteração; o `else` de um laço roda se ele terminar **sem `break`**.\n  - Qualquer `for` pode ser reescrito como `while` e vice-versa (equivalência de poder expressivo); a diferença é de legibilidade e intenção.\n- **Operadores**: aritméticos (`/` vs divisão inteira `//` em Python; `%` resto), relacionais, lógicos com **curto-circuito** (`&&`/`and`, `||`/`or`), precedência.\n- **JavaScript – igualdade**:\n  - `==` (**igualdade ampla**): faz **coerção de tipos** antes de comparar → `1 == '1'` é `true`; `null == undefined` é `true`.\n  - `===` (**igualdade estrita**): sem coerção; tipos diferentes dão `false` → `1 === '1'` é `false`.\n  - `NaN` é diferente de si mesmo em `==` e `===`; `Object.is(NaN, NaN)` é `true`; `-0 === +0` é `true`, mas `Object.is(-0, +0)` é `false`.\n  - `var` tem escopo de função (com *hoisting*); `let`/`const` têm escopo de bloco.\n- **Passagem de parâmetros**: por **valor** (cópia) × por **referência** (alias). Java é sempre por valor (para objetos, passa-se por valor a **referência**); Python passa referências a objetos (mutáveis podem ser alterados dentro da função).\n- **Recursão**: caso base + chamada recursiva que se aproxima dele; usa a pilha de chamadas (estouro se não houver caso base).\n- **Tipos**: tipagem **estática** (Java, C) × **dinâmica** (Python, JS); **forte** (Python) × **fraca** (JS, com coerção implícita).",
+   "pontosCobrados": [
+    "**FGV – TCE-GO 2024 (Analista TI), q. 68**: diferença entre `for` e `while` na programação estruturada → **A**: `for` quando o número de iterações é conhecido antecipadamente; `while` quando é desconhecido e depende de uma condição. As outras alternativas trazem generalizações falsas: `while` \"mais eficiente\" (E), só `for` permitir declarar variáveis de controle (C), `while` \"mais propenso\" a laço infinito (D). A B descreve um uso comum, mas não é a diferença conceitual pedida.",
+    "**FGV – SEF-MG 2023 (Auditor TI), q. 22**: em JavaScript, `1 == '1'` e `1 === '1'` → `true` e `false` (**E**).",
+    "Para leitura de código em Python/Java, ver também *python-java*."
+   ],
+   "pegadinhas": [
+    "`while` pode executar **zero** vezes; `do...while` executa **pelo menos uma**.",
+    "`==` em JS converte tipos; `===` não. Em Java, `==` em objetos compara **referências** (use `equals` para conteúdo).",
+    "`range(1, 5)` em Python gera 1, 2, 3, 4 (o 5 fica de fora).",
+    "O `else` de laço em Python **não** é executado se houve `break`.",
+    "Divisão de inteiros: em Java `7/2` é `3`; em Python 3 `7/2` é `3.5` e `7//2` é `3`."
+   ],
+   "fontes": [
+    {
+     "titulo": "Tutorial Python – Mais ferramentas de controle de fluxo",
+     "url": "https://docs.python.org/pt-br/3/tutorial/controlflow.html"
+    },
+    {
+     "titulo": "MDN – Equality comparisons and sameness",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness"
+    },
+    {
+     "titulo": "The Java Tutorials – Control Flow Statements",
+     "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/flow.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-68",
+    "fgv-sefmg-2023-auditor-ti-22",
+    "fgv-sefazam-2022-analista-ti-tarde-1",
+    "fgv-sefazam-2022-analista-ti-tarde-5",
+    "fgv-sjc-2024-analista-ti-64",
+    "fgv-seplagniteroi-2024-appgg-ti-46",
+    "fgv-seplagniteroi-2024-appgg-ti-51",
+    "fgv-seplagniteroi-2024-appgg-ti-58",
+    "fgv-seplagniteroi-2024-appgg-ti-59",
+    "fgv-seplagniteroi-2024-appgg-ti-60",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-44",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-45",
+    "fgv-pbh-2023-apg-ciencia-computacao-52",
+    "fgv-pbh-2023-apg-ciencia-computacao-53",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-12",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-14",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-16",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-18",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-27",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-28",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-29",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-30",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-31",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-35",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-37",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-78",
+    "fgv-alema-2023-analista-suporte-rede-38",
+    "fgv-mpgo-2022-analista-informatica-34",
+    "fgv-mpgo-2022-analista-informatica-37",
+    "fgv-mpgo-2022-analista-informatica-43",
+    "fgv-mpgo-2022-analista-informatica-44",
+    "fgv-mpsc-2022-analista-ti-41",
+    "fgv-mpsc-2022-analista-ti-43",
+    "fgv-mpsc-2022-analista-ti-45",
+    "fgv-mpsc-2022-analista-ti-51",
+    "fgv-mpsc-2022-analista-ti-52",
+    "fgv-tjdft-2022-analista-sistemas-26",
+    "fgv-tjdft-2022-analista-sistemas-27",
+    "fgv-tjdft-2022-analista-sistemas-28",
+    "fgv-tjdft-2022-analista-sistemas-41",
+    "fgv-tjdft-2022-analista-sistemas-44",
+    "fgv-tjdft-2022-analista-sistemas-45",
+    "fgv-trt13-2022-analista-ti-31",
+    "fgv-trt16-2022-analista-ti-42",
+    "fgv-trt16-2022-analista-ti-46",
+    "fgv-trt16-2022-analista-ti-47",
+    "fgv-trt16-2022-analista-ti-48",
+    "fgv-trt16-2022-analista-ti-74",
+    "fgv-tcepe-2025-auditor-ti-65",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-58",
+    "fgv-tcees-2023-auditor-ti-66",
+    "fgv-cgesc-2023-auditor-computacao-tarde-8",
+    "fgv-cgesc-2023-auditor-computacao-tarde-10"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 53,
+    "percentualMateria": 0.16
+   }
+  },
+  {
+   "id": "python-java",
+   "status": "revisado",
+   "resumo": "Cobrança típica: **leitura de código** — dado um trecho curto em Python ou Java, prever o que ele imprime. Exige dominar tipos de dados, funções, recursão e as funções embutidas básicas.",
+   "conteudo": "## Python — essencial\n\n- Tipagem dinâmica, indentação define blocos; tipos: `int`, `float`, `str`, `list`, `tuple`, `dict`, `set`, `bool`.\n- **`len()`** devolve o tamanho: de `str` (nº de caracteres), de `list` (nº de elementos), de `dict` (nº de **pares chave-valor**).\n- Cada chamada a `print()` imprime em uma linha própria (por padrão `end=\"\\n\"`); `print(a, b)` separa por espaço. Listas `[..]` mutáveis; tuplas `(..)` imutáveis; dicionário `{k: v}`.\n- *List comprehension*, `range`, `for/while`, funções (`def`), `lambda`, exceções (`try/except`), módulos, orientação a objetos (`class`, herança).\n\n## Java — essencial\n\n- Tipagem estática e forte; compilado para *bytecode* e executado na JVM; todo código em classes; ponto de entrada `public static void main(String[] args)`.\n- Tipos primitivos (`int`, `double`, `boolean`...) e referência (`String`, objetos); coletor de lixo.\n- Orientação a objetos: herança, interfaces, polimorfismo, encapsulamento; coleções (`List`, `Map`, `Set`); exceções (checked/unchecked).\n\n## Recursão — como traçar\n\nExemplo da prova (Java): `fun(y) = (y > 1) ? y + fun(y - 1) : 0`.\n- `fun(3) = 3 + fun(2)`; `fun(2) = 2 + fun(1)`; `fun(1) = 0` (não satisfaz `y > 1`).\n- Logo `fun(3) = 3 + 2 + 0 = **5**`. **Não é 6.** O caso-base retorna 0, não 1.",
+   "pontosCobrados": [
+    "**Item 94 (Java)**: código recursivo; afirmava saída `6` → **errado** (a saída é `5`).",
+    "**Item 95 (Python)**: `len(\"Banco\")` → `5`; `len([\"Banco\",\"Central\",\"do Brasil\"])` → `3`; `len({...2 chaves...})` → `2`. Os três valores (`5`, `3`, `2`, um por linha, pois são três `print()`) → **certo**.",
+    "**FGV TCE-SC 2026, q. 80**: remover duplicatas com a melhor busca → **`set`** (C): elementos únicos, busca média O(1) por *hash*; `list`/`tuple` buscam em O(n); `linked_list` não é tipo nativo do Python.",
+    "**FGV STN 2024 (Infra), q. 65 — JBoss Modules** (WildFly/JBoss EAP): cada módulo é um grupo isolado de classes com **classloader próprio**, que declara dependências de outros módulos; um módulo pode ser definido por um JAR ou por um diretório (gabarito A).",
+    "Estratégia: **execute o código à mão**, passo a passo, sem confiar na \"cara\" do resultado."
+   ],
+   "pegadinhas": [
+    "Caso-base de recursão que retorna 0 versus 1.",
+    "`len` de dicionário conta chaves (pares), não caracteres.",
+    "Outras armadilhas de \"o que imprime\": divisão `/` (sempre float) × `//` em Python e divisão inteira de `int` em Java; *slicing* e índices negativos; `==` × `.equals()` em `String` no Java; `i++` × `++i`.",
+    "Aspas \"curvas\" no PDF da prova são só formatação — em código real seriam aspas retas."
+   ],
+   "fontes": [
+    {
+     "titulo": "Tutorial oficial de Python",
+     "url": "https://docs.python.org/pt-br/3/tutorial/"
+    },
+    {
+     "titulo": "The Java Tutorials (Oracle)",
+     "url": "https://docs.oracle.com/javase/tutorial/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-94",
+    "bcb2024-ti-95",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-65",
+    "fgv-tcesc-2026-auditor-ti-80",
+    "fgv-sefazam-2022-analista-ti-tarde-4",
+    "fgv-sefazam-2022-analista-ti-tarde-5",
+    "fgv-sefazam-2022-analista-ti-tarde-14",
+    "fgv-sefazam-2022-analista-ti-tarde-16",
+    "fgv-sefazam-2022-analista-ti-tarde-19",
+    "fgv-sjc-2024-analista-ti-55",
+    "fgv-sjc-2024-analista-ti-58",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-44",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-45",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-64",
+    "fgv-pbh-2023-apg-ciencia-computacao-54",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-13",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-17",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-33",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-38",
+    "fgv-dataprev-2024-ati-desenvolvimento-41",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-76",
+    "fgv-alema-2023-analista-sistemas-40",
+    "fgv-alema-2023-analista-sistemas-41",
+    "fgv-alema-2023-analista-sistemas-44",
+    "fgv-alema-2023-analista-sistemas-57",
+    "fgv-mpgo-2022-analista-informatica-45",
+    "fgv-mpgo-2022-analista-informatica-46",
+    "fgv-mpsc-2022-analista-ti-47",
+    "fgv-mpsc-2022-analista-ti-48",
+    "fgv-tjdft-2022-analista-dados-35",
+    "fgv-tjdft-2022-analista-sistemas-27",
+    "fgv-tjdft-2022-analista-sistemas-28",
+    "fgv-tjdft-2022-analista-sistemas-43",
+    "fgv-trt13-2022-analista-ti-35",
+    "fgv-trt16-2022-analista-ti-46",
+    "fgv-trt16-2022-analista-ti-74",
+    "fgv-trt16-2022-analista-ti-76",
+    "fgv-tcepe-2025-analista-ti-65",
+    "fgv-tcepi-2025-auditor-ti-dados-94",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-60",
+    "fgv-cgesc-2023-auditor-computacao-tarde-10"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 41,
+    "percentualMateria": 0.12
+   }
+  },
+  {
+   "id": "rest-graphql",
+   "status": "revisado",
+   "resumo": "**REST** é um estilo arquitetural para sistemas hipermídia distribuídos (Fielding), normalmente implementado sobre HTTP (recursos, verbos, *stateless*). **GraphQL** é uma linguagem de consulta para APIs em que o cliente pede exatamente os campos que quer, em um único *endpoint*.",
+   "conteudo": "## REST\n\n- **Restrições**: cliente-servidor; **sem estado (*stateless*)** — cada requisição carrega toda a informação necessária e o servidor não guarda contexto de sessão entre requisições; **cache**; interface uniforme (recursos identificados por URI, representações, mensagens autodescritivas, HATEOAS); sistema em camadas; código sob demanda (opcional).\n- **Verbos** (RFC 9110): **seguros**: GET, HEAD, OPTIONS, TRACE; **idempotentes**: PUT, DELETE e todos os seguros; POST processa a representação conforme a semântica do recurso (criar é o uso típico) e **não é idempotente**. **PATCH** (alteração parcial) não está na RFC 9110, e sim na **RFC 5789**, e **não é idempotente** por definição.\n- **Status**: 2xx sucesso (200, 201, 204), 3xx redirecionamento, 4xx erro do cliente (400, 401, 403, 404; **429** vem da RFC 6585, não da 9110), 5xx erro do servidor.\n- **Richardson Maturity Model** (conceito de mercado, divulgado por Fowler — não vem de Fielding): níveis 0–3 (recursos → verbos → HATEOAS).\n- Problemas: *over-fetching* / *under-fetching*, múltiplas idas ao servidor.\n\n## GraphQL\n\n- Normalmente **um endpoint** (convenção do GraphQL sobre HTTP, não obrigação da linguagem); o cliente envia uma *query* descrevendo os campos e recebe o que pediu. **Reduz** *over/under-fetching*.\n- Tipos: **Query** (leitura), **Mutation** (escrita), **Subscription** (tempo real). Esquema fortemente tipado.\n- **Resolvers** buscam os dados — em qualquer fonte (SQL, NoSQL, REST, outros serviços).\n- **GraphQL não é SQL** e **não executa SQL diretamente** nos SGBDs: é uma camada de API; o acesso ao banco é feito pelos resolvers/ORM.\n- Cuidados: problema N+1 (mitigado com *batching*, p.ex. *DataLoader*), complexidade de consulta e cache: *mutations* exigem POST; GET é opcional e só para *queries* (cache HTTP/CDN é possível com GET ou *persisted queries*).",
+   "pontosCobrados": [
+    "Cenário de uma API com requisitos: solicitações gerenciadas por HTTP, recursos em qualquer ordem, isolamento entre solicitações → arquitetura **RESTful** e **stateless** (item certo: o servidor completa cada solicitação independentemente das anteriores).",
+    "Item errado: GraphQL \"executa comandos SQL em arquiteturas RESTful diretamente no SGBD\" — falso; GraphQL **não é** uma linguagem de banco nem executa SQL por si."
+   ],
+   "pegadinhas": [
+    "Confundir *stateless* com \"sem banco de dados\" ou \"sem autenticação\".",
+    "Dizer que GraphQL substitui o SGBD ou roda SQL nativamente.",
+    "Esquecer que GET e PUT são idempotentes, POST não."
+   ],
+   "fontes": [
+    {
+     "titulo": "Fielding — Estilo arquitetural REST (tese, cap. 5)",
+     "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"
+    },
+    {
+     "titulo": "GraphQL — Aprenda",
+     "url": "https://graphql.org/learn/"
+    },
+    {
+     "titulo": "GraphQL sobre HTTP",
+     "url": "https://graphql.org/learn/serving-over-http/"
+    },
+    {
+     "titulo": "RFC 5789 — PATCH",
+     "url": "https://www.rfc-editor.org/rfc/rfc5789"
+    },
+    {
+     "titulo": "RFC 6585 — HTTP 429",
+     "url": "https://www.rfc-editor.org/rfc/rfc6585"
+    },
+    {
+     "titulo": "RFC 9110 — Semântica HTTP",
+     "url": "https://www.rfc-editor.org/rfc/rfc9110"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-89",
+    "bcb2024-ti-90",
+    "fgv-sefazam-2022-analista-ti-tarde-10",
+    "fgv-pbh-2023-apg-ciencia-computacao-51",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-26",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-32",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-40",
+    "fgv-tjdft-2022-analista-dados-39",
+    "fgv-tjdft-2022-analista-sistemas-35",
+    "fgv-trt13-2022-analista-ti-36",
+    "fgv-trt16-2022-analista-ti-56",
+    "fgv-trt16-2022-analista-ti-59",
+    "fgv-trt16-2022-analista-ti-75",
+    "fgv-tcepi-2025-auditor-ti-dados-89",
+    "fgv-tcees-2023-auditor-ti-66",
+    "fgv-cgesc-2023-auditor-computacao-tarde-6"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 16,
+    "percentualMateria": 0.05
+   }
+  },
+  {
+   "id": "testes-software",
+   "status": "revisado",
+   "resumo": "Tipos de teste (unitário, integração, sistema, aceitação), a pirâmide de testes e as abordagens TDD (testes antes do código) e BDD (comportamento em linguagem natural).",
+   "conteudo": "## Tipos e pirâmide\n\n- **Unitário**: menor unidade (função/classe), isolada com *mocks/stubs*; rápido e numerosos.\n- **Integração**: módulos/camadas juntos (ex.: serviço + banco).\n- **Sistema / ponta a ponta (E2E)**: fluxo completo; lentos e caros, poucos. (A nomenclatura varia: a pirâmide original de Cohn usa *unit*, *service* e *UI*; Fowler avisa que \"integração/componente/serviço\" não têm consenso — atenção ao enunciado.)\n- **Aceitação**: valida requisitos com o cliente.\n- **Pirâmide**: base larga de unitários, meio de integração, topo estreito de E2E.\n- Também: regressão, fumaça (*smoke*), carga/estresse, segurança, usabilidade.\n\n## TDD\n\nCiclo **Red → Green → Refactor**: (1) escreve um teste que falha **antes** do código; (2) escreve o mínimo para passar; (3) refatora. O teste **vem antes** do código de produção.\n\n## BDD\n\n- Prática que se originou do TDD (Dan North) e foca em **comportamento**, estruturada em três atividades segundo o Cucumber: *Discovery*, *Formulation* e *Automation*, com linguagem comum entre negócio, QA e dev.\n- Cenários em **Given / When / Then** (dado / quando / então), escritos em linguagem natural (Gherkin: Cucumber, SpecFlow, Behave).\n- Os nomes dos testes/cenários são **frases com significado de negócio** (alinhadas às histórias de usuário), não identificadores técnicos — Dan North tem uma seção literalmente intitulada *\"Test method names should be sentences\"*.",
+   "pontosCobrados": [
+    "**BDD**: nomes de testes como frases legíveis, derivadas das histórias de usuário (item certo).",
+    "**TDD**: o teste é escrito **antes** do código; TDD **não é \"um tipo de teste\"**, é uma prática de desenvolvimento guiada por testes automatizados (geralmente unitários) (item errado por dizer que o teste vem \"logo após o código\").",
+    "**FGV TCE-SC 2026, q. 97**: ciclo Red-Green-Refactor = teste que falha → código mínimo para passar → melhorar o código (B).",
+    "**FGV SEF-MG 2023, q. 24**: equipe que define e escreve testes \"a partir das regras de negócio\" **antes** de implementar → gabarito **TDD** (B). Cuidado: a menção a regras de negócio puxa para BDD, mas a banca ficou com TDD (teste antes do código).",
+    "Diferenciar TDD de BDD e identificar cada tipo de teste na pirâmide."
+   ],
+   "pegadinhas": [
+    "Dizer que TDD escreve o teste depois do código.",
+    "Chamar TDD de \"tipo de teste\" (é método de desenvolvimento que usa testes unitários).",
+    "Confundir teste de integração com teste de sistema."
+   ],
+   "fontes": [
+    {
+     "titulo": "Martin Fowler — Practical Test Pyramid",
+     "url": "https://martinfowler.com/articles/practical-test-pyramid.html"
+    },
+    {
+     "titulo": "Martin Fowler — Test Driven Development",
+     "url": "https://martinfowler.com/bliki/TestDrivenDevelopment.html"
+    },
+    {
+     "titulo": "Cucumber — Behaviour-Driven Development",
+     "url": "https://cucumber.io/docs/bdd/"
+    },
+    {
+     "titulo": "Cucumber — Gherkin",
+     "url": "https://cucumber.io/docs/gherkin/"
+    },
+    {
+     "titulo": "Dan North — Introducing BDD",
+     "url": "https://dannorth.net/blog/introducing-bdd/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-80",
+    "bcb2024-ti-81",
+    "fgv-sefmg-2023-auditor-ti-24",
+    "fgv-tcesc-2026-auditor-ti-97",
+    "fgv-sefazam-2022-analista-ti-manha-30",
+    "fgv-sefazam-2022-analista-ti-tarde-11",
+    "fgv-sefazam-2022-analista-ti-tarde-12",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-36",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-44",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-45",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-46",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-42",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-49",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-6",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-40",
+    "fgv-dataprev-2024-ati-desenvolvimento-52",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-70",
+    "fgv-mpsc-2022-analista-ti-77",
+    "fgv-tjdft-2022-analista-sistemas-36",
+    "fgv-trt13-2022-analista-ti-49",
+    "fgv-trt16-2022-analista-ti-57",
+    "fgv-trt16-2022-analista-ti-61",
+    "fgv-tcepe-2025-analista-ti-62",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-65",
+    "fgv-cgesc-2023-auditor-computacao-tarde-3"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 25,
+    "percentualMateria": 0.07
+   }
+  },
+  {
+   "id": "transacoes-distribuidas",
+   "status": "revisado",
+   "resumo": "Como manter dados consistentes quando uma operação de negócio envolve vários serviços ou bancos. Alternativas: **2PC** (consistência forte, bloqueante) e **Saga** (consistência eventual com compensações).",
+   "conteudo": "## Conceitos\n\n- **ACID** (atomicidade, consistência, isolamento, durabilidade) em transação local; em sistemas distribuídos é difícil de manter.\n- **Teorema CAP**: sob **partição de rede**, escolhe-se entre consistência (C) e disponibilidade (A). **BASE** (*basically available, soft state, eventually consistent*) é a contraparte de ACID em muitos NoSQL.\n- **Two-Phase Commit (2PC)**: coordenador pergunta a todos os participantes (*prepare/voto*) e, se todos aceitam, manda *commit* (fase 2); senão, *abort*. Garante atomicidade, mas é **bloqueante**: se o coordenador falha **depois** de os participantes votarem \"sim\", eles ficam num estado incerto, segurando bloqueios. O 2PC também reduz disponibilidade e escalabilidade (bloqueios mantidos durante a coordenação). O **3PC** (*three-phase commit*) foi proposto para reduzir esse bloqueio, mas não é seguro sob partição de rede.\n- **Saga**: sequência de transações **locais**; cada passo publica evento/comando; se um falha, executam-se **transações compensatórias** nos passos anteriores. **Coreografia** (eventos) ou **orquestração** (coordenador). Consistência **eventual**. Existe porque o 2PC não é viável em arquiteturas *database per service*. **Desvantagens** (microservices.io): **sem *rollback* automático** (as compensações precisam ser programadas) e **sem isolamento** (exige contramedidas).\n- **Transactional Outbox**: grava a mudança de estado e a mensagem a publicar **na mesma transação local** do banco; um processo à parte publica as mensagens no *broker* — evita transação distribuída entre banco e broker. Junto com **idempotência** e entrega *at-least-once*, tolera reentregas.",
+   "pontosCobrados": [
+    "**Sem item específico em 2024.** Esperam-se perguntas de comparação 2PC × Saga, papel das compensações e consistência eventual em microsserviços."
+   ],
+   "pegadinhas": [
+    "Saga **não** oferece isolamento ACID completo (há leituras intermediárias).",
+    "Compensação **não** é *rollback* automático do banco: é uma nova transação de negócio."
+   ],
+   "fontes": [
+    {
+     "titulo": "microservices.io — Saga",
+     "url": "https://microservices.io/patterns/data/saga.html"
+    },
+    {
+     "titulo": "Two-phase commit (2PC)",
+     "url": "https://en.wikipedia.org/wiki/Two-phase_commit_protocol"
+    },
+    {
+     "titulo": "Teorema CAP",
+     "url": "https://en.wikipedia.org/wiki/CAP_theorem"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-sefazam-2022-analista-ti-tarde-64",
+    "fgv-tjdft-2022-analista-suporte-ti-29"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.01
+   }
+  },
+  {
+   "id": "uml",
+   "status": "rascunho",
+   "resumo": "A **UML** (*Unified Modeling Language*) é a linguagem gráfica padronizada pelo OMG para especificar, visualizar e documentar sistemas, sobretudo orientados a objetos. A versão vigente é a **UML 2.5.1** (formal/17-12-05, dez/2017). Os **14 diagramas** dividem-se em **estruturais** (o que o sistema é: visão estática) e **comportamentais** (o que faz: visão dinâmica), e estes incluem os **de interação**. A UML é notação, não processo nem metodologia.",
+   "conteudo": "## Conceitos\n\n- **Diagramas estruturais (7)**: **classes**, **objetos**, **componentes**, **implantação** (*deployment*), **pacotes**, **estrutura composta** e **perfil** (*profile*).\n- **Diagramas comportamentais (7)**: **casos de uso**, **atividades**, **máquina de estados**, e os **de interação**: **sequência**, **comunicação** (antigo \"colaboração\" na UML 1.x), **visão geral de interação** e **temporização** (*timing*).\n- **Classes**: classes com atributos e operações, visibilidade (`+` público, `-` privado, `#` protegido, `~` pacote) e relacionamentos:\n  - **Associação** (com multiplicidade `1`, `0..1`, `*`, `1..*`; navegabilidade; papéis).\n  - **Agregação** (losango vazio: todo-parte fraca, a parte existe sem o todo) × **composição** (losango cheio: a parte não existe sem o todo, e o todo controla o ciclo de vida dela).\n  - **Generalização** (seta de triângulo vazio: herança), **realização** (tracejada com triângulo: classe implementa interface), **dependência** (tracejada com seta aberta).\n  - Classe abstrata em itálico ou `{abstract}`; membro estático sublinhado.\n- **Objetos**: instantâneo (*snapshot*) de **instâncias** e seus vínculos (*links*) num momento; é estrutural/estático (nome no formato `objeto:Classe`, sublinhado).\n- **Casos de uso**: **atores** (fora da fronteira), casos de uso (elipses), **fronteira do sistema**; relacionamentos **`<<include>>`** (obrigatório: o base sempre incorpora o incluído), **`<<extend>>`** (opcional/condicional, em pontos de extensão; a seta vai do extensor para o base) e generalização entre atores ou entre casos de uso. Mostra **o que** o sistema faz do ponto de vista dos atores, não **como**.\n- **Sequência**: troca de mensagens ordenada no **tempo** (eixo vertical), com linhas de vida, ativações, mensagens síncronas/assíncronas/retorno e **fragmentos combinados** (`alt`, `opt`, `loop`, `par`, `ref`).\n- **Comunicação**: mesmas interações, com ênfase nos **vínculos** entre objetos; a ordem vem da numeração das mensagens.\n- **Atividades**: fluxo de trabalho/processo (nós de ação, decisão/junção, **fork/join** para paralelismo, raias/partições).\n- **Máquina de estados**: estados de **um** objeto e as transições disparadas por eventos (`evento [guarda] / ação`).\n- **Componentes** (módulos e interfaces fornecidas/requeridas) e **implantação** (nós físicos/ambientes de execução e artefatos implantados).",
+   "pontosCobrados": [
+    "**FGV – TCE-SC 2026 (Auditor TI), q. 93**: validar interações entre atores e sistema e identificar os limites da aplicação → **Diagrama de Casos de Uso** (**C**).",
+    "**FGV – TCE-GO 2024 (Analista TI), q. 67**: diferenças entre diagrama de classes e de objetos na UML 2.5 → questão **anulada** (sem gabarito; justificativa oficial não registrada na base). Provável motivo (a confirmar): nenhuma alternativa estava correta. A melhor candidata (E) chama o diagrama de objetos de foco em \"interações dinâmicas\", mas ele é **estático** (instantâneo de instâncias), e a C diz que ele é \"dinâmico\".",
+    "Espere: escolher o diagrama adequado a um cenário; classificar diagramas em estruturais × comportamentais; `include` × `extend`; agregação × composição; multiplicidades."
+   ],
+   "pegadinhas": [
+    "Diagrama de **objetos** é **estrutural** (estático), embora mostre instâncias. Quem mostra comportamento e interação é sequência, comunicação, atividades, estados.",
+    "Diagramas de **interação** são um subgrupo dos **comportamentais**.",
+    "`<<include>>`: obrigatório, a seta parte do caso base. `<<extend>>`: opcional, a seta parte do caso que estende.",
+    "Composição (losango **cheio**) ≠ agregação (losango **vazio**).",
+    "\"Implementação\" não é nome de diagrama UML 2: o correto é diagrama de **implantação** (*deployment*) ou de **componentes**.",
+    "Diagrama de colaboração da UML 1.x passou a se chamar **comunicação** na UML 2.",
+    "A lista exata dos 14 diagramas e da taxonomia segue o Anexo A da especificação (o site do OMG bloqueia acesso automatizado; conferência no PDF a confirmar)."
+   ],
+   "fontes": [
+    {
+     "titulo": "OMG – UML 2.5.1 (formal/17-12-05)",
+     "url": "https://www.omg.org/spec/UML/2.5.1/"
+    },
+    {
+     "titulo": "OMG – About the UML Specification",
+     "url": "https://www.omg.org/spec/UML/About-UML/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-67",
+    "fgv-tcesc-2026-auditor-ti-93",
+    "fgv-pbh-2023-apg-ciencia-computacao-42",
+    "fgv-alema-2023-analista-sistemas-35",
+    "fgv-mpsc-2022-analista-ti-68",
+    "fgv-tcees-2023-auditor-ti-72",
+    "fgv-tcees-2023-auditor-ti-73"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 7,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "ux-ui",
+   "status": "revisado",
+   "resumo": "**UI (interface)** trata do que o usuário vê e toca; **UX (experiência)** trata de toda a experiência de uso do serviço. UI é parte de UX.",
+   "conteudo": "## Conceitos\n\n- **UI design**: aparência, layout, componentes, cores, tipografia, **interatividade** e \"sensação\" da tela (*look and feel*).\n- **UX design**: segundo a NN/g, abrange **todos os aspectos da interação do usuário com a empresa, seus serviços e produtos**; a interface é só uma parte. Inclui pesquisa com usuários, jornadas, arquitetura de informação, fluxo da interação e acessibilidade.\n- **Usabilidade** é um atributo da **interface** (facilidade de aprender, eficiência, satisfação) — não é sinônimo de UX. Uma UI perfeita não garante boa UX.\n- **Heurísticas de Nielsen**: visibilidade do estado do sistema; correspondência com o mundo real; controle e liberdade; consistência e padrões; prevenção de erros; reconhecimento em vez de memorização; flexibilidade e eficiência de uso; design estético e minimalista; ajudar os usuários a reconhecer, diagnosticar e se recuperar de erros; ajuda e documentação.\n- Ferramentas: *wireframe*, protótipo, teste de usabilidade, *design system*, personas.",
+   "pontosCobrados": [
+    "Item de 2024 apresentou duas demandas — (a) projetar **interatividade, aparência e sensação da tela** e (b) desenvolver a **interação do usuário com o serviço** de forma \"estável\" (termo do enunciado, não da definição da NN/g) — e perguntou a que práticas correspondem. Gabarito: (a) **UI design**, (b) **UX design** (certo)."
+   ],
+   "pegadinhas": [
+    "Trocar UI por UX na associação.",
+    "Tratar UX como sinônimo de \"visual bonito\"."
+   ],
+   "fontes": [
+    {
+     "titulo": "NN/g — 10 Usability Heuristics",
+     "url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    {
+     "titulo": "NN/g — Definição de User Experience",
+     "url": "https://www.nngroup.com/articles/definition-user-experience/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-88",
+    "fgv-sjc-2024-analista-ti-66",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-21",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-68",
+    "fgv-tjdft-2022-analista-sistemas-30",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-55",
+    "fgv-tcees-2023-auditor-ti-74",
+    "fgv-cgesc-2023-auditor-computacao-tarde-1"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 8,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "web-services",
+   "status": "revisado",
+   "resumo": "**Web service** é um serviço acessível pela rede por protocolos padronizados, para integração entre sistemas. Dois estilos clássicos: **SOAP/WSDL** (baseado em contrato XML) e **REST** (recursos sobre HTTP).",
+   "conteudo": "## Conceitos\n\n- **SOAP**: protocolo de mensagens em **XML**: `Envelope` (raiz), `Header` (**opcional**) e `Body` (**obrigatório**); erros vão num elemento `Fault` dentro do `Body`. Independente de transporte (geralmente HTTP, também SMTP). Extensões WS-* (ex.: WS-Security, padrão OASIS). A tipagem forte e o contrato vêm do **WSDL/XML Schema**, não do protocolo SOAP.\n- **WSDL**: descreve o serviço em XML. **WSDL 1.1**: `types`, `message`, `portType`, `binding`, `service/port`. **WSDL 2.0** (Recomendação W3C, 2007): `types`, `interface` (no lugar de `portType`), `binding`, `service` com `endpoint` (no lugar de `port`); **sem `message`**.\n- **UDDI**: diretório/registro de serviços baseado em padrões (OASIS); caiu em desuso (**a confirmar** em fonte primária).\n- **WSIL** (*WS-Inspection Language*, IBM/Microsoft, 2001): documento XML para **inspecionar/descobrir** as descrições de serviços oferecidas por um site, apontando para WSDLs ou entradas UDDI — alternativa descentralizada ao UDDI.\n- **REST**: ver tópico *RESTful e GraphQL*; frequentemente JSON (REST não prescreve formato), leve, cache HTTP.\n- **SOAP × REST**: SOAP — contrato rígido, padrões de segurança/transação, mais verboso; REST — simples, flexível, melhor para APIs públicas e mobile.\n- **Idempotência, versionamento e contratos** (OpenAPI/Swagger para REST).",
+   "pontosCobrados": [
+    "**FGV STN 2024 (Transformação Digital), q. 22**: SOAP = formato de mensagem; WSIL = inspecionar descrições; WSDL = descrever como acessar; UDDI = registro → 1-4-3-2 (B).",
+    "**FGV STN 2024 (Infra), q. 69**: notação XML que descreve o web service, como acessá-lo e suas operações → **WSDL** (C).",
+    "O tópico aparece no edital (item 9) mas **não teve item na prova Cebraspe de 2024**; costuma entrar combinado com REST/SOAP. Foco provável: componentes do SOAP/WSDL e comparação SOAP × REST."
+   ],
+   "pegadinhas": [
+    "Dizer que SOAP só funciona sobre HTTP (pode usar outros transportes).",
+    "Confundir WSDL (descrição do serviço) com SOAP (formato da mensagem) e UDDI (registro)."
+   ],
+   "fontes": [
+    {
+     "titulo": "W3C — SOAP 1.2",
+     "url": "https://www.w3.org/TR/soap12-part1/"
+    },
+    {
+     "titulo": "W3C — WSDL 2.0",
+     "url": "https://www.w3.org/TR/wsdl20/"
+    },
+    {
+     "titulo": "Fielding — REST",
+     "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-22",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-69",
+    "fgv-sefazam-2022-analista-ti-tarde-8",
+    "fgv-sefazam-2022-analista-ti-tarde-9",
+    "fgv-sefazam-2022-analista-ti-tarde-10",
+    "fgv-seplagniteroi-2024-appgg-ti-50",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-8",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-24",
+    "fgv-dataprev-2024-ati-desenvolvimento-42",
+    "fgv-dataprev-2024-ati-desenvolvimento-45",
+    "fgv-alema-2023-analista-sistemas-38",
+    "fgv-alema-2023-analista-sistemas-43",
+    "fgv-mpsc-2022-analista-ti-71",
+    "fgv-mpsc-2022-analista-ti-72",
+    "fgv-mpsc-2022-analista-ti-74",
+    "fgv-mpsc-2022-analista-ti-75",
+    "fgv-mpsc-2022-analista-ti-80",
+    "fgv-tjdft-2022-analista-dados-39",
+    "fgv-tjdft-2022-analista-sistemas-34",
+    "fgv-trt16-2022-analista-ti-75",
+    "fgv-tcepi-2025-auditor-ti-dados-89",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-72"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 22,
+    "percentualMateria": 0.06
+   }
+  }
+ ]
+}

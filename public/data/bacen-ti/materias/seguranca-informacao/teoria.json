@@ -1,0 +1,1030 @@
+{
+ "materia": "seguranca-informacao",
+ "topicos": [
+  {
+   "id": "ataques-vulnerabilidades",
+   "status": "revisado",
+   "resumo": "Ataques exploram vulnerabilidades (falhas de software, configuração ou pessoas) para comprometer CID. A banca cobra a **identificação do ataque pela descrição**: malware (vírus, worm, trojan, ransomware, spyware/keylogger, rootkit, backdoor, bot), ataques de rede (DoS/DDoS, spoofing, sniffing, MitM), engenharia social (phishing) e ataques a aplicações (XSS, SQL injection, CSRF).",
+   "conteudo": "## Conceitos\n\n- **Vírus**: se anexa a arquivo/programa hospedeiro e depende de execução. **Worm**: se propaga sozinho pela rede explorando vulnerabilidades, sem hospedeiro. **Cavalo de Troia**: parece legítimo e executa ação maliciosa oculta. **Backdoor**: acesso remoto oculto. **Rootkit**: esconde a presença do invasor. **Bot/botnet**: máquinas controladas remotamente (C&C), muito usadas em DDoS e spam.\n- **Ransomware**: criptografa (ou exfiltra) dados e cobra resgate. **Spyware/keylogger**: captura dados/teclas. **Adware**: exibe propaganda.\n- **DoS**: esgota recursos de um alvo a partir de uma origem; **DDoS**: a partir de muitas máquinas (botnet). Tipos: volumétrico (UDP flood, amplificação DNS/NTP), protocolo (SYN flood), camada de aplicação (HTTP flood).\n- **Spoofing**: falsificação de identidade/informação (IP, MAC/ARP, DNS, e-mail, caller ID). **Sniffing**: captura e leitura de tráfego (eficaz contra tráfego não cifrado). **MitM**: atacante se interpõe na comunicação (ARP spoofing, falso AP). **DMA attack**: acesso direto à memória via portas de alta velocidade (Thunderbolt/FireWire).\n- **Phishing** (genérico), *spear phishing* (direcionado), *whaling* (alto escalão), *smishing* (SMS), *vishing* (voz), *pharming* (redireciona via DNS envenenado).\n- **XSS**: injeção de script no navegador da vítima via dado não tratado refletido/armazenado no HTML. Tipos: refletido, armazenado (persistente), DOM-based. Prevenção: **codificação/escape de saída** conforme contexto + validação/sanitização de entrada + CSP.\n- **SQL injection**: dados do usuário interpretados como SQL. Prevenção: consultas parametrizadas (*prepared statements*), menor privilégio no BD.\n- **CSRF**: força o navegador autenticado da vítima a enviar requisição indesejada (prevenção: token anti-CSRF, SameSite cookie).\n- **Zero-day**: vulnerabilidade sem correção disponível. **CVE**: identificador público de vulnerabilidade; **CVSS**: pontuação de severidade.\n- **OWASP Top 10:2025**: A01 Broken Access Control; A02 Security Misconfiguration; A03 Software Supply Chain Failures; A04 Cryptographic Failures; A05 Injection (inclui XSS); A06 Insecure Design; A07 Authentication Failures; A08 Software or Data Integrity Failures; A09 Security Logging & Alerting Failures; A10 Mishandling of Exceptional Conditions.",
+   "pontosCobrados": [
+    "**STN 2024 q.11** — spoofing = \"falsificar informações ou identidades, geralmente com intenções fraudulentas\" (**A**). Distratores descrevem DMA attack, ransomware, RAT/bot e sniffing.",
+    "**STN 2024 q.12** — controlar vários servidores para enviar requisições e exaurir um servidor web = **DDoS** (**C**).",
+    "**SEF-MG 2023 q.40** — log com `?mensagem=<script>document.write(\"<iframe ...>\")</script>` refletido no HTML = **Cross-site Scripting (XSS)** (**C**). Distratores: DDoS, SQL injection, MitM, phishing.",
+    "**BCB 2024 (Cebraspe) q.68** — XSS explora falhas na entrada de dados e a prevenção requer sanitização das entradas: **Certo**.",
+    "Padrão FGV: cenário curto → nome do ataque; malware vs. ataque de rede."
+   ],
+   "pegadinhas": [
+    "DDoS é ataque à **disponibilidade**; não é malware (o malware é o bot que o viabiliza).",
+    "Worm não precisa de hospedeiro nem de ação do usuário; vírus precisa.",
+    "Sniffing = escutar; spoofing = falsificar. MitM normalmente combina os dois.",
+    "Na prova \"XSS\" aparece com `<script>` no parâmetro; \"SQL injection\" aparece com `' OR 1=1 --`.",
+    "Na versão 2025 do OWASP, XSS continua dentro de *Injection* (A05) e SSRF foi incorporado a A01."
+   ],
+   "fontes": [
+    {
+     "titulo": "OWASP Top 10:2025",
+     "url": "https://top10.owasp.org/2025/0x00_2025-Introduction"
+    },
+    {
+     "titulo": "OWASP Cross Site Scripting (XSS)",
+     "url": "https://owasp.org/www-community/attacks/xss/"
+    },
+    {
+     "titulo": "NIST CSRC Glossary",
+     "url": "https://csrc.nist.gov/glossary"
+    },
+    {
+     "titulo": "Cartilha de Segurança para Internet (CERT.br)",
+     "url": "https://cartilha.cert.br/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-68",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-11",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-12",
+    "fgv-sefmg-2023-auditor-ti-40",
+    "fgv-sefazam-2022-analista-ti-manha-59",
+    "fgv-sjc-2024-analista-ti-33",
+    "fgv-seplagniteroi-2024-appgg-ti-65",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-73",
+    "fgv-cvm-2024-analista-ti-infra-tarde-8",
+    "fgv-cvm-2024-analista-ti-infra-tarde-9",
+    "fgv-cvm-2024-analista-ti-infra-tarde-14",
+    "fgv-dataprev-2024-ati-seguranca-53",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-56",
+    "fgv-alema-2023-analista-sistemas-47",
+    "fgv-mpsc-2022-analista-ti-79",
+    "fgv-tjdft-2022-analista-seguranca-informacao-36",
+    "fgv-tjdft-2022-analista-seguranca-informacao-37",
+    "fgv-tjdft-2022-analista-seguranca-informacao-38",
+    "fgv-tjdft-2022-analista-seguranca-informacao-39",
+    "fgv-tjdft-2022-analista-seguranca-informacao-40",
+    "fgv-tjdft-2022-analista-seguranca-informacao-41",
+    "fgv-tjdft-2022-analista-seguranca-informacao-42",
+    "fgv-tjdft-2022-analista-seguranca-informacao-43",
+    "fgv-tjdft-2022-analista-seguranca-informacao-44",
+    "fgv-tjdft-2022-analista-seguranca-informacao-55",
+    "fgv-trt13-2022-analista-ti-62",
+    "fgv-tcepe-2025-auditor-ti-47",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-47",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-30",
+    "fgv-cgesc-2023-auditor-computacao-tarde-26",
+    "fgv-cgesc-2023-auditor-computacao-tarde-35"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 31,
+    "percentualMateria": 0.12
+   }
+  },
+  {
+   "id": "continuidade-backup",
+   "status": "revisado",
+   "resumo": "Continuidade de negócios garante que processos críticos continuem (ou sejam retomados) após incidentes/desastres. Baseia-se na **BIA** (análise de impacto no negócio), em métricas (**RPO, RTO, MTPD**), estratégias de recuperação (sites alternativos, redundância) e **backup**. Referências: ISO 22301 (SGCN), NIST SP 800-34, IN GSI 3/2021 (processo obrigatório de gestão de continuidade de negócios em SI na APF).",
+   "conteudo": "## Conceitos\n\n- **RPO** (*Recovery Point Objective*): \"ponto no tempo ao qual os dados devem ser recuperados após uma interrupção\" (NIST) → perda máxima de dados tolerável; determinado pela **frequência de backup/replicação**.\n- **RTO** (*Recovery Time Objective*): tempo máximo para restabelecer o sistema/serviço. **MTPD/MTD**: tempo máximo tolerável de interrupção do processo (RTO ≤ MTD).\n- **BIA**: identifica processos críticos, impactos ao longo do tempo, dependências e define RTO/RPO. Planos: PCN (continuidade), PRD/DRP (recuperação de desastres, foco em TI), PGI/plano de resposta a incidentes, plano de contingência.\n- **Tipos de backup**:\n  - **Completo (full)**: copia **todos** os dados, modificados ou não; restauração mais simples; mais tempo/espaço.\n  - **Incremental**: copia o que mudou desde o **último backup de qualquer tipo**; backup rápido; restauração = último full + **todos** os incrementais.\n  - **Diferencial**: copia o que mudou desde o **último full**; cresce a cada dia; restauração = último full + **último** diferencial.\n  - Outros termos: sintético (full montado a partir de full + incrementais), espelho, *snapshot*, *off-site* (é **local de armazenamento**, não tipo de backup).\n- **Regra 3-2-1**: 3 cópias, 2 mídias diferentes, 1 fora do local (CISA cita 3 cópias e 2 mídias; variantes 3-2-1-1-0 acrescentam cópia imutável/*air-gapped* e verificação sem erros). Backups devem ser **testados** (restauração).\n- **Sites alternativos**: *hot site* (pronto, retoma em horas), *warm site* (parcial), *cold site* (só infraestrutura básica).\n- **Redundância**: RAID (1 espelhamento; 5 paridade distribuída; 6 dupla paridade; 0 não é redundante), *cluster*, fontes redundantes, replicação síncrona (RPO≈0) × assíncrona.\n- **Mídias**: fita magnética (barata, durável, sequencial, comum para arquivo/off-site); HDD (magnético, partes móveis); **SSD** (memória flash em circuitos integrados, sem partes móveis, não precisa de energia contínua para reter dados); mídia óptica (laser).\n- **IN GSI 3/2021**: GCN em SI visa minimizar impactos de falhas/desastres e recuperar perdas de ativos em nível aceitável, baseada nas estratégias para atividades críticas e na avaliação de riscos.",
+   "pontosCobrados": [
+    "**STN 2024 q.6** — cópia de **todos** os dados, modificados ou não = backup **completo**. Nenhuma alternativa diz \"completo/full\" (A diferencial, B híbrido, C incremental, D off-site, E referencial). O caderno oficial traz mesmo \"(E) referencial\" e o gabarito definitivo é **E**: a FGV chamou o backup completo de \"referencial\", porque ele é a referência (base) para os incrementais e diferenciais. \"Referencial\" **não** é nome usual de tipo de backup. Eliminação: diferencial e incremental copiam só o que mudou, *off-site* é local de guarda e \"híbrido\" não se aplica.",
+    "**STN 2024 q.7** — backup diário às 2:00 → RPO de **24 horas** (**E**): o intervalo entre backups é a perda máxima de dados.",
+    "**STN 2024 q.10** — SSD externo \"usa conjuntos de circuitos integrados para armazenar dados por meio de memória flash\" (**C**). Distratores: laser (óptico), partes móveis e meio magnético (HDD), precisar de energia.",
+    "**TCE-SC 2026 q.82** — backup e redundância asseguram **disponibilidade** (acesso oportuno) e **integridade** (exatidão) (**B**)."
+   ],
+   "pegadinhas": [
+    "Incremental: backup rápido, restauração lenta; diferencial: o contrário (relativamente).",
+    "RPO olha para **trás** (dados perdidos); RTO olha para **frente** (tempo parado).",
+    "*Off-site* não é tipo de backup, é onde fica guardado.",
+    "RAID não é backup (replica exclusões e corrupção).",
+    "Backup diário → RPO 24 h independentemente do horário em que roda."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST SP 800-34 Rev. 1 (Contingency Planning Guide)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+    },
+    {
+     "titulo": "NIST Glossary – Recovery Point Objective",
+     "url": "https://csrc.nist.gov/glossary/term/recovery_point_objective"
+    },
+    {
+     "titulo": "CISA – Back up business data (regra 3-2-1)",
+     "url": "https://www.cisa.gov/back-business-data"
+    },
+    {
+     "titulo": "IN GSI/PR nº 3/2021 (consolidada)",
+     "url": "https://www.gov.br/gsi/pt-br/ssic/legislacao/copy_of_IN03_consolidada.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-6",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-7",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-10",
+    "fgv-sefazam-2022-analista-ti-manha-37",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-74",
+    "fgv-cvm-2024-analista-ti-infra-tarde-33",
+    "fgv-alema-2023-analista-suporte-rede-41",
+    "fgv-tjdft-2022-analista-seguranca-informacao-45",
+    "fgv-tjdft-2022-analista-seguranca-informacao-46",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-89",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-27",
+    "fgv-cgesc-2023-auditor-computacao-tarde-26"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 12,
+    "percentualMateria": 0.04
+   }
+  },
+  {
+   "id": "criptografia-certificacao",
+   "status": "revisado",
+   "resumo": "Criptografia provê confidencialidade (cifração), integridade (hash/MAC) e autenticidade/não repúdio (assinatura digital). **Simétrica**: mesma chave (rápida; problema: distribuir a chave). **Assimétrica**: par pública/privada (resolve distribuição; lenta). Na prática usa-se **híbrido** (assimétrica para trocar chave de sessão simétrica, como no TLS). **Certificado digital** (X.509) vincula uma **chave pública** a uma identidade, assinado por uma AC. No Brasil, a **ICP-Brasil** tem o ITI como AC Raiz.",
+   "conteudo": "## Conceitos\n\n- **Simétricos**: DES (bloco 64 bits, chave efetiva 56 bits — inseguro), 3DES, **AES** (bloco 128 bits; chaves 128/192/256), Blowfish, IDEA. **Cifra de fluxo**: RC4 (obsoleto, proibido no TLS), ChaCha20.\n- **Cifra de bloco × fluxo**: bloco processa blocos de tamanho fixo (DES, AES) com modos (ECB — inseguro, CBC, CTR, **GCM** — autenticado); fluxo cifra bit/byte a byte com keystream (RC4, ChaCha20).\n- **Assimétricos**: RSA (fatoração), Diffie-Hellman (acordo de chaves, não cifra nem assina), ECC/ECDH/ECDSA (curvas elípticas, chaves menores), DSA.\n- **Hash**: MD5 e SHA-1 (quebrados para colisão), SHA-2 (SHA-256/512), SHA-3. Propriedades: saída fixa, unidirecional, resistência a colisão, **efeito avalanche** (1 bit alterado muda drasticamente o resumo). **HMAC**: hash com chave → integridade + autenticidade (sem não repúdio).\n- **Assinatura digital**: hash da mensagem cifrado com a **chave privada do emissor**; verificação com a **pública** do emissor → integridade, autenticidade, não repúdio; **não** dá confidencialidade. **Sigilo**: cifra com a **pública do destinatário**.\n- **Certificado X.509**: contém chave pública do titular, identificação, validade, número de série, emissor e assinatura da AC. Revogação: **LCR/CRL** ou **OCSP**.\n- **ICP-Brasil** (MP 2.200-2/2001): **AC Raiz = ITI** (credencia/descredencia, supervisiona e audita os demais entes; emite certificados das ACs de 1º nível); **AC**: emite, renova, revoga certificados e publica LCR; **AR**: \"responsável pela interface entre o usuário e a AC\"; recebe, valida e encaminha solicitações de emissão/revogação e identifica o solicitante (presencial ou videoconferência); **ACT**: emite carimbo do tempo. Tipos de certificado: A1 (software, validade menor) e A3 (token/cartão) — detalhes de validade **a confirmar** no DOC-ICP vigente.\n- **Assinatura eletrônica** (Lei 14.063/2020): simples, avançada e **qualificada** (esta usa certificado ICP-Brasil).\n- **TLS 1.3** (RFC 8446): só cifras AEAD, troca de chaves com sigilo perfeito (ECDHE/DHE), remove RSA estático, RC4, renegociação.",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.85** — I (simétrica usa mesma chave, compartilhada com segurança) **V**; II (certificado vincula \"apenas a chave privada\" à identidade) **F** — vincula a **chave pública**; III (assinatura dá integridade e autenticidade, não confidencialidade) **V** → **C** (I e III).",
+    "**STN 2024 q.14** — DES e RC4 = cifra de **bloco** e cifra de **fluxo** (**B**). Ambos são simétricos (por isso \"simétrica e assimétrica\" está errado).",
+    "**STN 2024 q.16** — AR na ICP-Brasil = \"interface entre o solicitante da emissão ou revogação de certificados e a AC\" (**A**). Distratores: carimbo do tempo (ACT), emitir LCR e fiscalizar ACs (AC/AC Raiz).",
+    "**TCE-SC 2026 q.96** (forense) — alterar 1 bit muda o SHA-256 de forma drástica e imprevisível (efeito avalanche)."
+   ],
+   "pegadinhas": [
+    "Certificado contém a chave **pública**; a privada nunca sai do titular.",
+    "Assinar = chave **privada do remetente**; cifrar para sigilo = chave **pública do destinatário**.",
+    "Diffie-Hellman é acordo de chaves (vulnerável a MitM sem autenticação), não serve para assinar.",
+    "AR **não** emite certificado nem LCR; quem emite é a AC.",
+    "Hash não é criptografia reversível; não \"decifra\"."
+   ],
+   "fontes": [
+    {
+     "titulo": "ITI – ICP-Brasil",
+     "url": "https://www.gov.br/iti/pt-br/assuntos/icp-brasil"
+    },
+    {
+     "titulo": "ITI – Entes da ICP-Brasil",
+     "url": "https://www.gov.br/iti/pt-br/assuntos/icp-brasil/entes-da-icp-brasil"
+    },
+    {
+     "titulo": "NIST CSRC Glossary",
+     "url": "https://csrc.nist.gov/glossary"
+    },
+    {
+     "titulo": "RFC 5280 (X.509 PKI Certificate and CRL Profile)",
+     "url": "https://www.rfc-editor.org/rfc/rfc5280"
+    },
+    {
+     "titulo": "RFC 8446 (TLS 1.3)",
+     "url": "https://www.rfc-editor.org/rfc/rfc8446"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-85",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-14",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-16",
+    "fgv-sefazam-2022-analista-ti-manha-53",
+    "fgv-sefazam-2022-analista-ti-manha-54",
+    "fgv-sefazam-2022-analista-ti-manha-55",
+    "fgv-sjc-2024-analista-ti-32",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-35",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-40",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-41",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-42",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-67",
+    "fgv-seplagniteroi-2024-appgg-ti-48",
+    "fgv-seplagniteroi-2024-appgg-ti-65",
+    "fgv-cvm-2024-analista-ti-infra-tarde-1",
+    "fgv-cvm-2024-analista-ti-infra-tarde-4",
+    "fgv-dataprev-2024-ati-seguranca-49",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-55",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-64",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-65",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-66",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-80",
+    "fgv-alema-2023-analista-suporte-rede-56",
+    "fgv-alema-2023-analista-sistemas-48",
+    "fgv-tjdft-2022-analista-sistemas-55",
+    "fgv-tjdft-2022-analista-sistemas-56",
+    "fgv-tjdft-2022-analista-seguranca-informacao-44",
+    "fgv-tjdft-2022-analista-suporte-ti-34",
+    "fgv-tjdft-2022-analista-suporte-ti-35",
+    "fgv-trt13-2022-analista-ti-63",
+    "fgv-tcepe-2025-auditor-ti-54",
+    "fgv-tcepe-2025-analista-ti-53",
+    "fgv-tcepe-2025-analista-ti-54",
+    "fgv-tcepe-2025-analista-ti-56",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-55",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-56",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-28",
+    "fgv-cgesc-2023-auditor-computacao-tarde-38"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 38,
+    "percentualMateria": 0.14
+   }
+  },
+  {
+   "id": "forense-auditoria-ti",
+   "status": "revisado",
+   "resumo": "Forense computacional = identificar, coletar, preservar, analisar e documentar evidências digitais de modo que tenham validade (inclusive jurídica). Pilares: **ordem de volatilidade**, **cadeia de custódia**, **integridade por hash**, trabalhar sobre **cópias** (imagem bit a bit). Auditoria de TI usa técnicas como análise de logs, revisão de código, análise estática/dinâmica de binários e CAATs.",
+   "conteudo": "## Conceitos\n\n- **Fases (NIST SP 800-86)**: coleta → exame → análise → relatório.\n- **Ordem de volatilidade (RFC 3227)**, do mais para o menos volátil: (1) registradores, cache; (2) **tabela de roteamento, cache ARP, tabela de processos, estatísticas do kernel, memória (RAM)**; (3) sistemas de arquivos temporários; (4) disco; (5) logs/monitoramento remotos; (6) configuração física, topologia de rede; (7) mídias de arquivamento (backups).\n- **RFC 3227 – princípios**: não desligar antes de coletar (desligar destrói dados voláteis; scripts de shutdown podem apagar evidências); coletar antes de analisar; minimizar alterações (inclusive *timestamps* de acesso); usar ferramentas confiáveis em mídia somente leitura; anotar tudo (data/hora, UTC ou local); cópias bit a bit e análise sobre a cópia.\n- **Cadeia de custódia**: documentar onde, quando e por quem a evidência foi encontrada, coletada, manuseada, armazenada e transferida.\n- **Integridade**: calcular hash (SHA-256; MD5/SHA-1 ainda aparecem, mas têm colisões) da imagem original e da cópia; **efeito avalanche** — 1 bit alterado produz hash completamente diferente e imprevisível. *Write blocker* impede escrita na mídia original.\n- **Análise de malware/binário**: **estática** (sem executar: *disassembly* para Assembly, decompilação, strings, assinaturas) × **dinâmica** (executar em *sandbox* e observar comportamento). Engenharia reversa usa *disassemblers*/*debuggers*.\n- **Fuzzing**: entrada malformada/aleatória automatizada para achar falhas. **Pentest** caixa preta (sem conhecimento interno), branca, cinza.\n- **Auditoria de TI**: trilhas de auditoria (logs) protegidas e sincronizadas (NTP); CAATs (técnicas de auditoria assistidas por computador); evidência suficiente, relevante e confiável.",
+   "pontosCobrados": [
+    "**TCE-SC 2026 q.92** — analisar código Assembly de executável sem fonte e **sem executá-lo** = **Disassembly** (**C**). Distratores: análise dinâmica com sandbox (executa), fuzzing, pentest caixa preta, hash MD5.",
+    "**TCE-SC 2026 q.96** — alterar 1 bit de imagem de 1 TB → SHA-256 \"mudará de forma drástica e imprevisível\" (**B**, efeito avalanche). Distratores: hash idêntico por \"compressão\", muda só o último caractere, gera mais rápido, SHA-256 \"restaura o bit\".",
+    "**TCE-SC 2026 q.100** — ordem de volatilidade: capturar primeiro **conteúdo da RAM e tabelas de roteamento** (**B**, conforme RFC 3227). Distratores: logs em SSD, backups em fita, configuração de BIOS/UEFI, cabeamento/topologia física."
+   ],
+   "pegadinhas": [
+    "Desligar a máquina comprometida antes de capturar RAM destrói evidências voláteis.",
+    "Hash não corrige nada; só detecta alteração. Um hash diferente invalida a correspondência com a evidência original.",
+    "Disassembly = estática; sandbox = dinâmica.",
+    "Backups em fita e topologia física estão no **fim** da ordem de volatilidade."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 3227 (Guidelines for Evidence Collection and Archiving)",
+     "url": "https://www.rfc-editor.org/rfc/rfc3227"
+    },
+    {
+     "titulo": "NIST SP 800-86 (Integrating Forensic Techniques into Incident Response)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/86/final"
+    },
+    {
+     "titulo": "NC 21/IN01/DSIC/GSIPR (coleta e preservação de evidências)",
+     "url": "https://www.gov.br/gsi/pt-br/ssic/legislacao/NC21.pdf"
+    },
+    {
+     "titulo": "NIST CSRC Glossary",
+     "url": "https://csrc.nist.gov/glossary"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-92",
+    "fgv-tcesc-2026-auditor-ti-96",
+    "fgv-tcesc-2026-auditor-ti-100",
+    "fgv-tcepe-2025-auditor-ti-47",
+    "fgv-tcepe-2025-analista-ti-45",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-45",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-46",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-47",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-58"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 9,
+    "percentualMateria": 0.03
+   }
+  },
+  {
+   "id": "frameworks-seguranca",
+   "status": "revisado",
+   "resumo": "Frameworks e normas organizam a gestão de segurança: **ISO/IEC 27001** (requisitos do SGSI, certificável) + **27002** (guia de controles) + **27005** (riscos); **NIST CSF 2.0** (6 funções); **CIS Controls v8** (controles técnicos priorizados); **LGPD** (lei de proteção de dados pessoais); COBIT (governança de TI). Ferramentas como **SIEM** dão a visão operacional (correlação de eventos).",
+   "conteudo": "## Conceitos\n\n- **ISO/IEC 27001:2022**: requisitos para estabelecer, implementar, manter e melhorar continuamente um SGSI (ciclo PDCA; cláusulas 4–10: contexto, liderança, planejamento, suporte, operação, avaliação de desempenho, melhoria). **Anexo A** com **93 controles** em **4 temas**: organizacionais (5.1–5.37, 37), pessoas (6.1–6.8, 8), físicos (7.1–7.14, 14), tecnológicos (8.1–8.34, 34). A versão 2013 tinha 114 controles em 14 domínios. Declaração de Aplicabilidade (SoA).\n- Exemplos por tema (27001/27002:2022): **organizacionais** — 5.9 inventário de ativos, 5.11 devolução de ativos, 5.12 classificação, **5.13 rotulagem**, 5.15 controle de acesso, 5.23 nuvem, 5.30 prontidão de TIC para continuidade; **pessoas** — 6.1 seleção, 6.3 conscientização, **6.7 trabalho remoto**; **físicos** — **7.1 perímetros de segurança física**, 7.4 monitoramento físico; **tecnológicos** — 8.5 autenticação segura, 8.7 malware, 8.8 vulnerabilidades técnicas, 8.13 backup, 8.15 logs, **8.20 segurança de redes**, 8.22 segregação de redes, 8.24 criptografia, 8.28 codificação segura. (Títulos exatos em PT a confirmar na NBR.)\n- **27002:2022**: mesmos 93 controles, com **atributos** (tipo de controle, propriedades CID, conceitos de cibersegurança, capacidades operacionais, domínios).\n- **NIST CSF 2.0** (26/02/2024): núcleo com **6 funções** — **Govern (GV)**, Identify (ID), Protect (PR), Detect (DE), Respond (RS), Recover (RC). *Govern* é a novidade em relação ao CSF 1.1 (5 funções) e fica ao centro, apoiando as demais. Também: Perfis (atual/alvo) e Níveis (*Tiers* 1–4).\n- **CIS Controls v8**: 18 controles priorizados por Grupos de Implementação (IG1, IG2, IG3); IG1 = \"higiene cibernética\" básica. A versão 8.1 (jun/2024) alinhou os controles ao NIST CSF 2.0 e acrescentou a função \"Govern\", mantendo os 18 controles.\n- **LGPD**: foco em **dados pessoais** (princípios, bases legais, direitos do titular, ANPD, encarregado/DPO, art. 46 — medidas de segurança).\n- **SIEM**: coleta, normaliza e correlaciona logs/eventos para detecção e resposta; não substitui normas.",
+   "pontosCobrados": [
+    "**STN 2024 q.18** — controle **tecnológico** na 27001:2022 = **segurança de redes** (**B**, controle 8.20). Distratores: trabalho remoto (pessoas, 6.7), devolução de ativos e rotulagem (organizacionais, 5.11/5.13), perímetro físico (físico, 7.1).",
+    "**TCE-GO 2024 q.81** — contribuição combinada: normas ISO/IEC estabelecem requisitos gerais de segurança, **LGPD foca em dados pessoais**, **SIEM dá visão e controle operacionais** (**C**). Erradas: \"só LGPD basta\", \"CIS cobre e ISO complementa dados pessoais\", \"27001/27002 são as únicas baseadas em risco\".",
+    "**BCB 2024 (Cebraspe) q.71** — \"núcleo do CSF 2.0 em torno de três funções (identificar, proteger, detectar)\": **Errado** (são seis)."
+   ],
+   "pegadinhas": [
+    "27001 é certificável (requisitos, \"deve\"); 27002 é guia de boas práticas (\"convém\").",
+    "CSF 2.0 tem **6** funções; se a questão disser 5, está pensando no 1.1.",
+    "Rotulagem de informação e devolução de ativos são **organizacionais**, não tecnológicos; trabalho remoto é de **pessoas**.",
+    "Termos \"absolutos\" (\"apenas\", \"únicas\", \"suficiente\") costumam indicar alternativa errada nessas questões FGV."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST Cybersecurity Framework 2.0 (CSWP 29)",
+     "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+    },
+    {
+     "titulo": "NIST releases CSF 2.0 (fev/2024)",
+     "url": "https://www.nist.gov/news-events/news/2024/02/nist-releases-version-20-landmark-cybersecurity-framework"
+    },
+    {
+     "titulo": "ISO/IEC 27002:2022 – principais mudanças (SGS)",
+     "url": "https://www.sgs.com/en-et/news/2022/07/key-changes-in-iso-iec-27002-2022"
+    },
+    {
+     "titulo": "CIS Critical Security Controls",
+     "url": "https://www.cisecurity.org/controls"
+    },
+    {
+     "titulo": "Lei nº 13.709/2018 (LGPD)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-71",
+    "fgv-tcego-2024-analista-ti-81",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-18",
+    "fgv-sefazam-2022-analista-ti-manha-61",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-68",
+    "fgv-seplagniteroi-2024-appgg-ti-66",
+    "fgv-seplagniteroi-2024-appgg-ti-67",
+    "fgv-pbh-2023-apg-ciencia-computacao-49",
+    "fgv-cvm-2024-analista-ti-infra-tarde-3",
+    "fgv-alema-2023-analista-sistemas-52",
+    "fgv-tjdft-2022-analista-seguranca-informacao-41",
+    "fgv-tcepe-2025-auditor-ti-45",
+    "fgv-tcepe-2025-auditor-ti-46",
+    "fgv-tcepe-2025-analista-ti-47",
+    "fgv-tcepe-2025-analista-ti-48",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-45",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-58",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-71",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-72",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-73",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-74",
+    "fgv-tcees-2023-auditor-ti-76",
+    "fgv-cgesc-2023-auditor-computacao-tarde-36"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 23,
+    "percentualMateria": 0.09
+   }
+  },
+  {
+   "id": "fundamentos-seguranca",
+   "status": "revisado",
+   "resumo": "Segurança da informação = preservar **confidencialidade, integridade e disponibilidade** (tríade CID/CIA), com propriedades complementares (autenticidade, não repúdio/irretratabilidade, responsabilização). A gestão é baseada em **riscos** (ativo × ameaça × vulnerabilidade × impacto) e implementada por controles (administrativos, físicos, técnicos; preventivos, detectivos, corretivos).",
+   "conteudo": "## Conceitos\n\n- **Confidencialidade**: só quem é autorizado acessa (criptografia, controle de acesso, classificação).\n- **Integridade**: a informação mantém seu valor original, sem alteração indevida/não autorizada (hash, assinatura digital, MAC, controle de versão).\n- **Disponibilidade**: acessível quando necessário a quem é autorizado (redundância, backup, anti-DDoS, *clusters*).\n- **Autenticidade**: comprova a origem/identidade do emissor. **Não repúdio**: o autor não pode negar a autoria (assinatura digital com chave privada + certificado).\n- **Ativo**: qualquer coisa de valor para a organização. **Ameaça**: causa potencial de incidente. **Vulnerabilidade**: fraqueza explorável por uma ameaça. **Risco**: efeito da incerteza; tipicamente probabilidade × impacto. **Incidente**: evento que compromete (ou pode comprometer) a segurança.\n- **Princípios de projeto**: menor privilégio, necessidade de conhecer (*need to know*), segregação de funções, defesa em profundidade, *fail-safe defaults*, *zero trust* (\"nunca confie, sempre verifique\").\n- **Hardening**: endurecimento de sistemas — remover serviços/contas/softwares desnecessários, aplicar patches, configurações seguras (benchmarks CIS), reduzir superfície de ataque.\n- **Controles por natureza**: preventivo (firewall, MFA), detectivo (IDS, logs/SIEM), corretivo (restauração de backup), dissuasivo, compensatório.\n- **AAA**: autenticação (quem é), autorização (o que pode), auditoria/accounting (o que fez).\n- **PNSI vigente**: Decreto nº 12.572/2025 (revogou o Decreto 9.637/2018). Art. 2º: a SI abrange dados/ativos/processos, ambiente físico e eletrônico, e pessoal; um dos princípios é o foco na gestão de riscos.",
+   "pontosCobrados": [
+    "**STN 2024 q.1** — integridade = a informação deve \"manter o seu valor original e não pode permitir que a informação tenha sua representação corrompida\" (**A**). Distratores: confidencialidade (acesso só a autorizados), autenticidade (origem comprovada), conformidade (legislação), disponibilidade.",
+    "**STN 2024 q.17** — \"mapeamento de ameaças e aplicação de configurações de segurança para tornar sistemas mais resistentes\" = **hardening** (**B**). Distratores: botnet, hashing, honeypot, wipe.",
+    "**TCE-SC 2026 q.82** — backup/redundância visam acesso oportuno = **disponibilidade** e exatidão = **integridade** (**B**).",
+    "Padrão FGV: definição literal de um pilar com os outros pilares como distratores; termos técnicos com definição curta."
+   ],
+   "pegadinhas": [
+    "Integridade ≠ autenticidade: integridade = não alterado; autenticidade = origem verdadeira.",
+    "Criptografia simétrica sozinha dá confidencialidade, **não** dá não repúdio (a chave é compartilhada).",
+    "Hash garante integridade, não confidencialidade. Assinatura digital garante integridade + autenticidade + não repúdio, **não** confidencialidade.",
+    "Honeypot é isca para atrair/estudar atacante, não é hardening. \"Wipe\" = apagamento seguro/remoto de dados.",
+    "Decreto 9.637/2018 está **revogado** (Decreto 12.572/2025); questões antigas ainda citam o antigo."
+   ],
+   "fontes": [
+    {
+     "titulo": "ISO/IEC 27002:2022 (visão geral, SGS)",
+     "url": "https://www.sgs.com/en-et/news/2022/07/key-changes-in-iso-iec-27002-2022"
+    },
+    {
+     "titulo": "Decreto nº 12.572/2025 (PNSI)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12572.htm"
+    },
+    {
+     "titulo": "NIST CSRC Glossary",
+     "url": "https://csrc.nist.gov/glossary"
+    },
+    {
+     "titulo": "IN GSI/PR nº 1/2020 (consolidada)",
+     "url": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao/copy_of_IN01_consolidada.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-1",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-17",
+    "fgv-tcesc-2026-auditor-ti-82",
+    "fgv-sefazam-2022-analista-ti-manha-48",
+    "fgv-sefazam-2022-analista-ti-manha-58",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-63",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-71",
+    "fgv-cvm-2024-analista-ti-infra-tarde-5",
+    "fgv-dataprev-2024-ati-desenvolvimento-62",
+    "fgv-dataprev-2024-ati-desenvolvimento-64",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-63",
+    "fgv-mpsc-2022-analista-ti-76",
+    "fgv-tjdft-2022-analista-sistemas-57",
+    "fgv-tjdft-2022-analista-seguranca-informacao-51",
+    "fgv-tjdft-2022-analista-suporte-ti-33",
+    "fgv-tcepe-2025-analista-ti-53",
+    "fgv-tcepe-2025-analista-ti-56",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-76",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-46",
+    "fgv-cgesc-2023-auditor-computacao-tarde-34"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 20,
+    "percentualMateria": 0.07
+   }
+  },
+  {
+   "id": "gestao-riscos",
+   "status": "revisado",
+   "resumo": "Gestão de riscos de SI = processo contínuo para **manter os riscos em níveis aceitáveis**: definir contexto → **processo de avaliação de riscos** (identificação, análise, avaliação) → **tratamento** → **aceitação** → com **comunicação/consulta** e **monitoramento/análise crítica** contínuos. Referências: ISO/IEC 27005 (baseada na ISO 31000), NIST SP 800-30, e na APF a IN GSI 3/2021 (que substituiu, na prática, a antiga NC 04/IN01/DSIC/GSIPR).",
+   "conteudo": "## Conceitos\n\n- **Risco** = combinação de probabilidade (likelihood) e consequência (impacto); nasce de ameaça explorando vulnerabilidade de um ativo.\n- **ISO/IEC 27005:2011** (versão cobrada pela FGV): definição do contexto; **processo de avaliação de riscos** = identificação (ativos, ameaças, controles existentes, vulnerabilidades, consequências) + estimativa/análise + avaliação (comparar com critérios); tratamento (opções: **modificação/redução, retenção, evitação, compartilhamento/transferência**); **aceitação** (entrada: plano de tratamento e avaliação do risco residual sujeito à decisão dos gestores; saída: lista de riscos aceitos com justificativa); comunicação e consulta; monitoramento e análise crítica.\n- **ISO/IEC 27005:2022** (atual): realinhada à ISO 31000:2018 e à 27001:2022; introduz abordagens baseadas em **eventos** e em **ativos**; terminologia \"probabilidade (likelihood)\". (Edição ABNT NBR correspondente — a confirmar.)\n- **Risco residual**: o que sobra após o tratamento. **Apetite/tolerância a risco**: quanto a organização aceita.\n- **Análise qualitativa** (escalas alto/médio/baixo, matriz) × **quantitativa** (valores: SLE = valor do ativo × fator de exposição; **ALE = SLE × ARO**).\n- **NC 04/IN01/DSIC/GSIPR** (rev. 01, 15/02/2013) — etapas (reconstruídas a partir das alternativas da STN 2024 q.2; texto integral da NC não consultado — a confirmar): definições preliminares; análise/avaliação dos riscos; plano de tratamento (reduzir, evitar, transferir ou reter, observando custo/benefício); **aceitação do risco** (verificar resultados considerando o plano de tratamento e submeter a nova avaliação se necessário); implementação do plano; monitoramento e análise crítica; melhoria do processo. Convém que a GRSIC esteja **alinhada ao planejamento estratégico** e ao processo maior de gestão de riscos corporativos, se existir. Situação: a IN GSI 3/2021 revogou a Portaria nº 2, de 15/02/2013 (mesma data da NC 04 rev.01) — revogação expressa da NC 04 **a confirmar**.\n- **IN GSI 3/2021** (vigente): gestão de riscos de SI é processo obrigatório; objetivo \"direcionar e controlar o risco de SI, a fim de adequá-lo aos níveis aceitáveis\"; deve estar alinhado ao modelo de gestão de riscos institucional, considerando processos internos, requisitos legais, POSIN, política de gestão de riscos institucional e estrutura do órgão. Documentos: **plano de gestão de riscos**, **relatório de identificação, análise e avaliação** (atualização **anual** e sempre que mudarem fatores de risco) e **relatório de tratamento**. Gestor de SI aprova; agente responsável (servidor efetivo) elabora.",
+   "pontosCobrados": [
+    "**STN 2024 q.2** — NC 04, etapa **Aceitação do Risco** = \"verificar os resultados do processo executado, considerando o plano de tratamento, submetendo-os a nova avaliação se necessário\" (**E**). Distratores: A = análise/avaliação; B = plano de tratamento; C = implementação; D = monitoramento e análise crítica.",
+    "**STN 2024 q.3** — NC 04: convém que a GRSIC \"esteja alinhada ao planejamento estratégico da organização e com o processo maior de gestão de riscos corporativos, se existir\" (**B**).",
+    "**SEF-MG 2023 q.39** (**anulada**) — pedia a **entrada** da atividade de aceitação do risco na ISO 27005:2011. A alternativa que reproduz a norma é \"plano de tratamento do risco e processo de avaliação do risco residual sujeito à decisão dos gestores\" (E). Use a questão para estudar o conteúdo, mas ela não tem gabarito."
+   ],
+   "pegadinhas": [
+    "Aceitação vem **depois** do tratamento; é decisão dos gestores sobre o risco residual.",
+    "\"Transferir\" (seguro, terceirização) não transfere a responsabilidade final pela informação.",
+    "Evitar = eliminar a atividade que gera o risco; reter = aceitar conscientemente.",
+    "FGV ainda cobra as NCs do DSIC mesmo após a reestruturação normativa do GSI (IN 1/2020, IN 3/2021)."
+   ],
+   "fontes": [
+    {
+     "titulo": "ISO/IEC 27005:2022 (página ISO)",
+     "url": "https://www.iso.org/standard/80585.html"
+    },
+    {
+     "titulo": "ISO 31000:2018 (página ISO)",
+     "url": "https://www.iso.org/standard/65694.html"
+    },
+    {
+     "titulo": "IN GSI/PR nº 3/2021 (consolidada)",
+     "url": "https://www.gov.br/gsi/pt-br/ssic/legislacao/copy_of_IN03_consolidada.pdf"
+    },
+    {
+     "titulo": "NIST SP 800-30 Rev. 1 (Guide for Conducting Risk Assessments)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-2",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-3",
+    "fgv-sefmg-2023-auditor-ti-39",
+    "fgv-sefazam-2022-analista-ti-manha-58",
+    "fgv-sjc-2024-analista-ti-69",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-78",
+    "fgv-pbh-2023-apg-ciencia-computacao-50",
+    "fgv-cvm-2024-analista-ti-infra-tarde-11",
+    "fgv-cvm-2024-analista-ti-infra-tarde-66",
+    "fgv-dataprev-2024-ati-seguranca-57",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-68",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-74",
+    "fgv-alema-2023-analista-sistemas-53",
+    "fgv-tjdft-2022-analista-seguranca-informacao-38",
+    "fgv-trt13-2022-analista-ti-44",
+    "fgv-tcepe-2025-auditor-ti-55",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-46",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-57",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-75",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-79",
+    "fgv-tcees-2023-auditor-ti-75",
+    "fgv-cgesc-2023-auditor-computacao-tarde-37"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 22,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "iam-sso-saml-oauth",
+   "status": "revisado",
+   "resumo": "IAM (gestão de identidades e acessos) cobre o **ciclo de vida da identidade** (admissão, mudança, desligamento — *joiner/mover/leaver*), autenticação, autorização, revisão periódica de acessos e auditoria. **SSO** permite um login para vários sistemas via **federação**: **SAML 2.0** (XML, corporativo/web), **OAuth 2.0** (framework de **autorização** delegada) e **OpenID Connect** (camada de **autenticação** sobre OAuth 2.0, com *ID Token* JWT).",
+   "conteudo": "## Conceitos\n\n- **Ciclo de vida**: provisionamento/desprovisionamento automático a partir do RH; diretório central (LDAP/Active Directory, IdP); **recertificação/revisão periódica de acessos**; remoção de contas órfãs. **PAM**: gestão de acessos privilegiados.\n- **Modelos de autorização**: DAC (dono decide), MAC (rótulos/níveis), **RBAC** (por papéis), ABAC (atributos/políticas). Princípios: menor privilégio, segregação de funções.\n- **SAML 2.0** (OASIS, 2005): troca de **asserções** XML (autenticação, atributos, decisão de autorização). Partes: **sujeito/principal (usuário)**, **IdP (provedor de identidade)**, **SP (provedor de serviço)**. Blocos: asserções, protocolos, **bindings** (HTTP Redirect, HTTP POST, Artifact, SOAP) e **perfis** (o mais usado: *Web Browser SSO*, iniciado pelo SP ou pelo IdP). Asserções assinadas digitalmente.\n- **OAuth 2.0** (RFC 6749): \"permite que uma aplicação terceira obtenha **acesso limitado** a um serviço HTTP\". Papéis: **resource owner**, **resource server**, **client**, **authorization server**. Concessões (*grants*) originais: authorization code, implicit, resource owner password credentials, client credentials. Emite *access token* (e *refresh token*); **não define autenticação do usuário**.\n- **RFC 9700 (BCP 240, jan/2025)**: implicit grant **não deve** ser usado; *password grant* **MUST NOT** ser usado; **PKCE** obrigatório para clientes públicos (recomendado para confidenciais), método S256.\n- **OpenID Connect**: adiciona **ID Token** (JWT com `iss`, `sub`, `aud`, `exp`...), *scope* `openid`, endpoint *UserInfo*. Papéis: OpenID Provider (OP) e Relying Party (RP).\n- **Kerberos**: SSO em rede com tickets (KDC = AS + TGS), base do AD. **LDAP**: protocolo de diretório. **RADIUS/TACACS+**: AAA para rede.\n- **JWT**: header.payload.signature (Base64URL); assinado (JWS), não necessariamente cifrado.",
+   "pontosCobrados": [
+    "**SEF-MG 2023 q.38** — credenciais ativas após saída de funcionários → **diretório único de identidades + limpeza e revisão periódica** (**B**). Distratores: 2º fator, validade de senha de 6 meses + autosserviço, certificados X.509, chaves de segurança — nenhum resolve conta órfã.",
+    "**BCB 2024 (Cebraspe) q.65** — \"SAML é o principal padrão de autenticação, sendo o OAuth2 sua implementação\": **Errado** (padrões independentes; OAuth é autorização).",
+    "**BCB 2024 (Cebraspe) q.66** — sujeito, IdP e SP são as partes da autenticação SAML/SSO: **Certo**."
+   ],
+   "pegadinhas": [
+    "OAuth 2.0 = **autorização** (delegação de acesso), não autenticação; quem autentica sobre OAuth é o **OIDC**.",
+    "SAML usa **XML**; OIDC usa **JSON/JWT**.",
+    "SSO aumenta o impacto do comprometimento da credencial única → combinar com MFA.",
+    "Problema de desligamento se resolve com **processo de desprovisionamento e revisão de acessos**, não com política de senha."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 6749 (OAuth 2.0 Authorization Framework)",
+     "url": "https://www.rfc-editor.org/rfc/rfc6749"
+    },
+    {
+     "titulo": "RFC 9700 (BCP 240 – OAuth 2.0 Security Best Current Practice)",
+     "url": "https://www.rfc-editor.org/rfc/rfc9700"
+    },
+    {
+     "titulo": "OASIS SAML V2.0 Technical Overview",
+     "url": "https://docs.oasis-open.org/security/saml/Post2.0/sstc-saml-tech-overview-2.0.html"
+    },
+    {
+     "titulo": "OpenID Connect Core 1.0",
+     "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+    },
+    {
+     "titulo": "NIST SP 800-63-4 (Digital Identity Guidelines)",
+     "url": "https://pages.nist.gov/800-63-4"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-65",
+    "bcb2024-ti-66",
+    "fgv-sefmg-2023-auditor-ti-38",
+    "fgv-sefazam-2022-analista-ti-manha-60",
+    "fgv-seplagniteroi-2024-appgg-ti-49",
+    "fgv-seplagniteroi-2024-appgg-ti-77",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-71",
+    "fgv-cvm-2024-analista-ti-infra-tarde-25",
+    "fgv-cvm-2024-analista-ti-infra-tarde-30",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-80",
+    "fgv-trt13-2022-analista-ti-56",
+    "fgv-tcepi-2025-auditor-ti-dados-95",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-44"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 13,
+    "percentualMateria": 0.05
+   }
+  },
+  {
+   "id": "iso-27001-27002",
+   "status": "rascunho",
+   "resumo": "A **ABNT NBR ISO/IEC 27001** traz os **requisitos** (certificáveis) de um Sistema de Gestão de Segurança da Informação (SGSI): contexto, liderança, planejamento (avaliação e tratamento de riscos), suporte, operação, avaliação de desempenho e melhoria. O **Anexo A** lista os controles de referência. A **27002** é o **guia de implementação** desses controles. Na versão 2022 são **93 controles** em **4 temas**: organizacionais, de pessoas, físicos e tecnológicos.",
+   "conteudo": "## Conceitos\n\n- **Cláusulas 4 a 10 da 27001**: 4 Contexto (questões internas e externas, partes interessadas, **escopo** do SGSI); 5 Liderança (política, papéis); 6 Planejamento (critérios de aceitação de riscos, avaliação de riscos, tratamento, Declaração de Aplicabilidade); 7 Suporte; 8 Operação; 9 Avaliação de desempenho (auditoria interna, análise crítica); 10 Melhoria.\n- **Escopo do SGSI** (4.3): considera as questões internas e externas (4.1), os requisitos das partes interessadas (4.2) e as interfaces e dependências entre atividades.\n- **Avaliação de riscos** (6.1.2): identificar, analisar, **avaliar**, isto é, comparar com os critérios e **priorizar os riscos analisados para tratamento**. Selecionar opções de tratamento e determinar controles já pertencem ao **tratamento** (6.1.3).\n- **Anexo A**: tem caráter de referência. A 27002 orienta a implementação de cada controle (propósito e diretrizes).\n- **Temas 2022**: organizacionais (37), pessoas (8), físicos (14), tecnológicos (34). Exemplos: **trabalho remoto** é controle de **pessoas** (6.7); **mídia de armazenamento** é **físico** (7.10); **preparação e planejamento da gestão de incidentes** (5.24) é organizacional e busca resposta rápida, eficaz, consistente e ordenada, incluindo a comunicação sobre eventos.\n- **Testes de auditoria em sistemas** (8.34 da 27002:2022): acesso preferencialmente **somente leitura**, acordado com a gestão, fora do horário de pico, e os acessos são **monitorados e registrados** (trilha).\n- **Fontes de requisitos de segurança** (27002): avaliação de riscos da organização (alinhada à estratégia e aos objetivos de negócio), requisitos legais, estatutários, regulamentares e contratuais, e princípios e requisitos de negócio para o ciclo de vida da informação.",
+   "pontosCobrados": [
+    "FGV CVM 2024, Analista TI — Infraestrutura (tarde): **q. 2**, o Anexo A orienta sobre controles (D); **q. 6**, na avaliação de riscos se **priorizam os riscos analisados** (A); **q. 7**, auditoria → acessos monitorados e registrados (D); **q. 10**, escopo → questões internas e externas (D).",
+    "FGV MPU 2025, Desenvolvimento de Sistemas, **q. 79**: trabalho remoto e mídia de armazenamento → **pessoal e físico** (A).",
+    "FGV MPU 2025, Suporte e Infraestrutura, **q. 57**: fontes de requisitos → avaliação de riscos + estratégia/objetivos + requisitos legais (A).",
+    "FGV Dataprev 2024, Segurança Cibernética, **q. 56**: propósito da preparação para incidentes → resposta rápida, eficaz, consistente e ordenada (E)."
+   ],
+   "pegadinhas": [
+    "27001 = requisitos (certificação); 27002 = código de prática (não certifica); 27005 = gestão de riscos.",
+    "\"Selecionar opções de tratamento\" e \"obter aceitação dos riscos residuais\" pertencem ao **tratamento** de riscos, não à avaliação.",
+    "A versão 2013 tinha 114 controles em 14 seções; a 2022 tem 93 em 4 temas."
+   ],
+   "fontes": [
+    {
+     "titulo": "ISO/IEC 27001:2022 (página oficial; o acesso automatizado foi bloqueado, a confirmar)",
+     "url": "https://www.iso.org/standard/27001"
+    },
+    {
+     "titulo": "ISO/IEC 27002:2022 (página oficial; o acesso automatizado foi bloqueado, a confirmar)",
+     "url": "https://www.iso.org/standard/75652.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-cvm-2024-analista-ti-infra-tarde-2",
+    "fgv-cvm-2024-analista-ti-infra-tarde-6",
+    "fgv-cvm-2024-analista-ti-infra-tarde-7",
+    "fgv-cvm-2024-analista-ti-infra-tarde-10",
+    "fgv-dataprev-2024-ati-seguranca-56",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-79",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-57"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 7,
+    "percentualMateria": 0.03
+   }
+  },
+  {
+   "id": "mfa",
+   "status": "revisado",
+   "resumo": "**MFA** (autenticação multifator) exige **dois ou mais fatores de categorias diferentes**: algo que você **sabe** (senha, PIN), algo que você **tem** (token, smartphone, cartão, chave FIDO) e algo que você **é** (biometria). Reduz o risco de acesso não autorizado mesmo com senha vazada. **MFA adaptativa/baseada em risco** ajusta a exigência conforme contexto (localização, dispositivo, horário, tentativas).",
+   "conteudo": "## Conceitos\n\n- **Fatores**: conhecimento, posse, inerência. Duas senhas = **um** fator só (não é MFA). NIST: biometria **não** é reconhecida como autenticador isolado; deve ser combinada com autenticador físico.\n- **Autenticadores (NIST 800-63B)**: segredos memorizados, *look-up secrets*, dispositivos fora de banda (*out-of-band*), OTP (HOTP — RFC 4226, por contador; **TOTP** — RFC 6238, por tempo), autenticadores criptográficos (software/hardware; FIDO2/WebAuthn, *passkeys*, smart card/PKI).\n- **AAL (Authenticator Assurance Level)**: **AAL1** — fator único ou MFA; **AAL2** — dois fatores distintos, ao menos um resistente a *replay*; verificador deve oferecer opção resistente a phishing; **AAL3** — autenticador criptográfico com chave privada não exportável, resistência a phishing obrigatória.\n- **Resistência a phishing**: autenticação criptográfica com *channel binding* ou *verifier name binding* (ex.: FIDO2/WebAuthn, PIV). Códigos digitados (OTP, SMS) **não** são resistentes a phishing.\n- **SMS/voz (PSTN)**: autenticador **restrito** no NIST (risco de SIM swap/portabilidade); e-mail **não** deve ser usado como fora de banda.\n- **Senhas (800-63B-4)**: mínimo 15 caracteres se fator único (8 se parte de MFA); aceitar ao menos 64; **proibido** exigir regras de composição e troca periódica sem indício de comprometimento; checar contra lista de senhas vazadas/comuns; permitir gerenciadores de senha.\n- **Ataques a MFA**: *MFA fatigue/push bombing*, SIM swap, phishing com proxy reverso (AitM), roubo de cookie de sessão.\n- **MFA adaptativa**: avalia sinais de risco (geolocalização, IP, dispositivo, número de tentativas, horário) e pede fator extra só quando necessário.",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.86** — MFA = \"minimizar o risco de acesso não autorizado ao exigir múltiplas formas de verificação de identidade\" (**C**). Distratores: RBAC (A, D), logging (B), monitoramento (E) — confundem autenticação com autorização/auditoria.",
+    "**BCB 2024 (Cebraspe) q.69** — MFA adaptativa pode considerar nº de tentativas de login e localização geográfica: **Certo**.",
+    "**BCB 2024 (Cebraspe) q.70** — \"MFA requer variação criptográfica da senha por diferenciação de chave pública\": **Errado** (MFA é combinação de fatores; não exige criptografia de chave pública).",
+    "**SEF-MG 2023 q.38** (IAM) — 2º fator **não** resolve contas ativas de ex-funcionários (distrator)."
+   ],
+   "pegadinhas": [
+    "Senha + pergunta secreta = 1 fator (ambos \"sabe\").",
+    "MFA é autenticação, não autorização (papéis/permissões = RBAC).",
+    "SMS ainda é MFA, mas fraco/restrito; não é resistente a phishing.",
+    "Troca periódica obrigatória de senha **não** é mais recomendada pelo NIST."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST SP 800-63B-4 (Authentication and Authenticator Management)",
+     "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+    },
+    {
+     "titulo": "NIST SP 800-63-4 – publicação final (jul/2025)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/63/4/final"
+    },
+    {
+     "titulo": "RFC 6238 (TOTP)",
+     "url": "https://www.rfc-editor.org/rfc/rfc6238"
+    },
+    {
+     "titulo": "RFC 4226 (HOTP)",
+     "url": "https://www.rfc-editor.org/rfc/rfc4226"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-69",
+    "bcb2024-ti-70",
+    "fgv-tcego-2024-analista-ti-86",
+    "fgv-sjc-2024-analista-ti-60",
+    "fgv-seplagniteroi-2024-appgg-ti-49",
+    "fgv-cvm-2024-analista-ti-infra-tarde-22",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-53"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 7,
+    "percentualMateria": 0.03
+   }
+  },
+  {
+   "id": "politica-normas-gsi",
+   "status": "revisado",
+   "resumo": "A segurança da informação na APF é regida pela **PNSI** (hoje **Decreto 12.572/2025**, que revogou o Decreto 9.637/2018) e por **Instruções Normativas do GSI/PR**. A antiga estrutura (IN 01/DSIC/2008 + Normas Complementares NC 01 a NC 21) foi sendo substituída: a **IN GSI 1/2020** revogou a IN 01/2008 e as **NC 01, 02 e 03**; a **IN GSI 3/2021** trata dos processos (ativos, riscos, continuidade, mudanças, conformidade); a **IN GSI 5/2021** trata de nuvem. Mesmo assim, a FGV (STN 2024) ainda cobrou NCs pelo texto original.",
+   "conteudo": "## Conceitos\n\n- **PNSI – Decreto 12.572/2025** (04/08/2025): SI abrange dados/ativos/processos, ambiente físico e eletrônico e pessoal; 6 princípios (ex.: soberania nacional e priorização dos interesses nacionais; foco na gestão de riscos); instrumentos: Estratégia Nacional de SI, Plano Nacional de SI e normativos do GSI. **PNCiber** (Decreto 11.856/2023) trata de cibersegurança; Estratégia Nacional de Cibersegurança — Decreto 12.573/2025.\n- **IN GSI 1/2020** (estrutura de gestão da SI): órgãos devem ter ao menos **Gestor de SI**, **Comitê de SI** (ou equivalente) e **ETIR**. A **Política de Segurança da Informação (POSIN)** é aprovada pela autoridade máxima, elaborada sob coordenação do Gestor com participação do Comitê, alinhada ao planejamento estratégico; conteúdo mínimo: escopo, conceitos, princípios, diretrizes gerais (tratamento da informação, segurança física, incidentes, ativos, uso de recursos/e-mail/nuvem, controle de acesso, riscos, continuidade, auditoria e conformidade), competências, **penalidades**, política de atualização; **revisão no máximo a cada 4 anos**.\n  - **Comitê de SI** (art. 20): **assessorar a implementação** das ações de SI; **constituir grupos de trabalho**; participar da elaboração e propor alterações à POSIN; deliberar sobre normas internas.\n  - **Gestor de SI** (art. 18–19, redação atualizada por IN 9/2026): servidor efetivo/militar, não deve ser o responsável pela TI (salvo justificativa); coordena iniciativas de SI, estimula capacitação, divulga normas, avalia riscos de tecnologias emergentes, acompanha a ETIR, atua como **2ª linha de defesa**, faz avaliações de conformidade, coopera com o Encarregado (LGPD).\n- **NC 03/IN01/DSIC/GSIPR (2009, revogada pela IN 1/2020)** — POSIC: cobrada assim pela FGV — gestor de SIC com responsabilidade de \"acompanhar as investigações e as avaliações dos danos decorrentes de quebras de segurança\"; institucionalização da POSIC promovendo cultura de SIC por **sensibilização, conscientização, capacitação e especialização**. Prazo máximo de revisão dos instrumentos na NC 03 — **a confirmar** (não é 6 meses).\n- **NC 14/IN01/DSIC/GSIPR** (nuvem): **vedado** tratar em nuvem **informação classificada** (conforme legislação). **IN GSI 5/2021**: requisitos mínimos de SI para nuvem na APF; art. 17 manteve como regra a vedação de informação classificada em nuvem (conforme imprensa especializada; texto a confirmar). **IN GSI 8/2025** (cartilha GSI, out/2025): passa a permitir tratamento de informação classificada nos graus **reservado e secreto** em nuvem **privada ou comunitária** (detalhes a confirmar no texto).\n- **IN GSI 3/2021**: processos obrigatórios — mapeamento de ativos, gestão de riscos, gestão de continuidade de negócios, gestão de mudanças, avaliação de conformidade.\n- **NC 08** (ETIR) e **NC 21** (coleta e preservação de evidências) — ver tópicos tratamento-incidentes e forense.",
+   "pontosCobrados": [
+    "**STN 2024 q.4** — NC 03: gestor de SIC tem a responsabilidade de \"acompanhar as investigações e as avaliações dos danos decorrentes de quebras de segurança\" (**C**). Distratores A (\"assessorar na implementação\") e B (\"constituir grupos de trabalho\") são atribuições do **Comitê** (iguais ao art. 20 da IN 1/2020).",
+    "**STN 2024 q.5** — NC 03: \"promover a cultura de SIC por meio de atividades de sensibilização, conscientização, capacitação e especialização\" (**D**). Erradas: revisão máxima de 6 meses; divulgação exclusiva a terceirizados; caráter só orientativo sem termos de responsabilidade.",
+    "**STN 2024 q.20** — NC 14: vedado tratar em nuvem **informação classificada** (**E**). Dados abertos, informação pessoal (intimidade etc.) e documentos preparatórios sem sigilo não são vedados pela NC."
+   ],
+   "pegadinhas": [
+    "Assessorar e constituir GTs = **Comitê**; coordenar e acompanhar = **Gestor**.",
+    "POSIN (IN 1/2020): revisão em até **4 anos**; deve prever **penalidades** (não é só orientativa).",
+    "Informação **pessoal** ≠ informação **classificada** (LAI: reservada, secreta, ultrassecreta).",
+    "Decreto 9.637/2018 e NC 01–03 estão revogados; confira se a questão pede \"de acordo com a norma X\" (responda pelo texto da norma citada)."
+   ],
+   "fontes": [
+    {
+     "titulo": "IN GSI/PR nº 1/2020 (consolidada)",
+     "url": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao/copy_of_IN01_consolidada.pdf"
+    },
+    {
+     "titulo": "IN GSI/PR nº 3/2021 (consolidada)",
+     "url": "https://www.gov.br/gsi/pt-br/ssic/legislacao/copy_of_IN03_consolidada.pdf"
+    },
+    {
+     "titulo": "Decreto nº 12.572/2025 (PNSI)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12572.htm"
+    },
+    {
+     "titulo": "Decreto nº 11.856/2023 (PNCiber)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11856.htm"
+    },
+    {
+     "titulo": "Cartilha GSI – IN de tratamento de informação classificada em nuvem",
+     "url": "https://www.gov.br/gsi/pt-br/centrais-de-conteudo/apoio/cartilha-de-seguranca-da-informacao-in-trat-info-class-nuvem-1/@@download/file"
+    },
+    {
+     "titulo": "Legislação GSI (portal)",
+     "url": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-4",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-5",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-20",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-68",
+    "fgv-seplagniteroi-2024-appgg-ti-66",
+    "fgv-seplagniteroi-2024-appgg-ti-67",
+    "fgv-pbh-2023-apg-ciencia-computacao-49",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-49",
+    "fgv-alema-2023-analista-sistemas-52",
+    "fgv-mpsc-2022-analista-ti-76",
+    "fgv-tjdft-2022-analista-sistemas-57",
+    "fgv-tjdft-2022-analista-seguranca-informacao-47",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-77",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-78",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-49"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 15,
+    "percentualMateria": 0.06
+   }
+  },
+  {
+   "id": "privacidade-por-padrao",
+   "status": "rascunho",
+   "resumo": "**Privacidade desde a concepção (*privacy by design*)** é incorporar a proteção de dados pessoais à arquitetura de sistemas e processos desde o início, e não acrescentá-la depois. **Privacidade por padrão (*privacy by default*)** é a configuração inicial, sem ação do titular, já ser a mais protetiva: tratar só os dados necessários à finalidade. O análogo em segurança é *secure by design / secure by default*: o produto deve sair \"de fábrica\" seguro. No Brasil, a base legal é a LGPD (art. 46, §2º e art. 49); na Europa, o art. 25 do GDPR.",
+   "conteudo": "## Conceitos\n\n- **LGPD**:\n  - **Art. 46, caput**: os agentes de tratamento devem adotar medidas de segurança técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão.\n  - **Art. 46, §2º**: essas medidas devem ser observadas **desde a fase de concepção do produto ou do serviço até a sua execução** (é o *privacy by design* da LGPD).\n  - **Art. 49**: os sistemas de tratamento devem ser estruturados para atender aos requisitos de segurança, às boas práticas e governança e aos princípios da Lei.\n  - **Princípios do art. 6º** ligados ao tema: finalidade, adequação, **necessidade** (minimização: limitar o tratamento ao mínimo necessário), transparência, **segurança** (VII), **prevenção** (VIII: adotar medidas para prevenir danos), responsabilização e prestação de contas.\n- **GDPR, art. 25**:\n  - *By design*: o controlador adota medidas técnicas e organizacionais (ex.: **pseudonimização**) tanto ao definir os meios de tratamento quanto durante o tratamento, para aplicar princípios como a **minimização**, considerando estado da técnica, custo, natureza/escopo/contexto/finalidade e riscos.\n  - *By default*: por padrão, só são tratados os dados **necessários a cada finalidade**: quantidade coletada, extensão do tratamento, prazo de armazenamento e acessibilidade. Os dados não podem ficar acessíveis a um número indefinido de pessoas sem intervenção do titular.\n  - Certificação aprovada (art. 42) pode ser usada para demonstrar conformidade.\n- **7 princípios fundamentais de Cavoukian** (IPC Ontário, 2009, rev. 2011): (1) **proativo, não reativo**; preventivo, não corretivo; (2) **privacidade como configuração padrão**; (3) privacidade **incorporada ao design**; (4) **funcionalidade total**: soma positiva, não soma zero (privacidade *e* segurança, sem falsa troca); (5) **segurança de ponta a ponta**: proteção durante todo o ciclo de vida dos dados; (6) **visibilidade e transparência**; (7) **respeito pela privacidade do usuário** (centrado no usuário).\n- **Técnicas usuais**: minimização de coleta; anonimização (dado deixa de ser pessoal, segundo a LGPD, art. 12) × **pseudonimização** (continua pessoal, pois é reversível com informação adicional mantida em separado); criptografia em trânsito e em repouso; controle de acesso por menor privilégio; retenção limitada e descarte; *opt-in* em vez de *opt-out*; Relatório de Impacto à Proteção de Dados (RIPD, LGPD art. 5º, XVII e art. 38).\n- **Secure by default (CISA)**: produtos devem ser seguros \"out-of-the-box\", e recursos como **MFA, logging e SSO** devem vir sem custo adicional. A CISA trata a segurança como requisito de negócio a ser considerado na fase de design, com responsabilidade no **nível executivo**. Exemplos clássicos de *secure by default* (eliminar senhas padrão, desabilitar serviços desnecessários): a confirmar no material da CISA.",
+   "pontosCobrados": [
+    "**Não há, na base, questão classificada neste tópico.** O tema está no edital de referência (Segurança da Informação, item 2: \"Privacidade e segurança por padrão\"), e a prova Cebraspe BCB 2024 não teve item sobre ele.",
+    "Questão próxima: **FGV – TCE-GO 2024 (Analista TI), q. 81** (classificada em *frameworks-seguranca*): combinação de ISO 27001/27002, CIS v8, SIEM e LGPD → correta **C**: as normas ISO estabelecem requisitos gerais de segurança, a **LGPD foca na proteção de dados pessoais** e o SIEM dá visão operacional.",
+    "Espere: identificar o dispositivo da LGPD que consagra a segurança desde a concepção (art. 46, §2º); diferenciar *by design* × *by default*; reconhecer minimização/necessidade; anonimização × pseudonimização; princípios de Cavoukian."
+   ],
+   "pegadinhas": [
+    "*By design* (no projeto, durante todo o ciclo) ≠ *by default* (configuração padrão mínima, sem ação do usuário).",
+    "Privacidade por padrão exige que o titular **não precise agir** para ser protegido: *opt-out* (vir marcado para compartilhar) contraria o princípio.",
+    "Princípio 4 de Cavoukian é **soma positiva**: não é preciso sacrificar funcionalidade ou segurança pela privacidade.",
+    "Dado pseudonimizado **continua pessoal**; dado anonimizado (de forma irreversível, com meios razoáveis) sai do escopo da LGPD.",
+    "O §2º do art. 46 fala em \"desde a fase de **concepção** ... até a sua **execução**\", não só no desenvolvimento."
+   ],
+   "fontes": [
+    {
+     "titulo": "Lei nº 13.709/2018 (LGPD)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    {
+     "titulo": "GDPR, art. 25 (Data protection by design and by default)",
+     "url": "https://gdpr-info.eu/art-25-gdpr/"
+    },
+    {
+     "titulo": "Cavoukian – Privacy by Design: The 7 Foundational Principles (IPC Ontario)",
+     "url": "https://www.ipc.on.ca/en/media/1516/download"
+    },
+    {
+     "titulo": "CISA – Secure by Design",
+     "url": "https://www.cisa.gov/securebydesign"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-6",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-24",
+    "fgv-dataprev-2024-ati-seguranca-55",
+    "fgv-tcepe-2025-auditor-ti-57",
+    "fgv-tcepe-2025-analista-ti-57"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 5,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "seguranca-nuvem-conteineres",
+   "status": "rascunho",
+   "resumo": "Segurança em nuvem parte do **modelo de responsabilidade compartilhada**: o provedor protege a infraestrutura **da** nuvem, e o cliente protege o que coloca **na** nuvem (dados, identidades, configurações). Segurança de contêineres cobre o ciclo inteiro: imagem, registro, orquestrador, contêiner em execução e SO do host. As bases são menor privilégio, isolamento, varredura e assinatura de imagens, gestão de segredos e criptografia.",
+   "conteudo": "## Conceitos\n\n- **Responsabilidade compartilhada (AWS)**:\n  - *Security **of** the cloud* (provedor): hardware, software, rede e instalações que executam os serviços (regiões, zonas de disponibilidade, locais de borda).\n  - *Security **in** the cloud* (cliente): varia com o serviço. Em **IaaS** (EC2), o cliente cuida do **SO convidado** (patches), das aplicações e do firewall (*security group*). Em serviços abstraídos (S3, DynamoDB), cuida de **dados, criptografia e permissões IAM**.\n  - Controles **herdados** (físicos/ambientais), **compartilhados** (patching: provedor na infraestrutura, cliente no SO/aplicações) e **específicos do cliente**.\n  - Quanto mais gerenciado o serviço (IaaS → PaaS → SaaS), menos responsabilidade do cliente, mas **dados, contas e acessos são sempre do cliente**.\n- **Riscos típicos em nuvem**: má configuração (bucket público, porta exposta), credenciais vazadas/chaves em código, IAM excessivo, falta de logs e monitoramento, APIs inseguras, dependência do provedor. Controles: IAM com MFA e menor privilégio, criptografia com gestão de chaves (KMS/HSM), segmentação de rede (VPC, *security groups*), logs centralizados, CSPM (*Cloud Security Posture Management*) e CWPP (*Cloud Workload Protection Platform*).\n- **Normas da APF (GSI)**: NC 14/IN01/DSIC/GSIPR **vedava** tratar em nuvem **informação classificada**; IN GSI 5/2021 traz requisitos mínimos de segurança para nuvem na APF. Detalhes e atualizações (IN GSI 8/2025) estão em *politica-normas-gsi*.\n- **NIST SP 800-190 (2017)**: guia de segurança de contêineres de aplicação (Souppaya, Morello, Scarfone). Organiza riscos e contramedidas por componente: imagens, registros, orquestradores, contêineres e SO do host e recomenda, entre outras medidas, SO de host específico para contêineres e agrupar contêineres por finalidade e sensibilidade (estrutura e recomendações a confirmar no PDF).\n- **Docker (documentação de segurança)**:\n  - Isolamento por **namespaces** do kernel (um contêiner não vê nem afeta processos de outro) e limite de recursos por **cgroups** (evita que um contêiner esgote o host, mas não isola dados).\n  - O **daemon** normalmente roda como root: quem controla o daemon tem, na prática, **root no host**. Só usuários confiáveis; a API remota exige TLS.\n  - **Capabilities**: o Docker remove todas e mantém uma lista permitida; boa prática é remover tudo que não for necessário.\n  - **User namespace remap** (root do contêiner mapeado para usuário sem privilégio no host; não vem habilitado por padrão) e **rootless mode** (daemon sem root).\n  - Hardening adicional: AppArmor, SELinux, seccomp. **Docker Content Trust**: só executar imagens **assinadas**.\n- **Kubernetes**:\n  - Fases do ciclo de vida (CNCF): **Develop, Distribute, Deploy, Runtime**. Recomendações: **varrer imagens** por vulnerabilidades, **registro privado**, validar **assinatura/identidade criptográfica** das imagens, isolar por **namespaces** e nós, ResourceQuotas/LimitRanges, autenticação e autorização (**RBAC**), ServiceAccounts para workloads, TLS no tráfego com a API.\n  - **Pod Security Standards**: **Privileged** (sem restrições), **Baseline** (impede escaladas de privilégio conhecidas: proíbe `hostNetwork`/`hostPID`/`hostIPC`, contêiner `privileged`, `hostPath` etc.), **Restricted** (hardening forte, estende o Baseline: rodar como não root, sem escalada de privilégio, *drop* de capabilities). Aplicados por namespace pelo **Pod Security Admission** nos modos `enforce` (rejeita), `audit` (registra) e `warn` (avisa).\n  - **Secrets**: por padrão ficam **sem criptografia no etcd**; quem tem acesso à API ou ao etcd lê/altera; quem cria Pods num namespace lê os Secrets dele. Mínimo recomendado: **encryption at rest**, **RBAC de menor privilégio**, restringir acesso a contêineres específicos, considerar cofres externos. Base64 é **codificação, não criptografia**.\n  - **NetworkPolicy**: controle declarativo do tráfego entre Pods (padrão: tudo liberado até haver política).\n- **Boas práticas de imagem**: imagens mínimas/oficiais e com *tag* fixa ou *digest*; não rodar como root; sem segredos na imagem; varredura no pipeline (DevSecOps); sistema de arquivos somente leitura; atualizar e reconstruir em vez de \"corrigir\" contêiner em execução (imutabilidade).",
+   "pontosCobrados": [
+    "**Não há, na base, questão classificada neste tópico.** O tema está no edital de referência (Segurança da Informação, item 10).",
+    "Relacionada (classificada em *politica-normas-gsi*): **FGV – STN 2024 (Operação de Infraestrutura), q. 20**: pela NC 14/IN01/DSIC/GSIPR, é vedado tratar em nuvem **informação classificada** → **E**.",
+    "Relacionadas (classificadas em *arquiteturas*): **Cebraspe – BCB 2024, item 86**: no FaaS, a lógica roda orientada a eventos em contêineres *stateless* totalmente gerenciados pelo provedor → **Certo**. **Item 84**: no *serverless* o BCB não gerencia servidores → **Certo**.",
+    "Relacionada (classificada em *docker-kubernetes*): **Cebraspe – BCB 2024, item 99**: Kubernetes opera sem Docker, com CRI-O e containerd → **Certo**.",
+    "Espere: divisão de responsabilidades por modelo de serviço; riscos de configuração; segredos no Kubernetes; privilégios do daemon Docker; varredura/assinatura de imagens."
+   ],
+   "pegadinhas": [
+    "O provedor **nunca** assume a responsabilidade pelos dados e pelos acessos do cliente, nem em SaaS.",
+    "Em IaaS, patch do **SO convidado** é do cliente; do hipervisor e do hardware, do provedor.",
+    "Secret do Kubernetes não é cifrado por padrão; base64 não protege.",
+    "Contêiner **não** é fronteira de segurança tão forte quanto VM: compartilha o kernel do host.",
+    "Acesso ao socket/daemon do Docker equivale a root no host. Contêiner `--privileged` anula boa parte do isolamento.",
+    "cgroups limitam **recursos**; namespaces **isolam** visão de processos/rede/sistema de arquivos."
+   ],
+   "fontes": [
+    {
+     "titulo": "AWS – Shared Responsibility Model",
+     "url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+    },
+    {
+     "titulo": "NIST SP 800-190 – Application Container Security Guide",
+     "url": "https://csrc.nist.gov/pubs/sp/800/190/final"
+    },
+    {
+     "titulo": "Docker – Docker Engine security",
+     "url": "https://docs.docker.com/engine/security/"
+    },
+    {
+     "titulo": "Kubernetes – Cloud Native Security and Kubernetes",
+     "url": "https://kubernetes.io/docs/concepts/security/cloud-native-security/"
+    },
+    {
+     "titulo": "Kubernetes – Pod Security Standards",
+     "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/"
+    },
+    {
+     "titulo": "Kubernetes – Secrets",
+     "url": "https://kubernetes.io/docs/concepts/configuration/secret/"
+    },
+    {
+     "titulo": "IN GSI/PR nº 1/2020 e normas GSI (portal)",
+     "url": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-sefazam-2022-analista-ti-tarde-70",
+    "fgv-dataprev-2024-ati-seguranca-69",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-51"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 3,
+    "percentualMateria": 0.01
+   }
+  },
+  {
+   "id": "seguranca-redes",
+   "status": "revisado",
+   "resumo": "Segurança de redes combina **criptografia em camadas** (IPsec na rede, TLS no transporte/aplicação, WPA2/WPA3 no enlace sem fio), **controle de perímetro e segmentação** (firewall, DMZ, VLAN, NAC) e **detecção/prevenção** (IDS/IPS). A FGV cobra IPsec (AH × ESP, transporte × túnel), VPN/TLS, IDS × IPS e segurança Wi-Fi.",
+   "conteudo": "## Conceitos\n\n- **IPsec** (RFC 4301): segurança na camada de rede, para **IPv4 e IPv6**. Implementações **MUST** suportar ESP e **MAY** suportar AH.\n  - **AH** (protocolo IP 51): integridade, autenticação da origem e anti-replay; **sem confidencialidade**; autentica também partes imutáveis do cabeçalho IP (incompatível com NAT).\n  - **ESP** (protocolo IP 50): **confidencialidade** + integridade/autenticação/anti-replay.\n  - **Modo transporte**: protege o *payload* (camada superior); cabeçalho IP original mantido (host a host). **Modo túnel**: encapsula **o pacote IP inteiro** em novo cabeçalho (gateway a gateway, VPN site a site).\n  - **SA** (associação de segurança, unidirecional; identificada por SPI), **SPD** (políticas: descartar/ignorar/proteger), **SAD**; chaves via **IKEv2**.\n  - No IPv6, AH e ESP são **cabeçalhos de extensão** (RFC 8200); no IPv4 são identificados pelo campo *Protocol*. IPsec deixou de ser obrigatório em todo nó IPv6 (RFC 6434/8504 → \"SHOULD\").\n- **VPN**: túnel cifrado sobre rede pública. Tipos: IPsec (site a site/acesso remoto), **SSL/TLS VPN** (via navegador ou cliente; ex.: OpenVPN), WireGuard. SSL está obsoleto; o protocolo atual é **TLS**.\n- **TLS**: handshake negocia versão, cifras e chaves; autentica servidor por certificado. **Renegociação segura** (RFC 5746) permite renegociar parâmetros numa conexão existente sem encerrá-la; o **TLS 1.3 proíbe renegociação** (usa KeyUpdate/post-handshake auth).\n- **IDS** (detecta e alerta; passivo) × **IPS** (em linha, bloqueia ativamente). NIDS/HIDS; detecção por **assinatura** (conhecidos) × **anomalia** (comportamento; mais falsos positivos). IDS pode (e costuma) ser posicionado na **DMZ**.\n- **DMZ**: sub-rede entre Internet e rede interna com servidores públicos. **NAC** (ex.: 802.1X): verifica dispositivo/usuário antes de dar acesso (postura, patches) → contribui para gestão de vulnerabilidades.\n- **Wi-Fi**: WEP (RC4, quebrado) → WPA (TKIP, transitório) → **WPA2** (AES-CCMP) → **WPA3** (SAE no lugar de PSK, proteção de quadros de gerência). Modos **Personal** (PSK/SAE) e **Enterprise** (**802.1X + EAP** com servidor RADIUS; EAP-TLS, PEAP).\n- **Outros**: SSH (22), HTTPS (443), DNSSEC (autenticidade/integridade do DNS, não confidencialidade), segmentação por VLAN, *port security*, proteção contra ARP spoofing (DAI).",
+   "pontosCobrados": [
+    "**TCE-GO 2024 q.79** (V/F) — (F) \"túnel não protege o cabeçalho IP e transporte protege o pacote inteiro\" — invertido; (F) \"ESP só autentica e AH dá privacidade\" — invertido; (V) suporta IPv4 e IPv6 e só no IPv6 ESP/AH são cabeçalhos de extensão → **F–F–V** (**D**).",
+    "**TCE-GO 2024 q.82** — I (VPN e VPN-SSL criam conexões seguras; VPN-SSL usa SSL) **V**; II (SSL exclusivo para web, não funciona com VPN) **F**; III (renegociação segura no TLS ajusta parâmetros sem encerrar a conexão) **V** → **C**.",
+    "**TCE-GO 2024 q.83** — \"IDS monitora e alerta; IPS atua ativamente para bloquear\" (**E**). Erradas: mesma função; IDS não funciona em DMZ; NAC não contribui para gestão de vulnerabilidades.",
+    "**TCE-GO 2024 q.84** — Wi-Fi seguro: **WPA2 + EAP** (802.1X) (**C**). Erradas: só EAP \"pela antiguidade\", WPA2 com WEP, WPA para velocidade, conexões anônimas."
+   ],
+   "pegadinhas": [
+    "AH **não cifra**; ESP cifra. Túnel protege o pacote **inteiro**; transporte, só o payload.",
+    "EAP não é cifra; é framework de **autenticação** usado com 802.1X.",
+    "WEP e WPA/TKIP são inseguros; WPA3 é o atual.",
+    "\"SSL VPN\" é nome comercial; na prática usa TLS."
+   ],
+   "fontes": [
+    {
+     "titulo": "RFC 4301 (Security Architecture for IP)",
+     "url": "https://www.rfc-editor.org/rfc/rfc4301"
+    },
+    {
+     "titulo": "RFC 4302 (AH)",
+     "url": "https://www.rfc-editor.org/rfc/rfc4302"
+    },
+    {
+     "titulo": "RFC 4303 (ESP)",
+     "url": "https://www.rfc-editor.org/rfc/rfc4303"
+    },
+    {
+     "titulo": "RFC 8200 (IPv6)",
+     "url": "https://www.rfc-editor.org/rfc/rfc8200"
+    },
+    {
+     "titulo": "RFC 5746 (TLS Renegotiation Indication Extension)",
+     "url": "https://www.rfc-editor.org/rfc/rfc5746"
+    },
+    {
+     "titulo": "RFC 8446 (TLS 1.3)",
+     "url": "https://www.rfc-editor.org/rfc/rfc8446"
+    },
+    {
+     "titulo": "NIST SP 800-94 (Guide to IDPS)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/94/final"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-79",
+    "fgv-tcego-2024-analista-ti-82",
+    "fgv-tcego-2024-analista-ti-83",
+    "fgv-tcego-2024-analista-ti-84",
+    "fgv-seplagniteroi-2024-appgg-ti-74",
+    "fgv-cvm-2024-analista-ti-infra-tarde-38",
+    "fgv-dataprev-2024-ati-seguranca-48",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-77",
+    "fgv-alema-2023-analista-suporte-rede-56",
+    "fgv-alema-2023-analista-sistemas-46",
+    "fgv-tjdft-2022-analista-seguranca-informacao-33",
+    "fgv-tcepe-2025-auditor-ti-56",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-66",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-67",
+    "fgv-tcepi-2025-auditor-ti-dados-95",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-30",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-31",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-44"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 18,
+    "percentualMateria": 0.07
+   }
+  },
+  {
+   "id": "seguranca-web",
+   "status": "revisado",
+   "resumo": "Segurança de aplicações web trata de falhas como controle de acesso quebrado, injeção (SQL, comandos, XSS), falhas criptográficas e de autenticação, configuração insegura e cadeia de suprimentos. Referência central: **OWASP** (Top 10, ASVS, WSTG, Cheat Sheets). Testes: **SAST** (estático, código), **DAST** (dinâmico, aplicação rodando), **IAST**, **fuzzing**, pentest; proteção em produção: **WAF**.",
+   "conteudo": "## Conceitos\n\n- **OWASP Top 10:2025**: A01 Broken Access Control; A02 Security Misconfiguration; A03 Software Supply Chain Failures; A04 Cryptographic Failures; A05 Injection; A06 Insecure Design; A07 Authentication Failures; A08 Software or Data Integrity Failures; A09 Security Logging & Alerting Failures; A10 Mishandling of Exceptional Conditions. (Top 10:2021: A01 Broken Access Control, A02 Cryptographic Failures, A03 Injection, ..., A10 SSRF.)\n- **Injeção (SQLi, OS command, LDAP)**: prevenir com consultas parametrizadas, APIs seguras, validação por lista de permissão, menor privilégio.\n- **XSS**: refletido, armazenado, DOM; prevenir com **codificação de saída contextual**, sanitização de HTML, **CSP**, cookies `HttpOnly`.\n- **CSRF**: token sincronizador, cookie `SameSite`, verificação de origem. **SSRF**: servidor induzido a fazer requisições internas (validar/whitelist de destinos).\n- **IDOR / controle de acesso**: checar autorização no servidor a cada requisição; negar por padrão.\n- **Sessão**: IDs aleatórios, regenerar no login, expiração, cookies `Secure`/`HttpOnly`/`SameSite`.\n- **Cabeçalhos de segurança**: `Strict-Transport-Security` (HSTS, força HTTPS), `Content-Security-Policy`, `X-Content-Type-Options: nosniff`, `X-Frame-Options`/`frame-ancestors` (anti-clickjacking).\n- **Fuzzing (OWASP)**: técnica de teste (geralmente caixa preta) que injeta de forma **automatizada** grande volume de dados **malformados/semimalformados ou aleatórios** para encontrar falhas de implementação (crashes, erros, exceções). Tipos: baseado em mutação × geração; *dumb* × *smart*.\n- **WAF**: filtra HTTP na camada 7 (regras como OWASP CRS); complementa, não substitui código seguro.\n- **Supply chain**: SCA/SBOM, dependências atualizadas, integridade de pacotes e pipelines (A03 e A08).",
+   "pontosCobrados": [
+    "**BCB 2024 (Cebraspe) q.67** — \"Fuzzing é teste que insere **poucos** dados **não aleatórios** esperando erro 500\": **Errado** (fuzzing usa **muitos** dados malformados/aleatórios, automatizados; qualquer falha/comportamento anômalo interessa).",
+    "**BCB 2024 q.68** e **SEF-MG 2023 q.40** (ver ataques-vulnerabilidades): XSS e sua prevenção por tratamento de entrada/saída.",
+    "Nenhuma questão FGV específica deste tópico na base; espere Top 10, XSS × CSRF × SQLi, cabeçalhos e SAST × DAST."
+   ],
+   "pegadinhas": [
+    "XSS ataca o **usuário/navegador**; SQLi ataca o **banco de dados**; CSRF abusa da sessão **autenticada** da vítima.",
+    "HTTPS não impede XSS nem SQLi.",
+    "WAF não corrige a vulnerabilidade; só mitiga.",
+    "SAST não precisa executar a aplicação; DAST não precisa do código-fonte.",
+    "Lista oficial mudou em 2025 (supply chain entrou em A03; SSRF absorvido em A01; nova A10 sobre tratamento de exceções)."
+   ],
+   "fontes": [
+    {
+     "titulo": "OWASP Top 10:2025",
+     "url": "https://top10.owasp.org/2025/0x00_2025-Introduction"
+    },
+    {
+     "titulo": "OWASP – Fuzzing",
+     "url": "https://owasp.org/www-community/Fuzzing"
+    },
+    {
+     "titulo": "OWASP Cheat Sheet Series",
+     "url": "https://cheatsheetseries.owasp.org/"
+    },
+    {
+     "titulo": "OWASP Web Security Testing Guide",
+     "url": "https://owasp.org/www-project-web-security-testing-guide/"
+    },
+    {
+     "titulo": "RFC 6797 (HSTS)",
+     "url": "https://www.rfc-editor.org/rfc/rfc6797"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-67",
+    "fgv-sefazam-2022-analista-ti-manha-56",
+    "fgv-sefazam-2022-analista-ti-manha-57",
+    "fgv-sefazam-2022-analista-ti-manha-59",
+    "fgv-sefazam-2022-analista-ti-manha-62",
+    "fgv-sjc-2024-analista-ti-56",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-39",
+    "fgv-dataprev-2024-ati-desenvolvimento-63",
+    "fgv-tjdft-2022-analista-sistemas-29",
+    "fgv-tjdft-2022-analista-seguranca-informacao-42",
+    "fgv-tjdft-2022-analista-seguranca-informacao-52",
+    "fgv-trt13-2022-analista-ti-42",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-48"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 13,
+    "percentualMateria": 0.05
+   }
+  },
+  {
+   "id": "solucoes-seguranca",
+   "status": "revisado",
+   "resumo": "Soluções de segurança: **firewall** (filtro de pacotes, *stateful*, proxy/aplicação, NGFW), **IDS/IPS**, **WAF**, **proxy**, **antimalware/EDR/XDR**, **SIEM/SOAR**, **DLP**, **VPN**, **NAC**, **honeypot**, **sandbox**, **PAM**. No Linux, o firewall clássico é o **iptables** (netfilter); sucessor: nftables.",
+   "conteudo": "## Conceitos\n\n- **Firewall de filtragem de pacotes** (estático/stateless): decide por IP, porta, protocolo, interface. **Stateful**: acompanha estado das conexões. **Proxy/gateway de aplicação**: intermedia na camada 7. **NGFW**: inspeção profunda, identificação de aplicação, IPS integrado.\n- **iptables** — tabelas: **filter** (padrão; cadeias INPUT, FORWARD, OUTPUT), nat (PREROUTING, INPUT, OUTPUT, POSTROUTING), mangle, raw, security.\n  - Comandos: `-A` acrescenta no **fim** da cadeia; `-I` insere (sem número, no **início**); `-D` apaga regra; `-F` limpa regras; `-N` cria cadeia de usuário; `-X` apaga cadeia de usuário vazia; `-P` política padrão (ACCEPT/DROP).\n  - Correspondências: `-p` protocolo, `-s` origem, `-d` destino, `-i` interface de entrada, `--dport`/`--sport` (extensões tcp/udp).\n  - Alvos: **ACCEPT**, **DROP** (descarta silenciosamente), **REJECT** (descarta e responde com erro; extensão), RETURN, LOG.\n  - Bloquear SSH de qualquer origem: `iptables -I INPUT -p tcp --dport 22 -j DROP`. Primeira regra que casa vence → ordem importa.\n- **IDS × IPS**: IDS detecta/alerta (fora de linha); IPS bloqueia (em linha). Assinatura × anomalia.\n- **WAF**: protege aplicações web (XSS, SQLi) na camada 7. **Proxy reverso**: frente aos servidores; **forward proxy**: saída dos usuários (filtro de conteúdo/URL).\n- **SIEM**: coleta, correlação e alertas sobre logs; **SOAR**: orquestração/automação da resposta.\n- **EDR/XDR**: detecção e resposta em endpoints (e em múltiplas camadas); antivírus tradicional = assinaturas.\n- **DLP**: impede vazamento de dados (em uso, em trânsito, em repouso). **CASB**: controle de uso de nuvem.\n- **Honeypot/honeynet**: isca para atrair e estudar atacantes. **Sandbox**: execução isolada de arquivos suspeitos.\n- **UTM**: appliance que agrega firewall, IPS, antivírus, filtro web, VPN.",
+   "pontosCobrados": [
+    "**STN 2024 q.15** — bloquear SSH (porta 22) para qualquer IP: `iptables -I INPUT -p tcp --dport 22 -j DROP` (**D**). Erradas: A (ICMP com \"IP\" 0.0.0.22), B (`-D OUTPUT ... ACCEPT` apaga regra de saída), C (ACCEPT de uma rede), E (`-X` apaga cadeia, não adiciona regra; e OUTPUT é saída).",
+    "**TCE-GO 2024 q.83** (seguranca-redes) — IDS alerta × IPS bloqueia."
+   ],
+   "pegadinhas": [
+    "Tráfego **entrando** no servidor = cadeia **INPUT**; saindo dele = OUTPUT; roteado através = FORWARD.",
+    "Sem `-s`, a regra vale para **qualquer** origem.",
+    "`-I` (início) tem precedência sobre regras existentes; `-A` pode ficar depois de um ACCEPT e não ter efeito.",
+    "SSH usa **TCP** 22, não ICMP/UDP.",
+    "DROP não avisa o cliente; REJECT envia ICMP/TCP RST."
+   ],
+   "fontes": [
+    {
+     "titulo": "iptables(8) man page",
+     "url": "https://ipset.netfilter.org/iptables.man.html"
+    },
+    {
+     "titulo": "iptables-extensions(8) man page",
+     "url": "https://ipset.netfilter.org/iptables-extensions.man.html"
+    },
+    {
+     "titulo": "NIST SP 800-41 Rev. 1 (Guidelines on Firewalls)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+    },
+    {
+     "titulo": "NIST SP 800-94 (Guide to IDPS)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/94/final"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-15",
+    "fgv-sjc-2024-analista-ti-34",
+    "fgv-seplagniteroi-2024-appgg-ti-76",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-72",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-75",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-76",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-79",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-80",
+    "fgv-cvm-2024-analista-ti-infra-tarde-12",
+    "fgv-cvm-2024-analista-ti-infra-tarde-13",
+    "fgv-cvm-2024-analista-ti-infra-tarde-19",
+    "fgv-cvm-2024-analista-ti-infra-tarde-20",
+    "fgv-cvm-2024-analista-ti-infra-tarde-21",
+    "fgv-cvm-2024-analista-ti-infra-tarde-46",
+    "fgv-cvm-2024-analista-ti-infra-tarde-47",
+    "fgv-dataprev-2024-ati-seguranca-51",
+    "fgv-dataprev-2024-ati-seguranca-52",
+    "fgv-tjdft-2022-analista-seguranca-informacao-49",
+    "fgv-tjdft-2022-analista-suporte-ti-44",
+    "fgv-trt16-2022-analista-ti-69",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-67",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-45",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-47",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-48",
+    "fgv-cgesc-2023-auditor-computacao-tarde-35"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 25,
+    "percentualMateria": 0.09
+   }
+  },
+  {
+   "id": "tratamento-incidentes",
+   "status": "revisado",
+   "resumo": "Tratamento de incidentes = detectar, analisar, conter, erradicar, recuperar e aprender com incidentes de segurança. Ciclo clássico (NIST SP 800-61r2): **Preparação → Detecção e Análise → Contenção, Erradicação e Recuperação → Atividades Pós-Incidente**. A **r3 (2025)** reorganiza a resposta em torno das 6 funções do **NIST CSF 2.0**. Na APF, cada órgão que administra sua rede deve ter **ETIR** (IN GSI 1/2020), coordenada pelo **CTIR Gov**; a NC 08 traz diretrizes de gestão de ETIR.",
+   "conteudo": "## Conceitos\n\n- **Evento** × **incidente**: evento é qualquer ocorrência observável; incidente é evento adverso que viola/ameaça políticas de segurança.\n- **NIST 800-61r2** (4 fases): preparação (equipe, ferramentas, playbooks); detecção e análise (precursores × indicadores, triagem, priorização por impacto); contenção (curto/longo prazo, preservar evidências), erradicação, recuperação; pós-incidente (lições aprendidas, relatório).\n- **NIST 800-61r3** (abr/2025): \"CSF 2.0 Community Profile\"; Govern, Identify e Protect como preparação; **Detect, Respond, Recover** no topo do ciclo de resposta; substitui a r2.\n- **ISO/IEC 27035**: gestão de incidentes (planejar e preparar, detectar e reportar, avaliar e decidir, responder, lições aprendidas).\n- **ETIR** (IN GSI 1/2020, art. 22): obrigatória para órgãos que administram sua infraestrutura de rede; documento de constituição define atribuições e escopo; preferencialmente servidores efetivos; segue padrões do **CTIR Gov**, a quem comunica incidentes.\n- **NC 08/IN01/DSIC/GSIPR** (24/08/2010, item 7.2): além do **tratamento de incidentes**, a ETIR **poderá** oferecer: tratamento de artefatos maliciosos; **tratamento de vulnerabilidades** (o item 7.3.2 o descreve como recebimento de informações sobre vulnerabilidades \"quer sejam em hardware ou software\"); emissão de alertas e advertências; anúncios; prospecção/monitoração de novas tecnologias; avaliação de segurança; desenvolvimento de ferramentas de segurança; detecção de intrusão; disseminação de informações de segurança. Serviços oferecidos gradualmente conforme maturidade.\n- **Modelos de ETIR** (NC 05/IN01/DSIC/GSIPR, item 7): Modelo 1 — utilizando a equipe de TI (sem grupo dedicado, atuação em regra reativa); Modelo 2 — centralizado; Modelo 3 — descentralizado; Modelo 4 — combinado ou misto. Em qualquer modelo, designa-se um **Agente Responsável**, que faz a interface com o CTIR Gov.\n- **Mitigação de DDoS**: serviço anti-DDoS/*scrubbing* no provedor ou nuvem (CDN), *rate limiting*/filtros no firewall, *blackholing*/RTBH, superdimensionamento, plano de resposta com o ISP.",
+   "pontosCobrados": [
+    "**STN 2024 q.9** — NC 08: além do tratamento de incidentes, a ETIR poderá oferecer **tratamento de vulnerabilidades em hardware ou software** (**A**). Distratores: automação de processos de negócio, outsourcing, desenvolvimento de software \"de qualquer natureza\", administração de sistemas/BD.",
+    "**SEF-MG 2023 q.41** — plano contra DDoS: **serviço de proteção contra ataques no provedor de internet + filtros no firewall limitando a taxa de chamadas a serviços** (**E**). Erradas: antivírus + novo circuito; migrar para IPv6; desativar VPN; pentest + firewall maior."
+   ],
+   "pegadinhas": [
+    "A ETIR **não** é área de operação de TI (não administra sistemas/BD nem desenvolve software em geral).",
+    "Contenção vem antes da erradicação; preservar evidências durante a contenção.",
+    "DDoS se mitiga principalmente **a montante** (provedor/CDN); firewall local sozinho satura.",
+    "NIST 800-61r2 foi **substituída** pela r3 em abril/2025 — questões ainda citam as 4 fases da r2."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST SP 800-61 Rev. 3 (abr/2025)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+    },
+    {
+     "titulo": "NIST SP 800-61 Rev. 2 (2012, substituída)",
+     "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final"
+    },
+    {
+     "titulo": "NC 08/IN01/DSIC/GSIPR (Gestão de ETIR)",
+     "url": "https://www.gov.br/gsi/pt-br/ssic/legislacao/NC08.pdf"
+    },
+    {
+     "titulo": "NC 05/IN01/DSIC/GSIPR (Criação de ETIR)",
+     "url": "https://www.gov.br/gsi/pt-br/ssic/legislacao/NC05.pdf"
+    },
+    {
+     "titulo": "IN GSI/PR nº 1/2020 (consolidada)",
+     "url": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao/copy_of_IN01_consolidada.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-9",
+    "fgv-sefmg-2023-auditor-ti-41",
+    "fgv-sjc-2024-analista-ti-59",
+    "fgv-sjc-2024-analista-ti-70",
+    "fgv-dataprev-2024-ati-seguranca-58",
+    "fgv-tjdft-2022-analista-seguranca-informacao-47",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-80"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 7,
+    "percentualMateria": 0.03
+   }
+  }
+ ]
+}

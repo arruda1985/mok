@@ -1,0 +1,677 @@
+{
+  "bcb2024-ti-113": {
+    "regra": "Sharding = particionar dados horizontalmente entre nós; serve para escalar e distribuir carga.",
+    "certa": "Certo. Ao espalhar os dados (shards) por vários nós, cada nó atende só parte das requisições, o que equilibra a carga e permite escalar horizontalmente.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-114": {
+    "regra": "Um SELECT pode ter várias subconsultas (no SELECT, FROM, WHERE, HAVING), inclusive aninhadas.",
+    "certa": "Certo. O SQL permite várias subqueries na mesma instrução, por exemplo uma no FROM e outra no WHERE, ou subconsultas dentro de subconsultas.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-115": {
+    "regra": "3FN = 2FN sem dependência transitiva; dependência multivalorada é 4FN; campos repetidos é 1FN.",
+    "certa": "Errado. A questão troca os conceitos: 3FN elimina dependências transitivas (atributo não chave dependendo de outro não chave). Ausência de dependência multivalorada é 4FN, e grupos repetidos se resolvem na 1FN.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-116": {
+    "regra": "Data warehouse é carga em lote e leitura; pouca concorrência de escrita, logo deadlock não é preocupação central.",
+    "certa": "Errado. No DW as cargas são periódicas (ETL) e o uso é majoritariamente consulta; não há muitas transações concorrentes disputando bloqueios, então deadlock não é fator crítico de desempenho, como seria num OLTP.",
+    "alternativas": {}
+  },
+  "fgv-tcego-2024-analista-ti-69": {
+    "regra": "EXPLAIN mostra o plano estimado (custo inicial e total) que o planejador escolheu; não altera dados nem estrutura.",
+    "certa": "A banca considerou B: o EXPLAIN exibe custos de início e total, e para EXISTS o planejador privilegia o menor custo inicial, pois basta achar uma linha. A redação ('indica ao planejador') é imprecisa: EXPLAIN apenas mostra o plano.",
+    "alternativas": {
+      "A": "EXPLAIN não guarda histórico de execuções nem de transações; mostra o plano da consulta atual.",
+      "C": "EXPLAIN (mesmo com ANALYZE) não modifica arquivos físicos; WAL nem é opção do comando.",
+      "D": "Monitorar espaço em disco e reconstruir índices não é função do EXPLAIN; e PostgreSQL não tem índice CLUSTERED.",
+      "E": "EXPLAIN é comando de texto, sem interface gráfica, e não cria nem altera tabelas."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcego-2024-analista-ti-70": {
+    "regra": "REVOKE tira só o privilégio citado; os outros privilégios e o WITH GRANT OPTION deles continuam.",
+    "certa": "USR_0100 recebeu SELECT e UPDATE em DADOS_PROCESSO WITH GRANT OPTION. O REVOKE retirou apenas o UPDATE; o SELECT, com direito de propagação, permanece.",
+    "alternativas": {
+      "A": "USR_0011 recebeu só SELECT e UPDATE em DADOS_PARTE (e com nome escrito DADO_PARTE); nunca recebeu INSERT.",
+      "B": "O UPDATE de USR_0100 em DADOS_PROCESSO foi revogado no último comando.",
+      "D": "O UPDATE repassado por USR_0100 foi para outro usuário (USR_00101) e cai em cascata com a revogação.",
+      "E": "USR_0101 nunca recebeu SELECT em DADOS_PROCESSO; nenhum GRANT o cita com esse privilégio."
+    }
+  },
+  "fgv-tcego-2024-analista-ti-89": {
+    "regra": "ETL: E = extrair das fontes; T = limpar, filtrar, agregar, converter; L = carregar no destino.",
+    "certa": "A transformação é a etapa em que os dados extraídos são limpos, filtrados, agregados ou modificados conforme as regras de negócio, antes da carga.",
+    "alternativas": {
+      "A": "Carregar no data warehouse é a etapa L (Load), não a transformação.",
+      "B": "Extrair de diferentes fontes é a etapa E (Extract).",
+      "C": "Apresentar dados ao usuário final é papel das ferramentas de BI/consulta, fora do ETL.",
+      "D": "Indexação espacial não é etapa do ETL; é recurso de armazenamento/consulta do banco."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-56": {
+    "regra": "Agregação no WHERE não pode; para comparar com o máximo use subconsulta escalar: WHERE x = (SELECT MAX(x) FROM ...).",
+    "certa": "B compara cada salto com o maior salto obtido por subconsulta (SELECT max(salto) FROM v1) e devolve todas as linhas empatadas, com ano, mês e salto.",
+    "alternativas": {
+      "A": "Usa MAX diretamente no WHERE, o que é inválido em SQL (agregação só em SELECT/HAVING ou subconsulta).",
+      "C": "Não filtra nada; devolve todos os meses, não só o de maior salto.",
+      "D": "Mesmo erro de A: função de agregação direto no WHERE é inválida.",
+      "E": "Devolve todos os saltos positivos, não apenas o maior."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-57": {
+    "regra": "Máximo por grupo com empates: NOT EXISTS (linha do mesmo grupo com valor maior).",
+    "certa": "B mantém o mês quando NÃO existe outro mês do mesmo ano (x.ano = ipca.ano) com índice maior; logo é o maior do ano, incluindo empates.",
+    "alternativas": {
+      "A": "EXISTS com índice maior seleciona justamente os meses que NÃO são o máximo do ano.",
+      "C": "Usa ano >= e índice menor, misturando anos e buscando mínimo; não dá o máximo por ano.",
+      "D": "A subconsulta sempre acha a própria linha, então o EXISTS é sempre verdadeiro e retorna tudo.",
+      "E": "Com OR, a condição é quase sempre verdadeira (a própria linha tem mesmo ano) e retorna tudo."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-58": {
+    "regra": "Tabela derivada no FROM vai entre parênteses com alias; use DISTINCT para não multiplicar linhas.",
+    "certa": "(select distinct ano from IPCA) Y gera uma linha por ano; ligada por m1.ano = Y.ano, produz um índice acumulado por ano, sem repetições.",
+    "alternativas": {
+      "A": "Subtrair 2021 altera o valor do ano e quebra a junção m1.ano = Y.ano.",
+      "B": "Sem DISTINCT, cada ano aparece 12 vezes, repetindo o resultado 12 vezes por ano.",
+      "D": "Com ano e mês, há 12 linhas por ano; o resultado se repete 12 vezes.",
+      "E": "Falta o parêntese: subconsulta no FROM precisa estar entre parênteses para receber o alias Y."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-59": {
+    "regra": "Para achar combinações faltantes, gere todas (produto cartesiano anos x meses) e filtre com NOT EXISTS.",
+    "certa": "Só II funciona: cruza todos os anos existentes com todos os meses (os 12 existem, pois 2023 está completo) e insere as combinações ausentes.",
+    "alternativas": {
+      "A": "II é adequado: o produto cartesiano de anos e meses gera exatamente os pares que faltam.",
+      "B": "I só usa pares ano/mês já existentes; o NOT EXISTS sempre falha e nada é inserido.",
+      "D": "III lê a própria tabela e testa se o par não está nela; sempre está, então nada é inserido.",
+      "E": "I e III nunca geram os pares apagados, pois partem apenas das linhas existentes."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-60": {
+    "regra": "BCNF: todo determinante deve ser superchave; coluna UNIQUE precisa determinar a linha toda.",
+    "certa": "A, B e D já são chaves (A↔B, D→B). C é UNIQUE mas não determina nada nas DFs; com C → D, C passa a determinar D, B, A e E, virando chave coerente com o esquema.",
+    "alternativas": {
+      "A": "A, B, C, D → E é trivialmente válida (A já é chave) e não resolve a situação de C.",
+      "C": "C → E não torna C superchave, e um determinante que não é superchave viola a BCNF.",
+      "D": "E não é UNIQUE, logo não é superchave; E → A violaria a BCNF.",
+      "E": "E não é chave; tornar E determinante de tudo contradiz o esquema e viola a BCNF."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-62": {
+    "regra": "Qualquer comparação com NULL (=, <>, <, >) dá UNKNOWN; NOT UNKNOWN continua UNKNOWN; CASE trata UNKNOWN como falso.",
+    "certa": "x1: C is not null é falso e B=15 falso → 0; y1: NOT falso → 1. x2/y2: C=null e B<>null são UNKNOWN, e NOT UNKNOWN também → 0 e 0. x3/y3: C<A e C>A são UNKNOWN → 0 e 0.",
+    "alternativas": {
+      "A": "y1 é 1 (NOT de falso) e y3 é 0, pois NOT UNKNOWN continua UNKNOWN.",
+      "C": "y2 e y3 negam UNKNOWN, que segue UNKNOWN; logo dão 0, não 1.",
+      "D": "x2 e x3 compararam com NULL, resultando UNKNOWN, logo 0, não 1.",
+      "E": "x2 e y2 dão 0: comparação com NULL é UNKNOWN, e a negação também."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-67": {
+    "regra": "Plano de consulta = sequência de operações escolhida pelo otimizador, com custo estimado.",
+    "certa": "O query plan é a sequência de operações (acessos, junções, ordenações) que o SGBD executará, acompanhada da estimativa de custo em tempo e recursos.",
+    "alternativas": {
+      "A": "Monitorar a execução é profiling/trace, não o plano; o plano é definido antes de executar.",
+      "B": "Índices e chaves disponíveis são insumos do otimizador, não o plano em si.",
+      "C": "Informações sobre tabelas e índices são estatísticas/metadados (catálogo), não o plano.",
+      "D": "Amostra de dados é técnica de amostragem, não plano de execução."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-68": {
+    "regra": "DW: esquema definido antes (schema-on-write); data lake: dados brutos e variados (schema-on-read), nem sempre em SGBD/ETL.",
+    "certa": "I e II estão certas: DW usa esquemas definidos e otimizados para SQL; data lake guarda dados variados de sensores, redes sociais etc., sem estrutura fixa. III erra: data lake usa armazenamento de objetos/arquivos e ELT, não necessariamente SGBD e ETL.",
+    "alternativas": {
+      "A": "Incompleta: II também está correta.",
+      "B": "Incompleta: I também está correta.",
+      "C": "III é falsa: data lake normalmente não roda em SGBD e costuma usar ELT.",
+      "E": "III é falsa e I, que é verdadeira, ficou de fora."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-69": {
+    "regra": "Árvore B de grau mínimo g: folhas no mesmo nível, máx. 2g−1 chaves, mín. g−1 (exceto raiz), inserção O(log n).",
+    "certa": "1, 2, 3 e 5 são propriedades da árvore B. A 4 é falsa: por ser balanceada, a inserção percorre a altura da árvore, O(log n), não O(n).",
+    "alternativas": {
+      "A": "Inclui a 4 (O(n), falsa) e exclui a 1 e a 5, verdadeiras.",
+      "C": "Inclui a 4 (falsa) e exclui a 3 (verdadeira).",
+      "D": "Inclui a 4 (falsa) e exclui a 1 (verdadeira).",
+      "E": "Inclui a 4 (falsa) e exclui a 2 (verdadeira)."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-70": {
+    "regra": "Ordem da modelagem: conceitual (MER) → lógico (relacional) → físico (SGBD). 'Funcional' não é nível de dados.",
+    "certa": "O projeto de dados parte do modelo conceitual, independente de tecnologia, passa ao lógico (tabelas, chaves) e termina no físico (implementação no SGBD).",
+    "alternativas": {
+      "A": "Modelo funcional não faz parte dos níveis de abstração de dados; o do meio é o lógico.",
+      "C": "Começa por modelo funcional, que não é nível de dados, e omite o físico.",
+      "D": "Troca o conceitual por modelo funcional, inexistente nessa sequência.",
+      "E": "Ordem errada e inclui modelo funcional; o conceitual vem primeiro."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-36": {
+    "regra": "Mínimo por grupo com '=' na subconsulta correlacionada traz empates: ao menos uma linha por grupo.",
+    "certa": "O primeiro agrupa por mês: ao menos 1 linha para cada um dos 12 meses (mais, se houver empates). O segundo agrupa por ano: ao menos 1 linha para cada um dos 23 anos (2001–2023).",
+    "alternativas": {
+      "A": "Empates no mínimo geram linhas extras; 12 e 23 são mínimos, não máximos.",
+      "B": "O segundo também pode passar de 23 linhas se houver empates no mínimo do ano.",
+      "D": "Os comandos filtram só os mínimos; não retornam as 276 linhas da tabela.",
+      "E": "Um agrupa por mês e o outro por ano, com colunas diferentes; os resultados não são iguais."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-37": {
+    "regra": "GROUP BY gera uma linha por grupo; só aparecem as colunas do SELECT, mesmo que a do GROUP BY não seja listada.",
+    "certa": "Há 12 meses distintos, logo 12 grupos; o SELECT tem apenas avg(indice), então são 12 linhas com uma coluna numérica.",
+    "alternativas": {
+      "B": "O SELECT tem uma só coluna; não aparece coluna com null.",
+      "C": "A tabela tem dados, então o resultado não é vazio.",
+      "D": "Com GROUP BY mes há 12 grupos, não uma linha; e não há coluna null.",
+      "E": "Sem GROUP BY seria uma linha; com GROUP BY mes são 12."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-38": {
+    "regra": "Subconsulta escalar precisa de FROM; agregação sem GROUP BY não se mistura com colunas comuns.",
+    "certa": "E calcula 12*(ano − menor ano) + mes com subconsulta completa (select min(ano) from ipca), gerando 1, 2, 3... em ordem, e traz as demais colunas com *.",
+    "alternativas": {
+      "A": "Usa min(ano) misturado com colunas sem GROUP BY: erro de agregação.",
+      "B": "Usa 'x' como multiplicação (inválido) e não traz ano, mes e indice.",
+      "C": "A subconsulta (select min(ano)) sem FROM pega o ano da própria linha; dá zero e a numeração vira só o mês.",
+      "D": "Parênteses desbalanceados e min(ano) sem GROUP BY: comando inválido."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-39": {
+    "regra": "Linhas totalmente idênticas não se distinguem; é preciso criar um identificador (sequence) para apagar só as cópias.",
+    "certa": "Só III funciona: com uma coluna auto incremento, cada cópia ganha id próprio e o DELETE com EXISTS apaga a linha se existir outra idêntica com id menor, mantendo uma.",
+    "alternativas": {
+      "A": "III funciona, pois o id temporário permite distinguir as duplicatas.",
+      "B": "I usa cláusula inexistente e II apaga todas as cópias.",
+      "C": "'EXCEPT ONE' não existe no comando DELETE do SQL.",
+      "D": "Sem identificador, toda cópia tem outra idêntica; o EXISTS é verdadeiro para todas e apaga o grupo inteiro."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-40": {
+    "regra": "BCNF: todo determinante deve ser superchave; coluna UNIQUE que não determina nada precisa virar chave.",
+    "certa": "C e P já são chaves (C determina tudo; P → C). H é UNIQUE, mas não determina nada; com H → P, H passa a determinar P, C, N, ficando chave e mantendo a BCNF.",
+    "alternativas": {
+      "A": "C, H, P → N é trivial (C já é chave) e não resolve a situação de H.",
+      "C": "N não é UNIQUE nem chave; N → P criaria determinante não superchave, violando BCNF.",
+      "D": "N não é chave; N → H violaria a BCNF.",
+      "E": "P, H → C é redundante (P já determina C) e não faz H chave."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-41": {
+    "regra": "Para testar nulo use IS NULL; comparação com NULL vira UNKNOWN e o WHERE descarta.",
+    "certa": "Z IS NULL é verdadeiro; mesmo que Z = null seja UNKNOWN, VERDADEIRO OR UNKNOWN = VERDADEIRO, então a linha volta com 1.",
+    "alternativas": {
+      "B": "NOT Z IS NULL é falso e Y = 15 é falso; resultado falso.",
+      "C": "Falso OR UNKNOWN = UNKNOWN; o WHERE descarta a linha.",
+      "D": "Comparar Z (null) com X dá UNKNOWN nos dois lados; nenhuma linha.",
+      "E": "Z = null e Y <> null são UNKNOWN; nenhuma linha retorna."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-42": {
+    "regra": "Técnicas de mineração: associação, classificação, agrupamento (clustering), regressão. ETL, limpeza e carga são preparação.",
+    "certa": "Associação, agrupamento e regressão são tarefas típicas de data mining para descobrir padrões e prever valores.",
+    "alternativas": {
+      "B": "Carga é etapa de ETL, não técnica de mineração.",
+      "C": "Extração, transformação e carga são o ETL, não mineração.",
+      "D": "Limpeza é pré-processamento e apresentação é visualização; não são técnicas de mineração.",
+      "E": "Modelagem dinâmica e rastreamento não são técnicas típicas de data mining."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-43": {
+    "regra": "SQL Server: tempdb é recriado a cada inicialização; model é modelo obrigatório; master deve ter backup.",
+    "certa": "Só I: o tempdb é recriado sempre que o serviço SQL Server inicia, a partir do model.",
+    "alternativas": {
+      "B": "model é banco de sistema obrigatório, modelo para novos bancos, e pode ser alterado.",
+      "C": "master aceita e exige backup, pois guarda a configuração da instância.",
+      "D": "II é falsa: model não é opcional nem somente leitura.",
+      "E": "II e III são falsas; só I é correta."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-44": {
+    "regra": "SQL Server: tabelas de usuário ficam em sys.tables (type = 'U'), com modify_date para alteração de definição.",
+    "certa": "A visão de catálogo sys.tables lista as tabelas, e type = 'U' filtra tabelas de usuário; modify_date indica quando a definição foi alterada.",
+    "alternativas": {
+      "A": "model.information não existe; model é banco modelo, não catálogo.",
+      "B": "sys.information não é visão de catálogo do SQL Server.",
+      "C": "view.tables não existe e type = 'USER' não é código válido.",
+      "E": "DICTIONARY é visão do Oracle, não do SQL Server."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-45": {
+    "regra": "Estimator do otimizador Oracle mede três coisas: seletividade, cardinalidade e custo.",
+    "certa": "Na documentação Oracle, o estimator calcula selectivity (fração de linhas), cardinality (número de linhas) e cost (recursos) de cada plano.",
+    "alternativas": {
+      "B": "Memória e índices são recursos, não as medidas do estimator.",
+      "C": "Filtros, partições e chaves primárias não são as medidas citadas pela Oracle.",
+      "D": "Índices, junções e tamanho não são as três medidas do estimator.",
+      "E": "Junção, projeção e seleção são operações relacionais, não medidas de custo."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-46": {
+    "regra": "2PC = commit atômico em transação distribuída; 2PL = controle de concorrência (serializabilidade), local ou distribuído.",
+    "certa": "O Two-Phase Commit coordena vários nós para que uma transação distribuída seja confirmada ou abortada em todos, garantindo execução correta.",
+    "alternativas": {
+      "A": "2PC funciona por troca de mensagens entre nós, não por memória compartilhada.",
+      "C": "Tratar conflitos entre transações concorrentes é papel do 2PL, não do 2PC.",
+      "D": "Garantir commit de transação distribuída é o 2PC; o 2PL trata concorrência.",
+      "E": "Só o 2PL trata conflitos de concorrência; o 2PC trata atomicidade do commit distribuído."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-47": {
+    "regra": "GRANT_SYSTEM_PRIVILEGE concede privilégio a usuário; ADMIN_OPTION => FALSE impede repassá-lo.",
+    "certa": "O comando dá ao usuário 'xxxxx' o privilégio ADMINISTER_RESOURCE_MANAGER, permitindo executar os procedimentos do pacote; com ADMIN_OPTION FALSE, ele não pode concedê-lo a outros.",
+    "alternativas": {
+      "A": "GRANTEE_NAME é usuário ou papel, não banco de dados.",
+      "B": "O comando não trata de banco de dados, e sim de privilégio para um usuário.",
+      "C": "É concessão (GRANT), não retirada; retirar seria REVOKE_SYSTEM_PRIVILEGE.",
+      "D": "O comando concede acesso, não impede."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-48": {
+    "regra": "pg_dump gera backup lógico (script SQL) de um banco; restaurar é psql ou pg_restore.",
+    "certa": "pg_dump XXXX gera os comandos SQL que recriam o banco XXXX, e o '>' grava essa saída no arquivo saida.sql: é um backup.",
+    "alternativas": {
+      "B": "Log de transações é o WAL; pg_dump não gera log.",
+      "C": "pg_dump faz cópia consistente dos dados, não resumo de transações abertas.",
+      "D": "Monitorar comandos e desempenho é papel de logs/pg_stat, não do pg_dump.",
+      "E": "Recuperar a partir do arquivo seria psql < saida.sql; o '>' grava saída."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-49": {
+    "regra": "Árvore B grau g: folhas no mesmo nível, máx. 2g−1 chaves, mín. g−1 (não fixo 3), inserção O(log n).",
+    "certa": "Só 1 e 2 são verdadeiras. O mínimo de chaves por nó é g−1, não 3, e a inserção é O(log n), não O(n²) nem O(n).",
+    "alternativas": {
+      "B": "A 3 é falsa: o mínimo depende do grau (g−1), não é 3.",
+      "C": "3 e 4 são falsas; inserção não é O(n²).",
+      "D": "3, 4 e 5 são falsas e a 2, verdadeira, ficou de fora.",
+      "E": "4 e 5 são falsas (inserção é O(log n)) e a 1 ficou de fora."
+    }
+  },
+  "fgv-sefmg-2023-auditor-ti-25": {
+    "regra": "Assinale a INCORRETA. Kimball: contexto descritivo (quem, o quê, onde, quando) fica nas DIMENSÕES; fatos guardam métricas.",
+    "certa": "C é a incorreta: quem, o que, onde, quando, por que e como estão nas tabelas de dimensão. A tabela fato guarda as medidas numéricas do processo.",
+    "alternativas": {
+      "A": "Correta: o grão define o que uma linha da tabela fato representa.",
+      "B": "Correta: Kimball exige casar requisitos de negócio com a realidade dos dados de origem.",
+      "D": "Correta: eventos dos processos de negócio geram as métricas que viram fatos.",
+      "E": "Correta: são as quatro etapas de Kimball, nessa ordem."
+    }
+  },
+  "fgv-sefmg-2023-auditor-ti-30": {
+    "regra": "PGA = memória privada da sessão/processo; SGA = memória compartilhada da instância (buffer cache, shared, java, streams pool).",
+    "certa": "Tabelas temporárias, ordenação, bitmaps e variáveis de sessão: PGA (1). Componentes dimensionáveis: SGA (2). Associada a cada sessão: PGA (1). Alocada ao subir/derrubar a instância: SGA (2). Streams e java pool: SGA (2).",
+    "alternativas": {
+      "A": "A 1ª é PGA (área de trabalho da instrução) e a 5ª é SGA (java/streams pool).",
+      "B": "A 2ª é SGA, a 3ª é PGA (por sessão).",
+      "C": "A 4ª e a 5ª são SGA: alocação na partida da instância e java/streams pool.",
+      "D": "A 1ª é PGA, a 2ª é SGA e a 5ª é SGA."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-77": {
+    "regra": "CAP: com partição, escolha C ou A. Continuar aceitando escrita mesmo inconsistente = AP.",
+    "certa": "A rede entre data centers falha (partição) e o sistema continua aceitando gravações, abrindo mão da consistência imediata: prioriza Disponibilidade e Tolerância a Partições.",
+    "alternativas": {
+      "A": "Abrir mão da partição não é opção em sistema distribuído, e aqui a consistência foi sacrificada.",
+      "B": "CP recusaria gravações para manter consistência; o cenário aceita inconsistência.",
+      "D": "Atomicidade e Durabilidade são do ACID, não do teorema CAP.",
+      "E": "O sistema justamente tolera a partição; não a ignora."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-89": {
+    "regra": "CTE (WITH nome AS (...)) isola um cálculo intermediário nomeado antes da consulta principal, deixando-a legível.",
+    "certa": "A Common Table Expression calcula a média por órgão e mês num bloco WITH, e a consulta principal compara cada pagamento com essa média: legível e eficiente.",
+    "alternativas": {
+      "A": "VIEW temporária indexada não existe assim no T-SQL e é exagero para isolar um cálculo pontual.",
+      "C": "CROSS JOIN faz produto cartesiano e não calcula médias por grupo.",
+      "D": "CURSOR processa linha a linha, sendo lento e nada otimizado.",
+      "E": "DATEDIFF calcula diferença entre datas, não média por órgão."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-43": {
+    "regra": "Oracle: AL32UTF8 (Unicode UTF-8) é o character set padrão recomendado pelo instalador.",
+    "certa": "AL32UTF8 é a implementação Unicode UTF-8 do Oracle, abrange vários idiomas e é o default do Oracle Universal Installer.",
+    "alternativas": {
+      "B": "JA16SJIS é conjunto específico para japonês.",
+      "C": "UNICODE_OR não é character set do Oracle.",
+      "D": "'UFT-16' está escrito errado e não é o default do instalador.",
+      "E": "WE8DEC é conjunto de 8 bits para línguas da Europa Ocidental."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-44": {
+    "regra": "DBCA, passo final: Create Database, Save as Database Template, Generate Database Creation Scripts.",
+    "certa": "No último passo do DBCA as Creation Options são criar o banco, salvar como template e gerar os scripts de criação.",
+    "alternativas": {
+      "A": "'Create as Empty Database' não é opção desse passo; falta Save as Database Template.",
+      "B": "'Create Temporary Only' não existe no DBCA.",
+      "C": "Criar a partir de arquivos de backup não é opção desse passo.",
+      "E": "'Create Database as RandomData' não existe."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-45": {
+    "regra": "Oracle: backup e recuperação física = RMAN; Data Pump/Export = cópia lógica; SQL*Loader = carga de arquivos.",
+    "certa": "O RMAN (Recovery Manager) é a ferramenta nativa do Oracle para backup, restore e recovery do banco.",
+    "alternativas": {
+      "A": "BPC não é ferramenta de backup do Oracle.",
+      "B": "Data Pump exporta/importa dados de forma lógica; não é a ferramenta principal de backup e recuperação.",
+      "C": "Export é utilitário lógico antigo, não ferramenta de recuperação.",
+      "E": "SQL*Loader carrega dados de arquivos externos para tabelas."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-46": {
+    "regra": "Trigger Oracle: OF coluna = só UPDATE daquela coluna; WHEN só em row-level; OLD existe para UPDATE/DELETE.",
+    "certa": "I e II corretas: OF coluna restringe ao UPDATE da coluna; WHEN só vale para triggers FOR EACH ROW. III erra: OLD serve para UPDATE e DELETE; no INSERT não há valor antigo.",
+    "alternativas": {
+      "A": "Incompleta: II também é correta.",
+      "C": "III é falsa: OLD não se aplica só à inserção; no INSERT ele é nulo.",
+      "D": "III é falsa e I, correta, ficou de fora.",
+      "E": "III é falsa."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-47": {
+    "regra": "BCNF: todo determinante deve ser superchave; declare UNIQUE em cada determinante.",
+    "certa": "Os determinantes são A, C e D. C e D já determinam toda a linha, mas A → B só respeita BCNF se A for chave; por isso UNIQUE em A, C e D.",
+    "alternativas": {
+      "A": "UNIQUE(A, C) composto não torna A sozinho chave; A → B continua violando.",
+      "B": "Chave composta (A, C, D) não torna cada determinante superchave.",
+      "C": "UNIQUE(A, D) composto não faz A sozinho ser chave.",
+      "D": "Faltou UNIQUE(A); A → B viola a BCNF."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-49": {
+    "regra": "CURSOR nome IS <SELECT>; as colunas do SELECT casam, em ordem, com as variáveis do FETCH INTO.",
+    "certa": "A declaração de cursor exige um SELECT; o FETCH lê três valores (matrícula, nome, curso), então o SELECT deve trazer essas três colunas de aluno.",
+    "alternativas": {
+      "A": "GET não é comando SQL para definir cursor.",
+      "B": "IMPORT FROM ... TO não existe em PL/SQL.",
+      "C": "READ FROM não é sintaxe SQL.",
+      "E": "WITH inicia CTE e precisa de SELECT; 'WITH * FROM' é inválido."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-50": {
+    "regra": "FULL OUTER JOIN em chaves únicas: linhas = |T1| + |T2| − casamentos; vai do maior até a soma.",
+    "certa": "Com A chave nas duas tabelas, cada valor casa no máximo uma vez. Se todos os 20 de T1 casam: 30 linhas; se nenhum casa: 20 + 30 = 50. Logo, entre 30 e 50.",
+    "alternativas": {
+      "A": "Todas as 30 linhas de T2 sempre aparecem; não pode ser só 20.",
+      "B": "30 é só o caso em que todo T1 casa; pode chegar a 50.",
+      "C": "600 seria produto cartesiano, não junção por chave.",
+      "D": "O mínimo é 30, pois todas as linhas de T2 aparecem."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-51": {
+    "regra": "LIKE com curinga no início ('%texto') impede uso de índice e força varredura completa.",
+    "certa": "A banca apontou LIKE: com padrão começando por '%', o SGBD não usa o índice e varre toda a tabela grande, comparando string a string.",
+    "alternativas": {
+      "A": "DISTINCT tem custo de ordenação, mas a banca não o considerou o pior por si só.",
+      "B": "EXISTS para na primeira ocorrência e costuma ser eficiente.",
+      "D": "NOT EXISTS costuma virar anti-join eficiente com índices.",
+      "E": "ORDER BY pode usar índice; não é o mais problemático por si só."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-52": {
+    "regra": "Índice clusterizado ordena fisicamente os registros pela chave; agrupa valores próximos e é muito usado.",
+    "certa": "Só II: como os registros ficam fisicamente juntos pela chave, buscar todos os itens de um pedido lê poucas páginas, com bom ganho.",
+    "alternativas": {
+      "A": "I e III são falsas.",
+      "B": "I é falsa: no índice clusterizado os registros ficam junto/ordenados pela chave, não separados.",
+      "C": "I e III são falsas; III erra ao dizer que são raros e gastam mais espaço.",
+      "D": "III é falsa: são muito usados (ex.: chave primária) e não exigem espaço extra relevante."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-28": {
+    "regra": "Semiestruturado: esquema a posteriori, irregular e heterogêneo; estrutura mistura-se ao conteúdo.",
+    "certa": "I e III corretas: o esquema costuma ser inferido depois dos dados e nem sempre existe; a estrutura embutida confunde estrutura e conteúdo (endereço atômico vs. composto).",
+    "alternativas": {
+      "A": "Incompleta: III também é correta.",
+      "B": "II é falsa: dados semiestruturados são irregulares, não 'regulares', e não permitem esquemas completos.",
+      "C": "Incompleta: I também é correta.",
+      "D": "II é falsa."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-34": {
+    "regra": "CAP = Consistência, Disponibilidade (Availability), Tolerância a Partição. Atomicidade e Performance não fazem parte.",
+    "certa": "Só I: consistência no CAP significa que toda leitura retorna o dado mais atual. II descreve disponibilidade com nome errado; III descreve tolerância a partição com nome errado.",
+    "alternativas": {
+      "B": "II chama de 'atomicidade' o que é disponibilidade.",
+      "C": "III chama de 'performance' o que é tolerância a partição.",
+      "D": "II é falsa: atomicidade não é propriedade do CAP.",
+      "E": "II e III trocam os nomes das propriedades do CAP."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-35": {
+    "regra": "Turban: arquitetura de BI = data warehouse, análise de negócios, BPM e interface do usuário.",
+    "certa": "Segundo Turban, os quatro componentes de BI são data warehouse, business analytics, business performance management e interface do usuário (dashboards etc.).",
+    "alternativas": {
+      "A": "Data lake e big data não são os componentes clássicos da arquitetura de BI.",
+      "B": "Data mart não substitui o DW como componente central; falta BPM.",
+      "C": "ETL é processo de alimentação do DW; faltam análise de negócio e BPM.",
+      "E": "Ciência de dados não é componente da arquitetura clássica e falta a interface do usuário."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-36": {
+    "regra": "Medidas da fato: aditivas (somam em todas as dimensões), semiaditivas (em algumas) e não aditivas (em nenhuma).",
+    "certa": "As métricas de fato se classificam pela possibilidade de soma: aditiva (vendas), semiaditiva (saldo, não soma no tempo) e não aditiva (percentuais).",
+    "alternativas": {
+      "A": "Cubo e hipercubo são estruturas de visualização OLAP, não tipos de métrica.",
+      "B": "Estrela e floco de neve são tipos de esquema, não de métrica.",
+      "C": "São tipos de dado; medidas de fato são numéricas.",
+      "E": "Chave surrogate, dimensão e hierarquia são elementos do modelo, não tipos de métrica."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-65": {
+    "regra": "Consulta distribuída: mapeamento global → localização em fragmentos → otimização global (permuta operações) → otimização local.",
+    "certa": "1ª V: traduz para álgebra no esquema global, ignorando distribuição. 2ª V: localização mapeia para consultas nos fragmentos. 3ª F: escolher estratégia permutando operações dos fragmentos é a otimização global, não a local.",
+    "alternativas": {
+      "A": "As duas primeiras são verdadeiras e a terceira é falsa.",
+      "C": "A segunda é verdadeira: descreve a localização da consulta nos fragmentos.",
+      "D": "A primeira é verdadeira: descreve o mapeamento para o esquema global.",
+      "E": "A segunda é verdadeira e a terceira, falsa (é otimização global)."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-43": {
+    "regra": "ETL transforma antes de carregar (área de staging); ELT carrega bruto e transforma no destino, geralmente data lake.",
+    "certa": "1ª F: descreve o ETL (transforma em trânsito), atribuindo-o ao ELT. 2ª F: descreve o ELT (carrega bruto), atribuindo-o ao ETL. 3ª V: no ELT o destino costuma ser data lake.",
+    "alternativas": {
+      "A": "A 2ª descreve ELT, não ETL, e a 3ª é verdadeira.",
+      "C": "A 2ª é falsa: carregar bruto sem transformar é o ELT.",
+      "D": "A 1ª é falsa: transformar em trânsito é característica do ETL.",
+      "E": "As duas primeiras trocam ETL e ELT; a 3ª é verdadeira."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-44": {
+    "regra": "DMBOK: DW/BI fornece dados integrados e históricos para apoiar análise e decisão, incluindo metadados.",
+    "certa": "As três afirmações reproduzem o DMBOK: meta de prover dados integrados, apoio à decisão dos trabalhadores do conhecimento e contexto histórico integrado com regras e metadados.",
+    "alternativas": {
+      "A": "Todas são verdadeiras, conforme o DMBOK.",
+      "B": "A 1ª e a 2ª também são verdadeiras.",
+      "C": "A 1ª também é verdadeira (meta do DW/BI no DMBOK).",
+      "D": "A 2ª também é verdadeira: apoiar decisões é objetivo central."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-48": {
+    "regra": "Spinlock: a thread fica em loop testando o recurso; lock: a thread é suspensa e cede a CPU.",
+    "certa": "I e II corretas: spinlock é usado por SO e SQL Server para proteger estruturas por pouco tempo, com espera ativa. III inverte: quem faz loop é o spinlock; quem cede logo é o lock.",
+    "alternativas": {
+      "A": "III inverte os conceitos de lock e spinlock.",
+      "B": "III é falsa, pela inversão.",
+      "C": "Incompleta: I também é correta.",
+      "E": "III é falsa: o spinlock é que faz loop."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-49": {
+    "regra": "NoSQL: chave-valor, documento, coluna, grafo, nunca relacional; consistência pode ser forte ou eventual (fraca).",
+    "certa": "Só III: NoSQL distribuído suporta consistência forte (sempre consistente) e fraca/eventual (réplicas com atraso, inconsistência temporária).",
+    "alternativas": {
+      "A": "II inclui 'relacionais' entre os tipos NoSQL, o que é falso.",
+      "B": "I é falsa: NoSQL não armazena dados em estruturas tabulares em geral.",
+      "C": "II é falsa por citar bancos relacionais como tipo NoSQL.",
+      "E": "II é falsa e III, verdadeira, ficou de fora."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-50": {
+    "regra": "Read uncommitted e read committed permitem fantasma; só serializable impede tudo, incluindo anomalia de serialização.",
+    "certa": "1ª V: read uncommitted permite leitura fantasma. 2ª F: read committed admite fantasma e anomalia de serialização. 3ª V: serializable impede todos os fenômenos.",
+    "alternativas": {
+      "A": "A 2ª é falsa (read committed permite fantasma) e a 1ª e 3ª são verdadeiras.",
+      "B": "A 1ª é verdadeira: read uncommitted permite leitura fantasma.",
+      "C": "A 2ª é falsa e a 3ª é verdadeira.",
+      "E": "A 1ª é verdadeira e a 2ª é falsa."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-53": {
+    "regra": "Integração Oracle + R = Oracle Machine Learning for R (OML4R), antigo Oracle R Enterprise.",
+    "certa": "OML4R é a interface R da Oracle Machine Learning, que executa código R direto no Oracle Database e Autonomous Database.",
+    "alternativas": {
+      "A": "Exadata é plataforma de hardware/software para o banco, não API para R.",
+      "B": "ODAPI4R não é produto Oracle; nome inventado.",
+      "C": "Hyperion é suíte de gestão de desempenho corporativo (EPM).",
+      "D": "OAPI4R não existe; o nome correto é OML4R."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-63": {
+    "regra": "Para a banca, ingestão = extrair da fonte, transformar conforme o sistema e carregar no destino.",
+    "certa": "A banca aceitou só II: extrair, transformar segundo as necessidades e carregar. Ressalva: em geral a literatura também considera ingestão a simples cópia sem transformação (item I).",
+    "alternativas": {
+      "A": "III omite a extração da fonte; não há ingestão sem extrair.",
+      "C": "Para a banca, só mover sem transformar (I) não foi aceito como definição.",
+      "D": "A banca não aceitou I como definição.",
+      "E": "I não foi aceito e III omite a extração."
+    },
+    "confianca": "media"
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-48": {
+    "regra": "BI transforma dados em informação para decisão; DW pode ser hospedado por terceiros (nuvem).",
+    "certa": "1ª V: dashboards reúnem visualmente informações numa tela. 2ª F: DW pode ser hospedado e mantido por terceiros, como em nuvem. 3ª V: transformar dados em informação para decidir é objetivo do BI.",
+    "alternativas": {
+      "A": "A 2ª é falsa: não há proibição de hospedar DW em terceiros.",
+      "B": "A 1ª e a 3ª são verdadeiras e a 2ª é falsa.",
+      "C": "A 1ª é verdadeira: dashboards agrupam informações visualmente.",
+      "E": "A 2ª é falsa."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-59": {
+    "regra": "Níveis: físico (como armazena), lógico (o que armazena, estruturas simples), visão (partes para cada usuário).",
+    "certa": "O nível lógico descreve o banco inteiro com poucas estruturas simples; o usuário desse nível não precisa conhecer a complexidade física que as implementa (independência física).",
+    "alternativas": {
+      "A": "Descrever como os dados são realmente armazenados é o nível físico.",
+      "C": "As visões são definidas conforme as necessidades dos usuários, não por mecanismos de busca.",
+      "D": "DBAs decidem que informações armazenar no nível lógico, não no físico.",
+      "E": "Visões são mecanismo de segurança/simplificação, não de recuperação."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-60": {
+    "regra": "Assinale a INCORRETA. Marcação no log para limitar a recuperação chama-se checkpoint, não trigger.",
+    "certa": "E é a incorreta: as marcações no log que dispensam refazer transações confirmadas antes delas são checkpoints. Trigger é procedimento disparado por evento.",
+    "alternativas": {
+      "A": "Correta: erro lógico é condição interna (dado não encontrado, overflow) que impede a transação.",
+      "B": "Correta: erro de sistema, como deadlock, leva a transação a estado indesejável.",
+      "C": "Correta: backup remoto em outro local garante disponibilidade mesmo em catástrofe.",
+      "D": "Correta: a recuperação preserva atomicidade e durabilidade."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-61": {
+    "regra": "Projeto lógico mapeia o conceitual para o modelo de implementação (relacional); físico define armazenamento.",
+    "certa": "I, II e IV corretas. III erra ao dizer que o projeto lógico mapeia para um 'modelo físico': ele mapeia para o modelo lógico/de implementação (tabelas, relacionamentos).",
+    "alternativas": {
+      "A": "Incompleta: II e IV também são corretas.",
+      "B": "Incompleta: IV também é correta.",
+      "C": "III é falsa; II e IV, corretas, ficaram de fora.",
+      "E": "III é falsa: o projeto lógico não gera modelo físico."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-54": {
+    "regra": "Paginação de sombra: diretório de sombra fica intacto no disco durante a transação; é NO-UNDO/NO-REDO.",
+    "certa": "Na paginação de sombra, as alterações vão para o diretório corrente; o diretório de sombra nunca é modificado durante a transação, servindo para voltar ao estado anterior.",
+    "alternativas": {
+      "A": "Em ambiente monousuário a paginação de sombra dispensa log.",
+      "C": "Não há desfazer nem refazer: é NO-UNDO/NO-REDO.",
+      "D": "As páginas de disco têm tamanho fixo.",
+      "E": "O diretório corrente pode ficar em memória; o de sombra é salvo em disco, mas 'nunca' é exagero."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-69": {
+    "regra": "DDL: CREATE/ALTER/DROP/TRUNCATE; DML: SELECT/INSERT/UPDATE/DELETE; DCL: GRANT/REVOKE; COMMIT/ROLLBACK/SAVEPOINT são TCL.",
+    "certa": "DROP é DDL, UPDATE é DML e GRANT é DCL, na ordem pedida.",
+    "alternativas": {
+      "B": "INSERT é DML (não DDL), DROP é DDL (não DML) e COMMIT é controle de transação.",
+      "C": "DELETE é DML, não DDL.",
+      "D": "SAVEPOINT é controle de transação (TCL), não DCL.",
+      "E": "ROLLBACK é controle de transação (TCL), não DCL."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-70": {
+    "regra": "Restrição de domínio = limita os valores possíveis de um atributo (tipo, faixa, CHECK).",
+    "certa": "A restrição de domínio define o conjunto de valores válidos para cada atributo, por exemplo tipo inteiro entre 0 e 100.",
+    "alternativas": {
+      "A": "Restrição de chave exige unicidade dos valores da chave.",
+      "B": "'Restrição de valores' não é a nomenclatura usada; o termo correto é domínio.",
+      "D": "Integridade de entidade exige chave primária não nula.",
+      "E": "Integridade referencial exige que a chave estrangeira aponte para valor existente."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-51": {
+    "regra": "Particionamento Oracle: gerência por partição, partition pruning e mais disponibilidade; paralelismo não é só DDL.",
+    "certa": "1ª F: o ganho é justamente operar por partição, não só na tabela inteira. 2ª V: partition pruning acessa só as partições necessárias. 3ª F: execução paralela não é exclusiva de DDL; vale para consultas e DML.",
+    "alternativas": {
+      "A": "A 1ª é falsa (operações no nível de partição) e a 2ª é verdadeira.",
+      "B": "A 1ª é falsa: o benefício é operar por partição, não só na tabela inteira.",
+      "C": "A 2ª é verdadeira e a 3ª é falsa (paralelismo não é exclusivo de DDL)."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-52": {
+    "regra": "Rastreie o laço: a ordem dos EXIT importa; o EXIT interno é testado antes do externo.",
+    "certa": "i=1: j vai de 1 a 6, soma 21. i=2: soma 42 (63). i=3: soma 63 (126); 3×5=15 não é >15. i=4: soma 4, 8, 12, 16 (166); em j=4, 16>15 encerra o laço externo. Resultado 166.",
+    "alternativas": {
+      "A": "24 não corresponde à soma acumulada; o laço externo roda até i=4.",
+      "B": "37 ignora iterações; só i=1 já soma 21 e i=2 soma mais 42.",
+      "C": "75 para antes do fim; o laço externo só termina em i=4, j=4."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-53": {
+    "regra": "Self-join = tabela com ela mesma; outer join estende o inner; semi-join = EXISTS/IN; anti-join = NOT EXISTS/NOT IN.",
+    "certa": "1ª F: descreve self-join, não semi-join. 2ª F: descreve outer join, não inner join. 3ª V: anti-join retorna linhas da esquerda sem correspondência à direita (NOT IN).",
+    "alternativas": {
+      "A": "A 1ª descreve self-join e a 2ª descreve outer join; ambas falsas.",
+      "B": "A 1ª é falsa (é self-join) e a 3ª é verdadeira.",
+      "D": "A 2ª é falsa (é outer join) e a 3ª é verdadeira."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-54": {
+    "regra": "Trigger em tabela/visão é DML; WHEN cria trigger condicional; comandos do trigger não têm prioridade sobre outros.",
+    "certa": "1ª F: trigger sobre tabela ou visão é disparado por DML, e crossedition é outro tipo. 2ª V: trigger condicional tem cláusula WHEN avaliada por linha. 3ª F: os comandos do trigger seguem as mesmas regras dos independentes, sem prioridade.",
+    "alternativas": {
+      "A": "A 1ª é falsa: trigger em tabela/visão é DML e não chama-se crossedition.",
+      "B": "A 1ª e a 3ª são falsas e a 2ª é verdadeira.",
+      "D": "A 2ª é verdadeira e a 3ª é falsa (não há prioridade)."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-56": {
+    "regra": "Banco de grafos: opera sobre caminhos e adjacências, suporta restrições de integridade e usa índices.",
+    "certa": "1ª V: operações são transformações de grafo (caminhos, adjacência, subgrafos). 2ª F: bancos de grafos suportam restrições de integridade (tipos, domínios, integridade das arestas). 3ª F: também usam índices para achar nós e arestas rapidamente.",
+    "alternativas": {
+      "A": "A 2ª é falsa: grafos suportam verificação de integridade.",
+      "C": "A 1ª é verdadeira e a 2ª é falsa.",
+      "D": "A 1ª é verdadeira e a 3ª é falsa: grafos usam índices."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-57": {
+    "regra": "DW em 3 camadas: 1ª cliente (front-end, BI/OLAP), 2ª servidor de aplicação/DW, 3ª servidor de banco.",
+    "certa": "1ª V: o servidor com SO e banco é a terceira camada. 2ª F: o DW não é front-end e o ETL carrega no DW, não no banco operacional. 3ª F: a primeira camada é o cliente (front-end), não back-end.",
+    "alternativas": {
+      "A": "A 1ª é verdadeira e a 2ª é falsa (DW não é front-end).",
+      "C": "A 2ª e a 3ª são falsas; a 1ª é verdadeira.",
+      "D": "A 3ª é falsa: a primeira camada é front-end, não back-end."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-58": {
+    "regra": "Banco de documentos: chave → documento com pares atributo-valor aninhados, sem esquema prévio; 'documento' não é termo totalmente apropriado.",
+    "certa": "II e III corretas: documentos são livres de esquema, a responsabilidade passa à aplicação, e contêm pares atributo-valor aninhados sem integridade referencial. I erra ao dizer que o termo 'documento' é totalmente apropriado; a literatura diz que não é.",
+    "alternativas": {
+      "A": "I é falsa: o termo 'documento' não é totalmente apropriado.",
+      "B": "Incompleta: II também é correta.",
+      "C": "I é falsa."
+    }
+  }
+}

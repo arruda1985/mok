@@ -1,0 +1,279 @@
+{
+ "materia": "analise-negocios",
+ "topicos": [
+  {
+   "id": "analise-estrategica",
+   "status": "revisado",
+   "resumo": "Ferramentas de **análise e planejamento estratégico** usadas em análise de negócios e gestão: SWOT, 5W2H, Matriz GUT, Ishikawa, PDCA, Cinco Forças de Porter, Canvas, BSC. A FGV cobra principalmente identificar a ferramenta pela descrição.",
+   "conteudo": "## Conceitos\n\n- **5W2H**: plano de ação respondendo 7 perguntas — *What* (o quê), *Why* (por quê), *Who* (quem), *When* (quando), *Where* (onde), *How* (como), *How much* (quanto custa).\n- **SWOT (FOFA)**: Forças e Fraquezas (**ambiente interno**), Oportunidades e Ameaças (**ambiente externo**). Cruzamentos geram estratégias (SO, ST, WO, WT).\n- **Matriz GUT**: prioriza problemas por **Gravidade × Urgência × Tendência** (notas 1 a 5; maior produto = maior prioridade).\n- **Diagrama de Ishikawa** (espinha de peixe, causa e efeito): causas agrupadas nos **6M** — método, máquina, mão de obra, material, meio ambiente, medida.\n- **PDCA** (ciclo de Deming/Shewhart): *Plan, Do, Check, Act* — melhoria contínua.\n- **Cinco Forças de Porter**: rivalidade entre concorrentes, ameaça de novos entrantes, ameaça de substitutos, poder de barganha de fornecedores e de clientes.\n- **Outros**: Balanced Scorecard (financeira, clientes, processos internos, aprendizado e crescimento), *Business Model Canvas* (9 blocos), análise PESTEL, matriz BCG, 5 Porquês, Pareto (80/20).\n- **No BABOK v3**: a área **Análise da Estratégia** (*Strategy Analysis*) cobre analisar o estado atual, definir o estado futuro, avaliar riscos e definir a estratégia de mudança.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital), Q43**: técnica de planejamento com sete perguntas (o quê, por quê, quem, quando, onde, como, quanto) → **5W2H** (D)."
+   ],
+   "pegadinhas": [
+    "5W2H tem **7** perguntas (5 \"W\" + 2 \"H\"); o segundo H é *How much* (custo).",
+    "SWOT: forças/fraquezas são **internas**; oportunidades/ameaças, **externas**.",
+    "GUT prioriza; Ishikawa investiga causas; PDCA executa melhoria; 5W2H planeja ações."
+   ],
+   "fontes": [
+    {
+     "titulo": "IIBA - BABOK Guide (visão geral)",
+     "url": "https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/"
+    },
+    {
+     "titulo": "ENAP - Módulo 4: ferramentas para gestão de processos (PDCA, 5W2H, causa e efeito)",
+     "url": "https://repositorio.enap.gov.br/handle/1/2900"
+    },
+    {
+     "titulo": "STJ - Matriz GUT",
+     "url": "https://bdjur.stj.jus.br/jspui/bitstream/2011/173226/Matriz_GUT.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-43",
+    "fgv-sefazam-2022-analista-ti-manha-33",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-67",
+    "fgv-trt13-2022-analista-ti-47",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-81"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 5,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "babok",
+   "status": "revisado",
+   "resumo": "O **BABOK® Guide v3** (IIBA, 2015) é o corpo de conhecimento de **análise de negócios**: a prática de **habilitar mudanças** em um contexto organizacional, **definindo necessidades** e **recomendando soluções** que entregam **valor** aos **stakeholders**. Estrutura: modelo conceitual BACCM, **6 áreas de conhecimento** com **30 tarefas** (confirmado pelo IIBA), competências fundamentais, 50 técnicas (número amplamente citado; a confirmar no próprio guia) e 5 perspectivas.",
+   "conteudo": "## Conceitos\n\n- **BACCM (Business Analysis Core Concept Model)** — 6 conceitos interdependentes, nenhum é \"principal\":\n  - **Mudança** (*Change*): ato de transformação em resposta a uma necessidade.\n  - **Necessidade** (*Need*): problema ou **oportunidade** a ser tratado; motiva stakeholders a mudar.\n  - **Solução** (*Solution*): forma específica de satisfazer uma ou mais necessidades (processos, sistemas, comportamentos).\n  - **Stakeholder**: grupo ou indivíduo com relação com a mudança, necessidade ou solução.\n  - **Valor** (*Value*): importância/utilidade de algo para um stakeholder; pode ser **tangível ou intangível** (não só monetário).\n  - **Contexto** (*Context*): circunstâncias que influenciam e são influenciadas pela mudança.\n- **6 áreas de conhecimento (KAs)** e tarefas:\n  1. **Planejamento e Monitoramento da Análise de Negócios (BAPM)**: planejar abordagem de AN; **planejar engajamento dos stakeholders**; planejar governança de AN; planejar gestão da informação de AN; identificar melhorias de desempenho da AN.\n  2. **Elicitação e Colaboração**: preparar para a elicitação; conduzir a elicitação; confirmar resultados da elicitação; **comunicar informações de AN**; gerenciar colaboração dos stakeholders.\n  3. **Gerenciamento do Ciclo de Vida dos Requisitos**: rastrear; manter; priorizar; avaliar mudanças; aprovar requisitos.\n  4. **Análise da Estratégia**: analisar estado atual; definir estado futuro; avaliar riscos; definir estratégia de mudança.\n  5. **Análise de Requisitos e Definição de Design (RADD)**: especificar e modelar requisitos; verificar; validar; definir arquitetura de requisitos; definir opções de design; analisar valor potencial e recomendar solução.\n  6. **Avaliação da Solução**: medir desempenho da solução; analisar medidas; avaliar limitações da solução; avaliar limitações da empresa; recomendar ações para aumentar valor.\n- **Tipos de requisito (BABOK)**: de negócio; de stakeholder; de solução (funcionais e não funcionais); de transição.\n- **Perspectivas**: Ágil, Inteligência de Negócios, TI, Arquitetura de Negócios, Gestão de Processos de Negócio.\n- **Verificar × validar**: verificar = requisito bem escrito/qualidade; validar = atende à necessidade de negócio.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital), Q41** (BACCM): corretas II (solução = intervenção para satisfazer necessidades) e III (necessidade = problema ou oportunidade) → **II e III** (D). I é falsa: valor não é só monetário.",
+    "**FGV – STN 2024, Q46**: área que tem a tarefa \"planejar o engajamento de stakeholders\" → **Planejamento e Monitoramento da Análise de Negócios** (A).",
+    "**FGV – STN 2024, Q47** (Elicitação e Colaboração): preparar a elicitação, confirmar resultados e comunicar informação de AN são tarefas dessa área → **I, II e III** (E)."
+   ],
+   "pegadinhas": [
+    "\"Planejar engajamento\" é BAPM; \"gerenciar colaboração\" é Elicitação e Colaboração.",
+    "\"Comunicar informações de AN\" está em **Elicitação e Colaboração**, não em ciclo de vida.",
+    "Priorizar e aprovar requisitos = Ciclo de Vida dos Requisitos; verificar e validar = RADD.",
+    "Valor no BACCM inclui intangíveis; necessidade inclui **oportunidades**, não só problemas.",
+    "BABOK é guia de boas práticas, não metodologia prescritiva."
+   ],
+   "fontes": [
+    {
+     "titulo": "IIBA - BABOK Guide (visão geral)",
+     "url": "https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/"
+    },
+    {
+     "titulo": "IIBA - Creating the BACCM",
+     "url": "https://www.iiba.org/professional-development/knowledge-centre/ba-connection/creating-the-baccm-business-analysis-core-concept-model/"
+    },
+    {
+     "titulo": "IIBA - Task cards: Elicitation and Collaboration",
+     "url": "https://www.iiba.org/contentassets/05fff37ba2b84f86887dc3f876085547/all-task-cards-elicitation-and-collaboration.pdf"
+    },
+    {
+     "titulo": "IIBA - The Business Analysis Standard: Summary (6 KAs, 30 tarefas)",
+     "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/5-summary/"
+    },
+    {
+     "titulo": "IIBA - Task card: Plan Stakeholder Engagement",
+     "url": "https://www.iiba.org/contentassets/3207518a99fd4ba38456a78cff616a20/task-card-plan-stakeholder-engagement.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-41",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-46",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-47"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 3,
+    "percentualMateria": 0.05
+   }
+  },
+  {
+   "id": "bpm-automacao",
+   "status": "revisado",
+   "resumo": "**BPM (Business Process Management)** é a disciplina de gestão que identifica, modela, analisa, redesenha, implementa, monitora e melhora continuamente processos ponta a ponta. A notação padrão é o **BPMN 2.0** (OMG; também ISO/IEC 19510). Automação vai de BPMS/workflow a **RPA** e plataformas **low-code/no-code**.",
+   "conteudo": "## Conceitos\n\n- **Classificação de processos** (BPM CBOK/ABPMP — a confirmar redação): **primários** (finalísticos/operacionais/de negócio: entregam valor diretamente ao cliente externo, ligados à missão), **de suporte** (apoiam os primários: RH, TI, compras) e **de gestão/gerenciamento** (medem, monitoram, controlam).\n- **Ciclo BPM**: planejamento → modelagem/análise (**AS-IS**, estado atual, diagnóstico de gargalos) → desenho (**TO-BE**, estado futuro proposto, com participação dos stakeholders) → implementação → monitoramento → refinamento.\n- **BPMN 2.0 – elementos**:\n  - **Eventos** (círculos): início (borda fina), intermediário (borda dupla), fim (borda grossa); tipos: mensagem, timer, erro, sinal etc.\n  - **Atividades** (retângulos arredondados): tarefa, subprocesso.\n  - **Gateways** (losangos): **exclusivo (X)** – um único caminho conforme condição; **paralelo (+)** – divide em **todos** os caminhos simultaneamente, sem condição (e sincroniza na junção); **inclusivo (O)** – um ou mais caminhos cujas condições sejam verdadeiras; **baseado em eventos** – o caminho depende do evento que ocorrer primeiro.\n  - **Fluxos**: de sequência (dentro do pool), de **mensagem** (entre pools), associação. **Pools** (participantes) e **lanes** (papéis/áreas).\n- **Abordagens de mudança**: melhoria contínua (incremental, PDCA, Lean, Six Sigma) × **BPR** (reengenharia: redesenho radical).\n- **Sistemas corporativos**: **ERP** (integra áreas internas da empresa em base única), **CRM** (relacionamento com clientes), **SCM** (cadeia de suprimentos ponta a ponta: fornecedores → produção → distribuição → consumidor), **EAI** (integração de aplicações via middleware).\n- **RPA**: \"robôs\" de software que imitam ações humanas na interface para automatizar **tarefas** repetitivas, baseadas em regras, sem julgamento. **Complementa** o BPM (pode ser componente de uma estratégia BPM); BPM trata o processo ponta a ponta.\n- **Low-code/no-code**: desenvolvimento visual (arrastar e soltar). No-code: usuários de negócio sem programar; low-code: reduz código, mas exige conhecimento técnico para customizações e integrações. Ambos exigem entendimento do processo; riscos: *shadow IT*, *lock-in*, governança.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital)**:",
+    "**FGV – TCE-SC 2026 (Auditor TI), Q88**: dividir o fluxo em dois caminhos simultâneos sem condição → **Parallel Gateway (+)** (B)."
+   ],
+   "pegadinhas": [
+    "Paralelo (+) não avalia condição; inclusivo (O) avalia e pode ativar vários; exclusivo (X) ativa só um.",
+    "Fluxo de mensagem só **entre** pools; fluxo de sequência não cruza pools.",
+    "RPA automatiza tarefas na camada de interface; não redesenha processos.",
+    "ERP integra a empresa internamente; SCM foca a cadeia de suprimentos com parceiros externos.",
+    "BPR = mudança radical; melhoria contínua = incremental."
+   ],
+   "fontes": [
+    {
+     "titulo": "OMG - Business Process Model and Notation (BPMN) 2.0.2",
+     "url": "https://www.omg.org/spec/BPMN/2.0.2/"
+    },
+    {
+     "titulo": "Red Hat - BPMN2 gateways",
+     "url": "https://docs.redhat.com/en/documentation/red_hat_process_automation_manager/7.6/html/designing_business_processes_in_business_central/bpmn-gateways_business-processes"
+    },
+    {
+     "titulo": "ENAP - Módulo 4: ferramentas para gestão de processos",
+     "url": "https://repositorio.enap.gov.br/handle/1/2900"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-42",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-44",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-45",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-54",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-55",
+    "fgv-tcesc-2026-auditor-ti-88",
+    "fgv-sefazam-2022-analista-ti-manha-63",
+    "fgv-sefazam-2022-analista-ti-manha-64",
+    "fgv-sefazam-2022-analista-ti-manha-65",
+    "fgv-sefazam-2022-analista-ti-manha-66",
+    "fgv-sefazam-2022-analista-ti-manha-67",
+    "fgv-sefazam-2022-analista-ti-manha-68",
+    "fgv-sefazam-2022-analista-ti-manha-69",
+    "fgv-sefazam-2022-analista-ti-manha-70",
+    "fgv-sjc-2024-analista-ti-47",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-23",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-25",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-28",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-33",
+    "fgv-seplagniteroi-2024-appgg-ti-62",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-47",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-42",
+    "fgv-tcepe-2025-auditor-ti-52",
+    "fgv-tcepe-2025-analista-ti-52",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-50",
+    "fgv-tcepi-2025-auditor-ti-dados-100"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 26,
+    "percentualMateria": 0.43
+   }
+  },
+  {
+   "id": "design-thinking",
+   "status": "revisado",
+   "resumo": "**Design Thinking** é uma abordagem de inovação **centrada no ser humano**, colaborativa, multidisciplinar e **iterativa**, que equilibra desejabilidade (pessoas), viabilidade (negócio) e praticabilidade (tecnologia). É indicada para **problemas mal definidos / perversos (*wicked problems*)**.",
+   "conteudo": "## Conceitos\n\n- **Modelo d.school (Stanford)** – 5 modos, não lineares: **Empatizar** (observar, entrevistar, imergir no contexto do usuário) → **Definir** (sintetizar em uma declaração de problema/ponto de vista) → **Idear** (gerar muitas ideias, *brainstorming*, adiar julgamento) → **Prototipar** (representações rápidas e baratas) → **Testar** (feedback do usuário; volta a etapas anteriores).\n- **Duplo Diamante (Design Council, 2005)**: **Descobrir** (divergir sobre o problema) → **Definir** (convergir) → **Desenvolver** (divergir sobre soluções) → **Entregar** (convergir, testar em pequena escala). Primeiro diamante = problema certo; segundo = solução certa.\n- **Wicked problems (Rittel e Webber, 1973)**: não têm formulação definitiva nem regra de parada; soluções não são certas/erradas, apenas melhores/piores; cada problema é único; cada solução é \"operação de tiro único\"; não há conjunto enumerável de soluções. Opõem-se a problemas \"domesticados\" (*tame*).\n- **Ferramentas**: personas, mapa de empatia, jornada do usuário, *blueprint* de serviço, *How Might We* (\"Como poderíamos...\"), matriz de posicionamento, MVP, prototipagem em papel, *storyboard*.\n- **Relação com outras práticas**: Lean Startup (construir-medir-aprender) e Ágil (entrega incremental) costumam seguir o DT.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital), Q51** (natureza dos wicked problems): **anulada**. Duas alternativas descreviam corretamente o conceito — B (rede complexa de fatores, sem resolução definitiva, soluções só mitigam) e D (sem objetivos claros nem soluções pré-determinadas, abordagem iterativa) —, o que provavelmente motivou a anulação (justificativa oficial: a confirmar)."
+   ],
+   "pegadinhas": [
+    "O processo **não é linear**: modos se repetem e se sobrepõem.",
+    "Wicked problems **não** têm requisitos estáveis, **não** são isoláveis e **exigem** visão multidisciplinar.",
+    "Na ideação, críticas são adiadas; a seleção vem depois.",
+    "Empatia vem **antes** de definir o problema (não se parte da solução)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Stanford d.school - Design Thinking Bootleg",
+     "url": "https://dschool.stanford.edu/resources/design-thinking-bootleg"
+    },
+    {
+     "titulo": "Design Council - Framework for Innovation (Double Diamond)",
+     "url": "https://www.designcouncil.org.uk/our-resources/framework-for-innovation/"
+    },
+    {
+     "titulo": "Rittel & Webber (1973) - Dilemmas in a General Theory of Planning (Policy Sciences)",
+     "url": "https://doi.org/10.1007/BF01405730"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-51"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 1,
+    "percentualMateria": 0.02
+   }
+  },
+  {
+   "id": "requisitos",
+   "status": "revisado",
+   "resumo": "**Engenharia de Requisitos** abrange **elicitação** (descoberta), **análise**, **especificação**, **validação** e **gerência** de requisitos. A FGV cobra técnicas de elicitação, histórias de usuário, MVP e técnicas de validação (revisão, prototipação, casos de teste).",
+   "conteudo": "## Conceitos\n\n- **Tipos**: **funcionais** (o que o sistema faz); **não funcionais** (qualidades/restrições: desempenho, segurança, usabilidade, disponibilidade); de domínio; de negócio, de usuário/stakeholder, de sistema.\n- **Técnicas de elicitação** (lista não exaustiva; o BABOK traz 50 técnicas gerais):\n  - **Entrevista** (estruturada/não estruturada), **questionário**.\n  - **Brainstorming**: geração ampla e criativa de ideias em grupo, **sem críticas imediatas**.\n  - **Grupo focal**: grupo de usuários/clientes discute atitudes e percepções sobre um produto, conduzido por moderador.\n  - **Workshop de requisitos** (ex.: JAD): sessão estruturada e facilitada para definir/consolidar requisitos com stakeholders.\n  - **Observação/etnografia** (passiva ou ativa, imersão no ambiente de trabalho), análise de documentos, **prototipação**, cenários e casos de uso, análise de interfaces.\n- **Ágil**: **histórias de usuário** (\"Como <papel>, quero <objetivo>, para <benefício>\"); critérios **INVEST** (independente, negociável, valiosa, estimável, pequena, testável) e **3 Cs** (cartão, conversa, confirmação); critérios de aceitação; podem expressar restrições/requisitos não funcionais. Backlog do produto.\n- **MVP (Produto Mínimo Viável)**: versão com o mínimo de funcionalidades para **testar hipóteses** de negócio e aprender com usuários reais em mercados incertos (Lean Startup).\n- **Validação** (requisitos certos para o cliente): **revisões/inspeções**, **prototipação**, **geração de casos de teste** (requisito difícil de testar indica problema), análise de modelos. São **complementares**.\n- **Verificação**: requisitos bem escritos, consistentes, completos, não ambíguos, rastreáveis.\n- **Gerência**: rastreabilidade (matriz), controle de mudanças, priorização (MoSCoW: *Must, Should, Could, Won't*).",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital)**:"
+   ],
+   "pegadinhas": [
+    "Palavras absolutas (\"exclusivamente\", \"limitada a\", \"substitui\") costumam tornar a assertiva falsa.",
+    "Brainstorming ≠ grupo focal: grupo focal colhe percepções de usuários; brainstorming gera ideias sem julgamento.",
+    "Validação (o requisito certo) ≠ verificação (o requisito escrito certo).",
+    "MVP não é \"versão incompleta de baixa qualidade\"; é instrumento de aprendizado."
+   ],
+   "fontes": [
+    {
+     "titulo": "IEEE - SWEBOK Guide v4 (Software Requirements)",
+     "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering"
+    },
+    {
+     "titulo": "IIBA - Task cards: Elicitation and Collaboration",
+     "url": "https://www.iiba.org/contentassets/05fff37ba2b84f86887dc3f876085547/all-task-cards-elicitation-and-collaboration.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-48",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-49",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-50",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-38",
+    "fgv-pbh-2023-apg-ciencia-computacao-41",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-20",
+    "fgv-dataprev-2024-ati-desenvolvimento-54",
+    "fgv-alema-2023-analista-sistemas-32",
+    "fgv-mpsc-2022-analista-ti-66",
+    "fgv-tcepe-2025-auditor-ti-62",
+    "fgv-tcepe-2025-auditor-ti-68",
+    "fgv-tcepe-2025-analista-ti-68",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-63",
+    "fgv-tcepi-2025-auditor-ti-dados-97",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-51",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-52",
+    "fgv-cgesc-2023-auditor-computacao-tarde-7"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 17,
+    "percentualMateria": 0.28
+   }
+  },
+  {
+   "id": "visualizacao-dados",
+   "status": "revisado",
+   "resumo": "**Visualização de dados** é a escolha da representação gráfica adequada ao **tipo de dado** e à **pergunta** (comparação, composição, distribuição, relação, evolução temporal, espacial). Na prova também aparecem ferramentas de BI/planilha para preparar dados (Power Query, Power BI).",
+   "conteudo": "## Conceitos\n\n- **Tipo de dado → gráfico**:\n  - **Séries temporais**: gráfico de **linha** (índice/linha), área, barras por período.\n  - **Categóricos**: **barras/colunas** (comparação), **pizza/rosca** (composição de poucas partes de um todo).\n  - **Multivariados/relações**: **dispersão** e **matriz de dispersão** (*scatterplot matrix*), bolhas, coordenadas paralelas, mapa de calor de correlação.\n  - **Espaciais/geográficos**: mapas coropléticos, **mapas de calor** sobre território, mapas de símbolos.\n  - **Distribuição**: histograma, *boxplot*, violino.\n  - **Hierárquicos**: *treemap*, *sunburst*.\n- **Boas práticas**: eixo de barras começando em zero; evitar 3D e pizza com muitas fatias; cores com significado e acessíveis; *data-ink ratio* (Tufte); título que diga a mensagem.\n- **Dashboards e BI**: KPIs, filtros, *drill-down*. Ferramentas: Power BI, Tableau, Looker, Grafana (operacional).\n- **Power Query** (Excel e Power BI): mecanismo de **ETL** — conecta a centenas de fontes (arquivos, pastas, bancos, web), **transforma** dados com interface gráfica (linguagem M) e permite **atualizar** a consulta para refletir alterações nas fontes, sem copiar e colar. Power Pivot: modelo de dados/DAX.",
+   "pontosCobrados": [
+    "**FGV – STN 2024 (Auditor TI, Transformação Digital), Q52**: associação → matriz de dispersão = **multivariados (2)**; mapa de calor = **espaciais (3)**; gráfico de linha = **séries temporais (1)**; pizza = **categóricos (4)** → **2 – 3 – 1 – 4** (C).",
+    "**FGV – TCE-SC 2026 (Auditor TI), Q90**: consolidar 12 planilhas em relatório anual que se atualiza automaticamente, extraindo e transformando dados externos → **Power Query** (C)."
+   ],
+   "pegadinhas": [
+    "\"Mapa de calor\" pode ser matriz de correlação (multivariado) ou mapa geográfico; na questão FGV foi associado a **dados espaciais**.",
+    "Pizza só para composição de poucas categorias; não para tendência temporal.",
+    "Colar Especial → Valores **quebra** o vínculo com a fonte; macro de formatação não extrai dados."
+   ],
+   "fontes": [
+    {
+     "titulo": "Microsoft Learn - What is Power Query?",
+     "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query"
+    },
+    {
+     "titulo": "Financial Times - Visual Vocabulary",
+     "url": "https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-transformacao-digital-52",
+    "fgv-tcesc-2026-auditor-ti-90",
+    "fgv-sefazam-2022-analista-ti-tarde-38",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-52",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-7",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-46",
+    "fgv-tjdft-2022-analista-dados-41",
+    "fgv-tcees-2023-auditor-ti-30"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 8,
+    "percentualMateria": 0.13
+   }
+  }
+ ]
+}

@@ -1,0 +1,2316 @@
+[
+ {
+  "id": "bcb2024-ti-51",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito de aprendizagem de máquina, deep learning e processamento de linguagem natural, julgue os itens seguintes.",
+  "enunciado": "BoW (bag of words) é uma técnica de processamento de linguagem natural que transforma um texto em um vetor, considerando a frequência e a ordem ou o contexto das palavras presentes.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-52",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito de aprendizagem de máquina, deep learning e processamento de linguagem natural, julgue os itens seguintes.",
+  "enunciado": "A validação cruzada é uma técnica utilizada para prover a generalização de um modelo treinado, aprimorando seu desempenho e identificando problemas potenciais, como overfitting e underfitting.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-54",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito de aprendizagem de máquina, deep learning e processamento de linguagem natural, julgue os itens seguintes.",
+  "enunciado": "Na validação cruzada K-fold em que k = 5, os dados são divididos em 5 partes, sendo um subconjunto de tamanho k − 1 para teste e o restante para validação, o que resulta em uma métrica de avaliação média para o modelo.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-57",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito dos tipos de aprendizado de máquina, julgue os itens a seguir.",
+  "enunciado": "O agrupamento é um método de aprendizado não supervisionado que busca a similaridade entre os dados e, uma vez identificada tal similaridade, organiza os itens em clusters específicos.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-58",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "A respeito dos tipos de aprendizado de máquina, julgue os itens a seguir.",
+  "enunciado": "O aprendizado por transferência transdutiva ocorre quando os domínios de origem e alvo são os mesmos, mas as tarefas que o modelo deve concluir são diferentes.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-59",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Em relação aos grandes modelos de linguagem (LLM) e à inteligência artificial generativa, julgue os itens subsequentes.",
+  "enunciado": "O parâmetro temperature em LLM regula a amplitude da diversidade e criatividade nas previsões produzidas pelo modelo.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-60",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Em relação aos grandes modelos de linguagem (LLM) e à inteligência artificial generativa, julgue os itens subsequentes.",
+  "enunciado": "Uma thread representa uma entidade que pode ser configurada para responder às mensagens de um usuário a partir de vários parâmetros, como modelo, instruções e ferramentas.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-62",
+  "topicos": [
+   {
+    "id": "mlops",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsecutivos, relativos a versionamento e automação do ciclo de produção de modelos de aprendizado de máquina em operações de aprendizado de máquina (MLOps).",
+  "enunciado": "A automação do ciclo de produção de modelos de aprendizado de máquina percorre diversas etapas, desde a ingestão de dados até a implantação, e inclui atividades como pré-processamento, treinamento de modelos e validação.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-63",
+  "topicos": [
+   {
+    "id": "mlops",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Julgue os itens subsecutivos, relativos a versionamento e automação do ciclo de produção de modelos de aprendizado de máquina em operações de aprendizado de máquina (MLOps).",
+  "enunciado": "Em MLOps, o controle de versão abrange o monitoramento das mudanças nos ativos de aprendizado de máquina, visando assegurar a reprodutibilidade e a auditabilidade dos treinamentos desses modelos.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "bcb2024-ti-64",
+  "topicos": [
+   {
+    "id": "governanca-etica-ia",
+    "confianca": 0.9
+   }
+  ],
+  "comando": "Em relação à privacidade em governança e ética de inteligência artificial, julgue o item seguinte.",
+  "enunciado": "De acordo com os princípios de governança e ética relativos à inteligência artificial, a opacidade sobre os algoritmos é encorajada como prática padrão para garantir a eficácia dos sistemas.",
+  "textoBase": null,
+  "alternativas": null,
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-87",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O algoritmo Naive Bayes é amplamente utilizado em problemas de classificação, especialmente em aplicações de processamento de linguagem natural e análise de texto. O princípio fundamental do algoritmo Naive Bayes",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "baseia-se na técnica de clustering para agrupar instâncias semelhantes."
+   },
+   {
+    "letra": "B",
+    "texto": "calcula a média ponderada dos atributos para determinar a classe de um exemplo."
+   },
+   {
+    "letra": "C",
+    "texto": "considera a independência condicional entre os atributos dos dados."
+   },
+   {
+    "letra": "D",
+    "texto": "utiliza redes neurais profundas para modelar relações complexas entre os atributos."
+   },
+   {
+    "letra": "E",
+    "texto": "utiliza uma abordagem de força bruta para encontrar a solução ótima de classificação."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-88",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Algumas importantes bibliotecas de programação em Python desempenham papel crucial no desenvolvimento de soluções eficientes para uma variedade de problemas em Ciência de Dados e Aprendizado de Máquina. O objetivo principal da biblioteca Pandas no contexto da ciência de dados e análise de dados é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "facilitar a manipulação e análise de dados estruturados pela disponibilização de opções de estruturas de dados."
+   },
+   {
+    "letra": "B",
+    "texto": "fornecer ferramentas para processamento de linguagem natural e textos."
+   },
+   {
+    "letra": "C",
+    "texto": "oferecer uma interface de alto nível para construção e treinamento de modelos de redes neurais."
+   },
+   {
+    "letra": "D",
+    "texto": "prover funcionalidades para manipulação de datas e horas de forma eficiente."
+   },
+   {
+    "letra": "E",
+    "texto": "realizar cálculos numéricos eficientes e manipulação de arrays multidimensionais."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-90",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os modelos de aprendizado de máquina desempenham um papel fundamental na análise e interpretação de dados em uma variedade de domínios. Uma característica dos modelos de aprendizado de máquina supervisionados e não supervisionados é que modelos supervisionados",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "exploram a detecção de outliers, enquanto modelos não supervisionados usam dados representados em formatos como XML ou JSON para treinamento.."
+   },
+   {
+    "letra": "B",
+    "texto": "geralmente têm menos tendência ao overfitting do que modelos não supervisionados."
+   },
+   {
+    "letra": "C",
+    "texto": "requerem dados rotulados para treinamento, enquanto modelos não supervisionados podem funcionar com dados não rotulados."
+   },
+   {
+    "letra": "D",
+    "texto": "são mais adequados para tarefas de análise exploratória de dados, enquanto modelos não supervisionados são mais adequados para previsão de séries temporais."
+   },
+   {
+    "letra": "E",
+    "texto": "são usados apenas para classificação, enquanto modelos não supervisionados são usados apenas para agrupamento."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-92",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Processamento de Linguagem Natural (PLN) é uma área de estudo dedicada à pesquisa e desenvolvimento de métodos e sistemas que visam compreender e processar a linguagem humana por meio de computadores. São paradigmas de PLN:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Neural e Simbólico."
+   },
+   {
+    "letra": "B",
+    "texto": "Neural e Regressivo."
+   },
+   {
+    "letra": "C",
+    "texto": "Estatístico e Sentimental."
+   },
+   {
+    "letra": "D",
+    "texto": "Neural e Sentimental."
+   },
+   {
+    "letra": "E",
+    "texto": "Simbólico e Sentimental."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-94",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A inteligência artificial generativa (IA generativa) é um campo da inteligência artificial que se concentra na capacidade de criar novos conteúdos e ideias de forma autônoma. Em vez de simplesmente responder a comandos ou fornecer respostas predefinidas, uma IA generativa tem a capacidade de gerar conteúdos originais em uma variedade de formas, como texto, imagens, áudio e vídeo. São exemplos de categorias amplas de modelos de IA generativa",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Autocodificadores variacionais e Multilayer Perceptrons."
+   },
+   {
+    "letra": "B",
+    "texto": "Transformadores e Algoritmos de retropropagação."
+   },
+   {
+    "letra": "C",
+    "texto": "Autocodificadores variacionais e Redes Adversariais."
+   },
+   {
+    "letra": "D",
+    "texto": "Algoritmos de retropropagação e ChatGPT."
+   },
+   {
+    "letra": "E",
+    "texto": "Gemini e Multilayer Perceptrons."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-2",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na trajetória evolutiva da Inteligência Artificial (IA), diversos marcos e transições têm delineado seu progresso e desafios. Nesse contexto, avalie se as afirmativas a seguir, que destacam momentos críticos na história da IA, são verdadeiras (V) ou falsas (F).\n( ) Os Invernos da IA representam períodos de avanço tecnológico acelerado e investimento maciço em pesquisa de IA, marcados pela rápida adoção de tecnologias de IA em diversos setores sem qualquer ceticismo ou crítica.\n( ) Introduzida em 2012, AlexNet é uma rede neural convolucional que competiu no desafio ImageNet, marcando um ponto de inflexão significativo para o campo do Deep Learning ao demonstrar a capacidade das redes neurais profundas em tarefas de visão computacional.\n( ) O aprendizado de máquina (Machine Learning) foi abandonado nos anos 90 e 2000 devido à falta de progresso teórico e prático, com a comunidade de IA se movendo unicamente para o estudo teórico da computação.\n( ) O lançamento do GPT-3 pela OpenAI representou um avanço substancial na geração automática de texto, oferecendo capacidades impressionantes de geração de linguagem natural e abrindo novas possibilidades para a aplicação de IA em diversos domínios.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – V – F."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-8",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No estudo avançado da Inteligência Artificial (IA), pesquisadores e desenvolvedores exploram as nuances e os potenciais futuros da tecnologia, distinguindo entre Inteligência Artificial Estreita (ANI), Geral (AGI) e Superinteligente (ASI). Cada uma dessas categorias representa um marco distinto no desenvolvimento da IA, com implicações profundas para a sociedade, economia e filosofia. Acerca do tema, avalie se as seguintes afirmações são verdadeiras (V) ou falsas (F).\n( ) ANI, embora seja a forma mais comum de IA atualmente, possui capacidades de aprendizado e adaptação que permitem a transição natural para AGI sem intervenção humana direta, já que se baseia em algoritmos que podem evoluir autonomamente.\n( ) AGI representa um ponto de inflexão teórico na pesquisa de IA, onde máquinas adquirem a habilidade de realizar qualquer tarefa cognitiva humana, incluindo aquelas que exigem compreensão emocional e social, algo que ainda não foi alcançado devido às limitações atuais da tecnologia e compreensão da consciência.\n( ) ASI, como conceito, introduz a possibilidade de uma IA com capacidades que transcendem amplamente a inteligência humana, incluindo a habilidade de gerar inovações científicas e tecnológicas de forma independente, levantando preocupações éticas e existenciais sobre o controle humano sobre tais entidades.\n\nAs afirmações são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – F."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-9",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que corresponde à rede neural especialmente projetada para superar o problema do desvanecimento do gradiente em sequências longas, empregando células de memória capazes de manter informações por períodos extensos, tornando-a ideal para processar e prever eventos em dados de série temporal com dependências de longo prazo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CNN"
+   },
+   {
+    "letra": "B",
+    "texto": "LSTM"
+   },
+   {
+    "letra": "C",
+    "texto": "SVM"
+   },
+   {
+    "letra": "D",
+    "texto": "RNN"
+   },
+   {
+    "letra": "E",
+    "texto": "MLP"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-10",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do Processamento de Linguagem Natural, a geração aumentada de recuperação (ou RAG, do inglês Retrieval- Augmented Generation) é uma técnica que visa a melhorar a acurácia e a confiabilidade de modelos de IA Generativa. O objetivo principal dessa técnica é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "facilitar a interação entre modelos de IA generativa e interfaces de usuário, melhorando a experiência do usuário ao gerar respostas mais interativas."
+   },
+   {
+    "letra": "B",
+    "texto": "diminuir o volume de dados necessário para o treinamento de modelos de IA concentrando-se exclusivamente em dados de alta qualidade."
+   },
+   {
+    "letra": "C",
+    "texto": "aumentar a capacidade dos modelos de IA generativa de produzir conteúdo visual, como imagens e vídeos, a partir de descrições textuais."
+   },
+   {
+    "letra": "D",
+    "texto": "integrar técnicas de aprendizado por reforço para permitir que modelos de IA generativa aprendam com seus próprios erros e sucessos durante a geração de texto."
+   },
+   {
+    "letra": "E",
+    "texto": "enriquecer os modelos de IA generativa com informações obtidas de bases de dados externas no momento da geração, elevando a precisão e a riqueza dos textos gerados."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-11",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na área de Engenharia de Prompt, várias técnicas são usadas para melhorar a capacidade de modelos de linguagem em entender e responder perguntas complexas ou realizar tarefas específicas.\nCom base na compreensão dessas técnicas, avalie se as seguintes afirmações são verdadeiras (V) ou falsas (F).\n( ) Zero-Shot Prompting é uma técnica que requer um grande conjunto de exemplos específicos para treinar o modelo antes de ser capaz de realizar uma tarefa ou responder a uma pergunta.\n( ) Chain-of-Thought (COT) envolve instruir o modelo de linguagem para decompor um problema complexo em etapas menores e mais gerenciáveis, detalhando o processo de raciocínio para chegar à resposta.\n( ) Few-Shot Prompting utiliza apenas alguns exemplos selecionados para guiar o modelo na execução de uma tarefa, demonstrando como realizar a tarefa com um número limitado de referências.\n( ) Zero-Shot COT combina a técnica de Chain-of-Thought com a abordagem Zero-Shot, permitindo que o modelo decomponha e resolva problemas complexos sem a necessidade de exemplos específicos de treinamento prévio.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – V – V."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-12",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um projeto de pesquisa avançado na área de reabilitação física, uma equipe multidisciplinar está desenvolvendo uma solução inovadora baseada em Visão Computacional e IA para auxiliar na recuperação de pacientes que sofreram lesões musculoesqueléticas. A tecnologia precisa capturar e analisar os movimentos do corpo humano, avaliando a execução correta dos exercícios e sugerindo ajustes para garantir a eficácia da reabilitação. A tecnologia deve, ainda, ser capaz de interpretar a complexidade dos movimentos humanos, identificando posições e partes específicas do corpo e garantindo que os pacientes mantenham a postura adequada durante toda a sessão de exercícios.\nCom base nessas informações, assinale a técnica de visão computacional e Inteligência Artificial fundamental para o desenvolvimento desse sistema.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Estimativa de Pose (Pose Estimation)."
+   },
+   {
+    "letra": "B",
+    "texto": "Detecção de Objeto (Object Detection)."
+   },
+   {
+    "letra": "C",
+    "texto": "Reconhecimento de Atividade (Activity Recognition)."
+   },
+   {
+    "letra": "D",
+    "texto": "Structure from Motion (SfM)."
+   },
+   {
+    "letra": "E",
+    "texto": "Localização e Mapeamento Simultâneos (SLAM)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-64",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um exemplo da aplicação do MapReduce bem conhecido é a contagem de palavras num arquivo de texto. A partir de um arquivo com linhas de texto, a tarefa é produzir a lista de palavras acompanhadas com a frequência que aparecem no texto. A sequência mais adequada de aplicação das fases para essa tarefa, além das fases de entrada e saída, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Mapping – Reducing – Shuffling – Splitting."
+   },
+   {
+    "letra": "B",
+    "texto": "Splitting – Counting – Mapping – Reducing."
+   },
+   {
+    "letra": "C",
+    "texto": "Splitting – Mapping – Counting – Reducing."
+   },
+   {
+    "letra": "D",
+    "texto": "Splitting – Mapping – Shuffling – Counting;"
+   },
+   {
+    "letra": "E",
+    "texto": "Splitting – Mapping – Shuffling – Reducing;"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-66",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de análise de dados numéricos em aplicações de Big Data, há casos em que é necessário lidar com a identificação/isolamento de outliers. Uma das técnicas utilizadas nesses casos é baseada na fórmula a seguir. Z = (x – µ) / σ Na fórmula, “Z” é um fator (ou escore) que permite estabelecer se o valor numérico “x” deve ser considerado um outlier ou não. Os símbolos “µ” e “σ” empregados na fórmula significam respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "desvio padrão; quantidade de valores avaliados."
+   },
+   {
+    "letra": "B",
+    "texto": "média aritmética; variância."
+   },
+   {
+    "letra": "C",
+    "texto": "mediana; quantidade de valores avaliados."
+   },
+   {
+    "letra": "D",
+    "texto": "média aritmética; desvio padrão."
+   },
+   {
+    "letra": "E",
+    "texto": "variância; desvio padrão."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-8",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O HDFS foi projetado para armazenar arquivos grandes como uma sequência de blocos. Em relação à replicação dos dados, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A replicação de blocos de dados não ocorre quando o NameNode está no estado Safemode."
+   },
+   {
+    "letra": "B",
+    "texto": "O fator de replicação pode ser especificado no momento da criação de um arquivo e pode ser alterado posteriormente."
+   },
+   {
+    "letra": "C",
+    "texto": "Os arquivos no HDFS são de gravação única (write-once) com exceção para acréscimos e truncamentos, e têm estritamente um writer a qualquer momento."
+   },
+   {
+    "letra": "D",
+    "texto": "Um bloco é considerado replicado com segurança quando as três réplicas desse bloco de dados são verificadas com o NameNode."
+   },
+   {
+    "letra": "E",
+    "texto": "Como o NameNode não permite que os DataNodes tenham várias réplicas do mesmo bloco, o número máximo de réplicas criadas é o número total de DataNodes naquele momento."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-10",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Apache Spark é um framework para processamento paralelo e oferece suporte ao processamento na memória para aumentar o desempenho de aplicações de big data. Em relação aos RDDs e a suas operações, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os RDDs suportam dois tipos de operações: transformações, que criam um novo conjunto de dados a partir de um existente, e ações, que retornam um valor ao Driver Program após executar uma computação no conjunto de dados."
+   },
+   {
+    "letra": "B",
+    "texto": "Map é uma transformação que passa cada elemento do conjunto de dados por uma função e retorna um novo RDD representando os resultados."
+   },
+   {
+    "letra": "C",
+    "texto": "Reduce é uma ação que agrega todos os elementos do RDD usando alguma função e retorna o resultado final ao Driver Program."
+   },
+   {
+    "letra": "D",
+    "texto": "Todas as transformações no Spark são lazy, pois não calculam seus resultados imediatamente. Em vez disso, eles apenas lembram as transformações aplicadas a algum conjunto de dados."
+   },
+   {
+    "letra": "E",
+    "texto": "As transformações só são computadas quando uma ação ou determinadas transformações exigem que um resultado seja retornado Driver Program."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-14",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "1. linhas = sc.textFile(\"dados.txt\")\n2. linhasComprimento = linhas.map(lambda s: len(s))\n3. totalComprimento = linhasComprimento.reduce(lambda a, b: a + b)\n\nEm relação ao código pyspark acima, assinale a afirmativa incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A primeira linha define um RDD a partir de um arquivo externo; este conjunto de dados não é carregado na memória."
+   },
+   {
+    "letra": "B",
+    "texto": "A variável linhas não é apenas um ponteiro para o arquivo."
+   },
+   {
+    "letra": "C",
+    "texto": "A segunda linha define linhasComprimento como resultado de uma transformação map."
+   },
+   {
+    "letra": "D",
+    "texto": "A variável linhasComprimento não é calculada imediatamente, devido à propriedade lazy."
+   },
+   {
+    "letra": "E",
+    "texto": "A terceira linha executa o reduce, que é uma ação."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-15",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A recente explosão de machine learning e deep learning tornou os tensores populares. TensorFlow e PyTorch são dois frameworks com suporte a API de tensor. Em relação aos tensores, assinale a opção incorreta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tensor representa um array multidimensional junto com operações definidas."
+   },
+   {
+    "letra": "B",
+    "texto": "Os tensores, internamente, são implementados como estruturas de dados leves que mantêm um ponteiro para o armazenamento e outros metadados, como tamanho e forma."
+   },
+   {
+    "letra": "C",
+    "texto": "Os próprios dados do tensor são armazenados em um buffer contíguo."
+   },
+   {
+    "letra": "D",
+    "texto": "Utilizar um buffer contíguo permite que vários tensores compartilhem os mesmos dados, mas forneçam diferentes visualizações."
+   },
+   {
+    "letra": "E",
+    "texto": "Quando os tensores têm dimensões diferentes, certas operações não podem ser realizadas sem primeiro colocar os tensores nas mesmas dimensões, para isso possuem a operação automática denominada replicação."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-73",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para processar terabytes de logs de notas fiscais eletrônicas, o TCE-SC utiliza um cluster Apache Spark. O Auditor nota que o processamento está lento devido ao excesso de movimentação de dados entre os nós da rede durante operações de agrupamento. A operação do Spark conhecida por causar esse fenômeno de Shuffle e que deve ser utilizada com cautela em grandes datasets é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "map()"
+   },
+   {
+    "letra": "B",
+    "texto": "filter()"
+   },
+   {
+    "letra": "C",
+    "texto": "groupByKey()"
+   },
+   {
+    "letra": "D",
+    "texto": "broadcast()"
+   },
+   {
+    "letra": "E",
+    "texto": "first()"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-76",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE-SC está a implementar um assistente virtual para auxiliar os auditores na consulta de normas jurídicas complexas. Para evitar alucinações do modelo de linguagem (LLM) e garantir que as respostas sejam baseadas estritamente no repositório de resoluções do Tribunal, a equipe técnica optou pela arquitetura Retrieval-Augmented Generation (RAG). No fluxo de funcionamento de um sistema RAG, o papel fundamental do Vector Database é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "armazenar as representações matemáticas dos documentos para permitir a busca por similaridade semântica."
+   },
+   {
+    "letra": "B",
+    "texto": "realizar a tradução juramentada dos termos técnicos para linguagem natural."
+   },
+   {
+    "letra": "C",
+    "texto": "armazenar o código-fonte do modelo pré-treinado para ajuste fino."
+   },
+   {
+    "letra": "D",
+    "texto": "substituir completamente o LLM na geração do texto final da resposta."
+   },
+   {
+    "letra": "E",
+    "texto": "gerir o histórico de conversas do usuário em formato de texto estruturado JSON."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-84",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Auditor de Controle Externo precisa processar grandes volumes de dados de georreferenciação de obras públicas em Santa Catarina. Para otimizar o tempo, ele utiliza o paradigma MapReduce. Na fase de MAP desse paradigma, a ação principal executada nos blocos de dados distribuídos é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "consolidar todos os resultados parciais num único servidor central."
+   },
+   {
+    "letra": "B",
+    "texto": "filtrar e ordenar os dados por meio de funções de agregação final."
+   },
+   {
+    "letra": "C",
+    "texto": "transformar os dados de entrada em pares de chave-valor."
+   },
+   {
+    "letra": "D",
+    "texto": "eliminar permanentemente os dados duplicados na base de origem."
+   },
+   {
+    "letra": "E",
+    "texto": "realizar o backup dos dados em nós de redundância."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-91",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um pipeline de dados do TCE-SC processa bilhões de registros de notas fiscais usando Spark SQL. O Auditor nota um problema de desbalanceamento de dados no qual um único executor demora muito mais que os outros para completar uma operação de Join, pois uma chave específica possui muito mais registros que as demais. A seguinte técnica avançada de otimização no Spark 3.x permite ao motor de execução identificar esse desequilíbrio em tempo de execução e dividir a partição sobrecarregada em subtarefas menores:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Broadcast Hash Join."
+   },
+   {
+    "letra": "B",
+    "texto": "Adaptive Query Execution com Skew Join Optimization."
+   },
+   {
+    "letra": "C",
+    "texto": "Predicate Pushdown."
+   },
+   {
+    "letra": "D",
+    "texto": "Bucketing com 1024 partições fixas."
+   },
+   {
+    "letra": "E",
+    "texto": "Cache In-Memory em nível de cluster."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-99",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um modelo de classificação foi treinado para identificar transações bancárias fraudulentas. Como as fraudes são eventos muito raros (1 em cada 10.000), o auditor nota que a métrica de Acurácia é enganosa, pois o modelo poderia simplesmente classificar tudo como não fraude, e ainda assim ter 99,99% de acerto. A seguinte métrica seria a mais adequada para avaliar a performance do modelo, nesse cenário de dados altamente desbalanceados, focando na capacidade de detectar o máximo de fraudes reais:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "acurácia global."
+   },
+   {
+    "letra": "B",
+    "texto": "recall."
+   },
+   {
+    "letra": "C",
+    "texto": "precision."
+   },
+   {
+    "letra": "D",
+    "texto": "erro quadrático médio."
+   },
+   {
+    "letra": "E",
+    "texto": "coeficiente de correlação r²."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-29",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.7
+   },
+   {
+    "id": "big-data",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "CRISP-DM é um modelo de referência não proprietário e tecnologicamente neutro que pode ser usado por iniciantes ou especialistas para descrever o ciclo de vida de projetos de Mineração de Dados em seis fases distintas.\n\nA terceira fase do modelo corresponde",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "à modelagem de fluxos de dados."
+   },
+   {
+    "letra": "B",
+    "texto": "ao entendimento do negócio."
+   },
+   {
+    "letra": "C",
+    "texto": "ao entendimento de dados."
+   },
+   {
+    "letra": "D",
+    "texto": "à elicitação de requisitos."
+   },
+   {
+    "letra": "E",
+    "texto": "à preparação de dados."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-30",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia o fragmento a seguir.\n\n“Atualmente, no contexto do Big Data e Data Analytics, faz-se referência às características enunciadas por pesquisadores e produtores de soluções como sendo um conjunto de cinco Vs.\n\nOriginalmente, a definição clássica de Big Data fez referência a três Vs fundamentais: _____, _____ e _____ de dados que demandam formas inovadoras e rentáveis de processamento da informação, para melhor percepção e tomada de decisão.”\n\nAssinale a opção cujos itens completam corretamente as lacunas do fragmento acima, na ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "valor – variança – veracidade."
+   },
+   {
+    "letra": "B",
+    "texto": "validade – velocidade – vocabulário."
+   },
+   {
+    "letra": "C",
+    "texto": "valor – variabilidade – viscosidade."
+   },
+   {
+    "letra": "D",
+    "texto": "variedade – velocidade – volume."
+   },
+   {
+    "letra": "E",
+    "texto": "valor – volatilidade – volume."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-31",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às características dos componentes do ecossistema Hadoop, analise as afirmativas a seguir.\n\nI. Kafka é um gerenciador de armazenamento de dados do tipo colunar de código aberto de fácil integração com MapReduce e Spark, que utiliza o modelo de consistência forte, permite que o desenvolvedor escolha requisitos de consistência por solicitação, incluindo a opção de consistência estritamente serializável.\n\nII. Impala, que tem forte integração com o Kudu, permite que o desenvolvedor de aplicações o utilize para inserir, consultar, atualizar e excluir dados no Kudu usando a sintaxe SQL do Impala. Adicionalmente, permite usar JDBC ou ODBC para conectar aplicativos novos ou pré-existentes escritos em qualquer linguagem, estrutura ou ferramenta de inteligência de negócios.\n\nIII. Kudu permite integrar seu próprio catálogo com o Hive Metastore (HMS). O HMS é o provedor de metadados e catálogo padrão no ecossistema Hadoop. Quando a integração está habilitada, as tabelas Kudu podem ser descobertas e usadas por ferramentas externas com reconhecimento de HMS, mesmo que elas não estejam integradas ao Kudu.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-32",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às arquiteturas de big data, analise as afirmativas a seguir.\n\nI. As arquiteturas de big data suportam um ou mais tipos de carga de trabalho, por exemplo, processamento em lote de fontes de big data em repouso; processamento em tempo real de big data em movimento; exploração interativa de big data e análise preditiva e aprendizado de máquina.\n\nII. A arquitetura kappa aborda o problema da baixa latência criando dois caminhos para o fluxo de dados. Todos os dados que entram no sistema passam por dois caminhos: a camada de lote (caminho frio) que armazena os dados de entrada em sua forma bruta e executa o processamento os dados em lote, e a camada de velocidade (hot path) que analisa os dados em tempo real. Essa camada é projetada para ter baixa latência, em detrimento da precisão.\n\nIII. A arquitetura lambda, posterior à kappa, foi proposta para ser uma alternativa para mitigar os problemas da baixa latência. Lambda tem os mesmos objetivos da kappa, mas com uma distinção importante: todos os dados fluem por um único caminho, usando um sistema de processamento de fluxo de dados. Semelhante à camada de velocidade da arquitetura lambda, todo o processamento de eventos é realizado através de um fluxo único de entrada.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-37",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma regra de associação utilizada em mineração de dados é uma expressão de implicação no formato X → Y, onde X e Y são conjuntos disjuntos de itens, onde X ∩ Y = Ø. A força de uma regra de associação pode ser medida em termos do seu suporte (sup) e confiança (conf).\n\nAssinale a opção que apresenta a definição formal da métrica confiança.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "conf( X → Y) = sup ( X ∪ Y) / N"
+   },
+   {
+    "letra": "B",
+    "texto": "conf( X → Y) = sup ( X ∩ Y) / N^2"
+   },
+   {
+    "letra": "C",
+    "texto": "conf( X → Y) = sup ( X ∩ Y) / sup (Y)"
+   },
+   {
+    "letra": "D",
+    "texto": "conf( X → Y) = sup ( X ∪ Y) / sup (X)"
+   },
+   {
+    "letra": "E",
+    "texto": "conf( X → Y) = sup ( X ∪ Y) / sup (X ∗ Y)"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-39",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Certo grupo de pesquisadores utilizou a regressão logística para construir um classificador binário que estima se uma observação pertence a certo grupo de interesse. Este classificador é baseado em uma única variável explicativa x.\n\nSuponha que a função obtida, após o treinamento, é p(x) = 1 / (1 + eˣ) (com p(x) = 1 indicando que a observação pertence ao grupo de interesse). Uma nova observação tem variável x ≈ ln(3).\n\nEsta nova observação deve ser classificada pelo classificador como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pertencente ao grupo de interesse."
+   },
+   {
+    "letra": "B",
+    "texto": "inconclusivo."
+   },
+   {
+    "letra": "C",
+    "texto": "pertencente ao grupo de interesse e também ao seu complementar."
+   },
+   {
+    "letra": "D",
+    "texto": "não pertencente ao grupo de interesse."
+   },
+   {
+    "letra": "E",
+    "texto": "não pertencente nem ao grupo de interesse nem ao seu complementar."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-40",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre aprendizado profundo (Deep Learning), é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "só pode ser aplicado para produzir classificações binárias."
+   },
+   {
+    "letra": "B",
+    "texto": "consiste em aprendizado de um perceptron de uma camada única."
+   },
+   {
+    "letra": "C",
+    "texto": "é uma família de métodos de aprendizado de máquinas baseado em redes neurais com múltiplas camadas."
+   },
+   {
+    "letra": "D",
+    "texto": "não é adequado para visão computacional."
+   },
+   {
+    "letra": "E",
+    "texto": "oferece a vantagem de sempre conter poucos parâmetros a ajustar durante o processo de aprendizagem."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-41",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O algoritmo KNN (K-nearest neighbors ou k-vizinhos mais próximos) se insere na categoria de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aprendizado por reforço."
+   },
+   {
+    "letra": "B",
+    "texto": "aprendizado não supervisionado."
+   },
+   {
+    "letra": "C",
+    "texto": "aprendizado supervisionado."
+   },
+   {
+    "letra": "D",
+    "texto": "redução de dimensionalidade."
+   },
+   {
+    "letra": "E",
+    "texto": "modelo paramétrico."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-42",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A técnica de validação cruzada é usada para avaliar modelos de classificação.\n\nCom relação a esta técnica, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o erro do modelo é medido sobre os mesmos dados usados para treinar o modelo."
+   },
+   {
+    "letra": "B",
+    "texto": "o conjunto de treinamento contém exatamente os mesmos dados do conjunto de testes."
+   },
+   {
+    "letra": "C",
+    "texto": "o conjunto de treinamento contém o conjunto de testes."
+   },
+   {
+    "letra": "D",
+    "texto": "o conjunto de testes contém o conjunto de treinamento."
+   },
+   {
+    "letra": "E",
+    "texto": "os conjuntos de treinamento e de testes devem ser uma partição disjunta do conjunto de dados."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-43",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.6
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O índice de Jaccard, dado por J(A, B) = |A ∩ B| / |A ∪ B|, entre os conjuntos de palavras A = {bolo, vela, faca, aniversário} e B = {crime, vela, faca, polícia} é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1/2."
+   },
+   {
+    "letra": "B",
+    "texto": "2/3."
+   },
+   {
+    "letra": "C",
+    "texto": "1/3."
+   },
+   {
+    "letra": "D",
+    "texto": "3/4."
+   },
+   {
+    "letra": "E",
+    "texto": "1/4."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-44",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Certo conjunto de dados contém 10000 observações, em que cada observação possui 10 variáveis. A análise de componentes principais (PCA) sobre estes dados apontou que a primeira componente principal é dada pelo vetor w.\n\nA esse respeito, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A variância dos dados é a mesma nas direções dadas por w ou pelas demais componentes principais."
+   },
+   {
+    "letra": "B",
+    "texto": "A variância dos dados é a menor na direção de w e aumenta na direção das demais componentes principais."
+   },
+   {
+    "letra": "C",
+    "texto": "A variância ao longo da direção dada por w é igual a 1."
+   },
+   {
+    "letra": "D",
+    "texto": "A variância ao longo da direção dada por w é menor do que 1."
+   },
+   {
+    "letra": "E",
+    "texto": "A variância dos dados é máxima na direção dada por w."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-41",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Big Data é um conceito recente, sendo normalmente definido por um conjunto de termos, definidos como 5 “V”s. Relacione os termos a seguir com suas respectivas representações.\n\n1. Volume.\n2. Variedade.\n3. Veracidade.\n4. Velocidade.\n\n( ) É um termo cunhado pela IBM que está sendo usado como o quarto “V” para descrever Big Data. Refere-se à conformidade com os fatos: precisão, qualidade ou confiabilidade dos dados. Ferramentas e técnicas são frequentemente usadas para lidar com Big Data, transformando os dados em insights de qualidade e confiáveis.\n\n( ) Significa a celeridade com que os dados estão sendo produzidos e com que presteza os dados devem ser processados (ou seja, capturados, armazenados e analisados) para atender a necessidade ou demanda. Talvez seja a característica mais negligenciada do Big Data.\n\n( ) É a característica mais comum do Big Data. Muitos fatores contribuíram ao aumento exponencial na quantidade de dados, como dados baseados em transações armazenados ao longo dos anos, os dados das mídias sociais, aumentando a quantidade de dados de sensores, dados RFID e GPS gerados automaticamente e assim por diante.\n\n( ) Atualmente os dados hoje possuem diversos e tipos e formatos, desde bancos de dados relacionais aos XML e dados capturados por sensores, vídeo, áudio. Segundo estimativas, 80 a 85 por cento de todos os dados das organizações estão em algum tipo de formato não estruturado ou semiestruturado.\n\nA relação correta, na ordem dada, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "4 – 2 – 3 – 1."
+   },
+   {
+    "letra": "B",
+    "texto": "3 – 1 – 4 – 2."
+   },
+   {
+    "letra": "C",
+    "texto": "4 – 3 – 2 – 1."
+   },
+   {
+    "letra": "D",
+    "texto": "3 – 4 – 1 – 2."
+   },
+   {
+    "letra": "E",
+    "texto": "2 – 3 – 1 – 4."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-42",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As dimensões de qualidade de dados discutidas no DAMA-DMBOK2 descrevem características mensuráveis dos dados que ajudam a definir seus requisitos de qualidade.\n\nA dimensão que se refere ao grau em que os dados representam corretamente entidades da “vida real” é denominada",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "validity."
+   },
+   {
+    "letra": "B",
+    "texto": "accuracy."
+   },
+   {
+    "letra": "C",
+    "texto": "consistency."
+   },
+   {
+    "letra": "D",
+    "texto": "uniqueness."
+   },
+   {
+    "letra": "E",
+    "texto": "completeness."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-51",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.5
+   },
+   {
+    "id": "big-data",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A combinação de CPU (Central Processing Unit) e GPU (Graphics Processing Unit), em conjunto com RAM suficiente, oferece um excelente ambiente de testes para aprendizagem profunda e IA.\n\nNeste contexto de computação de alto desempenho (HPC, High-performance computing), desponta a programação paralela empregando uma ampla classe de poderosos sistemas de computação que variam de simples (por ex., 1 CPU + 8 GPUs) até supercomputadores com multicores, multi GPU e multi Nós.\n\nConsiderando as diferenças básicas entre as arquiteturas de CPU e GPU, analise os itens a seguir.\n\nI. As arquiteturas a GPU e a CPU diferem de modo significativo pois foram desenvolvidas e otimizadas para dois tipos significativamente diferentes de aplicações, tendo baixa similaridade na quantidade relativa de área da pastilha (número de transistores) dedicada à cache, à lógica de controle e à lógica de processamento.\n\nII. As GPUs podem esconder a latência da memória ao administrar a execução de mais threads do que os cores processadores disponíveis, além de simplesmente serem capazes de executar os mesmos threads de código em grandes quantidades de dados.\n\nIII. O conhecimento das nuances de várias memórias de uma GPU são importantes no desenvolvimento da programação paralela, em especial quanto aos tempos de acesso relativos, as limitações de acessibilidade e a quantidade de MMU (Memory Management Unit).\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, II e III."
+   },
+   {
+    "letra": "B",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I e III, apenas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-52",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "MapReduce é um framework de processamento paralelo para clusters inspirado em programação funcional, que teve seu artigo seminal publicado em 2004 no artigo : “MapReduce: Simplified Data Processing on Large Clusters”.\n\nCom relação à tecnologia MapReduce, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) A ideia principal do MapReduce é dividir e processar tarefas e depois juntar as informações, o que permite dividir um grande problema em vários pedaços e distribuí-los em diversos computadores.\n\n( ) Os principais passos correspondem a: (i) Input split, onde a entrada é dividida em várias partes, onde cada parte será consumida por um Map; (ii) Map, onde é criada uma lista de pares chave-valor; (iii) Shuffling , onde se classifica e agrupa a saída da etapa anterior para servir de entrada para a seguinte; (iv) Reduce, onde se processa a saída da etapa anterior e se agregam as informações; (v) Output, quando as informações são retornadas.\n\n( ) As principais características do MapReduce se referem a esconder os detalhes do processamento em série, tolerância a falhas, otimização de localidade e balanceamento de memória, que resultam em modelo fácil de usar, mesmo para programadores sem experiência com sistemas paralelos e distribuídos.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-61",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.6
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Visão Computacional (CV) é um subdomínio da inteligência artificial (IA) que treina o sistema para identificar e interpretar o mundo visual. CV envolve várias tarefas importantes, como modelagem de cena tridimensional, geometria de câmera multimodelo, correspondência estéreo baseada em movimento, processamento de nuvem de pontos, estimativa de movimento e muito mais.\n\nAvalie se as três etapas básicas envolvidas nesse processo são as seguintes:\n\nI. Aquisição da imagem.\n\nII. Processamento da imagem.\n\nIII. Segmentação da imagem.\n\nEstá correto o que se apresenta em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-62",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Identificar o tipo de dados ausentes é crucial para se encontrar soluções que os resolvam.\n\nAvalie se os dados ausentes são categorizados como\n\nI. MCAR. Valores ausentes completamente aleatórios.\n\nII. Valores ausentes aleatórios.\n\nIII. MICE. Valores ausentes usando imputação múltipla usando equações encadeadas.\n\nEstá correto o que se apresenta em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-47",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.6
+   },
+   {
+    "id": "big-data",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Ciência de Dados é uma área multidisciplinar, que engloba conceitos de Matemática, Estatística e Computação.\n\nSobre os fundamentos da Ciência de Dados, assinale a alternativa que contém a afirmação correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Não existe necessidade de pré-processamento dos dados, uma vez que este não contém ruídos ou desvios ao serem adquiridos."
+   },
+   {
+    "letra": "B",
+    "texto": "A aquisição de dados pode ser realizada por meio de diversas tecnologias, como sensores e aplicativos, por exemplo."
+   },
+   {
+    "letra": "C",
+    "texto": "A segurança e integridade dos dados não é um tema de interesse da Ciência de Dados."
+   },
+   {
+    "letra": "D",
+    "texto": "Dados não podem ser reutilizados, pois uma vez usados não possuem mais serventia."
+   },
+   {
+    "letra": "E",
+    "texto": "O valor presente nos dados consiste apenas em seu potencial financeiro, pois eles não possuem valor estratégico e mercadológico."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-49",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma das etapas fundamentais da Ciência de Dados é o tratamento dos dados, que podem com frequência apresentar incorreções, pela maneira como foram adquiridos em suas fontes. O tratamento de dados é, então, essencial para aprimorar a sua qualidade e corrigir possíveis desvios.\n\nDessa maneira, relacione os principais problemas que podem ser solucionados pelo tratamento de dados com as suas respectivas definições.\n\n1. Enviesamento\n2. Ruídos\n3. Inconsistência\n4. Redundância\n\n( ) Ocorre quando existem alguns desvios dos valores verdadeiros, em geral por imprecisões existentes nos dispositivos que realizam a coleta dos dados.\n\n( ) Ocorre quando dados repetem informações já presentes no conjunto obtido.\n\n( ) Ocorre quando os dados não reproduzem bem a situação a ser analisada e produzem um modelo frequentemente preconceituoso.\n\n( ) Ocorre quando atributos de dados são preenchidos de maneira incorreta, seja por engano ou com intenções fraudulentas, por exemplo.\n\nAssinale a opção que indica a relação correta na ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "4, 2, 3 e 1."
+   },
+   {
+    "letra": "B",
+    "texto": "2, 4, 1 e 3."
+   },
+   {
+    "letra": "C",
+    "texto": "3, 2, 4 e 1."
+   },
+   {
+    "letra": "D",
+    "texto": "1, 2, 3 e 4."
+   },
+   {
+    "letra": "E",
+    "texto": "2, 3, 1 e 4."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-50",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Dados podem ser classificados em algumas definições, que podem variar a depender de sistemas, processos e aplicações a que se destinam. Com relação a sua estrutura, podemos classificá-los, dentre outras formas, entre estruturados, semiestruturados e não estruturados.\n\nOs itens a seguir contém alguns exemplos de dados que podem se enquadrar dentro dessas três definições.\n\nI. Um banco de dados relacional.\n\nII. Grafos que representam relações de usuários em uma rede social.\n\nIII. Um e-mail, que contém texto, imagens e um campo destinado a informar a data e a hora onde foi enviado.\n\nO(s) item(s) que contém dados do tipo não estruturado é(são):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I, II e III."
+   },
+   {
+    "letra": "E",
+    "texto": "III, apenas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-51",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Descobrir regras de associação consiste em analisar as relações entre os atributos de uma base de dados transacional para tentar correlacioná-los.\n\nSobre regras de associação, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A frequência de um item em uma base de dados não é pertinente para a descoberta de regras de associação."
+   },
+   {
+    "letra": "B",
+    "texto": "O Algoritmo Frequent-Pattern Growth é um algoritmo computacionalmente custoso, não sendo apropriado para o uso em bases de dados transacionais extensas."
+   },
+   {
+    "letra": "C",
+    "texto": "O suporte de um conjunto de itens mede o tamanho desse conjunto na sua respectiva base transacional."
+   },
+   {
+    "letra": "D",
+    "texto": "A adição de um novo item a um conjunto de itens produz um novo conjunto de itens, que poderá ter frequência maior que o conjunto original na sua base transacional."
+   },
+   {
+    "letra": "E",
+    "texto": "O Algoritmo Apriori é um algoritmo iterativo usado na descoberta de regras de associação."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-55",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código abaixo escrito na linguagem Python (versão 3.11.1) com uso das bibliotecas numpy (versão 1.23.5) e scipy (versão 1.10.0).\n\n```python\n1 import numpy as np\n2 from scipy.stats import pearsonr\n3 np.random.seed(110)\n4 s1 = np.random.normal(size=1000)\n5 s2 = s1.copy()\n6 s2[0] = 100.0\n7 print(pearsonr(s1,s2))\n```\n\nAo ser executado o código acima, após a linha 7 foi escrito na tela o seguinte:\n\n```\nPearsonRResult(statistic=0.3104130838548752, pvalue=8.891269104323198e-24)\n```\n\nAcerca do exposto, analise os itens a seguir.\n\nI. Os valores possíveis para ‘statistic’ estão no intervalo entre 0 e 1.\n\nII. Os valores da mediana de s1 e de s2 são os mesmos.\n\nIII. O resultado da linha 7 escrito na tela indica que ‘s1’ e ‘s2’ possuem uma fraca relação linear.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-56",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Deseja-se implementar uma rede neural simples composta de um neurônio com limiar igual a T para computar a operação booleana “E” entre duas entradas binárias x1 e x2. A saída y deve obedecer a Tabela verdade abaixo. w1 e w2 são os pesos das entradas.\n\n| x1 | x2 | y |\n|---|---|---|\n| 0 | 0 | 0 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |\n\nOs valores de w1, w2 e T são, respectivamente",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1, -1 e 1."
+   },
+   {
+    "letra": "B",
+    "texto": "1, 1 e 0."
+   },
+   {
+    "letra": "C",
+    "texto": "0, 0 e 1."
+   },
+   {
+    "letra": "D",
+    "texto": "1, 1 e 1,5."
+   },
+   {
+    "letra": "E",
+    "texto": "-1, -1 e 0."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-57",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O algoritmo k-vizinhos mais próximo (k-NN) é utilizado em tarefas de análise preditiva. Analise as afirmativas a seguir relativas ao algoritmo k-NN.\n\nI O algoritmo k-NN classifica os pontos com base nas distâncias entre eles e seus k vizinhos mais próximos.\n\nII O valor de k deve ser escolhido aleatoriamente e não tem impacto no desempenho do modelo k-NN.\n\nIII O algoritmo k-NN é sensível à escala das variáveis de entrada e geralmente requer normalização dos dados antes de ser aplicado.\n\nÉ correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-58",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A aprendizagem é o processo pelo qual os parâmetros livres de entrada de uma rede neural são ajustados a partir do processo de estimulação pelo ambiente na qual a rede está inserida. O tipo de aprendizagem é determinado pela maneira pela qual a modificação dos parâmetros ocorre. A aprendizagem que consiste na minimização da função custo, que é a diferença entre o valor desejado e o valor da saída da rede neural, é conhecida por",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aprendizagem por correção de erro."
+   },
+   {
+    "letra": "B",
+    "texto": "aprendizagem baseada em memória."
+   },
+   {
+    "letra": "C",
+    "texto": "aprendizagem hebbiana."
+   },
+   {
+    "letra": "D",
+    "texto": "aprendizagem competitiva."
+   },
+   {
+    "letra": "E",
+    "texto": "aprendizagem de Boltzmann."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-64",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A linguagem Python, em conjunto com diversas bibliotecas, oferece ferramentas com aplicação em análise e ciência de dados.\n\nAcerca das bibliotecas NumPy, pandas e SciPy, analise as afirmativas a seguir, e assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) A biblioteca NumPy é baseada na manipulação de estruturas de dados multidimensionais, nas quais todos os elementos possuem o mesmo tipo.\n\n( ) A biblioteca pandas possui métodos próprios para geração e visualização de gráficos.\n\n( ) A biblioteca SciPy possui um pacote para manipulação de matrizes esparsas.\n\nAs afirmativas são, respectivamente",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V, V e F."
+   },
+   {
+    "letra": "B",
+    "texto": "V, F e V."
+   },
+   {
+    "letra": "C",
+    "texto": "F, V e F."
+   },
+   {
+    "letra": "D",
+    "texto": "F, F e V."
+   },
+   {
+    "letra": "E",
+    "texto": "V, V e V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-65",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Acerca dos modelos preditivos probabilísticos para aprendizado de máquina, analise os itens a seguir.\n\nI. O uso de algoritmos baseados no teorema de Bayes pode ser aplicado quando os dados disponíveis estão incompletos ou imprecisos.\n\nII. O classificador naive Bayes assume a hipótese de que os valores dos atributos de um exemplo são dependentes de sua classe.\n\nIII. As redes bayesianas utilizam o conceito de independência condicional entre variáveis.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-69",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para a realização de análises preditivas e de agrupamento típicas de mineração de textos, os dados não estruturados textuais devem ser preparados antes de serem analisados. Este processo consiste em quatro etapas: análise lexical, eliminação de termos irrelevantes, redução da palavra ao seus radical e construção de uma representação vetorial.\n\nA etapa de análise lexical consiste na",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "geração de uma lista de termos obtidas do texto original, a partir da eliminação da pontuação e de outros caracteres que são desnecessários no contexto em que o texto será analisado."
+   },
+   {
+    "letra": "B",
+    "texto": "eliminação de artigos, pronomes, numerais, conjunções, advérbios e palavras de outras classes gramaticais do texto que são irrelevantes no processo de mineração de dados."
+   },
+   {
+    "letra": "C",
+    "texto": "uniformização dos termos a partir da remoção dos sufixos e prefixos das palavras."
+   },
+   {
+    "letra": "D",
+    "texto": "atribuição de pesos a cada termo presente no dicionário de termos."
+   },
+   {
+    "letra": "E",
+    "texto": "associação de cada termo do texto a um radical da biblioteca do corpus ao qual o documento está contido."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-70",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um neurônio com três entradas x1, x2 e x3. A cada entrada é atribuído um peso: w1, w2 e w3, de acordo com a tabela.\n\nO limiar é representado por T.\n\n| w1 | w2 | w3 | T |\n|---|---|---|---|\n| 0,4 | -0,5 | 0,6 | 0,2 |\n\nO valor de y quando x1 = 1, x2 = 1 e x3 = 0 é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "- 0,1."
+   },
+   {
+    "letra": "B",
+    "texto": "0."
+   },
+   {
+    "letra": "C",
+    "texto": "0,1."
+   },
+   {
+    "letra": "D",
+    "texto": "0,2."
+   },
+   {
+    "letra": "E",
+    "texto": "1."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-55",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O ciclo de vida da engenharia de dados compreende estágios que transformam dados brutos em um produto final útil, pronto para consumo por analistas, cientistas de dados, engenheiros de machine learning etc. Um desses estágios é a etapa de Transformação.\n\nA respeito da referida etapa, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Enquanto uma consulta busca os dados de fontes diversas baseando-se em filtragem e junções, uma transformação persiste os resultados para posterior consumo.\n\n( ) Shuffle hash joins requerem muito menos capacidade de processamento do que Broadcast joins.\n\n( ) Pipelines de transformação comumente abrangem sistemas, não se limitando apenas a diversas tabelas e conjuntos de dados.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-75",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre Redes Neurais Artificiais, analise as afirmativas a seguir.\n\nI. A função ReLU é um exemplo de função de ativação. Ela retorna 0 ao receber um valor negativo ou o próprio valor, caso contrário.\n\nII. Uma rede do tipo feedforward apresenta um tipo de retroalimentação, sendo muito utilizada por exemplo no processamento de linguagem natural.\n\nIII. Uma Multi-layer Perceptron (MLP) é uma rede neural composta de uma camada de entrada, uma ou mais camadas ocultas e uma camada de saída.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-78",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O servidor João, ao avaliar um determinado modelo de classificação binária, obteve uma matriz de confusão, tal que a matriz apresentava 100 verdadeiros positivos, 40 verdadeiros negativos, 35 falsos positivos e 25 falsos negativos.\n\nCom base nesses valores, a acurácia e a revocação (sensibilidade) desse modelo são iguais a, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,3 e 0,47."
+   },
+   {
+    "letra": "B",
+    "texto": "0,3 e 0,74."
+   },
+   {
+    "letra": "C",
+    "texto": "0,7 e 0,47."
+   },
+   {
+    "letra": "D",
+    "texto": "0,3 e 0,8."
+   },
+   {
+    "letra": "E",
+    "texto": "0,7 e 0,8."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-79",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em mineração de dados, uma técnica comumente empregada é a Análise de Componentes Principais (Principal Component Analysis - PCA).\n\nSobre essa técnica, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Implementa uma amostragem aleatória consistindo em sortear um conjunto de registros menor do que o inicial."
+   },
+   {
+    "letra": "B",
+    "texto": "Experimenta o algoritmo de Mineração de Dados em cada conjunto de atributos, avaliando-se, ao final, os resultados obtidos."
+   },
+   {
+    "letra": "C",
+    "texto": "Reduz a dimensionalidade que visa maximizar a separação entre as classes. Ela assume que os dados de cada classe seguem uma distribuição normal."
+   },
+   {
+    "letra": "D",
+    "texto": "Reduz a dimensionalidade que identifica os componentes que capturam a menor variabilidade no conjunto de dados. Emprega o conceito de projeção dos dados em um espaço dimensional ampliado."
+   },
+   {
+    "letra": "E",
+    "texto": "Usa conceitos da Álgebra Linear, como autovalores e autovetores de uma matriz, com o objetivo de realizar a redução de dimensionalidade, projetando os dados em um espaço de menor dimensão."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-80",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às árvores de decisão, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A estrutura hierárquica presente nas árvores de decisão as torna imunes a qualquer tipo de deficiência nos dados de treinamento, garantindo uma generalização perfeita do modelo, sendo incomuns problemas de overfitting.\n\n( ) Em uma árvore de decisão, o coeficiente de Gini de um nó geralmente é menor que o do seu pai.\n\n( ) A árvore de decisão é um modelo em que cada nó consiste em uma decisão sobre um atributo ou conjunto de atributos que determina como os dados estão particionados pelos seus nós pais.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-66",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às tecnologias relacionadas à ciência de dados, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Os dashboards gerados no Power BI, da Microsoft, empregando scripts do R, são gerados empregando ‘tecnologia de área restrita’ para proteger os usuários e o serviço contra riscos de segurança.\n\n( ) Na Ciência de Dados, os dados estruturados, semiestruturados e não estruturados podem ser digeridos por redes neurais recorrentes (RNN, Recurrent Neural Network), que processavam sequências inteiras em paralelo, ou por grandes modelos de linguagem (LLM, Large Language Models), que empregam processamento sequencial das entradas.\n\n( ) No aprendizado de máquina é usual o emprego de Métodos de Reamostragem, como: k-fold (que fatia os dados em k pedaços iguais), repeated k-fold (que repete o método k-fold várias vezes), PCA (Principal Components Analysis, que reduz a quantidade de variáveis) e bootstrap (que reduz os desvios e realizar amostragem dos dados de treino com repetições).\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – V."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-67",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando os conceitos principais de ciência de dados, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Em um sistema BigData, o pipeline de dados implementa as etapas necessárias para mover dados de sistemas de origem, transformar esses dados com base nos requisitos e armazenar os dados em um sistema de destino, incluindo todos os processos necessários para transformar dados brutos em dados preparados que os usuários podem consumir.\n\n( ) Dentre os métodos de manipulação de valores ausentes, em processamento massivo e paralelo, consta a normalização numérica, que se refere ao processo de ajustar os dados para que estejam em uma escala comparável, geralmente entre 0 e 1.\n\n( ) A demanda crescente por medidas de criptografia ponta a ponta (da produção ao backup) tornam menos eficazes e relevantes tecnologias legadas, como a deduplicação de dados (data deduplication), que busca ajudar a otimizar o armazenamento e melhorar o desempenho de um sistema ao estabelecer processo de identificar e eliminar dados duplicados em um sistema.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – F."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-68",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre o Aprendizado de Máquina, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Aprendizado supervisionado é um tipo de aprendizado de máquina em que o modelo é treinado em um dataset rotulado.\n\n( ) Aprendizado não supervisionado é um tipo de aprendizado de máquina em que o modelo é treinado em um dataset não rotulado e a estrutura subjacente dos dados é descoberta pelo algoritmo.\n\n( ) Aprendizado por reforço é um tipo de aprendizado de máquina em que o modelo é treinado para prever o resultado de uma variável dependente com base em variáveis independentes.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-69",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Relacione os termos de Inteligência Artificial (IA) às suas respectivas definições. 1. IA fraca 2. IA forte 3. IA generativa 4. Teste de Turing\n\n( ) É capaz de resolver uma única tarefa, pode automatizar tarefas demoradas e analisar dados de maneiras que os humanos às vezes não podem.\n\n( ) É uma categoria de algoritmos de IA que gera novos resultados com base nos dados em que foram treinados.\n\n( ) É capaz de resolver uma gama extensa e arbitrária de tarefas, incluindo aquelas que são novas, e executá-las com eficácia comparável à de um ser humano.\n\n( ) É uma medida de inteligência de uma máquina, onde se a máquina pode se passar por um humano em uma conversa de texto, ela passa no teste.\n\nAssinale a opção que indica a relação correta, segundo a ordem apresentada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 3 – 2 – 4."
+   },
+   {
+    "letra": "B",
+    "texto": "1 – 2 – 4 – 3."
+   },
+   {
+    "letra": "C",
+    "texto": "4 – 3 – 2 – 1."
+   },
+   {
+    "letra": "D",
+    "texto": "3 – 2 – 1 – 4."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ }
+]

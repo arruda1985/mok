@@ -1,0 +1,922 @@
+[
+ {
+  "id": "bcb2024-ti-72",
+  "topico": "arquitetura-web",
+  "regra": "WebSocket = canal full-duplex sobre TCP baseado em MENSAGENS (frames); cuidado com a troca por fluxo de bytes.",
+  "certa": "ERRADO. O WebSocket entrega comunicação bidirecional completa sobre uma conexão TCP usando um fluxo de mensagens, e não um fluxo de bytes. O item inverteu: é o TCP puro que é fluxo de bytes.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-73",
+  "topico": "arquitetura-web",
+  "regra": "Espera ativa (ativo-passivo/standby) = nó reserva fica parado e só assume quando o principal falha.",
+  "certa": "CERTO. No modo espera ativa, a instância reserva do controlador de entrega de aplicações (ADC) só entra online quando o nó principal falha. É exatamente o failover descrito no item.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-74",
+  "topico": "arquitetura-web",
+  "regra": "HTTP/1.1 = conexão persistente, pedidos em sequência; HTTP/2 = multiplexação, vários pedidos simultâneos na mesma conexão.",
+  "certa": "ERRADO. O item inverteu as versões: é o HTTP/1.1 que atende pedidos em sequência na conexão persistente, e o HTTP/2 que multiplexa várias solicitações simultâneas numa única conexão.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-75",
+  "topico": "arquitetura-web",
+  "regra": "gRPC = RPC do Google com Protocol Buffers sobre HTTP/2.",
+  "certa": "CERTO. O gRPC usa HTTP/2 como transporte, aproveitando multiplexação e streaming bidirecional, com mensagens serializadas em Protocol Buffers.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-76",
+  "topico": "devops-cicd",
+  "regra": "DevSecOps testa segurança automaticamente no pipeline: SAST (código) e DAST (aplicação rodando), seguindo referências OWASP.",
+  "certa": "CERTO. Os testes no DevSecOps incluem ferramentas DAST, que atacam a aplicação em execução, guiadas pelas recomendações do OWASP (ex.: Top 10, ZAP).",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-77",
+  "topico": "devops-cicd",
+  "regra": "Segurança em todo o ciclo = DevSecOps, não princípio básico do DevOps; não confunda os dois.",
+  "certa": "ERRADO. Integrar segurança em todo o ciclo de vida é a marca do DevSecOps. Os princípios básicos do DevOps são colaboração, automação, CI/CD e feedback, sem a segurança como pilar definidor.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-78",
+  "topico": "desenvolvimento-seguro",
+  "regra": "HTTP 429 = Too Many Requests; defesa = limitar/reduzir a taxa de resposta (rate limiting/throttling).",
+  "certa": "CERTO. O erro 429 surge quando o cliente excede o limite de requisições. Reduzir a velocidade de resposta (throttling/rate limiting) é a forma de conter esse tipo de ataque por excesso de requisições.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-79",
+  "topico": "desenvolvimento-seguro",
+  "regra": "XSS e XXE (entidades externas XML) são VULNERABILIDADES do OWASP, não controles; cuidado com a inversão.",
+  "certa": "ERRADO. Cross-site scripting e XML External Entities são falhas/ataques listados pelo OWASP. Controles seriam validação de entrada, codificação de saída e desabilitar entidades externas no parser.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-80",
+  "topico": "testes-software",
+  "regra": "BDD = testes escritos como frases de comportamento (Dado/Quando/Então), próximas das histórias de usuário.",
+  "certa": "CERTO. No BDD os nomes dos testes descrevem comportamentos em linguagem natural, como frases com significado de negócio, à semelhança das histórias de usuário.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-81",
+  "topico": "testes-software",
+  "regra": "TDD = teste escrito ANTES do código (Red-Green-Refactor); é prática de desenvolvimento, não tipo de teste.",
+  "certa": "ERRADO. No TDD o teste é escrito antes do código, falha, depois se escreve o código mínimo para passar e se refatora. O item diz 'logo após o código', o que inverte a ordem.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-82",
+  "topico": "arquiteturas",
+  "regra": "No Kubernetes, pod sempre roda em um nó; o nó pode ser máquina virtual ou física.",
+  "certa": "CERTO. O pod é sempre agendado em um nó do cluster, e esse nó pode ser uma VM ou uma máquina física. Por isso o 'ainda que seja em máquina física' está correto.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-83",
+  "topico": "arquiteturas",
+  "regra": "Serverless = provedor escala sozinho; quem gerencia pods no nó é o kubelet, não o contrário.",
+  "certa": "ERRADO. No modo serverless o provedor dimensiona automaticamente, então a TIC não precisa dimensionar pods. Além disso, o pod não gerencia kubelets: o kubelet é o agente do nó que gerencia os pods.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-84",
+  "topico": "arquiteturas",
+  "regra": "Serverless = cliente não gerencia servidores; provedor provisiona, escala e mantém a infraestrutura.",
+  "certa": "CERTO. No serverless ainda existem servidores, mas quem os gerencia e escala automaticamente é o provedor de nuvem; o BCB só entrega o código.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-85",
+  "topico": "arquiteturas",
+  "regra": "BaaS = serviços prontos de terceiros (autenticação, banco, armazenamento) consumidos por API.",
+  "certa": "CERTO. No BaaS o desenvolvedor usa serviços de backend prontos, como autenticação, banco de dados e criptografia, acionados por APIs, sem implementá-los.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-86",
+  "topico": "arquiteturas",
+  "regra": "FaaS = funções disparadas por eventos, em contêineres stateless, totalmente gerenciadas pelo provedor.",
+  "certa": "CERTO. No FaaS o código roda sob demanda, disparado por eventos, em contêineres efêmeros e sem estado, com toda a infraestrutura gerenciada pelo provedor.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-87",
+  "topico": "programacao-assincrona",
+  "regra": "Chamadas a(), b(), c() em sequência = código síncrono; assíncrono exige async/await, threads ou callbacks.",
+  "certa": "ERRADO. O código só chama três funções uma após a outra, de forma síncrona e bloqueante. Não há async, await, threads ou callbacks; estar num ambiente multithreading não torna o código assíncrono.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-88",
+  "topico": "ux-ui",
+  "regra": "UI = aparência e interatividade da tela (look and feel); UX = experiência global da interação do usuário.",
+  "certa": "CERTO. A demanda 'a' (aparência, sensação e interatividade da tela) é UI design; a demanda 'b' (interação do usuário com o serviço de forma estável) é UX design.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-89",
+  "topico": "rest-graphql",
+  "regra": "GraphQL = linguagem de consulta para APIs; não executa SQL direto no SGBD; os resolvers buscam os dados.",
+  "certa": "ERRADO. GraphQL é uma linguagem de consulta e runtime para APIs, alternativa ao REST. Ela não executa comandos SQL diretamente no SGBD; quem acessa o banco são os resolvers implementados no servidor.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-90",
+  "topico": "rest-graphql",
+  "regra": "REST é stateless: cada requisição traz tudo que precisa e o servidor não guarda estado entre elas.",
+  "certa": "CERTO. Os requisitos (HTTP, qualquer ordem, isolamento das solicitações) descrevem a restrição stateless do REST: cada pedido é tratado de forma independente das anteriores.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-91",
+  "topico": "padroes-gof-grasp",
+  "regra": "Facade = interface simplificada para um subsistema; separar construção da representação = Builder.",
+  "certa": "ERRADO. A classificação (Abstract Factory de criação, Facade estrutural) está certa, mas a definição do Facade não: 'separar a construção de um objeto complexo da sua representação' é o padrão Builder.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-92",
+  "topico": "padroes-gof-grasp",
+  "regra": "Acrescentar responsabilidades dinamicamente = Decorator; Composite = estrutura em árvore parte-todo.",
+  "certa": "ERRADO. A definição do Memento está correta, mas atribuir responsabilidades adicionais dinamicamente é o Decorator. O Composite compõe objetos em árvores para tratar parte e todo de modo uniforme.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-93",
+  "topico": "dlt",
+  "regra": "DLT = registro (livro-razão) distribuído e replicado entre nós; não é tecnologia de criptografia.",
+  "certa": "ERRADO. DLT é um banco de dados/registro compartilhado e sincronizado entre vários nós. Ela usa criptografia, mas não é uma 'tecnologia de criptografia de chave assimétrica'; blockchain é um tipo de DLT.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-94",
+  "topico": "python-java",
+  "regra": "Recursão: expanda as chamadas até o caso base e some; atenção ao valor retornado no caso base.",
+  "certa": "ERRADO. fun(3) = 3 + fun(2) = 3 + 2 + fun(1). Como 1 não é maior que 1, fun(1) retorna 0. Resultado: 5, e não 6.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "bcb2024-ti-95",
+  "topico": "python-java",
+  "regra": "len() em Python: string conta caracteres, lista conta elementos, dicionário conta pares chave-valor.",
+  "certa": "CERTO. len('Banco') = 5 caracteres; a lista tem 3 elementos; o dicionário tem 2 chaves. Saída: 5, 3, 2.",
+  "erradas": {},
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-68",
+  "topico": "programacao-fundamentos",
+  "regra": "for = número de iterações conhecido de antemão; while = repete enquanto uma condição for verdadeira.",
+  "certa": "A diferença essencial é o critério de parada: o for serve quando se sabe quantas vezes repetir; o while, quando a repetição depende de uma condição de número indeterminado de iterações.",
+  "erradas": {
+   "B": "Restringe o for a coleções; ele também conta iterações numéricas, e o while também percorre coleções. Não é a diferença essencial.",
+   "C": "Flexibilidade e declaração de variáveis não definem a diferença; o while é, na verdade, a estrutura mais genérica.",
+   "D": "O for também pode entrar em loop infinito; risco de loop infinito não é diferença estrutural entre os dois.",
+   "E": "Falso: ambos avaliam a condição a cada iteração e não há ganho de desempenho inerente do while."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-71",
+  "topico": "frameworks-front-end",
+  "regra": "Usar classes do Bootstrap no React exige importar o CSS do Bootstrap (ex.: bootstrap/dist/css/bootstrap.min.css).",
+  "certa": "O código usa classes como 'container' e 'btn btn-primary', mas não importa a folha de estilo do Bootstrap. Sem esse import as classes não têm efeito.",
+  "erradas": {
+   "A": "A exportação não 'incorpora' o React; a justificativa é falsa e a importação não é o problema apontado.",
+   "C": "Essas classes funcionam no React via atributo className, exatamente como no código.",
+   "D": "Bootstrap é amplamente usado com React; não há incompatibilidade.",
+   "E": "<div> é elemento válido e suportado no HTML5."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcego-2024-analista-ti-72",
+  "topico": "devops-cicd",
+  "regra": "CI = integrar e testar várias vezes ao dia; Continuous Delivery = pronto para produção, mas a liberação ainda é decisão manual.",
+  "certa": "Só a III está certa: DevSecOps integra segurança desde o início sem travar a entrega. I erra (CI é contínua, não no fim da sprint); II erra (deploy automático sem aprovação é Continuous Deployment, e não tem relação com Mobile First).",
+  "erradas": {
+   "A": "A afirmativa I é falsa: CI integra e testa o código continuamente, não só no fim de cada sprint.",
+   "B": "A afirmativa II é falsa: entrega contínua mantém o código liberável, mas não publica sem aprovação, nem integra o Mobile First.",
+   "D": "I e II são falsas; só a III está correta.",
+   "E": "I e II são exatamente as falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-16",
+  "topico": "dlt",
+  "regra": "Halving = recompensa do bloco cai pela metade, logo menos bitcoins novos emitidos e maior escassez.",
+  "certa": "Ao reduzir à metade a recompensa por bloco, o halving diminui a taxa de emissão de novos bitcoins, aumentando a escassez ao longo do tempo.",
+  "erradas": {
+   "A": "O halving não aumenta a velocidade das transações; o intervalo entre blocos continua ajustado pela dificuldade.",
+   "B": "Ele reduz a emissão; não duplica a quantidade de bitcoins em circulação.",
+   "D": "O mecanismo influencia a emissão; não reduz a segurança da rede como efeito definido.",
+   "E": "A capacidade de processamento exigida não cai pela metade; cai só a recompensa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-17",
+  "topico": "dlt",
+  "regra": "Problema do oráculo = como levar dados externos confiáveis para dentro da blockchain sem perder descentralização.",
+  "certa": "Contratos inteligentes não acessam o mundo externo sozinhos; dependem de oráculos. A dificuldade de obter dados verídicos sem comprometer a segurança é o 'problema do oráculo'.",
+  "erradas": {
+   "A": "Dupla despesa é gastar a mesma moeda duas vezes, não obter dados externos.",
+   "B": "Ataque de 51% é controle majoritário da mineração/validação.",
+   "D": "Volatilidade é variação de preço do ativo.",
+   "E": "Escalabilidade é limite de transações por segundo da rede."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-18",
+  "topico": "dlt",
+  "regra": "Carteira de hardware = fria (offline); exchange centralizada = custódia das chaves é da exchange.",
+  "certa": "F (hardware wallet é cold, não hot); V (paper wallet guarda chaves); V (DeFi dispensa intermediários); F (em exchange centralizada a exchange custodia as chaves). Logo F-V-V-F.",
+  "erradas": {
+   "A": "Marca como verdadeiras a hardware wallet como hot e a custódia pelo usuário na exchange, ambas falsas.",
+   "B": "Erra a 1ª (hardware é fria) e a 3ª (DeFi é verdadeira).",
+   "C": "Erra a 1ª, a 3ª e a 4ª; só acerta a paper wallet.",
+   "E": "Marca DeFi como falsa, mas a definição dada está correta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-22",
+  "topico": "web-services",
+  "regra": "SOAP = mensagem; WSDL = descrição de como acessar; UDDI = registro/diretório; WSIL = inspeção de descrições.",
+  "certa": "Formato de mensagem = SOAP (1); inspecionar descrições = WSIL (4); descrever acesso em XML = WSDL (3); registro para listar serviços = UDDI (2). Sequência 1-4-3-2.",
+  "erradas": {
+   "A": "Troca WSIL por WSDL e UDDI por WSIL: inspeção é WSIL e registro é UDDI.",
+   "C": "Atribui o formato de mensagem ao UDDI e a inspeção ao SOAP; está invertido.",
+   "D": "Começa com UDDI como formato de mensagem; formato de mensagem é SOAP.",
+   "E": "Atribui o formato de mensagem ao WSDL; WSDL descreve o serviço, quem define a mensagem é o SOAP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-65",
+  "topico": "python-java",
+  "regra": "JBoss Modules: cada módulo tem seu classloader, declara dependências de outros módulos e pode ser JAR ou diretório.",
+  "certa": "No JBoss Modules um módulo pode ter como raiz de recursos um arquivo JAR ou um diretório no sistema de arquivos, definido no module.xml.",
+  "erradas": {
+   "B": "O JBoss Modules é projetado para carregamento concorrente e thread-safe; a falta de garantia é falsa.",
+   "C": "Cada módulo tem seu próprio classloader, não um único compartilhado.",
+   "D": "Módulos declaram dependências e referenciam outros módulos.",
+   "E": "O modelo é modular em grafo de dependências, não carregamento hierárquico em contêiner isolado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-69",
+  "topico": "web-services",
+  "regra": "WSDL = XML que descreve o web service: o que faz, operações e como acessá-lo.",
+  "certa": "A notação XML que descreve o serviço, como acessá-lo e quais operações oferece é a WSDL (Web Services Description Language).",
+  "erradas": {
+   "A": "SOAP é o protocolo/formato das mensagens trocadas, não a descrição do serviço.",
+   "B": "REST é um estilo arquitetural, não notação XML de descrição.",
+   "D": "XSLT transforma documentos XML em outros formatos.",
+   "E": "YAML é formato de serialização, não padrão XML de descrição de serviços."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-70",
+  "topico": "arquiteturas",
+  "regra": "Publish/Subscribe = produtor publica sem conhecer nem esperar consumidores; desacoplamento total.",
+  "certa": "No pub/sub o produtor publica eventos no tópico independentemente de quantos assinantes existam, até nenhum; o barramento distribui.",
+  "erradas": {
+   "A": "Não existe exigência de acumular eventos antes do envio.",
+   "B": "Enviar só quando o consumidor pede é modelo pull/requisição, não pub/sub.",
+   "C": "Esperar confirmação acopla produtor e consumidor, contrariando o padrão.",
+   "E": "O produtor não sabe nem define como o consumidor processa o evento."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-18",
+  "topico": "padroes-gof-grasp",
+  "regra": "Abstract Factory se apoia em interfaces abstratas: cliente usa a abstração sem conhecer classes concretas.",
+  "certa": "O padrão cria famílias de objetos 'sem especificar suas classes concretas', ou seja, o cliente depende só de fábricas e produtos abstratos. A banca considerou a abstração o pilar principal.",
+  "erradas": {
+   "A": "O polimorfismo é usado, mas a banca destacou a abstração, pista de 'sem especificar classes concretas'.",
+   "B": "Herança é mecanismo de implementação, não o pilar central do padrão.",
+   "C": "Encapsulamento esconde dados; não é o foco da criação via interfaces abstratas.",
+   "E": "'Sublevação' não é pilar da orientação a objetos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-19",
+  "topico": "git",
+  "regra": "git reset (--hard origin/branch) descarta commits locais; revert cria novo commit desfazendo outro.",
+  "certa": "Para jogar fora commits só locais e voltar ao estado do remoto usa-se git reset (ex.: git reset --hard origin/main), que move o ponteiro do branch.",
+  "erradas": {
+   "B": "git revert não descarta commits: cria um novo commit que desfaz as alterações, preservando o histórico.",
+   "C": "git clean remove arquivos não rastreados, não commits.",
+   "D": "git stash guarda alterações não commitadas temporariamente.",
+   "E": "git discard não existe."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-20",
+  "topico": "arquiteturas",
+  "regra": "Linguagem ubíqua (DDD) = vocabulário comum usado em conversas, modelo e código durante todo o desenvolvimento.",
+  "certa": "O objetivo é criar uma linguagem compartilhada entre especialistas e desenvolvedores, usada em todo o processo de desenvolvimento, inclusive no código.",
+  "erradas": {
+   "A": "Documentar o domínio não é o objetivo; a linguagem vive no modelo e no código.",
+   "B": "Comunicação com especialistas é efeito parcial; o foco é a linguagem compartilhada no desenvolvimento.",
+   "C": "Facilitar a comunicação é consequência; a banca quer o objetivo, a linguagem comum usada no desenvolvimento.",
+   "E": "Convenções de nomenclatura são detalhe técnico, não o propósito da linguagem ubíqua."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-21",
+  "topico": "desenvolvimento-seguro",
+  "regra": "eval() executa string como código JavaScript: entrada maliciosa vira script executado = XSS.",
+  "certa": "eval() interpreta e executa texto como código. Se receber dados do usuário, permite injetar e executar scripts no navegador: Cross-site scripting.",
+  "erradas": {
+   "A": "CORS é mecanismo de permissão entre origens, não vulnerabilidade de eval().",
+   "B": "CSRF força requisições em nome do usuário autenticado, sem relação com executar código.",
+   "D": "SSRF faz o servidor fazer requisições indevidas; é do lado servidor.",
+   "E": "XSHM explora histórico de navegação, não execução de código via eval()."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-22",
+  "topico": "programacao-fundamentos",
+  "regra": "JavaScript: == compara com conversão de tipo; === compara valor E tipo sem conversão.",
+  "certa": "1 == '1' converte a string para número e dá true; 1 === '1' compara número com string e dá false.",
+  "erradas": {
+   "A": "Comparações retornam booleanos, não o número 1.",
+   "B": "=== não converte tipos; número e string dão false.",
+   "C": "O resultado é booleano, não a string '1'.",
+   "D": "== faz coerção de tipo, então 1 == '1' é true."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-24",
+  "topico": "testes-software",
+  "regra": "Escrever testes antes de implementar a funcionalidade = TDD (a banca não exigiu a linguagem de negócio do BDD).",
+  "certa": "A pista é 'escrever testes antes mesmo de implementar as funcionalidades', que a banca associou ao TDD. Embora 'regras de negócio' lembre BDD, o gabarito oficial é TDD.",
+  "erradas": {
+   "A": "DDD é modelagem guiada pelo domínio, não escrever testes antes do código.",
+   "C": "BDD foca em comportamento em linguagem natural; a banca considerou TDD a resposta.",
+   "D": "XP é metodologia ágil completa, não o nome do processo de testar primeiro.",
+   "E": "Scrum é framework de gestão, sem prática de testes prescrita."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-31",
+  "topico": "arquiteturas",
+  "regra": "Questão pede a INCORRETA. Funções serverless são stateless; estado fica em serviços externos.",
+  "certa": "A B é a incorreta: funções de nuvem usam programação stateless; não guardam estado entre invocações. Dizer 'stateless e stateful' está errado.",
+  "erradas": {
+   "A": "Correta: serverless = FaaS + BaaS.",
+   "C": "Correta: serverless abstrai servidores e sua operação.",
+   "D": "Correta: cobrança pay-as-you-go, sem pagar ociosidade.",
+   "E": "Correta: escala automaticamente de zero a muito."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-32",
+  "topico": "arquiteturas",
+  "regra": "Questão pede a INCORRETA. Funções de nuvem não recebem GPUs/TPUs; só CPU e memória.",
+  "certa": "A A é a incorreta: funções de nuvem não oferecem acesso a GPUs e TPUs; o hardware variável citado é de CPUs.",
+  "erradas": {
+   "B": "Correta: carregar bibliotecas pode levar muito mais que iniciar a função.",
+   "C": "Correta: variabilidade do hardware escolhido pelo provedor prejudica previsibilidade.",
+   "D": "Correta: inicia mais rápido que VM, mas o atraso ainda pesa para algumas aplicações.",
+   "E": "Correta: são esses os três fatores da latência de cold start."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-33",
+  "topico": "arquiteturas",
+  "regra": "Questão pede a INCORRETA. FaaS open source sobre Kubernetes reaproveitam ferramentas existentes (ex.: Prometheus) para monitorar.",
+  "certa": "A E é a incorreta: esses sistemas não criam soluções próprias de métricas; em geral usam ferramentas prontas do ecossistema, como Prometheus.",
+  "erradas": {
+   "A": "Correta: roteamento via gateway próprio ou Kubernetes Ingress.",
+   "B": "Correta: balanceamento usa os Services do Kubernetes.",
+   "C": "Correta: autoescalonamento via HPA do Kubernetes.",
+   "D": "Correta: escalonamento pode ser customizado por requisições simultâneas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefmg-2023-auditor-ti-42",
+  "topico": "desenvolvimento-seguro",
+  "regra": "Analisar código-fonte sem executar = SAST; concatenar $_GET na consulta SQL = SQL Injection.",
+  "certa": "A ferramenta analisou o código-fonte (análise estática: SAST). A falha é concatenar $_GET['id'] direto na query, típico SQL Injection.",
+  "erradas": {
+   "A": "DAST testa a aplicação rodando, e a falha não é XSS, pois a entrada vai para a query SQL.",
+   "C": "IAST instrumenta a aplicação em execução; buffer overflow não ocorre nesse código PHP.",
+   "D": "A vulnerabilidade está certa, mas a ferramenta analisou o código-fonte: é SAST, não DAST.",
+   "E": "Erra a ferramenta (não é IAST) e a falha (não é XSS)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-74",
+  "topico": "arquiteturas",
+  "regra": "Circuit Breaker = interrompe chamadas a serviço que está falhando para evitar falha em cascata.",
+  "certa": "A pista é 'falha em cascata' e 'interromper chamadas a um serviço que está a falhar': o Circuit Breaker abre o circuito e permite degradação graciosa.",
+  "erradas": {
+   "A": "Singleton garante uma única instância de classe.",
+   "B": "Observer notifica dependentes sobre mudança de estado.",
+   "D": "Adapter converte uma interface em outra.",
+   "E": "Facade oferece interface simplificada para um subsistema."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-75",
+  "topico": "metricas-pontos-funcao",
+  "regra": "APF: dado mantido pela própria aplicação = ALI; só referenciado e mantido por outro sistema = AIE.",
+  "certa": "Tabelas apenas consultadas e mantidas por sistema externo são Arquivos de Interface Externa (AIE), não ALI.",
+  "erradas": {
+   "A": "ALI exige que os dados sejam mantidos pela aplicação contada, o que não ocorre.",
+   "C": "Saída Externa é transação que envia dados para fora, não arquivo lógico.",
+   "D": "Consulta Externa é transação de recuperação, não arquivo lógico.",
+   "E": "Entrada Externa é transação que recebe dados, não arquivo lógico."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-80",
+  "topico": "python-java",
+  "regra": "Python: set = elementos únicos com busca em tempo médio O(1) (hash).",
+  "certa": "O set elimina duplicatas automaticamente e faz busca por hash em tempo médio constante, ideal para milhões de CPFs.",
+  "erradas": {
+   "A": "list aceita duplicatas e busca em O(n).",
+   "B": "tuple é imutável, aceita duplicatas e busca em O(n).",
+   "D": "dict_values é visão dos valores de um dicionário, sem garantia de unicidade.",
+   "E": "linked_list não é estrutura nativa do Python."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-93",
+  "topico": "uml",
+  "regra": "Funcionalidades vistas pelos atores e limites do sistema = diagrama de casos de uso.",
+  "certa": "As pistas 'interações entre atores e sistema' e 'limites da aplicação' apontam para o diagrama de casos de uso, com atores e fronteira do sistema.",
+  "erradas": {
+   "A": "Diagrama de classes mostra estrutura estática de classes, não atores.",
+   "B": "Diagrama de sequência mostra troca de mensagens no tempo, não o escopo funcional.",
+   "D": "Diagrama de implementação (implantação) mostra a distribuição física dos artefatos.",
+   "E": "Diagrama de estados mostra os estados de um objeto e suas transições."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-97",
+  "topico": "testes-software",
+  "regra": "TDD Red-Green-Refactor: teste que falha, código mínimo para passar, refatorar.",
+  "certa": "Red: escrever teste que falha; Green: código mínimo para passar; Refactor: melhorar o código mantendo os testes verdes.",
+  "erradas": {
+   "A": "Escreve código antes do teste, invertendo o TDD.",
+   "C": "Apagar testes que falham contraria o ciclo; refatorar vem por último.",
+   "D": "Teste só depois da interface e do banco; não é o ciclo do TDD.",
+   "E": "Descreve etapas genéricas de projeto, não o ciclo Red-Green-Refactor."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-98",
+  "topico": "arquitetura-web",
+  "regra": "HTTPS = HTTP sobre TLS/SSL, que provê criptografia e autenticação do servidor.",
+  "certa": "A camada que cifra e autentica o site no HTTPS é o TLS (antigo SSL).",
+  "erradas": {
+   "A": "UDP é protocolo de transporte sem conexão, sem criptografia.",
+   "B": "BGP é protocolo de roteamento entre sistemas autônomos.",
+   "D": "ICMP é para mensagens de controle e erro de rede.",
+   "E": "DHCP atribui endereços IP automaticamente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-29",
+  "topico": "processos-desenvolvimento",
+  "regra": "Práticas XP: programação em par, padrão de código coletivo, integração contínua, refatoração, cliente presente.",
+  "certa": "Programação em par coloca dois programadores no mesmo computador, garantindo revisão contínua do código e maior qualidade.",
+  "erradas": {
+   "A": "No XP o cliente participa e define os testes de aceitação.",
+   "B": "XP exige padrão de codificação comum, não estilo próprio.",
+   "C": "XP prega integração contínua, não adiar merges.",
+   "E": "XP incentiva refatoração constante, apoiada pelos testes."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-30",
+  "topico": "testes-software",
+  "regra": "TDD = escrever o teste de unidade antes do código da aplicação.",
+  "certa": "A essência do TDD é escrever testes de unidade antes da codificação, guiando o desenvolvimento por eles.",
+  "erradas": {
+   "A": "TDD não elimina testes de integração e de aceitação.",
+   "C": "TDD não impõe tempo máximo para escrever testes.",
+   "D": "Testes no TDD são mantidos e reexecutados sempre (regressão), não descartados.",
+   "E": "Testes são escritos antes do código, não só para bugs achados na aceitação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-34",
+  "topico": "processos-desenvolvimento",
+  "regra": "Manifesto Ágil: conversa face a face, software funcionando como medida, mudanças bem-vindas, excelência técnica aumenta agilidade.",
+  "certa": "É literalmente um princípio do Manifesto: o método mais eficiente e eficaz de transmitir informação para e entre a equipe é a conversa face a face.",
+  "erradas": {
+   "B": "O Manifesto exige que pessoas de negócio e desenvolvedores trabalhem juntos diariamente.",
+   "C": "A medida primária de progresso é software funcionando, não entregue no prazo.",
+   "D": "Mudanças de requisitos são bem-vindas, mesmo tarde no desenvolvimento.",
+   "E": "Excelência técnica e bom design aumentam a agilidade, não reduzem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-1",
+  "topico": "programacao-fundamentos",
+  "regra": "Array em JavaScript = colchetes [ ]; aceita tipos mistos.",
+  "certa": "const meuarray = ['maçã', 'laranja', 2] usa o literal de array com colchetes; JavaScript permite misturar strings e números.",
+  "erradas": {
+   "A": "new Array exige parênteses: new Array('maçã', ...); com colchetes é sintaxe inválida.",
+   "B": "Chaves criam objeto e exigem pares chave: valor; essa sintaxe é inválida.",
+   "D": "Parênteses aplicam o operador vírgula e resultam só no valor 2, não em array.",
+   "E": "Sintaxe da linguagem Go (:= e [2]string), não JavaScript."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-2",
+  "topico": "frameworks-front-end",
+  "regra": "Vídeo em HTML5 = <video>; áudio = <audio>.",
+  "certa": "O elemento HTML5 para reproduzir vídeo (como MP4) é <video>, normalmente com <source> e atributo controls.",
+  "erradas": {
+   "A": "<clip> não existe em HTML.",
+   "B": "<embedded> não existe; o elemento é <embed>, para conteúdo externo genérico.",
+   "C": "<media> não é elemento HTML.",
+   "D": "<movie> não é elemento HTML."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-3",
+  "topico": "frameworks-front-end",
+  "regra": "CSS: A > B = filho direto; A B = descendente; A + B = irmão adjacente; A ~ B = irmãos seguintes.",
+  "certa": "'Diretamente dentro' significa filho direto, selecionado com o combinador ul > li.",
+  "erradas": {
+   "A": "ul.li seleciona <ul> com classe 'li'.",
+   "C": "ul + li seleciona o <li> irmão imediatamente após um <ul>.",
+   "D": "ul ~ li seleciona <li> irmãos que vêm depois de um <ul>.",
+   "E": "ul , li agrupa: aplica a todos os <ul> e a todos os <li>."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-4",
+  "topico": "python-java",
+  "regra": "Java: transient = atributo excluído da serialização padrão.",
+  "certa": "O modificador transient indica que o atributo não deve ser gravado na serialização padrão do objeto.",
+  "erradas": {
+   "A": "final torna o valor imutável após atribuição; não afeta serialização.",
+   "B": "native marca método implementado em código nativo (JNI).",
+   "C": "volatile garante visibilidade da variável entre threads.",
+   "E": "synchronized controla acesso concorrente a métodos ou blocos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-5",
+  "topico": "python-java",
+  "regra": "Pegar elemento e deslocar os maiores para a direita até achar sua posição = insertion sort (ordem crescente).",
+  "certa": "A rotina é o insertion sort: cada elemento é inserido na posição certa entre os anteriores, gerando [5, 9, 20, 31, 42, 56].",
+  "erradas": {
+   "A": "É a lista original; a função a modifica ordenando.",
+   "B": "O código não subtrai 1 dos valores.",
+   "C": "É a lista invertida, não ordenada.",
+   "D": "Ordem decrescente; a condição array[p-1] > element ordena de forma crescente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-6",
+  "topico": "padroes-gof-grasp",
+  "regra": "Singleton = garante uma única instância da classe com ponto global de acesso.",
+  "certa": "O padrão que garante que a classe tenha somente uma instância é o Singleton.",
+  "erradas": {
+   "A": "Adapter converte a interface de uma classe em outra esperada.",
+   "B": "Flyweight compartilha objetos para economizar memória, com várias instâncias.",
+   "C": "Memento salva e restaura o estado de um objeto.",
+   "E": "Visitor adiciona operações a uma estrutura de objetos sem alterá-la."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-7",
+  "topico": "padroes-gof-grasp",
+  "regra": "GRASP Polimorfismo = abstração comum para tratar tipos variados de forma uniforme, sem if/switch por tipo.",
+  "certa": "Polimorfismo atribui a responsabilidade a tipos abstratos implementados pelos concretos, permitindo lidar com vários tipos de maneira homogênea.",
+  "erradas": {
+   "A": "Classe artificial fora do domínio para alta coesão é Pure Fabrication.",
+   "C": "Controlador global centralizando tudo é o Controller inchado, um antipadrão; não é polimorfismo.",
+   "D": "Classe com a informação é Information Expert, e o objetivo é acoplamento baixo, não alto.",
+   "E": "Classes estáticas sem instância não fazem parte do princípio de polimorfismo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-9",
+  "topico": "web-services",
+  "regra": "WSDL = descrição XML do web service; SOAP = mensagem; UDDI = registro.",
+  "certa": "A notação XML padrão para descrever web services (operações, mensagens, endereço) é a WSDL.",
+  "erradas": {
+   "A": "SOAP define o formato das mensagens trocadas, não a descrição do serviço.",
+   "B": "UDDI é o registro/diretório para publicar e localizar serviços.",
+   "C": "XPath é linguagem para navegar em documentos XML.",
+   "D": "XSLT transforma documentos XML."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-10",
+  "topico": "web-services",
+  "regra": "JSON: string sempre entre aspas duplas; objeto é NÃO ordenado; só decimal; existe null, não undefined.",
+  "certa": "Pela gramática do JSON, string é sequência de zero ou mais caracteres Unicode entre aspas duplas.",
+  "erradas": {
+   "A": "Objeto JSON é conjunto NÃO ordenado de pares nome-valor; ordenada é a lista (array).",
+   "B": "JSON só aceita números decimais; octal e hexadecimal são proibidos.",
+   "C": "A ausência de valor é null; undefined não existe em JSON.",
+   "E": "Espaços em branco são permitidos entre tokens."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-11",
+  "topico": "testes-software",
+  "regra": "Estresse = forçar além do limite; regressão = reexecutar testes após mudanças; módulo/unidade ≠ usabilidade.",
+  "certa": "Só a I está certa: teste de estresse leva o sistema a condições anormais. II descreve estresse, não regressão; III descreve teste de usabilidade, não de módulo.",
+  "erradas": {
+   "B": "A II é falsa: regressão verifica se mudanças não quebraram o que funcionava, não força falhas nos limites.",
+   "C": "A III é falsa: teste de módulo verifica componente isolado, não usabilidade da interface.",
+   "D": "Inclui a II, que descreve teste de estresse e não de regressão.",
+   "E": "II e III são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-12",
+  "topico": "devops-cicd",
+  "regra": "SonarQube = inspeção contínua de qualidade por análise estática (bugs, duplicação, code smells).",
+  "certa": "A plataforma open source de análise estática que detecta código duplicado, violações de padrão e bugs é o SonarQube.",
+  "erradas": {
+   "A": "Docker é plataforma de contêineres.",
+   "B": "GitLab é plataforma de repositório Git e CI/CD, não especializada em análise estática.",
+   "C": "Jenkins é servidor de automação/CI.",
+   "D": "Maven é ferramenta de build e gerência de dependências Java."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-14",
+  "topico": "python-java",
+  "regra": "Spring Boot = autoconfiguração sem XML e JAR executável com servidor embutido; não gera código.",
+  "certa": "Só a III está certa: o Spring Boot empacota um JAR executável com dependências e contêiner embutido (Tomcat/Jetty). Ele não gera código nem XML, nem cria classes de acesso a banco.",
+  "erradas": {
+   "A": "A I é falsa: Spring Boot evita configuração XML e não gera código.",
+   "B": "A II é falsa: ele autoconfigura DataSource, mas não cria as classes de acesso ao banco.",
+   "D": "Inclui a I, que é falsa.",
+   "E": "I e II são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-15",
+  "topico": "programacao-assincrona",
+  "regra": "Node EventEmitter: emit usa cópia da lista de listeners; remover durante o emit só vale no próximo emit.",
+  "certa": "1º emit: A roda e remove B, mas B ainda é chamado nesse emit (lista copiada) → AB. 2º e 3º emits só têm A → A, A. Saída: ABAA.",
+  "erradas": {
+   "A": "Supõe quatro chamadas alternadas; o loop faz 3 emits e B só roda no primeiro.",
+   "C": "Ignora que B ainda roda no primeiro emit, pois a remoção só vale depois.",
+   "D": "B é removido após o 1º emit; não pode aparecer nos seguintes.",
+   "E": "Põe B no final; ele só roda no primeiro emit."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-16",
+  "topico": "python-java",
+  "regra": "JPA 2.0: atributo java.util.Date precisa de @Temporal(TemporalType.DATE/TIME/TIMESTAMP).",
+  "certa": "Para mapear Date com precisão de data e hora usa-se @Temporal(TemporalType.TIMESTAMP).",
+  "erradas": {
+   "A": "@Basic define mapeamento básico (fetch, optional), sem precisão temporal.",
+   "B": "@Datetime não existe no JPA.",
+   "C": "@Embeddable marca classe embutível em outra entidade.",
+   "D": "@Lob mapeia objetos grandes (BLOB/CLOB)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-18",
+  "topico": "arquiteturas",
+  "regra": "JMS: fila = 1 consumidor por mensagem; tópico = vários; suporta entrega 'uma vez e só uma vez'.",
+  "certa": "Com modo de entrega persistente e transações, o JMS garante que a mensagem seja entregue uma vez e somente uma vez.",
+  "erradas": {
+   "A": "JMS aceita vários tipos: texto, bytes, map, stream e objeto.",
+   "B": "No publish/subscribe cada mensagem vai para vários assinantes; um consumidor é no ponto a ponto.",
+   "C": "Uma aplicação pode usar filas e tópicos ao mesmo tempo.",
+   "E": "Mensagens podem ter tempo de expiração (time-to-live)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-19",
+  "topico": "python-java",
+  "regra": "Hibernate Session: get/load retornam persistente; persist torna persistente; remove apaga; detach destaca; refresh recarrega.",
+  "certa": "As instâncias retornadas por get() ficam associadas à sessão, portanto em estado persistente.",
+  "erradas": {
+   "A": "detach() torna a instância destacada; para persistir usa-se persist()/save().",
+   "C": "merge() copia o estado para uma instância persistente; não torna transiente.",
+   "D": "flush() sincroniza a sessão com o banco; marcar para remoção é remove()/delete().",
+   "E": "O método que recarrega o estado do banco é refresh(); reload() não existe na Session."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-20",
+  "topico": "frameworks-front-end",
+  "regra": "Bootstrap 5: alinhar texto = text-start/text-center/text-end (o antigo text-right virou text-end).",
+  "certa": "No Bootstrap 5, a classe utilitária que alinha o texto à direita é text-end.",
+  "erradas": {
+   "B": "text-muted só deixa o texto em cor esmaecida (cinza).",
+   "C": "float-right é do Bootstrap 4 (no 5 é float-end) e flutua o elemento; não alinha o texto.",
+   "D": "align-items-end alinha itens de um contêiner flex; o <p> não é contêiner flex.",
+   "E": "align-self-stretch estica um item flex no eixo cruzado; não alinha texto."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-64",
+  "topico": "transacoes-distribuidas",
+  "regra": "Drift = taxa com que o relógio se desvia do relógio de referência perfeito; jitter = variação de atraso.",
+  "certa": "A taxa de desvio do relógio e o quanto ele difere de um relógio de referência perfeito é o drift (deriva do relógio).",
+  "erradas": {
+   "A": "Jitter é a variação do atraso entre mensagens, não desvio do relógio.",
+   "C": "Latência é o atraso de transmissão de uma mensagem.",
+   "D": "Timestamp é a marca de tempo atribuída a um evento.",
+   "E": "Decaimento não é o termo usado para desvio de relógio."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-66",
+  "topico": "arquiteturas",
+  "regra": "Middleware = camada que abstrai e mascara heterogeneidade, oferecendo modelo uniforme (RMI, eventos, transações).",
+  "certa": "I e II descrevem o middleware: abstração de programação, mascaramento de heterogeneidade e modelo computacional uniforme. A III descreve máquina virtual/compilação para bytecode, não middleware.",
+  "erradas": {
+   "A": "Omite a II, que também é correta.",
+   "B": "Omite a I, que também é correta.",
+   "C": "A III descreve máquinas virtuais e geração de bytecode, não o papel do middleware.",
+   "E": "Inclui a III, que está errada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-55",
+  "topico": "python-java",
+  "regra": "Frameworks Java são específicos de Java; Hibernate = ORM sobre JDBC; Spring Boot = sem geração de código nem XML.",
+  "certa": "F: frameworks Java são próprios dessa linguagem. V: Hibernate faz ORM e executa SQL via JDBC. V: Spring Boot cria aplicações stand-alone sem gerar código nem exigir XML. Logo F-V-V.",
+  "erradas": {
+   "A": "Marca a afirmativa do Spring Boot como falsa, mas ela é verdadeira.",
+   "B": "Marca a do Hibernate como falsa; Hibernate de fato usa JDBC para executar SQL.",
+   "C": "Marca a 1ª como verdadeira; frameworks Java são específicos da linguagem Java.",
+   "E": "Erra a 1ª (é falsa) e a 2ª (é verdadeira)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-58",
+  "topico": "python-java",
+  "regra": "Python: finally sempre executa, com ou sem exceção; except só se houver exceção.",
+  "certa": "O bloco finally é executado em qualquer caso, tendo ou não ocorrido exceção, por isso é usado para fechar conexões e liberar recursos.",
+  "erradas": {
+   "A": "except só executa quando ocorre a exceção tratada.",
+   "B": "termination não é cláusula do Python.",
+   "C": "try delimita o código protegido; não garante execução de limpeza.",
+   "E": "raise lança exceção, não garante execução."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-64",
+  "topico": "programacao-fundamentos",
+  "regra": "Questão pede a EXCEÇÃO. POO é bottom-up (de baixo para cima); top-down é da programação estruturada.",
+  "certa": "A E não é característica da POO: a orientação a objetos segue abordagem de baixo para cima, montando o sistema a partir de objetos. Top-down caracteriza a programação estruturada/procedural.",
+  "erradas": {
+   "A": "É característica: programas são decompostos em objetos.",
+   "B": "É característica: foco nos dados mais do que nos procedimentos.",
+   "C": "É característica: objetos se comunicam por meio de métodos (mensagens).",
+   "D": "A banca a considerou característica: proteção dos dados frente a funções externas (encapsulamento)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-65",
+  "topico": "processos-desenvolvimento",
+  "regra": "Questão pede a EXCEÇÃO. Sistema e documentação validados saem da fase de Testes, não de 'Implementação'.",
+  "certa": "A banca considerou errada a D: sistema validado e documentação convalidada são resultado da fase de testes. As demais associações (análise, projeto, desenvolvimento, gerenciamento/manutenção) foram aceitas como corretas.",
+  "erradas": {
+   "A": "Correta para a banca: análise gera requisitos iniciais e sua especificação.",
+   "B": "Correta para a banca: projeto gera a especificação do modelo.",
+   "C": "Correta para a banca: desenvolvimento gera o sistema real e a documentação do produto.",
+   "E": "Correta para a banca: gerenciamento/manutenção gera sistema aprimorado e documentação revisada."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-66",
+  "topico": "ux-ui",
+  "regra": "Design responsivo = grade fluida + imagens/mídias flexíveis + media queries; nada de grade rígida.",
+  "certa": "Só a 2ª combinação está certa: grade flexível, mídias flexíveis e consultas de mídia (media queries). A 1ª tem grade rígida e consultas a banco; a 3ª tem grade e mídias rígidas. F-V-F.",
+  "erradas": {
+   "A": "Marca como verdadeira a 1ª, que tem grade rígida e 'consultas a bancos de dados'.",
+   "C": "Inverte: a 1ª é falsa e a 2ª é a verdadeira.",
+   "D": "A 3ª usa grade e mídias rígidas, o oposto da responsividade.",
+   "E": "Marca 1ª e 3ª, ambas com elementos rígidos, como verdadeiras."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-36",
+  "topico": "testes-software",
+  "regra": "Detectar se o que já funcionava quebrou após mudanças = teste de regressão, idealmente automatizado e a cada iteração.",
+  "certa": "A pista é 'identificar regressões' e garantir que funcionalidades existentes continuem funcionando: suíte de regressão automatizada executada em cada iteração.",
+  "erradas": {
+   "A": "Testes unitários isolados não verificam a integração com módulos existentes.",
+   "B": "Testar só no final contraria o desenvolvimento incremental e detecta regressões tarde.",
+   "C": "Não repetir testes antigos é justamente não fazer regressão.",
+   "E": "Revisão manual visual não garante detectar impactos em funcionalidades existentes."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-43",
+  "topico": "processos-desenvolvimento",
+  "regra": "Cascata = fases sequenciais; requisitos definidos no início (engenharia de sistemas/requisitos).",
+  "certa": "Só a III está certa: os requisitos são levantados na primeira atividade, Engenharia de Sistemas. Na cascata as fases não correm em paralelo, e o cliente participa sobretudo no levantamento de requisitos.",
+  "erradas": {
+   "A": "A I é falsa: a interação com o cliente ocorre principalmente na definição de requisitos, não só em Projeto e Manutenção.",
+   "B": "A II é falsa: na cascata codificação e testes são sequenciais.",
+   "D": "I e II são falsas.",
+   "E": "A II é falsa; fases não são executadas em paralelo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-44",
+  "topico": "metricas-pontos-funcao",
+  "regra": "Métrica dinâmica = medida com o software em execução; estática = medida sobre o código.",
+  "certa": "Tempo de inicialização só pode ser medido executando o programa; logo é métrica dinâmica.",
+  "erradas": {
+   "B": "Tamanho do código é medido no código-fonte: métrica estática.",
+   "C": "Complexidade ciclomática é calculada do código: métrica estática.",
+   "D": "Profundidade de aninhamento de condicionais é métrica estática.",
+   "E": "Fan-in/fan-out de chamadas é medido no código: métrica estática."
+  },
+  "discutivel": false
+ }
+]

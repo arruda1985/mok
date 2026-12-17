@@ -1,0 +1,697 @@
+{
+  "fgv-seplagniteroi-2024-appgg-ti-36": {
+    "regra": "CF, art. 39, §9º (EC 103/2019): é vedado incorporar ao cargo efetivo vantagem temporária ou de função de confiança/cargo em comissão.",
+    "certa": "O art. 39, §9º, da CF proíbe a incorporação de vantagens de caráter temporário ou vinculadas a função de confiança ou cargo em comissão à remuneração do cargo efetivo. O projeto do Prefeito é vedado, qualquer que seja o tempo de exercício.",
+    "alternativas": {
+      "A": "A vedação abrange também o cargo em comissão.",
+      "B": "Contribuição previdenciária não autoriza a incorporação; ela é vedada.",
+      "D": "A CF veda a incorporação; não há prazo de dez anos que a autorize.",
+      "E": "A vedação alcança qualquer vantagem temporária, inclusive para ocupante de cargo efetivo."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-40": {
+    "regra": "TC assina prazo para corrigir ilegalidade; sustar CONTRATO cabe ao Legislativo; registro inicial de aposentadoria dispensa contraditório (SV 3).",
+    "certa": "Só a I segue o modelo do art. 71, IX, da CF. Sustar contrato é ato do próprio Legislativo (art. 71, §1º), e a SV 3 dispensa contraditório na apreciação inicial da aposentadoria para registro.",
+    "alternativas": {
+      "B": "A II é falsa: a sustação de contratos é feita diretamente pelo Legislativo, não pelo Tribunal com comunicação posterior.",
+      "C": "A III é falsa: pela Súmula Vinculante 3, a apreciação inicial da aposentadoria dispensa contraditório.",
+      "D": "A II e a III são falsas, e a I, que está correta, ficou de fora.",
+      "E": "A II e a III são falsas; só a I segue a CF."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-57": {
+    "regra": "LGPD: dado pessoal = informação de pessoa identificada ou identificável; segurança é dever SEMPRE; coleta mínima (necessidade).",
+    "certa": "A I reproduz o conceito do art. 5º, I, e a III, o princípio da necessidade (art. 6º, III). A II é falsa porque a segurança dos dados é obrigação permanente (art. 46), não algo adotado \"em alguns casos\".",
+    "alternativas": {
+      "A": "A III também está correta: é o princípio da necessidade.",
+      "B": "A II é falsa: medidas de segurança são obrigatórias, não facultativas em alguns casos.",
+      "C": "A I também está correta: é o conceito legal de dado pessoal.",
+      "E": "A II é falsa, e a I, correta, ficou de fora."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-21": {
+    "regra": "Dupla garantia (STF): a vítima aciona a PESSOA JURÍDICA (o Município), nunca o agente diretamente; órgão (Prefeitura) não tem personalidade.",
+    "certa": "Pela tese da dupla garantia (art. 37, §6º, da CF), Júlio deve processar o Município, pessoa jurídica cuja vontade Antônio expressou. Antônio só responde em regresso.",
+    "alternativas": {
+      "A": "O agente não pode ser réu direto da vítima; responde só em regresso.",
+      "B": "Não há escolha: o agente não pode ser acionado diretamente pela vítima.",
+      "D": "A Prefeitura é órgão sem personalidade jurídica; a ação é contra o Município."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-22": {
+    "regra": "O que distingue o contrato administrativo são as cláusulas exorbitantes (prerrogativas da Administração), não prazo, forma ou pessoalidade.",
+    "certa": "As cláusulas exorbitantes, como alteração e rescisão unilaterais, fiscalização e sanções, colocam a Administração em posição de supremacia e diferenciam o contrato administrativo dos contratos privados.",
+    "alternativas": {
+      "B": "Prazo determinado existe também em contratos privados; não é traço distintivo.",
+      "C": "Formalismo é característica, mas não é o traço marcante que diferencia o regime.",
+      "D": "Pessoalidade também ocorre em contratos privados; não é o traço diferenciador."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-23": {
+    "regra": "Usar a força sem ordem judicial para conter risco coletivo = poder de polícia com AUTOEXECUTORIEDADE.",
+    "certa": "Dissolver tumulto para proteger a segurança coletiva é poder de polícia. Agir diretamente, com força e sem decisão judicial, é o atributo da autoexecutoriedade.",
+    "alternativas": {
+      "A": "Imperatividade é impor obrigação; executar materialmente sem o Judiciário é autoexecutoriedade.",
+      "B": "Poder disciplinar atinge servidores e quem tem vínculo especial, não a população em praça pública.",
+      "C": "Não é poder disciplinar; a atuação sobre a coletividade é poder de polícia."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-24": {
+    "regra": "Bem público = de pessoa jurídica de DIREITO PÚBLICO (CC, art. 98): entes e autarquias; estatais e OS têm bens privados.",
+    "certa": "Pelo art. 98 do Código Civil, bens públicos são os das pessoas jurídicas de direito público interno. Autarquias são pessoas de direito público, logo seus bens são públicos.",
+    "alternativas": {
+      "B": "Sociedade de economia mista tem personalidade de direito privado; seus bens são privados.",
+      "C": "Empresa pública tem personalidade de direito privado; seus bens são privados.",
+      "D": "Organização social é entidade privada; seus bens não são públicos."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-25": {
+    "regra": "Lei 9.784: competência é irrenunciável; delegação é revogável; exclusiva não se delega; ato delegado considera-se editado pelo DELEGADO.",
+    "certa": "O art. 14, §3º, da Lei 9.784/1999 diz que as decisões adotadas por delegação mencionam essa qualidade e são consideradas editadas pelo delegado.",
+    "alternativas": {
+      "A": "A delegação é revogável a qualquer tempo (art. 14, §2º).",
+      "B": "Matéria de competência exclusiva não pode ser delegada (art. 13, III).",
+      "D": "A competência é irrenunciável (art. 11)."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-22": {
+    "regra": "Lei Anticorrupção: delegação sem subdelegação; comissão de 2+ servidores ESTÁVEIS; omissão da autoridade permite ao MP pedir as sanções administrativas.",
+    "certa": "O art. 20 da Lei 12.846/2013 permite que, nas ações do Ministério Público, sejam aplicadas as sanções administrativas do art. 6º quando constatada a omissão das autoridades competentes.",
+    "alternativas": {
+      "A": "A competência pode ser delegada, mas a subdelegação é vedada (art. 8º, §2º).",
+      "B": "A comissão deve ser de 2 ou mais servidores estáveis (art. 10).",
+      "C": "A busca e apreensão é pedida ao Judiciário, por meio do órgão de representação judicial; a comissão não a determina.",
+      "E": "A lei permite a desconsideração da personalidade jurídica, estendendo efeitos a administradores e sócios (art. 14)."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-23": {
+    "regra": "CF, art. 70: fiscalização quanto à LEGALIDADE, LEGITIMIDADE e ECONOMICIDADE (mais aplicação de subvenções e renúncia de receitas).",
+    "certa": "O art. 70 da CF manda fiscalizar quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas.",
+    "alternativas": {
+      "A": "Conveniência e oportunidade são mérito administrativo, não critérios do art. 70.",
+      "C": "Motivação e \"relatividade\" não constam do art. 70.",
+      "D": "Consensualidade, obrigatoriedade e exigibilidade não são critérios do art. 70.",
+      "E": "Executoriedade é atributo do ato, não critério do art. 70."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-24": {
+    "regra": "STF (fogos de artifício): Estado responde por omissão na fiscalização quando viola dever ESPECÍFICO de agir, como quando conhece a irregularidade.",
+    "certa": "O STF fixou que a responsabilidade por dano de comércio de fogos exige violação de dever jurídico específico de agir. Isso ocorre quando o poder público conhece a irregularidade, como mostram as inúmeras denúncias ignoradas.",
+    "alternativas": {
+      "A": "Não se aplica o risco integral; exige-se violação de dever específico de agir.",
+      "B": "Há responsabilidade quando violado dever específico; não existe irresponsabilidade em qualquer caso.",
+      "C": "O STF tratou a responsabilidade como objetiva, condicionada ao dever específico, sem exigir culpa.",
+      "D": "Havendo dever específico violado, o Município responde diretamente, não só subsidiariamente."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-25": {
+    "regra": "Nenhum bem público pode ser usucapido; só os DOMINICAIS (desafetados) podem ser alienados, cumpridos os requisitos legais.",
+    "certa": "Bens de uso comum e de uso especial são inalienáveis enquanto afetados. Só os dominicais, desafetados, podem ser alienados, observados os requisitos legais (CC, arts. 100 e 101).",
+    "alternativas": {
+      "A": "Nenhum bem público é usucapível (CF, arts. 183, §3º, e 191), e os dominicais são alienáveis.",
+      "B": "Bens públicos são impenhoráveis; a execução contra a Fazenda segue o regime de precatórios.",
+      "D": "Nenhum bem público pode ser usucapido, nem de uso comum nem de uso especial.",
+      "E": "Todos os bens públicos são imprescritíveis, não só os de uso comum."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-27": {
+    "regra": "Agência reguladora = autarquia especial com dirigentes de mandato fixo; o STF veda exoneração ad nutum; Municípios também podem criá-las.",
+    "certa": "As características descrevem uma agência reguladora. Investidura a termo e estabilidade no mandato impedem que a lei preveja exoneração ad nutum dos dirigentes, como já decidiu o STF.",
+    "alternativas": {
+      "A": "Municípios, por sua autonomia, também podem criar agências reguladoras.",
+      "B": "Órgão de Secretaria não tem personalidade jurídica nem a autonomia reforçada descrita.",
+      "C": "Empresa pública tem personalidade de direito privado; a entidade descrita é de direito público.",
+      "D": "Entre Administração direta e indireta há vinculação (tutela), não hierarquia."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-28": {
+    "regra": "LINDB, art. 20: nas esferas administrativa, controladora E judicial não se decide com base em valores abstratos sem considerar as consequências práticas.",
+    "certa": "O art. 20 da LINDB vale para as três esferas: administrativa, controladora e judicial. Nenhuma decidirá com base em valores jurídicos abstratos sem considerar as consequências práticas.",
+    "alternativas": {
+      "A": "A regra alcança as três esferas, não só a administrativa.",
+      "B": "A esfera judicial também está sujeita à regra do art. 20.",
+      "C": "A vedação não é absoluta: é permitido usar valores abstratos se consideradas as consequências práticas.",
+      "D": "Nenhuma esfera é ressalvada; a regra vale para todas."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-50": {
+    "regra": "Habilitação (Lei 14.133, art. 64): após a entrega, não se substituem documentos, salvo diligência para complementar ou atualizar validade vencida.",
+    "certa": "O art. 64 da Lei 14.133/2021 veda a substituição ou apresentação de novos documentos após a entrega, salvo diligência para complementar informações ou atualizar documentos vencidos após o recebimento das propostas.",
+    "alternativas": {
+      "A": "A habilitação pode anteceder o julgamento, se justificado (art. 17, §1º); aí não se exige só do vencedor.",
+      "B": "A comissão pode sanar erros ou falhas que não alterem a substância dos documentos (art. 64, §1º).",
+      "C": "Essa é a descrição da habilitação JURÍDICA, não da fiscal, social e trabalhista.",
+      "E": "É vedado exigir índices e valores não usualmente adotados (art. 69)."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-51": {
+    "regra": "Impedimento: só no ente sancionador, até 3 anos; reabilitação após no mínimo 1 ano; inidoneidade (3 a 6 anos) é a mais grave.",
+    "certa": "O art. 163 da Lei 14.133/2021 admite reabilitação cumprindo requisitos cumulativos, entre eles o transcurso de no mínimo 1 ano da aplicação do impedimento (3 anos na inidoneidade).",
+    "alternativas": {
+      "A": "A mais grave é a inidoneidade, e todas as sanções podem ser cumuladas com multa.",
+      "C": "Deixar de entregar documentação e não manter a proposta são infrações punidas com impedimento.",
+      "D": "Impedimento vale só no ente sancionador e por até 3 anos; o descrito é a inidoneidade.",
+      "E": "Essa competência exclusiva de Ministro ou Secretário é para a declaração de inidoneidade."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-53": {
+    "regra": "Lei 13.019: colaboração = proposta da Administração com recursos; fomento = proposta da OSC com recursos; acordo de cooperação = sem recursos.",
+    "certa": "O art. 2º, VIII, da Lei 13.019/2014 define termo de fomento como o instrumento de parceria proposta pelas organizações da sociedade civil que envolve transferência de recursos financeiros.",
+    "alternativas": {
+      "A": "Parceria sem transferência de recursos é acordo de cooperação; termo de parceria é instrumento das OSCIPs.",
+      "B": "Termo de colaboração serve para OSCs em geral, com recursos e proposta da Administração; OSCIP usa termo de parceria.",
+      "C": "Acordo de cooperação é justamente o que NÃO envolve transferência de recursos financeiros.",
+      "E": "Contrato de gestão é instrumento das organizações sociais (Lei 9.637/1998), não da Lei 13.019/2014."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-54": {
+    "regra": "Licitação deserta/fracassada há menos de 1 ano, medicamentos para doenças raras e defesa nacional com alta tecnologia = DISPENSA, não inexigibilidade.",
+    "certa": "As três hipóteses são de licitação dispensável no art. 75 da Lei 14.133/2021 (incisos III, IV, m, e IV, f). O enunciado ainda afirma haver competição viável, o que afasta a inexigibilidade.",
+    "alternativas": {
+      "A": "Nenhuma é inexigibilidade; todas estão no rol de dispensa do art. 75.",
+      "B": "Licitação anterior sem propostas válidas gera dispensa (art. 75, III), não inexigibilidade.",
+      "C": "Bens de alta complexidade tecnológica e defesa nacional são dispensa (art. 75, IV, f).",
+      "D": "Medicamentos para doenças raras e defesa nacional são hipóteses de dispensa, não inexigibilidade."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-55": {
+    "regra": "Lei 14.133: QUALQUER pessoa impugna edital e representa ao controle; impropriedade formal = saneamento; TC pode suspender cautelarmente.",
+    "certa": "O art. 170, §4º, da Lei 14.133/2021 permite a qualquer licitante, contratado ou pessoa física ou jurídica representar aos órgãos de controle interno ou ao tribunal de contas contra irregularidades.",
+    "alternativas": {
+      "A": "Qualquer pessoa é parte legítima para impugnar o edital ou pedir esclarecimento (art. 164).",
+      "B": "Simples impropriedade formal leva a medidas de saneamento, não à invalidação (art. 169, §3º).",
+      "C": "A resposta é divulgada em até 3 dias úteis, limitado ao último dia útil ANTES da abertura do certame.",
+      "D": "O tribunal de contas pode suspender cautelarmente o processo licitatório (art. 171)."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-56": {
+    "regra": "Edital de SRP (art. 82): quantidade máxima, preços diferentes por local, menor preço/maior desconto, hipóteses de cancelamento; veda participar de várias atas iguais.",
+    "certa": "O art. 82 da Lei 14.133/2021 exige que o edital de registro de preços disponha sobre as hipóteses de cancelamento da ata e suas consequências.",
+    "alternativas": {
+      "A": "O edital DEVE indicar a quantidade máxima de cada item que poderá ser adquirida.",
+      "C": "O critério de julgamento no SRP é menor preço ou maior desconto sobre tabela de preços.",
+      "D": "O edital pode prever preços diferentes quando o objeto for entregue em locais diferentes.",
+      "E": "O edital deve VEDAR a participação em mais de uma ata com o mesmo objeto, salvo exceção legal."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-64": {
+    "regra": "LGPD: identidade e informações de contato do ENCARREGADO devem ser divulgadas publicamente, de forma clara, preferencialmente no site.",
+    "certa": "O art. 41, §1º, da LGPD manda divulgar publicamente a identidade e o contato do encarregado. A alternativa B traz exatamente isso: nome, cargo, telefone e e-mail para orientação e dúvidas.",
+    "alternativas": {
+      "A": "A divulgação exigida é a do encarregado, não de nomes do controlador e do operador.",
+      "C": "Não se exige matrícula do controlador; o controlador é o próprio órgão ou entidade.",
+      "D": "A lei não exige telefone gratuito da pessoa jurídica responsável pelos agentes de tratamento.",
+      "E": "A lei não exige divulgar CNPJ do operador."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-10": {
+    "regra": "LGPD, art. 26, §1º: Poder Público NÃO pode transferir dados a entidades privadas, salvo exceções legais; finalidade incompatível impede.",
+    "certa": "Oferecer crédito não tem relação com a finalidade original do cadastro. O art. 26, §1º, veda ao Poder Público transferir dados a entidades privadas, e o caso não se enquadra nas exceções.",
+    "alternativas": {
+      "B": "O princípio da não discriminação não autoriza compartilhar dados de inativos com bancos.",
+      "C": "A ANPD (Autoridade Nacional de Proteção de Dados) não emite parecer autorizando esse compartilhamento.",
+      "D": "Não há obrigação legal que imponha à CVM repassar dados a uma financeira.",
+      "E": "O art. 26, §1º, diz que é VEDADO transferir, salvo exceções; a citação está adulterada."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-36": {
+    "regra": "LAI: informação sobre violação de direitos humanos por agentes públicos não pode ter acesso restrito; fim do prazo libera acesso automaticamente.",
+    "certa": "O art. 21, parágrafo único, da LAI proíbe restringir o acesso a informações sobre condutas que impliquem violação de direitos humanos praticada por agentes públicos ou a mando de autoridades.",
+    "alternativas": {
+      "A": "As classes são ultrassecreta, secreta e reservada, e a lei fixa critérios para classificar (art. 24, §5º).",
+      "B": "A decisão de classificação fica no mesmo grau de sigilo da informação classificada.",
+      "C": "Terminado o prazo ou ocorrido o evento, a informação torna-se pública automaticamente (art. 24, §4º).",
+      "E": "A reavaliação pode levar à desclassificação OU à redução do prazo de sigilo (art. 29)."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-39": {
+    "regra": "LGPD, art. 52: sanção só após processo com ampla defesa; vazamento individual admite conciliação direta; multas vão a fundo de direitos difusos.",
+    "certa": "O art. 52, §7º, da LGPD permite conciliação direta entre controlador e titular em vazamentos individuais; sem acordo, o controlador fica sujeito às penalidades.",
+    "alternativas": {
+      "A": "As sanções exigem procedimento administrativo com ampla defesa, mesmo para infrator contumaz.",
+      "B": "Nacionalidade estrangeira do infrator não é critério de dosimetria da sanção.",
+      "C": "A multa simples não se aplica a órgãos públicos; a eles cabem outras sanções do art. 52.",
+      "D": "O produto das multas vai ao Fundo de Defesa de Direitos Difusos, não diretamente aos titulares."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-40": {
+    "regra": "CNPD = órgão consultivo: propõe diretrizes, sugere ações à ANPD e dissemina conhecimento; Conselho Diretor = órgão máximo da ANPD.",
+    "certa": "O art. 58-B da LGPD atribui ao CNPD sugerir ações a serem realizadas pela ANPD e disseminar o conhecimento sobre proteção de dados pessoais e privacidade à população.",
+    "alternativas": {
+      "A": "O CNPD é órgão consultivo, não empresa pública, e a ANPD hoje é autarquia de natureza especial.",
+      "B": "Essa composição (Câmara, Senado, CNJ, CNMP, CGI) é do CNPD, não do Conselho Diretor.",
+      "D": "Essas hipóteses restritas de perda do cargo são dos membros do Conselho Diretor, não do CNPD.",
+      "E": "A lei não coloca a ANPD como conselheira presidente do CNPD."
+    }
+  },
+  "fgv-dataprev-2024-ati-seguranca-50": {
+    "regra": "Dado sensível sem consentimento (art. 11, II): estudos por órgão de pesquisa, garantida SEMPRE QUE POSSÍVEL a anonimização.",
+    "certa": "O art. 11, II, c, da LGPD permite tratar dados sensíveis sem consentimento para estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização.",
+    "alternativas": {
+      "A": "A divulgação de resultados de pesquisa em saúde pública não pode revelar dados pessoais.",
+      "B": "Perfil comportamental não é hipótese de tratamento de dado sensível sem consentimento.",
+      "D": "\"Filtrar dados para proteção equânime\" não é hipótese legal do art. 11.",
+      "E": "Dado anonimizado não é dado pessoal, e propaganda não é hipótese do art. 11."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-36": {
+    "regra": "Lei 8.112: redistribuição = desloca o CARGO para outro órgão do mesmo Poder, com apreciação do SIPEC; remoção desloca o servidor.",
+    "certa": "O art. 37 da Lei 8.112/1990 define redistribuição como deslocamento de cargo efetivo, ocupado ou vago, para outro órgão do mesmo Poder, com prévia apreciação do SIPEC, para ajustar lotação e força de trabalho.",
+    "alternativas": {
+      "B": "Remoção é o deslocamento do servidor no mesmo quadro, não do cargo para outro órgão.",
+      "C": "Readaptação é investidura em cargo compatível com limitação física ou mental do servidor.",
+      "D": "Reversão é o retorno à atividade do servidor aposentado.",
+      "E": "Substituição ocorre nos afastamentos de titular de cargo de direção ou chefia."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-37": {
+    "regra": "LINDB, art. 26: compromisso exige interesse GERAL, oitiva jurídica, efeitos após publicação, obrigações, prazos e sanções claros; sem desoneração permanente.",
+    "certa": "O art. 26, §1º, IV, da LINDB exige que o compromisso preveja com clareza as obrigações das partes, o prazo de cumprimento e as sanções em caso de descumprimento.",
+    "alternativas": {
+      "A": "O compromisso não pode conferir desoneração permanente de dever ou condicionamento de direito (art. 26, §1º, III).",
+      "C": "O compromisso só produz efeitos a partir de sua publicação oficial; não retroage.",
+      "D": "O pressuposto é relevante interesse GERAL, não particular.",
+      "E": "A oitiva do órgão jurídico é obrigatória; a consulta pública ocorre quando for o caso."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-38": {
+    "regra": "Desempate (Lei 14.133, art. 60): disputa final, avaliação de desempenho, equidade entre homens e mulheres, programa de INTEGRIDADE.",
+    "certa": "O art. 60, IV, da Lei 14.133/2021 prevê como critério de desempate o desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle.",
+    "alternativas": {
+      "B": "Contratar mulheres vítimas de violência pode ser exigido no edital (art. 25, §9º), mas não é critério de desempate.",
+      "C": "Uso de bens reciclados não está entre os critérios de desempate do art. 60.",
+      "D": "Contratar egressos do sistema prisional pode ser exigência do edital (art. 25, §9º), não critério de desempate.",
+      "E": "Bens do Mercosul não são critério de desempate na Lei 14.133/2021."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-39": {
+    "regra": "Concessionária de serviço público responde OBJETIVAMENTE (risco administrativo, art. 37, §6º), sem provar culpa, mas com nexo causal.",
+    "certa": "Pelo art. 37, §6º, da CF, a concessionária responde objetivamente pelos danos causados a terceiros. Basta provar conduta, dano e nexo, como o mau odor que gerou problemas de saúde.",
+    "alternativas": {
+      "A": "A responsabilidade da concessionária é objetiva; não exige dolo ou culpa.",
+      "B": "O poder concedente responde só subsidiariamente, não em solidariedade.",
+      "D": "Não se exige dolo ou culpa; a responsabilidade é objetiva.",
+      "E": "A teoria é a do risco administrativo, que exige nexo causal, não a do risco integral."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-40": {
+    "regra": "Servidor inteiramente incapaz de entender o ilícito ao tempo do fato não pode ser punido no PAD; avalia-se licença ou aposentadoria.",
+    "certa": "A inimputabilidade reconhecida no laudo afasta a culpabilidade, também exigida na esfera disciplinar. Não cabe sanção, e a Administração deve avaliar licença para tratamento de saúde ou aposentadoria por invalidez.",
+    "alternativas": {
+      "A": "Sem capacidade de entender o ilícito, não há culpabilidade que permita a demissão.",
+      "B": "Infração disciplinar não é objetiva, e a demissão não é obrigatória para quem é inimputável.",
+      "C": "Não há punição obrigatória, nem suspensão, para servidor inteiramente incapaz ao tempo do fato.",
+      "D": "Nenhuma sanção cabe ao servidor inimputável, nem mesmo a suspensão."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-57": {
+    "regra": "LGPD: anonimização = dado perde a possibilidade de associação, direta ou indireta, ao indivíduo; bloqueio só suspende o tratamento.",
+    "certa": "O art. 5º, XI, da LGPD define anonimização como o uso de meios técnicos pelos quais o dado perde a possibilidade de associação, direta ou indireta, a um indivíduo. É exatamente o pedido.",
+    "alternativas": {
+      "A": "Difusão é espalhar o dado; não remove a associação com a pessoa.",
+      "B": "Bloqueio é a suspensão temporária do tratamento; o dado continua identificável.",
+      "C": "Indexação organiza o dado para busca; não o desvincula do titular.",
+      "D": "Classificação é uma operação de tratamento; não retira a associação com o titular."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-29": {
+    "regra": "Teoria dos motivos determinantes: o motivo declarado vincula o ato; se for falso, o ato é inválido, mesmo sendo discricionário.",
+    "certa": "Ao declarar que o Departamento Y tinha só dois servidores, o prefeito vinculou a remoção a esse motivo. Provado que eram oito, o motivo é falso e o ato é inválido pela teoria dos motivos determinantes.",
+    "alternativas": {
+      "A": "Mesmo discricionário, o ato fica vinculado ao motivo declarado; motivo falso o invalida.",
+      "B": "Controlar a veracidade do motivo é controle de legalidade, permitido ao Judiciário.",
+      "D": "Intranscendência das sanções trata de punição a terceiros, não de motivo falso.",
+      "E": "A presunção de legitimidade cai diante da prova de que o motivo declarado é falso."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-30": {
+    "regra": "Concentração = extinguir ou fundir órgãos dentro da mesma pessoa jurídica (oposto da desconcentração); descentralização envolve outra pessoa.",
+    "certa": "Reunir os órgãos Alfa e Beta em um só, dentro do mesmo Ministério Público, sem criar nova pessoa jurídica, é concentração administrativa.",
+    "alternativas": {
+      "A": "Descentralização transfere atividade a outra pessoa jurídica; aqui tudo ocorre dentro da mesma pessoa.",
+      "B": "Outorga é descentralização por lei a entidade da indireta; não há nova entidade.",
+      "C": "Centralização é a pessoa política retomar atividade de outra entidade; aqui são órgãos internos.",
+      "D": "Avocação é chamar para si competência de subordinado, não fundir órgãos."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-31": {
+    "regra": "Contrato de programa com ente ou entidade para serviço público associado = DISPENSA (art. 75, XI); artista, exclusivo, imóvel e notória especialização = inexigibilidade.",
+    "certa": "O art. 75, XI, da Lei 14.133/2021 prevê dispensa para celebrar contrato de programa com ente federativo ou entidade de sua Administração indireta na gestão associada de serviços públicos.",
+    "alternativas": {
+      "A": "Artista consagrado é inexigibilidade (art. 74, II).",
+      "B": "Fornecedor exclusivo é inexigibilidade (art. 74, I).",
+      "C": "Imóvel singular por instalação e localização é inexigibilidade (art. 74, V).",
+      "E": "Serviço técnico especializado com notória especialização é inexigibilidade (art. 74, III)."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-32": {
+    "regra": "Revelar segredo funcional propiciando informação privilegiada ou risco à segurança = art. 11, III (princípios), com dolo.",
+    "certa": "A conduta dolosa de revelar fato sigiloso conhecido em razão das atribuições, propiciando informação privilegiada ou risco à segurança, está no art. 11, III, da LIA, mantido pela Lei 14.230/2021.",
+    "alternativas": {
+      "A": "A conduta é tipificada no art. 11 (princípios), não no art. 10.",
+      "C": "Não há narrativa de vantagem patrimonial para o agente; a tipificação é do art. 11.",
+      "D": "A conduta sempre esteve prevista como improbidade, desde a redação original.",
+      "E": "O art. 11, III, não foi revogado; foi mantido com nova redação."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-16": {
+    "regra": "Criar entidade com personalidade própria = DESCENTRALIZAÇÃO (por serviços/outorga); criar órgão interno = DESCONCENTRAÇÃO.",
+    "certa": "Em (1), entidades com personalidade jurídica própria para executar serviços são descentralização por serviços. Em (2), órgãos dentro das Secretarias, sem nova pessoa, são desconcentração.",
+    "alternativas": {
+      "A": "(2) é desconcentração, pois cria órgãos dentro da mesma pessoa jurídica.",
+      "B": "(1) é descentralização, pois cria entidades com personalidade própria.",
+      "D": "Não é desestatização, e (2) é desconcentração.",
+      "E": "Não há desestatização nem \"estatização por eficiência\"; são descentralização e desconcentração."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-17": {
+    "regra": "Reversão = aposentado volta à atividade (junta declara insubsistentes os motivos da invalidez); reintegração = demissão anulada.",
+    "certa": "O art. 25, I, da Lei 8.112/1990 prevê reversão quando junta médica oficial declara insubsistentes os motivos da aposentadoria por invalidez.",
+    "alternativas": {
+      "A": "Aproveitamento é o retorno do servidor em disponibilidade.",
+      "B": "Reintegração é o retorno após invalidação da demissão.",
+      "C": "Readaptação é para servidor com limitação física ou mental, não para aposentado apto.",
+      "D": "Recondução ocorre por inabilitação em estágio probatório ou reintegração do anterior ocupante."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-21": {
+    "regra": "Lei 8.112: resistência injustificada a processo = ADVERTÊNCIA; registro cancelado em 3 anos (advertência) ou 5 anos (suspensão).",
+    "certa": "Opor resistência injustificada ao andamento de documento e processo é proibição do art. 117, IV, punida com advertência (art. 129). O registro é cancelado após 3 anos sem nova infração (art. 131).",
+    "alternativas": {
+      "B": "A pena prevista é advertência, não suspensão.",
+      "C": "A pena é advertência; 5 anos é o prazo de cancelamento da suspensão.",
+      "D": "A conduta não gera demissão, e demissão não tem registro cancelado.",
+      "E": "A conduta gera advertência, não demissão."
+    }
+  },
+  "fgv-tjdft-2022-analista-seguranca-informacao-50": {
+    "regra": "Direitos do titular (LGPD, art. 18): confirmação, acesso, correção, anonimização/bloqueio/eliminação do excessivo, portabilidade, informação, revogação do consentimento.",
+    "certa": "O art. 18, IV, da LGPD garante ao titular pedir anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei.",
+    "alternativas": {
+      "A": "Tratamento para segurança do Estado está fora da LGPD; não é direito do titular.",
+      "B": "\"Transferir titularidade\" de dados de saúde ao médico não é direito previsto no art. 18.",
+      "C": "\"Dessensibilização\" de dados sensíveis não é direito previsto no art. 18.",
+      "E": "Transferência internacional é regulada no art. 33, não é direito do titular do art. 18."
+    }
+  },
+  "fgv-tjdft-2022-analista-seguranca-informacao-56": {
+    "regra": "Disseminar conhecimento sobre proteção de dados à população = Conselho Nacional de Proteção de Dados Pessoais e da Privacidade (CNPD).",
+    "certa": "O art. 58-B, V, da LGPD atribui ao CNPD disseminar o conhecimento sobre a proteção de dados pessoais e da privacidade à população.",
+    "alternativas": {
+      "A": "O Conselho Diretor é o órgão máximo de direção da ANPD; a disseminação cabe ao CNPD.",
+      "B": "A lei não atribui essa tarefa às unidades especializadas.",
+      "C": "A lei não atribui essa tarefa às unidades administrativas.",
+      "D": "A lei não atribui essa tarefa à Coordenação-Geral de Administração."
+    }
+  },
+  "fgv-tjdft-2022-analista-seguranca-informacao-57": {
+    "regra": "Registro das operações de tratamento (art. 37 da LGPD) = inventário de dados pessoais; RIPD é análise de riscos (art. 38).",
+    "certa": "Segundo os guias da Secretaria de Governo Digital, o registro das operações exigido pelo art. 37 da LGPD é feito por meio do inventário de dados pessoais.",
+    "alternativas": {
+      "B": "\"Catálogo de base de dados\" não é o instrumento indicado para o registro do art. 37.",
+      "C": "O relatório de impacto (art. 38) descreve riscos e salvaguardas; não é o registro das operações.",
+      "D": "Serviços notariais não têm relação com o registro de operações da LGPD.",
+      "E": "Termo de consentimento é manifestação do titular, não registro das operações."
+    }
+  },
+  "fgv-tjdft-2022-analista-seguranca-informacao-58": {
+    "regra": "Trocar nomes, generalizar ocupação e truncar CEP para impedir identificar o titular = anonimização (técnicas de supressão e generalização).",
+    "certa": "No conjunto B, nomes foram substituídos, ocupações generalizadas e CEPs truncados, retirando a associação com os titulares. A banca enquadrou isso como anonimização (art. 5º, XI, da LGPD).",
+    "alternativas": {
+      "A": "Difusão é espalhar dados, não transformá-los para impedir a identificação.",
+      "B": "Bloqueio suspende temporariamente o tratamento; os dados não seriam alterados.",
+      "C": "Eliminação é a exclusão dos dados; o conjunto B continua existindo.",
+      "D": "Adequação é princípio (compatibilidade com a finalidade), não operação sobre os dados."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-26": {
+    "regra": "Licença para tratar de interesses particulares (art. 91): até 3 anos, SEM remuneração, interrompível a pedido ou no interesse do serviço.",
+    "certa": "O art. 91 da Lei 8.112/1990 permite licença para assuntos particulares a servidor efetivo fora do estágio probatório, por até 3 anos consecutivos, sem remuneração, interrompível a qualquer tempo, a pedido ou no interesse do serviço.",
+    "alternativas": {
+      "A": "A Lei 8.112/1990 prevê essa licença no art. 91.",
+      "B": "O prazo é de até 3 anos e a licença é sem remuneração em todo o período.",
+      "C": "A licença pode ser interrompida a qualquer tempo, a pedido ou no interesse do serviço.",
+      "E": "A licença dura até 3 anos e é sem remuneração."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-27": {
+    "regra": "LGPD não se aplica a tratamento para fins EXCLUSIVOS de segurança pública, defesa, segurança do Estado ou investigação penal (art. 4º, III); lei específica.",
+    "certa": "O art. 4º, III, a, da LGPD exclui de sua aplicação o tratamento feito para fins exclusivos de segurança pública, que deve ser regido por legislação específica (§1º).",
+    "alternativas": {
+      "B": "A LGPD não se aplica a esse tratamento e não autoriza que entes privados o façam livremente.",
+      "C": "A LGPD não veda esse tratamento; simplesmente não se aplica a ele.",
+      "D": "A LGPD não veda esse tratamento; ele fica fora do seu âmbito.",
+      "E": "A LGPD não rege esse tratamento; não há regra de \"só arquivamento\"."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-28": {
+    "regra": "Débito com o erário não impede demissão; demitido tem 60 dias para quitar, senão inscrição em dívida ativa (Lei 8.112, art. 47).",
+    "certa": "O art. 47 da Lei 8.112/1990 dá 60 dias ao servidor demitido para quitar o débito com o erário; não quitado, o débito é inscrito em dívida ativa.",
+    "alternativas": {
+      "A": "O débito não impede a demissão nem gera disponibilidade.",
+      "C": "A consequência legal é inscrição em dívida ativa, não penhora de vencimentos.",
+      "D": "Vencimentos não são objeto de arresto (art. 48); a consequência é a dívida ativa.",
+      "E": "O débito não impede a demissão, e não há manutenção no cargo até quitar."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-29": {
+    "regra": "LGPD, art. 21: dados fornecidos pelo titular no exercício regular de direitos não podem ser usados em seu prejuízo.",
+    "certa": "Maria forneceu os dados para obter benefício assistencial, exercendo um direito. O art. 21 da LGPD proíbe usar esses dados em seu prejuízo, como no processo da multa.",
+    "alternativas": {
+      "A": "A Administração pode tratar dados para outras finalidades com base legal, como políticas públicas; a vedação não é absoluta.",
+      "B": "A LGPD não contempla \"princípio da universalidade das provas\".",
+      "D": "O operador age conforme instruções do controlador; não usa dados como lhe aprouver.",
+      "E": "Interesse público genérico não afasta a proibição do art. 21."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-30": {
+    "regra": "Limitação física/mental = readaptação em cargo afim; sem vaga, atua como EXCEDENTE; só se aposenta se incapaz para o serviço público.",
+    "certa": "O art. 24 da Lei 8.112/1990 prevê readaptação em cargo de atribuições afins. Sem cargo vago, o servidor exerce as atribuições como excedente, até surgir a vaga.",
+    "alternativas": {
+      "A": "A aposentadoria só ocorre se ele for julgado incapaz para o serviço público.",
+      "B": "Limitação física não gera exoneração; o caminho é a readaptação.",
+      "D": "Sem vaga, o readaptado atua como excedente, não fica em disponibilidade.",
+      "E": "A transferência para outra carreira não é admitida; o instituto é a readaptação."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-43": {
+    "regra": "LGPD: controlador DECIDE sobre o tratamento; operador trata em nome dele; titular é a pessoa a quem os dados se referem; ANPD fiscaliza.",
+    "certa": "O art. 5º, VI, da LGPD define controlador como a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais.",
+    "alternativas": {
+      "A": "Quem trata dados em nome de outro é o operador, não o controlador.",
+      "B": "Zelar e fiscalizar o cumprimento da lei no país é função da ANPD.",
+      "D": "Pesquisa estatística é atividade de órgão de pesquisa, não define o controlador.",
+      "E": "A pessoa a quem os dados se referem é o titular."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-31": {
+    "regra": "Bens e serviços = termo de referência; obras e serviços de engenharia = projeto básico/executivo; contratação integrada = anteprojeto.",
+    "certa": "O termo de referência (art. 6º, XXIII, da Lei 14.133/2021) é o documento necessário para contratar bens e serviços, definindo o objeto e suas condições.",
+    "alternativas": {
+      "A": "Projeto básico é usado em obras e serviços de engenharia, não para bens.",
+      "B": "Anteprojeto é peça da contratação integrada de obras, não de bens e serviços comuns.",
+      "D": "Projeto executivo detalha a execução de obras, não a contratação de bens e serviços.",
+      "E": "\"Matriz de objeto e riscos\" não existe; a matriz de riscos é cláusula contratual."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-32": {
+    "regra": "LGPD: quem decide e repassa para avaliação = controlador; quem trata por conta dele = operador; avaliar dados é tratamento.",
+    "certa": "Alfa recebeu os dados e decidiu como seriam usados: é controladora. João avalia os dados segundo as decisões de Alfa: é operador, e avaliação é atividade de tratamento (art. 5º, X).",
+    "alternativas": {
+      "B": "Alfa decide sobre o tratamento, logo é controladora, não operadora.",
+      "C": "\"Repassadora\" não é figura da LGPD, e João é operador.",
+      "D": "Os papéis estão invertidos: Alfa é controladora e João, operador.",
+      "E": "Receber e avaliar dados é tratamento; \"receptora\" e \"destinatário\" não são figuras da LGPD."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-36": {
+    "regra": "Delegante que quer agir na matéria delegada avoca temporariamente, em caráter excepcional e por motivos relevantes justificados (art. 15 da Lei 9.784).",
+    "certa": "O art. 15 da Lei 9.784/1999 admite avocação temporária de competência atribuída a órgão inferior, em caráter excepcional e por motivos relevantes devidamente justificados.",
+    "alternativas": {
+      "A": "A avocação exige motivo relevante justificado e é excepcional; não basta comunicar.",
+      "B": "Há exceção: a avocação, além da possibilidade de revogar a delegação.",
+      "C": "A lei não prevê prazo de trinta dias para o delegante voltar a agir.",
+      "E": "A lei não prevê competência concorrente; o delegante precisa avocar ou revogar a delegação."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-37": {
+    "regra": "Pós-Lei 14.230: arts. 9º e 10 são exemplificativos (\"notadamente\"), art. 11 é taxativo; todos exigem DOLO.",
+    "certa": "O art. 10 da LIA (prejuízo ao erário) traz rol exemplificativo, pelo uso de \"notadamente\". Após a Lei 14.230/2021, todos os atos de improbidade exigem dolo.",
+    "alternativas": {
+      "A": "O rol do art. 10 é exemplificativo; taxativo é só o do art. 11.",
+      "B": "O rol do art. 10 é exemplificativo, e a culpa foi abolida pela Lei 14.230/2021.",
+      "D": "A modalidade culposa foi extinta; só o dolo configura improbidade.",
+      "E": "A improbidade não admite responsabilidade objetiva; exige dolo."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-38": {
+    "regra": "Lei 8.112, art. 126: absolvição criminal por inexistência do fato ou negativa de autoria afasta a responsabilidade administrativa; o inverso não vale.",
+    "certa": "As instâncias são independentes, mas o art. 126 afasta a responsabilidade administrativa se a absolvição criminal negar o fato ou a autoria. Absolvição administrativa não vincula a esfera penal.",
+    "alternativas": {
+      "A": "As sanções civis, penais e administrativas são cumuláveis e independentes (art. 125).",
+      "B": "A esfera penal não depende do trânsito em julgado da administrativa.",
+      "C": "A esfera administrativa não depende do trânsito em julgado da criminal.",
+      "D": "A influência é só da esfera penal sobre a administrativa, não recíproca."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-39": {
+    "regra": "Afastamento para pós stricto sensu (art. 96-A): só cargo EFETIVO, 3 anos (mestrado) ou 4 (doutorado), permanência por período IGUAL ao afastamento.",
+    "certa": "O art. 96-A da Lei 8.112/1990 concede o afastamento para pós-graduação stricto sensu no País a titulares de cargo efetivo, preenchidos os demais requisitos.",
+    "alternativas": {
+      "B": "A restrição é não ter tido licença para assuntos particulares nos 2 anos anteriores, não \"jamais\".",
+      "C": "A lei prevê expressamente o afastamento para stricto sensu no País.",
+      "D": "O tempo exigido é de 3 anos (mestrado) ou 4 anos (doutorado), não 5.",
+      "E": "O servidor deve permanecer por período igual ao do afastamento, não pelo dobro."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-40": {
+    "regra": "Substituto de cargo de direção (Lei 8.112, art. 38) só recebe a retribuição se o afastamento do titular passar de 30 dias consecutivos.",
+    "certa": "O art. 38, §2º, da Lei 8.112/1990 garante ao substituto a retribuição do cargo de direção nos afastamentos superiores a trinta dias consecutivos, paga pelos dias que excederem esse período.",
+    "alternativas": {
+      "A": "Não é desde o primeiro dia; só nos afastamentos acima de 30 dias consecutivos.",
+      "C": "A retribuição é devida na substituição, sem exigir investidura no cargo.",
+      "D": "O prazo é de trinta dias consecutivos, não quinze dias úteis.",
+      "E": "A retribuição é devida no afastamento do titular, não só na exoneração."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-26": {
+    "regra": "Secretaria (órgão, mesma pessoa) = DESCONCENTRAÇÃO; autarquia (nova pessoa jurídica) = DESCENTRALIZAÇÃO.",
+    "certa": "A Secretaria de Saúde é órgão sem personalidade, fruto da distribuição interna de competências (desconcentração). A autarquia é pessoa jurídica própria criada por lei, fruto da descentralização.",
+    "alternativas": {
+      "A": "A Secretaria é desconcentração, e a autarquia é descentralização.",
+      "C": "Os conceitos estão invertidos: Secretaria é desconcentração e autarquia, descentralização.",
+      "D": "A autarquia tem personalidade própria; é descentralização.",
+      "E": "A Secretaria não tem personalidade jurídica; é desconcentração."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-27": {
+    "regra": "Lei 14.133, art. 12: formalismo moderado, autenticação por agente ou declaração de advogado, atos preferencialmente digitais.",
+    "certa": "As três afirmativas reproduzem o art. 12 da Lei 14.133/2021: incisos III (formalismo moderado), IV (autenticidade por agente ou declaração de advogado) e VI (atos preferencialmente digitais).",
+    "alternativas": {
+      "A": "A II e a III também reproduzem o art. 12.",
+      "B": "A I e a III também reproduzem o art. 12.",
+      "C": "A I e a II também reproduzem o art. 12.",
+      "D": "A II também está correta: autenticidade por agente ou declaração de advogado (art. 12, IV)."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-28": {
+    "regra": "Liberar verba sem observar normas = art. 10 (prejuízo ao erário): direitos políticos e proibição até 12 anos; prescrição de 8 anos.",
+    "certa": "A conduta dolosa de liberar verba sem observar as normas está no art. 10, XI, da LIA. Por isso só a I está correta.",
+    "alternativas": {
+      "B": "As sanções do art. 10 vão até 12 anos; 14 anos são do art. 9º.",
+      "C": "A prescrição na LIA é de 8 anos (art. 23), não 4.",
+      "D": "A III é falsa: a prescrição é de 8 anos.",
+      "E": "A II e a III são falsas: sanções do art. 10 vão até 12 anos e prescrição é de 8."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-29": {
+    "regra": "Multa de trânsito = poder de polícia (sanção), delegável por lei a estatal com os requisitos do STF (Tema 532).",
+    "certa": "Multa de trânsito é sanção de polícia. O STF admite delegá-la, por lei, a pessoa jurídica de direito privado da Administração indireta com capital majoritariamente público e serviço próprio do Estado sem concorrência.",
+    "alternativas": {
+      "A": "Não é poder disciplinar (que atinge vínculo especial), e a sanção de polícia é delegável.",
+      "B": "Não é poder hierárquico; o motorista não é subordinado à Administração.",
+      "C": "Não é poder disciplinar, e sim poder de polícia.",
+      "D": "O STF admite delegar a sanção de polícia a estatais que cumpram os requisitos."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-30": {
+    "regra": "Lei 8.987: concessionária responde por todos os prejuízos, fiscalização não atenua; subconcessão exige autorização e SEMPRE concorrência.",
+    "certa": "A 1ª reproduz o art. 25 e a 2ª, o art. 26 da Lei 8.987/1995. A 3ª é falsa: o art. 26, §1º, exige que a subconcessão seja sempre precedida de concorrência.",
+    "alternativas": {
+      "A": "A 3ª é falsa: a concorrência na subconcessão é obrigatória, não facultativa.",
+      "C": "A 1ª é verdadeira: reproduz o art. 25 da Lei 8.987/1995.",
+      "D": "A 2ª é verdadeira e a 3ª é falsa.",
+      "E": "A 1ª e a 2ª são verdadeiras e a 3ª é falsa."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-39": {
+    "regra": "Motivação deve ser prévia ou concomitante; Judiciário não corrige prova de concurso nem entra no mérito do PAD; ônus de provar ilegitimidade é do particular.",
+    "certa": "Para o STJ, a motivação deve ser anterior ou contemporânea ao ato; não pode ser criada depois, para defender o ato em juízo.",
+    "alternativas": {
+      "A": "Em regra o Judiciário não substitui a banca na correção de provas; só controla legalidade (STF).",
+      "B": "Aspectos vinculados são exatamente os que o Judiciário pode reapreciar.",
+      "D": "O controle judicial do PAD limita-se à regularidade e legalidade, sem entrar no mérito (Súmula 665 do STJ).",
+      "E": "O ato se presume legítimo e verdadeiro; cabe ao particular provar o contrário."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-48": {
+    "regra": "Aceitabilidade (art. 59): proposta adequada ao objeto e preço compatível; só desclassifica vício INSANÁVEL; formalismo moderado.",
+    "certa": "Verificar a aceitabilidade é conferir se a proposta atende ao objeto do edital e se o valor é compatível com o preço estimado, desclassificando só vícios insanáveis, inexequíveis ou acima do orçamento (art. 59).",
+    "alternativas": {
+      "A": "Se é possível sanear sem prejuízo à competição, não se desclassifica.",
+      "B": "O formalismo moderado torna ACEITÁVEL o desatendimento de exigência meramente formal.",
+      "D": "Desconformidade com outras exigências só desclassifica se for insanável (art. 59, V).",
+      "E": "Quando exigida, a exequibilidade deve ser demonstrada; não basta parcialmente."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-26": {
+    "regra": "Após a Lei 14.230/2021 não existe improbidade culposa: negligência não configura ato de improbidade, nem o do art. 11, VIII.",
+    "certa": "João agiu de forma negligente (culpa). A LIA, após a Lei 14.230/2021, exige dolo para qualquer ato de improbidade, então ele não responde por improbidade.",
+    "alternativas": {
+      "A": "Mesmo com lesividade relevante, conduta culposa não é improbidade; falta o dolo.",
+      "B": "A conduta está no art. 11, VIII, mas exige dolo; com negligência não há improbidade.",
+      "C": "Não houve enriquecimento, e a conduta foi culposa.",
+      "D": "Prejuízo ao erário também exige dolo após a reforma."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-27": {
+    "regra": "Lei 13.303, art. 9º: compliance pode reportar direto ao Conselho de Administração; auditoria interna é SEMPRE vinculada ao CA (não excepcionalmente).",
+    "certa": "A I reproduz o art. 9º, §4º, e a II, o art. 9º, §3º, II, da Lei 13.303/2016. A III é falsa: a vinculação da auditoria interna ao Conselho de Administração é a regra legal, não exceção.",
+    "alternativas": {
+      "A": "A II também está correta: descreve as funções da auditoria interna.",
+      "B": "A I também está correta: compliance pode reportar direto ao Conselho de Administração.",
+      "C": "A III é falsa: a vinculação ao Conselho de Administração é obrigatória, não excepcional.",
+      "E": "A III é falsa; a vinculação não depende de justificativa."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-28": {
+    "regra": "Agentes da Lei 14.133 (art. 7º): preferencialmente servidores EFETIVOS; qualificação em licitações; sem parentesco até o TERCEIRO grau.",
+    "certa": "Só a II reproduz corretamente o art. 7º. A I troca servidor efetivo por cargo em comissão, e a III troca o terceiro grau de parentesco pelo quarto.",
+    "alternativas": {
+      "A": "A I é falsa: a preferência é por servidor efetivo ou empregado público, não comissionado.",
+      "C": "A III é falsa: o limite de parentesco é até o terceiro grau, não o quarto.",
+      "D": "A I é falsa: a lei prefere servidores efetivos.",
+      "E": "A I e a III são falsas (efetivo, não comissionado; terceiro, não quarto grau)."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-29": {
+    "regra": "LAI, art. 10: identificação sem exigências que inviabilizem; órgãos E entidades devem receber pedidos pela internet; proibido exigir motivo.",
+    "certa": "Só a 1ª é verdadeira (art. 10, §1º). O dever de receber pedidos pela internet alcança também as entidades (§2º), e é vedado exigir os motivos da solicitação (§3º).",
+    "alternativas": {
+      "A": "A 1ª é verdadeira: reproduz o art. 10, §1º, da LAI.",
+      "B": "A 1ª é verdadeira e a 2ª é falsa, pois a obrigação alcança as entidades.",
+      "D": "A 3ª é falsa: é vedado exigir os motivos do pedido, e a 1ª é verdadeira.",
+      "E": "A 2ª e a 3ª são falsas."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-30": {
+    "regra": "Abuso de autoridade (art. 8º): absolvição penal por legítima defesa ou outra excludente de ilicitude faz coisa julgada no cível e no administrativo.",
+    "certa": "O art. 8º da Lei 13.869/2019 diz que a sentença penal que reconhece a legítima defesa faz coisa julgada nas esferas cível e administrativo-disciplinar.",
+    "alternativas": {
+      "A": "A coisa julgada da legítima defesa alcança também a esfera civil.",
+      "B": "A coisa julgada da legítima defesa alcança também a esfera administrativa.",
+      "C": "Reconhecida a legítima defesa, não cabe responsabilização cível nem administrativa.",
+      "E": "A independência das instâncias cede diante do art. 8º."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-26": {
+    "regra": "Criar órgão dentro da mesma entidade = DESCONCENTRAÇÃO; descentralização exige outra pessoa (por serviços/técnica ou por colaboração).",
+    "certa": "O órgão Alfa foi criado dentro da estrutura do próprio Tribunal de Contas, sem nova pessoa jurídica. É distribuição interna de competências, ou seja, desconcentração.",
+    "alternativas": {
+      "A": "Não há descentralização por colaboração, que transfere execução a particular por contrato ou ato.",
+      "B": "Descentralização por colaboração delega serviço a particular; aqui é órgão interno.",
+      "C": "Descentralização funcional cria entidade com personalidade própria; aqui é órgão.",
+      "D": "Descentralização técnica (por serviços) cria entidade da indireta; aqui é órgão interno."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-27": {
+    "regra": "Ação popular: só o CIDADÃO (pessoa física eleitora) é legitimado; pessoa jurídica não pode propor (Súmula 365 do STF).",
+    "certa": "O art. 5º, LXXIII, da CF dá legitimidade a qualquer cidadão. Pela Súmula 365 do STF, pessoa jurídica não pode propor ação popular, ainda que representada por associado eleitor.",
+    "alternativas": {
+      "A": "Não há exceção para pessoa jurídica, nem depende de critério do juiz.",
+      "B": "Ser representada por associado eleitor não torna a pessoa jurídica legitimada.",
+      "C": "A finalidade de proteger o patrimônio público não supre a falta de legitimidade da pessoa jurídica.",
+      "D": "Pessoa jurídica não cumpre o requisito constitucional de ser cidadão."
+    }
+  }
+}

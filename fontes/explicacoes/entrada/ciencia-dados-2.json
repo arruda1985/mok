@@ -1,0 +1,2582 @@
+[
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-70",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às técnicas de agrupamento, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Os algoritmos de agrupamento hierárquicos são divididos em dois grupos principais: aglomerativos e divisíveis.\n\n( ) O algoritmo de agrupamento aglomerativo é uma abordagem bottom-up que começa com todos os dados em um único cluster; os clusters são divididos progressivamente até que cada dado esteja em seu próprio cluster individual.\n\n( ) Os algoritmos de agrupamento divisíveis são uma abordagem top-down, na qual um único cluster é dividido em vários clusters à medida que avançamos na hierarquia.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – F."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-31",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Extrair conhecimento útil ou insights de dados massivos é um dos maiores desafios enfrentado pelos cientistas de dados. Uma das principais tarefas utilizadas para diminuir a complexidade desses dados é reduzir sua dimensionalidade preservando as características (features) mais importantes. No ciclo de vida de ciência de dados, a tarefa de redução de dimensionalidade dos dados é executada na fase:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "treinamento do modelo;"
+   },
+   {
+    "letra": "B",
+    "texto": "visualização de dados analíticos;"
+   },
+   {
+    "letra": "C",
+    "texto": "entendimento do negócio;"
+   },
+   {
+    "letra": "D",
+    "texto": "limpeza e preparação dos dados;"
+   },
+   {
+    "letra": "E",
+    "texto": "tuning de hiperparâmetros."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-32",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para desenvolver uma aplicação de Processamento de Linguagem Natural (PLN), é necessário realizar tarefas de pré-processamento no corpus de entrada, como a separação do texto em palavras. Observe a execução do seguinte fragmento de uma tarefa de PLN: Entrada: “Bia é uma forte candidata do concurso da CVM.” Saída: quantidade de unidades linguísticas = 14 A tarefa de PLN que faz a separação do texto em unidades linguísticas mínimas é a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "sentenciação;"
+   },
+   {
+    "letra": "B",
+    "texto": "tokenização;"
+   },
+   {
+    "letra": "C",
+    "texto": "lematização;"
+   },
+   {
+    "letra": "D",
+    "texto": "radicalização;"
+   },
+   {
+    "letra": "E",
+    "texto": "etiquetagem."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-33",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O resultado da aplicação de um algoritmo de Aprendizado de Máquina é um modelo que será usado para realizar predições. Quanto melhor o modelo gerado, mais precisas serão as predições. A precisão ou a acurácia de um modelo de Aprendizado de Máquina é medida por meio do método:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "regressão;"
+   },
+   {
+    "letra": "B",
+    "texto": "treino e teste;"
+   },
+   {
+    "letra": "C",
+    "texto": "matriz de confusão;"
+   },
+   {
+    "letra": "D",
+    "texto": "aprendizagem por reforço;"
+   },
+   {
+    "letra": "E",
+    "texto": "bagging (Bootstrap Aggregating)."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-34",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria, analista de mercado da CVM, precisa analisar milhares de negociações financeiras para obter insights e tomar decisões ao longo do dia. Maria apresentou a demanda para Tiago, o arquiteto de big data da CVM. Para processar as negociações financeiras como uma sequência de eventos no tempo, agrupando e filtrando os dados à medida que são capturados, o componente da arquitetura de big data que Tiago deve desenvolver é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Orquestrator;"
+   },
+   {
+    "letra": "B",
+    "texto": "Batch Processor;"
+   },
+   {
+    "letra": "C",
+    "texto": "Analytical Data Store;"
+   },
+   {
+    "letra": "D",
+    "texto": "Streaming Processor;"
+   },
+   {
+    "letra": "E",
+    "texto": "Real-timing Message Ingestion."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-1",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um modelo de rede neural projetado para tarefas de classificação de imagens. A arquitetura da rede consiste em várias camadas, incluindo camadas de entrada, ocultas e de saída. Durante o treinamento, o modelo aprende a atribuir imagens de entrada a classes predefinidas (por exemplo, “gato”, “cachorro”, “pássaro”, etc.). Sobre o papel da camada de saída nessa rede neural, é correto afirmar que ela:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "garante que a rede neural generalize bem para dados não vistos, prevenindo o sobreajuste;"
+   },
+   {
+    "letra": "B",
+    "texto": "ajusta os pesos dos neurônios ocultos para minimizar o erro de classificação durante o treinamento;"
+   },
+   {
+    "letra": "C",
+    "texto": "mapeia as características aprendidas para rótulos de classe específicos com base em padrões aprendidos;"
+   },
+   {
+    "letra": "D",
+    "texto": "realiza a extração de características aprendendo representações hierárquicas a partir de valores de pixel brutos;"
+   },
+   {
+    "letra": "E",
+    "texto": "calcula a soma ponderada das características de entrada e aplica uma função de ativação para produzir probabilidades de classe."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-3",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere uma estrutura específica de rede neural recorrente, conhecida como Long Short-Term Memory (LSTM). Essa estrutura é projetada para enfrentar desafios como capturar dependências de longo prazo e mitigar o problema do gradiente que desaparece. A inovação arquitetônica distintiva da LSTM é(são):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o recorte de gradiente;"
+   },
+   {
+    "letra": "B",
+    "texto": "as células de memória com mecanismos de gating;"
+   },
+   {
+    "letra": "C",
+    "texto": "os mecanismos de atenção;"
+   },
+   {
+    "letra": "D",
+    "texto": "as conexões de salto;"
+   },
+   {
+    "letra": "E",
+    "texto": "as camadas de Max-pooling."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-4",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A abordagem que garante uma exploração completa das combinações de hiperparâmetros na identificação da configuração ideal para maximizar o desempenho do modelo de aprendizado de máquina é a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "realização de uma Grid Search, explorando sistematicamente os valores de hiperparâmetros predefinidos para identificar a combinação ideal para maximizar o desempenho do modelo;"
+   },
+   {
+    "letra": "B",
+    "texto": "utilização de uma Busca Aleatória, amostrando aleatoriamente o espaço de hiperparâmetros, oferecendo uma abordagem mais eficiente para o ajuste de hiperparâmetros em comparação com os métodos exaustivos;"
+   },
+   {
+    "letra": "C",
+    "texto": "implementação de uma Validação Cruzada K-fold, particionando o conjunto de dados em K subconjuntos para treinar e avaliar iterativamente o modelo, fornecendo uma avaliação robusta de seu desempenho de generalização;"
+   },
+   {
+    "letra": "D",
+    "texto": "aplicação de métodos Ensemble, combinando vários modelos para aproveitar suas diversas forças, visando a melhorar o desempenho geral, particularmente quando os modelos individuais apresentam diferentes tipos de erros;"
+   },
+   {
+    "letra": "E",
+    "texto": "utilização de uma Feature Scaling, normalizando a escala das características de entrada para garantir comparações justas entre diferentes variáveis, o que é particularmente benéfico para algoritmos sensíveis a diferenças de escala."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-5",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um cientista trabalha em um projeto de cibersegurança no qual deve identificar atividades de rede incomuns, que podem indicar possíveis ameaças de segurança. Após coletar dados sobre o tráfego de rede, o cientista percebe que alguns pontos de dados exibem padrões significativamente diferentes da maioria. O método que deve ser aplicado para detectar as anomalias, identificando outliers isolados nos dados e possíveis ameaças de segurança, é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Isolation Forest;"
+   },
+   {
+    "letra": "B",
+    "texto": "Box Plot (IQR);"
+   },
+   {
+    "letra": "C",
+    "texto": "Local Outlier Factor (LOF);"
+   },
+   {
+    "letra": "D",
+    "texto": "do desvio padrão;"
+   },
+   {
+    "letra": "E",
+    "texto": "DBSCAN (Density-Based Spatial Clustering of Applications with Noise)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-8",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para tomar decisões diárias, o analista João precisa consultar o preço de diversas ações do mercado financeiro, bem como outros dados da CVM. Contudo, ao acessar o ambiente de BigData da CVM, João verificou que os preços das ações desse ambiente demoravam para ser atualizados. João procurou o arquiteto de BigData da CVM para tratar a dimensão da qualidade de dados denominada:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "validade (validity);"
+   },
+   {
+    "letra": "B",
+    "texto": "correspondência (matching);"
+   },
+   {
+    "letra": "C",
+    "texto": "unicidade (uniqueness);"
+   },
+   {
+    "letra": "D",
+    "texto": "consistência (consistency);"
+   },
+   {
+    "letra": "E",
+    "texto": "temporalidade (timeliness)."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-11",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As informações são a base de toda tomada de decisão e gestão de empresas, sendo um diferencial importante o uso de grandes volumes de dados de diversas fontes. Nesse contexto, as soluções de Big Data para análise de dados devem ter a capacidade de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "processar dados heterogêneos, de alto volume e alta velocidade, utilizando estruturas computacionais aprimoradas para a automação de processos e tomadas de decisão;"
+   },
+   {
+    "letra": "B",
+    "texto": "operar dados homogêneos, de alto volume e limitada velocidade, gerando valor agregado para o negócio da empresa;"
+   },
+   {
+    "letra": "C",
+    "texto": "manusear volumes de dados armazenados localmente, heterogêneos e com atividades semiestruturadas, agregando valor ao processo decisório da empresa;"
+   },
+   {
+    "letra": "D",
+    "texto": "processar grandes volumes de dados homogêneos, cujo objetivo principal é a implementação de técnicas avançadas de criptografia;"
+   },
+   {
+    "letra": "E",
+    "texto": "auxiliar no processo de gestão empresarial, processando dados heterogêneos, de alto volume e alta velocidade, descartando domínios de dados e transações."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-12",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando o texto 1, a representação das palavras que será utilizada por Aline é chamada de:",
+  "textoBase": "Texto 1\n\nAline, cientista de dados da CVM, foi designada para aferir a reação à prova da CVM entre os usuários de uma rede social de textos curtos usando técnicas de análise de sentimentos. Para isso, ela realiza um processo de KDD. Nesse processo, Aline opta por representar os textos obtidos da rede social no formato de vetores reais de baixa dimensionalidade, calculados a partir das representações das palavras obtidas de um modelo de linguagem pré-treinado utilizando a técnica word2vec.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "TF-IDF;"
+   },
+   {
+    "letra": "B",
+    "texto": "tokens;"
+   },
+   {
+    "letra": "C",
+    "texto": "n-gramas;"
+   },
+   {
+    "letra": "D",
+    "texto": "bag-of-words;"
+   },
+   {
+    "letra": "E",
+    "texto": "word embeddings."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-13",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando o texto 1, a fase do KDD em que Aline gera os vetores a partir dos textos é chamada de:",
+  "textoBase": "Texto 1\n\nAline, cientista de dados da CVM, foi designada para aferir a reação à prova da CVM entre os usuários de uma rede social de textos curtos usando técnicas de análise de sentimentos. Para isso, ela realiza um processo de KDD. Nesse processo, Aline opta por representar os textos obtidos da rede social no formato de vetores reais de baixa dimensionalidade, calculados a partir das representações das palavras obtidas de um modelo de linguagem pré-treinado utilizando a técnica word2vec.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "seleção dos dados;"
+   },
+   {
+    "letra": "B",
+    "texto": "limpeza dos dados;"
+   },
+   {
+    "letra": "C",
+    "texto": "mineração dos dados;"
+   },
+   {
+    "letra": "D",
+    "texto": "transformação dos dados;"
+   },
+   {
+    "letra": "E",
+    "texto": "enriquecimento dos dados."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-14",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Alexandre recebe a tarefa de treinar um sistema de detecção de fraudes no banco em que trabalha. Para isso, ele testa cinco modelos, M1, M2, M3, M4 e M5, que possuem, respectivamente, 2, 2, 2, 3 e 3 parâmetros. Alexandre realiza uma seleção bayesiana dos modelos, usando o critério de informação bayesiano. Sabendo que o tamanho da amostra é 200 e que os valores maximizados das funções de verossimilhança dos modelos são 0,3; 0,4; 0,5; 0,3 e 0,5, respectivamente, Alexandre seleciona o modelo: (se necessário, use ln(2) = 0,7; ln(3) = 1,1 e ln(5) = 1,6)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "M1;"
+   },
+   {
+    "letra": "B",
+    "texto": "M2;"
+   },
+   {
+    "letra": "C",
+    "texto": "M3;"
+   },
+   {
+    "letra": "D",
+    "texto": "M4;"
+   },
+   {
+    "letra": "E",
+    "texto": "M5."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-18",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Visando a maximizar a eficiência de uma equipe de auditores fiscais, um sistema de classificação de documentação foi encomendado à equipe de ciência de dados, com o objetivo de decidir, com base nos documentos obtidos durante uma fiscalização, se um exame detalhado de documentação é ou não necessário. Idealmente, o sistema permitiria aos auditores direcionar mais tempo às auditorias complexas e agilizar a análise dos casos mais simples, otimizando o custo de pessoal e equipamento especializado. Contudo, não examinar detalhadamente um caso complexo pode custar muito caro ao governo, a ponto de anular quaisquer ganhos obtidos usando o sistema com um pequeno número de erros. Considerando esse cenário, e o fato de o sistema de classificação responder apenas “sim” ou “não” quanto à necessidade de exame detalhado, a métrica de classificação a ser maximizada pela equipe que irá implementar o sistema é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "acurácia;"
+   },
+   {
+    "letra": "B",
+    "texto": "revocação;"
+   },
+   {
+    "letra": "C",
+    "texto": "F1-score;"
+   },
+   {
+    "letra": "D",
+    "texto": "precisão;"
+   },
+   {
+    "letra": "E",
+    "texto": "AUC."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-19",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para ser utilizado em um modelo neural de regressão, um conjunto de dados precisa ser tratado de tal forma que todos os atributos de entrada sejam representados como um ou mais valores numéricos no intervalo [0, 1]. Os atributos de uma observação são: idade (inteiro >= 18), escolaridade (fundamental, médio, superior, pós-graduação), estado de residência (Acre, Alagoas, …, Tocantins, incluindo Distrito Federal) e local de trabalho (empresa, home office, misto). O número mínimo de valores necessários para representar uma observação com os atributos acima descritos para o modelo de regressão, de forma que não ocorra perda de informação ordinal nem inserção de vieses nos dados, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "4;"
+   },
+   {
+    "letra": "B",
+    "texto": "10;"
+   },
+   {
+    "letra": "C",
+    "texto": "16;"
+   },
+   {
+    "letra": "D",
+    "texto": "32;"
+   },
+   {
+    "letra": "E",
+    "texto": "35."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-20",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao receber um conjunto de dados para elaborar um modelo preditivo, uma equipe de analistas de dados percebeu que havia uma quantidade significativa de dados faltantes em certos atributos. Foi então debatido o uso de duas técnicas para lidar com esse problema: (1) remoção de observações contendo dados ausentes e (2) “inputação” multivariável, sendo que apenas uma das duas seria aplicada. Duas características do conjunto de dados que devem ser prioritariamente consideradas na escolha entre as duas técnicas são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o intervalo dos atributos com dados faltantes e a fração de dados faltantes;"
+   },
+   {
+    "letra": "B",
+    "texto": "o número de observações e a fração de dados faltantes;"
+   },
+   {
+    "letra": "C",
+    "texto": "a fração de atributos com dados faltantes e o intervalo dos atributos com dados faltantes ;"
+   },
+   {
+    "letra": "D",
+    "texto": "uma medida de dependência estatística entre os atributos e a fração de atributos com dados faltantes;"
+   },
+   {
+    "letra": "E",
+    "texto": "o número de observações e uma medida de dependência estatística entre os atributos."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-21",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere-se a aplicação de um modelo grande de linguagem (LLM) com 3 bilhões de parâmetros, distribuído em formato não quantizado, meia-precisão. A quantidade mínima de memória necessária para carregar os pesos do modelo para inferência (sem gradientes), considerando apenas o espaço ocupado pelos pesos, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "8GB;"
+   },
+   {
+    "letra": "B",
+    "texto": "16GB;"
+   },
+   {
+    "letra": "C",
+    "texto": "32GB;"
+   },
+   {
+    "letra": "D",
+    "texto": "64GB;"
+   },
+   {
+    "letra": "E",
+    "texto": "128GB."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-22",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um dos principais fatores que tornam viável a aplicação de modelos grandes de linguagem (LLMs) é o controle do espaço de probabilidade de tokens através da redução de dimensionalidade do vocabulário, sem perda da capacidade de reconstruir qualquer token válido da linguagem sendo modelada. Considerando esse objetivo, dois algoritmos que podem ser utilizados para esse fim são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "UMAP, BPE;"
+   },
+   {
+    "letra": "B",
+    "texto": "T5, UMAP;"
+   },
+   {
+    "letra": "C",
+    "texto": "BPE, WordPiece;"
+   },
+   {
+    "letra": "D",
+    "texto": "WordPiece, T5;"
+   },
+   {
+    "letra": "E",
+    "texto": "UMAP, GTE."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-23",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código python a seguir.\n\nimport torch\nfrom torch import nn, Tensor\n\nclass CVMNet(nn.Module):\n   def __init__(self,\n                 dim_in: int,\n                 dim_hidden: int,\n                 n_classes: int):\n     super().__init__()\n     self.i_layer = nn.Linear(dim_in, dim_hidden)\n     self.h_layer = nn.Sequential(\n        nn.Linear(dim_hidden, dim_hidden // 2),\n        nn.Tanh()\n     )\n     self.o_layer = nn.Sequential(\n        nn.Dropout(0.2),\n        nn.Linear(dim_hidden // 2, n_classes),\n        nn.Softmax(dim=-1)\n     )\n\ndef forward(self, x: Tensor):\n  return self.o_layer(self.h_layer(self.i_layer(x)))\n\nmodel = CVMNet(400, 100, 3)\npred = model(torch.eye(20).flatten()).detach()\n\nSobre a variável pred, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "seus gradientes foram preparados para a retropropagação;"
+   },
+   {
+    "letra": "B",
+    "texto": "seus valores, quando somados, resultam em 1.0;"
+   },
+   {
+    "letra": "C",
+    "texto": "sua dimensão é 50;"
+   },
+   {
+    "letra": "D",
+    "texto": "seus valores serão os mesmos para qualquer execução do código;"
+   },
+   {
+    "letra": "E",
+    "texto": "sua dimensão é 1."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-25",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código python a seguir.\n\nimport spacy\n\nnlp = spacy.load(\"pt_core_news_lg\")\ndoc = nlp(\"O rato roeu a roupa do rei de Roma\")\n\nprint(doc[2].pos_, doc[2].dep_)\n\nOs valores exibidos pela última linha são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "NOUN, NSUBJ;"
+   },
+   {
+    "letra": "B",
+    "texto": "VERB, ROOT;"
+   },
+   {
+    "letra": "C",
+    "texto": "NMOD, DET;"
+   },
+   {
+    "letra": "D",
+    "texto": "VERB, CASE;"
+   },
+   {
+    "letra": "E",
+    "texto": "NSUBJ, NOUN."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-26",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "No método tensorflow.keras.layers.Dense(...), se nenhuma função de ativação é especificada, é utilizada por padrão a função:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "linear;"
+   },
+   {
+    "letra": "B",
+    "texto": "ReLU;"
+   },
+   {
+    "letra": "C",
+    "texto": "sigmoide;"
+   },
+   {
+    "letra": "D",
+    "texto": "softmax;"
+   },
+   {
+    "letra": "E",
+    "texto": "softplus."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-27",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um cientista de dados utiliza a biblioteca scikit-learn para treinar um estimador clf usando um conjunto de treinamento X1 e seu respectivo conjunto de atributos-alvo y. Posteriormente, o cientista estima os atributos-alvo do conjunto X2. Para realizar o treinamento e a predição, o cientista de dados deve usar, respectivamente, os métodos:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "fit(X1,y) e estimate(X2);"
+   },
+   {
+    "letra": "B",
+    "texto": "fit(X1,y) e predict(X2);"
+   },
+   {
+    "letra": "C",
+    "texto": "train(X1,y) e estimate(X2);"
+   },
+   {
+    "letra": "D",
+    "texto": "train(X1,y) e predict(X2);"
+   },
+   {
+    "letra": "E",
+    "texto": "train(X1,y) e test(X2)."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-28",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Igor, analista de dados da CVM, escreveu e rodou o código a seguir.\n\nfrom nltk.corpus import stopwords\nfrom nltk.tokenize import word_tokenize\n\ntexto = \"Eu sou um analista de dados da CVM!\"\n\nstop_words = set(stopwords.words('portuguese'))\ntokens = word_tokenize(texto)\n\ntokens_processados = [w for w in tokens if not w in stop_words]\n\nprint(tokens_processados)\n\nConsiderando que o código foi executado sem erros e sabendo que Igor está usando Python 3.10.12 e NLTK 3.8.1, a saída do terminal foi:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "['analista', 'dados', 'CVM'];"
+   },
+   {
+    "letra": "B",
+    "texto": "['analista', 'dados', 'CVM', '!'];"
+   },
+   {
+    "letra": "C",
+    "texto": "['Eu', 'analista', 'dados', 'CVM'];"
+   },
+   {
+    "letra": "D",
+    "texto": "['Eu', 'analista', 'dados', 'CVM', '!'];"
+   },
+   {
+    "letra": "E",
+    "texto": "['Eu', 'sou', 'analista', 'dados', 'CVM', '!']."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-29",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Documentos do Jupyter Notebook são salvos com a extensão .ipynb, mas internamente eles são documentos do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DTD;"
+   },
+   {
+    "letra": "B",
+    "texto": "HTML;"
+   },
+   {
+    "letra": "C",
+    "texto": "JSON;"
+   },
+   {
+    "letra": "D",
+    "texto": "XHTML;"
+   },
+   {
+    "letra": "E",
+    "texto": "XML."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-42",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma das principais atividades de implementação de um ambiente analítico é a limpeza dos conjuntos de dados origem. A biblioteca Pandas do Python é utilizada para analisar e também para limpar conjuntos de dados. Observe o trecho de código Python a seguir, que utiliza a biblioteca Pandas.\n\nimport pandas as pd\ndf = pd.read_csv('data.csv')\ndf.dropna(inplace = True)\n\nO resultado da execução do código apresentado é a alteração do conjunto original de dados com o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "eliminação das linhas duplicadas;"
+   },
+   {
+    "letra": "B",
+    "texto": "truncamento dos dados do tipo boolean;"
+   },
+   {
+    "letra": "C",
+    "texto": "correção dos dados que estão na posição errada;"
+   },
+   {
+    "letra": "D",
+    "texto": "remoção das linhas com células vazias;"
+   },
+   {
+    "letra": "E",
+    "texto": "alteração do formato errado dos dados."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-43",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante a preparação de dados para análise, alterar a quantidade de dimensões e/ou elementos de cada dimensão de um dado do tipo Array é uma operação importante na manipulação de dados. Observe o seguinte trecho de código escrito na linguagem de programação Python:\n\nimport numpy as np\narr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9,\n10, 11, 12])\nnewarr = arr.reshape(2, 3, 2)\nprint(newarr)\n\nO resultado da execução do código apresentado é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[[ 1 2 3] [ 4 5 6] [ 7 8 9] [10 11 12]]"
+   },
+   {
+    "letra": "B",
+    "texto": "[[ 1 2 3 4] [ 5 6 7 8] [ 9 10 11 12]]"
+   },
+   {
+    "letra": "C",
+    "texto": "[[[ 1 2] [ 3 4] [ 5 6]] [[ 7 8] [ 9 10] [11 12]]]"
+   },
+   {
+    "letra": "D",
+    "texto": "[[ 1 2 3 4 5 6] [ 7 8 9 10 11 12]]"
+   },
+   {
+    "letra": "E",
+    "texto": "[[[ 1 2 3] [ 4 5 6]] [[ 7 8 9] [10 11 12]]]"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-58",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Inteligência Artificial (IA) é uma área da ciência da computação que visa desenvolver sistemas capazes de realizar tarefas que normalmente exigiriam inteligência humana. O conceito que está mais diretamente relacionado ao desenvolvimento de sistemas que aprendem com os dados e melhoram seu desempenho ao longo do tempo é o de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Algoritmo Genético."
+   },
+   {
+    "letra": "B",
+    "texto": "Redes Neurais Artificiais."
+   },
+   {
+    "letra": "C",
+    "texto": "Lógica Booleana."
+   },
+   {
+    "letra": "D",
+    "texto": "Busca Heurística."
+   },
+   {
+    "letra": "E",
+    "texto": "Programação Linear."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-51",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "As operações em vetores e matrizes é uma importante tarefa no desenvolvimento de Sistemas de Informação, especialmente os que manipulam dados. Observe o seguinte código Python.\n\nimport numpy as np\narr = np.array([1, 2, 3])\ny = arr.copy()\narr[0] = 4\nx = arr.view()\nprint(arr, x, y)\nprint(x.base, y.base, arr.shape)\n\nO resultado da execução do código apresentado é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[4 2 3] [4 2 3] [1 2 3] None None (3,1)"
+   },
+   {
+    "letra": "B",
+    "texto": "[4 2 3] [1 2 3] [1 2 3] [1 2 3] None (3,2)"
+   },
+   {
+    "letra": "C",
+    "texto": "[1 2 3] [1 2 3] [4 2 3] [4 2 3] [1 2 3] (3,0)"
+   },
+   {
+    "letra": "D",
+    "texto": "[1 2 3] [4 2 3] [1 2 3] [4 2 3] None (3,3)"
+   },
+   {
+    "letra": "E",
+    "texto": "[4 2 3] [4 2 3] [1 2 3] [4 2 3] None (3,)"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-52",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A visualização de dados nos Sistemas de Informação apoia diversas análises de dados. Observe o seguinte gráfico pizza gerado por um código Python, utilizando a biblioteca matplotlib.pyplot.\n\n[Gráfico (transcrição): pizza com fatias rotuladas SP, RJ, MS, DF e MG, algumas delas afastadas do centro.]\n\nNo Python, com a biblioteca matplotlib.pyplot, para destacar fatias da pizza, afastando-as do centro, deve-se usar o parâmetro:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "axis"
+   },
+   {
+    "letra": "B",
+    "texto": "explode"
+   },
+   {
+    "letra": "C",
+    "texto": "scatter"
+   },
+   {
+    "letra": "D",
+    "texto": "startangle"
+   },
+   {
+    "letra": "E",
+    "texto": "width marker"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-55",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista de Business Intelligence Luiz está desenvolvendo uma solução aplicando técnicas de mineração de dados na base de dados de processos judiciais do MPU para descobrir padrões que mostrem resultados como o exemplificado a seguir.\n\n{Roubo, Antecedentes Criminais, RJ, 2024} ➔ {Pena > 5\n        anos} [Suporte = 50%, Confiança = 80%]\n\nPara descobrir esse tipo de padrão, com antecedente e consequente, Luiz deve minerar:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "clusters;"
+   },
+   {
+    "letra": "B",
+    "texto": "outliers;"
+   },
+   {
+    "letra": "C",
+    "texto": "anomalias;"
+   },
+   {
+    "letra": "D",
+    "texto": "regressões;"
+   },
+   {
+    "letra": "E",
+    "texto": "regras de associação."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-44",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista de suporte Theo está projetando e otimizando a infraestrutura de desenvolvimento de soluções de inteligência artificial do MPU. Theo observou que a maior demanda de recurso computacional ocorre na fase de treinamento de redes neurais, quando a demanda é diretamente proporcional à quantidade de iterações do modelo sobre o conjunto de dados de treinamento. Considerando o observado, Theo deve analisar a quantidade de vezes que o modelo percorre todo o conjunto de dados de treinamento. Essa quantidade é representada por uma:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "TPU;"
+   },
+   {
+    "letra": "B",
+    "texto": "NPU;"
+   },
+   {
+    "letra": "C",
+    "texto": "época;"
+   },
+   {
+    "letra": "D",
+    "texto": "feature;"
+   },
+   {
+    "letra": "E",
+    "texto": "camada."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-45",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista decidiu aplicar um modelo Naive Bayes a um problema cujo conjunto de dados disponível possui apenas atributos categóricos codificados em one-hot. O modelo de eventos mais apropriado nesse caso é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Multinomial;"
+   },
+   {
+    "letra": "B",
+    "texto": "Bernoulli;"
+   },
+   {
+    "letra": "C",
+    "texto": "Gaussiano;"
+   },
+   {
+    "letra": "D",
+    "texto": "Exponencial;"
+   },
+   {
+    "letra": "E",
+    "texto": "Uniforme."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-48",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante o processo de treinamento e validação de uma rede neural, foi observado o fenômeno de underfitting do modelo, necessitando de ajustes ao procedimento. A arquitetura utilizada foi a Multilayer Perceptron (MLP) e o conjunto de dados foi separado em regime de holdout (50%, 30% e 20% para treinamento, validação e teste, respectivamente). Dois fatores que podem ter condicionado o fenômeno observado são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "iterações insuficientes; amostragem dos dados;"
+   },
+   {
+    "letra": "B",
+    "texto": "excesso de parâmetros; excesso de iterações;"
+   },
+   {
+    "letra": "C",
+    "texto": "insuficiência de parâmetros; excesso de camadas;"
+   },
+   {
+    "letra": "D",
+    "texto": "excesso de iterações; entrada não normalizada;"
+   },
+   {
+    "letra": "E",
+    "texto": "insuficiência de camadas; saída normalizada."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-49",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando a seguinte matriz de confusão obtida de um experimento de classificação:\n\nreal \\ previsto | gato | rato | cachorro\ngato | 10 | 2 | 3\nrato | 5 | 14 | 1\ncachorro | 1 | 2 | 12\n\nOs valores corretos das métricas de precisão e recall (revocação/sensibilidade), para a classe rato, são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,62 e 0,67;"
+   },
+   {
+    "letra": "B",
+    "texto": "0,64 e 0,77;"
+   },
+   {
+    "letra": "C",
+    "texto": "0,67 e 0,62;"
+   },
+   {
+    "letra": "D",
+    "texto": "0,78 e 0,7;"
+   },
+   {
+    "letra": "E",
+    "texto": "0,8 e 0,85."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-51",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Após concluir sua formação no <ent type=\"ORG\" url=\"http://dbpedia.org/resource/King's_College_London\"> King’s College</ent> em <ent type=\"\" url=\"http://dbpedia.org/resource/London\"> Londres</ent>, <ent type=\"PER\" url=\"http://dbpedia.org/resource/Peter_Higgs\">Higgs</ent> assumiu a cadeira de Teoria Física na Universidade de Edimburgo.\n\nA respeito das anotações, o tipo correto com o qual a segunda entidade deveria ser preenchida e o propósito dos links contidos no atributo “url” são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ORG, prover informação adicional;"
+   },
+   {
+    "letra": "B",
+    "texto": "LOC, desambiguação da entidade;"
+   },
+   {
+    "letra": "C",
+    "texto": "ORG, alinhamento ontológico;"
+   },
+   {
+    "letra": "D",
+    "texto": "PER, permitir resolução de correferência;"
+   },
+   {
+    "letra": "E",
+    "texto": "LOC, incluir informação em página web."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-52",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um cientista de dados está ponderando sobre a aplicação de um modelo Paragraph Vector (PV-DM) sobre uma coleção de documentos, no lugar de usar a média de vetores de palavras em cada documento. Uma razão pela qual ele deveria aplicar PV-DM, e uma contrapartida à sua aplicação, são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "considera a ordem das palavras; maior custo computacional;"
+   },
+   {
+    "letra": "B",
+    "texto": "menor custo computacional; menor precisão;"
+   },
+   {
+    "letra": "C",
+    "texto": "vetores mais compactos; menor expressividade dos vetores;"
+   },
+   {
+    "letra": "D",
+    "texto": "maior expressividade dos vetores; não considera a ordem das palavras;"
+   },
+   {
+    "letra": "E",
+    "texto": "vetores mais densos, não considera a ordem das sentenças."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-54",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista precisa construir um modelo de tópicos para uma grande base de documentos legais, mas há uma preocupação quanto à interpretabilidade do modelo e à capacidade de inspecionar os resultados.\n\nConsiderando essa preocupação, a técnica mais apropriada para a construção do modelo e a razão da escolha são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Latent Semantic Analysis, devido à distância média dos tópicos gerados;"
+   },
+   {
+    "letra": "B",
+    "texto": "Latent Dirichlet Allocation, devido à capacidade de capturar informação sintática em sua representação;"
+   },
+   {
+    "letra": "C",
+    "texto": "Non-Negative Matrix Factorization, devido à representação esparsa e estritamente não negativa;"
+   },
+   {
+    "letra": "D",
+    "texto": "Explicit Semantic Analysis, devido à possibilidade de definir explicitamente tópicos a priori;"
+   },
+   {
+    "letra": "E",
+    "texto": "Parallel Latent Dirichlet Allocation, devido à distância mínima dos tópicos gerados."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-55",
+  "topicos": [
+   {
+    "id": "pln",
+    "confianca": 0.9
+   },
+   {
+    "id": "deep-learning",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A tradução automática de texto, embora possua raízes na metade do século passado, vem recebendo melhorias substanciais na última década, alimentadas pelo crescimento do poder computacional, disponibilidade de dados linguísticos e inovações técnicas.\n\nCom relação às inovações, e levando em consideração os recursos mencionados, a alternativa que apresenta apenas vantagens da Tradução Automática Neural (NMT) sobre técnicas de Tradução Automática Estatística (SMT) é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os modelos são mais efetivamente modularizáveis e possuem menos parâmetros totais;"
+   },
+   {
+    "letra": "B",
+    "texto": "todos os parâmetros do modelo são ajustados independentemente, e o processo pode ser escalonado com o aumento da memória disponível;"
+   },
+   {
+    "letra": "C",
+    "texto": "os parâmetros de modelos já construídos podem ser facilmente reaproveitados, e há menor dependência dos dados linguísticos;"
+   },
+   {
+    "letra": "D",
+    "texto": "os modelos obtidos são mais interpretáveis, e o processo pode ser escalonado com o aumento da memória disponível;"
+   },
+   {
+    "letra": "E",
+    "texto": "todos os parâmetros do modelo são ajustados conjuntamente e o processo pode ser paralelizado."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-49",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria está explorando a seguinte tabela da base de dados de vendas do mercado HortVega:\n\nIDvenda | ItensComprados\n1 | Cacau, castanha, cogumelo, chia\n2 | Cacau, chia\n3 | Cacau, aveia\n4 | Castanha, cogumelo, tâmara\n\nUtilizando técnicas de Mineração de Dados, Maria encontrou a seguinte informação:\n\nSe um cliente compra Cacau, a probabilidade de ele comprar chia é de 50%. Cacau => Chia, suporte = 50% e confiança = 66,7%.\n\nPara explorar a base de dados do HortVega, Maria utilizou a técnica de Mineração de Dados:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "normalização;"
+   },
+   {
+    "letra": "B",
+    "texto": "classificação;"
+   },
+   {
+    "letra": "C",
+    "texto": "regra de associação;"
+   },
+   {
+    "letra": "D",
+    "texto": "clusterização;"
+   },
+   {
+    "letra": "E",
+    "texto": "redução de dimensionalidade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-51",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.9
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A classe da biblioteca scikit-learn, versão 1.1.2, utilizada em scripts python para a implementação de regressão linear baseada no método dos mínimos quadrados é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "scikit-learn.LinearRegression."
+   },
+   {
+    "letra": "B",
+    "texto": "sklearn.linear.ml.LinearRegression."
+   },
+   {
+    "letra": "C",
+    "texto": "sklearn.linear_model.LinearRegression."
+   },
+   {
+    "letra": "D",
+    "texto": "sklearn.model.ml.Linear_Regression.LstSquare."
+   },
+   {
+    "letra": "E",
+    "texto": "scikit-learn.linear_model.LinearRegression.LeastSquare."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-52",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   },
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação a Pytorch, assinale V para a afirmativa verdadeira e F para a falsa.\n\nI. Trata-se de uma biblioteca de tensores que pode ser utilizada em problemas de aprendizado profundo, podendo utilizar tanto GPU quanto CPU.\nII. O pacote torch.parallel.gpu é capaz de suportar o processamento paralelo de tensores do tipo multidimensionais dimensionais e CUDA em processadores GPU.\nIII. O pacote torch.distributed.elasticstack é capaz distribuir um script tornando-o elástico e tolerante a falhas em diversos tipos de ambientes distribuídos.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F, V e V."
+   },
+   {
+    "letra": "B",
+    "texto": "F, F e V."
+   },
+   {
+    "letra": "C",
+    "texto": "F, V e F."
+   },
+   {
+    "letra": "D",
+    "texto": "V, V e F."
+   },
+   {
+    "letra": "E",
+    "texto": "V, F e F."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-53",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   },
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O sckit-learn suporta o processamento de algoritmos de aprendizado de máquina do tipo supervisionado como, por exemplo,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o SVM e a clusterização."
+   },
+   {
+    "letra": "B",
+    "texto": "o BIRCH e o vizinho mais próximo."
+   },
+   {
+    "letra": "C",
+    "texto": "o PCA e os gaussian mixture models."
+   },
+   {
+    "letra": "D",
+    "texto": "o naive bayes e as árvores de decisão."
+   },
+   {
+    "letra": "E",
+    "texto": "o modelo cúbico e a densidade estimada."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-54",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   },
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o script abaixo\n\n```\nfrom pandas import DataFrame\nimport matplotlib.pyplot as plt\nfrom sklearn.cluster import KMeans\nData = {'x': [36,35,23,28,34,32,30,23,36,34,66,55,56,44,51,56,52,51,64,48,49,50,36,34,43,46,40,42,52,47],\n        'y': [76,52,52,79,60,73,73,58,70,76,52,33,41,45,52,37,36,59,60,51,26,21,15,13,21,10,30,28,10,17]   }\n\ndf = DataFrame(Data,columns=['x','y'])\nm = KMeans(n_clusters=3).fit(df)\nd = m.cluster_centers_\nplt.xlabel(\"X\")\nplt.ylabel(\"Y\")\nplt.scatter(df['x'], df['y'], c= m.labels_.astype(float), s=100, alpha=0.5)\nplt.scatter(d[:, 0], d[:, 1], c='red', s=250, marker='*')\nplt.grid()\nplt.show()\n```\n\nO resultado da execução é um gráfico de dispersão (figura não reproduzida), no qual aparecem pontos e estrelas.\n\nAs estrelas indicam",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "componentes principais."
+   },
+   {
+    "letra": "B",
+    "texto": "centros de voronoi."
+   },
+   {
+    "letra": "C",
+    "texto": "covariâncias."
+   },
+   {
+    "letra": "D",
+    "texto": "centroides."
+   },
+   {
+    "letra": "E",
+    "texto": "clusteres."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-70",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   },
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Keras é uma API de aprendizado profundo escrita em Python e executada sobre a plataforma de aprendizado de máquina TensorFlow. As principais estruturas de dados do Keras são",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "tensor e pipes."
+   },
+   {
+    "letra": "B",
+    "texto": "layers e model."
+   },
+   {
+    "letra": "C",
+    "texto": "neuron e arrays."
+   },
+   {
+    "letra": "D",
+    "texto": "sets, model e frames."
+   },
+   {
+    "letra": "E",
+    "texto": "sequential, layers e optimizers."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-72",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos conceitos de aprendizado de máquina, assinale V para a afirmativa verdadeira e F para a falsa.\n\nI. Os três principais paradigmas de aprendizado de máquina são os de aprendizado supervisionado, não supervisionado e por inteligência profunda.\nII. os algoritmos de classificação e clusterização estão correlacionados com paradigma de aprendizado supervisionado.\nIII. os algoritmos de support vector machines e randon forest são paradigmas do aprendizado de inteligência profunda.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V, V e V."
+   },
+   {
+    "letra": "B",
+    "texto": "V, V e F."
+   },
+   {
+    "letra": "C",
+    "texto": "V, F e V."
+   },
+   {
+    "letra": "D",
+    "texto": "F, V e V."
+   },
+   {
+    "letra": "E",
+    "texto": "F, F e F."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-19",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação aos Grandes Modelos de Linguagens (LLMs), avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) LLMs são capazes de fazer inferências a partir de um contexto, gerar respostas contextualmente relevantes, traduzir documentos para outros idiomas, resumir textos, responder a perguntas ou mesmo auxiliar em tarefas de redação criativa ou geração de código.\n\n( ) Os LLMs representam um avanço considerável no processamento de linguagem natural (PNL) e tornaram-se facilmente acessíveis ao público por meio de interfaces como o Chat GPT-3 e o GPT-4. Outros exemplos de LLMs são os modelos Llama e as representações de codificadores bidirecionais, como BERT e RoBERTa.\n\n( ) LLM é um modelo de aprendizado de máquina que pode ser usado na inteligência artificial generativa, capaz de executar diferentes funções. Os LLM são treinados a partir de grandes volumes de dados.\n\nAs afirmativas são, segundo a ordem apresentada,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – F."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-20",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Aprendizado não supervisionado usa algoritmos para analisar e agrupar conjuntos de dados não rotulados. Esses algoritmos descobrem padrões ocultos ou agrupamentos de dados sem a necessidade de intervenção humana.\n\nSelecione a opção que contém somente métodos de aprendizado não supervisionado.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DBSCAN e K-Means."
+   },
+   {
+    "letra": "B",
+    "texto": "ChatGPT e Regressão Linear."
+   },
+   {
+    "letra": "C",
+    "texto": "Naive-Bayes e Regressão Matricial."
+   },
+   {
+    "letra": "D",
+    "texto": "Regressão Logística e Random Forest."
+   },
+   {
+    "letra": "E",
+    "texto": "Probabilistic Forest e Máquina de Vetor de Suporte."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-71",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.9
+   },
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com o avanço do deep learning, redes neurais profundas e grandes modelos de linguagem (LLMs) vêm sendo amplamente utilizados em aplicações como tradução automática, geração de texto, reconhecimento de imagens e assistentes virtuais.\n\nA respeito de redes neurais profundas, deep learning e grandes modelos de linguagem (LLMs), assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Redes neurais profundas possuem apenas uma camada oculta entre a entrada e a saída e são ideais para tarefas simples de classificação linear."
+   },
+   {
+    "letra": "B",
+    "texto": "O termo deep learning refere-se a técnicas que dispensam o uso de redes neurais artificiais, utilizando apenas algoritmos estatísticos tradicionais."
+   },
+   {
+    "letra": "C",
+    "texto": "Os grandes modelos de linguagem (LLMs) são caracterizados por seu tamanho reduzido, pois dependem de poucos parâmetros para evitar sobrecarga computacional."
+   },
+   {
+    "letra": "D",
+    "texto": "Os grandes modelos de linguagem (LLMs) utilizam arquiteturas de redes neurais profundas, como os transformadores, para processar sequências de texto e aprender padrões complexos."
+   },
+   {
+    "letra": "E",
+    "texto": "Redes neurais profundas são indicadas exclusivamente para reconhecimento de imagens e não são aplicadas em processamento de linguagem natural."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-72",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um contrato de auditoria automatizada, um órgão de controle utiliza técnicas de machine learning para identificar padrões de comportamento atípicos em diárias e passagens. Os dados não estão rotulados e a ideia é descobrir grupos de registros similares e desvios sem conhecimento prévio.\n\nA técnica mais adequada para esse tipo de análise denomina-se:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Regressão Logística."
+   },
+   {
+    "letra": "B",
+    "texto": "K-means."
+   },
+   {
+    "letra": "C",
+    "texto": "Random Forest."
+   },
+   {
+    "letra": "D",
+    "texto": "Redes Neurais Feedforward."
+   },
+   {
+    "letra": "E",
+    "texto": "Naive Bayes."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-73",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Muitos cenários de análise de dados envolvem conjuntos sem rótulos disponíveis, como é comum em agrupamentos de clientes, detecção de padrões anômalos ou redução de dimensionalidade.\n\nNesses casos, técnicas de aprendizado não supervisionado são essenciais para extrair conhecimento oculto nos dados.\n\nCom relação ao aprendizado não supervisionado em Machine Learning, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O aprendizado não supervisionado depende de conjuntos de dados previamente rotulados para mapear entradas a saídas durante o treinamento."
+   },
+   {
+    "letra": "B",
+    "texto": "Técnicas de aprendizado não supervisionado, como árvores de decisão e regressão logística, são ideais para prever rótulos em problemas de classificação supervisionada."
+   },
+   {
+    "letra": "C",
+    "texto": "O aprendizado não supervisionado é utilizado para gerar automaticamente rótulos com base em padrões nos dados, sem necessidade de saídas conhecidas previamente."
+   },
+   {
+    "letra": "D",
+    "texto": "A principal limitação do aprendizado não supervisionado é que ele não consegue lidar com grandes volumes de dados, sendo restrito a pequenos conjuntos."
+   },
+   {
+    "letra": "E",
+    "texto": "O aprendizado não supervisionado só pode ser utilizado quando todos os atributos do conjunto de dados forem categóricos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-74",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com a popularização de modelos de linguagem de grande escala (LLMs), como o GPT e o Claude, a engenharia de prompt tornou-se uma habilidade essencial para direcionar corretamente esses modelos, extraindo respostas mais úteis, seguras e alinhadas ao objetivo do usuário.\n\nEm relação às boas práticas de engenharia de prompt aplicadas a grandes modelos de linguagem (LLMs), assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A engenharia de prompt exige conhecimento profundo de linguagens de programação, pois os prompts devem ser escritos em linguagens formais como Python ou SQL."
+   },
+   {
+    "letra": "B",
+    "texto": "Prompts vagos e abertos tendem a melhorar a criatividade dos modelos e garantem maior precisão, especialmente em tarefas críticas e factuais."
+   },
+   {
+    "letra": "C",
+    "texto": "Instruções explícitas, exemplos no prompt e delimitação clara da tarefa aumentam a probabilidade de o LLM produzir respostas relevantes e adequadas ao objetivo."
+   },
+   {
+    "letra": "D",
+    "texto": "LLMs interpretam todos os prompts da mesma forma, independentemente da estrutura, do idioma ou da ordem em que as informações são fornecidas."
+   },
+   {
+    "letra": "E",
+    "texto": "A engenharia de prompt não tem impacto sobre a segurança das respostas geradas, já que os LLMs seguem regras internas fixas de filtragem de conteúdo."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-76",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.9
+   },
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante a preparação de um conjunto de dados para análise preditiva de inadimplência, um cientista de dados identificou diversos problemas de qualidade nos dados, incluindo:\n\n• campos numéricos com valores negativos que não fazem sentido (como \"idade\" ou \"renda\");\n\n• colunas categóricas com múltiplas grafias para a mesma categoria (ex: \"PE\", \"pe\", \"Pernambuco\");\n\n• presença de valores nulos em campos-chave como “renda” e “número de dependentes”;\n\n• valores repetidos na chave primária “ID cliente”.\n\nCom base nas dimensões de qualidade de dados e nas boas práticas de tratamento com Python - especialmente usando Pandas -, é correto afirmar que a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "validação para garantir que a idade não seja negativa é uma verificação de conformidade e pode ser realizada no Pandas, utilizando filtros booleanos."
+   },
+   {
+    "letra": "B",
+    "texto": "detecção e remoção de duplicatas de chave primária atende à dimensão de completude, e deve ser feita usando dropna."
+   },
+   {
+    "letra": "C",
+    "texto": "padronização de grafias em colunas categóricas está relacionada à dimensão de integridade, enquanto o tratamento de nulos se refere à unicidade."
+   },
+   {
+    "letra": "D",
+    "texto": "substituição de valores nulos por zero é recomendada em todos os casos, pois preserva a precisão dos dados para modelagem."
+   },
+   {
+    "letra": "E",
+    "texto": "coluna com grafias variadas não compromete a análise, desde que os dados estejam completos, pois está dentro da acurácia esperada."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-77",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.85
+   },
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No treinamento de grandes modelos de linguagem (LLMs), como o GPT-4, uma técnica importante, utilizada para estabilizar o treinamento e favorecer a convergência - especialmente ao lidar com camadas profundas -, é a normalização por camada, conhecida como Layer Normalization, que consiste em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "normalizar as ativações ao longo dos canais de entrada, reduzindo o desvio padrão espacial, ideal para modelos CNN."
+   },
+   {
+    "letra": "B",
+    "texto": "realizar a normalização entre exemplos de treinamento, reduzindo a variação das ativações dentro de um mesmo lote."
+   },
+   {
+    "letra": "C",
+    "texto": "normalizar as ativações individualmente para cada exemplo, considerando todos os neurônios da mesma camada."
+   },
+   {
+    "letra": "D",
+    "texto": "aplicar uma normalização nas ativações por meio de uma média móvel das ativações das camadas anteriores."
+   },
+   {
+    "letra": "E",
+    "texto": "realizar uma normalização baseada em gradientes acumulados, diretamente no passo de retropropagação (backpropagation)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-79",
+  "topicos": [
+   {
+    "id": "big-data",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um Tribunal está implementando uma solução para gerenciar seu vasto acervo digital, que inclui milhões de documentos digitalizados, gravações de áudio de sessões, vídeos de audiências e dados estruturados extraídos do sistema processual eletrônico.\n\nPara viabilizar análises futuras complexas (como mineração de dados, inteligência artificial e cruzamento de informações) e consultas avançadas, optou por armazenar inicialmente todos esses dados em um data lake.\n\nA principal vantagem da escolha inicial pelo data lake reside no fato de que ele permite:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "armazenar dados brutos em seu formato original sem exigir esquemas rígidos pré-definidos, mantendo a flexibilidade para futuras transformações."
+   },
+   {
+    "letra": "B",
+    "texto": "realizar automaticamente transformações complexas (ETL/ELT) e modelar os dados em tabelas altamente normalizadas, prontas para consulta analítica imediata."
+   },
+   {
+    "letra": "C",
+    "texto": "excluir de forma automatizada registros históricos considerados irrelevantes, reduzindo significativamente o volume total de dados armazenados e os custos associados."
+   },
+   {
+    "letra": "D",
+    "texto": "converter automaticamente todos os dados brutos em relatórios e dashboards visuais prontos para consumo pelos operadores do direito, sem necessidade de processamento adicional."
+   },
+   {
+    "letra": "E",
+    "texto": "restringir o acesso aos usuários apenas a conjuntos de dados previamente filtrados, resumidos e aprovados pela governança, garantindo máxima segurança desde o início."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-17",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.6
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um estudo técnico baseado em um grande conjunto de dados, foram empregadas técnicas de aprendizado de máquina e análise estatística para identificar padrões e outras informações.\n\nEntretanto, os resultados foram questionados, pois, embora tenha sido demonstrada existência de correlação, não foi estabelecida relação de causalidade.\n\nConsiderando as melhores práticas e os desafios da mineração de dados, analise as afirmativas a seguir.\n\nI. Foram gerados insights a partir de dados válidos e confiáveis.\n\nII. A equipe executora contava com especialistas com experiência em programação Python, R e SQL.\n\nIII. A metodologia empregada atendeu a literatura e outros estudos técnicos semelhantes, descrevendo que foi selecionada apenas uma base de informações de dados não estruturados atualizada para realizar o processamento, em virtude de limitações de capacidade computacional, dos custos envolvidos e dos testes que demonstraram a introdução de incerteza ao se realizar uma coleta ampla e profunda de conjuntos de dados.\n\nEstá correto o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-18",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.9
+   },
+   {
+    "id": "pln",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os grandes modelos de linguagem, também conhecidos como LLMs (Large Language Model),",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "empregam uma tabela numérica para representar cada palavra, o que possibilita reconhecer relações entre palavras, como vocábulos com significados semelhantes."
+   },
+   {
+    "letra": "B",
+    "texto": "correspondem a um conjunto de redes neurais em que cada uma consiste em um codificador e um decodificador com recursos de recorrência e convoluções."
+   },
+   {
+    "letra": "C",
+    "texto": "processam entradas sequencialmente, o que potencializa a realização dos cálculos mais complexos."
+   },
+   {
+    "letra": "D",
+    "texto": "utilizam vetores multidimensionais, conhecidos como incorporações de palavras, para representá-las de modo que aquelas com significados contextuais semelhantes ou com outras relações fiquem próximas entre si no espaço vetorial."
+   },
+   {
+    "letra": "E",
+    "texto": "processam sequências inteiras em paralelo, empregando recursos de recorrência e convoluções, o que possibilita o uso extensivo de GPUs (Graphics Processing Units) para treinar LLMs."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-20",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Mineração de Dados é a etapa do processo de KDD (Knowledge Discovery in Databases) responsável por extrair modelos de conhecimento a partir dos dados disponíveis. Após a construção desses modelos, é fundamental avaliar sua qualidade, o que exige compará-los com dados específicos para mensurar métricas que reflitam seu desempenho. Para garantir uma avaliação imparcial, os dados utilizados na criação do modelo não devem ser os mesmos empregados em sua validação. Assim, o processo de KDD deve utilizar, no mínimo, dois conjuntos distintos de dados: um conjunto de treinamento, para gerar o modelo, e um conjunto de testes, para avaliá-lo.\n\nSelecione a opção que identifica o método de particionamento de dados em que o “conjunto de treinamento” é gerado por N sorteios aleatórios com reposição a partir do conjunto de dados original (que contém N registros). Já o “conjunto de testes” é composto pelos registros não selecionados para o “conjunto de treinamento”.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Holdout."
+   },
+   {
+    "letra": "B",
+    "texto": "Bootstrap."
+   },
+   {
+    "letra": "C",
+    "texto": "Leave-One-Out."
+   },
+   {
+    "letra": "D",
+    "texto": "K-Fold CrossValidation."
+   },
+   {
+    "letra": "E",
+    "texto": "Stratifield K-Fold CrossValidation."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-71",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "A mineração de dados é um dos principais componentes do processo de descoberta de conhecimento em bases de dados (KDD\n\n- Knowledge Discovery in Databases). Seu objetivo é extrair padrões relevantes, previamente desconhecidos, e potencialmente úteis a partir de grandes volumes de dados.\n\nSobre a mineração de dados, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A mineração de dados consiste exclusivamente na coleta e no armazenamento de dados em data warehouses, não envolvendo análises ou descobertas de padrões."
+   },
+   {
+    "letra": "B",
+    "texto": "O principal objetivo da mineração de dados é remover informações redundantes antes que elas sejam carregadas em sistemas transacionais."
+   },
+   {
+    "letra": "C",
+    "texto": "A mineração de dados utiliza técnicas estatísticas, de aprendizado de máquina e inteligência artificial para identificar padrões e relacionamentos em grandes volumes de dados."
+   },
+   {
+    "letra": "D",
+    "texto": "A mineração de dados deve ser aplicada somente em bancos de dados estruturados, sendo incompatível com dados não estruturados como texto ou imagens."
+   },
+   {
+    "letra": "E",
+    "texto": "Diferentemente da análise preditiva, a mineração de dados limita-se a gerar relatórios descritivos previamente definidos por especialistas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-72",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma instituição financeira deseja implementar um sistema de detecção automática de fraudes em transações bancárias, com base em registros históricos rotulados como fraude e transação legítima. O objetivo é classificar novas transações em tempo real.\n\nA técnica de aprendizado de máquina supervisionado mais indicada para esse cenário é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Árvore de Decisão."
+   },
+   {
+    "letra": "B",
+    "texto": "Regressão Linear."
+   },
+   {
+    "letra": "C",
+    "texto": "K-means."
+   },
+   {
+    "letra": "D",
+    "texto": "PCA (Principal Component Analysis)."
+   },
+   {
+    "letra": "E",
+    "texto": "DBSCAN (Density-Based Spatial Clustering of Applications with Noise)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-73",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em aplicações modernas de ciência de dados, como reconhecimento de padrões e previsão de comportamento, o aprendizado supervisionado tem se destacado por utilizar conjuntos de dados rotulados para treinar modelos capazes de generalizar para novos exemplos.\n\nAssinale a afirmativa que descreve corretamente uma característica fundamental do aprendizado supervisionado em Machine Learning.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Modelos supervisionados não utilizam dados rotulados, pois aprendem padrões de forma autônoma com base em agrupamentos naturais."
+   },
+   {
+    "letra": "B",
+    "texto": "Em aprendizado supervisionado, o modelo é treinado com dados de entrada e suas respectivas saídas esperadas, permitindo que ele aprenda a prever rótulos para novos dados."
+   },
+   {
+    "letra": "C",
+    "texto": "O aprendizado supervisionado é ideal apenas para problemas de agrupamento, como segmentação de clientes sem dados prévios."
+   },
+   {
+    "letra": "D",
+    "texto": "A principal vantagem do aprendizado supervisionado é que ele não requer validação ou avaliação do modelo, pois a acurácia é garantida pela presença de rótulos."
+   },
+   {
+    "letra": "E",
+    "texto": "Técnicas supervisionadas não podem ser aplicadas em regressão, sendo utilizadas exclusivamente para problemas de classificação binária."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-74",
+  "topicos": [
+   {
+    "id": "deep-learning",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Redes neurais profundas revolucionaram áreas como reconhecimento de fala, visão computacional e processamento de linguagem natural, ao permitir a modelagem de padrões complexos por meio de múltiplas camadas ocultas.\n\nA respeito das redes neurais profundas, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Redes neurais profundas são compostas por uma única camada oculta entre a entrada e a saída, o que as torna ideais para problemas linearmente separáveis."
+   },
+   {
+    "letra": "B",
+    "texto": "A profundidade das redes refere-se exclusivamente ao número de conexões por neurônio, e não ao número de camadas."
+   },
+   {
+    "letra": "C",
+    "texto": "As redes neurais profundas aprendem representações hierárquicas dos dados por meio de múltiplas camadas, sendo capazes de extrair características de alto nível automaticamente."
+   },
+   {
+    "letra": "D",
+    "texto": "O principal objetivo das redes neurais profundas é substituir completamente algoritmos supervisionados como SVM e árvores de decisão em qualquer contexto."
+   },
+   {
+    "letra": "E",
+    "texto": "Uma característica fundamental das redes neurais profundas é que elas não exigem grande capacidade computacional, podendo ser treinadas eficientemente em qualquer máquina convencional."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-75",
+  "topicos": [
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "No campo da inteligência artificial, os agentes desempenham papel central como entidades capazes de perceber o ambiente, tomar decisões e agir com base em metas definidas. Compreender sua estrutura e tipos é fundamental para o desenvolvimento de sistemas inteligentes.\n\nAssinale a afirmativa que descreve corretamente uma característica de agentes de inteligência artificial.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Um agente reativo simples armazena historicamente os estados anteriores do ambiente para prever ações futuras com base em aprendizado profundo."
+   },
+   {
+    "letra": "B",
+    "texto": "Agentes baseados em objetivos não consideram o estado atual do ambiente, mas tomam decisões aleatórias até alcançarem a meta desejada."
+   },
+   {
+    "letra": "C",
+    "texto": "Agentes baseados em utilidade avaliam diferentes cursos de ação e escolhem aquele que maximiza um valor numérico associado à satisfação da meta."
+   },
+   {
+    "letra": "D",
+    "texto": "Um agente só pode ser considerado inteligente se tiver consciência própria e habilidades linguísticas semelhantes às humanas."
+   },
+   {
+    "letra": "E",
+    "texto": "Agentes de IA operam exclusivamente em ambientes totalmente observáveis e determinísticos, pois exigem informações completas para funcionar."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-76",
+  "topicos": [
+   {
+    "id": "ferramentas-python",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o seguinte trecho de código Python utilizado por um analista de dados em um projeto de análise de churn de clientes:\n\n```\nimport pandas as pd\nimport numpy as np\n\ndf = pd.read_csv(\"clientes.csv\")\ndf[\"tempo_contrato\"].fillna(df[\"tempo_contrato\"].median(), inplace=True)\ndf[\"idade_faixa\"] = pd.cut(df[\"idade\"], bins=[0, 25, 40, 60, np.inf],\n                           labels=[\"Jovem\", \"Adulto\", \"Meia-idade\", \"Idoso\"])\ndf[\"score_normalizado\"] = (df[\"score_credito\"] - df[\"score_credito\"].mean()) / df[\"score_credito\"].std()\ndf_churn = df[df[\"churn\"] == 1].groupby(\"idade_faixa\")[\"tempo_contrato\"].mean()\n```\n\nCom base no código acima, e nos conceitos de Pandas e análise de dados, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o código utiliza fillna() para substituir valores ausentes por zero, o que pode enviesar a distribuição dos dados."
+   },
+   {
+    "letra": "B",
+    "texto": "a função cut() cria intervalos categóricos baseados na variável score_credito e substitui valores ausentes por “desconhecido”."
+   },
+   {
+    "letra": "C",
+    "texto": "a normalização do score de crédito transforma os dados em uma escala entre 0 e 1, facilitando a aplicação de algoritmos de machine learning."
+   },
+   {
+    "letra": "D",
+    "texto": "o agrupamento final calcula a média do tempo de contrato por faixa etária, considerando apenas os clientes que cancelaram o serviço."
+   },
+   {
+    "letra": "E",
+    "texto": "o método groupby() não pode ser utilizado após filtragem condicional com colchetes, sendo necessário aplicar query() previamente."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-79",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma forma de garantir que um modelo de linguagem revise cláusulas de confidencialidade em contratos com alta precisão é fornecer exemplos concretos de cláusulas corretas e incorretas, para que o modelo aprenda o padrão desejado antes de analisar novas cláusulas.\n\nA técnica de Engenharia de Prompt que descreve corretamente esse processo é chamada:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "zero-shot prompt."
+   },
+   {
+    "letra": "B",
+    "texto": "self-consistency prompt."
+   },
+   {
+    "letra": "C",
+    "texto": "chain-of-thought prompt."
+   },
+   {
+    "letra": "D",
+    "texto": "soft prompt."
+   },
+   {
+    "letra": "E",
+    "texto": "few-shot prompt."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-80",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.8
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No âmbito jurídico, é possível deparar-se com situações em que é necessário identificar decisões judiciais com valores indenizatórios atípicos, sem dispor de um banco de dados pré-classificado como \"normal\" ou \"anômalo\".\n\nPara alertar sobre esses casos, sem empregar dados históricos rotulados, a técnica de machine learning mais adequada é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DBSCAN, para identificar clusters esparsos como potenciais anomalias."
+   },
+   {
+    "letra": "B",
+    "texto": "Isolation Forest, para detecção direta de valores atípicos."
+   },
+   {
+    "letra": "C",
+    "texto": "K-means, para agrupar decisões por faixas de valor indenizatório."
+   },
+   {
+    "letra": "D",
+    "texto": "Autoencoders, para reconstrução de padrões normais e sinalização de desvios."
+   },
+   {
+    "letra": "E",
+    "texto": "PCA (Análise de Componentes Principais), para visualização de outliers."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-18",
+  "topicos": [
+   {
+    "id": "qualidade-dados",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na consolidação de informações sobre contratações provenientes de diferentes órgãos, verificou-se que o campo destinado ao CNPJ do fornecedor apresenta, entre outras, as seguintes ocorrências:\n\n```\nRegistro   Valor recebido\n1          11.222.333/0001-81\n2          11222333000181\n3          11.222.333 / 0001-81\n4          11222333000180\n```\n\nOs três primeiros valores possuem a mesma sequência numérica após a retirada dos caracteres de formatação. O quarto também pode ser expresso como uma sequência de 14 algarismos, mas possui dígitos verificadores inválidos.\n\nO processamento deve permitir o cruzamento dos CNPJs válidos, sem impedir a conferência posterior dos valores efetivamente recebidos de cada órgão.\n\nNesse caso, os dados devem ser tratados de modo a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "remover os caracteres de formatação, utilizar o número resultante na consolidação e manter separadamente os registros que não coincidam após essa transformação."
+   },
+   {
+    "letra": "B",
+    "texto": "preservar o valor recebido, gerar uma representação padronizada, validar o identificador e utilizar na associação apenas os CNPJs que satisfaçam as regras estabelecidas."
+   },
+   {
+    "letra": "C",
+    "texto": "preservar os registros com formato divergente, associá-los pela razão social e utilizar o CNPJ padronizado para confirmar os agrupamentos obtidos."
+   },
+   {
+    "letra": "D",
+    "texto": "converter os CNPJs para um formato único, agrupar as ocorrências coincidentes e submeter à validação apenas os grupos que apresentem valores contratados divergentes."
+   },
+   {
+    "letra": "E",
+    "texto": "padronizar e validar os CNPJs, substituir os valores originalmente recebidos pelas representações aprovadas e utilizar estas últimas na consolidação."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-20",
+  "topicos": [
+   {
+    "id": "llm-ia-generativa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um modelo de linguagem de grande porte (LLM) é utilizado para produzir sínteses preliminares de documentos técnicos. Em um teste, o texto fornecido ao modelo não informa a data de conclusão de determinada obra. Ainda assim, a resposta gerada apresenta uma data específica, formulada como se constasse do documento.\n\nPara aperfeiçoar o comando usado nessa tarefa, foram propostas diferentes instruções complementares.\n\nA instrução mais diretamente relacionada à redução do problema observado é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "“Utilize somente informações presentes no conteúdo fornecido e, quando um dado solicitado não estiver disponível nesse conteúdo, registre expressamente essa ausência.”"
+   },
+   {
+    "letra": "B",
+    "texto": "“Produza uma síntese objetiva, destacando as datas e os demais elementos considerados relevantes para a compreensão do documento.”"
+   },
+   {
+    "letra": "C",
+    "texto": "“Examine o documento integralmente e apresente a resposta mais provável quando alguma informação necessária não estiver explícita.”"
+   },
+   {
+    "letra": "D",
+    "texto": "“Compare as informações do documento, resolva eventuais lacunas de contexto e apresente uma única resposta para cada dado solicitado.”"
+   },
+   {
+    "letra": "E",
+    "texto": "“Identifique as informações principais do documento e complete os dados ausentes quando puderem ser inferidos a partir do contexto.”"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-74",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Contas pretende utilizar técnicas de machine learning em três análises.\n\nI. Utilizar registros históricos já identificados como regulares ou irregulares para construir um modelo capaz de indicar, em novos registros, uma dessas duas classificações.\n\nII. Examinar despesas ainda não classificadas previamente, organizando-as em grupos formados a partir das semelhanças existentes entre seus dados.\n\nIII. Utilizar dados históricos nos quais o nível de risco de cada contratação já é conhecido para construir um modelo que estime o risco de novas contratações.\n\nAs técnicas de machine learning empregadas nas análises I, II e III são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não supervisionada, supervisionada e não supervisionada."
+   },
+   {
+    "letra": "B",
+    "texto": "supervisionada, supervisionada e não supervisionada."
+   },
+   {
+    "letra": "C",
+    "texto": "não supervisionada, não supervisionada e supervisionada."
+   },
+   {
+    "letra": "D",
+    "texto": "supervisionada, não supervisionada e supervisionada."
+   },
+   {
+    "letra": "E",
+    "texto": "não supervisionada, supervisionada e supervisionada."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-75",
+  "topicos": [
+   {
+    "id": "tipos-aprendizado",
+    "confianca": 0.9
+   },
+   {
+    "id": "aprendizado-maquina",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Contas dispõe de duas bases de dados:\n\n• a primeira contém registros de contratações já analisadas, cada um identificado como regular ou como fraude confirmada;\n\n• a segunda contém contratações recentes, ainda não analisadas e sem classificação prévia.\n\nA equipe pretende utilizar essas bases para:\n\n1. estimar o risco de fraude nas contratações recentes com base nos resultados das análises anteriores; e\n\n2. identificar, entre os registros recentes, padrões anômalos que possam não estar representados nos casos históricos.\n\nConsiderando as técnicas de machine learning supervisionado e não supervisionado, assinale a estratégia mais adequada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Aplicar uma técnica não supervisionada aos registros históricos para reproduzir as classificações já conhecidas e uma técnica supervisionada aos registros recentes, mesmo que eles ainda não possuam classificação."
+   },
+   {
+    "letra": "B",
+    "texto": "Aplicar somente uma técnica supervisionada aos registros recentes, desconsiderando as classificações históricas, pois a identificação de padrões anômalos exige dados previamente classificados."
+   },
+   {
+    "letra": "C",
+    "texto": "Aplicar uma técnica supervisionada aos registros históricos classificados, para estimar o risco de fraude nos novos registros, e uma técnica não supervisionada aos registros recentes, para identificar padrões anômalos, submetendo os resultados à análise posterior."
+   },
+   {
+    "letra": "D",
+    "texto": "Aplicar somente uma técnica não supervisionada aos registros recentes e considerar todo padrão anômalo identificado como prova suficiente da ocorrência de fraude."
+   },
+   {
+    "letra": "E",
+    "texto": "Reunir os registros históricos e recentes, desconsiderar as classificações existentes e aplicar somente uma técnica não supervisionada, pois ela permite confirmar simultaneamente o risco e a ocorrência de fraude."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ }
+]

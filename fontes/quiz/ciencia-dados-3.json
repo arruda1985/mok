@@ -1,0 +1,99 @@
+{
+  "fgv-tcees-2023-auditor-ti-79": [
+    {
+      "p": "Qual métrica não pode ser calculada só com a matriz de confusão?",
+      "o": [
+        "AUC",
+        "F1-score",
+        "Recall"
+      ],
+      "porque": "A AUC exige a curva ROC, feita com probabilidades em vários limiares."
+    }
+  ],
+  "fgv-tcees-2023-auditor-ti-80": [
+    {
+      "p": "Modelo excelente nos testes e ruim no mundo real indica o quê?",
+      "o": [
+        "Overfitting",
+        "Underfitting",
+        "Undersampling"
+      ],
+      "porque": "Superajustado aos exemplos de treino, não generaliza. Underfitting já iria mal nos testes."
+    }
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-49": [
+    {
+      "p": "Quais são métodos de imputação de dados faltantes?",
+      "o": [
+        "Média, moda, interpolação e KNN",
+        "Leave-one-out e k-fold",
+        "Estratificação e validação"
+      ],
+      "porque": "Todos preenchem atributos vazios; k-fold e leave-one-out são validação."
+    }
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-50": [
+    {
+      "p": "No PCA, o que o autovalor de uma componente representa?",
+      "o": [
+        "A variância explicada por ela",
+        "O número de atributos",
+        "A média dos dados"
+      ],
+      "porque": "Dois autovalores iguais explicam 50% cada; descartar um perde metade da variância."
+    }
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-51": [
+    {
+      "p": "A regularização L1 ou L2 entra para fazer o que com a função de custo?",
+      "o": [
+        "Minimizá-la",
+        "Maximizá-la",
+        "Ignorá-la"
+      ],
+      "porque": "Soma um termo ao custo minimizado: L1 zera pesos pequenos, L2 os mantém pequenos."
+    }
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-52": [
+    {
+      "p": "No K-means, como se recalcula cada centro após atribuir os pontos?",
+      "o": [
+        "Média dos pontos do grupo",
+        "Ponto mais distante do grupo",
+        "Mediana de todos os dados"
+      ],
+      "porque": "Cada ponto vai ao centro mais próximo; o novo centro é a média do grupo."
+    }
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-54": [
+    {
+      "p": "O que é Minkowski em aprendizado de máquina?",
+      "o": [
+        "Uma métrica de distância",
+        "Uma distribuição de probabilidade",
+        "Um algoritmo de agrupamento"
+      ],
+      "porque": "Generaliza Manhattan (p=1) e Euclidiana (p=2); 'distribuição de Minkowski' não existe."
+    }
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-55": [
+    {
+      "p": "No fine-tuning completo, quais parâmetros do modelo pré-treinado são atualizados?",
+      "o": [
+        "Todos os parâmetros",
+        "Só a camada de saída",
+        "Nenhum parâmetro"
+      ],
+      "porque": "Parte do pré-treinado e ajusta toda a rede para a nova tarefa."
+    },
+    {
+      "p": "Numa CNN, o que as primeiras camadas detectam?",
+      "o": [
+        "Bordas e linhas (baixo nível)",
+        "Objetos inteiros (alto nível)",
+        "A classe final"
+      ],
+      "porque": "As últimas camadas captam detalhes de alto nível."
+    }
+  ]
+}

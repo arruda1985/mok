@@ -1,0 +1,290 @@
+[
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-4",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "No Scrum, o principal objetivo da reunião de Retrospectiva da Sprint é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "revisar e atualizar o backlog do produto."
+   },
+   {
+    "letra": "B",
+    "texto": "avaliar o progresso feito durante a sprint."
+   },
+   {
+    "letra": "C",
+    "texto": "planejar a próxima sprint."
+   },
+   {
+    "letra": "D",
+    "texto": "identificar e planejar melhorias para a próxima sprint."
+   },
+   {
+    "letra": "E",
+    "texto": "revisar e atualizar o backlog da sprint."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-5",
+  "topicos": [
+   {
+    "id": "scrum",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que, em metodologias ágeis, apresenta corretamente a principal diferença entre a \"Definição de Pronto\" (DoR) e a \"Definição de Feito\" (DoD).",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A Definição de Pronto define quando uma tarefa pode ser trabalhada, enquanto a Definição de Feito define quando uma tarefa é concluída."
+   },
+   {
+    "letra": "B",
+    "texto": "A Definição de Pronto define quando um recurso pode ser trabalhado, enquanto a Definição de Feito define quando um recurso é concluído."
+   },
+   {
+    "letra": "C",
+    "texto": "A Definição de Pronto define os critérios de aceitação para uma tarefa, enquanto a Definição de Feito define os critérios de aceitação para uma história de usuário."
+   },
+   {
+    "letra": "D",
+    "texto": "A Definição de Pronto define critérios de aceitação para um recurso, enquanto a Definição de Feito define critérios de aceitação para um lançamento."
+   },
+   {
+    "letra": "E",
+    "texto": "A Definição de Pronto define quando uma história de usuário pode ser trabalhada, enquanto a Definição de Feito define quando uma história de usuário é concluída."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-20",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que a Prefeitura Municipal de Florianópolis precise implementar uma nova plataforma de atendimento ao cidadão, que permita aos habitantes da cidade fazer denúncias e solicitações de serviços públicos de maneira mais fácil e eficiente.\n\nNo entanto, a Prefeitura precisa garantir que a plataforma esteja de acordo com a Lei de Acesso à Informação (LAI) e com as normas da Controladoria-Geral do Município (CGM), que exigem transparência, integridade e proteção de dados.\n\nPara atender a essas exigências, a Prefeitura decide utilizar o COBIT 2019 como um framework de governança e gestão de TI.\n\nEm particular, a Prefeitura adapta os processos e práticas recomendados pelo COBIT 2019 para atender às demandas específicas da plataforma de atendimento ao cidadão, incluindo a necessidade de coletar, armazenar e distribuir informações de maneira segura e transparente. Além disso, a Prefeitura desenvolve um sistema de gerenciamento de riscos de TI com base no COBIT 2019 para identificar e gerenciar os riscos associados às atividades de TI relacionadas à plataforma de atendimento ao cidadão.\n\nCom a ajuda do COBIT 2019, a Prefeitura consegue implementar a plataforma de atendimento ao cidadão de maneira a atender às exigências de transparência, integridade e proteção de dados da LAI e da CGP, garantindo assim que a plataforma esteja de acordo com as leis e regulamentos relevantes.\n\nOutra prática, recomendada pelo COBIT 2019, que pode ser usada para atender às demandas de transparência, integridade e proteção de dados exigidas pelas referidas leis é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "implementar uma política de privacidade e segurança de dados que seja de acordo com a LAI e a CGM."
+   },
+   {
+    "letra": "B",
+    "texto": "desenvolver um sistema de gerenciamento de mudanças de TI para garantir que as alterações na plataforma de atendimento ao cidadão sejam documentadas e avaliadas."
+   },
+   {
+    "letra": "C",
+    "texto": "estabelecer uma equipe de segurança de TI responsável por garantir que a plataforma esteja protegida contra ameaças cibernéticas."
+   },
+   {
+    "letra": "D",
+    "texto": "realizar testes de penetração periódicos para identificar vulnerabilidades na plataforma de atendimento ao cidadão."
+   },
+   {
+    "letra": "E",
+    "texto": "adotar medidas de segurança adicionais, como criptografia de dados e autenticação de usuários, para proteger a plataforma contra acesso não autorizado."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-24",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto de um ambiente digital em contínua evolução, a integração de princípios ágeis e lean no ITIL 4 apoia as organizações na obtenção de valor empresarial e na gestão da procura dos clientes, ao mesmo tempo que considera os potenciais desafios e implicações para as práticas e cultura de gestão de serviços de TI da organização. Essa integração de princípios ágeis e lean no ITIL 4",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "permite às organizações aumentar significativamente o seu lucro em curto prazo."
+   },
+   {
+    "letra": "B",
+    "texto": "garante a eliminação de todos os problemas e falhas no sistema na gestão de serviços de TI."
+   },
+   {
+    "letra": "C",
+    "texto": "é a única forma de as organizações se manterem competitivas no mercado."
+   },
+   {
+    "letra": "D",
+    "texto": "não tem qualquer impacto nas práticas e cultura de gestão de serviços de TI da organização."
+   },
+   {
+    "letra": "E",
+    "texto": "permite às organizações reagir rapidamente a mudanças no ambiente digital e ao feedback dos clientes, o que pode aumentar a satisfação dos clientes e a receita empresarial."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-29",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Toda organização desenvolve um conjunto de competências organizacionais para prover valor na forma de produtos e serviços. Uma dessas competências é a de assegurar que o conjunto de serviços atende as necessidades atuais da organização e de seus clientes.\n\nAssinale a prática ITIL que melhor ajuda nesse objetivo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Workforce and talent management, pela melhoria da velocidade organizacional (Organizational Velocity)."
+   },
+   {
+    "letra": "B",
+    "texto": "Information security management, por meio da recuperação de incidentes após sua detecção."
+   },
+   {
+    "letra": "C",
+    "texto": "Knowledge management, por meio do apoio à atividade melhoria (Improve) da cadeia de valor de serviços."
+   },
+   {
+    "letra": "D",
+    "texto": "Service level management, por meio da revisão de serviços."
+   },
+   {
+    "letra": "E",
+    "texto": "Availability management, pelo monitoramento, análise e reporte de disponibilidade."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-30",
+  "topicos": [
+   {
+    "id": "itil4",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma requisição de serviço (Service Request) é uma requisição de um usuário, ou de um representante autorizado do usuário, que inicia uma ação de serviço (Service Action) aceita como parte da entrega de serviços. Algumas requisições de serviço podem acarretar mudanças em serviços e componentes, independente da complexidade para cumprir a requisição.\n\nUm gestor, interessado em otimizar o cumprimento das requisições de serviço, pode",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não fixar os tempos de cumprimento da requisição, para que seja evitado, ou mitigado, o impacto no Acordo de Nível de Serviço."
+   },
+   {
+    "letra": "B",
+    "texto": "limitar a padronização das requisições para tratar suas especificidades e reduzir a ocorrência de incidentes."
+   },
+   {
+    "letra": "C",
+    "texto": "estabelecer políticas para o cumprimento de requisições de serviço sem aprovação, para simplificar o fluxo de cumprimento de requisições."
+   },
+   {
+    "letra": "D",
+    "texto": "redirecionar solicitações de mudança para requisições de serviço, possibilitando o cumprimento combinado das solicitações (Capacity and Performance Management - Gestão do Desempenho e da Capacidade)."
+   },
+   {
+    "letra": "E",
+    "texto": "planejar e elaborar um calendário de lançamento de serviços (Release Schedule) para reduzir o tempo de implantação de novos serviços."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-31",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O gerenciamento do desempenho é uma parte essencial de um sistema de governança e gestão. Esses sistemas tipicamente incluem conceitos como nível de capacidade e nível de maturidade, e oferecem métodos ou princípios de avaliação.\n\nO Framework COBIT 2019",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "oferece um modelo próprio que estende e está alinhado com o CMMI Development."
+   },
+   {
+    "letra": "B",
+    "texto": "oferece um modelo próprio que estende e está alinhado com o TOGAF 9.2 e o SAFe."
+   },
+   {
+    "letra": "C",
+    "texto": "oferece um modelo próprio, o COBIT Performance Management (CPM), desenvolvido de forma independente e em uso desde a versão COBIT 5."
+   },
+   {
+    "letra": "D",
+    "texto": "não oferece um modelo de avaliação próprio, mas recomenda a utilização do TOGAF 9.2."
+   },
+   {
+    "letra": "E",
+    "texto": "não oferece um modelo de avaliação próprio, mas recomenda a utilização do SFIA V6."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-32",
+  "topicos": [
+   {
+    "id": "cobit",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Duas das metas organizacionais (Enterprise Goals) mais relevantes na auditoria de sistemas são a EG03, Conformidade com Leis e Regulamentos Externos (Compliance with external laws and regulations), e a EG11, Conformidade com as Políticas Internas (Compliance with internal policies).\n\nDos objetivos de governança e gerenciamento (Governance and Management Objectives) a seguir, assinale o que auxilia diretamente na realização de uma destas metas.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Objetivo de Governança EDM04 (Ensured Resource Optimization), por exemplo, na forma da métrica \"Níveis de Satisfação da Diretoria Executiva com as Capacidades dos Processos do Negócio.\""
+   },
+   {
+    "letra": "B",
+    "texto": "Objetivo de Gestão APO07 (Managed Human Resources), por exemplo, na forma da métrica \"Produtividade da Força de Trabalho em Relação à Referência\""
+   },
+   {
+    "letra": "C",
+    "texto": "Objetivo de Gestão APO01 (Managed I&T Management Framework), por exemplo, na forma da métrica \"Percentual das Partes Interessadas que Conhece as Políticas\""
+   },
+   {
+    "letra": "D",
+    "texto": "Objetivo de Governança EDM03 (Ensured Risk Optimization), por exemplo, na forma da métrica \"Frequência de Atualização do Perfil de Risco da Organização\""
+   },
+   {
+    "letra": "E",
+    "texto": "Objetivo de Gestão APO04 (Managed Innovation), por exemplo, na forma da métrica \"Percentual de Políticas Apoiadas por Práticas de Trabalho\""
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ }
+]

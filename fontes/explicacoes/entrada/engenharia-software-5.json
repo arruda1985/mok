@@ -1,0 +1,370 @@
+[
+ {
+  "id": "fgv-tcees-2023-auditor-ti-72",
+  "topicos": [
+   {
+    "id": "uml",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Jessé elaborou o diagrama DiaUm em Unified Modeling Language (UML) 2.5.1. O DiaUm representa graficamente a adaptação do metamodelo UML para um determinado domínio, customizando estereótipos e definindo novas restrições.\n\nO DiaUm elaborado por Jessé é um diagrama UML de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "perfil;"
+   },
+   {
+    "letra": "B",
+    "texto": "pacotes;"
+   },
+   {
+    "letra": "C",
+    "texto": "implantação;"
+   },
+   {
+    "letra": "D",
+    "texto": "componentes;"
+   },
+   {
+    "letra": "E",
+    "texto": "estrutura composta."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-73",
+  "topicos": [
+   {
+    "id": "uml",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "O sistema TCEConsultas foi desenvolvido mediante uso do Processo Unificado (PU). Sendo assim, o modelo de projeto do TCEConsultas, responsável por descrever as realizações dos casos de uso em um nível mais físico, foi produzido majoritariamente durante as seguintes fases do PU:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Concepção e Elaboração;"
+   },
+   {
+    "letra": "B",
+    "texto": "Elaboração e Construção;"
+   },
+   {
+    "letra": "C",
+    "texto": "Construção e Transição;"
+   },
+   {
+    "letra": "D",
+    "texto": "Transição e Concepção;"
+   },
+   {
+    "letra": "E",
+    "texto": "Transição e Elaboração."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-74",
+  "topicos": [
+   {
+    "id": "ux-ui",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Carla aprimorou a usabilidade da página web principal do TCE/ES. Para tanto, Carla examinou todos os elementos da interface da página web a fim de determinar a conformidade da interface com princípios de usabilidade já reconhecidos e recomendados pela literatura da Engenharia de Usabilidade, aplicando assim o método de avaliação da usabilidade por:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "análise de tarefas;"
+   },
+   {
+    "letra": "B",
+    "texto": "percurso cognitivo;"
+   },
+   {
+    "letra": "C",
+    "texto": "percurso pluralista;"
+   },
+   {
+    "letra": "D",
+    "texto": "avaliação heurística;"
+   },
+   {
+    "letra": "E",
+    "texto": "inspeção semiótica."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-1",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.85
+   },
+   {
+    "id": "ux-ui",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um dos principais benefícios de se ter páginas web responsivas é melhorar a experiência do usuário em dispositivos móveis.\n\nAssinale a opção que apresenta o trecho correto de código que deve ser inserido em uma página web para torná-la responsiva.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "<meta name=\"responsive\" content=\"width=device-width, initial-scale=1.0\">"
+   },
+   {
+    "letra": "B",
+    "texto": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+   },
+   {
+    "letra": "C",
+    "texto": "<meta name=\"viewport\" content=\"responsive\">"
+   },
+   {
+    "letra": "D",
+    "texto": "<meta name=\"viewport\" content=\"width=device-height, initial-scale=100%\">"
+   },
+   {
+    "letra": "E",
+    "texto": "<meta name=\"responsive\" content=\"width=device-height, initial-scale=100\">"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-2",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que apresenta, se for o caso, a diferença entre os seletores CSS \"div > p\" e \"div p\".",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "\"div > p\" seleciona todos os elementos <p> que são filhos diretos de um elemento <div>, enquanto \"div p\" seleciona todos os elementos <p> que são descendentes de um elemento <div> independentemente do nível de \"nesting\"."
+   },
+   {
+    "letra": "B",
+    "texto": "\"div > p\" seleciona todos os elementos <p> que são irmãos de um elemento <div>, enquanto \"div p\" seleciona todos os elementos <p> que são descendentes de um elemento <div> independentemente do nível de \"nesting\"."
+   },
+   {
+    "letra": "C",
+    "texto": "\"div > p\" seleciona todos os elementos <p> que são filhos diretos de um elemento <div>, enquanto \"div p\" seleciona todos os elementos <p> que são filhos diretos de um elemento <div> independentemente do nível de \"nesting\"."
+   },
+   {
+    "letra": "D",
+    "texto": "\"div > p\" seleciona todos os elementos <p> que são descendentes de um elemento <div>, enquanto \"div p\" seleciona todos os elementos <p> que são filhos diretos de um elemento <div> independentemente do nível de \"nesting\"."
+   },
+   {
+    "letra": "E",
+    "texto": "Tanto \"div > p\" quanto \"div p\" selecionam todos os elementos <p> que são descendentes de um elemento <div> independentemente do nível de \"nesting\"."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-3",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O tipo de teste de software que serve para garantir que todas ou algumas partes de um sistema estão dialogando e funcionando corretamente em conjunto é o teste",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "de regressão."
+   },
+   {
+    "letra": "B",
+    "texto": "de aceitação."
+   },
+   {
+    "letra": "C",
+    "texto": "de integração."
+   },
+   {
+    "letra": "D",
+    "texto": "de validação."
+   },
+   {
+    "letra": "E",
+    "texto": "unitário."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-6",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Avalie se a maneira correta de lidar com erros em uma API RESTful inclui as seguintes ações:\n\nI. Retornar um código de status 200 OK com uma mensagem de erro no corpo da resposta.\n\nII. Retornar um código de status 400 Bad Request com uma mensagem de erro no corpo da resposta.\n\nIII. Retornar um código de status 500 Internal Server Error com uma mensagem de erro no corpo da resposta.\n\nIV. Retornar um código de status 200 OK com uma mensagem de erro no cabeçalho de resposta.\n\nV. Retornar um código de status 202 Accepted com uma mensagem de erro no corpo da resposta.\n\nEstão corretas as ações",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III e IV, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "IV e V, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II, III, IV e V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-8",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código Javascript a seguir.\n\n```\nlet a = {x: 1};\nlet b = {x: 2};\nlet c = {x: 3};\n\nlet arr = [a, b, c];\n\narr.forEach((obj) => {\n  obj.x += 1;\n});\n\nconsole.log(a.x, b.x, c.x);\n```\n\nO resultado exibido ao rodar esse código será",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 2 3"
+   },
+   {
+    "letra": "B",
+    "texto": "2 3 4"
+   },
+   {
+    "letra": "C",
+    "texto": "4 5 6"
+   },
+   {
+    "letra": "D",
+    "texto": "[1, 2, 3]"
+   },
+   {
+    "letra": "E",
+    "texto": "[2, 3, 4]"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-9",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A maneira correta de criar um layout de grid responsivo usando o Bootstrap é usar a classe",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "\"row\" em um elemento div e adicionar classes \"col-*\" para criar as colunas."
+   },
+   {
+    "letra": "B",
+    "texto": "\"grid\" em um elemento div e adicionar classes \"row-*\" para criar as linhas."
+   },
+   {
+    "letra": "C",
+    "texto": "\"responsive \" em um elemento div e adicionar classes \"col-*\" para criar as colunas."
+   },
+   {
+    "letra": "D",
+    "texto": "\"flex\" em um elemento div e adicionar classes \"grid-*\" para criar as linhas."
+   },
+   {
+    "letra": "E",
+    "texto": "\"container\" em um elemento div e adicionar as classes \"row\" e \"col-*\" para criar o layout."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-10",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   },
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código em Python a seguir.\n\n```\ndef foo(x):\n    return x + 1\n\ndef bar(x):\n    return foo(x) * 2\n\nprint(bar(2))\n```\n\nO resultado exibido será",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "5"
+   },
+   {
+    "letra": "B",
+    "texto": "6"
+   },
+   {
+    "letra": "C",
+    "texto": "8"
+   },
+   {
+    "letra": "D",
+    "texto": "9"
+   },
+   {
+    "letra": "E",
+    "texto": "10"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ }
+]

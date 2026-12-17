@@ -1,0 +1,456 @@
+{
+ "fgv-tcesc-2026-auditor-economia-86": {
+  "regra": "PNB = PIB − RLEE; PIBpm = PIBcf + impostos indiretos − subsídios; produção entra no PIB do ano em que é produzida.",
+  "certa": "I é a ótica da despesa. II: impostos indiretos líquidos positivos tornam PIBpm > PIBcf. III é falsa (RLEE positiva faz PNB < PIB) e IV é falsa (o bem entra como estoque no ano de produção).",
+  "alternativas": {
+   "B": "III é falsa: com RLEE positiva, PNB = PIB − RLEE fica menor que o PIB.",
+   "C": "IV é falsa: o bem conta no PIB do ano produzido, como variação de estoques; e I está correta.",
+   "D": "Inclui III, que está invertida: RLEE positiva deixa o PNB abaixo do PIB.",
+   "E": "III e IV são falsas, e exclui I, que está correta."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-87": {
+  "regra": "Y = (C0 + I)/(1 − c). Recalcule com os novos valores; multiplicador maior pode compensar queda de gasto autônomo.",
+  "certa": "Antes: Y = (200 + 100)/0,25 = 1.200. Depois: Y = (200 + 60)/0,20 = 1.300. O multiplicador sobe de 4 para 5 e mais que compensa a queda de I.",
+  "alternativas": {
+   "A": "Ignora a alta do multiplicador; com c = 0,80 a renda vai a 1.300, não cai.",
+   "B": "A renda não fica em 1.200: (200 + 60)/0,2 = 1.300.",
+   "D": "1.400 seria (200 + 80)/0,2; o investimento novo é 60, dando 1.300.",
+   "E": "Falso: o multiplicador 1/(1 − c) depende da propensão marginal a consumir, não do investimento."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-88": {
+  "regra": "Phillips aceleracionista é vertical no longo prazo; Minsky: estabilidade gera fragilidade financeira endógena. Todas as quatro estão corretas.",
+  "certa": "I descreve a hipótese aceleracionista; II, a acomodação de choque de oferta com mais inflação; III e IV resumem Minsky: a estabilidade estimula endividamento e a crise se autoalimenta.",
+  "alternativas": {
+   "A": "Omite II e IV, que também estão corretas.",
+   "B": "Omite III, que está correta: em Minsky a estabilidade induz fragilidade.",
+   "C": "Omite I e III, ambas corretas.",
+   "D": "Omite I e II, ambas corretas."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-89": {
+  "regra": "Keynesianos: política fiscal anticíclica, via gastos e tributos, efeito de curto prazo. Armadilha da liquidez: fiscal forte, monetária fraca.",
+  "certa": "Na visão keynesiana a política fiscal usa gastos e tributos para suavizar o ciclo (atuação anticíclica), estabilizando a demanda no curto prazo, sem determinar o produto de longo prazo.",
+  "alternativas": {
+   "A": "Keynesianos usam gastos públicos e tributos, e o objetivo é estabilizar produto e emprego, não só conter inflação.",
+   "C": "Na teoria dos ciclos reais a política fiscal afeta incentivos e oferta (ex.: oferta de trabalho); não é irrelevante.",
+   "D": "Com câmbio fixo e mobilidade perfeita, a moeda se ajusta e a política fiscal é muito eficaz, não ineficaz.",
+   "E": "Inverte: na armadilha da liquidez a monetária perde eficácia e a fiscal é plenamente eficaz."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-90": {
+  "regra": "Compra de divisas expande base e M1; esterilização reduz a base, mas M1 = base × multiplicador, então multiplicador maior pode compensar.",
+  "certa": "A compra de divisas cria moeda. A venda de títulos recolhe base, mas a queda da razão reservas/depósitos eleva o multiplicador; assim M1 pode não voltar ao nível inicial.",
+  "alternativas": {
+   "A": "A compra de divisas cria meios de pagamento (credita depósitos), não destrói.",
+   "B": "Não 'sempre': com multiplicador maior, a mesma base sustenta mais M1.",
+   "C": "Títulos públicos não compõem M1; vendê-los retira moeda do público.",
+   "E": "A compra de divisas pelo BC expande a base monetária, afetando a liquidez doméstica."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-91": {
+  "regra": "Sobre a FPP, sem nova tecnologia nem novos fatores, produzir mais de X exige produzir menos de Y (custo de oportunidade).",
+  "certa": "A economia já está na fronteira e a FPP não se deslocou. Logo, mais X só é possível tirando recursos de Y: isso é o custo de oportunidade.",
+  "alternativas": {
+   "A": "Preços não eliminam a escassez; na fronteira, mais X exige menos Y.",
+   "B": "Aumentar X e Y ao mesmo tempo exigiria sair da fronteira para fora, impossível sem tecnologia ou fatores novos.",
+   "D": "Preço não desloca a FPP; ela só se desloca com tecnologia ou mais fatores.",
+   "E": "Preços sinalizando decisões descentralizadas é o oposto de economia planificada."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-92": {
+  "regra": "Cobb-Douglas com expoentes iguais: x = m/(2px), gasto em x constante, elasticidade unitária. Efeito substituição de Hicks: mantenha a utilidade inicial.",
+  "certa": "Inicial: x = 120/8 = 15, y = 60 (I certa). Com px = 1: x = 60, gasto em x fica 60 (III). Hicks: u = √(15·60) = 30, com preços iguais x = 30; ES = 15, ER = 30 (II invertida). Homotética: renda-consumo é reta da origem (IV).",
+  "alternativas": {
+   "A": "II é falsa: efeito substituição é 15 (15→30) e efeito renda é 30 (30→60), não o contrário.",
+   "B": "Omite I, que está correta: (15, 60) e elasticidade unitária.",
+   "C": "II inverte os efeitos (substituição 15, renda 30) e omite I e IV, corretas.",
+   "D": "Inclui II (efeitos invertidos) e exclui III, correta: gasto em x fica 60."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-93": {
+  "regra": "CMg corta CVMe e CTMe nos seus mínimos; área sob o CMg = custo VARIÁVEL, não total.",
+  "certa": "I: CF = 216 e CFMe = 216/q decresce. II: CVMe = 12 − 6q + q² tem mínimo em q = 3 (CMg = 3); CTMe mínimo em q = 6 (CMg = CTMe = 48). IV: CMe LP(6) = 144/6 = 24 < 48.",
+  "alternativas": {
+   "A": "Omite IV, correta: no LP não há custo fixo e CMe LP(6) = 24 < 48.",
+   "B": "Omite II, correta: CMg = CVMe = 3 em q = 3 e CMg = CTMe = 48 em q = 6.",
+   "C": "III é falsa: a integral do CMg dá o custo variável; falta o custo fixo de 216.",
+   "D": "Inclui III, falsa (área sob CMg = custo variável), e omite I, correta."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-94": {
+  "regra": "Poucas firmas + barreiras à entrada + interdependência estratégica (considera reação das rivais) = oligopólio.",
+  "certa": "O enunciado dá as três pistas do oligopólio: número reduzido de empresas relevantes, barreiras à entrada e cada firma levando em conta as reações das demais.",
+  "alternativas": {
+   "A": "Concorrência perfeita tem muitas firmas, sem barreiras e sem interdependência estratégica.",
+   "B": "Monopólio tem uma só firma; não há rivais cujas reações considerar.",
+   "C": "Concorrência monopolística tem muitas firmas e livre entrada, com produtos diferenciados.",
+   "E": "Monopsônio é um único comprador, não poucos vendedores."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-95": {
+  "regra": "Não exclusão ⇒ quem não paga usa igual ⇒ problema do carona (free rider) ⇒ subprovisão de bem público.",
+  "certa": "A pista é 'difícil excluir quem não paga': cada morador espera usufruir sem contribuir, o problema do carona típico dos bens públicos, que leva à provisão ineficiente.",
+  "alternativas": {
+   "B": "Iluminação pública é não rival; e rivalidade não explica o incentivo a não contribuir.",
+   "C": "Economias de escala/monopólio natural não aparecem no enunciado; o problema é a não exclusão.",
+   "D": "O enunciado aponta a não exclusão (carona) como causa, não a não rivalidade.",
+   "E": "Bem de clube é excludente; aqui é difícil excluir quem não paga."
+  }
+ },
+ "fgv-tcesc-2026-auditor-economia-96": {
+  "regra": "Monopólio natural sem subsídio: preço = custo médio; P = CMg geraria prejuízo, pois CMg < CMe.",
+  "certa": "No monopólio natural o CMe é decrescente e fica acima do CMg. Preço igual ao custo médio cobre os custos sem subsídio, por isso é a regra usual.",
+  "alternativas": {
+   "B": "P = CMg dá prejuízo no monopólio natural (CMg < CMe) e exigiria subsídio.",
+   "C": "Preço abaixo do CMg aumenta ainda mais o prejuízo; não cobre custos.",
+   "D": "Monopólio natural é justamente o caso em que uma só firma produz a menor custo.",
+   "E": "Economias de escala são tecnológicas; regulação não as elimina, e isso elevaria custos."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-51": {
+  "regra": "Renda líquida do governo = impostos + outras receitas − transferências − subsídios; poupança pública = RLG − gastos de consumo.",
+  "certa": "RLG = 300 + 500 + 50 − 100 − 200 = 550. Poupança pública = RLG − G ⇒ 200 = 550 − G ⇒ G = 350.",
+  "alternativas": {
+   "B": "Renda 550 está certa, mas G = 550 − 200 = 350, não 150.",
+   "C": "Erra a renda: RLG = 300 + 500 + 50 − 100 − 200 = 550; e G = 350, não 50.",
+   "D": "RLG = 550 e G = 350; ambos os valores estão errados.",
+   "E": "350 é o gasto do governo, não a renda líquida; e 150 está errado."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-52": {
+  "regra": "Consumo e importação sobre renda disponível (1 − t); investimento sobre renda bruta: Y = (c − m)(1 − t)Y + iY + autônomos.",
+  "certa": "Como C e M dependem de Yd = (1 − t)Y e I depende de Y, o vazamento é 1 − (c − m)(1 − t) − i. Multiplicador = 1/[1 − (c − m)(1 − t) − i].",
+  "alternativas": {
+   "A": "Aplica m sobre renda bruta; o enunciado diz que a importação depende da renda disponível, logo m(1 − t).",
+   "C": "Multiplica i por (1 − t), mas o investimento depende da renda bruta.",
+   "D": "Trata t como vazamento somado, sem multiplicar c e m por (1 − t).",
+   "E": "Põe i junto com (1 − t) e m sobre renda bruta; ambos os tratamentos contrariam o enunciado."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-53": {
+  "regra": "IS mais horizontal = multiplicador maior ou investimento mais sensível aos juros. Questão pede o que NÃO torna a IS mais horizontal.",
+  "certa": "Maior propensão marginal a tributar aumenta o vazamento e reduz o multiplicador, deixando a IS mais inclinada (vertical), não mais horizontal.",
+  "alternativas": {
+   "A": "Menor propensão a poupar eleva o multiplicador, tornando a IS mais horizontal.",
+   "B": "Maior propensão a consumir eleva o multiplicador, deixando a IS mais horizontal.",
+   "C": "Multiplicador maior torna a IS mais horizontal.",
+   "D": "Investimento mais sensível aos juros faz a renda reagir mais à taxa de juros: IS mais horizontal."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-54": {
+  "regra": "Phillips original (1958): inflação salarial × NÍVEL de desemprego; Samuelson-Solow (1960) não é a versão atual (Friedman-Phelps, com expectativas).",
+  "certa": "1ª F: a relação é com a taxa (nível) de desemprego, não seu crescimento. 2ª F: Samuelson-Solow é de 1960, não a versão atual. A banca deu a 3ª como V, mas inflação de demanda costuma ser movimento ao longo da curva.",
+  "alternativas": {
+   "A": "A 1ª e a 2ª são falsas (nível de desemprego; Samuelson-Solow não é a versão atual).",
+   "B": "A 1ª é falsa: Phillips relacionou inflação salarial ao nível de desemprego, não à sua taxa de crescimento.",
+   "C": "1ª e 2ª são falsas, e a banca considerou a 3ª verdadeira.",
+   "E": "A banca considerou verdadeira a 3ª (inflação de demanda desloca a curva)."
+  },
+  "confianca": "media"
+ },
+ "fgv-stn-2024-auditor-economico-financeira-55": {
+  "regra": "Harrod-Domar: g = s × (Y/K) = taxa de poupança × relação produto-capital (ou s/v, com v = K/Y).",
+  "certa": "g = 0,5 × 0,2 = 0,10 = 10%. A banca chama de 'natural' a taxa com pleno emprego, que no modelo é a garantida s·(Y/K).",
+  "alternativas": {
+   "A": "2,5% não sai da fórmula: g = s × (Y/K) = 0,5 × 0,2 = 10%.",
+   "B": "5% é metade do correto; g = 0,5 × 0,2 = 0,10 = 10%.",
+   "C": "7,5% não sai da fórmula g = s × (Y/K) com os dados dados.",
+   "E": "250% = 0,5/0,2: divide s pela relação produto-capital; o certo é multiplicar."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-56": {
+  "regra": "Juros sobem, poupador, bens normais: substituição e renda ambos elevam C futuro; no C presente os efeitos se opõem (ambíguo).",
+  "certa": "Para o poupador, juro maior barateia o consumo futuro (substituição) e o deixa mais rico (renda): C futuro sobe. No presente, substituição reduz e renda aumenta o consumo: efeito ambíguo.",
+  "alternativas": {
+   "A": "Para o tomador, juro maior empobrece e encarece o presente: C presente cai.",
+   "B": "No presente o efeito é ambíguo (substituição reduz, renda aumenta), não necessariamente aumento.",
+   "C": "Não é ambíguo nos dois períodos: para o poupador com bens normais, o C futuro sobe com certeza.",
+   "D": "Inverte: o aumento certo é no futuro, e o ambíguo é no presente."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-57": {
+  "regra": "Keynesianos: governo estimula demanda com gastos; clássicos: economia se autorregula, Estado mínimo.",
+  "certa": "É a diferença central: Keynes defende gasto público para sustentar a demanda agregada; os clássicos confiam na autorregulação dos mercados e num papel mínimo do governo.",
+  "alternativas": {
+   "B": "Não é diferença e não é consenso: as escolas divergem sobre aumentar impostos para cortar déficit.",
+   "C": "Keynesianos defendem política fiscal; nenhuma das escolas prega uso exclusivo da monetária.",
+   "D": "Clássicos não defendem intervenção via programas sociais; isso inverte as escolas.",
+   "E": "Keynesianos aceitam déficit em recessões; não há concordância de que é sempre prejudicial."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-58": {
+  "regra": "M1 = papel-moeda com o público + depósitos à vista; inclui moeda escritural criada pelos bancos. Questão pede a EXCEÇÃO.",
+  "certa": "M1 não é só o dinheiro emitido pelo BACEN: os depósitos à vista são moeda escritural criada pelos bancos comerciais. Logo D não é característica de M1.",
+  "alternativas": {
+   "A": "Correta: é a definição de M1 (PMPP + depósitos à vista).",
+   "B": "Correta: M1 é o passivo monetário do sistema bancário (BC + bancos comerciais).",
+   "C": "Correta: o papel-moeda é obrigação do BACEN e os depósitos à vista, dos bancos comerciais.",
+   "E": "Correta: papel-moeda em circulação menos caixa dos bancos = PMPP; somado aos depósitos à vista dá M1."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-59": {
+  "regra": "Cria liquidez (M1) o que põe moeda nas mãos do público. Passivo não monetário maior retira moeda. Questão pede a EXCEÇÃO.",
+  "certa": "Aumentar o passivo não monetário (ex.: depósitos a prazo, poupança) significa que o público trocou moeda por ativos não monetários: M1 diminui, não há criação de liquidez.",
+  "alternativas": {
+   "A": "Redesconto injeta reservas nos bancos e expande a base: cria liquidez.",
+   "B": "Banco pagando com moeda a não banco põe moeda nas mãos do público: cria meios de pagamento.",
+   "C": "Recursos da União no BACEN não são M1; ao irem ao ente subnacional entram em circulação.",
+   "D": "Poupança não é M1; passar para conta-corrente (depósito à vista) aumenta M1."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-60": {
+  "regra": "CMN fixa a meta, BC executa; IPCA/IBGE; meta 3% ±1,5 p.p. Desde 2025 a meta é contínua (12 meses), não ano-calendário.",
+  "certa": "1ª V: CMN define e BC persegue. 3ª V: 3,0% com banda de 1,5% a 4,5%. A banca deu a 2ª como F, provavelmente pela 'inflação acumulada no ano', já que o Decreto 12.079/2024 adotou meta contínua.",
+  "alternativas": {
+   "A": "A banca considerou a 2ª falsa (meta não é mais a do ano-calendário).",
+   "C": "A 3ª é verdadeira: meta de 3,0% com tolerância de 1,5 p.p.",
+   "D": "A 1ª é verdadeira (CMN define, BC executa) e a 3ª também.",
+   "E": "A 1ª e a 3ª são verdadeiras."
+  },
+  "confianca": "media"
+ },
+ "fgv-stn-2024-auditor-economico-financeira-61": {
+  "regra": "Cobb-Douglas x^a·y^b: gasto em y / renda = b/(a + b).",
+  "certa": "Fração da renda gasta em y = 15/(5 + 15) = 15/20 = 75%.",
+  "alternativas": {
+   "A": "15% usa o expoente como se fosse percentual; o certo é 15/20.",
+   "B": "25% = 5/20 é a fração gasta em x, não em y.",
+   "C": "50% só valeria com expoentes iguais.",
+   "E": "85% não sai de b/(a + b) = 15/20."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-62": {
+  "regra": "Retornos constantes = homogênea de grau 1: f(tx, ty) = t·f(x, y). Some os expoentes; constante somada quebra a homogeneidade.",
+  "certa": "f(tx, ty) = tx + ty = t(x + y): homogênea de grau 1, logo retornos constantes à escala.",
+  "alternativas": {
+   "A": "xy é homogênea de grau 2: retornos crescentes.",
+   "C": "A constante k impede a homogeneidade; dobrar insumos não dobra o produto (retornos decrescentes).",
+   "D": "Grau k qualquer só dá retornos constantes se k = 1.",
+   "E": "Soma dos expoentes = 1/4 + 1/4 = 1/2: retornos decrescentes."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-63": {
+  "regra": "Utilidade esperada = média das utilidades; equivalente de certeza = valor certo w com U(w) = UE.",
+  "certa": "UE = 0,5·√4 + 0,5·√64 = 0,5·2 + 0,5·8 = 5. Equivalente de certeza: √w = 5 ⇒ w = 25.",
+  "alternativas": {
+   "A": "34 é o valor esperado da riqueza (0,5·4 + 0,5·64), não o equivalente de certeza.",
+   "C": "9 não satisfaz √w = 5; o equivalente é 25.",
+   "D": "√34 é a utilidade do valor esperado, não a utilidade esperada; e 34 é o valor esperado.",
+   "E": "√34 é U(E[w]), não E[U(w)] = 5; e 9 está errado."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-64": {
+  "regra": "Respostas ao monopólio: antitruste, regulação de preço, estatização, ou não fazer nada. Questão pede a EXCEÇÃO.",
+  "certa": "Criar imposto igual ao peso morto não é resposta usual ao monopólio e não restaura a quantidade eficiente; as outras quatro são as respostas clássicas listadas pela teoria.",
+  "alternativas": {
+   "A": "Leis antitruste são resposta clássica para promover competição.",
+   "B": "Regular preço buscando o custo marginal é resposta clássica.",
+   "C": "Estatizar o monopólio é uma das respostas listadas.",
+   "E": "Não fazer nada é opção quando as falhas de governo superam a falha de mercado."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-65": {
+  "regra": "Nash puro: nenhum jogador ganha desviando sozinho. Indiferença do B após Alto sustenta (Alto, Esquerda); só (Baixo, Direita) é perfeito em subjogos.",
+  "certa": "(Alto, Esquerda): A ganha 1 contra 0 se desviar; B fica com 9 de qualquer jeito. (Baixo, Direita): A tem 2 > 1 e B tem 1 > 0. Os dois são Nash.",
+  "alternativas": {
+   "B": "Omite (Baixo, Direita), onde nenhum jogador ganha desviando.",
+   "C": "(Baixo, Direita) é o perfeito em subjogos, mas (Alto, Esquerda) também é Nash.",
+   "D": "Com Baixo, B prefere Direita (1 > 0); e contra Esquerda, A prefere Alto.",
+   "E": "(Baixo, Esquerda) não é Nash (B desvia para Direita) e (Alto, Direita) também não (A desvia para Baixo)."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-66": {
+  "regra": "Seleção adversa = informação oculta antes do contrato (tipo de risco); risco moral = ação oculta depois do contrato (esforço).",
+  "certa": "1ª F: só os de alto risco comprarem seguro é seleção adversa, não risco moral. 2ª V: seleção adversa no crédito, e histórico de crédito reduz a assimetria. 3ª V: esforço não monitorado é ação oculta (risco moral).",
+  "alternativas": {
+   "A": "A 1ª é falsa: descreve seleção adversa e chama de risco moral.",
+   "B": "A 1ª é falsa (troca seleção adversa por risco moral) e a 3ª é verdadeira.",
+   "C": "A 1ª é falsa: rotula como risco moral um caso de seleção adversa.",
+   "E": "A 3ª é verdadeira: esforço não observável do agente é risco moral."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-67": {
+  "regra": "Externalidade negativa: CMgS = CMgP + dano; no consumo, BMgS = BMgP − dano (subtrai, não soma).",
+  "certa": "I correta: o custo social soma o dano a terceiros. II correta: a firma ignora o efeito externo e escolhe quantidade ineficiente. III erra o sinal: dano no consumo reduz o benefício social.",
+  "alternativas": {
+   "A": "Omite II, correta: com externalidade a escolha privada não é Pareto-eficiente.",
+   "B": "Omite I, correta: CMgS = CMgP + dano marginal.",
+   "D": "III é falsa: externalidade negativa no consumo subtrai o dano do benefício privado.",
+   "E": "III é falsa: BMgS = BMgP − dano, não soma."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-68": {
+  "regra": "Privado: rival e excludente; comum: rival, não excludente; clube: excludente, não rival; público: nem rival nem excludente.",
+  "certa": "Na ordem: excludente e rival = privado (1); rival não excludente = comum (2); excludente não rival = clube (3); não rival e não excludente = público (4).",
+  "alternativas": {
+   "B": "Troca comum e clube: comum é rival e não excludente; clube é excludente e não rival.",
+   "C": "Bem comum não é excludente; bem privado não é 'rival e não excludente'.",
+   "D": "Bem comum não é excludente; bem público não é 'rival e não excludente'.",
+   "E": "Bem público não é excludente nem rival; não cabe na 1ª característica."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-69": {
+  "regra": "Na caixa de Edgeworth, só as alocações da curva de contrato são eficientes (sem desperdício). Questão pede o que NÃO é característica.",
+  "certa": "Qualquer ponto da caixa é factível, mas a maioria ainda permite trocas que melhoram ambos; logo nem toda alocação factível é sem desperdício (Pareto-eficiente).",
+  "alternativas": {
+   "A": "É característica: a curva de contrato reúne as alocações ótimas e liga as origens dos dois consumidores.",
+   "B": "É característica: preferências idênticas e homotéticas dão TMS iguais na diagonal entre as origens.",
+   "C": "É característica: eficiência exige TMS iguais entre os consumidores (tangência).",
+   "D": "É característica: na curva de contrato não há mais trocas mutuamente vantajosas."
+  }
+ },
+ "fgv-stn-2024-auditor-economico-financeira-70": {
+  "regra": "1º Teorema: equilíbrio competitivo ⇒ eficiente. 2º Teorema: eficiente ⇒ equilíbrio após redistribuir dotações (exige convexidade).",
+  "certa": "A frase parte da alocação eficiente e chega a um equilíbrio competitivo via redistribuição de dotações, sob convexidade: é exatamente o 2º Teorema do Bem-Estar.",
+  "alternativas": {
+   "A": "O 1º Teorema vai no sentido oposto: todo equilíbrio competitivo é Pareto-eficiente, sem exigir convexidade.",
+   "C": "Coase trata de externalidades resolvidas por negociação com direitos de propriedade definidos.",
+   "D": "Tragédia dos comuns é a superexploração de recurso rival e não excludente.",
+   "E": "Não existe 3º Teorema do Bem-Estar consagrado; são dois."
+  }
+ },
+ "fgv-alema-2023-economista-31": {
+  "regra": "Normativo = juízo de valor ('deve', 'desejável'); positivo = descreve como as coisas são. Questão pede o que NÃO é normativo.",
+  "certa": "Dizer que modelos são simplificações da realidade descreve o que modelos são, sem juízo de valor: é afirmação positiva.",
+  "alternativas": {
+   "A": "'Deve ser prioridade' é juízo de valor: normativo.",
+   "B": "'É desejável' expressa preferência: normativo.",
+   "C": "'Deveria equilibrar' é recomendação: normativo.",
+   "D": "'O governo deve aumentar' é recomendação: normativo."
+  }
+ },
+ "fgv-alema-2023-economista-32": {
+  "regra": "Utilidade é ordinal: transformação monotônica crescente representa as mesmas preferências.",
+  "certa": "Como só importa a ordem das cestas, qualquer transformação monotônica crescente da utilidade preserva o ranking e representa as mesmas preferências.",
+  "alternativas": {
+   "A": "Utilidade também representa males (bens com efeito negativo na satisfação).",
+   "B": "Cesta menos preferida deve receber valor menor, nunca maior.",
+   "D": "A banca a considerou errada, provavelmente pelo sinal: TMS = −UMgx/UMgy; em módulo a razão vale.",
+   "E": "x >> y ⇒ U(x) > U(y) é monotonicidade fraca; a forte vale para x ≥ y com x ≠ y."
+  },
+  "confianca": "media"
+ },
+ "fgv-alema-2023-economista-33": {
+  "regra": "Elasticidade = (ΔQ/Q)/(ΔP/P), com o ponto inicial (A) como base; |E| < 1 inelástica.",
+  "certa": "ΔQ/Q = −30/120 = −0,25; ΔP/P = 2/4 = 0,5. E = −0,25/0,5 = −0,5: módulo menor que 1, demanda inelástica no trecho.",
+  "alternativas": {
+   "A": "A quantidade variou (120 → 90), então a elasticidade não é zero.",
+   "C": "Elasticidade unitária exigiria queda de 50% na quantidade; caiu 25%.",
+   "D": "−2 inverte a razão (ΔP%/ΔQ%); o certo é ΔQ%/ΔP% = −0,5.",
+   "E": "−3/5 não sai do cálculo, e módulo 0,6 seria inelástico, não elástico."
+  }
+ },
+ "fgv-alema-2023-economista-34": {
+  "regra": "d(CMe)/dy = (CMg − CMe)/y: CMe cai quando CMg < CMe e sobe quando CMg > CMe.",
+  "certa": "Derivando CMe = CT/y: CMe' = (CT'·y − CT)/y² = (CMg − CMe)/y. É a propriedade que faz o CMg cortar o CMe no mínimo.",
+  "alternativas": {
+   "A": "CT = CV + CF; no curto prazo há custo fixo, então CT ≠ CV.",
+   "B": "A derivada do custo total é o custo marginal, não o custo variável médio.",
+   "C": "CFMe = CF/y é sempre decrescente; não tem mínimo nem relação com o CMg.",
+   "E": "Com y → 0 o CTMe vai ao infinito (CF/y); quem tende ao CMg é o CVMe."
+  }
+ },
+ "fgv-alema-2023-economista-35": {
+  "regra": "Poder de monopsônio depende da elasticidade da OFERTA (menos elástica = mais poder), não da demanda. Questão pede a EXCEÇÃO.",
+  "certa": "O monopsonista é comprador; seu poder vem da oferta que enfrenta. Atribuir o poder à elasticidade da demanda de mercado é a troca errada.",
+  "alternativas": {
+   "A": "Correta: monopsônio é mercado com um único comprador.",
+   "B": "Correta: o monopsonista paga preço abaixo do competitivo.",
+   "C": "Correta: ele paga preço igual ou menor que o valor marginal do produto.",
+   "D": "Correta: oferta menos elástica dá mais poder ao comprador."
+  }
+ },
+ "fgv-alema-2023-economista-36": {
+  "regra": "Oligopsônio = poucos COMPRADORES (demandantes); oligopólio = poucos vendedores. Monopólio bilateral = um comprador e um vendedor.",
+  "certa": "1ª V: em concorrência perfeita a firma toma o salário como dado. 2ª V: definição de monopólio bilateral. 3ª F: oligopsônio tem poucos demandantes (ex.: laticínios comprando leite), não poucos ofertantes.",
+  "alternativas": {
+   "A": "A 3ª é falsa: oligopsônio são poucos compradores, não poucos ofertantes.",
+   "C": "A 2ª é verdadeira e a 3ª é falsa (troca compradores por ofertantes).",
+   "D": "A 1ª é verdadeira: em concorrência perfeita o salário é dado para a firma.",
+   "E": "A 1ª e a 2ª são verdadeiras."
+  }
+ },
+ "fgv-alema-2023-economista-37": {
+  "regra": "Lei dos rendimentos decrescentes: a partir de certo ponto, cada trabalhador extra acrescenta cada vez menos produto.",
+  "certa": "Com fatores fixos no curto prazo, o produto marginal do trabalho acaba caindo: cada trabalhador adicional soma menos ao produto. É a lei dos rendimentos marginais decrescentes.",
+  "alternativas": {
+   "A": "PMe é a inclinação do raio da origem até a curva de produto TOTAL, não do produto marginal.",
+   "B": "Inverte: o produto marginal é a inclinação do produto total.",
+   "D": "A banca a considerou errada pelo 'apenas'; o PMg corta o PMe no máximo do PMe (podem coincidir também na origem).",
+   "E": "Produtividade do trabalho costuma ser medida pelo produto médio (produto por trabalhador), não marginal."
+  },
+  "confianca": "media"
+ },
+ "fgv-alema-2023-economista-38": {
+  "regra": "Iguale Qd = Qs; EC = triângulo entre demanda e preço; EP = triângulo entre preço e oferta.",
+  "certa": "120 − P = 2P ⇒ P = 40, Q = 80. EC = (120 − 40)·80/2 = 3200. EP = (40 − 0)·80/2 = 1600.",
+  "alternativas": {
+   "B": "Inverte os excedentes: EC = 3200 e EP = 1600.",
+   "C": "EC é 3200, não 1600: a demanda corta o eixo em P = 120.",
+   "D": "Troca preço e quantidade: P = 40 e Q = 80; e os excedentes estão invertidos.",
+   "E": "Troca preço e quantidade, e EP é 1600, não 3200."
+  }
+ },
+ "fgv-alema-2023-economista-40": {
+  "regra": "PNBcf = PIBpm − impostos indiretos + subsídios − RLEE. Bruto mantém depreciação; custo de fatores tira impostos indiretos.",
+  "certa": "Partindo do PIBpm: tirar impostos indiretos e somar subsídios leva a custo de fatores; tirar a RLEE leva de interno a nacional. Resultado: PNBcf.",
+  "alternativas": {
+   "A": "Desconta impostos diretos (errado, devem ser os indiretos) e esquece a RLEE.",
+   "C": "PNLpm + depreciação = PNBpm (preços de mercado), não a custo de fatores.",
+   "D": "PILcf − RLEE = PNLcf (líquido), falta somar a depreciação.",
+   "E": "Soma das poupanças = investimento (identidade S = I), não PNBcf."
+  }
+ },
+ "fgv-alema-2023-economista-41": {
+  "regra": "Tributo fixo: multiplicador de gastos = 1/(1 − c); de impostos = −c/(1 − c) (em módulo, menor).",
+  "certa": "Gastos: 1/(1 − 0,5) = 2. Impostos: −0,5/(1 − 0,5) = −1, em módulo 1.",
+  "alternativas": {
+   "A": "0,5 é a própria propensão a consumir, não um multiplicador.",
+   "B": "Multiplicador de gastos é 2, não 1; e o de impostos é 1 em módulo.",
+   "C": "Imposto fixo afeta a renda via consumo: multiplicador −1, não zero.",
+   "E": "5 seria com c = 0,8; com c = 0,5 o multiplicador é 2."
+  }
+ },
+ "fgv-alema-2023-economista-43": {
+  "regra": "Friccional = tempo de busca/ajuste entre vagas e trabalhadores; cíclico = recessão; estrutural = tecnologia/mudança setorial.",
+  "certa": "O desemprego friccional vem do tempo que trabalhadores e vagas levam para se encontrar, aumentado por fatores como mudança de cidade.",
+  "alternativas": {
+   "A": "Queda da atividade reduzindo demanda por trabalho é desemprego cíclico (conjuntural).",
+   "B": "Poder de barganha que eleva salários relaciona-se a desemprego clássico/salário rígido, não friccional.",
+   "D": "Destruição de empregos por inovação tecnológica é desemprego estrutural/tecnológico.",
+   "E": "Cortes de pessoal frente à recessão são desemprego cíclico."
+  }
+ },
+ "fgv-alema-2023-economista-44": {
+  "regra": "BPM6 usa ativo/passivo: empréstimo de filial no exterior à matriz no Brasil é passivo, Investimento Direto no País, intercompanhia.",
+  "certa": "No BPM6 (princípio ativo/passivo), o empréstimo da subsidiária offshore à matriz brasileira é passivo do Brasil: registra-se como investimento direto de não residentes, em operações intercompanhia.",
+  "alternativas": {
+   "A": "Reduzir o IBD no exterior era o critério direcional do BPM5, abandonado no BPM6.",
+   "C": "É empréstimo, não aporte de capital: vai em operações intercompanhia, não participação no capital.",
+   "D": "Usa o critério do BPM5 e ainda erra a conta: não é participação no capital.",
+   "E": "Empréstimo é conta financeira; transferências de capital são outra coisa (ex.: perdão de dívida)."
+  }
+ },
+ "fgv-alema-2023-economista-45": {
+  "regra": "Nominal = primário + juros nominais; operacional = primário + juros reais. Logo primário = operacional − juros reais.",
+  "certa": "O resultado operacional (NFSP operacional) é o primário mais os juros reais; retirando os juros reais da dívida sobra o resultado primário.",
+  "alternativas": {
+   "A": "Receita financeira menos despesa financeira dá os juros líquidos, que o primário justamente exclui.",
+   "B": "Nominal menos juros reais ainda carrega a correção monetária; não dá o primário.",
+   "C": "Nominal − operacional = correção monetária (juros nominais − reais).",
+   "D": "Nominal − correção monetária = resultado operacional, não o primário."
+  }
+ },
+ "fgv-alema-2023-economista-46": {
+  "regra": "Resíduo de Solow = crescimento do produto não explicado por capital e trabalho = PTF (progresso técnico).",
+  "certa": "Na contabilidade do crescimento, desconta-se do crescimento do produto a parte explicada pelo crescimento de capital e trabalho; o que sobra é o resíduo de Solow.",
+  "alternativas": {
+   "A": "Somar fatores e tecnologia dá o crescimento do produto, não o resíduo.",
+   "B": "Essa é a parcela explicada pelos fatores, justamente o que se retira para achar o resíduo.",
+   "C": "Soma de produtividades marginais não é o resíduo; ele é o que sobra após descontar os fatores.",
+   "E": "O resíduo é a própria PTF, não PTF 'ponderada pela função de produção'."
+  }
+ }
+}

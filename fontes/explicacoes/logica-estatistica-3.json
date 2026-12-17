@@ -1,0 +1,72 @@
+{
+"fgv-tcesp-2023-agente-fiscalizacao-ti-18": {
+ "regra": "Mudar de estrada k vezes = escolher k dos n cruzamentos (C(n,k)); multiplique pelas 2 estradas possíveis de partida.",
+ "certa": "Escolha os 3 cruzamentos onde troca: C(5,3) = 10. Pode sair por qualquer das 2 estradas: 10 × 2 = 20.",
+ "alternativas": {
+  "A": "10 é só C(5,3); esquece que a viagem pode começar por qualquer uma das 2 estradas.",
+  "B": "15 não sai de nenhuma contagem correta; não corresponde a C(5,3) × 2.",
+  "D": "25 não corresponde à escolha de 3 cruzamentos entre 5 vezes 2 estradas iniciais.",
+  "E": "30 superconta; o total correto é C(5,3) × 2 = 20."
+ }
+},
+"fgv-tcesp-2023-agente-fiscalizacao-ti-19": {
+ "regra": "Casca de cubo = cubo externo − cubo interno (em tijolos); não some as 6 faces, senão conta arestas repetidas.",
+ "certa": "Aresta em tijolos: 300/20 = 15. Interno oco: 15 − 2 = 13. Tijolos = 15³ − 13³ = 3375 − 2197 = 1178.",
+ "alternativas": {
+  "A": "1350 = 6 × 15²: soma as 6 faces inteiras e conta várias vezes os tijolos das arestas e cantos.",
+  "B": "1242 não é 15³ − 13³; erro na descontagem das arestas/cantos compartilhados.",
+  "C": "1236 não é 15³ − 13³; descontagem errada dos tijolos compartilhados entre faces.",
+  "E": "1170 desconta tijolos demais; o correto é 3375 − 2197 = 1178."
+ }
+},
+"fgv-tcesp-2023-agente-fiscalizacao-ti-20": {
+ "regra": "Use 2¹⁰ = 1024 ≈ 10³: 2³⁰ ≈ 1,07 × 10⁹, ou seja, 10 algarismos (expoente de 10 + 1).",
+ "certa": "2³⁰ = (2¹⁰)³ = 1024³ = 1.073.741.824 ≈ 1,07 × 10⁹. Número entre 10⁹ e 10¹⁰ tem 10 algarismos.",
+ "alternativas": {
+  "A": "7 algarismos seria um número da ordem de 10⁶; 2³⁰ passa de um bilhão.",
+  "B": "8 algarismos seria da ordem de 10⁷; 2³⁰ ≈ 1,07 × 10⁹.",
+  "C": "9 confunde o expoente 10⁹ com a quantidade de algarismos; 10⁹ já tem 10 dígitos.",
+  "E": "11 algarismos exigiria valor ≥ 10¹⁰; 2³⁰ ≈ 1,07 × 10⁹."
+ }
+},
+"fgv-tcesp-2023-agente-fiscalizacao-ti-74": {
+ "regra": "Qualitativa ordinal = categorias com ordem natural (escolaridade, classe social); nominal = categorias sem ordem.",
+ "certa": "Nível de escolaridade é categoria (não número) e tem ordem clara: Médio < Graduação < Pós.",
+ "alternativas": {
+  "A": "Profissão é qualitativa nominal: categorias sem ordem entre si.",
+  "B": "Nome é qualitativa nominal (identificador), sem ordem natural.",
+  "C": "Anos de experiência é quantitativa discreta (contagem), não qualitativa.",
+  "D": "Idade em anos e meses é quantitativa (contínua), não qualitativa."
+ }
+},
+"fgv-tcesp-2023-agente-fiscalizacao-ti-75": {
+ "regra": "Outlier no boxplot: abaixo de Q1 − 1,5·IQR ou acima de Q3 + 1,5·IQR, com IQR = Q3 − Q1.",
+ "certa": "IQR = 4800 − 2500 = 2300. Limites: 2500 − 3450 = −950 e 4800 + 3450 = 8250. Fora disso é outlier (ex.: o máximo de 10.000).",
+ "alternativas": {
+  "A": "Abaixo de Q1 está só o quartil inferior dos dados, não necessariamente outlier.",
+  "B": "Acima de Q3 é só o quartil superior; outlier exige passar de Q3 + 1,5·IQR = 8250.",
+  "C": "Entre Q1 e Q3 é a caixa central (50% dos dados), o oposto de outlier.",
+  "D": "Inverte os sentidos: 'acima' do limite inferior e 'abaixo' do superior descreve os valores normais."
+ }
+},
+"fgv-tcees-2023-auditor-ti-27": {
+ "regra": "Média = soma/n; moda = valor mais frequente. Calcule os dois antes de subtrair.",
+ "certa": "Soma = 90, n = 10, média = 9. O 9 aparece 3 vezes (mais que qualquer outro), moda = 9. Média − moda = 0.",
+ "alternativas": {
+  "A": "−2 exigiria média 7 ou moda 11; a média é 9 e a moda é 9.",
+  "B": "−1 erra a média ou a moda; ambas valem 9.",
+  "D": "1 erra a média (seria 10); soma 90/10 dá 9.",
+  "E": "2 supõe moda 7 ou média 11; os valores corretos são 9 e 9."
+ }
+},
+"fgv-tcees-2023-auditor-ti-28": {
+ "regra": "Ordene os dados: mediana é o termo central; compare com a média (soma/n). Valor extremo novo mexe mais na média.",
+ "certa": "Ordenado: 9,9,11,13,13,15,15,15,16,16,18. Mediana = 6º = 15. Média = 150/11 ≈ 13,6. Logo média < mediana.",
+ "alternativas": {
+  "A": "15 é a mediana (e a moda); a média é 150/11 ≈ 13,6.",
+  "C": "A diferença é 15 − 13,6 ≈ 1,4, não 2.",
+  "D": "Com 20: média = 170/12 ≈ 14,2 e mediana = 15; a diferença cai de 1,4 para 0,8.",
+  "E": "Com 20 a média muda (13,6 → 14,2); a mediana segue 15, mas média não fica igual."
+ }
+}
+}

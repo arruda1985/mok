@@ -1,0 +1,769 @@
+[
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-44",
+  "topico": "solucoes-seguranca",
+  "regra": "Firewall que acompanha o estado das conexões TCP em andamento = filtro de estado (stateful).",
+  "certa": "Verificar as conexões TCP em andamento antes de liberar o pacote é a inspeção de estado (stateful).",
+  "erradas": {
+   "A": "IDS só detecta e alerta; não libera pacotes.",
+   "B": "Gateway VPN cria túneis cifrados.",
+   "C": "Gateway de aplicação (proxy) analisa a camada de aplicação.",
+   "D": "Filtro tradicional analisa cada pacote isolado, sem estado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-42",
+  "topico": "seguranca-web",
+  "regra": "Injeção ocorre quando dados do usuário são concatenados direto na consulta/comando, sem parametrização.",
+  "certa": "Concatenar a entrada do formulário diretamente na consulta SQL permite ao atacante alterar o comando. É a causa clássica de injeção segundo a OWASP.",
+  "erradas": {
+   "A": "Expressões regulares de validação ajudam a prevenir, não causam injeção.",
+   "B": "Menor privilégio é medida de mitigação.",
+   "C": "ORM ajuda a prevenir, pois parametriza as consultas.",
+   "D": "LIMIT é recomendado pela OWASP para limitar vazamento em massa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-44",
+  "topico": "gestao-riscos",
+  "regra": "27001 (6.1.2): processo de avaliação de riscos estabelece critérios de aceitação e de avaliação e produz resultados consistentes, válidos e comparáveis.",
+  "certa": "A norma exige que o processo de avaliação de riscos estabeleça e mantenha critérios de risco, incluindo os critérios de aceitação. É a opção B.",
+  "erradas": {
+   "A": "O objetivo é identificar e tratar riscos, não assegurar que se materializem.",
+   "C": "A avaliação justamente prioriza riscos por criticidade.",
+   "D": "A norma exige identificar os proprietários dos riscos.",
+   "E": "Os resultados devem ser consistentes, válidos e comparáveis."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-56",
+  "topico": "iam-sso-saml-oauth",
+  "regra": "OAuth 2.0 (RFC 6749): resource owner, resource server, client e authorization server.",
+  "certa": "Os quatro papéis do OAuth 2.0 são resource owner (dono), resource server (API), client (aplicação) e authorization server (emite tokens).",
+  "erradas": {
+   "A": "'Resource user' e 'token server' não são papéis da RFC.",
+   "B": "Access token e client credential são artefatos/concessões, não papéis.",
+   "D": "Authorization code é tipo de concessão, não papel.",
+   "E": "Password credential, access token e refresh token são concessões/tokens, não papéis."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-62",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Sequestro de dados mediante resgate (dinheiro/bitcoin) = ransomware.",
+  "certa": "Tomar informações como reféns e exigir pagamento para liberá-las é a definição de ransomware.",
+  "erradas": {
+   "A": "Swindling é golpe/fraude genérica, não malware de resgate.",
+   "B": "Rootkit esconde a presença do invasor.",
+   "C": "Adware exibe propaganda.",
+   "E": "Scareware assusta o usuário com alertas falsos para vender algo; não sequestra dados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-63",
+  "topico": "criptografia-certificacao",
+  "regra": "AES = cifra de bloco de 128 bits, chave 128/192/256, estrutura de substituição-permutação (SPN), NÃO Feistel.",
+  "certa": "I é V (substituto do DES, bloco 128, chaves 128/192/256). II é F: o AES não usa estrutura de Feistel. III é V, segundo Stallings: cifras simétricas são mais difíceis de explicar que o RSA. Logo V, F, V.",
+  "erradas": {
+   "A": "II é falsa: AES não é Feistel.",
+   "C": "II é falsa e III é verdadeira.",
+   "D": "I é verdadeira.",
+   "E": "I é verdadeira e II é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-69",
+  "topico": "solucoes-seguranca",
+  "regra": "Limitações do firewall: não protege contra o que o contorna, contra insiders, nem contra arquivos infectados transferidos.",
+  "certa": "As três são limitações clássicas de firewall (Stallings): ataques que o contornam, ameaças internas e transferência de arquivos infectados.",
+  "erradas": {
+   "A": "Omite II e III, também corretas.",
+   "B": "Omite I e III, também corretas.",
+   "C": "Omite I e II, também corretas.",
+   "E": "Omite I, também correta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-45",
+  "topico": "frameworks-seguranca",
+  "regra": "27001:2022 controles físicos (tema 7): perímetro, áreas seguras, equipamentos, cabeamento, descarte/reutilização de equipamentos.",
+  "certa": "Descarte ou reutilização segura de equipamentos é o controle 7.14, do tema físico.",
+  "erradas": {
+   "A": "Controle de acesso (5.15) é organizacional.",
+   "B": "Inteligência de ameaças (5.7) é organizacional.",
+   "D": "Segurança em serviços de nuvem (5.23) é organizacional.",
+   "E": "SI em gerenciamento de projetos (5.8) é organizacional."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-46",
+  "topico": "frameworks-seguranca",
+  "regra": "27002:2022 domínios de segurança: Governança e ecossistema, Proteção, Defesa, Resiliência. Inventário de ativos (5.9) = Governança e ecossistema + Proteção.",
+  "certa": "O controle 5.9 (inventário de informações e ativos) tem como domínios de segurança 'Governança e ecossistema' e 'Proteção'.",
+  "erradas": {
+   "A": "Defesa não é atributo do inventário.",
+   "B": "Falta 'Governança e ecossistema'.",
+   "C": "Resiliência e defesa não se aplicam ao inventário.",
+   "E": "C-I-D é o atributo 'propriedades de segurança', não 'domínios de segurança'."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-47",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Dia zero = vulnerabilidade DESCONHECIDA/sem correção. Engenharia reversa ajuda a entender o malware e recuperar dados.",
+  "certa": "I e II descrevem usos corretos da engenharia reversa contra ransomware. III é falsa: dia zero é vulnerabilidade desconhecida e sem correção. Logo V–V–F.",
+  "erradas": {
+   "B": "II é verdadeira e III é falsa.",
+   "C": "II é verdadeira.",
+   "D": "III é falsa: dia zero não é conhecida nem corrigida.",
+   "E": "I e II são verdadeiras."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-54",
+  "topico": "criptografia-certificacao",
+  "regra": "PKI: AR verifica identidade e encaminha; Diretório publica certificados/LCR; Validação (OCSP) informa status em tempo real; AC emite, assina e revoga.",
+  "certa": "Verificar identidade é a AR (2); armazenar certificados e LCR é o Diretório (3); status em tempo real é o Módulo de Validação (4); emitir e revogar é a AC (1). Ordem 2–3–4–1.",
+  "erradas": {
+   "A": "A AC não verifica identidade; quem faz isso é a AR.",
+   "C": "Verificar identidade é a AR, não o Diretório.",
+   "D": "Armazenar e disponibilizar é o Diretório (3), e status em tempo real é a Validação (4): invertidos.",
+   "E": "Verificar identidade não é o Módulo de Validação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-55",
+  "topico": "gestao-riscos",
+  "regra": "Cancelar a atividade que gera o risco = evitar o risco.",
+  "certa": "A diretoria cancelou o serviço que originava o risco inaceitável, eliminando a exposição. Isso é evitar o risco.",
+  "erradas": {
+   "A": "Transferir passaria o risco a terceiros (ex.: seguro).",
+   "B": "Mitigar seria aplicar controles, e eles não eram eficazes.",
+   "C": "Aceitar seria seguir com o serviço assumindo o risco.",
+   "E": "Compartilhar é dividir o risco com terceiros."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-56",
+  "topico": "seguranca-redes",
+  "regra": "Confira protocolo E porta: TFTP = UDP 69 (20/21 são FTP/TCP); DNS = 53; NTP = UDP 123; HTTP/HTTPS = TCP 80/443.",
+  "certa": "A regra II libera UDP 20 e 21, mas o TFTP usa UDP 69 (20/21 são do FTP, em TCP). A requisição TFTP cai na regra VI e é negada.",
+  "erradas": {
+   "A": "HTTP (TCP 80) está liberado na regra I.",
+   "B": "HTTPS (TCP 443) está liberado na regra I.",
+   "D": "DNS (UDP 53) está liberado na regra III, e as respostas saem pela regra V.",
+   "E": "NTP (UDP 123) está liberado na regra IV."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-57",
+  "topico": "privacidade-por-padrao",
+  "regra": "LGPD art. 46/47: segurança desde a concepção até a execução, e o dever de segurança continua mesmo após o término do tratamento.",
+  "certa": "Pela LGPD, os agentes devem garantir a segurança mesmo após o término do tratamento (art. 47), abrangendo dados residuais e arquivados. É a opção D.",
+  "erradas": {
+   "A": "Os princípios da LGPD são obrigatórios, não complementares às demandas de negócio.",
+   "B": "As medidas devem valer desde a concepção do produto ou serviço (privacy by design).",
+   "C": "Os requisitos legais não são aplicados com flexibilidade conforme a governança interna.",
+   "E": "A comunicação à ANPD é obrigatória quando o incidente pode acarretar risco ou dano relevante; a opção diz o oposto."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-45",
+  "topico": "forense-auditoria-ti",
+  "regra": "Forense: preservar e registrar a cadeia de custódia; analisar a CÓPIA, nunca o original; perito oficial com nível superior.",
+  "certa": "Só I está correta: o equipamento foi preservado, copiado integralmente e teve a movimentação registrada (cadeia de custódia). II analisou o original; III usou profissional sem nível superior.",
+  "erradas": {
+   "B": "II é incorreta: a análise deve ser feita na cópia, preservando o original.",
+   "C": "III é incorreta: perito oficial exige diploma de curso superior.",
+   "D": "Inclui II, que é incorreta.",
+   "E": "II e III são incorretas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-47",
+  "topico": "frameworks-seguranca",
+  "regra": "27002:2022 controle 5.5 (contato com autoridades): domínios de segurança Defesa e Resiliência.",
+  "certa": "Na 27002:2022, o controle 5.5 (contato com autoridades) tem como atributos de domínio de segurança 'Defesa' e 'Resiliência'.",
+  "erradas": {
+   "B": "Governança e ecossistema não são os domínios atribuídos ao 5.5.",
+   "C": "'Cibersegurança' não é domínio de segurança da 27002.",
+   "D": "Detecção e mitigação não são valores de domínio de segurança.",
+   "E": "Gestão de riscos e de identidade não são domínios de segurança da norma."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-48",
+  "topico": "frameworks-seguranca",
+  "regra": "Tecnológicos (tema 8): acesso ao código-fonte (8.4), proteção contra malware (8.7), DLP (8.12). Manutenção de equipamentos = físico.",
+  "certa": "Acesso ao código-fonte (8.4) e proteção contra malware (8.7) são ambos controles tecnológicos.",
+  "erradas": {
+   "A": "Manutenção de equipamentos (7.13) é controle físico.",
+   "B": "Trabalho remoto (6.7) é controle de pessoas.",
+   "C": "Direitos de propriedade intelectual (5.32) é organizacional.",
+   "E": "Trabalho em área segura e mesa limpa são controles físicos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-53",
+  "topico": "fundamentos-seguranca",
+  "regra": "Kerberos = autenticação; 3DES = cifra (confidencialidade); SHA-1 = hash (integridade).",
+  "certa": "Kerberos autentica usuários e serviços (2); 3DES cifra dados (1); SHA-1 gera resumo para verificar integridade (3). Ordem 2–1–3.",
+  "erradas": {
+   "A": "Kerberos não é de confidencialidade, e 3DES não é de autenticidade.",
+   "B": "Kerberos é autenticidade, e SHA-1 é integridade.",
+   "D": "3DES é confidencialidade e SHA-1 é integridade: invertidos.",
+   "E": "Kerberos não é integridade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-54",
+  "topico": "criptografia-certificacao",
+  "regra": "Certificado digital = vincula CHAVE PÚBLICA a uma identidade, atestado por uma AC.",
+  "certa": "A função principal do certificado é associar uma chave pública à identidade de pessoa, servidor ou dispositivo, com validação de uma AC.",
+  "erradas": {
+   "A": "Certificado não armazena senhas.",
+   "B": "Certificado não gera chaves; ele contém a pública já gerada.",
+   "D": "A integridade vem da assinatura com a chave privada; o certificado só vincula a pública.",
+   "E": "Hash não cifra tráfego nem dá anonimato."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-56",
+  "topico": "fundamentos-seguranca",
+  "regra": "Simétrica = UMA chave compartilhada; par público/privado = assimétrica.",
+  "certa": "I (MFA combina fatores distintos) e III (PKI e AC associam identidade à chave pública) estão certas. II descreve criptografia assimétrica, não simétrica.",
+  "erradas": {
+   "A": "Inclui II, que é falsa.",
+   "C": "Inclui II, que é falsa.",
+   "D": "II é falsa.",
+   "E": "Inclui II, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-57",
+  "topico": "privacidade-por-padrao",
+  "regra": "LGPD: segurança desde a concepção, dever mantido após o término do tratamento, comunicação de incidente com natureza dos dados, riscos e medidas.",
+  "certa": "I (art. 46, segurança desde a concepção) e III (art. 48, conteúdo da comunicação do incidente) estão certas. II erra: o dever de segurança continua após o término do tratamento (art. 47).",
+  "erradas": {
+   "A": "Inclui II, que é falsa.",
+   "C": "Inclui II, que é falsa.",
+   "D": "Omite I, que também está correta.",
+   "E": "Inclui II, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-45",
+  "topico": "frameworks-seguranca",
+  "regra": "27001 = requisitos, certificável; 27002 = guia de controles, NÃO certificável. Controles do Anexo A podem ser excluídos com justificativa.",
+  "certa": "A 27001 traz requisitos do SGSI e serve à certificação; a 27002 dá diretrizes de implementação de controles e não é certificável. É a opção B.",
+  "erradas": {
+   "A": "Inverte: requisitos estão na 27001; diretrizes na 27002.",
+   "C": "Controles do Anexo A podem ser excluídos com justificativa na Declaração de Aplicabilidade.",
+   "D": "Só a 27001 é certificável.",
+   "E": "A 27002 serve a qualquer organização, pública ou privada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-46",
+  "topico": "gestao-riscos",
+  "regra": "ALE = impacto (SLE) × frequência anual (ARO). Priorize a maior ALE.",
+  "certa": "X: 400.000 × 0,25 = R$ 100.000. Y: 60.000 × 3 = R$ 180.000. A maior ALE é a de Y, que deve ser priorizado.",
+  "erradas": {
+   "A": "Usa só o impacto, sem multiplicar pela frequência.",
+   "B": "A ALE de X está certa, mas é menor que a de Y.",
+   "D": "Divide por 3 em vez de multiplicar.",
+   "E": "Multiplica 400.000 por 4 em vez de por 0,25."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-47",
+  "topico": "forense-auditoria-ti",
+  "regra": "Análise ESTÁTICA = sem executar (desmontador, descompilador); DINÂMICA = executando em ambiente isolado (sandbox).",
+  "certa": "A opção B define corretamente: a estática examina o binário sem rodá-lo, e a dinâmica observa o programa em execução em ambiente controlado.",
+  "erradas": {
+   "A": "Descreve análise estática, não dinâmica.",
+   "C": "A descompilação não recupera nomes de variáveis nem comentários originais.",
+   "D": "Packers dificultam a análise estática, pois compactam e ofuscam o código.",
+   "E": "Malware suspeito deve rodar em ambiente isolado, nunca na estação da auditora."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-53",
+  "topico": "mfa",
+  "regra": "MFA exige fatores de CATEGORIAS diferentes (saber, ter, ser). Dois do mesmo tipo não é MFA.",
+  "certa": "Senha é algo que se sabe e o código do autenticador no celular é algo que se tem: duas categorias distintas, logo MFA.",
+  "erradas": {
+   "A": "Senha e frase secreta: ambos 'algo que sabe'.",
+   "B": "PIN e resposta de segurança: ambos 'algo que sabe'.",
+   "C": "Digital e face: ambos 'algo que é'.",
+   "E": "Dois códigos de aparelhos: ambos 'algo que tem'."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-55",
+  "topico": "criptografia-certificacao",
+  "regra": "Esquema híbrido: assimétrica (RSA/DH) protege/estabelece a chave de sessão; simétrica (AES) cifra o volume de dados.",
+  "certa": "No esquema híbrido, a criptografia assimétrica protege a troca da chave simétrica de sessão, que então cifra os dados com rapidez. É a opção C.",
+  "erradas": {
+   "A": "Chave única compartilhada descreve a simétrica.",
+   "B": "Par público/privado descreve a assimétrica.",
+   "D": "Inverte: AES é simétrico e RSA é assimétrico (e mais lento).",
+   "E": "Hash é irreversível; não recupera conteúdo nem substitui chave."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-56",
+  "topico": "criptografia-certificacao",
+  "regra": "ICP-Brasil: A1 = chave em software (arquivo); A3 = token/cartão/HSM (inclusive em nuvem). Status por LCR ou OCSP.",
+  "certa": "No A1 a chave privada fica em software; no A3, em dispositivo criptográfico físico ou remoto (nuvem). Ambos podem ter a revogação verificada por LCR ou OCSP.",
+  "erradas": {
+   "A": "Inverte: chave em dispositivo físico é o A3; e a revogação também deve ser verificada.",
+   "B": "Inverte: arquivo exportável é o A1; e a revogação é publicada pela AC, não pela AR.",
+   "C": "Diferem pela forma de armazenar a chave, não só pela validade.",
+   "D": "Nenhum certificado dispensa a verificação de revogação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-57",
+  "topico": "gestao-riscos",
+  "regra": "Seguro = compartilhamento (transferência) do risco com terceiros.",
+  "certa": "Contratar seguro, mantendo a operação, passa parte das consequências financeiras à seguradora: compartilhamento do risco.",
+  "erradas": {
+   "A": "Não houve descontinuidade da atividade.",
+   "C": "Retenção seria aceitar sem passar nada a terceiros.",
+   "D": "A fonte de risco (o data center) continua igual.",
+   "E": "Seguro não reduz a probabilidade do evento."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-58",
+  "topico": "frameworks-seguranca",
+  "regra": "27002 (8.15 e 8.17): logs protegidos contra alteração, inclusive por administradores; relógios sincronizados com fonte confiável.",
+  "certa": "A norma exige proteger os registros contra adulteração, inclusive por usuários privilegiados, e sincronizar os relógios com fontes confiáveis. É a opção D.",
+  "erradas": {
+   "A": "Administradores não devem poder alterar logs de suas próprias ações.",
+   "B": "A sincronização continua necessária para correlacionar eventos.",
+   "C": "Tentativas rejeitadas também devem ser registradas.",
+   "E": "A retenção segue requisitos legais, contratuais e operacionais; não há prazo fixo de 30 dias."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-66",
+  "topico": "seguranca-redes",
+  "regra": "Acesso remoto = usuário individual com cliente VPN; site-to-site = liga redes via roteadores/firewalls, transparente ao usuário.",
+  "certa": "A opção E descreve as duas: no acesso remoto o usuário conecta de qualquer lugar com software cliente; no site-to-site os equipamentos de rede ligam as redes sem interação do usuário.",
+  "erradas": {
+   "A": "Site-to-site não exige cliente no usuário final.",
+   "B": "Inverte os usos das duas VPNs.",
+   "C": "Inverte: é o acesso remoto que costuma exigir cliente.",
+   "D": "Site-to-site não exige autenticação de cada usuário para manter o túnel."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-67",
+  "topico": "solucoes-seguranca",
+  "regra": "NGFW = firewall + IPS/DPI + controle por aplicação, usuário e conteúdo. NAT, VPN, log e QoS já existiam em firewalls tradicionais.",
+  "certa": "O diferencial do NGFW é a inspeção profunda com IPS integrado e políticas por aplicação, usuário e conteúdo. É a opção E.",
+  "erradas": {
+   "A": "Controle de banda/QoS não é exclusivo de NGFW.",
+   "B": "Logging e monitoramento existem em firewalls tradicionais.",
+   "C": "NAT é recurso de firewalls e roteadores tradicionais.",
+   "D": "VPN de acesso remoto já existia em firewalls tradicionais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-71",
+  "topico": "frameworks-seguranca",
+  "regra": "27001:2022 Anexo A: 4 temas = organizacionais (37), pessoas (8), físicos (14), tecnológicos (34).",
+  "certa": "Os 93 controles da versão 2022 estão agrupados em organizacionais, pessoas, físicos e tecnológicos.",
+  "erradas": {
+   "A": "Não há grupos 'estruturais' nem 'químicos'.",
+   "C": "Não há grupo 'estrutural'; os nomes são pessoas e tecnológicos.",
+   "D": "Não há grupo 'químico'.",
+   "E": "Não há grupo 'estrutural', e falta o físico."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-72",
+  "topico": "frameworks-seguranca",
+  "regra": "27001: cláusulas 4 contexto, 5 liderança, 6 planejamento, 7 apoio, 8 operação, 9 avaliação de desempenho, 10 melhoria. Anexo A não é todo obrigatório.",
+  "certa": "Só I está certa (cláusula 7.1, recursos). II erra: controles do Anexo A podem ser excluídos com justificativa. III erra: lista cláusulas que não existem.",
+  "erradas": {
+   "B": "II é falsa: não é obrigatório implementar todos os controles.",
+   "C": "III é falsa: as cláusulas listadas não correspondem às da norma.",
+   "D": "II e III são falsas.",
+   "E": "II e III são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-73",
+  "topico": "frameworks-seguranca",
+  "regra": "27002:2022 fontes de requisitos: avaliação de riscos, requisitos legais/contratuais e princípios de negócio para TODO o ciclo de vida da informação.",
+  "certa": "I é V (avaliação de riscos é fonte). II é F (requisitos legais são fonte). III é F, pois a norma fala do ciclo de vida inteiro, não só da 'etapa inicial'. Logo V–F–F.",
+  "erradas": {
+   "A": "II é falsa: requisitos legais são, sim, fonte.",
+   "C": "III é falsa: não é só a etapa inicial do ciclo de vida.",
+   "D": "I é verdadeira e II é falsa.",
+   "E": "I é verdadeira e III é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-74",
+  "topico": "frameworks-seguranca",
+  "regra": "27002:2022 atributo 'tipo de controle' = preventivo, detectivo, corretivo.",
+  "certa": "O atributo tipo de controle classifica quando o controle atua sobre o incidente: antes (preventivo), durante (detectivo) ou depois (corretivo).",
+  "erradas": {
+   "A": "Proativo, prescritivo e normativo não são valores do atributo.",
+   "B": "Prescritivo e normativo não são valores do atributo.",
+   "C": "Prescritivo e normativo não são valores do atributo.",
+   "D": "Prescritivo não é valor do atributo; falta detectivo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-75",
+  "topico": "gestao-riscos",
+  "regra": "27005:2022: atualização da gestão de riscos em dois ciclos, estratégico (contexto amplo) e operacional (cenários específicos).",
+  "certa": "A 27005:2022 divide as atualizações em ciclo estratégico, que revisa premissas e contexto, e ciclo operacional, que reavalia cenários e controles.",
+  "erradas": {
+   "A": "'Organizacional' não é nome de ciclo da norma.",
+   "B": "'Organizacional' não é ciclo, e falta o operacional.",
+   "D": "'Tecnológico' não é ciclo da norma.",
+   "E": "'Estrutural' e 'tecnológico' não são ciclos da norma."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-76",
+  "topico": "fundamentos-seguranca",
+  "regra": "Sistema não atende todas as requisições no pico = falha de disponibilidade.",
+  "certa": "O servidor deixa de processar requisições em horário de pico; o serviço fica instável para usuários legítimos. Isso afeta a disponibilidade.",
+  "erradas": {
+   "A": "Não há alteração indevida de dados.",
+   "B": "Não há negação de autoria.",
+   "C": "Não há dúvida sobre a origem/identidade.",
+   "E": "Não há acesso indevido a informação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-77",
+  "topico": "politica-normas-gsi",
+  "regra": "PSI = princípios, diretrizes e atribuições de SI; a banca não a vê como derivada do plano de riscos.",
+  "certa": "A banca considerou corretas II (a PSI traz princípios, diretrizes e atribuições) e III, e errada I (a PSI não deriva do plano de gestão de riscos). III, com 'somente', é discutível, pois a PSI protege a informação em qualquer meio.",
+  "erradas": {
+   "A": "Para a banca, I é falsa: a PSI não é elaborada a partir do plano de riscos.",
+   "B": "Inclui I, considerada falsa pela banca.",
+   "C": "Inclui I, considerada falsa pela banca.",
+   "E": "Inclui I, considerada falsa pela banca."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-78",
+  "topico": "politica-normas-gsi",
+  "regra": "Classificar por confidencialidade = definir quem pode acessar; informação sensível só para autorizados.",
+  "certa": "Classificar documentos conforme a confidencialidade serve para garantir que as informações sensíveis sejam acessadas só por usuários autorizados.",
+  "erradas": {
+   "A": "Não se restringe ao armazenamento físico de processos.",
+   "B": "Temporalidade é tabela de temporalidade (gestão documental), não classificação por sigilo.",
+   "D": "É o oposto: restringe o acesso, não o libera a todos.",
+   "E": "Confidencialidade não trata de alteração de normas (integridade)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-79",
+  "topico": "gestao-riscos",
+  "regra": "PDCA no SGSI: Plan = avaliar riscos e definir plano de tratamento; Do = IMPLEMENTAR o plano; Check = monitorar; Act = melhorar.",
+  "certa": "A fase de execução (Do) é quando se implementa o plano de tratamento de riscos definido no planejamento.",
+  "erradas": {
+   "B": "Monitoramento e análise crítica são da fase de verificação (Check).",
+   "C": "Melhoria do processo é da fase de ação (Act).",
+   "D": "Definir o plano de tratamento é do planejamento (Plan).",
+   "E": "'Análise e execução de riscos' não é processo da norma; análise é do Plan."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-80",
+  "topico": "tratamento-incidentes",
+  "regra": "Resposta a incidentes: contenção = isolar e limitar o dano (solução temporária); erradicação = remover a causa.",
+  "certa": "A contenção aplica medida temporária para isolar o incidente e impedir que ele se espalhe, minimizando o impacto. É a opção B.",
+  "erradas": {
+   "A": "Remover as causas é a erradicação.",
+   "C": "Criar políticas e preparar a equipe é a preparação.",
+   "D": "Avaliar falhas e relatar melhorias é lições aprendidas.",
+   "E": "Coletar logs para detectar desvios é a identificação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-89",
+  "topico": "continuidade-backup",
+  "regra": "Backup 3-2-1: 3 cópias, 2 mídias diferentes, 1 fora do local. GFS = retenção em vários pontos no tempo. Cópias isoladas da rede principal.",
+  "certa": "I (regra 3-2-1) e II (GFS: cópias diárias, semanais e mensais em pontos distintos no tempo) estão certas. III erra: manter todas as cópias na mesma rede as expõe a ransomware.",
+  "erradas": {
+   "A": "Omite II, que também está correta.",
+   "B": "Omite I, que também está correta.",
+   "D": "Inclui III, que é falsa.",
+   "E": "Inclui III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-95",
+  "topico": "iam-sso-saml-oauth",
+  "regra": "mTLS: AMBOS apresentam certificado e provam posse da CHAVE PRIVADA. OAuth: clientes confidenciais e públicos. ZTNA: nega por padrão.",
+  "certa": "I (ZTNA nega por padrão e concede só com autorização explícita) e II (OAuth: clientes confidenciais e públicos) estão certas. III erra: o mTLS verifica se cada lado tem a chave privada correspondente ao certificado.",
+  "erradas": {
+   "A": "Omite II, que também está correta.",
+   "C": "Inclui III, que é falsa.",
+   "D": "Inclui III, que é falsa, e omite I.",
+   "E": "Inclui III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-27",
+  "topico": "continuidade-backup",
+  "regra": "Backup espelhado (mirror) replica o estado atual, inclusive as EXCLUSÕES: apagou na origem, apaga na cópia.",
+  "certa": "Os arquivos apagados pelo vírus também sumiam do backup, ou seja, a cópia reproduzia exatamente a origem. Isso é o backup espelhado.",
+  "erradas": {
+   "A": "O completo guarda uma cópia do momento; não apaga arquivos já copiados.",
+   "B": "O incremental acumula versões; exclusões não removem cópias anteriores.",
+   "C": "O diferencial copia mudanças desde o completo; não propaga exclusões.",
+   "E": "'Local' indica onde fica a cópia, não o tipo que propaga exclusões."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-28",
+  "topico": "criptografia-certificacao",
+  "regra": "Criptoanálise: o analista tem texto claro escolhido E texto cifrado escolhido = ataque de 'texto escolhido' (combinação dos dois).",
+  "certa": "Martin dispõe do algoritmo, do cifrado, de pares claro-cifrado que escolheu e de pares cifrado-claro que escolheu. A combinação de ambos é o ataque de texto escolhido (Stallings).",
+  "erradas": {
+   "A": "Teria só algoritmo e texto cifrado.",
+   "B": "Teria pares claro-cifrado conhecidos, não escolhidos.",
+   "C": "Teria só o texto claro escolhido, sem o cifrado escolhido.",
+   "D": "Teria só o texto cifrado escolhido, sem o claro escolhido."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-31",
+  "topico": "seguranca-redes",
+  "regra": "SSH: Transport Layer = cifra e autentica o servidor; User Authentication = autentica o cliente; Connection = multiplexa o túnel em canais.",
+  "certa": "O SSH Connection Protocol multiplexa o túnel cifrado em vários canais lógicos (shell, transferência de arquivos, port forwarding).",
+  "erradas": {
+   "A": "User Authentication autentica o usuário no servidor.",
+   "C": "Transport Layer estabelece a cifra, integridade e autenticação do servidor.",
+   "D": "TCP é o transporte subjacente, não protocolo do SSH que multiplexa canais.",
+   "E": "IP é a camada de rede."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-44",
+  "topico": "seguranca-redes",
+  "regra": "Zero Trust (NIST 800-207), entradas do algoritmo de confiança: access request, subject database, asset database, resource requirements, threat intelligence.",
+  "certa": "Informações sobre quem solicita acesso e o conjunto de sujeitos (humanos ou processos) autorizados formam a entrada 'subject database'.",
+  "erradas": {
+   "A": "Access request é a própria solicitação (recurso, ação), não o cadastro de sujeitos.",
+   "C": "Asset database descreve os ativos/dispositivos.",
+   "D": "Resource requirements são os requisitos mínimos para acessar o recurso.",
+   "E": "Threat intelligence traz informações sobre ameaças."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-45",
+  "topico": "solucoes-seguranca",
+  "regra": "OneDrive Personal Vault (Cofre Pessoal) = pasta protegida com verificação de identidade e bloqueio automático por inatividade.",
+  "certa": "O Cofre Pessoal do OneDrive exige verificação de identidade (2FA) para abrir e se bloqueia sozinho após breve inatividade, mantendo acesso de qualquer lugar.",
+  "erradas": {
+   "A": "Microsoft Advertising é plataforma de anúncios.",
+   "B": "Restaurar OneDrive recupera arquivos; não exige verificação nem bloqueio.",
+   "C": "Safe Links verifica URLs em e-mails e documentos.",
+   "D": "SharePoint Online é colaboração; não tem o bloqueio automático descrito."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-46",
+  "topico": "fundamentos-seguranca",
+  "regra": "X.800 integridade: com conexão (com/sem recuperação, campo seletivo) ou sem conexão (inteira ou campo seletivo). Campos de bloco isolado = sem conexão seletivo.",
+  "certa": "A pista é 'campos selecionados dentro de um único bloco de dados sem conexão': no X.800, isso é integridade sem conexão com campo seletivo.",
+  "erradas": {
+   "A": "Com recuperação é para conexão, protegendo todos os dados com correção.",
+   "B": "Sem recuperação é para conexão, não bloco isolado.",
+   "C": "O enunciado fala de bloco sem conexão.",
+   "E": "Sem conexão sem 'campo seletivo' protege o bloco inteiro, não campos selecionados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-47",
+  "topico": "solucoes-seguranca",
+  "regra": "Hardening: depois de implementar, verifica-se a conformidade com ferramentas que checam a eficácia e alertam desvios.",
+  "certa": "Usar ferramentas para conferir se o hardening foi aplicado com eficácia e alertar sobre comprometimentos é a verificação de conformidade da aplicação do hardening.",
+  "erradas": {
+   "A": "Rollback trata de reverter mudanças, não de verificar eficácia.",
+   "B": "Testar compatibilidade em produção é verificar se nada quebrou.",
+   "D": "Implementar é a etapa anterior à verificação.",
+   "E": "Atualizar o hardening é revisar as configurações ao longo do tempo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-48",
+  "topico": "solucoes-seguranca",
+  "regra": "Tipos de WAF: de rede = hardware local, baixa latência, mais caro; de host = integrado à aplicação; nuvem = serviço, barato.",
+  "certa": "O WAF baseado em rede costuma ser hardware instalado localmente, mais rápido (menor latência) e de custo maior, exatamente como descrito.",
+  "erradas": {
+   "B": "WAF de host é software integrado à aplicação, mais barato, sem hardware.",
+   "C": "'On-premise' não é a categoria usada; o tipo baseado em hardware local é o de rede.",
+   "D": "WAF em nuvem é serviço externo de baixo custo.",
+   "E": "Híbrido não é a classificação que descreve hardware local caro."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-49",
+  "topico": "politica-normas-gsi",
+  "regra": "Classificação corporativa: pública < uso interno < restrita < confidencial. Estratégica, para grupos restritos e com sigilo médio = restrita.",
+  "certa": "Informação estratégica, disponível só a grupos restritos e com confidencialidade média, corresponde ao nível 'restrita'.",
+  "erradas": {
+   "A": "Ultrassecreta é grau de sigilo governamental máximo (LAI).",
+   "B": "Confidencial é o nível mais alto de sigilo corporativo, acima do médio.",
+   "D": "Uso interno vale para todos os colaboradores, não só grupos restritos.",
+   "E": "Pública não tem restrição."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-75",
+  "topico": "gestao-riscos",
+  "regra": "27005: após o TRATAMENTO do risco há o ponto de decisão 'risco residual satisfatório?'; se não, volta-se ao início.",
+  "certa": "No fluxo da 27005, o julgamento sobre o risco residual ser satisfatório ocorre logo após o tratamento do risco, antes da aceitação.",
+  "erradas": {
+   "A": "Após a análise vem a avaliação, não o julgamento do residual.",
+   "B": "A aceitação vem depois do julgamento do residual.",
+   "C": "Após a avaliação, o ponto de decisão é se a avaliação é satisfatória, não o residual.",
+   "E": "Após a identificação vem a análise."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-26",
+  "topico": "continuidade-backup",
+  "regra": "Ransomware: a principal forma de PROTEGER E RESTAURAR os dados é backup adequado, testado e isolado.",
+  "certa": "O enunciado pede proteção e restauração: só um backup adequado e validado permite recuperar os dados cifrados sem pagar o resgate.",
+  "erradas": {
+   "A": "Política ajuda a prevenir, mas não restaura dados.",
+   "B": "Firewall não recupera dados já cifrados.",
+   "C": "Testes de engenharia social conscientizam, mas não restauram dados.",
+   "E": "Monitorar fluxo ajuda a detectar, não a restaurar."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-34",
+  "topico": "fundamentos-seguranca",
+  "regra": "Dados falsos gravados = quebra de integridade; dados corretos apagados = quebra de disponibilidade. Sem vazamento = sem quebra de confidencialidade.",
+  "certa": "O cadastro correto foi removido (os dados certos ficaram indisponíveis) e substituído por dados falsos (perdeu-se a integridade). Nenhum dado foi revelado ao golpista.",
+  "erradas": {
+   "A": "Não houve divulgação de dados: a confidencialidade não foi quebrada.",
+   "B": "Omite a integridade, quebrada pelos dados falsos.",
+   "C": "Omite a disponibilidade, perdida com a remoção do cadastro correto.",
+   "D": "Inclui confidencialidade, que não foi quebrada, e omite integridade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-35",
+  "topico": "ataques-vulnerabilidades",
+  "regra": "Variante nova, sem assinatura = dia zero; assinatura não detecta, use detecção por comportamento/heurística.",
+  "certa": "A variante é inédita, então a base de assinaturas não a conhece (zero day). Ferramentas de análise de comportamento detectam ações anômalas, como o alto uso de CPU.",
+  "erradas": {
+   "A": "Antivírus por assinatura não pega variante inédita.",
+   "C": "Mesmo sendo minerador, assinatura não detecta variante nova.",
+   "D": "Não é ransomware (não há sequestro de dados), e atualizar assinaturas não resolve o inédito.",
+   "E": "Não é ransomware, e chaves de segurança protegem login, não detectam malware."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-36",
+  "topico": "frameworks-seguranca",
+  "regra": "27001 (5.3): a ALTA DIREÇÃO assegura que responsabilidades e autoridades de SI sejam atribuídas e comunicadas.",
+  "certa": "Pela cláusula 5.3 (papéis, responsabilidades e autoridades), essa obrigação é da Alta Direção.",
+  "erradas": {
+   "B": "A ETIR trata incidentes; não atribui papéis de SI.",
+   "C": "Todos devem cumprir, mas a atribuição cabe à Alta Direção.",
+   "D": "O gestor de SI pode receber a tarefa, mas a norma atribui o dever à Alta Direção.",
+   "E": "O responsável por TI não é quem a norma designa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-37",
+  "topico": "gestao-riscos",
+  "regra": "27005, saída da definição do contexto: critérios básicos, escopo e limites, e a organização responsável pela gestão de riscos.",
+  "certa": "A saída da definição do contexto é a especificação dos critérios básicos, do escopo e limites e da organização responsável pelo processo. É a opção E.",
+  "erradas": {
+   "A": "Escopo de levantamento de processos com atividades auto normativas não é a saída da norma.",
+   "B": "Lista de ameaças é saída da identificação de ameaças.",
+   "C": "Lista de ativos e processos é saída da identificação de ativos.",
+   "D": "Lista priorizada de riscos é saída da avaliação de riscos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-38",
+  "topico": "criptografia-certificacao",
+  "regra": "Confidencialidade + integridade em e-mail = chaves assimétricas (S/MIME, PGP): encriptação (sigilo) e assinatura (integridade).",
+  "certa": "Um mecanismo de chaves assimétricas permite cifrar e-mails (confidencialidade) e assiná-los digitalmente (integridade e autenticidade), atendendo aos dois requisitos.",
+  "erradas": {
+   "B": "'XTEA V3' e mensagens autodestrutivas não garantem integridade nem são padrão de e-mail.",
+   "C": "'Verificação LHa-765' não existe, e chaves quânticas não são o mecanismo.",
+   "D": "'Normatização de Heizenberg' não existe; criptografia quântica não se aplica.",
+   "E": "'XTEA V5' não existe, e AES-CBC é cifra, não hash."
+  },
+  "discutivel": false
+ }
+]

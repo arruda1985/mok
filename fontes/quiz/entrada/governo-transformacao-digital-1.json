@@ -1,0 +1,418 @@
+[
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-1",
+  "topico": "transformacao-digital",
+  "regra": "Transformação digital = repensar tecnologia + pessoas + processos (inclui cultura); desconfie de \"apenas\", \"exclusivamente\", \"limita-se\".",
+  "certa": "A transformação digital envolve reimaginar o uso de tecnologia, pessoas e processos para mudar fundamentalmente o desempenho do negócio, indo além da simples automação.",
+  "erradas": {
+   "A": "Reduz a transformação a automatizar processos existentes; isso é digitalização, não transformação.",
+   "B": "Atinge todos os setores (saúde, educação, manufatura), não só empresas de tecnologia.",
+   "D": "Não se limita a redes sociais; é mudança ampla de negócio.",
+   "E": "Mudança de cultura e de processos é parte central, não algo ignorado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-3",
+  "topico": "web-cultura-digital",
+  "regra": "Ted Nelson (anos 1960) cunhou \"hipertexto\"; a WWW é de Tim Berners-Lee (1989).",
+  "certa": "Organização não linear de textos interligados é o hipertexto, termo criado por Ted Nelson nos anos 1960 (Projeto Xanadu).",
+  "erradas": {
+   "A": "Processador de texto é editor de documentos, não organização não linear por links.",
+   "B": "A Internet é a rede física/lógica; não foi termo cunhado por Ted Nelson.",
+   "D": "A World Wide Web foi criada por Tim Berners-Lee, décadas depois.",
+   "E": "Browser é o programa navegador, não o conceito de texto interligado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-4",
+  "topico": "web-cultura-digital",
+  "regra": "Web 3.0 = semântica; Web3 = descentralizada (Gavin Wood); NFT = NÃO fungível (único); metaverso pode ou não usar blockchain.",
+  "certa": "I, II e IV estão corretas. A III é falsa: NFTs são únicos e não intercambiáveis, ao contrário das criptomoedas, que são fungíveis. Logo V – V – F – V.",
+  "erradas": {
+   "A": "Marca a II e a IV como falsas, mas ambas estão corretas.",
+   "C": "Marca a I (Web Semântica) como falsa e a III (NFT intercambiável) como verdadeira; é o inverso.",
+   "D": "Só a III seria verdadeira, mas ela é justamente a falsa.",
+   "E": "Marca I e II como falsas, mas ambas estão corretas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-5",
+  "topico": "iot",
+  "regra": "IoT em 3 níveis: sensores coletam; edge processa localmente; cloud centraliza armazenamento e análise.",
+  "certa": "Coleta de dados físicos = sensores (1); armazenamento e análise centralizados = cloud (3); processamento local = edge (2). Sequência 1 – 3 – 2.",
+  "erradas": {
+   "A": "Troca edge e cloud: centralizar é da nuvem, processar localmente é do edge.",
+   "C": "Coleta física é dos sensores, não do edge.",
+   "D": "Coleta física é dos sensores e processamento local é do edge.",
+   "E": "Atribui a coleta à nuvem; a coleta é feita pelos sensores."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-6",
+  "topico": "iot",
+  "regra": "LoRaWAN = longo alcance, baixo consumo e BAIXA taxa de dados; MQTT = pub/sub leve; CoAP = REST para IoT.",
+  "certa": "RTOS, MQTT e CoAP estão descritos corretamente. A III é falsa: LoRaWAN oferece baixas taxas de dados, não serve para transmissão intensiva. Logo V – V – F – V.",
+  "erradas": {
+   "B": "Marca o CoAP como falso; ele é de fato protocolo RESTful para IoT.",
+   "C": "Marca MQTT como falso e LoRaWAN como verdadeiro; é o inverso.",
+   "D": "RTOS e MQTT estão corretos e LoRaWAN está errado.",
+   "E": "A afirmativa do RTOS está correta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-7",
+  "topico": "iot",
+  "regra": "Treinar modelo em vários dispositivos sem tirar os dados de cada um = Aprendizado Federado.",
+  "certa": "No aprendizado federado, cada dispositivo treina localmente e envia só os parâmetros do modelo; os dados sensíveis ficam no próprio dispositivo.",
+  "erradas": {
+   "B": "\"Aprendizado colaborativo\" não é o nome técnico dessa técnica.",
+   "C": "\"Aprendizado remoto\" não designa treinamento distribuído com dados locais.",
+   "D": "Supervisionado diz respeito a dados rotulados, não à distribuição do treinamento.",
+   "E": "Por reforço é aprendizado por recompensa/punição, sem relação com privacidade distribuída."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-19",
+  "topico": "realidade-estendida",
+  "regra": "RA sobrepõe virtual ao mundo real (câmera, smart glasses); RV é ambiente totalmente imersivo.",
+  "certa": "Só a I está correta: sobrepor modelo virtual ao equipamento real pela câmera do tablet é Realidade Aumentada.",
+  "erradas": {
+   "B": "A II descreve ambiente virtual imersivo, que é RV, não RA.",
+   "C": "Smart glasses sobrepõem informações ao mundo real; são dispositivos de RA, não de RV.",
+   "D": "Inclui a II, que confunde ambiente imersivo (RV) com RA.",
+   "E": "II e III trocam RA e RV."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-21",
+  "topico": "realidade-estendida",
+  "regra": "Renderizar com qualidade máxima só onde o olho foca (fóvea) = Foveated Rendering; gaze tracking só rastreia o olhar.",
+  "certa": "Foveated rendering concentra a renderização na região focada pelo olhar e reduz a qualidade na periferia, economizando processamento.",
+  "erradas": {
+   "B": "Gaze tracking apenas rastreia para onde o usuário olha; é insumo, não a técnica de renderização.",
+   "C": "Ambient occlusion simula sombreamento por luz ambiente, sem relação com o foco do olhar.",
+   "D": "Ray tracing simula o trajeto da luz e aumenta, não reduz, o custo computacional.",
+   "E": "Iluminação global calcula reflexões indiretas de luz; não depende do olhar."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-23",
+  "topico": "governo-digital",
+  "regra": "Lei 14.129/2021: vale para a União (três Poderes, TCU, MPU) e para outros entes que adotarem por ato próprio; assinatura eletrônica e desburocratização constam.",
+  "certa": "As três estão corretas: I reproduz o âmbito de aplicação do art. 2º; II é diretriz (estímulo a assinaturas eletrônicas); III é princípio (desburocratização e serviços digitais acessíveis, inclusive por dispositivos móveis).",
+  "erradas": {
+   "A": "Omite II e III, que também estão corretas.",
+   "B": "Omite I e III, que também estão corretas.",
+   "C": "Omite a III, que também está correta.",
+   "D": "Omite a II, que também está correta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-24",
+  "topico": "governo-digital",
+  "regra": "OCDE Going Digital (Brasil), pela banca: jovens programadoras = liderança; SIM M2M = atraso e mudança rápida.",
+  "certa": "Segundo a banca, o número de jovens programadoras é indicador em que o Brasil lidera, e os cartões SIM M2M por 100 habitantes aparecem como indicador de atraso e de mudança rápida. Logo I e III.",
+  "erradas": {
+   "A": "Omite a III, que a banca considerou correta.",
+   "B": "A II é falsa: SIM M2M não é indicador de liderança, e sim de atraso.",
+   "C": "Inclui a II, que classifica SIM M2M como liderança.",
+   "E": "Inclui a II, que é falsa."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-25",
+  "topico": "governo-digital",
+  "regra": "GTMI: CGSI = sistemas centrais; PSDI = serviços online; DCEI = engajamento com dados ABERTOS; GTEI = habilitadores (leis, estratégia, habilidades).",
+  "certa": "CGSI, PSDI e GTEI estão descritos corretamente. A III é falsa: o DCEI mede engajamento digital do cidadão com base em dados abertos e plataformas de participação, não em \"dados fechados\". Logo V – V – F – V.",
+  "erradas": {
+   "B": "Marca o GTEI como falso, mas sua descrição está correta.",
+   "C": "Marca PSDI como falso e DCEI como verdadeiro; é o inverso.",
+   "D": "CGSI e PSDI estão corretos e DCEI está errado.",
+   "E": "A descrição do CGSI está correta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-36",
+  "topico": "governo-digital",
+  "regra": "Autenticação mútua sistema-a-sistema com o SIAFI Web = certificado digital de equipamento (servidor) tipo A1.",
+  "certa": "Quem se autentica é o sistema cliente (uma máquina), então ele precisa de certificado digital de equipamento A1, não de pessoa física ou jurídica.",
+  "erradas": {
+   "A": "\"cac digital A3\" não é tipo de certificado ICP-Brasil para autenticar sistema.",
+   "B": "e-CNPJ identifica pessoa jurídica, não o equipamento/sistema cliente.",
+   "C": "e-CPF identifica pessoa física; e \"S4\" é tipo de sigilo, não de autenticação.",
+   "D": "\"e-PF T2\" não existe; T é tipo de carimbo do tempo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-37",
+  "topico": "governo-digital",
+  "regra": "ePING: adotar preferencialmente padrões abertos; usa taxonomias/ontologias; dados são públicos por regra, sigilo é exceção.",
+  "certa": "A ePING determina a adoção preferencial de padrões abertos nas especificações técnicas; padrões proprietários só transitoriamente.",
+  "erradas": {
+   "A": "Inverte a regra: publicidade é a regra e o sigilo, exceção.",
+   "B": "A ePING prioriza software livre e padrões abertos, não proprietário.",
+   "C": "A ePING recomenda taxonomias e ontologias para facilitar o cruzamento de dados.",
+   "E": "Os padrões visam permitir evolução e interoperabilidade, não inibir alterações."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-38",
+  "topico": "governo-digital",
+  "regra": "eMAG: nada automático sem controle do usuário (animação, atualização, nova janela); conteúdo antes do menu; usar âncoras para blocos.",
+  "certa": "O eMAG recomenda não disparar rolagens, movimentos ou animações automaticamente sem que o usuário possa controlá-los.",
+  "erradas": {
+   "A": "O eMAG recomenda o bloco de conteúdo antes do menu no código.",
+   "C": "Atualização automática periódica deve ser evitada.",
+   "D": "O eMAG recomenda âncoras que levem direto aos blocos de conteúdo.",
+   "E": "Abrir novas janelas sem solicitação do usuário deve ser evitado."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-40",
+  "topico": "governo-digital",
+  "regra": "Finalidade do SISP: assegurar ao governo federal suporte de informação adequado, dinâmico, confiável e eficaz.",
+  "certa": "O Decreto 7.579/2011 lista como finalidade do SISP assegurar ao governo federal suporte de informação adequado, dinâmico, confiável e eficaz.",
+  "erradas": {
+   "B": "O SISP promove, não inibe, a melhoria dos mecanismos de gestão de TI.",
+   "C": "Formar alunos de escolas federais não é finalidade do SISP; ele capacita servidores de TI.",
+   "D": "O decreto fala em uso racional dos recursos, não em uso indistinto.",
+   "E": "O SISP facilita, não estorva, o acesso às informações disponíveis."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-53",
+  "topico": "smart-cities",
+  "regra": "Gêmeo digital geoespacial: simula e otimiza em tempo real, exige dados sempre atualizados e apoia (não substitui) decisão humana.",
+  "certa": "I e IV são verdadeiras (mobilidade em tempo real; simulação de eventos extremos). II é falsa (exige atualização frequente) e III é falsa (não elimina a decisão humana). Logo V – F – F – V.",
+  "erradas": {
+   "B": "Marca a III como verdadeira e a IV como falsa; é o inverso.",
+   "C": "Inverte: I é verdadeira, II e III são falsas.",
+   "D": "Marca a I como falsa e a II como verdadeira; gêmeo digital depende de dados atualizados.",
+   "E": "A I é verdadeira: o gêmeo digital ajusta a mobilidade em tempo real."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-27",
+  "topico": "governo-digital",
+  "regra": "SIAFI = execução orçamentária, financeira e patrimonial da União; Tesouro Direto = compra/venda de títulos públicos por pessoa física.",
+  "certa": "O SIAFI registra e controla a execução orçamentária, financeira e patrimonial do governo federal; o Tesouro Direto permite a pessoas físicas comprar e vender títulos públicos federais.",
+  "erradas": {
+   "A": "Inverte as funções do SIAFI e do Tesouro Direto.",
+   "B": "Nenhum dos dois é exclusivo de operações internacionais.",
+   "D": "Tesouro Direto não é subsistema do SIAFI nem gere dívidas de estados e municípios.",
+   "E": "Não são plataformas de e-commerce de produtos financeiros."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-28",
+  "topico": "governo-digital",
+  "regra": "ePING: padrões abertos preferenciais; proprietários só de forma transitória ou sem alternativa aberta.",
+  "certa": "A ePING prefere padrões abertos, admitindo padrões proprietários de forma transitória ou quando não houver opção aberta, com migração planejada.",
+  "erradas": {
+   "A": "A ePING prioriza software livre, mas não proíbe software proprietário.",
+   "B": "Proprietários são tolerados transitoriamente, com previsão de migração para padrões abertos.",
+   "C": "A ePING exige proteção de dados pessoais, não proíbe sua coleta.",
+   "E": "Interoperabilidade se faz com padrões comuns, não com uma tecnologia única."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-29",
+  "topico": "governo-digital",
+  "regra": "eMAG: PDF precisa de alternativa em HTML ou ODF, e o link deve informar extensão e tamanho do arquivo.",
+  "certa": "O eMAG recomenda que arquivos em PDF tenham versão alternativa em HTML ou ODF e que o texto do link indique a extensão e o tamanho do arquivo.",
+  "erradas": {
+   "A": "PDF exclusivo é justamente o que o eMAG pede para complementar com alternativa acessível.",
+   "B": "Não se exige somente HTML; ODF também é aceito.",
+   "C": "PDF não é considerado universalmente acessível; precisa de alternativa.",
+   "E": "Descrição detalhada não substitui formato acessível."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-operacao-infraestrutura-30",
+  "topico": "governo-digital",
+  "regra": "SISP abrange administração direta, autárquica e fundacional (não só direta); finalidade de suporte de informação; Órgão Central normatiza e planeja.",
+  "certa": "I é falsa (\"exclusivamente direta\" exclui autarquias e fundações, que também integram o SISP). II e III são verdadeiras. Logo F – V – V.",
+  "erradas": {
+   "A": "A III é verdadeira: cabe ao Órgão Central orientar planejamento, coordenação e normalização.",
+   "C": "A I é falsa e a II e III são verdadeiras.",
+   "D": "Marca a I como verdadeira e a III como falsa; é o inverso.",
+   "E": "A II é verdadeira: é finalidade do SISP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-17",
+  "topico": "governo-digital",
+  "regra": "eMAG: separar links adjacentes por mais que espaços; não usar tabelas para layout, piscantes, só cor ou pop-ups.",
+  "certa": "O eMAG recomenda separar links adjacentes por algo além de simples espaços, para que não fiquem confusos para leitores de tela e usuários.",
+  "erradas": {
+   "B": "Tabelas devem ser usadas só para dados tabulares, não para diagramação.",
+   "C": "Efeitos piscantes ou cintilantes devem ser evitados (risco de crises e distração).",
+   "D": "A cor não pode ser a única forma de transmitir informação.",
+   "E": "Pop-ups devem ser evitados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-27",
+  "topico": "governo-digital",
+  "regra": "5 estrelas: 1 = qualquer formato com licença aberta; 2 = estruturado; 3 = estruturado e não proprietário (CSV); 4 = URI/RDF; 5 = linkado.",
+  "certa": "Três estrelas indicam dados estruturados em formato não proprietário (ex.: CSV em vez de Excel).",
+  "erradas": {
+   "A": "Não estruturado e proprietário corresponde a 1 estrela.",
+   "C": "Estruturado em formato proprietário é 2 estrelas.",
+   "D": "HTML e XML não são proprietários, e a classificação não usa \"semiestruturado proprietário\".",
+   "E": "RDF e SPARQL são de 4/5 estrelas e são dados estruturados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-63",
+  "topico": "governo-digital",
+  "regra": "ePING, dimensão semântica: ontologias e modelagem de dados; a privacidade tratada no item III está distorcida.",
+  "certa": "I (ontologias e vocabulários controlados) e II (padrões de modelagem de dados) descrevem corretamente a dimensão semântica da ePING.",
+  "erradas": {
+   "A": "Omite a II, que também está correta.",
+   "B": "Omite a I, que também está correta.",
+   "C": "A III é incorreta: mistura Open Data com \"total privacidade\" dos dados disponibilizados.",
+   "E": "Inclui a III, que está incorreta, e omite a II."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-54",
+  "topico": "iot",
+  "regra": "Broker MQTT gerenciado do Azure para IoT = Azure IoT MQ (componente do Azure IoT Operations).",
+  "certa": "O Azure IoT MQ implementa um broker MQTT como base da camada de mensagens em cenários IoT híbridos e multinuvem.",
+  "erradas": {
+   "A": "\"Azure MQTT Broker\" não é o nome do serviço.",
+   "B": "Azure IoT Edge executa cargas na borda; não é o serviço de broker MQTT citado.",
+   "C": "\"Azure IoT Broker\" não existe como serviço.",
+   "D": "Mosquitto é broker open source da Eclipse, não serviço do Azure."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-67",
+  "topico": "transformacao-digital",
+  "regra": "Mudança organizacional: urgência dá objetivos claros; comunicação gera boa vontade; patrocinadores dão liderança; empoderamento prepara participantes.",
+  "certa": "Senso de urgência deixa os objetivos claros e relevantes (1); comunicação gera boa vontade (2); gestão de patrocinadores garante liderança comprometida (3); empoderamento prepara os participantes (4).",
+  "erradas": {
+   "A": "Liga comunicação a objetivos e patrocinadores à boa vontade; associações trocadas.",
+   "B": "Troca comunicação e patrocinadores: liderança vem dos patrocinadores.",
+   "C": "Troca tudo: urgência não gera boa vontade, nem empoderamento gera liderança.",
+   "D": "Acerta urgência e patrocinadores, mas troca comunicação (boa vontade) com empoderamento (participantes preparados)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-47",
+  "topico": "smart-cities",
+  "regra": "IoT em cidades: traz benefício (mobilidade em tempo real) e desafio (segurança); desconfie de \"total\", \"sem riscos\", \"impede\".",
+  "certa": "A alternativa equilibra desafio e benefício: a interconexão aumenta o risco de ataques, mas dados de transporte em tempo real melhoram a mobilidade.",
+  "erradas": {
+   "B": "Afirma não haver riscos significativos de segurança, o que é falso.",
+   "C": "Falta de interoperabilidade dificulta, mas não impede, o compartilhamento de dados.",
+   "D": "IoT não elimina a infraestrutura de conectividade; ela depende dela.",
+   "E": "O volume de dados não limita significativamente a informação em tempo real; o texto não sustenta isso."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-70",
+  "topico": "iot",
+  "regra": "Estado do dispositivo muda com o contexto (ligado/desligado, em movimento) = característica IoT de mudanças dinâmicas.",
+  "certa": "Os estados dos sensores mudam conforme o veículo circula; gerenciar essa mudança de contexto é a característica de \"mudanças dinâmicas\" da IoT.",
+  "erradas": {
+   "A": "Segurança trata de proteger dados e dispositivos, não de mudanças de estado.",
+   "B": "Interconectividade é a capacidade de qualquer coisa se ligar à infraestrutura global.",
+   "C": "Heterogeneidade refere-se a dispositivos de plataformas e redes diferentes.",
+   "E": "Conectividade é o acesso à rede e compatibilidade, não a mudança de contexto."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-56",
+  "topico": "governo-digital",
+  "regra": "eMAG: 1) padrões W3C; 2) diretrizes (WCAG é o documento, WAI é a iniciativa); 3) avaliar com validadores automáticos E manual.",
+  "certa": "I está correta. II é falsa: a WAI é a iniciativa do W3C e o WCAG é a principal documentação (estão invertidos). III é falsa: recomenda-se usar validadores automáticos. Logo V – F – F.",
+  "erradas": {
+   "A": "Marca a II como verdadeira, mas ela inverte WAI e WCAG.",
+   "C": "Marca a III como verdadeira, mas o eMAG recomenda validadores automáticos.",
+   "D": "A I está correta e II e III estão erradas.",
+   "E": "A I está correta e a II, errada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-26",
+  "topico": "web-cultura-digital",
+  "regra": "Google: \"-termo\" exclui o termo; \"filetype:pdf\" restringe ao tipo de arquivo; \"site:\" é que limita o site.",
+  "certa": "A busca traz arquivos PDF com \"embrapa\" e exclui os que contêm \"estatuto\" (sinal de menos).",
+  "erradas": {
+   "A": "O sinal \"-\" exclui \"estatuto\", não o torna obrigatório.",
+   "C": "Não há operador site:, e \"-estatuto\" exclui a palavra.",
+   "D": "filetype restringe ao tipo PDF; não converte arquivos nem dá ênfase.",
+   "E": "Não há operador site: e filetype não converte arquivos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-17",
+  "topico": "governo-digital",
+  "regra": "Fonte oficial, formato padrão e licença CC-BY = dado aberto; atualização trimestral com último arquivo em 10/2024 = desatualizado em 07/2025.",
+  "certa": "Os dados são abertos (fonte oficial, CSV/PDF, licença Creative Commons) e estão desatualizados (trimestral, último arquivo em out/2024, processado em jul/2025). O PDF pode exigir pré-processamento para análise.",
+  "erradas": {
+   "A": "Há licença aberta e acesso livre; não é dado restrito.",
+   "B": "A banca não aceitou; a ideia central de livre acesso com necessidade de pré-processamento ficou com a E.",
+   "C": "Não estão atualizados: a última carga é de out/2024, com periodicidade trimestral.",
+   "D": "Licença CC-BY permite compartilhamento; não é dado restrito."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-19",
+  "topico": "governo-digital",
+  "regra": "OKF, 3 normas: disponibilidade e acesso; reuso e redistribuição; participação universal (sem exigir identificação nem discriminar).",
+  "certa": "As duas primeiras descrevem normas da OKF. A terceira é falsa: a norma é \"participação universal\", que dispensa identificação de usuários. Logo V – V – F.",
+  "erradas": {
+   "A": "Marca o reuso como falso e o \"uso ético e seguro\" como verdadeiro; é o inverso.",
+   "B": "Disponibilidade e acesso é norma verdadeira; e a terceira, com identificação, é falsa.",
+   "C": "Reuso e redistribuição também é norma da OKF.",
+   "D": "As duas primeiras são verdadeiras e a terceira é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-22",
+  "topico": "web-cultura-digital",
+  "regra": "CGI.br é multissetorial (governo, empresas, sociedade civil), NÃO é agência reguladora; Decreto 4.829/2003 cria/organiza o CGI.br.",
+  "certa": "III e IV estão corretas: o CGI.br reúne governo, setor empresarial, terceiro setor e academia e promove a participação da sociedade nas decisões sobre a rede.",
+  "erradas": {
+   "A": "I e II são falsas: CGI.br não é autoridade reguladora, e o decreto não trata de proteção de dados.",
+   "C": "Inclui I e II, ambas falsas.",
+   "D": "Inclui a II: o Decreto 4.829/2003 dispõe sobre o CGI.br, não sobre dados pessoais.",
+   "E": "I e II são falsas."
+  },
+  "discutivel": false
+ }
+]

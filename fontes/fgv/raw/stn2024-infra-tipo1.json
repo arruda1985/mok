@@ -1,0 +1,1892 @@
+[
+ {
+  "numero": 1,
+  "secao": null,
+  "enunciado": "Um dos objetivos da segurança da informação é garantir a integridade da informação; isso significa que a informação deve",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "manter o seu valor original e não pode permitir que a informação tenha sua representação corrompida."
+   },
+   {
+    "letra": "B",
+    "texto": "ser acessada apenas por usuários previamente autorizados e que necessitam dela para desempenharem suas funções."
+   },
+   {
+    "letra": "C",
+    "texto": "ter sua origem comprovada, garantido a identificação do emissor ou do gerador da informação."
+   },
+   {
+    "letra": "D",
+    "texto": "estar de acordo com a legislação em vigor, em atendimento às normas a que a organização está submetida."
+   },
+   {
+    "letra": "E",
+    "texto": "estar disponível para ser utilizada pelos processos organizacionais para atender aos objetivos corporativos."
+   }
+  ]
+ },
+ {
+  "numero": 2,
+  "secao": null,
+  "enunciado": "A norma complementar nº 04/IN01/DSIC/GSIPR descreve uma abordagem sistemática do processo de gestão de riscos de segurança da informação e comunicações, com o objetivo de manter os riscos em níveis aceitáveis. De acordo com essa sistemática, a etapa Aceitação do Risco consiste em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "identificar os riscos considerando as ameaças e as vulnerabilidades associadas aos ativos de informação para, em seguida, serem avaliados e priorizados."
+   },
+   {
+    "letra": "B",
+    "texto": "determinar as formas de tratamento dos riscos, considerando as opções de reduzir, evitar, transferir ou reter o risco observando a relação custo/benefício."
+   },
+   {
+    "letra": "C",
+    "texto": "executar as ações de segurança da informação incluídas no plano de tratamento dos riscos aprovado observando as restrições organizacionais, técnicas e estruturais."
+   },
+   {
+    "letra": "D",
+    "texto": "detectar possíveis falhas nos resultados, monitorar os riscos, as ações de proteção e verificar a eficácia do processo de gestão de riscos."
+   },
+   {
+    "letra": "E",
+    "texto": "verificar os resultados do processo de gestão de riscos executado, considerando o plano de tratamento dos riscos e submetendo-os a nova avaliação se necessário."
+   }
+  ]
+ },
+ {
+  "numero": 3,
+  "secao": null,
+  "enunciado": "Segundo a norma complementar nº 04/IN01/DSIC/GSIPR, convém que o processo de Gestão de Riscos de Segurança da Informação e Comunicações",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "compreenda medidas que vão além da proteção dos ativos de informação, tais como processo disciplinar e desenvolvimento terceirizado."
+   },
+   {
+    "letra": "B",
+    "texto": "esteja alinhado ao planejamento estratégico da organização e, também, com o processo maior de gestão de riscos corporativos, se esse existir."
+   },
+   {
+    "letra": "C",
+    "texto": "busque identificar as necessidades da sociedade em relação aos requisitos de privacidade de dados, bem como criar uma política pública de comunicação eficaz."
+   },
+   {
+    "letra": "D",
+    "texto": "considere, prioritariamente, os processos e a estrutura do órgão ou entidade da administração pública federal em detrimento dos objetivos estratégicos e dos requisitos legais."
+   },
+   {
+    "letra": "E",
+    "texto": "seja esporádico e aplicado quando a entidade pública precisar de subsídios para dar suporte à implementação de medidas de proteção dos perímetros de segurança física."
+   }
+  ]
+ },
+ {
+  "numero": 4,
+  "secao": null,
+  "enunciado": "A norma complementar nº 03/IN01/DSIC/GSIPR recomenda instituir o gestor de segurança da informação e comunicações do órgão ou entidade da administração pública federal com a responsabilidade de",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "assessorar na implementação das ações de segurança da informação e comunicações."
+   },
+   {
+    "letra": "B",
+    "texto": "constituir grupos de trabalho para tratar de temas e propor soluções específicas sobre segurança da informação."
+   },
+   {
+    "letra": "C",
+    "texto": "acompanhar as investigações e as avaliações dos danos decorrentes de quebras de segurança."
+   },
+   {
+    "letra": "D",
+    "texto": "propor políticas relativas à dados abertos para orientar órgãos ou entidades descobertas pelas legislações vigentes."
+   },
+   {
+    "letra": "E",
+    "texto": "promover uma cultura de inovação centrada na adoção de tecnologias gratuitas e de código-fonte aberto."
+   }
+  ]
+ },
+ {
+  "numero": 5,
+  "secao": null,
+  "enunciado": "Para a institucionalização da Política de Segurança da Informação e Comunicações (POSIC) nos órgãos e entidades da Administração Pública Federal, de acordo com a Norma Complementar nº 03/IN01/DSIC/GSIPR, recomenda-se",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "implementá-la por meio da formalização e da aprovação, por parte de servidores, contratados e prestadores de serviço, de modo a demonstrar comprometimento."
+   },
+   {
+    "letra": "B",
+    "texto": "que todos os instrumentos normativos gerados a partir da POSIC sejam revisados sempre que se fizer necessário, não excedendo o período máximo de seis meses."
+   },
+   {
+    "letra": "C",
+    "texto": "divulgá-la exclusivamente aos contratados e terceirizados que habitualmente trabalham em órgãos da administração pública federal."
+   },
+   {
+    "letra": "D",
+    "texto": "promover a cultura de segurança da informação e comunicações por meio de atividades de sensibilização, conscientização, capacitação e especialização."
+   },
+   {
+    "letra": "E",
+    "texto": "manter o caráter orientativo em detrimento do punitivo, sem estabelecer termos de responsabilidade para os casos de violação da POSIC ou de quebra de segurança."
+   }
+  ]
+ },
+ {
+  "numero": 6,
+  "secao": null,
+  "enunciado": "Pedro é administrador de TI e precisa fazer uma cópia de segurança de todos os dados de um sistema, independentemente de os dados terem sidos modificados ou não. Essa cópia de segurança será armazenada em fita magnética no datacenter da empresa para garantir que os dados possam ser recuperados em caso de falha do sistema. O tipo de backup que Pedro deve fazer é o",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "diferencial."
+   },
+   {
+    "letra": "B",
+    "texto": "híbrido."
+   },
+   {
+    "letra": "C",
+    "texto": "incremental."
+   },
+   {
+    "letra": "D",
+    "texto": "off-site."
+   },
+   {
+    "letra": "E",
+    "texto": "referencial."
+   }
+  ]
+ },
+ {
+  "numero": 7,
+  "secao": null,
+  "enunciado": "RPO (Recovery Point Object) é uma métrica essencial na definição de planos de contingência e recuperação de desastre para evitar prejuízos e assegurar a continuidade dos negócios. Essa métrica tem relação direta com a frequência com que são feitas as cópias de segurança. Uma empresa que implementa a política de realizar backup diariamente às 2:00 a.m. assumiu um RPO de",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2 horas."
+   },
+   {
+    "letra": "B",
+    "texto": "14 horas."
+   },
+   {
+    "letra": "C",
+    "texto": "18 horas."
+   },
+   {
+    "letra": "D",
+    "texto": "22 horas."
+   },
+   {
+    "letra": "E",
+    "texto": "24 horas."
+   }
+  ]
+ },
+ {
+  "numero": 8,
+  "secao": null,
+  "enunciado": "Uma organização pretende utilizar a técnica NAT (Network Address Translation) em sua rede privada corporativa de modo que, dentro da empresa, todo computador tenha um endereço IP exclusivo usado para roteamento do tráfego interno. O intervalo reservado para redes privadas que permite atribuir a maior quantidade de endereços IP é",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "127.1.8.0 - 127.1.11.255/22"
+   },
+   {
+    "letra": "B",
+    "texto": "172.16.0.0 - 172.31.255.255/12"
+   },
+   {
+    "letra": "C",
+    "texto": "192.168.0.0 - 192.168.255.255/16"
+   },
+   {
+    "letra": "D",
+    "texto": "10.0.0.0 - 10.255.255.255/8"
+   },
+   {
+    "letra": "E",
+    "texto": "194.24.16.0 - 194.24.31.255/20"
+   }
+  ]
+ },
+ {
+  "numero": 9,
+  "secao": null,
+  "enunciado": "O gerenciamento de incidentes de segurança em redes de computadores realizado pelas Equipes de Tratamento e Resposta a Incidentes de Segurança em Redes Computacionais (ETIR) dos órgãos e entidades da administração pública federal é disciplinado pela norma complementar 08/IN01/DSIC/GSIPR. De acordo com essa norma, além do serviço de tratamento de incidentes, a ETIR poderá oferecer à sua comunidade o serviço de",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "tratamento de vulnerabilidades em hardware ou software."
+   },
+   {
+    "letra": "B",
+    "texto": "automação e otimização de processos de negócio."
+   },
+   {
+    "letra": "C",
+    "texto": "outsourcing de profissionais e equipamentos de TI."
+   },
+   {
+    "letra": "D",
+    "texto": "desenvolvimento de software de qualquer natureza."
+   },
+   {
+    "letra": "E",
+    "texto": "administração de sistemas e de banco de dados."
+   }
+  ]
+ },
+ {
+  "numero": 10,
+  "secao": null,
+  "enunciado": "SSDs externos são meios de armazenamento comumente utilizados por organizações para guardar dados com segurança. Sobre esse meio de armazenamento, é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "precisa permanecer ligado à energia elétrica por mais de 48 horas para preservar as informações."
+   },
+   {
+    "letra": "B",
+    "texto": "realiza a leitura das informações por meio de um feixe laser de alta precisão."
+   },
+   {
+    "letra": "C",
+    "texto": "usa conjuntos de circuitos integrados para armazenar dados por meio de memória flash."
+   },
+   {
+    "letra": "D",
+    "texto": "possui partes móveis que precisam se movimentar para ler ou gravar informações."
+   },
+   {
+    "letra": "E",
+    "texto": "faz armazenamento por meio magnético e permite grande densidade de informação."
+   }
+  ]
+ },
+ {
+  "numero": 11,
+  "secao": null,
+  "enunciado": "No contexto da segurança da informação, spoofing é uma prática cibernética, usada por hackers, que consiste em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "falsificar informações ou identidades, geralmente com intenções fraudulentas, enganosas ou maliciosas."
+   },
+   {
+    "letra": "B",
+    "texto": "penetrar um computador explorando portas de expansão de alta velocidade que permitem acesso direto à memória."
+   },
+   {
+    "letra": "C",
+    "texto": "sequestrar dados digitais usando criptografia e posteriormente cobrar um resgate para restabelecer o acesso a esses ativos."
+   },
+   {
+    "letra": "D",
+    "texto": "infectar o computador da vítima com código malicioso para poder controlá-lo remotamente."
+   },
+   {
+    "letra": "E",
+    "texto": "interceptar dados capturando o tráfego de rede e ler conteúdo dos pacotes que não estão criptografados."
+   }
+  ]
+ },
+ {
+  "numero": 12,
+  "secao": null,
+  "enunciado": "Um cibercriminoso toma o controle de vários servidores pela Internet, instruindo-os a enviar requisições para um servidor web alvo de modo a exaurir seus recursos computacionais até que esse servidor web não possa fornecer seus serviços. Esse servidor web foi alvo de um ataque",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "adware."
+   },
+   {
+    "letra": "B",
+    "texto": "cavalo de Tróia."
+   },
+   {
+    "letra": "C",
+    "texto": "ddos."
+   },
+   {
+    "letra": "D",
+    "texto": "keylogger."
+   },
+   {
+    "letra": "E",
+    "texto": "worm."
+   }
+  ]
+ },
+ {
+  "numero": 13,
+  "secao": null,
+  "enunciado": "DNS (Domain Name System) é um sistema de nomes de domínios importante para o funcionamento correto da Internet. A respeito do DNS, assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Utiliza o protocolo TCP para converter nomes em texto ASCII para endereços de rede IP."
+   },
+   {
+    "letra": "B",
+    "texto": "Define um esquema de nomenclatura hierárquico de atribuição de nomes que não podem exceder 255 caracteres."
+   },
+   {
+    "letra": "C",
+    "texto": "Implementa um sistema de bancos de dados centralizado que gerencia os conflitos de nomes de máquinas na Internet."
+   },
+   {
+    "letra": "D",
+    "texto": "Define um espaço de nomes dividido em zonas superpostas que faz distinção entre letras maiúsculas e minúsculas."
+   },
+   {
+    "letra": "E",
+    "texto": "Mapeia um nome simbólico exclusivo aos números de série das placas de rede da máquina conectada."
+   }
+  ]
+ },
+ {
+  "numero": 14,
+  "secao": null,
+  "enunciado": "Técnicas de criptografia são amplamente utilizadas para garantir o sigilo e a autenticidade da informação. Em criptografia, DES e RC4 são, respectivamente, exemplos de",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cifra assimétrica e cifra simétrica."
+   },
+   {
+    "letra": "B",
+    "texto": "cifra de bloco e cifra de fluxo."
+   },
+   {
+    "letra": "C",
+    "texto": "cifra simétrica e cifra assimétrica."
+   },
+   {
+    "letra": "D",
+    "texto": "cifra de fluxo e função hash."
+   },
+   {
+    "letra": "E",
+    "texto": "função hash e cifra de bloco."
+   }
+  ]
+ },
+ {
+  "numero": 15,
+  "secao": null,
+  "enunciado": "O iptables é um firewall de filtragem de pacotes amplamente utilizado pelas organizações para se protegerem contra ameaças de segurança na rede. Por meio do firewall local iptables de um servidor, é possível bloquear serviços de administração, como o SSH, que utiliza a porta 22. Para impedir que qualquer endereço IP obtenha acesso ao serviço SSH desse servidor, pode ser utilizada a seguinte regra:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "iptables -A INPUT -p icmp -s 0.0.0.22 -j REJECT"
+   },
+   {
+    "letra": "B",
+    "texto": "iptables -D OUTPUT --port ssh -j ACCEPT"
+   },
+   {
+    "letra": "C",
+    "texto": "iptables -A INPUT -i eth0 -s 192.168.0.0/22 -j ACCEPT"
+   },
+   {
+    "letra": "D",
+    "texto": "iptables -I INPUT -p tcp --dport 22 -j DROP"
+   },
+   {
+    "letra": "E",
+    "texto": "iptables -X OUTPUT --destination-port 22 -j DROP"
+   }
+  ]
+ },
+ {
+  "numero": 16,
+  "secao": null,
+  "enunciado": "A Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil) é uma cadeia hierárquica de confiança que viabiliza a emissão de assinatura eletrônica qualificada à sociedade, tanto para o cidadão quanto para as empresas. Uma Autoridade de Registro (AR) é um ente da ICP-Brasil responsável",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pela interface entre o solicitante da emissão ou revogação de certificados digitais e a autoridade certificadora."
+   },
+   {
+    "letra": "B",
+    "texto": "por fornecer o carimbo do tempo e associá-lo a uma assinatura digital."
+   },
+   {
+    "letra": "C",
+    "texto": "por garantir que a identificação biométrica do requerente de um certificado digital possua característica perene e unívoca."
+   },
+   {
+    "letra": "D",
+    "texto": "por verificar se o titular do certificado possui a chave privada que corresponde à chave pública que faz parte do certificado."
+   },
+   {
+    "letra": "E",
+    "texto": "por emitir a lista de certificados revogados e de fiscalizar e auditar as autoridades certificadoras."
+   }
+  ]
+ },
+ {
+  "numero": 17,
+  "secao": null,
+  "enunciado": "O processo de mapeamento de ameaças e aplicação de configurações de segurança de modo a tornar sistemas e infraestruturas de TI mais resistentes a ataques é denominado",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "botnet."
+   },
+   {
+    "letra": "B",
+    "texto": "hardening."
+   },
+   {
+    "letra": "C",
+    "texto": "hashing."
+   },
+   {
+    "letra": "D",
+    "texto": "honeypots."
+   },
+   {
+    "letra": "E",
+    "texto": "wipe."
+   }
+  ]
+ },
+ {
+  "numero": 18,
+  "secao": null,
+  "enunciado": "A norma NBR ISO/IEC 27001:2022 descreve uma categorização dos controles de proteção segundo padrões de segurança da informação. De acordo com essa norma, é considerado um controle tecnológico",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o trabalho remoto."
+   },
+   {
+    "letra": "B",
+    "texto": "a segurança de redes."
+   },
+   {
+    "letra": "C",
+    "texto": "a devolução de ativos."
+   },
+   {
+    "letra": "D",
+    "texto": "a rotulagem de informações."
+   },
+   {
+    "letra": "E",
+    "texto": "o perímetro de segurança física."
+   }
+  ]
+ },
+ {
+  "numero": 19,
+  "secao": null,
+  "enunciado": "O SMTP (Simple Mail Transfer Protocol) é o protocolo padrão de transferência de mensagens de correio eletrônico por meio da Internet. De acordo com esse protocolo, o handshake inicial com o servidor SMTP após estabelecer a conexão é realizado por meio do comando",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "BEGIN."
+   },
+   {
+    "letra": "B",
+    "texto": "DATA."
+   },
+   {
+    "letra": "C",
+    "texto": "HELO."
+   },
+   {
+    "letra": "D",
+    "texto": "MAIL."
+   },
+   {
+    "letra": "E",
+    "texto": "RCPT."
+   }
+  ]
+ },
+ {
+  "numero": 20,
+  "secao": null,
+  "enunciado": "Conforme a norma complementar nº 14/IN01/DSIC/GSIPR, nos órgãos e entidades da administração pública federal é vedado o tratamento em ambiente de computação em nuvem de",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "dados abertos do poder público sobre recursos, responsabilidade e informações de interesse da sociedade."
+   },
+   {
+    "letra": "B",
+    "texto": "informação sem restrição de acesso que fundamentam tomadas de decisão no poder público."
+   },
+   {
+    "letra": "C",
+    "texto": "informação pessoal relativa à intimidade, vida privada, honra e imagem."
+   },
+   {
+    "letra": "D",
+    "texto": "documentos preparatórios que fundamentam atos administrativos sem originar informação sigilosa."
+   },
+   {
+    "letra": "E",
+    "texto": "informação classificada conforme previsto em legislação vigente."
+   }
+  ]
+ },
+ {
+  "numero": 21,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "No contexto da norma ISO/IEC 20000:2018 para a gestão de serviços de Tecnologia da Informação, assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A ISO/IEC 20000:2018 substitui a norma ISO/IEC 27001, unificando a gestão de serviços de TI e segurança da informação em um único padrão."
+   },
+   {
+    "letra": "B",
+    "texto": "A ISO/IEC 20000-1 é a parte da norma que descreve as melhores práticas para a gestão de serviços, enquanto a ISO/IEC 20000-2 foca exclusivamente nos requisitos técnicos para sistemas de TI."
+   },
+   {
+    "letra": "C",
+    "texto": "A ISO/IEC 20000:2018 é dividida em duas partes, onde a ISO/IEC 20000-1 descreve os requisitos para desenvolver e implementar um sistema de Gestão de TI e a ISO/IEC 20000-2 descreve as melhores práticas para a gestão de serviços."
+   },
+   {
+    "letra": "D",
+    "texto": "Antes de ser atualizada para a ISO/IEC 20000:2018, esta norma era conhecida como ISO/IEC 31000, focando principalmente em riscos de gestão de TI."
+   },
+   {
+    "letra": "E",
+    "texto": "A ISO/IEC 20000:2018 é uma norma que se aplica apenas às organizações de TI que operam dentro da União Europeia, dada a sua origem como BS 15000."
+   }
+  ]
+ },
+ {
+  "numero": 22,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "O ITIL 4 apresenta uma abordagem integrada e holística para a gestão de serviços, combinando práticas modernas com tradicionais. Ele destaca componentes cruciais como 'Organizações e Pessoas', 'Informações e Tecnologia', 'Parceiros e Fornecedores', além de 'Fluxos de Valor e Processos'.\nAssinale o modelo que incorpora esses componentes.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Ciclo de Vida do Serviço."
+   },
+   {
+    "letra": "B",
+    "texto": "Sistema de Valor de Serviço."
+   },
+   {
+    "letra": "C",
+    "texto": "Práticas de Gestão do ITIL."
+   },
+   {
+    "letra": "D",
+    "texto": "Quatro Dimensões da Gestão de Serviços."
+   },
+   {
+    "letra": "E",
+    "texto": "Princípios Orientadores do ITIL."
+   }
+  ]
+ },
+ {
+  "numero": 23,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "Durante a fase de planejamento para uma atualização significativa da infraestrutura de TI, a empresa XPTO enfrenta o desafio de otimizar o uso de seus recursos existentes e maximizar o valor das suas práticas de gestão de serviços de TI acumuladas ao longo dos anos. Considerando as diversas ferramentas e métodos implementados previamente, com resultados variados em termos de eficácia, é essencial alinhar essa atualização com os princípios do ITIL 4. Uma avaliação cuidadosa das práticas em vigor é necessária para determinar a abordagem mais apropriada para alcançar a melhoria desejada. Nesse contexto, o seguinte princípio do ITIL 4 deve ser aplicado:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Comece Onde Você Está"
+   },
+   {
+    "letra": "B",
+    "texto": "Progrida Iterativamente com Feedback"
+   },
+   {
+    "letra": "C",
+    "texto": "Foque no Valor"
+   },
+   {
+    "letra": "D",
+    "texto": "Colabore e Promova Visibilidade"
+   },
+   {
+    "letra": "E",
+    "texto": "Pense e Trabalhe de Forma Holística"
+   }
+  ]
+ },
+ {
+  "numero": 24,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "No contexto do ITIL v4, o Sistema de Valor de Serviço (SVS) desempenha um papel crucial na facilitação da cocriação de valor através da gestão de produtos, serviços e relações. Considerando os componentes e as funções do SVS, analise as afirmações a seguir.\nI. Uma das principais funções do SVS é a Cadeia de Valor de Serviço, que transforma demandas em valor por meio de um conjunto de atividades interconectadas.\nII. Práticas de ITIL, tais como Gerenciamento de Problema e Gerenciamento de Mudança, operam independentemente do SVS, não influenciando nem sendo influenciadas pela estratégia global de serviço.\nIII. O SVS promove a utilização da Governança exclusivamente como um mecanismo de controle, distanciando-se das práticas operacionais e do gerenciamento cotidiano dos serviços de TI.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 25,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "Analise as seguintes afirmações relativas ao Gerenciamento de Incidentes de acordo com os princípios do ITIL.\nI. A priorização de incidentes é um processo dinâmico que depende unicamente da severidade do impacto no negócio, sem considerar a urgência relacionada à resolução do incidente.\nII. A categorização apropriada de incidentes, durante sua identificação inicial, é fundamental para direcionar o incidente à equipe de resolução mais apropriada e para facilitar a análise de tendências de incidentes ao longo do tempo.\nIII. O uso de uma base de conhecimento atualizada e acessível é recomendado para apoiar a resolução de incidentes, permitindo que as equipes de suporte encontrem soluções conhecidas ou procedimentos de trabalho padrão de forma mais eficiente.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 26,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "Considerando a progressiva integração entre as práticas de ITIL e os serviços baseados em computação em nuvem, analise as estratégias a seguir e assinale a que se alinha corretamente aos princípios do ITIL para enfrentar os desafios específicos da computação em nuvem.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Direcionar esforços para a automação total dos processos de gerenciamento de serviços, minimizando a intervenção manual e, consequentemente, a relevância do gerenciamento de incidentes e problemas no contexto da nuvem."
+   },
+   {
+    "letra": "B",
+    "texto": "Ajustar o Gerenciamento de Capacidade para garantir escalabilidade e flexibilidade dos recursos de IaaS, respondendo eficientemente às demandas flutuantes dos clientes e otimizando o desempenho dos serviços."
+   },
+   {
+    "letra": "C",
+    "texto": "Segregar o gerenciamento de IaaS das demais práticas do ITIL para prevenir potenciais interferências operacionais, mantendo a eficiência das operações em ambientes de nuvem altamente dinâmicos."
+   },
+   {
+    "letra": "D",
+    "texto": "Priorizar o Gerenciamento de Demanda em detrimento do Gerenciamento de Relacionamento com o Cliente, concentrando-se em análises de uso para direcionar a alocação e entrega de recursos de IaaS, refletindo a transição para uma gestão baseada em consumo."
+   },
+   {
+    "letra": "E",
+    "texto": "Centralizar o armazenamento de dados, visando simplificar a administração do Gerenciamento de Configuração e Ativos de Serviço, alinhando práticas tradicionais de ITIL à estrutura distribuída da computação em nuvem."
+   }
+  ]
+ },
+ {
+  "numero": 27,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "No contexto dos sistemas públicos de informação, especialmente o Sistema Integrado de Administração Financeira do Governo Federal (SIAFI) e o Tesouro Direto, assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O SIAFI é uma plataforma de negociação de títulos públicos federais para pessoas físicas, enquanto o Tesouro Direto é o sistema responsável pela administração financeira do governo federal."
+   },
+   {
+    "letra": "B",
+    "texto": "Tanto o SIAFI quanto o Tesouro Direto são sistemas exclusivos para o registro e o controle de operações financeiras internacionais do governo brasileiro."
+   },
+   {
+    "letra": "C",
+    "texto": "O SIAFI é o sistema utilizado para registro, acompanhamento e controle da execução orçamentária, financeira e patrimonial do governo federal, enquanto o Tesouro Direto permite a compra e venda de títulos públicos federais por pessoas físicas."
+   },
+   {
+    "letra": "D",
+    "texto": "O Tesouro Direto é um subsistema do SIAFI, utilizado especificamente para a gestão de dívidas públicas municipais e estaduais."
+   },
+   {
+    "letra": "E",
+    "texto": "Ambos, SIAFI e Tesouro Direto, são plataformas de e- commerce do governo federal brasileiro, voltadas exclusivamente para a comercialização de produtos e serviços financeiros."
+   }
+  ]
+ },
+ {
+  "numero": 28,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "Em relação à ePING e suas políticas gerais, analise as afirmativas abaixo e assinale a correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Somente softwares livres ou públicos são permitidos, excluindo softwares proprietários."
+   },
+   {
+    "letra": "B",
+    "texto": "Padrões proprietários são aceitos apenas em soluções de TIC novas, sem exigência de atualização para padrões abertos."
+   },
+   {
+    "letra": "C",
+    "texto": "Serviços eletrônicos devem operar sem coletar dados pessoais, assegurando total privacidade."
+   },
+   {
+    "letra": "D",
+    "texto": "Padrões abertos são preferidos, mas padrões proprietários podem ser usados transitoriamente ou quando não houver alternativa aberta."
+   },
+   {
+    "letra": "E",
+    "texto": "A interoperabilidade é alcançada adotando-se uma única tecnologia padronizada, sem diversificar soluções tecnológicas."
+   }
+  ]
+ },
+ {
+  "numero": 29,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "Considerando as diretrizes do e-MAG – Modelo de Acessibilidade em Governo Eletrônico, assinale a opção que descreve corretamente a recomendação para disponibilização de documentos em formatos acessíveis.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Documentos devem ser disponibilizados exclusivamente em formato PDF, garantindo sua visualização padronizada em diferentes dispositivos."
+   },
+   {
+    "letra": "B",
+    "texto": "Arquivos para download devem ser disponibilizados apenas em HTML, sem opções para outros formatos, visando maximizar a compatibilidade."
+   },
+   {
+    "letra": "C",
+    "texto": "Documentos disponibilizados no site devem oferecer versões em formatos ODF e PDF, sem necessidade de alternativas acessíveis, pois estes formatos já são considerados universalmente acessíveis."
+   },
+   {
+    "letra": "D",
+    "texto": "Arquivos disponibilizados em PDF deverão contar com uma alternativa em HTML ou ODF, sendo necessário também, informar a extensão e o tamanho do arquivo no texto do link."
+   },
+   {
+    "letra": "E",
+    "texto": "A disponibilização de documentos em qualquer formato é aceitável desde que acompanhada de uma descrição detalhada do conteúdo para usuários que utilizam leitores de tela."
+   }
+  ]
+ },
+ {
+  "numero": 30,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "Com base no Decreto nº 7.579, de 11 de outubro de 2011, que dispõe sobre o Sistema de Administração dos Recursos de Tecnologia da Informação (SISP) do Poder Executivo federal, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) O SISP organiza o planejamento, a coordenação, a organização, a operação, o controle e a supervisão dos recursos de tecnologia da informação exclusivamente nos órgãos e entidades da administração pública federal direta.\n( ) O SISP tem como uma de suas finalidades assegurar ao Governo Federal um suporte de informação adequado, dinâmico, confiável e eficaz.\n( ) Compete ao Órgão Central do SISP a orientação e administração dos processos de planejamento estratégico, coordenação geral e normalização relativos aos recursos de tecnologia da informação abrangidos pelo SISP. As afirmativas são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – V."
+   }
+  ]
+ },
+ {
+  "numero": 31,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "No contexto da Instrução Normativa SGD/ME nº 94/2022, analise as afirmativas a seguir.\nI. As contratações de soluções de TIC devem estar em consonância com o PDTIC do órgão ou entidade integrante do SISP.\nII. As contratações de TIC devem seguir as fases de planejamento da contratação, seleção do fornecedor e gestão do contrato.\nIII. A realização de uma audiência pública é obrigatória para todas as contratações de TIC, a fim de coletar feedback do público sobre o Termo de Referência.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 32,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "No processo inicial de planejamento para a contratação em Tecnologia da Informação e Comunicação (TIC), destaca-se a importância de um documento preliminar. Esse documento, fundamental para definir o interesse público envolvido, identificar a solução adequada e estabelecer a base para a elaboração do Termo de Referência é denominado",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Plano de Necessidades de TIC."
+   },
+   {
+    "letra": "B",
+    "texto": "Plano Diretor de TIC (PDTIC)."
+   },
+   {
+    "letra": "C",
+    "texto": "Estudo de Viabilidade Técnica e Econômica."
+   },
+   {
+    "letra": "D",
+    "texto": "Estudo Técnico Preliminar."
+   },
+   {
+    "letra": "E",
+    "texto": "Análise de Risco de Contratação."
+   }
+  ]
+ },
+ {
+  "numero": 33,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "Considerando as diretrizes da Instrução Normativa SGD/ME nº 94 para a contratação de serviços em nuvem, analise as seguintes afirmações:\nI. A contratação de serviços em nuvem está restrita a fornecedores nacionais, como parte das políticas de segurança nacional e proteção de dados.\nII. As contratações de serviços em nuvem pelos órgãos e entidades do SISP devem aderir às normas de segurança publicadas pelo Gabinete de Segurança Institucional da Presidência da República (GSI/PR), garantindo a conformidade com os padrões de segurança da informação.\nIII. Órgãos e entidades devem priorizar a criação, ampliação ou renovação de infraestrutura de centro de dados exclusivamente por meio de serviços em nuvem, sem a necessidade de avaliação técnica prévia para justificar outras formas de implementação.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 34,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "De acordo com a Instrução Normativa SGD/ME nº 94/2022, o acompanhamento e a fiscalização de contratos de Tecnologia da Informação (TI) envolvem uma equipe dedicada a garantir a conformidade e a entrega dos serviços conforme o acordado. Esta equipe desempenha papéis específicos, cada um com responsabilidades distintas no processo de fiscalização. Nesse contexto, analise as afirmativas a seguir.\nI. O Gestor do Contrato deve ser obrigatoriamente um servidor da área de TI com conhecimento técnico específico da solução contratada.\nII. O preposto é o representante da contratada, responsável por acompanhar a execução do contrato e atuar como interlocutor principal junto à contratante.\nIII. O Fiscal Técnico do Contrato é o servidor representante da área requisitante da solução, indicado pela autoridade competente para fiscalizar o contrato do ponto de vista de negócio e funcional da solução.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 35,
+  "secao": "Gestão de Serviços de TI",
+  "enunciado": "A Instrução Normativa SGD/ME nº 94/2022 especifica criteriosamente quais elementos são reconhecidos como recursos de Tecnologia da Informação e Comunicação (TIC) e quais não se enquadram nessa categoria. Analise os itens listados a seguir e assinale (S) para os que corretamente identificam os que são considerados recursos de TIC e (N) para os que não são assim considerados, conforme estabelecido pela referida Instrução Normativa.\n( ) Computação em Nuvem\n( ) VoIP\n( ) Circuito Fechado de TV – CFTV\n( ) Dispositivos IoT As afirmativas são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "S – S – N – S."
+   },
+   {
+    "letra": "B",
+    "texto": "S – N – N – S."
+   },
+   {
+    "letra": "C",
+    "texto": "S – N – N – N."
+   },
+   {
+    "letra": "D",
+    "texto": "N – S – S – N."
+   },
+   {
+    "letra": "E",
+    "texto": "N – N – S – S."
+   }
+  ]
+ },
+ {
+  "numero": 36,
+  "secao": "Banco de Dados",
+  "enunciado": "No contexto da tabela IPCA apresentada, analise os dois comandos\nSQL a seguir.\nselect mes, ano, indice\nfrom IPCA i\nwhere indice\n= (select min(indice)\nfrom IPCA ii\nwhere ii.mes = i.mes)\norder by ano, mês\nselect ano, indice\nfrom IPCA i\nwhere indice\n= (select min(indice)\nfrom IPCA ii\nwhere ii.ano = i.ano)\norder by ano\nSobre a execução desses comandos, assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O primeiro comando produz no máximo 12 linhas, e o segundo, no máximo 23 linhas."
+   },
+   {
+    "letra": "B",
+    "texto": "O primeiro comando produz no mínimo 12 linhas, e o segundo, no máximo 23 linhas."
+   },
+   {
+    "letra": "C",
+    "texto": "O primeiro comando produz no mínimo 12 linhas, e o segundo, no mínimo 23 linhas."
+   },
+   {
+    "letra": "D",
+    "texto": "Os dois comandos produzem 276 linhas, com diferenças nos índices."
+   },
+   {
+    "letra": "E",
+    "texto": "Os dois comandos produzem os mesmos resultados."
+   }
+  ]
+ },
+ {
+  "numero": 37,
+  "secao": "Banco de Dados",
+  "enunciado": "No contexto da tabela IPCA apresentada, analise o comando SQL a\nseguir.\nselect avg(indice)\nfrom IPCA\ngroup by mes\norder by mes\nA execução desse comando gera",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "doze linhas com uma coluna contendo números."
+   },
+   {
+    "letra": "B",
+    "texto": "doze linhas, contendo o valor null na primeira coluna e números na segunda."
+   },
+   {
+    "letra": "C",
+    "texto": "um resultado vazio."
+   },
+   {
+    "letra": "D",
+    "texto": "uma linha com duas colunas, contendo o valor null e a média de todos os índices."
+   },
+   {
+    "letra": "E",
+    "texto": "uma linha com uma coluna, contendo a média de todos os índices."
+   }
+  ]
+ },
+ {
+  "numero": 38,
+  "secao": "Banco de Dados",
+  "enunciado": "Assinale o comando SQL que produz as colunas ano, mes e indice, da tabela IPCA apresentada, ordenadas por ano/mês e precedidas por uma coluna com a numeração sequencial das linhas a partir de 1.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select 12*(ano-min(ano)) + mes ordem,* from ipca order by ano, mes"
+   },
+   {
+    "letra": "B",
+    "texto": "select 12 x (ano-(select min(ano) from ipca)) + mes ordem from ipca order by ano, mes"
+   },
+   {
+    "letra": "C",
+    "texto": "select 12*(ano-(select min(ano))) + mes ordem,* from ipca order by ano, mes"
+   },
+   {
+    "letra": "D",
+    "texto": "select 12*(ano-min(ano) + mes ordem,* from ipca order by 1,2"
+   },
+   {
+    "letra": "E",
+    "texto": "select 12*(ano-(select min(ano) from ipca)) + mes ordem,* from ipca i order by ano, mes"
+   }
+  ]
+ },
+ {
+  "numero": 39,
+  "secao": "Banco de Dados",
+  "enunciado": "Considere que um erro de programa na manipulação da tabela IPCA apresentada produziu a inserção de registros duplicados, de modo que algumas linhas da tabela ficaram com valores idênticos em suas colunas. Analise as alternativas SQL que foram consideradas para a remoção das linhas redundantes.\nI. Utilizar o comando delete com a cláusula except one.\nII. Utilizar o comando delete incluindo a cláusula exists, o que faria com que a última linha de cada grupo de repetições não seria removida uma vez que não mais existiria uma outra linha idêntica.\nIII. Introduzir, temporariamente, uma nova coluna na tabela, com valores gerados por meio de um mecanismo de auto increment, ou sequence, e utilizar o uso do comando delete incluindo a cláusula exists. Em relação a essas alternativas, é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nenhuma funcionaria."
+   },
+   {
+    "letra": "B",
+    "texto": "todas funcionariam."
+   },
+   {
+    "letra": "C",
+    "texto": "somente I funcionaria."
+   },
+   {
+    "letra": "D",
+    "texto": "somente II funcionaria."
+   },
+   {
+    "letra": "E",
+    "texto": "somente III funcionaria."
+   }
+  ]
+ },
+ {
+  "numero": 40,
+  "secao": "Banco de Dados",
+  "enunciado": "Com referência à normalização de bancos de dados, considere\numa tabela relacional T, com colunas C, H, N, P, na qual as\ndependências funcionais identificadas são exibidas a seguir.\nC   ->   H\nC   ->   P\nC   ->   N\nP   ->   C\nO comando SQL utilizado na criação dessa tabela é exibido a seguir.\ncreate table T (\nC int not null unique,\nH int null unique,\nP int null unique,\nN int not null\n)\nAssinale a dependência funcional adicional necessária para que o\nesquema acima esteja de acordo com a forma normal Boyce-Codd.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "C, H, P -> N"
+   },
+   {
+    "letra": "B",
+    "texto": "H -> P"
+   },
+   {
+    "letra": "C",
+    "texto": "N -> P"
+   },
+   {
+    "letra": "D",
+    "texto": "N -> H"
+   },
+   {
+    "letra": "E",
+    "texto": "P, H -> C"
+   }
+  ]
+ },
+ {
+  "numero": 41,
+  "secao": "Banco de Dados",
+  "enunciado": "No contexto da lógica de três estados, normalmente utilizada em expressões lógicas que envolvem valores nulos, considere uma tabela relacional T com colunas X, Y, Z, com apenas uma linha, cujos valores das colunas são, respectivamente, 10, 20 e null.\nAssinale o comando que retornaria o valor 1 no resultado.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select 1 from T where (Z is null or Z = null)"
+   },
+   {
+    "letra": "B",
+    "texto": "select 1 from T where not Z is null or Y = 15"
+   },
+   {
+    "letra": "C",
+    "texto": "select 1 from T where not Z is null or Z = null"
+   },
+   {
+    "letra": "D",
+    "texto": "select 1 from T where Z < X or Z > X"
+   },
+   {
+    "letra": "E",
+    "texto": "select 1 from T where Z = null or Y <> null"
+   }
+  ]
+ },
+ {
+  "numero": 42,
+  "secao": "Banco de Dados",
+  "enunciado": "Assinale a lista que contém somente técnicas tipicamente aplicadas em operações de data mining.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Associação, Agrupamento e Regressão."
+   },
+   {
+    "letra": "B",
+    "texto": "Carga, Reconhecimento de padrões, e Árvores de Decisão."
+   },
+   {
+    "letra": "C",
+    "texto": "Extração, Transformação e Carga."
+   },
+   {
+    "letra": "D",
+    "texto": "Limpeza, Agrupamento e Apresentação."
+   },
+   {
+    "letra": "E",
+    "texto": "Modelagem dinâmica, Rastreamento, Classificação."
+   }
+  ]
+ },
+ {
+  "numero": 43,
+  "secao": "Banco de Dados",
+  "enunciado": "No contexto de uma instalação MS SQL Server, avalie as afirmativas a seguir a respeito dos bancos de dados pré-definidos master, model, tempdb.\nI. tempdb é recriado sempre quando o SQL Server é iniciado.\nII. model é criado opcionalmente, e pode ser utilizado apenas como read only.\nIII. master não permite operações de backup e/ou recuperação.\nEstá correto o que se afirma apenas em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I."
+   },
+   {
+    "letra": "B",
+    "texto": "II."
+   },
+   {
+    "letra": "C",
+    "texto": "III."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III."
+   }
+  ]
+ },
+ {
+  "numero": 44,
+  "secao": "Banco de Dados",
+  "enunciado": "Numa instalação SQL Server, o administrador do banco de dados precisa identificar as tabelas do banco de dados corporativo da empresa que sofreram alterações nas suas definições num dado intervalo de tempo.\nAssinale o comando que produz corretamente essas informações.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select name, type_desc, modify_date from model.information where type = 'SYSTEM' and modify_date between '01/01/2024' and '31/01/24'"
+   },
+   {
+    "letra": "B",
+    "texto": "select name, type_desc, modify_date from sys.information where modify_date between '01/01/2024' and '31/01/2024'"
+   },
+   {
+    "letra": "C",
+    "texto": "select name, type_desc, modify_date from view.tables where type = 'USER' and modify_date between '01/01/2024' and '31/01/24'"
+   },
+   {
+    "letra": "D",
+    "texto": "select name, type_desc, modify_date from sys.tables where type = 'U' and modify_date between '01/01/2024' and '31/01/24'"
+   },
+   {
+    "letra": "E",
+    "texto": "select name, type_desc, modify_date from DICTIONARY where type = 'SYSTEM' and modify_date between '01/01/2024' and '31/01/24'"
+   }
+  ]
+ },
+ {
+  "numero": 45,
+  "secao": "Banco de Dados",
+  "enunciado": "Em bancos de dados relacionais que utilizem a linguagem SQL (não procedural) a otimização de comandos SQL é um fator central no “tuning” de um banco de dados. A otimização foca na determinação do modo mais eficiente para obter o resultado. Nesse contexto, o “estimator” é o componente que avalia o consumo de recursos num certo plano de execução. De acordo com o que é preconizado pela Oracle, os fatores pelos quais o custo é estimado são:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Cardinality, Cost, Selectivity."
+   },
+   {
+    "letra": "B",
+    "texto": "Disk memory, Indexes, RAM memory."
+   },
+   {
+    "letra": "C",
+    "texto": "Filters, Partitions, Primary keys."
+   },
+   {
+    "letra": "D",
+    "texto": "Indexes, Join operations, Size."
+   },
+   {
+    "letra": "E",
+    "texto": "Joins, Projections, Selection."
+   }
+  ]
+ },
+ {
+  "numero": 46,
+  "secao": "Banco de Dados",
+  "enunciado": "Na implementação de bancos de dados distribuídos, assinale a correta distinção/semelhança entre o algoritmo 2-Phase Commit e o algoritmo 2-Phase lock.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O primeiro baseia-se numa memória compartilhada."
+   },
+   {
+    "letra": "B",
+    "texto": "O primeiro é aplicado em sistemas distribuídos visando à execução correta das transações distribuídas."
+   },
+   {
+    "letra": "C",
+    "texto": "O primeiro é aplicado visando aos conflitos entre transações concorrentes em sistema centralizados."
+   },
+   {
+    "letra": "D",
+    "texto": "O segundo é aplicado em sistemas distribuídos visando à execução correta das transações distribuídas."
+   },
+   {
+    "letra": "E",
+    "texto": "Tanto o primeiro como o segundo são aplicados visando aos conflitos entre transações concorrentes, tanto centralizadas como distribuídas."
+   }
+  ]
+ },
+ {
+  "numero": 47,
+  "secao": "Banco de Dados",
+  "enunciado": "Num ambiente Oracle, no âmbito do Database Resource Manager, analise o comando a seguir. EXEC DBMS_RESOURCE_MANAGER_PRIVS.GRANT_SYSTEM_PRIVILEGE - (GRANTEE_NAME => 'xxxxx', - PRIVILEGE_NAME => 'ADMINISTER_RESOURCE_MANAGER', - ADMIN_OPTION => FALSE);\nAssinale o efeito desse comando.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O banco de dados “xxxxx” é incluído e pode ser gerenciado de acordo com o pacote DBMS_RESOURCE_MANAGER."
+   },
+   {
+    "letra": "B",
+    "texto": "O banco de dados “xxxxx” passa a ser gerenciado somente por administradores do pacote DBMS_RESOURCE_MANAGER."
+   },
+   {
+    "letra": "C",
+    "texto": "O usuário “xxxxx” é retirado do papel de administrador do pacote DBMS_RESOURCE_MANAGER."
+   },
+   {
+    "letra": "D",
+    "texto": "O usuário “xxxxx” fica impedido de executar todos os procedimentos do pacote DBMS_RESOURCE_MANAGER."
+   },
+   {
+    "letra": "E",
+    "texto": "O usuário “xxxxx” pode executar todos os procedimentos do pacote DBMS_RESOURCE_MANAGER, mas não pode atribuir esse privilégio a outros usuários."
+   }
+  ]
+ },
+ {
+  "numero": 48,
+  "secao": "Banco de Dados",
+  "enunciado": "No contexto da administração de um ambiente PostgreSQL, analise o comando a seguir. pg_dump XXXX > saida.sql O efeito causado pela execução desse comando é",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a criação de um backup do banco de dados XXXX gravado num arquivo intitulado saida.sql."
+   },
+   {
+    "letra": "B",
+    "texto": "a criação de um log de transações do banco de dados XXXX gravado num arquivo intitulado saida.sql."
+   },
+   {
+    "letra": "C",
+    "texto": "a criação de um resumo instantâneo de todas as transações não encerradas do banco de dados XXXX gravado num arquivo intitulado saida.sql."
+   },
+   {
+    "letra": "D",
+    "texto": "a gravação da monitoração de todos os comandos SQL executados para o banco de dados XXXX, cobrindo parâmetros de desempenho, gravada num arquivo intitulado saida.sql."
+   },
+   {
+    "letra": "E",
+    "texto": "a recuperação do banco de dados XXXX a partir do arquivo intitulado saida.sql."
+   }
+  ]
+ },
+ {
+  "numero": 49,
+  "secao": "Banco de Dados",
+  "enunciado": "No contexto de uma Árvore B, estrutura comumente utilizada na indexação de tabelas relacionais, considere as seguintes propriedades numa árvore B de grau g.\n1. Todas as folhas estão no mesmo nível de profundidade na árvore.\n2. Todos os nós podem conter, no máximo, 2g - 1 chaves.\n3. Exceto pelo nó raiz, todos os demais nós devem conter, no mínimo, 3 chaves.\n4. Para uma árvore com N chaves, a complexidade do algoritmo de inserção é O(n2).\n5. Para uma árvore com N chaves, a complexidade do algoritmo de inserção é O(n). Estão corretas apenas as afirmativas",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 e 2."
+   },
+   {
+    "letra": "B",
+    "texto": "1, 2 e 3."
+   },
+   {
+    "letra": "C",
+    "texto": "1, 2, 3 e 4."
+   },
+   {
+    "letra": "D",
+    "texto": "1, 3, 4 e 5."
+   },
+   {
+    "letra": "E",
+    "texto": "2, 4 e 5."
+   }
+  ]
+ },
+ {
+  "numero": 50,
+  "secao": "Banco de Dados",
+  "enunciado": "No contexto do PostgreSQL, analise o esquema de um comando a\nseguir.\nCREATE ... nome\nLOCATION 'path completo';\nEspecificados o nome e o path completo, o texto que pode\ncompletar o trecho pontilhado para que esse comando seja válido\né",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "DATABASE"
+   },
+   {
+    "letra": "B",
+    "texto": "INDEX"
+   },
+   {
+    "letra": "C",
+    "texto": "TABLE"
+   },
+   {
+    "letra": "D",
+    "texto": "TABLESPACE"
+   },
+   {
+    "letra": "E",
+    "texto": "USER"
+   }
+  ]
+ },
+ {
+  "numero": 51,
+  "secao": "Redes de Computadores",
+  "enunciado": "Sobre os meios de transmissão sem fio comumente utilizados para comunicação de dados, é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "as ondas de infravermelho podem percorrer longas distâncias e penetrar facilmente nos prédios adjacentes."
+   },
+   {
+    "letra": "B",
+    "texto": "na transmissão de micro-ondas, as antenas de transmissão e recepção devem estar alinhadas com o máximo de precisão."
+   },
+   {
+    "letra": "C",
+    "texto": "os feixes de raios laser atravessam chuva, neblina espessa e são imunes a correntes de convecção."
+   },
+   {
+    "letra": "D",
+    "texto": "a intensidade do sinal da onda milimétrica aumenta conforme o transmissor se afasta do receptor."
+   },
+   {
+    "letra": "E",
+    "texto": "o retardo na transmissão de dados via satélite é nulo porque os sinais enviados e recebidos trafegam à velocidade da luz."
+   }
+  ]
+ },
+ {
+  "numero": 52,
+  "secao": "Redes de Computadores",
+  "enunciado": "Marta projetou a rede de computadores da sua empresa considerando uma topologia full-mesh. Se essa rede possui 28 computadores, o número total de conexões entre computadores nessa rede é igual a",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "56."
+   },
+   {
+    "letra": "B",
+    "texto": "94."
+   },
+   {
+    "letra": "C",
+    "texto": "122."
+   },
+   {
+    "letra": "D",
+    "texto": "378."
+   },
+   {
+    "letra": "E",
+    "texto": "440."
+   }
+  ]
+ },
+ {
+  "numero": 53,
+  "secao": "Redes de Computadores",
+  "enunciado": "De acordo com o modelo de referência OSI, os protocolos de comunicação IP e TCP pertencem, respectivamente, às camadas",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Enlace e Rede."
+   },
+   {
+    "letra": "B",
+    "texto": "Rede e Enlace."
+   },
+   {
+    "letra": "C",
+    "texto": "Rede e Transporte."
+   },
+   {
+    "letra": "D",
+    "texto": "Transporte e Rede."
+   },
+   {
+    "letra": "E",
+    "texto": "Enlace e Transporte."
+   }
+  ]
+ },
+ {
+  "numero": 54,
+  "secao": "Redes de Computadores",
+  "enunciado": "Em uma rede Ethernet, o protocolo que oferece um mecanismo de mapeamento dinâmico de endereços de rede IPv4 ao endereço MAC de uma máquina física é o",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ARP."
+   },
+   {
+    "letra": "B",
+    "texto": "ICMP."
+   },
+   {
+    "letra": "C",
+    "texto": "IMAP."
+   },
+   {
+    "letra": "D",
+    "texto": "RTP."
+   },
+   {
+    "letra": "E",
+    "texto": "XMPP."
+   }
+  ]
+ },
+ {
+  "numero": 55,
+  "secao": "Redes de Computadores",
+  "enunciado": "Pontes transparentes são elementos de interconexão comumente utilizados para conectar duas ou mais LANs. Sobre esse elemento de interconexão de redes de computadores, é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "opera em modo promíscuo, aceitando cada frame transmitido em todas as LANs com as quais está conectado."
+   },
+   {
+    "letra": "B",
+    "texto": "examina os endereços da camada de rede e o payload dos pacotes para decidir como fazer o roteamento."
+   },
+   {
+    "letra": "C",
+    "texto": "reconhece pacotes, cabeçalhos e conecta LANs que utilizam diferentes protocolos de transporte orientados a conexões."
+   },
+   {
+    "letra": "D",
+    "texto": "assegura a compatibilidade retroativa reformatando pacotes IPv6 de uma conexão para IPv4 em outra."
+   },
+   {
+    "letra": "E",
+    "texto": "atua na camada física amplificando o sinal das linhas de entrada que ele conecta eletricamente."
+   }
+  ]
+ },
+ {
+  "numero": 56,
+  "secao": "Redes de Computadores",
+  "enunciado": "O sistema operacional GNU/Linux possui um conjunto poderoso de recursos para a definição de regras de roteamento. Nesse sistema operacional, o comando que configura todas as rotas IP classe D (multicast) para passarem através da interface eth0 é:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "route add -net 127.0.0.0 netmask 255.0.0.0 dev eth0"
+   },
+   {
+    "letra": "B",
+    "texto": "route add -net 191.255.0.0 netmask 191.255.0.0 dev eth0"
+   },
+   {
+    "letra": "C",
+    "texto": "route add -net 192.0.0.0 netmask 255.255.255.0 dev eth0"
+   },
+   {
+    "letra": "D",
+    "texto": "route add -net 223.255.255.0 netmask 255.0.0.0 dev eth0"
+   },
+   {
+    "letra": "E",
+    "texto": "route add -net 224.0.0.0 netmask 240.0.0.0 dev eth0"
+   }
+  ]
+ },
+ {
+  "numero": 57,
+  "secao": "Redes de Computadores",
+  "enunciado": "O SNMP (Simple Network Management Protocol) é utilizado essencialmente no monitoramento e gerenciamento de dispositivos em redes IP. O agente SNMP armazenado no dispositivo monitorado pode avisar ao sistema de gerência a ocorrência de algum evento não previsto, encaminhando esses avisos na forma de operações",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "GET."
+   },
+   {
+    "letra": "B",
+    "texto": "GETBULK."
+   },
+   {
+    "letra": "C",
+    "texto": "GETNEXT."
+   },
+   {
+    "letra": "D",
+    "texto": "SET."
+   },
+   {
+    "letra": "E",
+    "texto": "TRAP."
+   }
+  ]
+ },
+ {
+  "numero": 58,
+  "secao": "Redes de Computadores",
+  "enunciado": "ATM (Asynchronous Transfer Mode) é uma tecnologia de comunicação de dados baseada na transferência de pacotes relativamente pequenos chamados de células. Essa tecnologia",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "sempre entrega todas as células ao destinatário."
+   },
+   {
+    "letra": "B",
+    "texto": "nunca entrega células fora de ordem."
+   },
+   {
+    "letra": "C",
+    "texto": "pressupõem que as células têm tamanho variável."
+   },
+   {
+    "letra": "D",
+    "texto": "não permite saber quais células pertencem a cada conexão."
+   },
+   {
+    "letra": "E",
+    "texto": "funciona apenas em meios de transmissão por fios de cobre."
+   }
+  ]
+ },
+ {
+  "numero": 59,
+  "secao": "Redes de Computadores",
+  "enunciado": "As LANs sem fios utilizam técnicas de modulação para transmitir dados.\nSobre essas técnicas, assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CDMA divide o espectro de frequência em canais estreitos e os canais em slots de tempo."
+   },
+   {
+    "letra": "B",
+    "texto": "FHSS muda a portadora sempre usando uma sequência aleatória desconhecida por ambos transmissor e receptor."
+   },
+   {
+    "letra": "C",
+    "texto": "DSSS divide a largura de banda em exatos 2 canais: um canal para transmissão e outro para recepção de dados."
+   },
+   {
+    "letra": "D",
+    "texto": "OFDM divide a largura de banda em múltiplas portadoras ortogonais que enviam dados de forma independente."
+   },
+   {
+    "letra": "E",
+    "texto": "HR-DSSS emprega transmissão difusa e espectro de dispersão de sequência aleatória."
+   }
+  ]
+ },
+ {
+  "numero": 60,
+  "secao": "Redes de Computadores",
+  "enunciado": "O Ansible é uma ferramenta de código aberto amplamente utilizada em automação de infraestruturas de TI. Ela oferece recursos de codificação declarativa por meio de playbooks. Sobre a distribuição comunitária do Ansible, é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "uma task é um arquivo YAML que usa uma extensão .yml contendo uma ou mais plays."
+   },
+   {
+    "letra": "B",
+    "texto": "em uma play, as tasks são executadas em paralelo e em ordem aleatória."
+   },
+   {
+    "letra": "C",
+    "texto": "os modules podem ser escritos em qualquer linguagem que retorne JSON, como Ruby, Python ou bash."
+   },
+   {
+    "letra": "D",
+    "texto": "inventory é uma coleção de modules idempotentes e reutilizáveis indefinidamente."
+   },
+   {
+    "letra": "E",
+    "texto": "requer a instalação de agentes nos servidores e máquinas virtuais remotas para executar actions."
+   }
+  ]
+ },
+ {
+  "numero": 61,
+  "secao": "Sistemas de Computação",
+  "enunciado": "O NTFS é um sistema de arquivos utilizado por sistemas operacionais corporativos das famílias Windows. Sobre esse sistema de arquivos é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nomes de arquivos individuais estão em Unicode e limitados a 128 caracteres."
+   },
+   {
+    "letra": "B",
+    "texto": "usa journaling para evitar que sua estrutura seja corrompida por falhas no sistema."
+   },
+   {
+    "letra": "C",
+    "texto": "um arquivo é uma sequência linear de bytes sem metadados associados, como são os arquivos do FAT-32 e do UNIX."
+   },
+   {
+    "letra": "D",
+    "texto": "suporta compactação, criptografia, não admite ligações simbólicas e nem arquivos esparsos."
+   },
+   {
+    "letra": "E",
+    "texto": "usa endereços de disco de 512 bits e pode suportar partições de disco de até 64 bytes."
+   }
+  ]
+ },
+ {
+  "numero": 62,
+  "secao": "Sistemas de Computação",
+  "enunciado": "O comando do sistema operacional Linux que realiza a operação de juntar o conteúdo dos arquivos trecho.txt e fragmento.txt em um único arquivo documento.txt é:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cp trecho.txt & fragmento.txt documento.txt"
+   },
+   {
+    "letra": "B",
+    "texto": "touch documento.txt < trecho.txt | fragmento.txt"
+   },
+   {
+    "letra": "C",
+    "texto": "cat trecho.txt fragmento.txt > documento.txt"
+   },
+   {
+    "letra": "D",
+    "texto": "more fragmento.txt | more trecho.txt > documento.txt"
+   },
+   {
+    "letra": "E",
+    "texto": "tail trecho.txt fragmento.txt | ls documento.txt"
+   }
+  ]
+ },
+ {
+  "numero": 63,
+  "secao": "Sistemas de Computação",
+  "enunciado": "No sistema operacional GNU/Linux, para atribuir ao usuário dono do arquivo file.dat a permissão de ler e editar e a todos os demais usuários do sistema, somente a permissão leitura, o administrador do sistema pode executar o comando:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "chmod 200 file.dat"
+   },
+   {
+    "letra": "B",
+    "texto": "chmod 311 file.dat"
+   },
+   {
+    "letra": "C",
+    "texto": "chmod 422 file.dat"
+   },
+   {
+    "letra": "D",
+    "texto": "chmod 533 file.dat"
+   },
+   {
+    "letra": "E",
+    "texto": "chmod 644 file.dat"
+   }
+  ]
+ },
+ {
+  "numero": 64,
+  "secao": "Sistemas de Computação",
+  "enunciado": "A virtualização permite que um único computador seja o hospedeiro de múltiplas máquinas virtuais. O monitor de máquina virtual, também denominando hipervisor tipo 1, é uma abordagem de virtualização que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o sistema operacional hospedeiro oferece todos drivers para acesso aos dispositivos de E/S."
+   },
+   {
+    "letra": "B",
+    "texto": "é executada diretamente sobre o hardware (bare metal) sem suporte a recursos de sistema operacional subjacente."
+   },
+   {
+    "letra": "C",
+    "texto": "usa o sistema operacional e o sistema de arquivos do hospedeiro para criar processos e armazenar arquivos."
+   },
+   {
+    "letra": "D",
+    "texto": "depende das abstrações oferecidas pelo sistema operacional subjacente para executar instruções privilegiadas."
+   },
+   {
+    "letra": "E",
+    "texto": "exige que os sistemas operacionais das máquinas virtuais hóspedes e do hospedeiro sejam iguais."
+   }
+  ]
+ },
+ {
+  "numero": 65,
+  "secao": "Sistemas de Computação",
+  "enunciado": "O JBoss Modules é um ambiente modular de carregamento e execução de classes Java presente no servidor de aplicação JBoss. Sobre a implementação do JBoss Modules, é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um módulo pode ser definido como um arquivo JAR individual ou como um diretório no sistema de arquivos."
+   },
+   {
+    "letra": "B",
+    "texto": "os módulos são carregados rapidamente na memória sem garantias de uma execução thread-safe."
+   },
+   {
+    "letra": "C",
+    "texto": "todos os módulos são carregados concorrentemente na memória por um mesmo classloader."
+   },
+   {
+    "letra": "D",
+    "texto": "um módulo é um agrupamento isolado de classes e recursos que não pode fazer referência a outros módulos."
+   },
+   {
+    "letra": "E",
+    "texto": "os módulos são executados hierarquicamente em um container Java isolado do JBoss Modules."
+   }
+  ]
+ },
+ {
+  "numero": 66,
+  "secao": "Sistemas de Computação",
+  "enunciado": "Monitorar a infraestrutura de TI da qual os sistemas computacionais dependem é fundamental para permitir às organizações manterem os níveis de desempenho necessários de seus negócios. São ferramentas de software de código aberto que tem por finalidade o monitoramento da infraestrutura de TI:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "jenkins e nagios."
+   },
+   {
+    "letra": "B",
+    "texto": "prometheus e jenkins."
+   },
+   {
+    "letra": "C",
+    "texto": "zabbix e nagios."
+   },
+   {
+    "letra": "D",
+    "texto": "nginx e prometheus."
+   },
+   {
+    "letra": "E",
+    "texto": "zabbix e nginx."
+   }
+  ]
+ },
+ {
+  "numero": 67,
+  "secao": "Sistemas de Computação",
+  "enunciado": "Gerenciar recursos do sistema operacional Linux pode ser um desafio quando vários processos estão em execução em um mesmo servidor. Um único processo em mau funcionamento pode consumir todos os recursos disponíveis, como CPU e memória, causando falha de todo o sistema. A feature do kernel Linux que permite definir limites de recursos que os processos podem usar é",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cgroups."
+   },
+   {
+    "letra": "B",
+    "texto": "chroot."
+   },
+   {
+    "letra": "C",
+    "texto": "ipcs."
+   },
+   {
+    "letra": "D",
+    "texto": "seccomp."
+   },
+   {
+    "letra": "E",
+    "texto": "wimax."
+   }
+  ]
+ },
+ {
+  "numero": 68,
+  "secao": "Sistemas de Computação",
+  "enunciado": "Kubernetes é uma plataforma de código aberto amplamente utilizada para orquestração de contêineres que permite automatizar a implantação, o escalonamento e o gerenciamento de aplicativos em contêineres. O componente da camada de gerenciamento de um cluster do Kubernetes que observa os Pods recém-criados e que ainda não foram atribuídos a um nó, e seleciona um nó para executá-los é:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "etcd."
+   },
+   {
+    "letra": "B",
+    "texto": "kube-apiserver."
+   },
+   {
+    "letra": "C",
+    "texto": "kube-proxy."
+   },
+   {
+    "letra": "D",
+    "texto": "kube-scheduler."
+   },
+   {
+    "letra": "E",
+    "texto": "kubelet."
+   }
+  ]
+ },
+ {
+  "numero": 69,
+  "secao": "Sistemas de Computação",
+  "enunciado": "Organizações em todo o mundo frequentemente utilizam Web Services e fazem amplo uso de especificações de padrões de interoperabilidade baseados em XML para implementar uma Arquitetura Orientada a Serviços (SOA). De acordo com esses padrões, a notação XML para descrição de webservices, como acessá-lo e quais operações estão disponíveis é",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SOAP."
+   },
+   {
+    "letra": "B",
+    "texto": "REST."
+   },
+   {
+    "letra": "C",
+    "texto": "WSDL."
+   },
+   {
+    "letra": "D",
+    "texto": "XSLT."
+   },
+   {
+    "letra": "E",
+    "texto": "YAML."
+   }
+  ]
+ },
+ {
+  "numero": 70,
+  "secao": "Sistemas de Computação",
+  "enunciado": "O padrão Publish/Subscribe é comumente utilizado em sistemas de computação distribuídos e em arquiteturas de barramento de mensagem. Uma característica desse padrão é que o produtor de eventos deve",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aguardar acumular ao menos 10 eventos antes de começar a enviá-los."
+   },
+   {
+    "letra": "B",
+    "texto": "enviar eventos somente quando o consumidor de eventos solicitar."
+   },
+   {
+    "letra": "C",
+    "texto": "aguardar uma confirmação do consumidor de eventos para enviar eventos adicionais."
+   },
+   {
+    "letra": "D",
+    "texto": "enviar os eventos independentemente da quantidade de consumidores de eventos."
+   },
+   {
+    "letra": "E",
+    "texto": "especificar como o consumidor de eventos deve agir para processar o evento."
+   }
+  ]
+ }
+]

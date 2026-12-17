@@ -1,0 +1,184 @@
+[
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-38",
+  "topico": "enlace-ethernet",
+  "regra": "VLAN = domínio de broadcast separado; portas com VIDs diferentes no mesmo switch ficam isoladas na camada 2.",
+  "certa": "Hosts em portas com VLAN IDs diferentes, mesmo no mesmo switch, ficam em domínios de broadcast diferentes; só se comunicam via roteamento.",
+  "erradas": {
+   "A": "VLAN não faz roteamento; isso exige roteador ou switch camada 3.",
+   "B": "A separação é lógica; os hosts podem estar fisicamente juntos.",
+   "C": "Basta um único switch para criar VLANs.",
+   "D": "VLANs podem se estender por vários switches via trunk."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-41",
+  "topico": "redes-sem-fio",
+  "regra": "802.11ax = Wi-Fi 6: 2,4 e 5 GHz (6E em 6 GHz), 1024-QAM, OFDMA, compatível com padrões anteriores. 320 MHz é Wi-Fi 7.",
+  "certa": "O 802.11ax introduziu a modulação 1024-QAM, que carrega 10 bits por símbolo, aumentando a taxa.",
+  "erradas": {
+   "A": "O 802.11ax opera em 2,4 GHz e 5 GHz (e 6 GHz no 6E).",
+   "B": "Wi-Fi 5 é o 802.11ac; o ax é Wi-Fi 6.",
+   "C": "É retrocompatível com os padrões anteriores.",
+   "D": "Canais de 320 MHz são do 802.11be (Wi-Fi 7); o ax vai até 160 MHz."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-42",
+  "topico": "dns",
+  "regra": "CNAME aponta um apelido para o NOME canônico (real) do host, nunca para um IP.",
+  "certa": "O registro CNAME associa um nome alternativo ao nome real (canônico) do hospedeiro, permitindo vários nomes para o mesmo destino.",
+  "erradas": {
+   "B": "Apontar para IP é papel do registro A/AAAA.",
+   "C": "O CNAME não aponta para IP de servidor autoritativo.",
+   "D": "Não tem relação com o nome do cliente DNS.",
+   "E": "Nome do servidor autoritativo vai em registro NS."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-43",
+  "topico": "roteamento-interconexao",
+  "regra": "VRRP: anúncios em multicast (IPv4 224.0.0.18 ou IPv6); 1 master + ≥1 backup; vence a MAIOR prioridade; VRID reutilizável em LANs diferentes.",
+  "certa": "Todas as mensagens do VRRP são enviadas como datagramas IP multicast, tanto em IPv4 quanto em IPv6.",
+  "erradas": {
+   "B": "Um roteador pode ser dono do endereço virtual (owner), usando seu IP real.",
+   "C": "A RFC diz que não há restrição para reutilizar um VRID com outro mapeamento em LANs diferentes.",
+   "D": "Basta um master e um backup.",
+   "E": "Assume o backup de MAIOR prioridade, não o de menor."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-45",
+  "topico": "enlace-ethernet",
+  "regra": "Controle de fluxo Ethernet (802.3x) = quadro PAUSE. Jumbo = quadro grande; runt = quadro curto demais.",
+  "certa": "O padrão 802.3x define o quadro PAUSE, com que o receptor pede ao emissor que pare de transmitir por um tempo, evitando estouro de buffer.",
+  "erradas": {
+   "A": "Não existe quadro STOP no padrão Ethernet.",
+   "B": "Não existe quadro REDUCING no Ethernet.",
+   "D": "Jumbo frame é quadro com payload maior que 1500 bytes, não controle de fluxo.",
+   "E": "Runt é quadro menor que 64 bytes, considerado erro."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-65",
+  "topico": "enlace-ethernet",
+  "regra": "Endereço MAC Ethernet = 48 bits (6 bytes). IPv4 = 32; IPv6 = 128; 1500 = MTU em bytes.",
+  "certa": "Os campos de endereço de origem e destino do quadro Ethernet têm 6 bytes cada, ou seja, 48 bits.",
+  "erradas": {
+   "A": "32 bits é o tamanho do endereço IPv4.",
+   "C": "64 bits é o EUI-64, não o campo do quadro Ethernet.",
+   "D": "128 bits é o endereço IPv6.",
+   "E": "1500 é a MTU (payload máximo em bytes)."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-68",
+  "topico": "fundamentos-redes",
+  "regra": "47 IPs pedem /26 (62 hosts). Privados: 10/8, 172.16.0.0 a 172.31.255.255, 192.168/16. 172.32 já é público.",
+  "certa": "40 + 5 + 2 = 47 endereços. Um /27 tem só 30 hosts; um /26 tem 62. 172.29.15.192/26 é privado (dentro de 172.16–172.31) e atende.",
+  "erradas": {
+   "A": "/27 tem só 30 hosts úteis, menos que 47.",
+   "B": "172.32.x está fora da faixa privada 172.16.0.0/12.",
+   "C": "/27 não comporta 47 hosts.",
+   "E": "/27 não comporta 47 hosts."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-69",
+  "topico": "fundamentos-redes",
+  "regra": "ping Windows: -n = quantidade de ecos; -l = tamanho do buffer (bytes); -4 = força IPv4; -6 = força IPv6.",
+  "certa": "-n 5 envia 5 solicitações de eco, -l 128 define 128 bytes de dados e -4 força IPv4: são 5 ecos de 128 bytes para o endereço IPv4 de exemplo.com.",
+  "erradas": {
+   "A": "-4 força IPv4, e 128 bytes não é o tamanho padrão (padrão é 32).",
+   "C": "-4 garante o uso exclusivo de IPv4.",
+   "D": "-4 força IPv4, não IPv6.",
+   "E": "-l é justamente a especificação do tamanho do buffer; ela é considerada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-70",
+  "topico": "fundamentos-redes",
+  "regra": "Rede corporativa moderna: estrela com switches L2/L3 (VLANs) e TCP para entrega confiável. Hub, barramento e UDP \"confiável\" são armadilhas.",
+  "certa": "Topologia em estrela com switches de camadas 2 e 3 permite segmentar a rede, e o TCP garante entrega confiável: combinação eficiente e segura.",
+  "erradas": {
+   "B": "UDP não garante confiabilidade; não tem confirmação nem retransmissão.",
+   "C": "Barramento e hubs são obsoletos e pouco eficientes.",
+   "D": "Hubs reduzem desempenho e segurança; não combinam com rede moderna.",
+   "E": "UDP não garante entrega confiável, e anel é pouco usado em LAN moderna."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-32",
+  "topico": "roteamento-interconexao",
+  "regra": "IPv4: datagrama maior que a MTU é fragmentado; remontagem no destino com Identificação, Flags e Deslocamento.",
+  "certa": "O roteador fragmenta o datagrama IPv4 em partes menores; o destino as remonta usando os campos Identificação (mesmo datagrama), Flags (mais fragmentos) e Deslocamento (posição).",
+  "erradas": {
+   "A": "No IPv4 (sem DF), o roteador fragmenta; não descarta para pedir reenvio.",
+   "B": "O roteador não altera a MTU do enlace.",
+   "C": "A MTU é característica do enlace; o roteador não a ajusta.",
+   "E": "TTL controla o tempo de vida, não é usado para remontagem; o campo certo é Flags."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-33",
+  "topico": "fundamentos-redes",
+  "regra": "No IPv6 não há ARP: o MAC é descoberto pelo NDP (Neighbor Discovery, mensagens ICMPv6 Neighbor Solicitation/Advertisement).",
+  "certa": "No IPv6, a resolução de endereço IP para MAC é feita pelo Neighbor Discovery Protocol (NDP), que substitui o ARP.",
+  "erradas": {
+   "A": "VPN cria túneis seguros; não resolve endereço MAC.",
+   "C": "Leasing é o empréstimo de IPs pelo DHCP.",
+   "D": "\"Deering\" não é protocolo de descoberta de MAC.",
+   "E": "Proxy ARP é recurso do IPv4."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-34",
+  "topico": "gerencia-snmp",
+  "regra": "GetBulkRequest (SNMPv2) busca muitos valores de uma vez, evitando várias GetNext.",
+  "certa": "A GetBulkRequest recupera grande quantidade de dados numa única requisição, eliminando a sobrecarga de várias mensagens GetNext seguidas.",
+  "erradas": {
+   "A": "GetRequest lê valores específicos, um pedido por vez.",
+   "B": "InformRequest é notificação confirmada entre gerentes/agentes.",
+   "D": "GetNextRequest exige uma mensagem para cada próximo objeto, gerando a sobrecarga.",
+   "E": "InformBulkRequest não existe no SNMP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-35",
+  "topico": "voip",
+  "regra": "No INVITE SIP, o corpo SDP traz IP (c=) e porta/codec (m=) de quem convida para receber a mídia.",
+  "certa": "O corpo SDP informa c=IN IP4 167.180.112.24 (IP de Luiza) e m=audio 38060 RTP/AVP 0: ela quer receber áudio na porta 38060, via RTP, codec PCMU.",
+  "erradas": {
+   "A": "O Via indica o endereço do remetente (Luiza) por onde passa a requisição, não o IP de João.",
+   "B": "Content-Length é em bytes, não bits.",
+   "C": "CALL-ID é identificador único da chamada, não endereço de gerenciador.",
+   "D": "A linha INVITE traz método, URI e versão SIP; não é requisição RTP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-36",
+  "topico": "enlace-ethernet",
+  "regra": "Mesma VLAN em switches diferentes: a ligação entre eles deve ser trunk (802.1Q); portas dos hosts ficam como access.",
+  "certa": "Mário e Jair estão na VLAN 20 em switches diferentes, e há também a VLAN 200. A porta 24 que interliga os switches precisa ser tronco, para levar o tráfego de várias VLANs marcadas.",
+  "erradas": {
+   "A": "Porta de acesso leva só uma VLAN; não serve para as VLANs 20 e 200 entre switches.",
+   "C": "Portas dos computadores devem ser de acesso; o problema está no enlace entre switches.",
+   "D": "A porta do host Jair não deve ser tronco, e a 24 continuaria errada.",
+   "E": "A porta do host Mário não deve ser tronco, e a 24 continuaria errada."
+  },
+  "discutivel": false
+ }
+]

@@ -1,0 +1,2590 @@
+[
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-31",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Mateus configurou um pipeline CI/CD para o projeto TJApp no GitLab. O repositório de TJApp denomina-se TJAppRepo. Mateus precisou controlar o comportamento do pipeline de TJApp condicionando o início de sua execução aos eventos de push de tags para o TJAppRepo. Para aplicar essa condição ao pipeline de TJApp, Mateus precisou modificar o arquivo .gitlab-ci.yml na raiz de TJAppRepo, adicionando uma regra na seção:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "default;"
+   },
+   {
+    "letra": "B",
+    "texto": "include;"
+   },
+   {
+    "letra": "C",
+    "texto": "stages;"
+   },
+   {
+    "letra": "D",
+    "texto": "variables;"
+   },
+   {
+    "letra": "E",
+    "texto": "workflow."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-33",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.9
+   },
+   {
+    "id": "desenvolvimento-seguro",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de analista de sistemas Alfa aplica o DevSecOps ativamente em seu processo de desenvolvimento de software. Todos os membros da equipe Alfa são incentivados a se preocuparem com a segurança do software de forma proativa desde o início do processo de desenvolvimento, aplicando diretamente a prática DevSecOps:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "shift left;"
+   },
+   {
+    "letra": "B",
+    "texto": "rastreabilidade;"
+   },
+   {
+    "letra": "C",
+    "texto": "auditabilidade;"
+   },
+   {
+    "letra": "D",
+    "texto": "visibilidade;"
+   },
+   {
+    "letra": "E",
+    "texto": "bug bounty."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-34",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista de sistemas Bravo desenvolveu o webservice TJService para o TJDFT sem mecanismos de controle de segurança. A comunicação de TJService ocorre conforme especificações do protocolo SOAP (Simple Object Access Protocol). A fim de proteger a troca de mensagens de TJService, Bravo foi orientado pelo TJDFT a implementar o suporte à autenticação baseada em token.\n\nOs mecanismos de proteção de mensagens SOAP baseados em token que Bravo deve implementar são definidos na especificação Web Services:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Dynamic Discovery;"
+   },
+   {
+    "letra": "B",
+    "texto": "Addressing;"
+   },
+   {
+    "letra": "C",
+    "texto": "Reliable Messaging;"
+   },
+   {
+    "letra": "D",
+    "texto": "Security;"
+   },
+   {
+    "letra": "E",
+    "texto": "Make Connection."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-35",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista de sistemas Pedro desenvolveu o webservice RService aplicando o estilo de arquitetura REST (Representational State Transfer). As aplicações clientes que utilizam o RService são desenvolvidas de forma desacoplada e dissociada de RService e manipulam os recursos de RService através de representações transferidas em mensagens autodescritivas.\n\nPara habilitar a independência no desenvolvimento de aplicações clientes com o uso de representações em mensagens autodescritivas, Pedro aplicou em RService o princípio REST:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "arquitetura cliente-servidor;"
+   },
+   {
+    "letra": "B",
+    "texto": "código sob demanda;"
+   },
+   {
+    "letra": "C",
+    "texto": "interface uniforme;"
+   },
+   {
+    "letra": "D",
+    "texto": "sistema em camadas;"
+   },
+   {
+    "letra": "E",
+    "texto": "capacidade de cache."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-36",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Ester implementou um teste automatizado de nome ETest para o software TJApp. O ETest avalia se TJApp é capaz de executar seu fluxo de execução principal de forma completa, em um ambiente muito semelhante ao do usuário final. Portanto, o ETest implementado por Ester é do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "regressão visual;"
+   },
+   {
+    "letra": "B",
+    "texto": "unitário;"
+   },
+   {
+    "letra": "C",
+    "texto": "desempenho;"
+   },
+   {
+    "letra": "D",
+    "texto": "ponta a ponta;"
+   },
+   {
+    "letra": "E",
+    "texto": "exploratório."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-40",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na página web que Maria está desenvolvendo, há um botão que, quando é clicado, exibe data e hora correntes. O código que implementa essa característica corretamente é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "<button id=\"xpto\" onclick= get(\"xpto\").innerHTML=Date()\">…</button>"
+   },
+   {
+    "letra": "B",
+    "texto": "<button onclick=\"button.innerHTML=Date()\">…</button>"
+   },
+   {
+    "letra": "C",
+    "texto": "<button onclick=\"this.innerHTML=Date()\">…</button>"
+   },
+   {
+    "letra": "D",
+    "texto": "<button onclick=exhibit Date()>…</button>"
+   },
+   {
+    "letra": "E",
+    "texto": "<button onclick=\"function() return Date()\">…</button>"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-41",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do JavaScript, analise as afirmativas a seguir a respeito do comportamento do JS de mover declarações para o top (em inglês, Hoisting).\nI. Variáveis declaradas por meio de var podem ser utilizadas antes de declaradas.\nII. Variáveis declaradas com let e const são movidas para o topo do bloco somente quando inicializadas na declaração.\nIII. Usar uma constante (const) antes de declarada gera um erro de sintaxe.\n\nEstá correto o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "somente I;"
+   },
+   {
+    "letra": "B",
+    "texto": "somente I e II;"
+   },
+   {
+    "letra": "C",
+    "texto": "somente I e III;"
+   },
+   {
+    "letra": "D",
+    "texto": "somente II e III;"
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-43",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código Python 3.9 a seguir.\n\n```\nclass Teste:\n  def ----------\n    self.altura = xaltura\n    self.largura = xlargura\n\n  def dimensoes(self):\n    print(\"altura = \" + str(self.altura) + \"\\n\" \\\n          + \"largura = \" + str(self.largura))\nx = Teste(12, 20)\nx.dimensoes()\n```\n\nPara que a execução desse código exiba\n\n```\naltura = 12\nlargura = 20\n```\n\no trecho tracejado na segunda linha deve ser substituído por:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "__init__(self, xaltura, xlargura):"
+   },
+   {
+    "letra": "B",
+    "texto": "__init__(xaltura, xlargura):"
+   },
+   {
+    "letra": "C",
+    "texto": "init (xaltura, xlargura):"
+   },
+   {
+    "letra": "D",
+    "texto": "new (self, args[xaltura, xlargura]):"
+   },
+   {
+    "letra": "E",
+    "texto": "new (self, xaltura, xlargura):"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-44",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código PHP a seguir.\n\n```\n<?php\n$ligacao = new mysqli(\"localhost\",\"ms\",\"392\",\"BD\");\n$sql = \"SELECT c1, c2 FROM TABELA ORDER BY c2\";\nif ($retorno = $ligacao●query($sql)) {\n   while ($linha = $retorno●fetch_row()) {\n     printf (\"%s (%s)\\n\", $linha[0], $linha[1]);\n   }\n   $retorno●free_result();\n}\n$ligacao●close();\n?>\n```\n\nDado que o símbolo ● não faz parte do código PHP e deve ser substituído, o substituto para a sintaxe correta desse código é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "."
+   },
+   {
+    "letra": "B",
+    "texto": "|"
+   },
+   {
+    "letra": "C",
+    "texto": ">>"
+   },
+   {
+    "letra": "D",
+    "texto": "->"
+   },
+   {
+    "letra": "E",
+    "texto": "<<"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-45",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código PHP exibido a seguir.\n\n```\n<?php declare(strict_types=1);\nfunction fun(int $a, int $b) : int {\n  if ($b == 0) {return $a;}\n  else {return fun($b, $a % $b);}\n}\n----------;\n?>\n```\n\nNesse contexto, considere o quadro a seguir, que mostra os possíveis efeitos na execução do código acima quando o trecho pontilhado é substituído por cada um dos trechos substitutos.\n\nCaso | Trecho substituto | Efeito\nI | echo fun(20,690) | O valor 10 é exibido.\nII | echo fun(13,17) | O valor 1 é exibido.\nIII | echo fun(20.5,40) | O valor 20 é exibido.\n\nOs efeitos estão corretamente descritos nos casos:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "somente I;"
+   },
+   {
+    "letra": "B",
+    "texto": "somente I e II;"
+   },
+   {
+    "letra": "C",
+    "texto": "somente I e III;"
+   },
+   {
+    "letra": "D",
+    "texto": "somente II e III;"
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-29",
+  "topicos": [
+   {
+    "id": "transacoes-distribuidas",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "No processamento de transações distribuídas em gerenciadores de bancos de dados, o algoritmo frequentemente empregado para garantir que todos os participantes de uma transação distribuída tenham conhecimento do seu desfecho é conhecido como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "D-commit;"
+   },
+   {
+    "letra": "B",
+    "texto": "Dynamic Data Exchange;"
+   },
+   {
+    "letra": "C",
+    "texto": "Liveness;"
+   },
+   {
+    "letra": "D",
+    "texto": "Multi-commit;"
+   },
+   {
+    "letra": "E",
+    "texto": "Two-phase commit."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-31",
+  "topicos": [
+   {
+    "id": "programacao-assincrona",
+    "confianca": 0.7
+   },
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir escrito utilizando o framework Node.js:\n\n```\nvar events = require('events');\n\nvar myEmitter = new events.EventEmitter();\n\nconst callbackA = () => {\n  process.stdout.write('A')\n  myEmitter.removeListener('event', callbackB);\n};\n\nconst callbackB = () => {\n  process.stdout.write('B')\n  myEmitter.removeListener('event', callbackA);\n}\n\nconst callbackC = () => {\n  process.stdout.write('C')\n}\n\nmyEmitter.on('event', callbackA);\nmyEmitter.on('event', callbackB);\nmyEmitter.on('event', callbackC);\n\nmyEmitter.emit('event');\nmyEmitter.emit('event');\n```\n\nAo executar esse programa em um terminal será escrito na saída padrão",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "AC"
+   },
+   {
+    "letra": "B",
+    "texto": "AACC"
+   },
+   {
+    "letra": "C",
+    "texto": "ABCC"
+   },
+   {
+    "letra": "D",
+    "texto": "ABCAC"
+   },
+   {
+    "letra": "E",
+    "texto": "ABCABC"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-32",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código da página HTML a seguir:\n\n```\n 1 <!DOCTYPE html>\n 2 <html>\n 3     <head>\n 4         <script type=\"text/javascript\" src=\"jquery.min.js\"></script>\n 5         <script type=\"text/javascript\" language=\"javascript\">\n 6             $(function() {\n 7\n 8             });\n 9         </script>\n10     </head>\n11     <body>\n12         <p class=\"title\">TEXTO_A</p>\n13         <p id=\"title\">TEXTO_B</p>\n14         <p>TEXTO_C</p>\n15     </body>\n16 </html>\n```\n\nA instrução jQuery que, ao ser incluída na linha 7, irá alterar para vermelho somente a cor da palavra TEXTO_A nessa página é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "$(\"p > title\").css(\"color\", \"red\")."
+   },
+   {
+    "letra": "B",
+    "texto": "$(\"#title\").css(\"color\", \"red\")."
+   },
+   {
+    "letra": "C",
+    "texto": "$(\".title\").css(\"color\", \"red\")."
+   },
+   {
+    "letra": "D",
+    "texto": "$(\"p, title\").css(\"color\", \"red\")."
+   },
+   {
+    "letra": "E",
+    "texto": "$(\":title\").css(\"color\", \"red\")."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-33",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "PrimeFaces versão 8.0 é uma biblioteca amplamente utilizada por empresas de software. O código da página web a seguir foi escrito utilizando essa biblioteca:\n\n```\n<!DOCTYPE html>\n\n<html xmlns=\"http://www.w3c.org/1999/xhtml\"\n      xmlns:h=\"http://xmlns.jcp.org/jsf/html\"\n      xmlns:p=\"http://primefaces.org/ui\">\n\n    <h:head></h:head>\n\n    <h:body>\n        <p:textEditor />\n    </h:body>\n\n</html>\n```\n\nPara especificar que o componente <p:textEditor /> não seja exibido após a renderização da página, este componente deve ser utilizado da seguinte forma:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "<p:textEditor disabled=\"true\" />"
+   },
+   {
+    "letra": "B",
+    "texto": "<p:textEditor display=\"none\" />"
+   },
+   {
+    "letra": "C",
+    "texto": "<p:textEditor rendered=\"false\" />"
+   },
+   {
+    "letra": "D",
+    "texto": "<p:textEditor show=\"false\" />"
+   },
+   {
+    "letra": "E",
+    "texto": "<p:textEditor visible=\"false\" />"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-34",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma das práticas que o Maven incentiva é especificar e fazer referência a variáveis para evitar a repetição de um mesmo valor em vários locais diferentes. Desse modo, para acessar a variável predefinida project.basedir, você deve referenciá-la no arquivo POM como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "<project.basedir>"
+   },
+   {
+    "letra": "B",
+    "texto": "${project.basedir}"
+   },
+   {
+    "letra": "C",
+    "texto": "`project.basedir`"
+   },
+   {
+    "letra": "D",
+    "texto": "%project.basedir%"
+   },
+   {
+    "letra": "E",
+    "texto": "#(project.basedir)"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-35",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir, que descreve a entidade Departamento:\n\n```\n 1 @Entity @Access(AccessType.FIELD)\n 2 @Table(name=\"departamentos\")\n 3 public class Departamento {\n 4\n 5   @Id\n 6   private long id;\n 7\n 8   @Transient\n 9   private String nome;\n10\n11\n12   public String getNome() {\n13     return nome == null ? \"\" : nome.toUpperCase();\n14   }\n15\n16 }\n```\n\nAssinale a opção que apresenta as anotações JPA 2.0 que devem ser incluídas na linha 11 para que a JPA utilize o método getNome() como mapeamento para a coluna nome da tabela departamentos nas operações de persistência.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "@Column(name=\"nome\") @Access(AccessType.PROPERTY)"
+   },
+   {
+    "letra": "B",
+    "texto": "@Basic(field=\"nome\") @Access(AccessType.PROPERTY)"
+   },
+   {
+    "letra": "C",
+    "texto": "@Basic(field=\"nome\") @Access(AccessType.FIELD)"
+   },
+   {
+    "letra": "D",
+    "texto": "@Column(name=\"nome\") @Access(AccessType.FIELD)"
+   },
+   {
+    "letra": "E",
+    "texto": "@Column(field=\"nome\") @Access(AccessType.FIELD)"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-36",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.9
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma aplicação mobile enviou a um gateway de APIs REST várias solicitações idênticas em sequência utilizando o método HTTP PUT. Essas solicitações idênticas resultaram em nenhuma alteração de estado do sistema de backend, a exceção da primeira solicitação que atualizou um registro no banco de dados. Nesse contexto, é correto afirmar que essa solicitação HTTP é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "acoplada."
+   },
+   {
+    "letra": "B",
+    "texto": "balanceada."
+   },
+   {
+    "letra": "C",
+    "texto": "full-duplex."
+   },
+   {
+    "letra": "D",
+    "texto": "idempotente."
+   },
+   {
+    "letra": "E",
+    "texto": "segura."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-37",
+  "topicos": [
+   {
+    "id": "git",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre os comandos da ferramenta de controle de versões Git, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o comando git add altera simultaneamente os repositórios local e remoto."
+   },
+   {
+    "letra": "B",
+    "texto": "o comando git commit envia para o repositório remoto as alterações no espaço de trabalho local."
+   },
+   {
+    "letra": "C",
+    "texto": "o comando git status faz o download do repositório remoto para o espaço de trabalho local."
+   },
+   {
+    "letra": "D",
+    "texto": "o comando git push somente faz o upload das alterações que já estão em um commit."
+   },
+   {
+    "letra": "E",
+    "texto": "o comando git pull resolve automaticamente qualquer conflito entre os códigos dos repositórios local e remoto."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-49",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Mockito 4.8.0 é um framework que tem como objetivo fazer testes unitários em aplicações Java. O pacote nativo de verificação de erros é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "org.mockito.configuration.stacktrace."
+   },
+   {
+    "letra": "B",
+    "texto": "org.mockito.exceptions.verification."
+   },
+   {
+    "letra": "C",
+    "texto": "org.mockito.invocation.listeners."
+   },
+   {
+    "letra": "D",
+    "texto": "org.mkt.failures.checking."
+   },
+   {
+    "letra": "E",
+    "texto": "org.mkt.errors.verifing."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-41",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.7
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do HTML e CSS, analise o código a seguir numa página Web.\n\n```\np.centro {\n  text-align: center;\n  color: blue;\n}\n```\n\nSobre esse trecho, é correto afirmar que a cor e o alinhamento serão aplicados",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "à classe denominada “p.centro”."
+   },
+   {
+    "letra": "B",
+    "texto": "à classe denominada “p”."
+   },
+   {
+    "letra": "C",
+    "texto": "aos elementos com a tag <p> que tenham a classe “centro”."
+   },
+   {
+    "letra": "D",
+    "texto": "aos elementos com id = “p” que tenham a classe “centro”."
+   },
+   {
+    "letra": "E",
+    "texto": "aos elementos que tenham a classe “p.centro”."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-42",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.7
+   },
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o trecho abaixo.\n\n```\n<h1 id=\"teste\"></h1>\n<script>\n-----\nconst x = JSON.parse(xpto);\ndocument.getElementById(\"teste\").innerHTML =\nx.alunos[1].nome + \" \" + x.alunos[1].sobreNome;\n</script>\n```\n\nPara que o nome Maria Bueno seja exibido no elemento da primeira linha (tag h1), o trecho tracejado deve ser substituído por:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "let '{\"alunos\":[' +\n'{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" },' +\n'{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" }]}';"
+   },
+   {
+    "letra": "B",
+    "texto": "let '{\"xpto\":[' +\n'{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' +\n'{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';"
+   },
+   {
+    "letra": "C",
+    "texto": "let alunos = '{\"xpto\":[' +\n'{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' +\n'{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';"
+   },
+   {
+    "letra": "D",
+    "texto": "let xpto = '{\"alunos\":[' +\n'{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' +\n'{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';"
+   },
+   {
+    "letra": "E",
+    "texto": "let xpto = alunos '{[' +\n'{nome:\"Edson\",sobreNome:\"Arantes\" },' +\n'{nome:\"Maria\",sobreNome:\"Bueno\" }]}';"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-43",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe a declaração abaixo no contexto de páginas Web.\n\n```\n<div class=\"jumbotron\">\n  <h1>Teste</h1>\n  <p>Frase inicial...</p>\n</div>\n```\n\nAssinale o framework usualmente associado à classe utilizada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Angular Material."
+   },
+   {
+    "letra": "B",
+    "texto": "Bootstrap."
+   },
+   {
+    "letra": "C",
+    "texto": "CSS."
+   },
+   {
+    "letra": "D",
+    "texto": "JSON."
+   },
+   {
+    "letra": "E",
+    "texto": "SpringBoot."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-45",
+  "topicos": [
+   {
+    "id": "programacao-assincrona",
+    "confianca": 0.6
+   },
+   {
+    "id": "arquitetura-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código Node.JS, exibido a seguir, que estabelece um servidor HTTP que recebe e responde mensagens.\n\n```\nvar http = require('http');\nhttp.createServer(function (req, res) {\n  res.write('Ok');\n  res.end();\n}).listen(8080);\n```\n\nAssinale a afirmativa correta a respeito dessa operação.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A função definida é executada somente em caso de erro de parâmetros."
+   },
+   {
+    "letra": "B",
+    "texto": "A função definida é sempre executada no lado cliente."
+   },
+   {
+    "letra": "C",
+    "texto": "O parâmetro req da função definida deve ser do tipo http.IncomingMessage object."
+   },
+   {
+    "letra": "D",
+    "texto": "O parâmetro req da função definida é opcional."
+   },
+   {
+    "letra": "E",
+    "texto": "O parâmetro res da função definida é opcional."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-46",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   },
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere o código Java a seguir.\n\n```\npublic class Main {\n  public static void main(String[] args) {\n    int k = 0;\n    while (k < 9) {\n      k++;\n      if (k == 4) {\n        break;\n      } else if (k % 2 == 0) {\n          continue;\n      }\n      System.out.println(k);\n    }\n  }\n}\n```\n\nAssinale a lista de números exibidos na execução desse código.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 3"
+   },
+   {
+    "letra": "B",
+    "texto": "1 2 3"
+   },
+   {
+    "letra": "C",
+    "texto": "1 2 3 4"
+   },
+   {
+    "letra": "D",
+    "texto": "1 3 5 7"
+   },
+   {
+    "letra": "E",
+    "texto": "1 3 5 7 9"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-47",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o trecho de código JavaScript a seguir.\n\n```\nconst xxxxx = ...\n\nlet texto = \"\";\nfor (const x of xxxxx) {\n  texto += x;\n}\n```\n\nAssinale a definição de xxxxx que não funciona para o código acima.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "const xxxxx = \"abcdefghijklmnopqrstuvwxyz\";"
+   },
+   {
+    "letra": "B",
+    "texto": "const xxxxx = [undefined, null];"
+   },
+   {
+    "letra": "C",
+    "texto": "const xxxxx = {10,12,14};"
+   },
+   {
+    "letra": "D",
+    "texto": "const xxxxx = new Set([\"a\",\"b\",\"c\"]);"
+   },
+   {
+    "letra": "E",
+    "texto": "const xxxxx = new Map([[\"Um\", 1], [\"Dois\", 2]]);"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-48",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe os dois comandos de atribuição do JavaScript.\n\n```\nlet X = -100;\nX <<= 5;\n```\n\nAssinale o valor de X após a execução desses comandos.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0"
+   },
+   {
+    "letra": "B",
+    "texto": "3"
+   },
+   {
+    "letra": "C",
+    "texto": "-100"
+   },
+   {
+    "letra": "D",
+    "texto": "-200"
+   },
+   {
+    "letra": "E",
+    "texto": "-3200"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-56",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O SwaggerEditor permite editar e documentar APIs. Em relação ao tema, assinale V para a afirmativa verdadeira e F para a falsa.\n\nI. O editor pode ser utilizado online como uma ferramenta web de código aberto ou ser instalada e executada localmente a partir de um servidor.\nII. A página inicial da versão online é composta por quatro elementos de interface: um toolbar, um painel de edição de API, um painel de visualização de documentos e um painel para testar os webhooks e chamadas da API.\nIII. O editor, na versão online, salva os códigos da APIs nos formatos das especificações YAML, JSON e XML.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V, F e F."
+   },
+   {
+    "letra": "B",
+    "texto": "V, V e F."
+   },
+   {
+    "letra": "C",
+    "texto": "V, F e V."
+   },
+   {
+    "letra": "D",
+    "texto": "F, V e V."
+   },
+   {
+    "letra": "E",
+    "texto": "F, F e V."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-57",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.9
+   },
+   {
+    "id": "testes-software",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando o DevOps e suas boas práticas, analise os itens a seguir:\n\nI. Testes integrados são uma parte importante do processo DevOps. Esses testes devem levar em consideração as práticas de Test-Driven Development e Behavior-Driven Development, dessa forma a execução automática desses testes pode ser integrada ao pipeline de CI. No entanto, é importante integrar outros tipos de testes, como testes funcionais ou testes de integração, que permitem que o aplicativo seja testado funcionalmente do início ao fim com os outros componentes do seu ecossistema.\nII. Recomenda-se automatizar apenas as tarefas críticas que envolvam poucas atualizações na implementação e nos testes dos aplicativos nas infraestruturas. Essas tarefas devem ser automatizadas em scripts que podem ser facilmente integradas e executadas em pipelines de CI/CD.\nIII. A construção de pipelines de CI/CD envolvem a escolha de ferramentas de DevOps adequadas pelas equipes considerando a natureza da empresa. E necessário levar em conta aspectos financeiros, avaliar entre ferramentas de código aberto e gratuitas e as proprietárias, que são mais ricas em recursos e suporte, mas exigem um investimento significativo.\n\nEstá correto apenas o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e III."
+   },
+   {
+    "letra": "B",
+    "texto": "I."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III."
+   },
+   {
+    "letra": "E",
+    "texto": "II."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-59",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Swagger é uma plataforma que possui diversas ferramentas, entre as quais o SwaggerHub. Em relação ao SwaggerHub, analise os itens a seguir:\nI. Permite que os desenvolvedores definam suas APIs no formato OpenAPI ou AsyncAPI.\nII. É uma plataforma colaborativa capaz de hospedar todas as definições de APIs em um único local.\nIII. Para o AsyncAPI, gera códigos de servidor e cliente e envia-os por push para as plataformas GitHub, GitLab, Bitbucket ou Azure DevOps Services.\n\nEstá correto apenas o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II."
+   },
+   {
+    "letra": "C",
+    "texto": "II e III."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III."
+   },
+   {
+    "letra": "E",
+    "texto": "III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-61",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "JUnit é um framework que facilita o desenvolvimento e execução de testes unitários em códigos Java. Ao contrário das versões anteriores, o JUnit 5 é composto por muitos módulos oriundos de três subprojetos diferentes conhecidos como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "IntelliJ IDEA, Spring Boot e Ant."
+   },
+   {
+    "letra": "B",
+    "texto": "Plataforma JUnit, Maven e Eclipse."
+   },
+   {
+    "letra": "C",
+    "texto": "Gradle, Jupyter Notebook e Mockito."
+   },
+   {
+    "letra": "D",
+    "texto": "Plataforma JUnit, JUnit Jupiter e JUnit Vintage."
+   },
+   {
+    "letra": "E",
+    "texto": "Visual Studio Code, Gradle e Plataforma Vintage."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-74",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   },
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir em linguagem de programação Java:\n\n```\npublic class Programa {\n\n    public static void main(String[] args) {\n\n        int a = 9;\n        int b = 5;\n\n        int x= (a ^ b) >>> 1;\n\n        System.out.println(\"x = \" + x);\n    }\n}\n```\n\nAo executar esse programa em um terminal, será escrito na saída padrão:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "x = 2"
+   },
+   {
+    "letra": "B",
+    "texto": "x = 3"
+   },
+   {
+    "letra": "C",
+    "texto": "x = 4"
+   },
+   {
+    "letra": "D",
+    "texto": "x = 5"
+   },
+   {
+    "letra": "E",
+    "texto": "x = 6"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-75",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.6
+   },
+   {
+    "id": "rest-graphql",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O JavaScript Object Notation (JSON) é um formato de intercâmbio de dados baseado em texto. De acordo com a gramática JSON, especificada na RFC 8259, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um array é representado como colchetes em torno de zero ou mais elementos."
+   },
+   {
+    "letra": "B",
+    "texto": "uma string começa e termina com crases."
+   },
+   {
+    "letra": "C",
+    "texto": "nomes literais devem ser utilizados em caixa alta."
+   },
+   {
+    "letra": "D",
+    "texto": "um número é representado na base 16 usando símbolos alfanuméricos."
+   },
+   {
+    "letra": "E",
+    "texto": "um objeto é representado como um par de parênteses em torno de zero ou mais pares nome/valor."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-76",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Analise o código a seguir, que descreve a entidade Carro:\n\n```\n 1 @Entity @Table(name=\"carros\")\n 2 public class Carro{\n 3\n 4     @Id\n 5     private long id;\n 6\n 7     private String modelo;\n 8\n 9\n10     private Collection<String> cores;\n11 }\n```\n\nA anotação JPA, versão 2.0, a ser incluída na linha 9 para indicar que as cores da entidade Carro devem ser armazenadas em uma tabela separada da tabela carros, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "@CollectionAttribute"
+   },
+   {
+    "letra": "B",
+    "texto": "@ElementCollection"
+   },
+   {
+    "letra": "C",
+    "texto": "@Embeddable"
+   },
+   {
+    "letra": "D",
+    "texto": "@Embedded"
+   },
+   {
+    "letra": "E",
+    "texto": "@InnerTable"
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-77",
+  "topicos": [
+   {
+    "id": "git",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O comando que pode ser executado na ferramenta de versionamento Git para exibir a lista dos arquivos alterados no diretório de trabalho local é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "git fetch"
+   },
+   {
+    "letra": "B",
+    "texto": "git gc"
+   },
+   {
+    "letra": "C",
+    "texto": "git status"
+   },
+   {
+    "letra": "D",
+    "texto": "git prune"
+   },
+   {
+    "letra": "E",
+    "texto": "git remote"
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-65",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.85
+   },
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na linguagem Javascript, valores podem ser convertidos para o tipo boolean, o qual possui as opções true e false.\n\nAssim, marque (T) para a opção que resulta em true quando convertida para boolean e (F) para aquela que resulta em false.\n\n( ) string vazia (“”) ( ) null ( ) undefined As opções são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "T – F – T."
+   },
+   {
+    "letra": "B",
+    "texto": "T – T – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – T."
+   },
+   {
+    "letra": "D",
+    "texto": "F – T – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-66",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia a descrição a seguir.\n\nTrata-se de um padrão que fornece uma interface para criar famílias de objetos relacionados ou dependentes, sem especificar suas classes concretas, seja porque estas ainda são desconhecidas ou para permitir maior escalabilidade no futuro.\n\nO padrão de projeto descrito é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Builder."
+   },
+   {
+    "letra": "B",
+    "texto": "Singleton."
+   },
+   {
+    "letra": "C",
+    "texto": "Abstract Factory."
+   },
+   {
+    "letra": "D",
+    "texto": "Decorator."
+   },
+   {
+    "letra": "E",
+    "texto": "Template Method."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-67",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Historicamente, as equipes de desenvolvimento trabalhavam de forma isolada por grandes períodos, atrasando a junção de suas modificações na ramificação principal (master) até a conclusão completa de suas tarefas. Essa prática resultava em fusões de código complexas e demoradas, além de propiciar o acúmulo de erros. Consequentemente, a agilidade na distribuição de novas atualizações aos clientes era severamente comprometida.\n\nIsso posto, a solução para o problema descrito é a (o):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Entrega Contínua."
+   },
+   {
+    "letra": "B",
+    "texto": "Monitoramento."
+   },
+   {
+    "letra": "C",
+    "texto": "Implantação Contínua."
+   },
+   {
+    "letra": "D",
+    "texto": "Build."
+   },
+   {
+    "letra": "E",
+    "texto": "Integração Contínua."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-62",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia os trechos a seguir.\n\n1. São realizados para assegurar que múltiplos componentes funcionem corretamente quando combinados. Este tipo de teste envolve a combinação de unidades testadas em grupos para verificar se elas funcionam corretamente em interação umas com as outras. Tais testes visam detectar problemas que podem surgir nas interfaces entre os módulos, abordando erros de comunicação e interações indesejadas entre diferentes partes do programa.\n\n2. São vitais para garantir que alterações no software, como a adição de novos módulos, não introduzam erros indesejados em funcionalidades existentes. A execução de um subconjunto de testes já realizados é essencial após quaisquer modificações. Este tipo de teste visa descobrir problemas que possam ter surgido em decorrência de mudanças na configuração do software, garantindo assim que os comportamentos esperados não sejam afetados.\n\nTraduzidos e adaptados de: PRESSMAN, Roger S. Software Engineering: a practitioner’s approach. 5th ed., 2001.\n\nOs trechos 1 e 2, tratam, respectivamente, de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "testes de regressão e testes de integração."
+   },
+   {
+    "letra": "B",
+    "texto": "testes de integração e testes de fluxo de dados."
+   },
+   {
+    "letra": "C",
+    "texto": "testes de regressão e testes unitários."
+   },
+   {
+    "letra": "D",
+    "texto": "testes de integração e testes de regressão."
+   },
+   {
+    "letra": "E",
+    "texto": "testes unitários e testes de regressão."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-66",
+  "topicos": [
+   {
+    "id": "git",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia a descrição a seguir.\n\n“É uma cópia de um repositório existente para o seu próprio namespace ou conta, permitindo realizar alterações e experimentar o projeto livremente, pois a cópia é totalmente sua e você tem permissão para fazer push para ela”.\n\nO elemento do sistema de controle de versão git correspondente à descrição citada é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tag."
+   },
+   {
+    "letra": "B",
+    "texto": "Branch."
+   },
+   {
+    "letra": "C",
+    "texto": "Fork."
+   },
+   {
+    "letra": "D",
+    "texto": "Commit."
+   },
+   {
+    "letra": "E",
+    "texto": "GitLab."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-67",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "DevOps integra desenvolvimento e operações, promovendo a automação e a colaboração contínua para acelerar a entrega de software e melhorar sua qualidade. Essa cultura visa otimizar todo o ciclo de vida do desenvolvimento, desde o planejamento até a produção e monitoramento, garantindo maior agilidade e confiabilidade.\n\nConsiderando esse cenário, assinale a opção que apresenta ferramentas mais direcionadas para a etapa de build.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Gradle, Maven e Make."
+   },
+   {
+    "letra": "B",
+    "texto": "Grafana, Trello e Vagrant."
+   },
+   {
+    "letra": "C",
+    "texto": "Eclipse, NetBeans e git."
+   },
+   {
+    "letra": "D",
+    "texto": "Nagios, kubernetes e Selenium."
+   },
+   {
+    "letra": "E",
+    "texto": "Jira, Puppet e VS Code."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-64",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O sistema corporativo de um órgão estadual é um monólito cujas publicações em produção exigem a reimplantação completa da aplicação, com janelas longas e alto risco. A equipe de arquitetura propõe migração gradual para microsserviços e submete a proposta a parecer técnico.\n\nNesse contexto, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a arquitetura de microsserviços permite implantações independentes, mas exige que todos os serviços utilizem um único banco de dados e compartilhem o mesmo esquema."
+   },
+   {
+    "letra": "B",
+    "texto": "a arquitetura de microsserviços isola as responsabilidades dos serviços e, por isso, torna dispensáveis os testes de integração quando os testes unitários forem aprovados."
+   },
+   {
+    "letra": "C",
+    "texto": "monólitos e microsserviços diferenciam-se principalmente pelas linguagens e pelos frameworks adotados, mantendo formas equivalentes de implantação e comunicação."
+   },
+   {
+    "letra": "D",
+    "texto": "a arquitetura de microsserviços organiza a aplicação em serviços autônomos e implantáveis independentemente, favorecendo entregas graduais e escalabilidade seletiva, mas aumentando a complexidade operacional."
+   },
+   {
+    "letra": "E",
+    "texto": "a arquitetura de microsserviços reduz o acoplamento entre os módulos e elimina a latência de comunicação, pois cada serviço executa isoladamente no ambiente distribuído."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-65",
+  "topicos": [
+   {
+    "id": "testes-software",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Após corrigir um defeito no módulo de cálculo de um sistema de multas, a equipe percebeu que uma funcionalidade de emissão de guias, antes estável, passou a apresentar erro. Para evitar novas ocorrências, decidiu-se que, a cada modificação no código, a suíte de testes já existente será reexecutada, verificando se as funcionalidades que operavam corretamente continuam a operar.\n\nEssa reexecução sistemática corresponde ao teste",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "unitário, por verificar o menor componente testável do sistema de forma isolada das suas dependências."
+   },
+   {
+    "letra": "B",
+    "texto": "de regressão, por reexecutar testes já realizados a fim de verificar se as modificações introduziram defeitos em partes do software que antes funcionavam corretamente."
+   },
+   {
+    "letra": "C",
+    "texto": "de integração, por verificar as interfaces e a interação entre módulos combinados do sistema."
+   },
+   {
+    "letra": "D",
+    "texto": "de aceitação, por validar o sistema contra as necessidades do usuário em ambiente de homologação."
+   },
+   {
+    "letra": "E",
+    "texto": "de desempenho, por medir tempos de resposta e vazão do sistema sob diferentes cargas de trabalho."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-66",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "No sistema de acompanhamento processual de um tribunal, sempre que um processo muda de estado, diversos componentes interessados — o painel de estatísticas, o serviço de notificação por e-mail e a integração com sistema externo — devem ser avisados automaticamente da mudança, sem que o objeto que representa o processo conheça as classes concretas desses interessados, que podem ser acrescentados ou removidos em tempo de execução.\n\nAssinale a opção que indica o padrão de projeto (GoF) adequado para esse requisito.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Singleton."
+   },
+   {
+    "letra": "B",
+    "texto": "Adapter."
+   },
+   {
+    "letra": "C",
+    "texto": "Observer."
+   },
+   {
+    "letra": "D",
+    "texto": "Builder."
+   },
+   {
+    "letra": "E",
+    "texto": "Facade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-67",
+  "topicos": [
+   {
+    "id": "git",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma equipe que utiliza Git, uma ramificação de funcionalidade possui commits próprios ainda não integrados, enquanto a ramificação principal também recebeu novos commits. A equipe avalia como incorporar as alterações da ramificação principal à ramificação de funcionalidade e revisa as diferenças entre merge, rebase, fetch e pull.\n\nNesse contexto de históricos divergentes, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o merge reaplica os commits da funcionalidade sobre a principal, preservando seus hashes; o rebase cria um commit de mesclagem; e o fetch integra automaticamente as alterações baixadas."
+   },
+   {
+    "letra": "B",
+    "texto": "o merge substitui o histórico da ramificação de funcionalidade pelo da principal; o rebase apenas desloca seu ponteiro; e o pull somente atualiza as referências do repositório remoto."
+   },
+   {
+    "letra": "C",
+    "texto": "o merge e o rebase mantêm os mesmos identificadores dos commits originais; o fetch modifica a ramificação local corrente; e o pull apenas baixa objetos sem realizar integração."
+   },
+   {
+    "letra": "D",
+    "texto": "o merge preserva as duas linhas de desenvolvimento sem criar novo commit; o rebase modifica o histórico da ramificação principal; e fetch e pull produzem sempre o mesmo resultado."
+   },
+   {
+    "letra": "E",
+    "texto": "o merge combina as linhas por meio de um commit de mesclagem; o rebase reaplica commits sobre a nova base, gerando novos hashes; e o pull realiza o fetch seguido de integração."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-68",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A esteira de desenvolvimento de um órgão estadual funciona assim: os desenvolvedores integram seu código à linha principal diariamente; cada integração dispara compilação e testes automatizados; toda versão aprovada na esteira fica empacotada e pronta para entrar em produção a qualquer momento; a publicação efetiva, porém, depende de autorização formal do gestor do sistema.\n\nEssa forma de trabalho caracteriza",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "implantação contínua (continuous deployment), pois cada mudança aprovada na esteira é publicada em produção sem intervenção humana."
+   },
+   {
+    "letra": "B",
+    "texto": "entrega contínua (continuous delivery), na qual o software se mantém permanentemente em estado implantável e a ida à produção é decisão de negócio, que pode envolver aprovação manual."
+   },
+   {
+    "letra": "C",
+    "texto": "integração contínua em sentido estrito, prática que já compreende a publicação automática de cada versão em produção."
+   },
+   {
+    "letra": "D",
+    "texto": "DevOps, entendido como a ferramenta de software específica que automatiza a publicação dos pacotes em produção."
+   },
+   {
+    "letra": "E",
+    "texto": "modelo em cascata, por existir um estágio formal de aprovação antes da entrega de cada versão."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-100",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "DevOps é uma abordagem cultural e prática que integra as equipes de desenvolvimento (Dev) e operações (Ops) para melhorar a colaboração, automatizar processos e acelerar o ciclo de entrega de software.\n\nBaseado nessa definição, assinale a opção que indica o princípio que está associado ao DevOps.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Integração contínua e entrega contínua (CI/CD)."
+   },
+   {
+    "letra": "B",
+    "texto": "Separação estrita entre as equipes de desenvolvimento e operações."
+   },
+   {
+    "letra": "C",
+    "texto": "Utilização de infraestrutura física ao invés de ambientes em nuvem."
+   },
+   {
+    "letra": "D",
+    "texto": "Menor colaboração entre equipes para aumentar o foco individual."
+   },
+   {
+    "letra": "E",
+    "texto": "Ciclos de lançamento de software mais longos e controlados."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-89",
+  "topicos": [
+   {
+    "id": "rest-graphql",
+    "confianca": 0.9
+   },
+   {
+    "id": "web-services",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um serviço Web foi desenvolvido com a finalidade de disponibilizar dados oriundos de sensores de monitoramento de atividade em uma repartição pública, por meio de requisições HTTP.\n\nA forma de comunicação com o serviço deve ser por meio de uma API REST, em detrimento de uma API SOAP, o que implica a implementação do seguinte requisito:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "armazenar todas as respostas da API em cache."
+   },
+   {
+    "letra": "B",
+    "texto": "permitir apenas mensagens XML entre aplicações."
+   },
+   {
+    "letra": "C",
+    "texto": "configurar camada adicional de segurança para funcionar com HTTPS."
+   },
+   {
+    "letra": "D",
+    "texto": "considerar solicitações anteriores ao processar nova solicitação."
+   },
+   {
+    "letra": "E",
+    "texto": "registrar o escopo e a função dos serviços Web em arquivo WSDL."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-93",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Acerca de tecnologias, frameworks e linguagens de programação voltados para desenvolvimento de sistemas web/mobile, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O Bootstrap utiliza jQuery ao invés de Sass para gerar arquiteturas modulares e personalizáveis."
+   },
+   {
+    "letra": "B",
+    "texto": "O AJAX foi originalmente concebido com JSON, porém agora é mais utilizado com XML, uma vez que é mais leve e parte integrante do JavaScript."
+   },
+   {
+    "letra": "C",
+    "texto": "Mostrar ou ocultar partes de componentes específicos em vez de obter uma nova página no servidor é a principal característica do modelo Progressive Web App (PWA)."
+   },
+   {
+    "letra": "D",
+    "texto": "Single Page Application (SPA) tem como maior objetivo oferecer uma experiência de uso semelhante à de um aplicativo nativo, mas acessível através de um navegador."
+   },
+   {
+    "letra": "E",
+    "texto": "TypeScript é uma linguagem de programação fortemente tipada, baseada em JavaScript, oferecendo melhor code completion e detecção de erros antes da execução do código."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-94",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Spring Boot é uma estrutura de software livre em Java, baseada em microsserviços e que simplifica o processo de configuração e inicialização para o uso de Spring em uma aplicação. Diante desse contexto, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Por padrão, o Spring Boot Starter para Redis utiliza Jedis.\n( ) Cada aplicativo Web Spring Boot inclui um servidor web embutido.\n( ) Anotações de classe @RestController do Spring em uma aplicação Spring Boot renderizam uma resposta JSON por padrão, desde que Jackson2 esteja no classpath.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "V – F – V."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-98",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.4
+   }
+  ],
+  "comando": null,
+  "enunciado": "As fases possuem objetivos distintos e marcos importantes no processo unificado.\n\nSobre essas fases, analise as afirmativas a seguir.\n\nI. Na fase de elaboração, o objetivo é definir o escopo inicial do projeto e identificar os principais requisitos de alto nível.\n\nII. A fase de transição é onde o sistema está pronto para ser implantado e disponibilizado aos usuários finais.\n\nIII. Durante a fase de construção, o foco está em implementar as funcionalidades e realizar a integração do sistema.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-99",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Análise por Pontos de Função (APF) é uma técnica usada para medir o tamanho funcional de um sistema de software. Um dos elementos utilizados na APF são os chamados deflatores, que são usados para",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "avaliar o desempenho do sistema com base nas transações de entrada externa."
+   },
+   {
+    "letra": "B",
+    "texto": "ajustar o total de pontos de função com base nas características gerais do sistema."
+   },
+   {
+    "letra": "C",
+    "texto": "converter pontos de função em estimativas de esforço com base na complexidade das funções de dados."
+   },
+   {
+    "letra": "D",
+    "texto": "calcular a complexidade das funções transacionais com base no número de dados elementares referenciados."
+   },
+   {
+    "letra": "E",
+    "texto": "reduzir os pontos de função considerando a reutilização de código com base em registros lógicos referenciados."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-53",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O AppDELTA é um aplicativo para dispositivos móveis que pode fazer uso da localização física do dispositivo utilizado pelo usuário para prestar serviços mais assertivos com base na localidade.\n\nPara obter a localização física do dispositivo móvel, o aplicativo solicita ao usuário a autorização de uso de dados de localização.\n\nA decisão do usuário sobre autorização ou não de uso deve ser consultada a partir de outras aplicações Web. Caso autorizada a obtenção de dados de localização, mas a opção de indicação de localização ainda não esteja habilitada no sistema operacional, o aplicativo solicita que o usuário habilite a referida opção.\n\nEm análise de pontos de função, a opção do usuário sobre a autorização para obtenção da localização e a ação de coleta da localização em si pelo aplicativo representam, respectivamente, uma:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Entrada Externa de complexidade média e uma Entrada Externa de complexidade alta;"
+   },
+   {
+    "letra": "B",
+    "texto": "Entrada Externa de complexidade baixa e uma Consulta Externa de complexidade média;"
+   },
+   {
+    "letra": "C",
+    "texto": "Consulta Externa de complexidade baixa e uma Entrada Externa de complexidade média;"
+   },
+   {
+    "letra": "D",
+    "texto": "Entrada Externa de complexidade baixa e uma Entrada Externa de complexidade baixa;"
+   },
+   {
+    "letra": "E",
+    "texto": "Consulta Externa de complexidade baixa e uma Consulta Externa de complexidade baixa."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-55",
+  "topicos": [
+   {
+    "id": "ux-ui",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Grupo de Desenvolvimento de Software (GRUDEV) construirá um aplicativo para dispositivos móveis cujo público-alvo são os cidadãos estaduais.\n\nCom foco na produção de um aplicativo que atenda aos princípios de usabilidade, o GRUDEV deve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "utilizar modais para avisos importantes, prevenção ou correção de erros;"
+   },
+   {
+    "letra": "B",
+    "texto": "condicionar que os conteúdos ou serviços vinculados sejam apresentados em resposta às pesquisas dos usuários;"
+   },
+   {
+    "letra": "C",
+    "texto": "disponibilizar grandes quantidades de texto, principalmente para auxílio na navegação, de modo que o funcionamento do aplicativo esteja explícito;"
+   },
+   {
+    "letra": "D",
+    "texto": "aplicar barras de rolagem quando o conteúdo ultrapassar o tamanho físico da tela em polegadas, para que o conteúdo útil fique disponível em uma mesma tela;"
+   },
+   {
+    "letra": "E",
+    "texto": "construir os botões com funcionalidades para submissão de dados em tamanhos maiores, com fontes maiores que os demais, para ocupar a largura total da tela do dispositivo móvel, de modo a facilitar a confirmação de dados pelos usuários."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-56",
+  "topicos": [
+   {
+    "id": "git",
+    "confianca": 0.5
+   },
+   {
+    "id": "devops-cicd",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O gerenciamento de configurações de um produto de software lida com um grande volume de informações e inclui atividades de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "versionamento de baselines para controle de Branching e Merging;"
+   },
+   {
+    "letra": "B",
+    "texto": "gerenciamento de versões das áreas de trabalho privadas de cada desenvolvedor;"
+   },
+   {
+    "letra": "C",
+    "texto": "controle de releases para gestão dos itens de configuração agrupados em uma Branching;"
+   },
+   {
+    "letra": "D",
+    "texto": "gerenciamento de mudanças para manter o acompanhamento das solicitações dos clientes e desenvolvedores por mudanças no software, definir custos e impactos de tais mudanças;"
+   },
+   {
+    "letra": "E",
+    "texto": "registro de Tags para manter o acompanhamento do sistema e assegurar que as mudanças nos componentes, realizadas por diferentes desenvolvedores, não interfiram umas nas outras."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-58",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.85
+   },
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista José criou a função CalcObjs em JavaScript. A CalcObjs recebe uma coleção de objetos e realiza determinado cálculo em cada objeto da coleção. No caso de existirem objetos repetidos, a CalcObjs considera apenas a primeira ocorrência do objeto na coleção. A fim de rastrear os objetos já processados, José utilizou uma estrutura de dados disponível no JavaScript, do tipo keyed collection, cujos valores são únicos entre si e passíveis de remoção pelo coletor de lixo.\n\nPara rastrear os objetos processados, José utilizou a estrutura de dados do JavaScript:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Map;"
+   },
+   {
+    "letra": "B",
+    "texto": "Symbol;"
+   },
+   {
+    "letra": "C",
+    "texto": "WeakSet;"
+   },
+   {
+    "letra": "D",
+    "texto": "SharedArrayBuffer;"
+   },
+   {
+    "letra": "E",
+    "texto": "Uint8ClampedArray."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-59",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Ana está desenvolvendo a interface gráfica da aplicação web TCEDash, utilizando React com componentes funcionais. Ana precisa que o componente TelaUm, do TCEDash, execute determinada sequência de instruções a cada nova renderização. Porém, a sequência de instruções deve ser garantidamente executada antes de o navegador web atualizar visualmente a tela.\n\nPara garantir a execução antes da atualização visual da tela, Ana deve implementar a sequência de instruções dentro do hook do React:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "useEffect;"
+   },
+   {
+    "letra": "B",
+    "texto": "useTransition;"
+   },
+   {
+    "letra": "C",
+    "texto": "useLayoutEffect;"
+   },
+   {
+    "letra": "D",
+    "texto": "useDeferredValue;"
+   },
+   {
+    "letra": "E",
+    "texto": "useImperativeHandle."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-60",
+  "topicos": [
+   {
+    "id": "python-java",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Jacó implementou a aplicação TCERestAPI utilizando Java com Spring Boot. A TCERestAPI é apta para o deploy em servidores de aplicação Java preexistentes, mas também suporta a execução standalone do Spring Boot.\n\nPara viabilizar ambas as formas de execução da TCERestAPI, Jacó precisou modificar a classe principal da aplicação, fazendo com que ela estendesse diretamente determinada classe do Spring Boot.\n\nJacó fez com que a classe principal da TCERestAPI estendesse a classe do Spring Boot:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SpringBootStarterTomcat;"
+   },
+   {
+    "letra": "B",
+    "texto": "SpringBootServletInitializer;"
+   },
+   {
+    "letra": "C",
+    "texto": "SpringBootStarterUndertow;"
+   },
+   {
+    "letra": "D",
+    "texto": "ServletContextInitializerBeans;"
+   },
+   {
+    "letra": "E",
+    "texto": "SpringServletContainerInitializer."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-61",
+  "topicos": [
+   {
+    "id": "frameworks-front-end",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Pedro está desenvolvendo o aplicativo TCEMóvel em React Native. Para implementar a interação do TCEMóvel com o web service WSTest, Pedro utilizou uma Application Programming Interface (API) embutida no React Native, especializada na transferência de recursos mediante Promises.\n\nPara implementar a interação com o web service WSTest, Pedro utilizou a API:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "axios;"
+   },
+   {
+    "letra": "B",
+    "texto": "fetch;"
+   },
+   {
+    "letra": "C",
+    "texto": "frisbee;"
+   },
+   {
+    "letra": "D",
+    "texto": "WebSocket;"
+   },
+   {
+    "letra": "E",
+    "texto": "XMLHttpRequest."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-63",
+  "topicos": [
+   {
+    "id": "git",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Jéssica administra o Gitlab do TCE SP. Jéssica atribuiu ao projeto TCEMóvel a estratégia de merge na qual, após feito o merge, o hash do último commit do branch de destino torna-se idêntico ao hash do último commit do branch de origem. A estratégia escolhida por Jéssica visa preservar a quantidade e a linearidade do histórico de commits, exigindo, porém, que o branch de origem esteja atualizado em relação ao destino para a efetuação do merge.\n\nJéssica atribuiu para o TCEMóvel a estratégia de merge:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "merge commit;"
+   },
+   {
+    "letra": "B",
+    "texto": "three-way merge;"
+   },
+   {
+    "letra": "C",
+    "texto": "squash and merge;"
+   },
+   {
+    "letra": "D",
+    "texto": "fast-forward merge;"
+   },
+   {
+    "letra": "E",
+    "texto": "semi-linear merge commit."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-64",
+  "topicos": [
+   {
+    "id": "devops-cicd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Kléber gerencia os pipelines do Gitlab CI/CD do TCE SP.\n\nNo pipeline do projeto TCEMóvel, o job D precisa dos artefatos que foram gerados pelos jobs A e B. Para minimizar o tempo gasto com a transferência de artefatos, Kléber modificou a seção do .gitlab-ci.yml que define o job D, adicionando os nomes dos jobs A e B à subseção que especifica de quais jobs devem ser obtidos artefatos.\n\nNa definição do job D, Kléber modificou a subseção:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "needs;"
+   },
+   {
+    "letra": "B",
+    "texto": "inherit;"
+   },
+   {
+    "letra": "C",
+    "texto": "extends;"
+   },
+   {
+    "letra": "D",
+    "texto": "artifacts;"
+   },
+   {
+    "letra": "E",
+    "texto": "dependencies."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-66",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista André é o arquiteto da aplicação web TCEDash. O componente Board, da TCEDash, apresenta ao usuário indicadores visuais e manipuláveis, baseados em informações contidas no banco de dados da aplicação. O Board instancia um novo objeto para cada indicador apresentado ao usuário.\n\nSabendo que determinado subconjunto de informações se repete em todos os indicadores, André aplicou no componente Board o padrão de projeto estrutural do Gang Of Four (GoF), que otimiza a alocação de objetos na memória RAM, mediante o compartilhamento de atributos comuns entre os objetos.\n\nAndré aplicou no componente Board o padrão do GoF:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "proxy;"
+   },
+   {
+    "letra": "B",
+    "texto": "bridge;"
+   },
+   {
+    "letra": "C",
+    "texto": "facade;"
+   },
+   {
+    "letra": "D",
+    "texto": "flyweight;"
+   },
+   {
+    "letra": "E",
+    "texto": "composite."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-67",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Lúcia projetou a aplicação TCEPaulista utilizando a abordagem Domain-Driven Design (DDD). Foi definido que cada bounded context de TCEPaulista fosse implementado por uma equipe distinta. Lúcia constatou que o bounded context Patrimonial dependia do bounded context Financeiro e vice-versa. A dependência mútua exigiu que as equipes dos contexts Patrimonial e Financeiro interagissem entre si, a fim de alinhar as necessidades de um context em relação ao outro.\n\nDe acordo com o DDD, o relacionamento entre os bounded contexts Patrimonial e Financeiro é do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "conformist;"
+   },
+   {
+    "letra": "B",
+    "texto": "partnership;"
+   },
+   {
+    "letra": "C",
+    "texto": "shared kernel;"
+   },
+   {
+    "letra": "D",
+    "texto": "anti-corruption layer;"
+   },
+   {
+    "letra": "E",
+    "texto": "customer and supplier."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-68",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Marcos desenvolveu um novo frontend para a aplicação TCEDigital, a fim de modernizar a experiência do usuário. O backend da TCEDigital é exposto por meio de uma Application Programming Interface (API) web. O novo frontend desenvolvido por Marcos utiliza a API web do backend já existente e não exige a desativação do frontend antigo, com ambos coexistindo ao mesmo tempo. À luz da arquitetura hexagonal, Marcos adicionou à TCEDigital um(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aplicação;"
+   },
+   {
+    "letra": "B",
+    "texto": "porta primária;"
+   },
+   {
+    "letra": "C",
+    "texto": "porta secundária;"
+   },
+   {
+    "letra": "D",
+    "texto": "adaptador primário;"
+   },
+   {
+    "letra": "E",
+    "texto": "adaptador secundário."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-69",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Marcos está efetuando a manutenção de um sistema e notou que em diversos pontos são efetuadas chamadas HTTP para diferentes servidores, utilizando configurações específicas. Ele resolveu refatorar o código, criando uma classe que oferece métodos para cada elemento da configuração, os quais podem ser combinados para gerar um conector personalizado para cada servidor acessado.\n\nAdotando essa abordagem, Marcos aumentou o reuso de processos intermediários na construção de objetos complexos, de acordo com o padrão:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Singleton;"
+   },
+   {
+    "letra": "B",
+    "texto": "Mediator;"
+   },
+   {
+    "letra": "C",
+    "texto": "Builder;"
+   },
+   {
+    "letra": "D",
+    "texto": "Observer;"
+   },
+   {
+    "letra": "E",
+    "texto": "Chain of Responsibility."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-70",
+  "topicos": [
+   {
+    "id": "padroes-gof-grasp",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Pedro criou uma cesta de compras virtual, onde é apresentado o valor total por item, considerando a quantidade, e o valor da compra, com a soma dos valores dos itens. Em seu sistema, ele criou as classes Produto, ItemCesta e Cesta, cada uma com os dados relacionados às tabelas do banco, o método que calcula o valor total do item na classe ItemCesta, e o cálculo do valor da compra é efetuado na classe Cesta.\n\nA estratégia adotada por Pedro segue o padrão:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Information Expert;"
+   },
+   {
+    "letra": "B",
+    "texto": "Creator;"
+   },
+   {
+    "letra": "C",
+    "texto": "Pure Fabrication;"
+   },
+   {
+    "letra": "D",
+    "texto": "Controller;"
+   },
+   {
+    "letra": "E",
+    "texto": "Polymorphism."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-71",
+  "topicos": [
+   {
+    "id": "arquiteturas",
+    "confianca": 0.85
+   },
+   {
+    "id": "programacao-assincrona",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Mensagerias, como o RabbitMQ, são um importante recurso para a comunicação assíncrona entre Microsserviços. Elas utilizam os domínios Point-to-Point e Publish-Subscribe, com o depósito de mensagens em uma fila para que os consumidores as tratem no momento correto.\n\nAcerca do uso de mensagerias com microsserviços, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "através do domínio Point-to-Point, um microsserviço pode enviar dados para vários microsserviços simultaneamente;"
+   },
+   {
+    "letra": "B",
+    "texto": "é necessário que microsserviços produtores e consumidores estejam ativos, para que a mensagem não seja perdida;"
+   },
+   {
+    "letra": "C",
+    "texto": "o modelo de comunicação segue o padrão arquitetural PAC;"
+   },
+   {
+    "letra": "D",
+    "texto": "no domínio Publish-Subscribe é definido um tópico, para que os microsserviços de destino consumam de forma assíncrona;"
+   },
+   {
+    "letra": "E",
+    "texto": "o uso de mensagerias define sistemas com alto acoplamento."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-72",
+  "topicos": [
+   {
+    "id": "web-services",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Roberta está desenvolvendo um determinado serviço na rede. Foi exigida a adoção de JMS na camada de transporte, e ela recebeu um arquivo WSDL para instruí-la acerca da utilização do serviço.\n\nRoberta logo notou que se tratava de um serviço do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "REST;"
+   },
+   {
+    "letra": "B",
+    "texto": "GraphQL;"
+   },
+   {
+    "letra": "C",
+    "texto": "gRPC;"
+   },
+   {
+    "letra": "D",
+    "texto": "Web Socket;"
+   },
+   {
+    "letra": "E",
+    "texto": "SOAP."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-61",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "João precisa fazer uma contagem de pontos de função para um novo projeto de desenvolvimento utilizando a Análise de Pontos de Função (APF) Estimada (APF de Alto Nível).\n\nPara isso, João deve considerar a complexidade funcional de todos(as) os(as):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "fronteiras da aplicação a serem desenvolvidas como média;"
+   },
+   {
+    "letra": "B",
+    "texto": "processos elementares das funções de transação como baixa;"
+   },
+   {
+    "letra": "C",
+    "texto": "funções de dados como média para cálculo de pontos de função;"
+   },
+   {
+    "letra": "D",
+    "texto": "funções de transação como baixa para cálculo de pontos de função;"
+   },
+   {
+    "letra": "E",
+    "texto": "grupos de dados logicamente relacionados, reconhecidos pelo usuário, que serão mantidos dentro da fronteira da aplicação ou referenciados pela aplicação como baixa."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-63",
+  "topicos": [
+   {
+    "id": "metricas-pontos-funcao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O SiCONTA será um sistema de apoio à contabilidade tributária.\n\nNo SiCONTA, há funcionalidades para incluir, alterar, excluir e consultar tributos. Para cada tributo é possível incluir, alterar, excluir e consultar alíquotas, ou seja, a alíquota só pode existir se estiver associada a um tributo.\n\nCom base na Análise de Pontos de Função, a contagem do projeto de desenvolvimento do SiCONTA deverá considerar:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "três Entradas Externas (EE) e uma Consulta Externa (CE);"
+   },
+   {
+    "letra": "B",
+    "texto": "seis Entradas Externas (EE) e duas Consultas Externas (CE);"
+   },
+   {
+    "letra": "C",
+    "texto": "três Entradas Externas (EE) e duas Consultas Externas (CE);"
+   },
+   {
+    "letra": "D",
+    "texto": "seis Entradas Externas (EE) e dois Arquivos Lógicos Internos (ALI);"
+   },
+   {
+    "letra": "E",
+    "texto": "três Entradas Externas (EE) e dois Arquivos Lógicos Internos (ALI)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-66",
+  "topicos": [
+   {
+    "id": "programacao-fundamentos",
+    "confianca": 0.8
+   },
+   {
+    "id": "rest-graphql",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Pedro está desenvolvendo um programa que manipula dados do tipo Arrays (Vetores) no formato JSON.\n\nPara representar dados desse tipo, Pedro deve usar a sintaxe:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "{\"venda\":true}"
+   },
+   {
+    "letra": "B",
+    "texto": "{\"nome\":\"John\"}"
+   },
+   {
+    "letra": "C",
+    "texto": "{\"idade\":null}"
+   },
+   {
+    "letra": "D",
+    "texto": "{\"cadastro\":[\"Joao\", \"Ana\", \"Pedro\"]}"
+   },
+   {
+    "letra": "E",
+    "texto": "{\"pessoa\":{\"nome\":\"Joao\", \"idade\":30, \"estado\":\"ES\"}}"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ }
+]

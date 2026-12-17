@@ -1,0 +1,2622 @@
+[
+ {
+  "id": "fgv-trt13-2022-analista-ti-4",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as frases abaixo está presente o verbo “ver”. A substituição desse verbo por outro, adequada ao contexto, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Ficamos paralisados, vendo a paisagem maravilhosa / contemplando."
+   },
+   {
+    "letra": "B",
+    "texto": "É difícil ver a diferença de cores neste quadro / apreciar."
+   },
+   {
+    "letra": "C",
+    "texto": "O diretor verá hoje os requerimentos dos alunos / notará."
+   },
+   {
+    "letra": "D",
+    "texto": "Os médicos veem muitos pacientes por dia / percebem."
+   },
+   {
+    "letra": "E",
+    "texto": "Não conseguiram ver a grandeza das ações / destacar."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-5",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase abaixo cujo vocábulo sublinhado não apresenta uma impropriedade léxica (vocábulo mal-empregado no contexto da frase). (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Recebeu um elogio pelo ato heroico que [cometeu]."
+   },
+   {
+    "letra": "B",
+    "texto": "O carro deslizou na pista [graças] à chuva da noite anterior."
+   },
+   {
+    "letra": "C",
+    "texto": "Eu [garanto] que não fui eu o autor do crime."
+   },
+   {
+    "letra": "D",
+    "texto": "Os passageiros fizeram um esforço [sobre-humano] para escapar."
+   },
+   {
+    "letra": "E",
+    "texto": "O paciente chegou ao hospital [gozando] de má saúde."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-6",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Nas frases abaixo, os adjetivos sublinhados estão relacionados à ideia de “movimento”. Assinale a opção na qual o adjetivo foi selecionado adequadamente para o contexto da frase. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Assim que a orquestra iniciou a valsa, os formandos começaram a dançar com movimentos [frenéticos]."
+   },
+   {
+    "letra": "B",
+    "texto": "Os soldados, perfeitamente perfilados, exibiam uma marcha [ritmada]."
+   },
+   {
+    "letra": "C",
+    "texto": "O passante sofreu um ataque e caiu ao chão com movimentos [oscilantes]."
+   },
+   {
+    "letra": "D",
+    "texto": "O pêndulo do relógio mostrava um movimento [giratório]."
+   },
+   {
+    "letra": "E",
+    "texto": "O mar se chocava contra as rochas com força [convulsiva]."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-7",
+  "topicos": [
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase em que há problema de norma culta em função da confusão entre “todo-a” / “todo o - toda a”. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[Toda alegria] é uma vitória, e uma vitória é uma vitória, por menor que seja."
+   },
+   {
+    "letra": "B",
+    "texto": "Quem não sabe chorar de [todo o coração] também não sabe rir."
+   },
+   {
+    "letra": "C",
+    "texto": "Ele chorou [todo o dia] após receber a notícia trágica."
+   },
+   {
+    "letra": "D",
+    "texto": "[Todo trabalho] ficou manchado do vinho derramado."
+   },
+   {
+    "letra": "E",
+    "texto": "[Toda tristeza] deve ser afastada de nossa vida."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-8",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase em que houve emprego correto do pronome LHE.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "“Se você de fato leva a sério a preparação de seu filho para o futuro, não lhe ensine a subtrair – ensine a deduzir”."
+   },
+   {
+    "letra": "B",
+    "texto": "“Os que são incapazes de recordar o passado são condenados a repetir-lhe”."
+   },
+   {
+    "letra": "C",
+    "texto": "“Se você conta os anos, o tempo parecer-lhe-á breve”."
+   },
+   {
+    "letra": "D",
+    "texto": "“Lembre-se – quando você achar que tudo está perdido, o futuro ainda lhe aguardará”."
+   },
+   {
+    "letra": "E",
+    "texto": "“A história é um cavalo que galopa atravessando a janela, e você deve decidir se saltará para montar-lhe ou não”."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-9",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as frases abaixo ocorre a presença do adjetivo “bom” / “boa” com diferentes sentidos. Assinale a frase em que há a indicação de um sinônimo inadequado para esse adjetivo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Uma boa risada é um raio de sol na casa / barulhenta."
+   },
+   {
+    "letra": "B",
+    "texto": "É um prazer navegar com bom tempo / estável."
+   },
+   {
+    "letra": "C",
+    "texto": "Aquele apartamento está sendo vendido por bom preço / barato."
+   },
+   {
+    "letra": "D",
+    "texto": "Acho que esse vestido está bom nela / bem ajustado."
+   },
+   {
+    "letra": "E",
+    "texto": "Aquele aluno tem uma boa letra / legível."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-10",
+  "topicos": [
+   {
+    "id": "morfologia",
+    "confianca": 0.8
+   },
+   {
+    "id": "semantica",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O diminutivo em língua portuguesa mostra valores variados. Assinale a frase abaixo em que o diminutivo tem valor afetivo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Nesse frio, bom mesmo é um cobertorzinho amigo."
+   },
+   {
+    "letra": "B",
+    "texto": "O governo deseja que a inflação vá embora depressinha."
+   },
+   {
+    "letra": "C",
+    "texto": "O deputado mostrava em seu pulso um reloginho barato."
+   },
+   {
+    "letra": "D",
+    "texto": "Na Europa ocorre agora uma guerrinha suja."
+   },
+   {
+    "letra": "E",
+    "texto": "A mobília da boneca tinha apenas duas cadeirinhas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-2",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o seguinte raciocínio: A gramática portuguesa é de difícil aprendizagem, por isso acho conveniente a contratação de novos professores. Nesse caso, a premissa inicial do raciocínio corresponde a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um fato comprovado."
+   },
+   {
+    "letra": "B",
+    "texto": "uma opinião do enunciador."
+   },
+   {
+    "letra": "C",
+    "texto": "um testemunho de autoridade."
+   },
+   {
+    "letra": "D",
+    "texto": "uma dúvida sobre um fato."
+   },
+   {
+    "letra": "E",
+    "texto": "uma certeza comprovada."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-3",
+  "topicos": [
+   {
+    "id": "relacoes-logico-semanticas",
+    "confianca": 0.7
+   },
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que mostra uma premissa antes de uma conclusão.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A passadeira não deve ter vindo / Minhas camisas estão amarrotadas."
+   },
+   {
+    "letra": "B",
+    "texto": "É possível que o Vasco seja promovido para a série A /O Vasco tem ganho vários jogos."
+   },
+   {
+    "letra": "C",
+    "texto": "O governo deve lançar novo plano contra a inflação / A inflação é uma das preocupações do governo."
+   },
+   {
+    "letra": "D",
+    "texto": "As ruas amanheceram inundadas / Choveu durante a noite."
+   },
+   {
+    "letra": "E",
+    "texto": "Pedro é mau professor / Muitos alunos de Pedro pediram transferência de turma."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-4",
+  "topicos": [
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.6
+   },
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o seguinte texto:\n\n“’Há muita gente atrapalhando a vida do governador, inclusive o próprio governador’, costuma dizer um deputado muito conhecido. Trata-se de um comentário muito comum na Assembleia Legislativa”. A introdução utilizada nesse texto pode ser identificada como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "uma alusão histórica."
+   },
+   {
+    "letra": "B",
+    "texto": "uma interrogação."
+   },
+   {
+    "letra": "C",
+    "texto": "uma citação."
+   },
+   {
+    "letra": "D",
+    "texto": "uma definição."
+   },
+   {
+    "letra": "E",
+    "texto": "uma divisão de temas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-5",
+  "topicos": [
+   {
+    "id": "coesao-textual",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para que um texto progrida de forma organizada, é preciso que a informação nele contida seja apresentada de forma conveniente. Veja, por exemplo, o texto a seguir:\n\n“A Corte Suprema dos Estados Unidos, cuja composição 1983-1984 terminou há pouco, parece ter mostrado uma direção mais conservadora que a anterior, notadamente no que concerne aos direitos dos indivíduos diante do Estado. Ela decretou que os prisioneiros não tinham nenhum direito sobre sua vida privada e que os juízes, e não os jurados, devem decidir sobre a pena de morte. Ela também apoiou a posição do governo de Ronald Reagan em vários casos que envolviam liberdades civis ou de discriminação”.\n\nA organização da informação nesse texto pode ser identificada do seguinte modo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cada frase parte de um mesmo elemento, dado como conhecido desde o primeiro momento, a que se acrescentam novas informações."
+   },
+   {
+    "letra": "B",
+    "texto": "cada frase parte do tema explorado na frase precedente, tornando-se ela mesma um novo tema, completado por uma nova informação."
+   },
+   {
+    "letra": "C",
+    "texto": "o tema da primeira frase é decomposto em múltiplos elementos, tomados como temas sucessivos das frases seguintes."
+   },
+   {
+    "letra": "D",
+    "texto": "dois temas são apresentados em sequência e analisados de forma paralela, com informações contrastantes."
+   },
+   {
+    "letra": "E",
+    "texto": "dois temas são apresentados inicialmente e informações comuns aos dois são dadas progressivamente."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-6",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "De cada uma das pequenas notícias abaixo, foi feita uma inferência, ou seja, algo que pode ser deduzido do que se leu. Assinale a opção em que a inferência é adequada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Mulheres já podem entrar para a Polícia / o número de mulheres na população está aumentando."
+   },
+   {
+    "letra": "B",
+    "texto": "A soja brasileira é muito bem aceita no mercado internacional / o agronegócio está prosperando."
+   },
+   {
+    "letra": "C",
+    "texto": "O Sampaio Correia vai comprar um craque internacional / O Sampaio Correia vai demitir outros jogadores."
+   },
+   {
+    "letra": "D",
+    "texto": "Haverá uma feira internacional de tecnologia em São Luís / O trânsito na capital vai ficar menos congestionado."
+   },
+   {
+    "letra": "E",
+    "texto": "Calor no Rio chega a 42º / Muitos turistas vão deixar de vir ao Rio."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-7",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.8
+   },
+   {
+    "id": "reescrita",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as opções abaixo mostram-se duas frases independentes, com termos repetidos; para evitar a repetição, elas foram unidas por meio de um pronome relativo.\n\nAssinale a frase em que essa modificação foi feita de forma adequada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Li o novo livro de Eduardo Gianetti / Comprei o novo livro de Eduardo Gianetti na nova livraria do bairro --- Li o novo livro de Eduardo Gianetti, cujo foi comprado na nova livraria do bairro."
+   },
+   {
+    "letra": "B",
+    "texto": "Estudei durante dois anos em Madrid / Em Madrid aprendi bastante --- Estudei durante dois anos em Madrid, aonde aprendi bastante."
+   },
+   {
+    "letra": "C",
+    "texto": "Comprei um carro novo na agência Oxford / O preço do carro foi baixo --- Comprei, na agência Oxford, um carro novo cujo preço foi baixo."
+   },
+   {
+    "letra": "D",
+    "texto": "Gostei muito da salada / Os legumes da salada são frescos ---Gostei muito de salada onde os legumes são frescos."
+   },
+   {
+    "letra": "E",
+    "texto": "Encontrei Maria e João / Maria é minha amiga --- Encontrei Maria e João, que é minha amiga."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-8",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Numa reunião de departamento, um professor mostrou os péssimos resultados de seus alunos no primeiro semestre para demonstrar a falência do ensino universitário.\n\nEssa argumentação do professor mostra um problema, que é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um círculo vicioso, pois a primeira e a segunda parte do raciocínio mostram o mesmo significado."
+   },
+   {
+    "letra": "B",
+    "texto": "uma falsa relação de causa e efeito, pois a primeira parte indica uma causa não verdadeira para a conclusão."
+   },
+   {
+    "letra": "C",
+    "texto": "um estereótipo, pois hoje se consideram os alunos universitários como símbolos da incompetência."
+   },
+   {
+    "letra": "D",
+    "texto": "uma falsa analogia, já que os elementos comparados são diferentes em um ponto essencial."
+   },
+   {
+    "letra": "E",
+    "texto": "uma generalização excessiva, pois fez uma dedução para um todo (o ensino universitário), que pode ser injusta."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-9",
+  "topicos": [
+   {
+    "id": "coesao-textual",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as frases abaixo, para evitar-se repetição, houve substituição do termo em destaque.\n\nAssinale a frase em que o processo utilizado na substituição está adequadamente identificado. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A polícia declarou que cercou [os criminosos], mas alguns dos [bandidos] conseguiram escapar / hiperônimo."
+   },
+   {
+    "letra": "B",
+    "texto": "Em fiz [o discurso] em uma hora, mas levei tempo para melhorá-[lo] / qualificação."
+   },
+   {
+    "letra": "C",
+    "texto": "A [guerra] na Ucrânia está demorando a acabar, pois [o conflito] mostra, a cada dia, novas etapas / símbolo."
+   },
+   {
+    "letra": "D",
+    "texto": "O [PTB] vai mostrar sua força nas próximas eleições, pois [o partido] já fez numerosos acordos / abreviação."
+   },
+   {
+    "letra": "E",
+    "texto": "Esqueci [o celular] no aeroporto e, a essas alturas, [o aparelho] já está voando para outro país / caracterização."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-10",
+  "topicos": [
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.6
+   },
+   {
+    "id": "coesao-textual",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o parágrafo a seguir:\n\n“A imprensa brasileira está sendo criticada por todos os partidos políticos em função de seu partidarismo, de suas coberturas deficientes e de sua má redação dos textos”.\n\nIndique a opção em que seu desenvolvimento foi adequadamente identificado.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pergunta e resposta."
+   },
+   {
+    "letra": "B",
+    "texto": "paralelo e contraste."
+   },
+   {
+    "letra": "C",
+    "texto": "enumeração de detalhes."
+   },
+   {
+    "letra": "D",
+    "texto": "exemplificação e ilustração."
+   },
+   {
+    "letra": "E",
+    "texto": "apresentação de razões."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-1",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as sentenças a seguir, foi inserida uma expressão entre parênteses com o objetivo de reescrever a frase sem alterar sua correção gramatical ou seu sentido original.\n\nAssinale a afirmativa em que essa inserção foi feita de maneira inadequada, comprometendo a estrutura ou o significado da frase.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A compra de novos uniformes veio a suprir uma deficiência de muitos de nossos alunos (inclusive) / A compra de novos uniformes veio, inclusive, a suprir uma deficiência de muitos de nossos alunos."
+   },
+   {
+    "letra": "B",
+    "texto": "Não é difícil encontrar vestígios da colonização portuguesa na história moderna do Brasil (a essa altura) / Não é difícil encontrar, a essa altura, vestígios da colonização portuguesa na história moderna do Brasil."
+   },
+   {
+    "letra": "C",
+    "texto": "Há medidas oficiais que conseguem corrigir problemas sociais (ainda que impopulares) / Há medidas oficiais, ainda que impopulares, que conseguem corrigir problemas sociais."
+   },
+   {
+    "letra": "D",
+    "texto": "Esses jogadores não estavam ligados ao time no início do campeonato (o que talvez tenha sido bom) / Esses jogadores não estavam ligados ao time no início do campeonato, o que talvez tenha sido bom."
+   },
+   {
+    "letra": "E",
+    "texto": "Os acidentes aeroviários provocam grande número de vítimas (no entanto) / Os acidentes, no entanto, aeroviários provocam grande número de vítimas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-2",
+  "topicos": [
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando os aspectos semânticos e estruturais do texto, assinale a opção que apresenta uma análise adequada quanto à tipologia textual.",
+  "textoBase": "O livro é relativamente grosso, de capa dura, na cor vermelha, com grandes letras na capa, destacando-se o nome do autor. Em seu interior, as páginas estão impressas em duas colunas, com letras pequenas e muitas observações no pé da página.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Trata-se de um texto argumentativo cuja tese está na valorização de um livro por sua apresentação."
+   },
+   {
+    "letra": "B",
+    "texto": "Exemplifica um texto injuntivo já que há, implicitamente, a tentativa de convencer o leitor da beleza da obra."
+   },
+   {
+    "letra": "C",
+    "texto": "Mostra um texto expositivo, com informações importantes sobre um determinado livro."
+   },
+   {
+    "letra": "D",
+    "texto": "Classifica-se como texto descritivo, com o observador indicando dados de fora para dentro."
+   },
+   {
+    "letra": "E",
+    "texto": "Indica um texto narrativo, com a evolução cronológica dos passos da leitura."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-3",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando os recursos argumentativos empregados no texto, assinale a afirmativa que identifica corretamente a estratégia de convencimento adotada.",
+  "textoBase": "Este dicionário, composto de 4 volumes, cada um deles com mais de 800 páginas, traz todas as informações sobre as palavras da língua portuguesa, com dados etimológicos, gramaticais e de uso, não encontrados em nenhuma outra obra. Por sua raridade, sua encadernação é de couro polido, que serve de eficaz proteção.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Enaltecer o proprietário da obra por ser privilegiado em possuir obra tão rara."
+   },
+   {
+    "letra": "B",
+    "texto": "Dignificar o comprador por poder mostrar uma obra tão cara em sua biblioteca."
+   },
+   {
+    "letra": "C",
+    "texto": "Valorizar o possuidor do dicionário por dispor de uma obra de raro valor informativo."
+   },
+   {
+    "letra": "D",
+    "texto": "Demonstrar as possibilidades econômicas dos que adquirem o dicionário."
+   },
+   {
+    "letra": "E",
+    "texto": "Indicar, indiretamente, a alta competência do comprador da obra por ter acesso às informações nela contidas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-4",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.8
+   },
+   {
+    "id": "relacoes-logico-semanticas",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "As frases a seguir foram reescritas, com a substituição da oração sublinhada por outra, precedida do conector entre parênteses. (Os trechos sublinhados no original aparecem aqui entre colchetes.)\n\nAssinale a opção em que isso foi feito de forma adequada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Poucos espectadores puderam acompanhar o filme, que [usava palavras desconhecidas nas falas]. (uma vez que) / Poucos espectadores puderam acompanhar o filme, uma vez que se usavam palavras desconhecidas nas falas."
+   },
+   {
+    "letra": "B",
+    "texto": "Os empregados, que [não podiam mais trabalhar naquele dia], foram dispensados. (como) / Os empregados foram dispensados, como não podiam mais trabalhar naquele dia."
+   },
+   {
+    "letra": "C",
+    "texto": "As pessoas não gostam muito de boxe, [que é um esporte violento demais]. (em consequência de) / As pessoas não gostam muito de boxe, em consequência de que ele é um esporte violento demais."
+   },
+   {
+    "letra": "D",
+    "texto": "O técnico, que [estava aborrecido com a derrota], resolveu suspender o treinamento. (visto que) / O técnico, visto que estivesse aborrecido com a derrota, resolveu suspender o treinamento."
+   },
+   {
+    "letra": "E",
+    "texto": "Os alunos, [que haviam estudado muito], fizeram as provas com perfeição. (em virtude de) / Em virtude de haviam estudado muito, os alunos fizeram as provas com perfeição."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-5",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.8
+   },
+   {
+    "id": "morfologia",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as frases a seguir houve a eliminação do QUE sublinhado e a substituição do verbo por um substantivo correlato. (Os trechos sublinhados no original aparecem aqui entre colchetes.)\n\nAssinale a afirmativa em que isso foi elaborado de forma adequada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O time [que detinha o título de campeão de futebol nos EUA] recebeu uma altíssima quantia como prêmio / O time detento do título de campeão mundial de futebol nos EUA recebeu uma altíssima quantia como prêmio."
+   },
+   {
+    "letra": "B",
+    "texto": "O homem [que escreveu o livro] teve alto prejuízo / O homem editor do livro teve alto prejuízo."
+   },
+   {
+    "letra": "C",
+    "texto": "Gandhi, [que pacificou a Índia], revelou grande habilidade política / Gandhi, pacifista da Índia, revelou grande habilidade política."
+   },
+   {
+    "letra": "D",
+    "texto": "Os espanhóis, [que colonizaram o México], merecem elogios e condenações / Os espanhóis, colonizáveis do México, merecem elogios e condenações."
+   },
+   {
+    "letra": "E",
+    "texto": "Os madeireiros, [que invadiram os territórios indígenas], merecem a prisão / Os madeireiros, invasores dos territórios indígenas, merecem a prisão."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-6",
+  "topicos": [
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.8
+   },
+   {
+    "id": "reescrita",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Nos exemplos a seguir foi realizada uma operação idêntica: a eliminação dos segmentos sublinhados e a inserção da partícula SE. (Os segmentos sublinhados no original aparecem aqui entre colchetes.)\n\nAssinale a opção em que isso foi feito de forma adequada.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "[Nós] não mantivemos a rotina de sempre / Manteu-se a rotina de sempre."
+   },
+   {
+    "letra": "B",
+    "texto": "[Nós] não precisamos [mais] de carros alugados / Não se precisa de carros alugados."
+   },
+   {
+    "letra": "C",
+    "texto": "É [bom] que façamos os trabalhos rapidamente / É bom fazer-se os trabalhos rapidamente."
+   },
+   {
+    "letra": "D",
+    "texto": "[Todo mundo] protestou contra a contratação do jogador / Protestaram-se contra a contratação do jogador."
+   },
+   {
+    "letra": "E",
+    "texto": "[Todos] requereram ajuda dos bancos / Requis-se ajuda dos bancos."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-1",
+  "topicos": [
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as opções há orações adjetivas sublinhadas, que podem ser de sentido restritivo ou explicativo. (As orações sublinhadas no original aparecem aqui entre colchetes.)\n\nEntre as orações indicadas, aquela que mostra valor explicativo, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os alunos [que moram longe] chegam atrasados à escola."
+   },
+   {
+    "letra": "B",
+    "texto": "Os homens [que dirigiram o caminhão] queixaram-se das ruas."
+   },
+   {
+    "letra": "C",
+    "texto": "As crianças gostaram do mamão [que estava maduro]."
+   },
+   {
+    "letra": "D",
+    "texto": "As janelas, [que tinham vidros], precisavam de persianas."
+   },
+   {
+    "letra": "E",
+    "texto": "O automóvel [cujo vidro é verde], pertence a meu pai."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-2",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as frases a seguir, há o uso de pronomes pessoais oblíquos.\n\nAssinale a opção em que a inclusão de uma nova palavra alterou incorretamente a posição desse pronome.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Falou-se em muitas demissões na indústria. / Sempre se falou em muitas demissões na indústria."
+   },
+   {
+    "letra": "B",
+    "texto": "Trabalha-se muito por lá. / Dizem que se trabalha muito por lá."
+   },
+   {
+    "letra": "C",
+    "texto": "Deram-me a notícia. / Assim que cheguei me deram a notícia."
+   },
+   {
+    "letra": "D",
+    "texto": "Respeitá-los é o nosso dever. / Os respeitar, acima de tudo, é o nosso dever."
+   },
+   {
+    "letra": "E",
+    "texto": "Chamaram-nos às pressas. / Nunca os chamaram às pressas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-3",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase em que houve troca indevida entre os pronomes O/LHE.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Um aluno passou mal na escola e ninguém foi buscá-lo."
+   },
+   {
+    "letra": "B",
+    "texto": "O trabalho do empregado era intenso, deixando-o cansado."
+   },
+   {
+    "letra": "C",
+    "texto": "A mãe reclamou que dois dos filhos não lhe obedeceram."
+   },
+   {
+    "letra": "D",
+    "texto": "O presidente do clube reclamou, pois o resultado do time na competição não o agradou."
+   },
+   {
+    "letra": "E",
+    "texto": "O professor mudou de escola e muitos dos estudantes o seguiram."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-4",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.85
+   },
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as opções a seguir há duas orações separadas por pontuação.\n\nSubordinando a segunda à primeira, a única forma adequada é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O ministro é grande amigo do presidente. O presidente simpatiza com seu trabalho. / O ministro, com cujo trabalho o presidente simpatiza, é grande amigo dele."
+   },
+   {
+    "letra": "B",
+    "texto": "Visitou-me ontem o pintor. O jornal fez alusão a seus quadros. / Visitou-me ontem o pintor a que o jornal fez alusão a seus quadros."
+   },
+   {
+    "letra": "C",
+    "texto": "Esta é uma ideia. Tenho muita fé em sua força. / Este é uma ideia em cuja fé tenho muita força."
+   },
+   {
+    "letra": "D",
+    "texto": "A academia foi fechada. Descobriram-se muitos problemas com os aparelhos. / A academia foi fechada porque descobriram-se muitos problemas com os aparelhos."
+   },
+   {
+    "letra": "E",
+    "texto": "Esse sujeito é muito inteligente. Vamos necessitar de seu auxílio. / Esse sujeito, com cujo auxílio vamos necessitar, é muito inteligente."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-5",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.85
+   },
+   {
+    "id": "reescrita",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Por vezes, o deslocamento de palavras ou expressões pode resultar em alteração de sentido. Entretanto, em outras, a variação sintática não carrega mudança semântica.\n\nA opção em que as duas frases mostram o mesmo significado é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Ela não prometeu vir à festa / Ela prometeu não vir à festa."
+   },
+   {
+    "letra": "B",
+    "texto": "Até o técnico admitiu que o jogo não seria fácil / O técnico até admitiu que o jogo não seria fácil."
+   },
+   {
+    "letra": "C",
+    "texto": "O presidente falou finalmente que a lei vai ser alterada / O presidente falou que a lei finalmente vai ser alterada."
+   },
+   {
+    "letra": "D",
+    "texto": "Apenas o chefe deixou de vir à reunião / O chefe deixou apenas de vir à reunião."
+   },
+   {
+    "letra": "E",
+    "texto": "Um dia devemos começar a trabalhar / Devemos começar a trabalhar um dia."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-6",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia a notícia a seguir.\n\nAssinale a opção que está de acordo com a significação e a estruturação do texto.",
+  "textoBase": "Relatório da UNESCO, realizado em parceria com o British Council, aponta uma equação desequilibrada da participação das mulheres na ciência. Estima-se que apenas uma mulher para cada quatro homens, consiga um emprego na área de STEM (Ciência, Tecnologia, Engenharia e Matemática). As disparidades de gênero na ciência contribuem significativamente com a desigualdade econômica na sociedade.\n\nApesar dos desafios para aumentar a representatividade feminina em STEM, ainda existem lacunas em diferentes níveis de educação e progressão de carreira em quase todos os países do mundo. Essas falhas podem ser observadas em todas as fases do ciclo de vida de meninas e mulheres, desde a escola primária até em altos cargos no campo científico.\n\nFonte: https://www.britishcouncil.org.br/mulheres-na-ciencia/relatorio-unesco-america-latina",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A forma verbal “Estima-se” indica uma indeterminação do sujeito."
+   },
+   {
+    "letra": "B",
+    "texto": "A inclusão da palavra “apenas” na primeira frase do texto mostra a opinião do enunciador que a quantidade de mulheres é considerada pequena."
+   },
+   {
+    "letra": "C",
+    "texto": "O segundo período do texto explicita os termos do primeiro período."
+   },
+   {
+    "letra": "D",
+    "texto": "A baixa quantidade de mulheres em relação a homens no espaço de empregos na área da ciência é um problema nitidamente brasileiro."
+   },
+   {
+    "letra": "E",
+    "texto": "A argumentação do texto se apoia em uma estatística visivelmente tendenciosa."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-1",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A pergunta que inicia o texto exerce, predominantemente, a função de",
+  "textoBase": "SGI DO TCE-PE: FERRAMENTA DE CONTROLE SE TORNA ALIADA DOS GESTORES PÚBLICOS PERNAMBUCANOS\n\nFiscalizar para punir ou fiscalizar para aprimorar? Essa distinção, aparentemente sutil, marca uma virada importante na forma como o Tribunal de Contas do Estado de Pernambuco (TCE-PE) tem atuado junto aos gestores públicos. O Sistema de Gerenciamento de Indícios (SGI), desenvolvido pela instituição, vem se consolidando não apenas como um instrumento de detecção de irregularidades, mas como uma poderosa ferramenta de apoio à boa gestão — e os administradores estaduais e municipais que souberem aproveitá-la têm muito a ganhar.\n\nhttps://tcepe.tc.br/internet/index.php/noticias/503-2026/julho/",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "introduzir uma dúvida cuja resposta permanece em aberto, permitindo ao leitor construir autonomamente sua interpretação sobre a atuação do Tribunal."
+   },
+   {
+    "letra": "B",
+    "texto": "reproduzir uma indagação recorrente entre gestores públicos, conferindo maior espontaneidade à exposição das informações."
+   },
+   {
+    "letra": "C",
+    "texto": "estabelecer uma oposição que, ao mesmo tempo, orienta a leitura e prepara o desenvolvimento da ideia central defendida no texto."
+   },
+   {
+    "letra": "D",
+    "texto": "destacar duas formas igualmente legítimas de fiscalização, sem indicar para o leitor qual delas será privilegiada ao longo do texto."
+   },
+   {
+    "letra": "E",
+    "texto": "antecipar uma controvérsia de natureza jurídica que será solucionada pela descrição técnica do funcionamento do sistema."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-2",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.7
+   },
+   {
+    "id": "variacao-linguistica",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No nome da plataforma digital apresentada, o emprego do vocábulo \"Arretado\" produz um efeito de sentido que se explica, predominantemente, pelo fato de",
+  "textoBase": "SECRETARIA DE DEFESA SOCIAL\n\nCADASTRO NA PLATAFORMA TORCEDOR ARRETADO\n\nO Torcedor Arretado é uma plataforma digital criada pelo Governo de Pernambuco, por meio da Secretaria de Defesa Social (SDS), para organizar informações sobre torcedores, clubes e torcidas organizadas.\n\nO sistema ajuda os órgãos públicos a planejarem melhor a segurança nos jogos e eventos esportivos, reunindo informações importantes em um só lugar.\n\nEntre as principais funções estão:\n\n• Cadastro de torcedores e torcidas organizadas;\n• Identificação dos integrantes das torcidas;\n• Controle de pessoas impedidas de participar de eventos esportivos;\n• Registro de ocorrências e histórico de comportamento em jogos;\n• Acompanhamento de medidas judiciais ou administrativas;\n• Solicitação de apoio para eventos, como escolta, entrada de materiais e organização de caravanas;\n• Comunicação entre torcidas, clubes e órgãos de segurança.\n\nO sistema também permite que as torcidas organizadas administrem seus membros e mantenham seus dados atualizados.\n\nO Torcedor Arretado busca tornar a segurança nos estádios mais eficiente, permitindo que as autoridades trabalhem de forma preventiva, com informações atualizadas e melhor planejamento.\n\nhttps://www.pe.gov.br",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "caracterizar simbolicamente o torcedor como participante ativo dos eventos esportivos, reforçando o propósito de organização apresentado no texto."
+   },
+   {
+    "letra": "B",
+    "texto": "aproximar a linguagem do texto do universo dos torcedores, privilegiando a identificação do público com a plataforma em detrimento da objetividade institucional."
+   },
+   {
+    "letra": "C",
+    "texto": "empregar um vocábulo de uso regional que apenas identifica a plataforma, sem produzir efeitos de expressividade ou de aproximação com o público."
+   },
+   {
+    "letra": "D",
+    "texto": "atribuir ao serviço uma identidade linguística associada à cultura regional, sem comprometer a finalidade informativa do texto institucional."
+   },
+   {
+    "letra": "E",
+    "texto": "explorar um vocábulo de uso regional para tornar o nome da plataforma mais expressivo, enfatizando seu caráter promocional perante o público."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-3",
+  "topicos": [
+   {
+    "id": "morfologia",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A palavra \"atacarejo\", amplamente difundida no português brasileiro contemporâneo, exemplifica um processo de formação lexical caracterizado pela",
+  "textoBase": "HOMEM É MORTO APÓS INVADIR ESTACIONAMENTO DE ATACAREJO NO RECIFE; \"PROTOCOLO DE SEGURANÇA\", DIZ REDE\n\nDe acordo com o Novo Atacarejo, a atuação dos profissionais foi imediata e seguiu os \"protocolos de segurança adotados pela operação\"\n\nhttps://www.folhape.com.br",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "composição por justaposição de dois radicais, preservando integralmente a forma das palavras que lhe deram origem."
+   },
+   {
+    "letra": "B",
+    "texto": "derivação regressiva, resultante da redução de expressão nominal de uso frequente para formar novo vocábulo."
+   },
+   {
+    "letra": "C",
+    "texto": "aglutinação de segmentos de duas palavras, originando uma nova unidade lexical de significado próprio."
+   },
+   {
+    "letra": "D",
+    "texto": "derivação imprópria, em razão da mudança de classe gramatical ocorrida durante sua formação e seu emprego."
+   },
+   {
+    "letra": "E",
+    "texto": "abreviação vocabular, decorrente da supressão de parte dos elementos que compõem uma locução nominal."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-4",
+  "topicos": [
+   {
+    "id": "relacoes-logico-semanticas",
+    "confianca": 0.8
+   },
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No contexto do texto, as orações iniciadas pela conjunção \"Se\" contribui, predominantemente, para",
+  "textoBase": "Porque Eurídice, vejam vocês, era uma mulher brilhante. Se lhe dessem cálculos elaborados ela projetaria pontes. Se lhe dessem um laboratório ela inventaria vacinas. Se lhe dessem páginas brancas ela escreveria clássicos. Mas o que lhe deram foram cuecas sujas, que Eurídice lavou muito rápido e muito bem, sentando-se em seguida no sofá, olhando as unhas e pensando no que deveria pensar.\n\nBATALHA, Martha. A vida invisível de Eurídice Gusmão. São Paulo: Cia das Letras, 2016. p. 9.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estabelecer condições hipotéticas para a realização de ações, destacando a relação entre as capacidades da personagem e as circunstâncias em que ela se encontra."
+   },
+   {
+    "letra": "B",
+    "texto": "formular hipóteses contrafactuais que evidenciam, por contraste, o desperdício de potencial provocado pelas circunstâncias sociais."
+   },
+   {
+    "letra": "C",
+    "texto": "apresentar situações imaginadas que ampliam a caracterização da personagem, ressaltando capacidades cuja realização permanece apenas sugerida no texto."
+   },
+   {
+    "letra": "D",
+    "texto": "organizar uma sequência de hipóteses que intensifica a expectativa de mudança, preparando o leitor para uma alteração da realidade narrada."
+   },
+   {
+    "letra": "E",
+    "texto": "construir possibilidades condicionadas a oportunidades externas, tornando mais concretas as capacidades intelectuais atribuídas à personagem."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-5",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.85
+   },
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O efeito de humor presente no texto decorre, predominantemente, do fato de o autor",
+  "textoBase": "UM NOVO E REVOLUCIONÁRIO CONCEITO DE TECNOLOGIA DE INFORMAÇÃO\n\nNa deixa da virada do milênio, anuncia-se um revolucionário conceito de tecnologia de informação, chamado de Local de Informações Variadas, Reutilizáveis e Ordenadas - L.I.V.R.O.\n\nL.I.V.R.O. representa um avanço fantástico na tecnologia. Não tem fios, circuitos elétricos, pilhas. Não necessita ser conectado a nada nem ligado. É tão fácil de usar que até uma criança pode operá-lo. Basta abri-lo!\n\nCada L.I.V.R.O. é formado por uma sequência de páginas numeradas, feitas de papel reciclável e capazes de conter milhares de informações. As páginas são unidas por um sistema chamado lombada, que as mantêm automaticamente em sua sequência correta.\n\nEspecialistas dividem-se quanto aos projetos de expansão da inserção de dados em cada unidade. É que, para se fazer L.I.V.R.O.s com mais informações, basta se usar mais páginas. Isso, porém, os torna mais grossos e mais difíceis de serem transportados, atraindo críticas dos adeptos da portabilidade do sistema.\n\nPublicado pela primeira vez na Revista Veja, em 2006; acesso em: https://www.ime.usp.br",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "adotar a linguagem característica de textos publicitários para destacar as vantagens práticas de um objeto já conhecido pelo leitor."
+   },
+   {
+    "letra": "B",
+    "texto": "empregar linguagem técnica para valorizar um objeto tradicional, sugerindo que suas características superam as das tecnologias digitais."
+   },
+   {
+    "letra": "C",
+    "texto": "reproduzir a estrutura de um texto de divulgação científica para explicar, de forma detalhada, o funcionamento de um objeto de uso comum."
+   },
+   {
+    "letra": "D",
+    "texto": "utilizar terminologia própria da informática para estabelecer uma comparação entre diferentes formas de armazenamento de informações."
+   },
+   {
+    "letra": "E",
+    "texto": "descrever um objeto cotidiano com recursos da linguagem tecnológica, produzindo contraste entre a novidade anunciada e o objeto apresentado."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-6",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia o trecho inicial de “Morte e vida severina”, do escritor pernambucano João Cabral de Melo Neto (1955).\n\nNo trecho apresentado, a sucessiva apresentação de informações sobre a identidade de Severino produz, predominantemente, o efeito de",
+  "textoBase": "O meu nome é Severino,\nnão tenho outro de pia.\nComo há muitos Severinos,\nque é santo de romaria,\nderam então de me chamar\nSeverino de Maria;\ncomo há muitos Severinos\ncom mães chamadas Maria,\nfiquei sendo o da Maria\ndo finado Zacarias.\n\nMas isso ainda diz pouco:\nhá muitos na freguesia,\npor causa de um coronel\nque se chamou Zacarias\ne que foi o mais antigo\nsenhor desta sesmaria.\nComo então dizer quem falo\nora a Vossas Senhorias?\n\nhttps://livros.arvore.com.br",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "demonstrar o esforço do personagem para reconstruir sua origem familiar, evidenciando a importância da ascendência na definição de sua identidade."
+   },
+   {
+    "letra": "B",
+    "texto": "revelar que a identificação das pessoas depende essencialmente da posição social ocupada por seus familiares na comunidade."
+   },
+   {
+    "letra": "C",
+    "texto": "construir, gradativamente, a individualização do personagem, permitindo que ele se diferencie dos demais habitantes da região."
+   },
+   {
+    "letra": "D",
+    "texto": "evidenciar a dificuldade de distinguir o personagem entre muitos outros semelhantes, reforçando a ideia de uma identidade compartilhada."
+   },
+   {
+    "letra": "E",
+    "texto": "justificar o emprego de diferentes formas de nomeação, ressaltando a evolução histórica dos costumes da comunidade retratada."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-2",
+  "topicos": [
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.6
+   },
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia a nota da OAB a seguir.\n\nSobre a estruturação desse pequeno texto, assinale a afirmativa correta.",
+  "textoBase": "A prática reiterada e impune de atos de corrupção leva as pessoas a pensar que a improbidade e a falta de ética são naturais e a improbidade é uma regra para os grandes delinquentes.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O adjetivo “grandes” mostra valor de importância social dos delinquentes."
+   },
+   {
+    "letra": "B",
+    "texto": "Os adjetivos “reiterada” e “impune” são redundantes, bastando tão somente o emprego de um deles."
+   },
+   {
+    "letra": "C",
+    "texto": "O texto mostra um erro de construção na forma verbal “pensar”, que deveria ser substituída por “pensarem”."
+   },
+   {
+    "letra": "D",
+    "texto": "A repetição da palavra “improbidade” poderia ser evitada, trocando-se a segunda ocorrência pelo demonstrativo “esta”."
+   },
+   {
+    "letra": "E",
+    "texto": "O verbo “pensar” só tem por complemento a primeira oração que o segue: “que a improbidade e a falta de ética são naturais”."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-3",
+  "topicos": [
+   {
+    "id": "morfologia",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia o fragmento a seguir.\n\nNesse pensamento aparecem três palavras da mesma família: honesto, honestamente e honestidade.\n\nAssinale a opção que apresenta três palavras que pertencem também a uma mesma família e repetem, respectivamente, as mesmas classes gramaticais.",
+  "textoBase": "Temo que deveríamos tornar o mundo honesto antes de honestamente dizer a nossos filhos que a honestidade é a melhor política. (Bernard Shaw)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "legível – legalmente – leitura."
+   },
+   {
+    "letra": "B",
+    "texto": "correto – corretamente – correção."
+   },
+   {
+    "letra": "C",
+    "texto": "elegível – eleitoralmente – eleitoral."
+   },
+   {
+    "letra": "D",
+    "texto": "distinguido – distintamente – distinto."
+   },
+   {
+    "letra": "E",
+    "texto": "punibilidade – impunemente – punição."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-4",
+  "topicos": [
+   {
+    "id": "coesao-textual",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase em que termo sublinhado não mantém coesão com um termo anterior. (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Jogo imbecil é aquele [em que] ninguém ganha."
+   },
+   {
+    "letra": "B",
+    "texto": "Se eu morresse em um hospital, eu [o] processaria."
+   },
+   {
+    "letra": "C",
+    "texto": "Um pouco de incenso queimado é bom remédio para deixar [lá] com ela."
+   },
+   {
+    "letra": "D",
+    "texto": "Os médicos creem que, encontrada a causa da enfermidade, [sua] cura está descoberta."
+   },
+   {
+    "letra": "E",
+    "texto": "Por quatro gerações estamos fazendo remédios como se a vida das pessoas dependesse [deles]."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-5",
+  "topicos": [
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase em que a expressão é que está empregada para dar ênfase.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Quanto é que custam as batatas?"
+   },
+   {
+    "letra": "B",
+    "texto": "Onde é que você mora?"
+   },
+   {
+    "letra": "C",
+    "texto": "Como é que você se chama?"
+   },
+   {
+    "letra": "D",
+    "texto": "Quando é que é o dia da Independência?"
+   },
+   {
+    "letra": "E",
+    "texto": "Quando é que ela chega?"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-6",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase que mostra a presença de antônimos em sua estruturação.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Para grandes males, grandes remédios."
+   },
+   {
+    "letra": "B",
+    "texto": "A distância mais longa é entre a cabeça e o coração."
+   },
+   {
+    "letra": "C",
+    "texto": "Depois do jantar descansarás ou andarás mil passos."
+   },
+   {
+    "letra": "D",
+    "texto": "Sabemos que tudo pode ser comum ou extraordinário."
+   },
+   {
+    "letra": "E",
+    "texto": "Os médicos devem inserir fé e esperança nos pacientes."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-7",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Leia a frase em discurso direto a seguir.\n\n— Amanhã estarei saindo daqui com minha irmã.\n\nAssinale a opção que apresenta essa frase em discurso indireto. (Começando por Ele disse que...)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "amanhã estará saindo de lá com sua irmã."
+   },
+   {
+    "letra": "B",
+    "texto": "amanhã estaria saindo de lá com a irmã dele."
+   },
+   {
+    "letra": "C",
+    "texto": "amanhã estava saindo de lá com a irmã dele."
+   },
+   {
+    "letra": "D",
+    "texto": "no dia seguinte estaria saindo de lá com sua irmã."
+   },
+   {
+    "letra": "E",
+    "texto": "no dia seguinte ele estaria saindo de lá com a irmã dele."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-8",
+  "topicos": [
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a opção que indica o fragmento textual que pertence ao modo narrativo de organização discursiva.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "“A iluminação era fraca, mas, como havia luz externa, o problema era de pouca monta.”"
+   },
+   {
+    "letra": "B",
+    "texto": "“Alguns clientes conversavam em diversas mesas e pareciam contentes com alguma coisa.”"
+   },
+   {
+    "letra": "C",
+    "texto": "“O restaurante era pequeno, com muitas mesas espalhadas pelo salão, com velas sobre elas.”"
+   },
+   {
+    "letra": "D",
+    "texto": "“Restaurantes são lugares públicos e devem estar sempre com boa aparência para atrair os clientes.”"
+   },
+   {
+    "letra": "E",
+    "texto": "“Estava com fome. Dobrei a esquina, dirigi-me a um restaurante que estava aberto e sentei-me na primeira mesa.”"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-9",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase que está inteiramente em linguagem lógica, sem conotação (linguagem figurada).",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Dinheiro fala."
+   },
+   {
+    "letra": "B",
+    "texto": "Êxtase: descobrir uma nova camada de bombons sob a primeira."
+   },
+   {
+    "letra": "C",
+    "texto": "Se você ficar com medo da guerra, coma uma bomba de chocolate."
+   },
+   {
+    "letra": "D",
+    "texto": "Se você tem alguma coisa importante a dizer, embrulhe-a em chocolate."
+   },
+   {
+    "letra": "E",
+    "texto": "Lavo muita roupa no tanque e só ando de bicicleta. Acho que isso faz o corpo ficar em forma."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-10",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.8
+   },
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Todo texto argumentativo mostra uma tese e os argumentos que a defendem.\n\nAssinale a frase em que o argumento apresentado é caracterizado como testemunho de autoridade.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Não deixe para amanhã o que pode fazer depois de amanhã."
+   },
+   {
+    "letra": "B",
+    "texto": "Se quiser consertar o país, basta fazer com que todos creiam em Deus."
+   },
+   {
+    "letra": "C",
+    "texto": "Sigo tomando o ônibus em lugar do metrô, pois assim faz a maioria dos cidadãos."
+   },
+   {
+    "letra": "D",
+    "texto": "Já dizia meu pai que o samba brasileiro ia perder espaço para a música estrangeira."
+   },
+   {
+    "letra": "E",
+    "texto": "Ontem choveu e as ruas ficaram alagadas; hoje, choveu de novo, logo as ruas ficarão alagadas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-1",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Quando escrevemos, dispomos de uma série de distintas ferramentas linguísticas; a opção abaixo em que a segunda forma da frase é mais adequada que a primeira, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os Lusíadas foram escritos em relativamente pouco tempo / Os Lusíadas foi escrito em relativamente pouco tempo;"
+   },
+   {
+    "letra": "B",
+    "texto": "O enxame de abelhas atacou os viajantes da caravana / O enxame de abelhas atacaram os viajantes da caravana;"
+   },
+   {
+    "letra": "C",
+    "texto": "Há pouca areia nas praias do sul do Estado / Há poucas areias nas praias do sul do Estado;"
+   },
+   {
+    "letra": "D",
+    "texto": "Fernando de Noronha é linda e bem organizada / Fernando de Noronha é lindo e bem organizado;"
+   },
+   {
+    "letra": "E",
+    "texto": "Ele destacou as palavras-chave do texto / Ele destacou as palavras-chaves do texto."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-2",
+  "topicos": [
+   {
+    "id": "morfologia",
+    "confianca": 0.8
+   },
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as frases abaixo há vocábulos classificados como numerais; a frase em que todos os termos estão adequadamente empregados e gramaticalmente corretos, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Chegaram um milhão de garrafas do novo produto;"
+   },
+   {
+    "letra": "B",
+    "texto": "Às 5:20hs todos já estavam presentes;"
+   },
+   {
+    "letra": "C",
+    "texto": "Vieram cerca de 356 convidados;"
+   },
+   {
+    "letra": "D",
+    "texto": "Um terço dos congressistas esteve presente;"
+   },
+   {
+    "letra": "E",
+    "texto": "Deram-me uns presentes e ambos me agradaram."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-3",
+  "topicos": [
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma das marcas da estruturação dos textos é a chamada ordem direta; a frase abaixo que a exemplifica, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "“Uma pequena obra da qual ninguém poderá dizer, sem injustiça, que não tem pé nem cabeça”;"
+   },
+   {
+    "letra": "B",
+    "texto": "“Um autor aparece com mais vantagem nas páginas de outro livro, distinto do seu”;"
+   },
+   {
+    "letra": "C",
+    "texto": "“Que outros se orgulhem das páginas que escreveram, pois a mim orgulham as que tenho lido”;"
+   },
+   {
+    "letra": "D",
+    "texto": "“A última coisa que descobrimos ao escrever um livro é o que devemos pôr em seu início”;"
+   },
+   {
+    "letra": "E",
+    "texto": "“Quando os antropólogos chegam, os deuses vão embora”."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-4",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.8
+   },
+   {
+    "id": "coesao-textual",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "A frase em que o emprego do demonstrativo está perfeitamente adequado, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Heitor e Maria Clara vieram à festa; este, de ônibus, e aquele, de táxi;"
+   },
+   {
+    "letra": "B",
+    "texto": "Quando me aborreço, não sei o que fazer em tais casos;"
+   },
+   {
+    "letra": "C",
+    "texto": "O caso é esse: quanto vão pagar pelo trabalho;"
+   },
+   {
+    "letra": "D",
+    "texto": "Os modelos se apresentaram: o de verde era meu primo e a de azul era a namorada dele;"
+   },
+   {
+    "letra": "E",
+    "texto": "Os deuses gregos tinham qualidades e defeitos humanos; estes e essas eram aceitos pelos crentes."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-5",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A frase em que o emprego ou ausência da preposição mostra adequação e correção, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A polícia não estava presente no dia que sucedeu esse fato;"
+   },
+   {
+    "letra": "B",
+    "texto": "O turista não conhecia a igreja que o guia se referia;"
+   },
+   {
+    "letra": "C",
+    "texto": "Os nomes de que lembrava eram os mais comuns;"
+   },
+   {
+    "letra": "D",
+    "texto": "Ela esqueceu-se de tudo que havia ocorrido;"
+   },
+   {
+    "letra": "E",
+    "texto": "São muitos os temas que tratou na conferência."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-6",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "A frase abaixo que, em sua formulação, apresenta redundância que deve ser evitada, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Havia um verdadeiro absurdo no local do show;"
+   },
+   {
+    "letra": "B",
+    "texto": "Não havia alternativa: era pagar ou ir embora;"
+   },
+   {
+    "letra": "C",
+    "texto": "Não dispunha de muito mais tempo para a tarefa;"
+   },
+   {
+    "letra": "D",
+    "texto": "O professor está absolutamente seguro do que diz;"
+   },
+   {
+    "letra": "E",
+    "texto": "Era pura verdade o que diziam os apóstolos."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-7",
+  "topicos": [
+   {
+    "id": "relacoes-logico-semanticas",
+    "confianca": 0.9
+   },
+   {
+    "id": "reescrita",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Todas as frases abaixo foram reescritas de modo a ser incluído um conectivo adequado, com as modificações necessárias.\n\nA frase em que essa reescritura foi corretamente feita, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Chovia muito. Resolvemos, no entanto, realizar o passeio pela trilha na mata mineira / Apesar de estar chovendo muito, resolvemos, no entanto, realizar o passeio pela trilha na mata mineira;"
+   },
+   {
+    "letra": "B",
+    "texto": "O esclarecimento do advogado foi claro, mas o cliente ainda tinha dúvidas sobre o caso / Já que o esclarecimento do advogado foi claro, o cliente ainda tinha dúvidas sobre o caso;"
+   },
+   {
+    "letra": "C",
+    "texto": "A maioria dos senadores era a favor do projeto, por isso ele foi aprovado / A despeito de a maioria dos senadores ser a favor do projeto, ele foi aprovado;"
+   },
+   {
+    "letra": "D",
+    "texto": "Nossa loja não possuía estoque suficiente, não pode satisfazer, pois, o novo cliente / Conforme nossa loja não possuía estoque suficiente, não pôde satisfazer o novo cliente;"
+   },
+   {
+    "letra": "E",
+    "texto": "Não foi possível compreender a resposta do ministro, de maneira que pedi que repetisse / Como não compreendi a resposta do ministro, pedi que repetisse."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-8",
+  "topicos": [
+   {
+    "id": "regencia-concordancia-pronomes",
+    "confianca": 0.9
+   },
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Todas as frases abaixo tiveram o termo destacado colocado no plural; a opção em que a reescritura obedece aos princípios da norma culta, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Aludiu-se a um novo acordo comercial entre os países / Aludiram-se a novos acordos comerciais entre os países;"
+   },
+   {
+    "letra": "B",
+    "texto": "Destruiu-se o viaduto que ainda havia no local / Destruíram-se os viadutos que ainda haviam no local;"
+   },
+   {
+    "letra": "C",
+    "texto": "Tem-se pensado na contratação de um novo jogador / Têm-se pensado na contratação de novos jogadores;"
+   },
+   {
+    "letra": "D",
+    "texto": "Necessita-se de informação mais precisa / Necessita-se de informações mais precisas;"
+   },
+   {
+    "letra": "E",
+    "texto": "Persistiu-se em erro indesculpável / Persistiram-se em erros indesculpáveis."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-9",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Nas frases abaixo, foram feitas modificações na frase original de forma, respectivamente, a ser criada uma oração reduzida e uma forma nominalizada.\n\nA opção em que as duas modificações foram feitas adequadamente, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "É necessário que preparemos as nossas roupas para a festa / É necessário prepararmos as nossas roupas para a festa / É necessário a preparação de nossas roupas para a festa;"
+   },
+   {
+    "letra": "B",
+    "texto": "Fazia-se necessário que o presidente da Casa estivesse presente / Fazia-se necessário o presidente da Casa estar presente / Fazia-se necessária a presença do presidente da Casa;"
+   },
+   {
+    "letra": "C",
+    "texto": "É importante que todos colaborem nesta dificuldade / É importante todos colaborar nesta dificuldade / É importante a colaboração de todos nesta dificuldade;"
+   },
+   {
+    "letra": "D",
+    "texto": "Foi desagradável que o torcedor agredisse o dirigente do clube / Foi desagradável o torcedor agredir o dirigente do clube / Foi desagradável o dirigente do clube ser agredido pelo torcedor;"
+   },
+   {
+    "letra": "E",
+    "texto": "Todos esperam que a seleção volte a ganhar / Todos esperam a voltar a ganhar a seleção / Todos esperam uma nova vitória da seleção."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-10",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.8
+   },
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "À frase “O candidato a chef saboreava o manjar que lhe fora servido” foi acrescentado o termo “lenta e delicadamente”.\n\nA opção em que esse acréscimo foi feito de forma inadequada, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Lenta e delicadamente, o candidato a chef saboreava o manjar que lhe fora servido;"
+   },
+   {
+    "letra": "B",
+    "texto": "O candidato a chef, lenta e delicadamente, saboreava o manjar que lhe fora servido;"
+   },
+   {
+    "letra": "C",
+    "texto": "O candidato a chef saboreava, lenta e delicadamente, o manjar que lhe fora servido;"
+   },
+   {
+    "letra": "D",
+    "texto": "O candidato a chef saboreava o manjar, lenta e delicadamente, que lhe fora servido;"
+   },
+   {
+    "letra": "E",
+    "texto": "O candidato a chef saboreava o manjar que lhe fora servido, lenta e delicadamente."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-11",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.85
+   },
+   {
+    "id": "coesao-textual",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o pequeno texto a seguir, copiado de uma antiga reportagem do jornal O Globo (13/03/1977).\n\nSobre a composição e a estruturação desse texto, é correto afirmar que:",
+  "textoBase": "“A cada ano, 600 mil novos casos de câncer são registrados nos Estados Unidos, e mais de 350 mil pessoas morrem em consequência da doença, em suas várias formas. O câncer, como moléstia fatal, só é superado pelas enfermidades do coração, a maior causa de mortalidade entre os norte-americanos. As autoridades e entidades médicas responsáveis pelo combate ao câncer afirmam que algum progresso tem sido conseguido quanto ao controle da doença. Revelam, por exemplo, que apenas um em cada cinco doentes com câncer se curava na década de 30, enquanto hoje essa taxa é de um para cada três. Contudo, muitas das estatísticas baseiam-se em dados retirados de um pequeno número de hospitais, que não seriam representativos da situação em toda a nação”.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "um dos títulos adequados para esse texto seria “Ciência derrotada pelo câncer”;"
+   },
+   {
+    "letra": "B",
+    "texto": "os argumentos utilizados no texto se fundamentam em opiniões e não em fatos;"
+   },
+   {
+    "letra": "C",
+    "texto": "no primeiro período do texto ocorre a substituição de um termo por seu hiperônimo;"
+   },
+   {
+    "letra": "D",
+    "texto": "alguns argumentos são de base estatística, vista como dado inquestionável;"
+   },
+   {
+    "letra": "E",
+    "texto": "o segundo período do texto repete a informação do período anterior em novos termos, sem acréscimo de nova informação."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-12",
+  "topicos": [
+   {
+    "id": "morfossintaxe",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A pontuação é um elemento importante na organização sintática das frases; a opção abaixo em que todos os sinais de pontuação são vistos como de uso adequado, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O rei de um vasto e fértil território [na América do Norte] alimenta-se, veste-se e mora pior, que um trabalhador diarista da Inglaterra do século XVII."
+   },
+   {
+    "letra": "B",
+    "texto": "O pobre é constrangido a regatear a sua dor. O rico exibe a sua por inteiro em todos os momentos."
+   },
+   {
+    "letra": "C",
+    "texto": "Só me interessam os bens que despertam, no populacho, a inveja de mim, por possuí-los."
+   },
+   {
+    "letra": "D",
+    "texto": "É sempre coisa, interessante, esse reflexo da alegria do rico no fundo do olhar do pobre."
+   },
+   {
+    "letra": "E",
+    "texto": "A grande vantagem da origem nobre é que permite suportar, melhor, a pobreza."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-13",
+  "topicos": [
+   {
+    "id": "morfologia",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O radical grego logia tanto pode significar “linguagem” como “estudo”; a opção em que esse radical mostra o significado de “linguagem”, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "sociologia / cronologia;"
+   },
+   {
+    "letra": "B",
+    "texto": "antropologia / metrologia;"
+   },
+   {
+    "letra": "C",
+    "texto": "ecologia / zoologia;"
+   },
+   {
+    "letra": "D",
+    "texto": "filologia / bibliologia;"
+   },
+   {
+    "letra": "E",
+    "texto": "biologia / museologia."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-14",
+  "topicos": [
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Todas as frases abaixo mostram uma função da linguagem predominante; a frase em que predomina a função referencial, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A pobreza resulta do aumento dos desejos do homem, não da diminuição de sua propriedade;"
+   },
+   {
+    "letra": "B",
+    "texto": "Me dá pena ver que aquilo que os homens carecem é o que eles mais desejam;"
+   },
+   {
+    "letra": "C",
+    "texto": "Por que não deveríamos começar a colher os frutos espirituais de nossas conquistas materiais?"
+   },
+   {
+    "letra": "D",
+    "texto": "Felicidade é algo por que se luta sem saber claramente o que seja;"
+   },
+   {
+    "letra": "E",
+    "texto": "Faça como todos os homens sábios: mantenha-se solteiro."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-1",
+  "topicos": [
+   {
+    "id": "coesao-textual",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Quatro das frases abaixo mostram um termo anafórico (termo que se refere a um outro termo anterior) sublinhado; a frase em que esse termo tem um antecedente definido SEM ambiguidade, é: (Os termos sublinhados no original aparecem aqui entre colchetes.)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O amor é como fogo: para que dure é preciso alimentá-[lo];"
+   },
+   {
+    "letra": "B",
+    "texto": "Tenha cuidado ao emprestar dinheiro a um amigo. Você pode perdê-[lo];"
+   },
+   {
+    "letra": "C",
+    "texto": "Uma emoção deixa de ser paixão assim que formamos uma clara e distinta ideia acerca [dela];"
+   },
+   {
+    "letra": "D",
+    "texto": "A verdadeira amizade é como a saúde, só se percebe seu valor ao perdê-[la];"
+   },
+   {
+    "letra": "E",
+    "texto": "A infelicidade é não saber o que se quer e fazer um esforço enorme para consegui-[lo]."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-2",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Todas as frases abaixo mostram verbos ligados à ação de “ver”. A frase em que o verbo sublinhado NÃO está adequadamente empregado, por não ter seu sentido adequado ao contexto, é: (Os verbos sublinhados no original aparecem aqui entre colchetes.)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O atirador [mirou] com cuidado o alvo pretendido;"
+   },
+   {
+    "letra": "B",
+    "texto": "O caçador [vislumbrou] o animal entre a folhagem;"
+   },
+   {
+    "letra": "C",
+    "texto": "No museu, pessoas [observam] desatentas os inúmeros quadros;"
+   },
+   {
+    "letra": "D",
+    "texto": "Ao entrarem na Capela Sistina, os turistas [contemplam] obrigatoriamente as pinturas do teto;"
+   },
+   {
+    "letra": "E",
+    "texto": "O daltonismo não permitia que ele [distinguisse] o verde do vermelho."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-3",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.8
+   },
+   {
+    "id": "semantica",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um provérbio sueco diz o seguinte: “Se procuras uma mão disposta a te ajudar, tu a encontrarás no final do teu braço”.\n\nSobre esse provérbio, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a primeira frase representa uma causa para a realização da ação indicada na segunda frase;"
+   },
+   {
+    "letra": "B",
+    "texto": "a mensagem da frase mostra, implicitamente, que as pessoas devem contar com os demais para o cumprimento de tarefas pessoais;"
+   },
+   {
+    "letra": "C",
+    "texto": "a frase tem a finalidade de chamar a atenção do leitor para uma reflexão sobre o trabalho;"
+   },
+   {
+    "letra": "D",
+    "texto": "as duas frases mostram ações que se realizam simultaneamente;"
+   },
+   {
+    "letra": "E",
+    "texto": "o termo “mão” corresponde a “uma pessoa”, exemplificando o emprego de um termo que representa a parte pelo todo."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-4",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as opções abaixo há uma frase que foi reescrita, com o deslocamento de termos, mantendo-se o sentido original.\n\nA frase em que essa reescritura foi feita de forma adequada, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Se a chama que está dentro de ti se apagar, as almas que estão ao teu lado morrerão de frio / Se se apagar a chama que está dentro de ti, morrerão de frio as almas que estão ao teu lado;"
+   },
+   {
+    "letra": "B",
+    "texto": "Como a lâmpada, só podemos ser úteis quando nossa luz vem de dentro / Quando nossa luz vem de dentro, só podemos ser úteis, como a lâmpada;"
+   },
+   {
+    "letra": "C",
+    "texto": "É melhor dar do que emprestar, e custa aproximadamente o mesmo / Custa aproximadamente o mesmo dar ou emprestar;"
+   },
+   {
+    "letra": "D",
+    "texto": "Se procuras uma mão disposta a te ajudar, tu a encontrarás no final do teu braço / Se procuras no final do teu braço, tu encontrarás uma mão disposta a te ajudar;"
+   },
+   {
+    "letra": "E",
+    "texto": "Quem fica na ponta dos dedos não se conserva de pé durante muito tempo / Quem não se conserva de pé durante muito tempo fica na ponta dos dedos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-5",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Entre as frases abaixo, aquela que mostra uma estruturação coerente, sem qualquer contradição lógica, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Serviço de emergência disponível só com 24 horas de antecedência;"
+   },
+   {
+    "letra": "B",
+    "texto": "Eu mataria por um prêmio Nobel da paz;"
+   },
+   {
+    "letra": "C",
+    "texto": "Eu caminho devagar, mas nunca caminho para trás;"
+   },
+   {
+    "letra": "D",
+    "texto": "Pontualidade é a coincidência de duas pessoas chegarem com o mesmo atraso;"
+   },
+   {
+    "letra": "E",
+    "texto": "Eu não sei o que quero fazer de minha vida, mas eu o farei."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-6",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.85
+   },
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o início de um conto de autoria desconhecida.\n\nEm relação aos componentes textuais desse fragmento, é correto afirmar que:",
+  "textoBase": "“Na esquina da av. Copacabana com a rua República do Peru decidiram parar a motocicleta, pois havia ali vários restaurantes e estavam com fome. Escolheram uma pizzaria, após analisarem o cardápio exposto à entrada. O local era modesto, com mesinhas de madeira espalhadas em torno de uma reprodução menor da Torre de Pisa. Sobre cada mesinha, uma garrafa, coberta de cera das velas que eram inseridas continuamente no gargalo, fazia o papel de abajur. Os jovens, trajando jeans e camisetas coloridas sentaram-se a uma mesa perto do muro e abriram imediatamente o cardápio”.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a despreocupação com a localização dos personagens permite a ancoragem do relato no terreno da ficção;"
+   },
+   {
+    "letra": "B",
+    "texto": "a imagem dos personagens é dada aos leitores de forma indireta, sugerindo traços psicológicos por meio de uma série de detalhes;"
+   },
+   {
+    "letra": "C",
+    "texto": "alguns detalhes do texto localizam os personagens numa classe de alto poder econômico;"
+   },
+   {
+    "letra": "D",
+    "texto": "a descrição de alguns detalhes do local mostra tratar-se de uma pizzaria de tipo popular;"
+   },
+   {
+    "letra": "E",
+    "texto": "a ação narrativa transcorre com lentidão exagerada a fim de que os leitores possam ambientar-se com o narrado."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-7",
+  "topicos": [
+   {
+    "id": "semantica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em todas as frases abaixo há uma antítese. Aquela frase em que as palavras em antítese estão, respectivamente, no sentido lógico e no sentido figurado, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Um homem cheio de si é sempre vazio;"
+   },
+   {
+    "letra": "B",
+    "texto": "Provar que eu estou certo seria admitir que eu poderia estar errado;"
+   },
+   {
+    "letra": "C",
+    "texto": "Encontrar defeito é fácil, mas fazer melhor pode ser difícil;"
+   },
+   {
+    "letra": "D",
+    "texto": "As pessoas não são contra você; são apenas a favor delas;"
+   },
+   {
+    "letra": "E",
+    "texto": "O marido saiu de casa para entrar numa nova relação."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-8",
+  "topicos": [
+   {
+    "id": "relacoes-logico-semanticas",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A frase abaixo em que NÃO está presente qualquer oração de valor condicional, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Eu sou realmente fácil de lidar, uma vez que as pessoas aprendam a me venerar;"
+   },
+   {
+    "letra": "B",
+    "texto": "Um megalômano é um homem que pensa que se ele não tivesse nascido, o mundo precisaria saber por quê;"
+   },
+   {
+    "letra": "C",
+    "texto": "O mundo não gira em torno de você... Só quando você bebe demais;"
+   },
+   {
+    "letra": "D",
+    "texto": "Caso o diabo pense que pode fazer as pessoas piores, ele é um otimista;"
+   },
+   {
+    "letra": "E",
+    "texto": "Dê autoridade a um homem, desde que você queira conhecê-lo verdadeiramente."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-1",
+  "topicos": [
+   {
+    "id": "variacao-linguistica",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a expressão que caracteriza mais a oralidade que a linguagem informal.",
+  "textoBase": "Um site da Internet fala o seguinte sobre a carreira de auditor:\n\n“Quando a gente fala em auditoria, muita gente fica de orelha em pé.\n\nA profissão é bastante badalada no mercado de trabalho e geralmente associada a altos salários.\n\nNo serviço público, então, é um dos cargos mais desejados!\n\nMas você sabe qual são as atribuições desses profissionais? Quanto eles ganham? Onde trabalham?\n\nDescubra o que faz um auditor e o que estudar para se tornar um!”",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a gente."
+   },
+   {
+    "letra": "B",
+    "texto": "de orelha em pé."
+   },
+   {
+    "letra": "C",
+    "texto": "badalada."
+   },
+   {
+    "letra": "D",
+    "texto": "altos salários."
+   },
+   {
+    "letra": "E",
+    "texto": "então."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-2",
+  "topicos": [
+   {
+    "id": "tipos-generos-textuais",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Assinale a frase mais proximamente ligada ao texto injuntivo.",
+  "textoBase": "Um site da Internet fala o seguinte sobre a carreira de auditor:\n\n“Quando a gente fala em auditoria, muita gente fica de orelha em pé.\n\nA profissão é bastante badalada no mercado de trabalho e geralmente associada a altos salários.\n\nNo serviço público, então, é um dos cargos mais desejados!\n\nMas você sabe qual são as atribuições desses profissionais? Quanto eles ganham? Onde trabalham?\n\nDescubra o que faz um auditor e o que estudar para se tornar um!”",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Quando a gente fala em auditoria, muita gente fica de orelha em pé."
+   },
+   {
+    "letra": "B",
+    "texto": "A profissão é bastante badalada no mercado de trabalho e geralmente associada a altos salários."
+   },
+   {
+    "letra": "C",
+    "texto": "No serviço público, então, é um dos cargos mais desejados!"
+   },
+   {
+    "letra": "D",
+    "texto": "Mas você sabe qual são as atribuições desses profissionais?\n\nQuanto eles ganham? Onde trabalham?"
+   },
+   {
+    "letra": "E",
+    "texto": "Descubra o que faz um auditor e o que estudar para se tornar um!"
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-3",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.7
+   },
+   {
+    "id": "coesao-textual",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O fragmento textual, retirado de um site sobre carreiras, mostra distintas marcas em sua estruturação.\n\nAssinale a marca acompanhada de um exemplo do texto, corretamente identificada.",
+  "textoBase": "No mercado encontramos vários tipos de auditor. Entre as empresas, o interno e o externo são os mais comuns.\n\nAuditor interno? É o profissional contratado pela própria empresa para analisar e garantir o cumprimento dos regulamentos internos. Eles devem identificar falhas ou atestar se os procedimentos internos são cumpridos à risca, buscando sempre um altíssimo padrão de qualidade.\n\nAuditor externo? Trabalha em um escritório especializado em auditoria e é chamado para atestar os dados patrimoniais e financeiros da empresa contratante.\n\nPor lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa.\n\nBancos, seguradoras, fundos de investimento e demais instituições financeiras devem obrigatoriamente passar por uma auditoria a cada seis meses.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Paralelismo sintático: É o profissional contratado pela própria empresa para analisar e garantir o cumprimento dos regulamentos internos."
+   },
+   {
+    "letra": "B",
+    "texto": "Enumeração de termos: Bancos, seguradoras, fundos de investimento e demais instituições financeiras devem obrigatoriamente passar por uma auditoria a cada seis meses."
+   },
+   {
+    "letra": "C",
+    "texto": "Construção pleonástica: Por lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa."
+   },
+   {
+    "letra": "D",
+    "texto": "Apelo a uma citação: Por lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa."
+   },
+   {
+    "letra": "E",
+    "texto": "Introdução por referência histórica: No mercado encontramos vários tipos de auditor. Entre as empresas, o interno e o externo são os mais comuns."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-4",
+  "topicos": [
+   {
+    "id": "reescrita",
+    "confianca": 0.9
+   },
+   {
+    "id": "morfologia",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na frase “É o profissional contratado pela própria empresa para analisar e garantir o cumprimento dos regulamentos internos”, há dois infinitivos sublinhados (analisar e garantir).\n\nSe essa frase for reescrita, substituindo esses infinitivos por formas nominais, a forma adequada será:",
+  "textoBase": "No mercado encontramos vários tipos de auditor. Entre as empresas, o interno e o externo são os mais comuns.\n\nAuditor interno? É o profissional contratado pela própria empresa para analisar e garantir o cumprimento dos regulamentos internos. Eles devem identificar falhas ou atestar se os procedimentos internos são cumpridos à risca, buscando sempre um altíssimo padrão de qualidade.\n\nAuditor externo? Trabalha em um escritório especializado em auditoria e é chamado para atestar os dados patrimoniais e financeiros da empresa contratante.\n\nPor lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa.\n\nBancos, seguradoras, fundos de investimento e demais instituições financeiras devem obrigatoriamente passar por uma auditoria a cada seis meses.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "É o profissional contratado pela própria empresa para a análise e garantia do cumprimento dos regulamentos internos"
+   },
+   {
+    "letra": "B",
+    "texto": "É o profissional contratado pela própria empresa para que analise e garanta o cumprimento dos regulamentos internos"
+   },
+   {
+    "letra": "C",
+    "texto": "É o profissional contratado pela própria empresa para a análise e para garantir o cumprimento dos regulamentos internos"
+   },
+   {
+    "letra": "D",
+    "texto": "É o profissional contratado pela própria empresa para analisar e para a garantia do cumprimento dos regulamentos internos"
+   },
+   {
+    "letra": "E",
+    "texto": "É o profissional contratado pela própria empresa para que se analise e se garanta o cumprimento dos regulamentos internos"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-manha-5",
+  "topicos": [
+   {
+    "id": "interpretacao-textos",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe o seguinte texto.\n\nO texto começa por uma definição do que é “auditoria ambiental”.\n\nAssinale a afirmação incorreta sobre a forma dessa definição.",
+  "textoBase": "“A auditoria ambiental é uma ferramenta de gestão ambiental definida pela norma NBR ISO 14.010 como um “processo sistemático e documentado de verificação, executado para obter e avaliar, de forma objetiva, evidências de auditoria para determinar se as atividades, eventos, sistemas de gestão e condições ambientais específicos ou as informações relacionadas a estes estão em conformidade com os critérios de auditoria e para comunicar os resultados deste processo ao cliente”. Assim, é considerado um procedimento realizado por profissionais técnicos ou empresas terceirizadas, gerido por um auditor líder e executado por uma equipe preparada, visando avaliar o desempenho e o comprometimento ambiental de empresas e indústrias.” (Auditoria ambiental – M.C.R.Manzano)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Uma definição se inicia sempre por um vocábulo de conteúdo geral que, nesse caso, é “ferramenta”."
+   },
+   {
+    "letra": "B",
+    "texto": "Após o termo geral, há uma especificação de seu significado que, nesse caso, é “de gestão ambiental”."
+   },
+   {
+    "letra": "C",
+    "texto": "Dentro da definição inicial ocorre a presença de uma segunda definição mais específica do termo inicial."
+   },
+   {
+    "letra": "D",
+    "texto": "A indicação da norma legal tem a função de garantir a existência desse tipo de auditoria."
+   },
+   {
+    "letra": "E",
+    "texto": "Após o texto da segunda definição, há uma maior explicitação dos termos da definição legal."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ }
+]

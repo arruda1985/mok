@@ -1,0 +1,706 @@
+{
+  "fgv-alema-2023-analista-sistemas-4": {
+    "regra": "Pergunta retórica = interrogação que já contém a resposta; \"Quem pode dizer...?\" significa \"ninguém pode dizer\".",
+    "certa": "\"Quem pode dizer que dessa água eu não beberei?\" equivale a afirmar \"Ninguém pode dizer isso\": resposta implícita na pergunta.",
+    "alternativas": {
+      "A": "Pergunta real, que espera informação (onde moro).",
+      "B": "Pedido cortês em forma de pergunta, não afirmação.",
+      "C": "Oferta/convite, não afirmação implícita.",
+      "E": "Pergunta real em busca de informação."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-5": {
+    "regra": "PARA indica direção/finalidade; \"Para o ministro,...\" no início indica ponto de vista (segundo o ministro).",
+    "certa": "\"Para o ministro\" = na opinião do ministro: valor de ponto de vista, diferente da direção/finalidade das demais.",
+    "alternativas": {
+      "A": "\"Olhar para ele\": direção.",
+      "B": "\"Caminharam para a catedral\": direção.",
+      "D": "\"Para resolver\" (finalidade) e \"ir para\" (direção), sentidos ligados a destino.",
+      "E": "\"Caminhar para a meta\": direção/finalidade."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-6": {
+    "regra": "Artigo indefinido introduz informação nova; definido retoma o que já foi citado (anáfora).",
+    "certa": "\"Um restaurante\" introduz o lugar; depois \"o restaurante\" leva artigo definido porque já foi mencionado.",
+    "alternativas": {
+      "A": "O indefinido só apresenta o casal como novo; não diz nada sobre importância.",
+      "C": "\"Um restaurante\" é só informação nova, sem juízo sobre sofisticação.",
+      "D": "\"Um garçom\" está correto: introduz personagem nova.",
+      "E": "\"O cardápio\" é definido por ser esperado no contexto de restaurante, não inesperado."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-7": {
+    "regra": "Redundância: \"seu próprio\", \"primeira inauguração\", \"sonhar o sonho\", \"abrigo protegido\".",
+    "certa": "\"Quem é tão firme de caráter que não pode ser seduzido?\" não tem palavra que repita ideia já expressa.",
+    "alternativas": {
+      "A": "\"Sua vida do seu próprio jeito\": \"próprio\" é redundante.",
+      "B": "\"Primeira inauguração\": toda inauguração é a primeira.",
+      "C": "\"Sonharam o sonho\": repetição de ideia.",
+      "E": "\"Abrigo protegido\": abrigo já protege."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-8": {
+    "regra": "Tema = a própria linguagem quando a frase discute o sentido das palavras (metalinguagem).",
+    "certa": "A frase distingue os sentidos das palavras \"casa\" (construção física) e \"lar\" (afeto): fala da própria linguagem.",
+    "alternativas": {
+      "B": "Tema: o destino das verdades.",
+      "C": "Tema: o sentido da vida e da morte.",
+      "D": "Tema: a diversidade de opiniões.",
+      "E": "Tema: medo e crime."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-9": {
+    "regra": "\"Ficar\" de ligação = tornar-se (mudança de estado) + predicativo; \"ficar\" = permanecer/localizar-se é intransitivo.",
+    "certa": "\"A justiça pode ficar cega\" = tornar-se cega: verbo de ligação com predicativo, indicando mudança de estado.",
+    "alternativas": {
+      "A": "\"Onde nós ficamos\" = permanecemos/estamos; não é mudança de estado.",
+      "B": "\"Ficar parados\" = permanecer, não tornar-se.",
+      "C": "\"Onde fica\" = localiza-se.",
+      "D": "\"Ficam nas prateleiras\" = localizam-se."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-10": {
+    "regra": "SE NÃO = caso não (condição); SENÃO = do contrário, exceto, a não ser, ou substantivo (defeito).",
+    "certa": "\"Ninguém, senão ela\" = ninguém a não ser ela (exceto). Deve ser \"senão\", junto.",
+    "alternativas": {
+      "A": "\"Senão\" = defeito (substantivo): correto.",
+      "B": "\"Se não chover\" = caso não chova: correto.",
+      "C": "\"Senão\" = do contrário: correto.",
+      "D": "\"Se não tiver\" = caso não tenha: correto."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-11": {
+    "regra": "\"Assim\" no início do 2º período = conclusão; \"mas\" = oposição; \"do que\" = comparação.",
+    "certa": "\"Assim eu fui em frente sem ele\" é conclusão tirada da impossibilidade de esperar pelo sucesso.",
+    "alternativas": {
+      "A": "Não há dois termos comparados; é uma constatação única.",
+      "B": "\"Quando...\" indica circunstância/condição, não causa no segundo período.",
+      "D": "\"Mas\" indica oposição entre vitória e derrota, não sucessão temporal.",
+      "E": "\"Melhor... do que\" indica comparação, não alternância."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-12": {
+    "regra": "Evocar = trazer à lembrança; invocar = chamar em auxílio, alegar. A banca entendeu que o contexto pedia \"invocar\".",
+    "certa": "A banca considerou que o heroísmo dos comandados é alegado/chamado em apoio (\"invocou\"), e que \"evocou\" foi usado indevidamente.",
+    "alternativas": {
+      "A": "\"Alusão\" = referência indireta; uso correto.",
+      "C": "\"Inepta\" = absurda (proposta); uso correto.",
+      "D": "\"Perpetuava\" = tornava perpétua (memória); correto. Perpetrar = cometer crime.",
+      "E": "\"Conjecturas\" = suposições; correto. Conjuntura = situação."
+    },
+    "confianca": "media"
+  },
+  "fgv-alema-2023-analista-sistemas-13": {
+    "regra": "\"É que\" expletivo pode ser retirado sem prejuízo; se \"é\" for o verbo de ligação da oração, é estrutural.",
+    "certa": "Em \"A resposta é que todos devem colaborar\", \"é\" é o verbo de ligação e \"que todos devem colaborar\" é oração predicativa. Não dá para retirar.",
+    "alternativas": {
+      "A": "\"É... que\" realça \"o uniforme\": \"O uniforme faz esquecer...\".",
+      "B": "Pode-se retirar: \"O hábito torna suportáveis...\".",
+      "D": "Pode-se retirar: \"A leitura nos torna mais cultos\".",
+      "E": "Pode-se retirar: \"quando custa a vida\"."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-14": {
+    "regra": "Questão pede a INADEQUADA. \"Mas\" inicia oposição, não argumento a favor do período anterior.",
+    "certa": "O segundo período, iniciado por \"Mas\", contrapõe-se ao primeiro (preocupação ridícula x ridículo é não se vestir bem); não o reforça.",
+    "alternativas": {
+      "A": "Adequada: \"o modo de se vestir\" não indica pessoa específica.",
+      "C": "Adequada: há contradição aparente entre os períodos.",
+      "D": "Adequada: o primeiro equivale a \"embora seja ridículo...\".",
+      "E": "Adequada: \"não estar bem-vestido\" = \"estar malvestido\"."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-15": {
+    "regra": "A oração adjetiva deve ter o mesmo sentido do adjetivo; particípio passivo \"induzidas\" = \"que se induzem\" (passiva).",
+    "certa": "\"Induzidas\" (particípio com valor passivo) equivale a \"que se induzem\" (passiva sintética): sentido mantido.",
+    "alternativas": {
+      "A": "\"Complicadas\" é estado; \"que se complicam\" é processo, muda o sentido.",
+      "B": "\"Disponível\" não é \"disposto\" (com vontade).",
+      "C": "\"Favorito\" = preferido; \"que me favorece\" é outro sentido.",
+      "E": "\"Maiores\" indica tamanho; \"mais perigosas\" muda o sentido."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-16": {
+    "regra": "Oração desenvolvida = conectivo (que) + verbo flexionado; particípio e locução adjetiva não são oração desenvolvida.",
+    "certa": "\"O homem que se vende\": oração adjetiva desenvolvida, com pronome relativo e verbo flexionado.",
+    "alternativas": {
+      "B": "\"Determinados a vencer\": adjetivo/particípio, não oração desenvolvida.",
+      "C": "\"De mais de quarenta anos\": locução adjetiva.",
+      "D": "\"Escritos no Romantismo\": oração reduzida de particípio.",
+      "E": "\"Frutas\" não tem qualificação."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-17": {
+    "regra": "Substantivação deve manter a ideia do adjetivo: categórico → caráter categórico, não \"categorização\" (ato de classificar).",
+    "certa": "\"Categorização\" significa classificar em categorias; não corresponde a \"categórica\" (taxativa). A troca muda o sentido.",
+    "alternativas": {
+      "B": "\"Prolixidade\" corresponde a \"prolixa\".",
+      "C": "\"Brilhantismo\" corresponde a \"brilhante\".",
+      "D": "\"Opacidade\" corresponde a \"opaca\".",
+      "E": "\"Escuridão\" corresponde a \"escuro\"."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-18": {
+    "regra": "Provérbio: cobrir de ouro = mudar a aparência; continuar asno = essência igual.",
+    "certa": "O ouro muda só o exterior; o asno continua asno. Ideia central: a aparência muda, a essência não.",
+    "alternativas": {
+      "A": "Fica no sentido literal; a frase é figurada sobre essência.",
+      "B": "Não fala de seres que se apresentam maiores.",
+      "C": "Não trata de desperdício de riqueza.",
+      "E": "Não equipara homens e animais."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-19": {
+    "regra": "Oposição = contraste entre termos dos dois segmentos (novo/velho, boa/ruim, possuir/não possuir).",
+    "certa": "A banca entendeu que, em E, o segundo segmento completa o primeiro (a natureza faz o corpo, a moda faz a imagem), sem oposição.",
+    "alternativas": {
+      "A": "Opõe mortos/vivos e nova/velhas.",
+      "B": "Opõe perseverança/obstinação e boa/ruim causa.",
+      "C": "Opõe implicitamente quem possui e quem não possui o poder.",
+      "D": "Opõe \"os outros\" e \"nós\" quanto à covardia."
+    },
+    "confianca": "media"
+  },
+  "fgv-alema-2023-analista-sistemas-20": {
+    "regra": "Explícito = dito com palavras no texto; implícito = inferido. \"Sede de ouro\" que toma conta de todos = vontade de enriquecer.",
+    "certa": "O texto diz que todos os europeus, indistintamente, são tomados pela \"sede de ouro\": a vontade de enriquecer está dita.",
+    "alternativas": {
+      "B": "O retorno ao primitivo é sugerido pela metáfora do tigre; é implícito.",
+      "C": "A superioridade cultural não aparece no texto.",
+      "D": "O caráter \"ilegal\" é inferido, não dito.",
+      "E": "\"Irracional\" é interpretação; o texto fala em delírio e sede de ouro."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-21": {
+    "regra": "Ideia central = objetivo dominante do texto; marcas de incerteza (\"geralmente explicado\", \"sugira\") indicam origem provável.",
+    "certa": "O texto trata da etimologia de \"aborígine\", apresentando a explicação usual (ab origine) e uma hipótese alternativa: indica a provável origem.",
+    "alternativas": {
+      "A": "Não trata de várias curiosidades; trata de uma palavra.",
+      "C": "Não justifica significado; investiga a origem.",
+      "D": "Não documenta historicamente o surgimento; levanta hipóteses.",
+      "E": "Não promove o estudo científico das palavras."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-22": {
+    "regra": "Ideia central abrange o texto todo: jovens, maduros e totalmente amadurecidos têm interesses diferentes diante da verdade.",
+    "certa": "Nietzsche compara três tipos de espírito e o que cada um ama em relação à verdade: distingue interesses variados.",
+    "alternativas": {
+      "A": "Não diz que as verdades profundas são inalcançáveis.",
+      "B": "O homem comum aparece só de passagem; não é o foco.",
+      "D": "É detalhe final, não a ideia que organiza o texto.",
+      "E": "Não há crítica predominante; há distinção de estágios."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-23": {
+    "regra": "Implícito = deduzido, não dito. Consciência social deduz-se de \"retribuir à Sociedade que paga impostos\".",
+    "certa": "O texto não diz \"tenho consciência social\", mas o desejo de retribuir à sociedade que pagou seus estudos permite inferir isso.",
+    "alternativas": {
+      "A": "Explícito: \"não objetivamos... promoção política\".",
+      "B": "Explícito: \"Tal qual o saudoso Nelson Jahr Garcia\".",
+      "C": "A solidariedade é dita explicitamente no fim do texto.",
+      "E": "Explícito: \"compartilhamento... de obras literárias\"."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-24": {
+    "regra": "SE parte integrante acompanha verbo pronominal (preocupar-se, queixar-se); reflexivo = a si mesmo; apassivador com VTD + sujeito.",
+    "certa": "Em \"que se preocupa com você\", \"preocupar-se com\" é verbo pronominal: o \"se\" é parte integrante do verbo.",
+    "alternativas": {
+      "A": "\"Se\" aqui tem valor causal (já que), não condicional.",
+      "B": "\"A alma se confessa\" é reflexivo (a si mesma); não há reciprocidade.",
+      "D": "\"Faça-se justiça\": \"justiça\" é sujeito; o \"se\" é apassivador.",
+      "E": "\"Crer-se feliz\" = crer a si mesmo feliz: reflexivo."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-25": {
+    "regra": "Preposição exigida por termo anterior = regência (impedir alguém de); \"de\" de matéria, tipo ou especificação é nocional.",
+    "certa": "\"Impedir alguém de sair\": a preposição é exigida pela regência do verbo \"impedir\".",
+    "alternativas": {
+      "A": "\"Corte de cabelo\": especificação, não exigida.",
+      "B": "\"De verdade\": locução adjetiva (verdadeiros).",
+      "C": "\"Forma de elogio\": especificação, não regência obrigatória.",
+      "D": "\"Casas de vidro\": matéria."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-1": {
+    "regra": "\"Só não se encontra\" = procure a dificuldade NÃO citada no texto.",
+    "certa": "O texto cita excesso de história, inverdades, subentendidos, omissões e enganos; não fala em abordagem superficial dos fatos.",
+    "alternativas": {
+      "A": "Citada: \"há tanta história, que hoje a gente não consegue saber direito\".",
+      "B": "Citada: escritos cheios de inverdades.",
+      "C": "Citada: escritos cheios de subentendidos.",
+      "D": "Citada: omissões e enganos."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-2": {
+    "regra": "\"Torto por linhas direitas\" = forma correta, conteúdo distorcido ou incompleto; \"todos\" inclui o próprio autor.",
+    "certa": "Escrever \"torto por linhas direitas\" é escrever de forma aparentemente correta, mas sem dizer tudo: as informações ficam incompletas.",
+    "alternativas": {
+      "A": "\"Assim escrevemos todos\": o autor se inclui.",
+      "B": "\"Linhas tortas\" refere-se a caminhos indiretos, não a erros gramaticais.",
+      "D": "O que não se diz nas entrelinhas é omitido de propósito, não desconhecido.",
+      "E": "O que se diz nas entrelinhas são subentendidos, não mentiras deliberadas."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-3": {
+    "regra": "\"Tanto/tão... que\" introduz consequência; \"se\" = condição; \"pois\" = explicação.",
+    "certa": "\"Há tanta história, que hoje a gente não consegue saber direito\": a correlação \"tanta... que\" marca consequência.",
+    "alternativas": {
+      "B": "\"Tão cheios... que\": também é consequência, não causa.",
+      "C": "\"Se for um homem prudente\" é condição.",
+      "D": "\"Assim\" = desse modo; indica modo, não conclusão.",
+      "E": "\"Pois\" introduz explicação, não comparação."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-4": {
+    "regra": "Predomínio descritivo = sequência de elementos visuais (varanda, gaiolas, cães, emas, pavões) com poucas ações.",
+    "certa": "O texto se dedica a mostrar a paisagem e a fazenda: córrego, caatinga, varanda, gaiolas, cães, emas, pavões. Predomina a descrição.",
+    "alternativas": {
+      "A": "A visita é só mencionada; não há sequência de ações.",
+      "C": "Não expõe informações explicativas sobre um tema.",
+      "D": "Não há tese defendida explicitamente.",
+      "E": "Não há ordens nem instruções."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-5": {
+    "regra": "Nome inventado para lugar e pessoa reais = preocupação em não identificar quem será retratado.",
+    "certa": "O cronista troca os nomes mas mantém a paisagem verdadeira: quer evitar identificar o coronel, certamente pelo que dirá dele.",
+    "alternativas": {
+      "A": "O cenário é real (\"paisagem verdadeira\"); não indica ficção.",
+      "C": "O texto trata de um coronel específico, não de todos.",
+      "D": "Não há discussão sobre influência do meio no homem.",
+      "E": "A troca de nomes não indica direcionamento crítico."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-6": {
+    "regra": "Gradação hiperbólica (casa → cidade → município → sertão → mundo) enfatiza com humor o poder do coronel.",
+    "certa": "A enumeração crescente até \"do mundo\" exagera, com humor, o tamanho do poder do coronel.",
+    "alternativas": {
+      "A": "O texto não diz que o coronel se crê dono do mundo; o exagero é do narrador.",
+      "C": "Não há denúncia explícita de injustiças.",
+      "D": "A frase não informa cenário político; exagera o poder.",
+      "E": "Não caracteriza tipo único; enfatiza o poder."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-7": {
+    "regra": "Qualidade da obra elogiada: saudade ao terminar e vontade de \"repetir o prato\" = leitura atraente de heroísmo e estripulias.",
+    "certa": "O livro deixa saudade e vontade de ler mais; fala de \"heroísmo e estripulia\": o atrativo é a narração envolvente de fatos e aventuras.",
+    "alternativas": {
+      "A": "A precisão histórica não é mencionada.",
+      "B": "Não se promete suspense.",
+      "C": "Não há menção a revelações íntimas.",
+      "D": "O foco não é sentimental, mas aventureiro."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-8": {
+    "regra": "Veja quem avalia a obra: \"dois amigos... disseram\" (opinião alheia) + \"Foi isso mesmo que senti\" (opinião do cronista).",
+    "certa": "Os valores do livro vêm da opinião de dois amigos e da do próprio cronista, que confirma ter sentido o mesmo.",
+    "alternativas": {
+      "A": "O historiador é o autor do livro, não quem o avalia.",
+      "C": "Não se citam publicações sobre a obra.",
+      "D": "Não é visão exclusiva: os amigos também opinam.",
+      "E": "Os amigos falam de saudade da leitura, não fazem considerações históricas; e o cronista também opina."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-9": {
+    "regra": "Marcas informais: \"a gente\", \"dor de cabeça\", \"andam cheios\", \"coçar o queixo\", \"Salta mais um\".",
+    "certa": "\"E o coronel fique na sua varanda... dois imensos cães dinamarqueses\" não tem gíria nem expressão coloquial: é integralmente culto.",
+    "alternativas": {
+      "A": "\"A gente\" é marca informal.",
+      "B": "\"Salta mais um Pedro!\" é coloquial.",
+      "C": "\"Dor de cabeça\" (problema) é expressão coloquial.",
+      "E": "\"Coçar o queixo\" e \"andam cheios\" são coloquiais."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-10": {
+    "regra": "\"Objetivamente\" = no que está dito; elogio a Volta Redonda não é crítica, ainda que permita inferir crítica ao resto.",
+    "certa": "\"Aqui houve quem pensasse antes de fazer\" elogia Volta Redonda; não contém crítica expressa.",
+    "alternativas": {
+      "A": "Critica o Brasil, do qual Volta Redonda \"não parece\" fazer parte.",
+      "B": "Critica as \"tristes ruazinhas\" e o mau gosto das cidades do interior.",
+      "D": "Critica \"o Brasil e suas loucuras\".",
+      "E": "Sugere que o Brasil contamina: crítica."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-11": {
+    "regra": "Intertextualidade: \"cercada de ... por todos os lados\" retoma a definição escolar de ilha (terra cercada de água).",
+    "certa": "\"Ilha... cercada de Brasil por todos os lados\" imita a definição escolar de ilha, trocando \"água\" por \"Brasil\".",
+    "alternativas": {
+      "B": "\"Na verdade\" reforça e especifica, não corrige erro anterior.",
+      "C": "Trabalho e organização são o que distingue Volta Redonda do resto do Brasil.",
+      "D": "O segmento seguinte explica/especifica, não conclui.",
+      "E": "O segundo \"Brasil\" é negativo (desordem que cerca a ilha)."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-12": {
+    "regra": "Diminutivo pejorativo = desvaloriza; afetivo = carinho; dimensional = só tamanho. O contexto (mau estado, tristes) decide.",
+    "certa": "\"Ruazinhas... em mau estado e causavam danos aos veículos\": o diminutivo desvaloriza, como em \"tristes ruazinhas\".",
+    "alternativas": {
+      "A": "\"Traços poéticos\" dá valor afetivo/positivo.",
+      "B": "Valor afetivo (bairro em que nasci).",
+      "D": "Valor dimensional (caminhos pequenos).",
+      "E": "Valor dimensional (\"pequenos caminhos\")."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-13": {
+    "regra": "Crítica da leitora: escrever sobre \"coisas antigas e vagas\" em vez de cassações e eleições = alheamento dos problemas atuais.",
+    "certa": "Em plena agitação política, o cronista fala de mariposas e brisa do mar, e não de cassações e eleições: a leitora critica sua alienação dos problemas do seu tempo.",
+    "alternativas": {
+      "A": "Os traços poéticos não são criticados em si; critica-se a fuga do tema político.",
+      "B": "Não se pede polêmica, mas atenção aos fatos do momento.",
+      "C": "O problema é o presente político, não a história do país.",
+      "E": "Não se fala em modernidade dos textos."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-14": {
+    "regra": "Leitor ideal = a quem a mensagem se dirige: \"ninguém se detenha... desencorajado pelos fatores negativos\".",
+    "certa": "A mensagem encoraja quem está desanimado por pobreza, origem modesta, falta de estudo ou de fortuna: fatores da situação pessoal.",
+    "alternativas": {
+      "A": "Não se dirige a quem já teve sucesso.",
+      "B": "O estudo é só um dos fatores; o alvo é o desânimo em geral.",
+      "C": "Não pressupõe intenção de carreira política.",
+      "D": "O texto fala de seguir o destino, não de revoltar-se contra ele."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-15": {
+    "regra": "AONDE com verbos de movimento (levar, ir, chegar); ONDE com verbos de permanência (estar, ficar).",
+    "certa": "\"Levar\" indica movimento para um lugar: o correto é \"aonde ele nos pode levar\", não \"onde\".",
+    "alternativas": {
+      "A": "\"Ninguém se detenha\": subjuntivo com valor exortativo; correto.",
+      "B": "Série de complementos de \"fatores\" bem coordenados; correto.",
+      "C": "Estrutura sujeito + \"é\" + predicativo oracional; correta.",
+      "E": "\"Paga melhor que\" comparação correta."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-1": {
+    "regra": "Narrador em 1ª pessoa que se dirige a alguém (\"para a senhora\") tem interlocutor; \"já contei tantas vezes\" mostra que isso se repete.",
+    "certa": "O narrador fala diretamente a \"a senhora\" e diz já ter contado a história outras vezes: conta, como antes, com um interlocutor.",
+    "alternativas": {
+      "A": "A situação narrativa já começou: há narrador, ouvinte e contexto.",
+      "B": "O narrador é de 1ª pessoa (\"Já contei\", \"Vou contar\").",
+      "D": "Nada garante que seja terror ou fantástico; é suposição.",
+      "E": "Ele é participante (a história é dele), não simples observador."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-2": {
+    "regra": "Comentário metanarrativo = o narrador fala sobre como vai narrar (\"Vamos começar pelo...\").",
+    "certa": "\"Vamos começar pelo nascimento do nosso herói\" anuncia a ordem da narração: comentário sobre o próprio processo de narrar.",
+    "alternativas": {
+      "A": "Não há vocativo nem ordem direta ao leitor.",
+      "B": "Não há presente narrativo atualizando fatos.",
+      "C": "Não remete a algo já conhecido do leitor.",
+      "D": "Não alude a fato anterior; organiza a narração."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-3": {
+    "regra": "Chamada de primeira página = resumo; detalhes ficam para a página interna.",
+    "certa": "O texto dá só o essencial do crime, sem nomes completos, motivações ou circunstâncias: resumo que omite informações importantes.",
+    "alternativas": {
+      "B": "\"O sitiante\" e \"a mulher\" não são identificados plenamente.",
+      "C": "O último período só informa onde as filhas estão; não moraliza.",
+      "D": "Não há detalhes sangrentos; o relato é seco.",
+      "E": "O morto é o agressor; o texto não o apresenta como indefeso."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-4": {
+    "regra": "Ironia = dizer algo que revela o contrário ou a incoerência; aqui, o mesmo comportamento muda de nome conforme a riqueza.",
+    "certa": "O mesmo comportamento era \"loucura\" na pobreza e virou \"excentricidade\" na riqueza: ironia sobre a hipocrisia social.",
+    "alternativas": {
+      "B": "Conselho direto, sem ironia.",
+      "C": "Distinção reflexiva entre ser rico e ter dinheiro; tom sério.",
+      "D": "Tom otimista e afetivo, não irônico.",
+      "E": "Definição afetiva, sem ironia."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-5": {
+    "regra": "Questão pede a INADEQUADA. O ponto comum da comparação é o confinamento com castigo que deixa marcas, não o tamanho do espaço.",
+    "certa": "O texto liga pugilista e prisioneiro pelo encarceramento e pelo castigo com marcas irreversíveis; o \"pequeno espaço\" não é o fator de comparação.",
+    "alternativas": {
+      "A": "Adequada: comparam-se pugilista e prisioneiro.",
+      "B": "Adequada: o pugilista é o real; o prisioneiro, a imagem.",
+      "C": "Adequada: torna concreta a ideia de sofrimento no ringue.",
+      "E": "Adequada: \"como\" marca formalmente a comparação."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-6": {
+    "regra": "\"Só\" (= somente) modifica o termo mais próximo; mudar sua posição costuma mudar o que é restringido.",
+    "certa": "Nas duas frases \"só\" restringe \"um cidadão\": apenas um foi contemplado. O sentido não muda.",
+    "alternativas": {
+      "A": "Só as árvores (e nada mais) x só quando tem vento: sentidos diferentes.",
+      "C": "\"Só trabalha\" (apenas) x \"trabalha só\" (sozinho).",
+      "D": "Só um cliente x só o guardanapo: o que é restringido muda.",
+      "E": "Só ele (ninguém mais) x só viu (não fez mais nada)."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-7": {
+    "regra": "Discurso indireto livre = fala/pensamento do personagem inserido na narração, sem travessão nem verbo de elocução.",
+    "certa": "\"Bom, tudo bem, vamos lá!\" é o pensamento do personagem misturado à voz do narrador, sem marcas de citação.",
+    "alternativas": {
+      "A": "Narração em 3ª pessoa pelo narrador.",
+      "B": "Narração do narrador.",
+      "D": "Discurso direto: travessão e verbo de elocução (\"falou\").",
+      "E": "Narração do narrador."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-8": {
+    "regra": "Texto instrucional = orienta como fazer algo, com verbos no imperativo e passos (separe, coloque).",
+    "certa": "\"Separe os parafusos e coloque-os nos buracos\" dá instruções de montagem no imperativo.",
+    "alternativas": {
+      "B": "Frase de reflexão, metafórica.",
+      "C": "Opinião crítica sobre a imprensa.",
+      "D": "Opinião irônica sobre anúncios.",
+      "E": "Máxima/reflexão, não instrução prática."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-9": {
+    "regra": "Procure palavra com duplo sentido intencional (meio, matar, bate bem, com vinho); sem duplo sentido, não há a estratégia.",
+    "certa": "\"Um avião é lugar perfeito para fazer dieta\" faz humor com a comida ruim de bordo, mas nenhuma palavra tem dois sentidos.",
+    "alternativas": {
+      "A": "Joga com \"meio\" ambiente (metade) x ambiente inteiro.",
+      "B": "Joga com \"matar\" o tempo x matar seres.",
+      "C": "Joga com \"não bate bem\" (é louco) x bater o tambor.",
+      "E": "Joga com \"com vinho\" (ingrediente x companhia, bebendo)."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-10": {
+    "regra": "Questão pede a INADEQUADA. Na comparação, o termo real é o assunto (folhas); a imagem é o comparante (lágrimas).",
+    "certa": "As folhas são o mundo real e as lágrimas, o figurado. B inverte essa relação, por isso é a inadequada.",
+    "alternativas": {
+      "A": "Adequada: comparam-se folhas e lágrimas.",
+      "C": "Adequada: ambas caem; o ponto comum é a queda.",
+      "D": "Adequada: a função é poética.",
+      "E": "Adequada: \"lembram\" estabelece a comparação."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-11": {
+    "regra": "Reescrever deslocando termos não pode trocar condição e consequência.",
+    "certa": "No original, não ser governada pela razão é a condição e desmoronar é a consequência. E inverte: desmoronar vira condição. Sentido alterado.",
+    "alternativas": {
+      "A": "Só antecipa a oração reduzida; sentido mantido.",
+      "B": "Só inverte sujeito e verbo; sentido mantido.",
+      "C": "Desenvolve a reduzida (\"não é governada\"); sentido mantido.",
+      "D": "Ordem inversa, mas mesmas relações; sentido mantido."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-12": {
+    "regra": "Leão = força; raposa = astúcia. \"Onde a pele do leão não cobre, costure a da raposa\": onde a força não basta, use astúcia.",
+    "certa": "A diz que, quando a força (leão) não resolve, recorre-se à astúcia (raposa): mesmo sentido de Heródoto.",
+    "alternativas": {
+      "B": "Fala que cada um tem fraquezas; não opõe astúcia a força como substituição.",
+      "C": "Trata da transitoriedade da força.",
+      "D": "Opõe violência a força; não fala de astúcia.",
+      "E": "Trata de força sem razão, não de astúcia substituindo força."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-13": {
+    "regra": "Pleonasmo vicioso: \"cada... individualmente\", \"fatos reais\", \"planejamento antecipado\", \"metades iguais\".",
+    "certa": "\"Acompanhados de suas esposas e filhos\" não repete ideia contida em outra palavra.",
+    "alternativas": {
+      "A": "\"Cada\" já indica individualmente.",
+      "C": "Todo fato é real; \"reais\" sobra.",
+      "D": "Todo planejamento é antecipado.",
+      "E": "Metades já são partes iguais."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-14": {
+    "regra": "\"Tais são\" = estes são (lista fechada); \"tais como\" = por exemplo (lista aberta, exemplificativa).",
+    "certa": "\"Tais como\" transforma a lista completa dos preceitos em simples exemplos, alterando o sentido original.",
+    "alternativas": {
+      "A": "Mantém os três preceitos, só reorganizados.",
+      "B": "Só muda a ordem dos preceitos.",
+      "C": "A banca aceitou a nominalização como equivalente.",
+      "D": "Só antecipa a enumeração."
+    },
+    "confianca": "media"
+  },
+  "fgv-mpsc-2022-analista-ti-15": {
+    "regra": "Fuga do assunto = responde mudando de tema em vez de refutar a afirmação (terra → céu).",
+    "certa": "Em vez de discutir se há justiça na terra, o autor pergunta sobre o céu: desvia do assunto em vez de rebatê-lo.",
+    "alternativas": {
+      "A": "Não compara dois casos com base em semelhança.",
+      "C": "Não confunde causa e efeito.",
+      "D": "Não apela a autoridade.",
+      "E": "Não generaliza a partir de casos."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-16": {
+    "regra": "Concluir \"não há terra\" só por ver mar = premissa insuficiente para a conclusão.",
+    "certa": "Os maus descobridores concluem que não há terra a partir só do que veem (mar): partem de premissas insuficientes.",
+    "alternativas": {
+      "A": "Não se fala de opiniões alheias.",
+      "B": "Não há dúvida tomada como certeza; há conclusão com dados limitados.",
+      "D": "O erro não é o método dedutivo em si.",
+      "E": "A banca não considerou generalização; o foco é a base insuficiente."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-17": {
+    "regra": "O derivado deve manter o sentido: \"lido de novo\" = relido; \"renovado\" = tornado novo.",
+    "certa": "\"Lido de novo\" corresponde a \"relido\"; \"renovado\" tem outro sentido (tornar novo).",
+    "alternativas": {
+      "A": "\"Autoanálise\" = análise de si mesmo; adequado.",
+      "B": "\"Recém-aplicada\" = aplicada há pouco; adequado.",
+      "D": "\"Inimaginável\" = difícil de imaginar; adequado.",
+      "E": "\"Supervalorizadas\" = valorizadas acima do normal; adequado."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-18": {
+    "regra": "Explicitação = o desenvolvimento detalha/exemplifica o tópico (\"por exemplo\"), sem contraste, lista ou causa.",
+    "certa": "O segundo período explica com um exemplo (\"por exemplo\") uma das funções da linguagem citadas no tópico: desenvolvimento por explicitação.",
+    "alternativas": {
+      "A": "Não há oposição de ideias.",
+      "C": "Não há lista de itens.",
+      "D": "Não há referência de tempo ou espaço.",
+      "E": "Não há relação de causa e efeito entre os períodos."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-19": {
+    "regra": "Desenvolver reduzida: conectivo + verbo flexionado, com tempo coerente com a principal (foi → vacinassem; pediu → chegássemos).",
+    "certa": "\"Foi necessário vacinarem-se as pessoas\" = \"Foi necessário que as pessoas se vacinassem\": pretérito do subjuntivo coerente com \"foi\".",
+    "alternativas": {
+      "B": "\"Na chegada\" é nominalização, não oração desenvolvida.",
+      "C": "Com \"pediu\" (passado) o certo é \"que chegássemos\".",
+      "D": "É nominalização e ainda tem erro (\"por saíram\").",
+      "E": "\"Para uma possível fotografia\" é nominalização e muda o sentido."
+    }
+  },
+  "fgv-mpsc-2022-analista-ti-20": {
+    "regra": "Complexidade = qualidade de complexo; complexão = constituição física. Cuidado com parônimos na nominalização.",
+    "certa": "\"Complexão\" significa constituição do corpo; o substantivo de \"complexo\" é \"complexidade\". A reescrita é inadequada.",
+    "alternativas": {
+      "A": "\"Por decisão dos juízes\" mantém a causa.",
+      "B": "\"Em confiança\" mantém a causa.",
+      "C": "\"Por derrapagem dos pneus\" mantém a causa.",
+      "E": "\"Por medo da reação\" mantém a causa."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-1": {
+    "regra": "Segundo período que desdobra o primeiro (quem ouve a própria consciência ouve a justiça) amplia e funciona como consequência.",
+    "certa": "Se justiça é consciência, quem reconhece a própria consciência reconhece a justiça: o segundo período amplia a ideia como consequência dela.",
+    "alternativas": {
+      "A": "\"Mas\" opõe consciência pessoal a consciência da humanidade, não consciência em geral.",
+      "B": "Imparcialidade não é mencionada.",
+      "C": "\"Não uma consciência pessoal\" especifica, não corrige erro.",
+      "E": "\"Normalmente\" = geralmente (frequência), não processo particular."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-2": {
+    "regra": "Indução = conclusão provável a partir de fato particular observado; dedução = aplica regra geral a um caso.",
+    "certa": "De um fato observado (nevou bastante) conclui-se algo provável (estradas devem estar intransitáveis): raciocínio indutivo.",
+    "alternativas": {
+      "A": "Aplica regra geral (funcionários folgam) ao caso do marido: dedução.",
+      "B": "Aplica regra geral (todos os juízes) a um juiz: dedução.",
+      "C": "Aplica regra geral (mercados abrem nos dias de semana): dedução.",
+      "D": "Parte de premissa geral (chove todos os dias no inverno): dedução."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-3": {
+    "regra": "Imune a ódio, simpatia, ira e sentimentalismo = julgar sem envolvimento pessoal.",
+    "certa": "Ao pedir que se mantenham imunes a ódio, simpatia, ira e sentimentalismo, o autor recomenda deixar de lado questões pessoais ao julgar.",
+    "alternativas": {
+      "A": "Não fala em caridade.",
+      "C": "Diz o contrário: afastar o sentimento.",
+      "D": "Não fala em considerar a realidade do próximo.",
+      "E": "Verdade não é o foco; é a isenção emocional."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-4": {
+    "regra": "\"Mesmo assim\" = concessão/oposição; aditivos: além de, ainda por cima, nem... nem, não só... como também.",
+    "certa": "\"Mesmo assim\" indica que ele não se importava apesar do risco: valor concessivo, não aditivo.",
+    "alternativas": {
+      "A": "\"Além de\": adição.",
+      "B": "\"Ainda por cima\": adição.",
+      "D": "\"Nem... nem\": adição negativa.",
+      "E": "\"Não só... como também\": adição."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-5": {
+    "regra": "Interrogativa indireta = verbo de não saber/perguntar + palavra interrogativa (desconheço onde = não sei onde?).",
+    "certa": "\"Desconheço onde ele mora\" equivale a \"Onde ele mora?\" embutido na frase: interrogação indireta.",
+    "alternativas": {
+      "A": "\"Sei o porquê\" afirma conhecimento; não há pergunta.",
+      "B": "\"Quando\" introduz circunstância de tempo; não há dúvida.",
+      "D": "\"Vi como\" relata algo visto; não há dúvida.",
+      "E": "Expressa desejo, sem palavra interrogativa."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-6": {
+    "regra": "Atenção à forma do substantivo: sensatez/esperteza, gordura/magreza, fundura/profundeza, lisura/aspereza, clareza/escureza.",
+    "certa": "\"Clareza\" e \"escureza\" (variante de escuridão) são substantivos registrados de \"claro\" e \"escuro\".",
+    "alternativas": {
+      "A": "O correto é \"esperteza\", não \"espertez\".",
+      "C": "\"Magrura\" não existe (magreza) e \"gordo\" daria \"gordura\".",
+      "D": "\"Fundeza\" não existe; seria \"fundura\".",
+      "E": "\"Lisibilidade\" e \"asperidade\" não correspondem; seriam \"lisura\" e \"aspereza\"."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-7": {
+    "regra": "Paralelismo perfeito = segmentos com a mesma estrutura: artigo + subst. e artigo + subst. + de + complemento.",
+    "certa": "\"A grandeza e a potência da inteligência humana\" e \"a superioridade e a nobreza do homem\" têm estrutura idêntica.",
+    "alternativas": {
+      "A": "\"Não há nada\" (oração) x \"como o fato\" (termo comparativo): estruturas diferentes.",
+      "B": "Oração relativa x infinitivo com sujeito: estruturas diferentes.",
+      "D": "Locução verbal x infinitivo com advérbio: não idênticas.",
+      "E": "Termo comparativo com oração x infinitivos coordenados: estruturas diferentes."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-8": {
+    "regra": "Objeto direto pleonástico: o termo é antecipado e retomado por pronome (\"A liberdade... a merece\").",
+    "certa": "\"A liberdade\" vem no início e é repetida pelo pronome \"a\" em \"a merece\": pleonasmo de objeto, figura de realce.",
+    "alternativas": {
+      "B": "Conquistar a cada dia não é exagero; é exigência.",
+      "C": "Não há omissão: o termo está retomado pelo pronome.",
+      "D": "A comparação com a vida é séria, não irônica.",
+      "E": "\"Liberdade\" tem continuidade sintática, retomada pelo pronome; não é anacoluto."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-9": {
+    "regra": "Analise cada termo: relativa sem vírgula restringe; \"por + infinitivo\" = causa; atos sem lógica (fechar os olhos para não ser visto) = irracionais.",
+    "certa": "Fechar os olhos para não ser visto é ação sem lógica: quem fecha os olhos continua visível. A banca destacou essa irracionalidade.",
+    "alternativas": {
+      "A": "Sem vírgula, a oração restringe \"regimes\", não explica.",
+      "B": "\"Da palavra\" indica a quem pertence a liberdade (agente/possuidor), não paciente.",
+      "C": "\"Por se incomodarem\" é a causa da repressão, não consequência.",
+      "D": "A banca não aceitou; a comparação destaca o absurdo da ação, mais que a infantilidade."
+    },
+    "confianca": "media"
+  },
+  "fgv-tjdft-2022-analista-sistemas-10": {
+    "regra": "Metáfora: \"a estrada\" = a vida, a experiência; ela é \"um dicionário muito mais maravilhoso\".",
+    "certa": "O autor aprende mais com a vida que com os livros e chama a estrada de dicionário: conhece o mundo pela experiência.",
+    "alternativas": {
+      "A": "Diz que aprende \"menos\", não \"nada\".",
+      "B": "Não deve tudo ao dicionário; a estrada vale mais.",
+      "C": "\"Estrada\" é metáfora da vida, não viagens literais.",
+      "E": "Não diz que dicionários registram o melhor da vida."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-1": {
+    "regra": "Pede a reescrita que ALTERA o sentido. \"Não envelhecem como as pessoas\" ≠ \"como as pessoas, não envelhecem\".",
+    "certa": "O original diz que as nações não envelhecem como as pessoas envelhecem. A reescrita sugere que as pessoas também não envelhecem: sentido alterado.",
+    "alternativas": {
+      "A": "\"Por causa do gozo dos outros\" mantém a causa.",
+      "B": "\"Pelo mau conhecimento\" mantém a causa.",
+      "C": "\"Por ofensa à nossa própria\" mantém a causa.",
+      "D": "\"Pela pouca sabedoria\" mantém a causa."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-2": {
+    "regra": "Modelo: verbo vira substantivo e advérbio vira adjetivo equivalente, sem mudar sentido (venceria facilmente → fácil vitória).",
+    "certa": "\"Será reinaugurado proximamente\" → \"terá uma reinauguração próxima\": verbo vira substantivo e advérbio vira adjetivo de mesmo sentido.",
+    "alternativas": {
+      "A": "\"Dissolução\" não é \"resolução\"; sentido muda.",
+      "B": "\"Detidamente\" = com atenção; \"detalhado\" não equivale (seria \"exame detido\").",
+      "D": "Não nominaliza o verbo e \"idêntica\" ≠ \"equitativa\".",
+      "E": "\"Repentinamente\" virou \"repetida\": sentido muda."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-3": {
+    "regra": "O particípio precisa combinar com o contexto: presos numa cela = recolhidos/encarcerados, não \"inseridos\".",
+    "certa": "\"Inseridos\" (introduzidos, incluídos) não é adequado para presos que estão numa cela; seria \"recolhidos\" ou \"encarcerados\".",
+    "alternativas": {
+      "A": "\"Erigido sobre quatro colunas\": adequado.",
+      "B": "\"Estacionados em fila dupla\": adequado.",
+      "C": "\"Localizado/situado entre\": adequado.",
+      "E": "Pedra presa no anel = incrustada; aceito pela banca."
+    }
+  }
+}

@@ -1,0 +1,782 @@
+[
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-79",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os processos de gestão de riscos de um eficiente Sistema de Gestão de Segurança da Informação (SGSI) são bem definidos e podem ser enquadrados em uma das quatro fases do ciclo PDCA que são: planejamento, execução, verificação e ação.\n\nA fase de execução de um SGSI deve conter o processo de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "implementação do plano de tratamento de risco."
+   },
+   {
+    "letra": "B",
+    "texto": "monitoramento contínuo e análise crítica de riscos."
+   },
+   {
+    "letra": "C",
+    "texto": "melhoria do processo de gestão de riscos de segurança da informação."
+   },
+   {
+    "letra": "D",
+    "texto": "definição do plano de tratamento do risco."
+   },
+   {
+    "letra": "E",
+    "texto": "análise e execução de riscos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-80",
+  "topicos": [
+   {
+    "id": "tratamento-incidentes",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O TCE-PI sofreu um incidente de segurança que comprometeu dados sensíveis de seus funcionários. A equipe de resposta a incidentes foi acionada e seguiu todas as fases típicas de um tratamento de incidentes, que incluem: preparação, identificação, contenção, erradicação, recuperação e lições aprendidas. Durante a execução dessas fases, cada etapa foi meticulosamente conduzida para garantir que o impacto fosse minimizado e a restauração dos sistemas fosse segura e eficiente.\n\nCom base nas fases mencionadas do tratamento de incidentes, assinale a opção que corresponde, corretamente, à etapa de contenção.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Tomar medidas imediatas para remover as causas do incidente."
+   },
+   {
+    "letra": "B",
+    "texto": "Implementar uma solução temporária para isolar o incidente e minimizar o impacto."
+   },
+   {
+    "letra": "C",
+    "texto": "Criar políticas e preparar a equipe para lidar com o incidente da maneira mais rápida e eficiente possível."
+   },
+   {
+    "letra": "D",
+    "texto": "Avaliar as falhas no processo de resposta e preparar um relatório para melhorar as práticas de segurança a longo prazo."
+   },
+   {
+    "letra": "E",
+    "texto": "Coletar informações de arquivos de log, sistemas de detecção de intrusões e outras fontes, para determinar se há um desvio da norma."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-89",
+  "topicos": [
+   {
+    "id": "continuidade-backup",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Como administrador do banco de dados de uma sociedade empresária, você deve revisar a política de backup para aprimorar a proteção e a recuperação dos dados.\n\nSobre as estratégias de backup que podem ser consideradas, analise as afirmativas a seguir.\n\nI. Para aplicar o princípio 3-2-1, deve-se manter três cópias dos dados, sendo duas cópias em tipos diferentes de mídia de armazenamento local e uma cópia armazenada em um local externo.\n\nII. Para possibilitar a restauração de dados em diferentes pontos no tempo, pode ser usado o esquema Grandfather-Father-Son (GFS).\n\nIII. É importante que todas as cópias de backup estejam conectadas à mesma rede principal, para garantir acesso rápido durante o processo de recuperação.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-95",
+  "topicos": [
+   {
+    "id": "iam-sso-saml-oauth",
+    "confianca": 0.9
+   },
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre os conceitos e tecnologias relacionados à segurança, como OAuth, arquitetura Zero Trust e mTLS, analise as afirmativas a seguir.\n\nI. Ao contrário de uma Virtual Private Network (VPN), uma Zero Trust Network Access (ZTNA) é baseada em políticas definidas de controle de acesso, negando acesso por padrão e concedendo acesso a usuários somente com autorização explícita.\n\nII. O padrão OAuth define dois tipos de clientes em função da capacidade de manter a confidencialidade de suas credenciais: confidencial e público.\n\nIII. Comumente empregado em estruturas Zero Trust, o mTLS assegura que os entes de uma conexão de rede são realmente quem afirmam ser, checando se ambos possuem a chave pública correta.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-27",
+  "topicos": [
+   {
+    "id": "continuidade-backup",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante uma verificação de rotina, a Divisão de Segurança da Informação do Tribunal de Contas do Estado de São Paulo (TCE SP) identificou um ataque por vírus e que este estava ocorrendo e efetuando o apagamento de arquivos no servidor. Em virtude da forma de backup utilizada, notou-se também que os mesmos arquivos também eram apagados no backup. Logo, o TCE SP decidiu trocar o tipo de backup usado pelo backup em nuvem. O tipo de backup executado pelo TCE SP, antes da implementação do backup em nuvem, é o backup:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "completo;"
+   },
+   {
+    "letra": "B",
+    "texto": "incremental;"
+   },
+   {
+    "letra": "C",
+    "texto": "diferencial;"
+   },
+   {
+    "letra": "D",
+    "texto": "espelhado;"
+   },
+   {
+    "letra": "E",
+    "texto": "local."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-28",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Martin é um criptoanalista contratado pela empresa Z para identificar o ataque ocorrido em sua rede. Após um tempo, Martin tinha as seguintes informações:\n\n- algoritmo de encriptação\n\n- texto cifrado\n\n- mensagem de texto claro escolhida pelo criptoanalista, com seu respectivo texto cifrado produzido pela chave secreta\n\n- texto cifrado escolhido pelo criptoanalista, com seu respectivo texto claro decriptado produzido pela chave secreta Com base nas informações obtidas pelo criptoanalista, pode-se identificar o ataque como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "apenas texto cifrado;"
+   },
+   {
+    "letra": "B",
+    "texto": "texto claro conhecido;"
+   },
+   {
+    "letra": "C",
+    "texto": "texto claro escolhido;"
+   },
+   {
+    "letra": "D",
+    "texto": "texto cifrado escolhido;"
+   },
+   {
+    "letra": "E",
+    "texto": "texto escolhido."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-30",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.85
+   },
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Ataque “Ping da morte\" é um ataque de negação de serviço (DoS) em que o invasor visa interromper uma máquina alvo enviando um pacote maior que o tamanho máximo permitido, fazendo com que a máquina visada trave ou falhe. De forma a evitar esse ataque, o Departamento de Segurança do Tribunal de Contas do Estado de São Paulo (TCE SP) resolveu bloquear as requisições de PING, impedindo que outro computador utilize esse comando para obter informações sobre o servidor.\n\nPara isso, efetuará o bloqueio com o Iptables.\n\nSabendo-se que a interface do servidor é eth0, o comando de aplicação da regra de bloqueio no IPTABLES é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "$ iptables -A INPUT -p icmp -i eth0 -j DROP;"
+   },
+   {
+    "letra": "B",
+    "texto": "$ iptables -A OUTPUT -p snmp -i eth0 -j DROP;"
+   },
+   {
+    "letra": "C",
+    "texto": "# iptables -A INPUT -p icmp -i eth0 -j DROP;"
+   },
+   {
+    "letra": "D",
+    "texto": "# iptables -A OUTPUT -p icmp -i eth0 -j DROP;"
+   },
+   {
+    "letra": "E",
+    "texto": "# iptables -A INPUT -p snmp -i eth0 -j DROP."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-31",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Renata presta serviço para a área de redes para a empresa B.\n\nRenata identificou que muitos usuários ainda faziam uso do telnet para efetuar login remoto e iniciou a implementação do SSH. Este garante segurança no login remoto, além de oferecer uma capacidade cliente/servidor mais genérica, e pode ser usado para funções de rede como transferência de arquivos e e-mail.\n\nPara a implementação correta, o SSH faz uso de vários protocolos.\n\nDe forma a multiplexar o túnel encriptado para diversos canais lógicos existentes, Renata deverá usar o protocolo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SSH User Authentication Protocol;"
+   },
+   {
+    "letra": "B",
+    "texto": "SSH Connection Protocol;"
+   },
+   {
+    "letra": "C",
+    "texto": "SSH Transport Layer Protocol;"
+   },
+   {
+    "letra": "D",
+    "texto": "Protocolo de Controle de Transmissão;"
+   },
+   {
+    "letra": "E",
+    "texto": "Protocolo de Internet."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-44",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.5
+   },
+   {
+    "id": "iam-sso-saml-oauth",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "João foi contratado para implantar uma arquitetura de zero Trust no Tribunal de Contas do Estado de São Paulo (TCE SP). Ele subdividiu as atividades em um mecanismo de política e um algoritmo Trust. Esse algoritmo é o processo usado pelo mecanismo de política para conceder ou negar acesso a um recurso. As entradas para o algoritmo Trust foram divididas em categorias com base no que fornecem ao algoritmo. João está identificando quem solicita acesso a um recurso e se essa solicitação pode ser feita por um conjunto de sujeitos (humanos ou processos) da empresa ou colaboradores. A informação desse conjunto de sujeitos será parte da política de acesso aos recursos.\n\nTodas essas informações compõem a entrada ao algoritmo de zero Trust implantado por João, que pertence à categoria:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "access request;"
+   },
+   {
+    "letra": "B",
+    "texto": "subject database;"
+   },
+   {
+    "letra": "C",
+    "texto": "asset database;"
+   },
+   {
+    "letra": "D",
+    "texto": "resource requirements;"
+   },
+   {
+    "letra": "E",
+    "texto": "threat intelligence."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-45",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ana é um MEI (microempreendedor individual) e, com o crescimento de sua empresa, está buscando aumentar a segurança das informações do seu negócio. Ela fez uma busca por soluções de mercado e concluiu que fará uso das ferramentas de segurança do pacote Microsoft 365. Porém, a ferramenta de segurança deverá manter as informações confidenciais sem prejudicar seu acesso de qualquer local. Outro critério é que exista uma verificação de identidade para que haja liberação de acesso às informações, além de possuir bloqueio automático em caso de um breve período de inatividade.\n\nPara atender aos critérios citados, Ana deve escolher a ferramenta:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "microsoft advertising;"
+   },
+   {
+    "letra": "B",
+    "texto": "restore OneDrive;"
+   },
+   {
+    "letra": "C",
+    "texto": "safelinks;"
+   },
+   {
+    "letra": "D",
+    "texto": "sharepoint online;"
+   },
+   {
+    "letra": "E",
+    "texto": "personal vault."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-46",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Lara trabalha no Departamento de Segurança da Informação do Tribunal de Contas do Estado de São Paulo (TCE SP). Durante sua verificação de rotina, identificou que os pacotes que trafegavam pela rede tinham problemas quanto a sua integridade. A integridade é a certeza de que os dados recebidos estão exatamente conforme enviados por uma entidade autorizada.\n\nLara especializou sua busca e identificou que não havia integridade de campos selecionados dentro de um único bloco de dados sem conexão.\n\nLara repassou ao seu chefe que a transmissão estava com problemas de integridade:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "da conexão com recuperação;"
+   },
+   {
+    "letra": "B",
+    "texto": "da conexão sem recuperação;"
+   },
+   {
+    "letra": "C",
+    "texto": "da conexão com campo seletivo;"
+   },
+   {
+    "letra": "D",
+    "texto": "sem conexão com campo seletivo;"
+   },
+   {
+    "letra": "E",
+    "texto": "sem conexão."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-47",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com o aumento no número de violações de segurança da rede do Tribunal de Contas do Estado de São Paulo (TCE SP), este resolveu contratar a empresa Z para que faça o hardening em sua rede.\n\nHardening é uma coleção de ferramentas, técnicas e práticas recomendadas para reduzir as vulnerabilidades em softwares, sistemas, infraestrutura, firmwares e hardwares. Sua execução possui etapas comuns independentemente da referência adotada e está dividida em 9 etapas. A empresa Z está usando ferramentas para verificar a eficácia da implementação e emitindo alertas para possíveis comprometimentos de algum procedimento.\n\nA empresa Z encontra-se na fase de verificação da:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "compatibilidade dos procedimentos de rollback;"
+   },
+   {
+    "letra": "B",
+    "texto": "compatibilidade em ambiente de produção;"
+   },
+   {
+    "letra": "C",
+    "texto": "conformidade da aplicação do hardening;"
+   },
+   {
+    "letra": "D",
+    "texto": "implementação do hardening no ambiente de produção;"
+   },
+   {
+    "letra": "E",
+    "texto": "atualização do hardening."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-48",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.85
+   },
+   {
+    "id": "seguranca-web",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Amanda trabalha como webdesigner e dá suporte para aplicações WEB em várias empresas. A empresa Y entrou em contato com Amanda informando que está sofrendo muitos ataques de injeção de SQL e quebra de autenticação. Amanda informou à empresa Y que deveria ser instalado um firewall de aplicação web (WAF) com a intenção de identificar e bloquear tais ataques. Amanda implementou um modelo normalmente baseado em hardware e instalado localmente para que seja mais rápido, em contrapartida a um custo maior na sua implementação.\n\nAmanda está implementando um WAF do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "de rede;"
+   },
+   {
+    "letra": "B",
+    "texto": "de host;"
+   },
+   {
+    "letra": "C",
+    "texto": "on-premise;"
+   },
+   {
+    "letra": "D",
+    "texto": "cloud;"
+   },
+   {
+    "letra": "E",
+    "texto": "híbrido."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-49",
+  "topicos": [
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Davi é servidor do Departamento de Segurança da Informação do Tribunal de Contas do Estado de São Paulo (TCE SP) e recebeu a tarefa de classificar as informações trafegadas na rede interna do Tribunal. O objetivo é assegurar que a informação receba um nível adequado de proteção de acordo com a sua importância para a organização e conformidade com a LGPD (Lei Geral de Proteção de Dados). Davi encontrou algumas informações estratégicas da empresa que deveriam estar disponíveis apenas para grupos restritos de colaboradores e que deveriam ter níveis médios de confidencialidade.\n\nAs informações encontradas por Davi devem ser classificadas como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ultrassecretas;"
+   },
+   {
+    "letra": "B",
+    "texto": "confidenciais;"
+   },
+   {
+    "letra": "C",
+    "texto": "restritas;"
+   },
+   {
+    "letra": "D",
+    "texto": "de uso interno;"
+   },
+   {
+    "letra": "E",
+    "texto": "públicas."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-75",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O processo de gestão de riscos de segurança da informação da equipe de TI do TCE/ES, denominado ProcessoR, foi elaborado em plena observância à norma NBR ISO/IEC 27005:2019.\n\nSendo assim, durante a execução do ProcessoR, a equipe de TI do TCE/ES deve julgar se o risco residual é ou não satisfatório logo após a atividade do ProcessoR de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "análise de riscos;"
+   },
+   {
+    "letra": "B",
+    "texto": "aceitação do risco;"
+   },
+   {
+    "letra": "C",
+    "texto": "avaliação de riscos;"
+   },
+   {
+    "letra": "D",
+    "texto": "tratamento do risco;"
+   },
+   {
+    "letra": "E",
+    "texto": "identificação de riscos."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-26",
+  "topicos": [
+   {
+    "id": "continuidade-backup",
+    "confianca": 0.9
+   },
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Nos últimos anos vimos um significativo aumento no número de ameaças virtuais; entre elas, destaca-se o ransomware.\n\nO ransomware é um software de extorsão que pode bloquear o seu computador e depois exigir um resgate para desbloqueá-lo.\n\nDependendo do tipo de ransomware, todo o sistema operacional (ou apenas arquivos individuais) é criptografado e, em seguida um resgate é exigido das vítimas, o que causa, além de prejuízos financeiros, danos à reputação da marca e problemas com a Autoridade Nacional de Proteção de Dados (ANPD).\n\nA principal forma de proteção e restauração dos dados é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ter uma política de segurança para evitar a ameaça."
+   },
+   {
+    "letra": "B",
+    "texto": "implementar um firewall de última geração."
+   },
+   {
+    "letra": "C",
+    "texto": "realizar testes de engenharia social com os funcionários."
+   },
+   {
+    "letra": "D",
+    "texto": "ter uma rotina de backup adequada e validada."
+   },
+   {
+    "letra": "E",
+    "texto": "implementar monitoramento de fluxo da rede de computadores."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-34",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para o caso hipotético descrito a seguir, somente informações corretas são consideradas disponíveis.\n\nUm determinado funcionário atende um pedido por telefone de alguém que se identifica como o cliente A. Essa pessoa explica que seus dados cadastrais estão errados e pede que seja feito um novo cadastro com as informações que ela está passando.\n\nO funcionário atende ao pedido e atualiza o sistema da empresa removendo o cadastro antigo e criando um novo.\n\nDias depois, ao tentar emitir uma fatura, a empresa nota que os dados do cliente A não estão completos e resolve abrir uma investigação. Durante a investigação descobre-se que os dados passados pela pessoa ao telefone eram falsos e que é portanto necessário refazer o cadastro.\n\nNeste caso, avalie se, durante o processo de atendimento mencionado, ocorreu um incidente com quebra da\n\nI. Confidencialidade dos dados do cliente A.\n\nII. Disponibilidade dos dados do cliente A.\n\nIII. Integridade dos dados do cliente A.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-35",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.95
+   },
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Visando a defender-se de ameaças na internet, uma empresa implementa um software de proteção baseado em assinaturas em seus computadores. Esse software funciona por meio da comparação de assinaturas de programas que são executados no computador com um banco de dados de assinaturas de programas maliciosos atualizado diariamente.\n\nEm um determinado dia, após investigar o comportamento anômalo de um computador, a equipe de segurança da empresa identifica que existe um processo chamado comjumper.exe rodando e consumindo grande quantidade de CPU no computador.\n\nCom essas informações o computador é enviado para análise em uma empresa especialista.\n\nA resposta da empresa é de que o programa comjumper.exe é uma variação nova e inédita do malware Adylkuzz e recomenda que sejam tomadas medidas adicionais de proteção para detecção deste tipo de ameaça na rede.\n\nCom base nessas informações, assinale a opção que apresenta uma correta classificação do tipo de malware e uma medida que pode efetivamente proteger o ambiente.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Trata-se de um malware conhecido como de dia zero ou “zero day”; ele poderia ser evitado por meio da implementação de antivírus por assinatura nos firewalls."
+   },
+   {
+    "letra": "B",
+    "texto": "Trata-se de um malware conhecido como de dia zero ou “zero day”; ele pode ser evitado por meio da implementação de ferramentas de proteção por análise de comportamento."
+   },
+   {
+    "letra": "C",
+    "texto": "Trata-se de um malware utilizado em cryptojacking; ele pode ser evitado por meio da implementação de antivírus por assinatura nos firewalls."
+   },
+   {
+    "letra": "D",
+    "texto": "Trata-se de um malware classificado como ransomware; ele pode ser evitado atualizando-se mais frequentemente as assinaturas do software de proteção."
+   },
+   {
+    "letra": "E",
+    "texto": "Trata-se de um malware classificado como ransomware. ; ele pode ser evitado por meio do uso de chaves de segurança."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-36",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Segundo a NBR-ISO-IEC 27001 / 2013, assinale a opção que indica a entidade na organização que deve assegurar que as responsabilidades e autoridades dos papéis relevantes para a segurança da informação sejam atribuídos e comunicados.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A Alta Direção."
+   },
+   {
+    "letra": "B",
+    "texto": "Os membros da ETRSI."
+   },
+   {
+    "letra": "C",
+    "texto": "Todos os membros da organização."
+   },
+   {
+    "letra": "D",
+    "texto": "O Gerente de Segurança da Informação."
+   },
+   {
+    "letra": "E",
+    "texto": "O responsável pela tecnologia da informação."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-37",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A norma NBR-ISO-IEC 27005:2019 ilustra o processo de gestão de riscos de segurança da informação com uma figura (não reproduzida aqui) que encadeia as atividades do processo, a começar pela definição do contexto.\n\nEntendendo o diagrama como um processo, devemos esperar como saída da atividade DEFINIÇÃO DO CONTEXTO, de acordo com a norma NBR-ISO-IEC 27005:2019,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o escopo do levantamento de processos, incluindo atividades auto normativas."
+   },
+   {
+    "letra": "B",
+    "texto": "uma lista de ameaças com a identificação do tipo e da fonte das ameaças."
+   },
+   {
+    "letra": "C",
+    "texto": "uma lista de ativos com riscos a serem gerenciados e uma lista dos processos de negócio relacionados aos ativos e suas relevâncias."
+   },
+   {
+    "letra": "D",
+    "texto": "uma lista de riscos avaliados, ordenados por prioridade de acordo com os critérios de avaliação de riscos."
+   },
+   {
+    "letra": "E",
+    "texto": "a especificação dos critérios básicos, o escopo e os limites do processo de gestão de riscos de segurança da informação e a organização responsável pelo processo."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-38",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa se depara com o seguinte problema:\n\nMuitos processos de aprovação de despesa são desenvolvidos por meio de comunicação via correio eletrônico; a comunicação com os clientes também é feita via correio eletrônico.\n\nAdicionalmente, um levantamento recente mostrou que 70% dos diretores e funcionários utilizam rotineiramente o e-mail corporativo em seus telefones celulares.\n\nVisando a melhorar a segurança desse processo, o Comitê de Segurança da Informação da empresa estipulou que:\n\n1. Uma política fosse desenvolvida estabelecendo quais proteções deveriam ser adotadas no uso de e-mails em dispositivos móveis.\n\n2. A política citada no item 1 contivesse mecanismos a serem implantados que protegessem a confidencialidade e a integridade das informações contidas nos e-mails.\n\nLevando em conta tal histórico, a referida política deverá incluir _____ a ser implantado no e-mail corporativo e deverá ser obrigatório nos dispositivos móveis. Isso proporcionará segurança por meio do uso de _____ e _____.\n\nAs lacunas ficam corretamente preenchidas respectivamente por",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "mecanismo de chaves assimétricas – encriptação – assinaturas"
+   },
+   {
+    "letra": "B",
+    "texto": "containers seguros – XTEA V3 – mensagens autodestrutivas"
+   },
+   {
+    "letra": "C",
+    "texto": "mecanismo de chaves assimétricas – verificação LHa-765 – chaves quânticas"
+   },
+   {
+    "letra": "D",
+    "texto": "mecanismo de criptografia quântica – normatização de Heizenberg – chaves quânticas"
+   },
+   {
+    "letra": "E",
+    "texto": "containers seguros – XTEA V5 – Hash AES-CBC"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ }
+]

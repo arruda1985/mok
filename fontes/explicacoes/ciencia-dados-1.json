@@ -1,0 +1,651 @@
+{
+  "bcb2024-ti-51": {
+    "regra": "BoW = só frequência das palavras; ignora ordem e contexto. Cuidado com quem atribui ordem/contexto ao BoW.",
+    "certa": "Errado. O bag of words vira o texto em vetor de contagens (ou frequências), tratando o texto como um 'saco' de palavras: ordem e contexto se perdem.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-52": {
+    "regra": "Validação cruzada = avaliar a generalização do modelo em partes diferentes dos dados; ajuda a detectar overfitting e underfitting.",
+    "certa": "Certo. Treinando e testando em partições alternadas, a validação cruzada estima como o modelo generaliza e revela overfitting/underfitting, orientando ajustes que melhoram o desempenho.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-54": {
+    "regra": "K-fold: 1 fold para teste, k−1 folds para treino, repetido k vezes; a métrica final é a média.",
+    "certa": "Errado. Com k = 5, cada rodada usa 1 parte para teste e as outras 4 (k−1) para treino. O item inverte: põe k−1 partes no teste e fala em 'validação' no lugar de treino.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-57": {
+    "regra": "Agrupamento (clustering) = não supervisionado: junta itens por similaridade, sem rótulos.",
+    "certa": "Certo. Clustering não usa rótulos; mede a similaridade entre os dados e forma grupos (clusters) com os itens parecidos.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-58": {
+    "regra": "Transferência transdutiva = mesma tarefa, domínios diferentes. Mesma origem/alvo com tarefas diferentes é a indutiva.",
+    "certa": "Errado. O item descreveu a transferência indutiva (domínios iguais, tarefas diferentes). Na transdutiva, a tarefa é a mesma e os domínios de origem e alvo é que mudam.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-59": {
+    "regra": "Temperature = controla aleatoriedade da saída do LLM: alta = mais diversa/criativa; baixa = mais previsível.",
+    "certa": "Certo. A temperatura ajusta a distribuição de probabilidade dos próximos tokens; valores altos geram respostas mais variadas e criativas, valores baixos, mais determinísticas.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-60": {
+    "regra": "Assistant = entidade configurada com modelo, instruções e ferramentas; thread = só a sessão/histórico de mensagens da conversa.",
+    "certa": "Errado. O que se configura com modelo, instruções e ferramentas é o assistente (assistant). A thread apenas guarda a conversa, a sequência de mensagens entre usuário e assistente.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-62": {
+    "regra": "Pipeline de MLOps automatiza tudo: ingestão → pré-processamento → treino → validação → implantação.",
+    "certa": "Certo. A automação em MLOps cobre o ciclo inteiro do modelo, da ingestão dos dados até o deploy, passando por pré-processamento, treinamento e validação.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-63": {
+    "regra": "Versionamento em MLOps = rastrear mudanças em dados, código e modelos para garantir reprodutibilidade e auditabilidade.",
+    "certa": "Certo. Versionar os ativos de ML (dados, código, modelos, parâmetros) permite refazer um treinamento e auditar o que mudou.",
+    "alternativas": {}
+  },
+  "bcb2024-ti-64": {
+    "regra": "Ética de IA pede transparência e explicabilidade; opacidade dos algoritmos nunca é prática recomendada.",
+    "certa": "Errado. Os princípios de governança de IA defendem transparência, explicabilidade e responsabilização. Incentivar a opacidade contraria esses princípios.",
+    "alternativas": {}
+  },
+  "fgv-tcego-2024-analista-ti-87": {
+    "regra": "Naive Bayes = teorema de Bayes + suposição 'ingênua' de independência condicional entre atributos dada a classe.",
+    "certa": "O 'naive' do nome vem justamente de supor que os atributos são condicionalmente independentes dada a classe, o que simplifica o cálculo das probabilidades.",
+    "alternativas": {
+      "A": "Clustering é agrupamento não supervisionado; Naive Bayes é classificador supervisionado probabilístico.",
+      "B": "Não faz média ponderada de atributos; multiplica probabilidades condicionais via teorema de Bayes.",
+      "D": "Naive Bayes não usa redes neurais; é um modelo probabilístico simples.",
+      "E": "Não há força bruta; a classe sai do cálculo direto das probabilidades."
+    }
+  },
+  "fgv-tcego-2024-analista-ti-88": {
+    "regra": "Pandas = manipular e analisar dados tabulares (DataFrame/Series). NumPy = arrays e cálculo numérico.",
+    "certa": "Pandas existe para manipular e analisar dados estruturados, oferecendo estruturas como DataFrame e Series.",
+    "alternativas": {
+      "B": "PLN é campo de bibliotecas como NLTK e spaCy, não do Pandas.",
+      "C": "Redes neurais são feitas com Keras, TensorFlow ou PyTorch, não Pandas.",
+      "D": "Pandas trata datas, mas esse não é seu objetivo principal.",
+      "E": "Arrays multidimensionais e cálculo numérico são o foco do NumPy."
+    }
+  },
+  "fgv-tcego-2024-analista-ti-90": {
+    "regra": "Supervisionado = dados rotulados; não supervisionado = dados sem rótulo.",
+    "certa": "A diferença central é o rótulo: supervisionados aprendem com exemplos rotulados; não supervisionados buscam estrutura em dados sem rótulo.",
+    "alternativas": {
+      "A": "Formato XML/JSON não define o tipo de aprendizado; detecção de outliers é típica do não supervisionado.",
+      "B": "Overfitting é risco típico de modelos supervisionados; não há essa vantagem.",
+      "D": "Inverteu: análise exploratória é típica do não supervisionado; previsão de séries é supervisionada.",
+      "E": "Supervisionado também faz regressão; não supervisionado também faz redução de dimensionalidade e associação."
+    }
+  },
+  "fgv-tcego-2024-analista-ti-92": {
+    "regra": "Paradigmas de PLN: simbólico (regras), estatístico e neural. 'Sentimental' e 'regressivo' não são paradigmas.",
+    "certa": "Neural (redes neurais/deep learning) e simbólico (regras e gramáticas) são paradigmas clássicos de PLN.",
+    "alternativas": {
+      "B": "'Regressivo' não é paradigma de PLN.",
+      "C": "'Sentimental' é confusão com análise de sentimentos, que é tarefa, não paradigma.",
+      "D": "'Sentimental' não é paradigma; análise de sentimentos é uma tarefa de PLN.",
+      "E": "'Sentimental' não é paradigma; análise de sentimentos é uma tarefa de PLN."
+    }
+  },
+  "fgv-tcego-2024-analista-ti-94": {
+    "regra": "Famílias de modelos generativos: VAEs, GANs, transformers, difusão. MLP e retropropagação não são categorias generativas; ChatGPT/Gemini são produtos.",
+    "certa": "Autocodificadores variacionais (VAE) e redes adversariais generativas (GAN) são duas categorias amplas de modelos generativos.",
+    "alternativas": {
+      "A": "MLP é arquitetura genérica de rede neural, não categoria de modelo generativo.",
+      "B": "Retropropagação é algoritmo de treinamento, não tipo de modelo generativo.",
+      "D": "Retropropagação é treino e ChatGPT é produto, não categoria ampla.",
+      "E": "Gemini é produto e MLP é arquitetura genérica; nenhum é categoria ampla de modelo generativo."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-2": {
+    "regra": "Inverno da IA = corte de verbas e descrença, não boom. AlexNet (2012) e GPT-3 foram marcos reais.",
+    "certa": "F: invernos foram períodos de ceticismo e pouco investimento. V: AlexNet venceu o ImageNet em 2012 e impulsionou o deep learning. F: ML cresceu nos anos 90/2000. V: GPT-3 foi salto em geração de texto.",
+    "alternativas": {
+      "A": "Marca o 1º item como V, mas invernos da IA foram de retração e ceticismo.",
+      "B": "Erra o 1º (V), o 2º (F, AlexNet é marco real), o 3º (V) e o 4º (F).",
+      "C": "Marca AlexNet como F, mas ela foi o marco de 2012 no ImageNet.",
+      "E": "Marca o abandono do ML como V; na verdade o ML se expandiu nos anos 90/2000."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-8": {
+    "regra": "ANI = tarefa específica, não vira AGI sozinha; AGI = qualquer tarefa humana (ainda não existe); ASI = supera humanos.",
+    "certa": "F: ANI não evolui autonomamente para AGI. V: AGI é teórica, faria qualquer tarefa cognitiva humana e não foi alcançada. V: ASI transcenderia a inteligência humana, levantando questões de controle.",
+    "alternativas": {
+      "B": "Marca como V a transição natural de ANI para AGI, que não ocorre sem novos avanços.",
+      "C": "Erra ao validar a ANI virando AGI sozinha e ao negar a definição correta de ASI.",
+      "D": "Marca a AGI como F, mas a descrição dela está correta.",
+      "E": "Marca a ASI como F, mas a descrição dela está correta."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-9": {
+    "regra": "LSTM = RNN com células de memória e portas que resolve o desvanecimento do gradiente em sequências longas.",
+    "certa": "A pista 'células de memória' contra o 'desvanecimento do gradiente' em séries temporais longas descreve a LSTM.",
+    "alternativas": {
+      "A": "CNN é voltada a dados espaciais como imagens, sem células de memória.",
+      "C": "SVM não é rede neural; é classificador de margem máxima.",
+      "D": "A RNN simples é justamente a que sofre com o desvanecimento do gradiente; a LSTM veio para resolver isso.",
+      "E": "MLP é rede feedforward sem memória de sequência."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-10": {
+    "regra": "RAG = buscar documentos externos na hora da pergunta e injetá-los no contexto do LLM para respostas mais precisas.",
+    "certa": "RAG recupera informações de bases externas no momento da geração e as passa ao modelo, aumentando precisão e reduzindo alucinação.",
+    "alternativas": {
+      "A": "RAG não trata de interface ou interatividade com o usuário.",
+      "B": "RAG não mexe no treinamento nem no volume de dados de treino.",
+      "C": "Gerar imagens e vídeos a partir de texto não é o objetivo do RAG.",
+      "D": "Aprendizado por reforço não faz parte do RAG; ele usa recuperação de documentos."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-11": {
+    "regra": "Zero-shot = nenhum exemplo; few-shot = poucos exemplos; CoT = raciocínio passo a passo; zero-shot CoT = passo a passo sem exemplos.",
+    "certa": "F: zero-shot não usa exemplos. V: CoT decompõe o problema em etapas. V: few-shot usa poucos exemplos. V: zero-shot CoT pede raciocínio em etapas sem exemplos.",
+    "alternativas": {
+      "A": "Marca zero-shot como 'muitos exemplos' (V) e nega o zero-shot CoT, que está correto.",
+      "B": "Valida o zero-shot com muitos exemplos e nega CoT e few-shot, que estão corretos.",
+      "C": "Erra tudo: valida o zero-shot com muitos exemplos e nega CoT, few-shot e zero-shot CoT, que estão corretos.",
+      "D": "Marca CoT como F, mas a descrição de decompor o raciocínio em etapas está correta."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-12": {
+    "regra": "Estimativa de pose = localizar articulações/partes do corpo e sua posição; ideal para avaliar postura e movimento.",
+    "certa": "O sistema precisa identificar 'posições e partes específicas do corpo' e verificar a postura: isso é estimativa de pose.",
+    "alternativas": {
+      "B": "Detecção de objetos só localiza objetos com caixas, sem mapear articulações e postura.",
+      "C": "Reconhecimento de atividade classifica a ação (correr, pular), não a postura detalhada das partes do corpo.",
+      "D": "Structure from Motion reconstrói cenas 3D a partir de várias imagens, não analisa postura humana.",
+      "E": "SLAM serve para robôs se localizarem e mapearem o ambiente, não para analisar corpo humano."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-64": {
+    "regra": "Ordem do MapReduce: Splitting → Mapping → Shuffling → Reducing. 'Counting' não é fase.",
+    "certa": "Divide-se o texto (splitting), cada map emite (palavra, 1), o shuffling agrupa por palavra e o reducing soma as contagens.",
+    "alternativas": {
+      "A": "Ordem invertida: splitting vem primeiro e reducing por último.",
+      "B": "'Counting' não é fase do MapReduce e está antes do map.",
+      "C": "'Counting' não é fase; falta o shuffling entre map e reduce.",
+      "D": "Troca o reducing por 'counting', que não é fase do MapReduce."
+    }
+  },
+  "fgv-stn-2024-auditor-ti-transformacao-digital-66": {
+    "regra": "Escore Z = (x − média) / desvio padrão; |Z| alto (ex.: > 3) indica outlier.",
+    "certa": "Na padronização Z, µ é a média aritmética e σ é o desvio padrão.",
+    "alternativas": {
+      "A": "µ não é desvio padrão e σ não é quantidade de valores.",
+      "B": "σ é desvio padrão; variância seria σ².",
+      "C": "µ é média, não mediana; σ não é contagem.",
+      "E": "µ é média, não variância."
+    }
+  },
+  "fgv-sefmg-2023-auditor-ti-8": {
+    "regra": "Assinale a INCORRETA. HDFS: bloco seguro = atingiu o número MÍNIMO de réplicas, não necessariamente três.",
+    "certa": "D é a incorreta: pela documentação, o bloco é considerado replicado com segurança quando o número mínimo de réplicas se reporta ao NameNode, não 'as três réplicas'.",
+    "alternativas": {
+      "A": "Correta: em Safemode o NameNode não replica blocos.",
+      "B": "Correta: o fator de replicação é definido na criação e pode ser alterado depois.",
+      "C": "Correta: HDFS é write-once (salvo append e truncate) e tem um único writer por vez.",
+      "E": "Correta: cada DataNode guarda no máximo uma réplica do bloco, então o limite é o número de DataNodes."
+    }
+  },
+  "fgv-sefmg-2023-auditor-ti-10": {
+    "regra": "Assinale a INCORRETA. Spark: transformações são lazy e só executam quando uma AÇÃO pede resultado ao driver.",
+    "certa": "E é a incorreta: só ações disparam a computação das transformações; o trecho 'ou determinadas transformações' é falso.",
+    "alternativas": {
+      "A": "Correta: RDDs têm transformações (geram novo RDD) e ações (retornam valor ao driver).",
+      "B": "Correta: map aplica a função a cada elemento e devolve novo RDD.",
+      "C": "Correta: reduce é ação que agrega os elementos e devolve o resultado ao driver.",
+      "D": "Correta: transformações são lazy, apenas registradas até uma ação."
+    }
+  },
+  "fgv-sefmg-2023-auditor-ti-14": {
+    "regra": "Assinale a INCORRETA. sc.textFile só cria um RDD que é 'apenas um ponteiro' para o arquivo; nada é carregado até a ação.",
+    "certa": "B é a incorreta: segundo a documentação do Spark, 'linhas' é meramente um ponteiro para o arquivo, pois nada é lido antes da ação reduce.",
+    "alternativas": {
+      "A": "Correta: textFile define o RDD sem carregar os dados na memória.",
+      "C": "Correta: linhasComprimento vem de uma transformação map.",
+      "D": "Correta: por ser lazy, linhasComprimento não é calculada imediatamente.",
+      "E": "Correta: reduce é ação e dispara a execução."
+    }
+  },
+  "fgv-sefmg-2023-auditor-ti-15": {
+    "regra": "Assinale a INCORRETA. Ajuste automático de dimensões entre tensores chama-se broadcasting, não 'replicação'.",
+    "certa": "E é a incorreta: a operação automática que compatibiliza formas diferentes é o broadcasting; 'replicação' é o termo trocado.",
+    "alternativas": {
+      "A": "Correta: tensor é array multidimensional com operações definidas.",
+      "B": "Correta: o tensor é estrutura leve com ponteiro para o storage e metadados (tamanho, forma).",
+      "C": "Correta: os dados ficam num buffer contíguo.",
+      "D": "Correta: o buffer contíguo permite vários tensores (views) compartilharem os mesmos dados."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-73": {
+    "regra": "groupByKey move todos os valores pela rede (shuffle pesado); prefira reduceByKey, que agrega antes.",
+    "certa": "groupByKey envia todos os pares chave-valor entre os nós para agrupá-los, causando shuffle intenso em grandes datasets.",
+    "alternativas": {
+      "A": "map é transformação estreita, sem shuffle.",
+      "B": "filter é transformação estreita, sem shuffle.",
+      "D": "broadcast envia uma variável pequena a todos os nós justamente para evitar shuffle.",
+      "E": "first() é ação que pega um elemento, sem agrupamento por chave."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-76": {
+    "regra": "No RAG, o banco vetorial guarda embeddings dos documentos para busca por similaridade semântica.",
+    "certa": "O vector database armazena as representações vetoriais (embeddings) dos documentos e devolve os trechos mais similares à pergunta.",
+    "alternativas": {
+      "B": "Banco vetorial não faz tradução de termos.",
+      "C": "Não guarda código-fonte do modelo nem participa de ajuste fino.",
+      "D": "O texto final continua sendo gerado pelo LLM.",
+      "E": "Histórico de conversa não é o papel do banco vetorial no RAG."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-84": {
+    "regra": "Map = transformar a entrada em pares chave-valor; Reduce = agregar por chave.",
+    "certa": "Na fase Map, cada bloco é processado e convertido em pares (chave, valor) intermediários.",
+    "alternativas": {
+      "A": "Consolidar resultados parciais é papel do Reduce.",
+      "B": "Agregação final é Reduce; ordenação ocorre no shuffle/sort.",
+      "D": "MapReduce não apaga dados da base de origem.",
+      "E": "Redundância/backup é função do sistema de arquivos (HDFS), não da fase Map."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-91": {
+    "regra": "Chave desbalanceada no join (skew) → AQE com Skew Join Optimization divide a partição grande em tempo de execução.",
+    "certa": "O AQE do Spark 3.x detecta em runtime a partição desproporcional no join e a quebra em subtarefas menores: é o skew join optimization.",
+    "alternativas": {
+      "A": "Broadcast hash join replica a tabela pequena; não divide partição sobrecarregada em runtime.",
+      "C": "Predicate pushdown só aplica filtros na fonte para ler menos dados.",
+      "D": "Bucketing fixo é definido antes; não reage ao desbalanceamento em execução.",
+      "E": "Cache acelera reuso de dados, mas não resolve skew."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-99": {
+    "regra": "Recall = VP/(VP+FN): mede quantos positivos reais foram pegos. Foco em 'detectar o máximo de fraudes' = recall.",
+    "certa": "A pista é 'detectar o máximo de fraudes reais': isso é revocação (recall), que penaliza fraudes não detectadas (falsos negativos).",
+    "alternativas": {
+      "A": "Acurácia é justamente a métrica enganosa em dados desbalanceados.",
+      "C": "Precision mede quantos alarmes eram fraudes reais, não quantas fraudes foram encontradas.",
+      "D": "Erro quadrático médio é métrica de regressão.",
+      "E": "r² é usado em regressão, não em classificação."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-29": {
+    "regra": "CRISP-DM: 1 negócio, 2 dados (entendimento), 3 preparação, 4 modelagem, 5 avaliação, 6 implantação.",
+    "certa": "A terceira fase do CRISP-DM é a preparação dos dados, após entendimento do negócio e entendimento dos dados.",
+    "alternativas": {
+      "A": "Modelagem de fluxos de dados não é fase do CRISP-DM.",
+      "B": "Entendimento do negócio é a 1ª fase.",
+      "C": "Entendimento dos dados é a 2ª fase.",
+      "D": "Elicitação de requisitos é termo de engenharia de software, não fase do CRISP-DM."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-30": {
+    "regra": "3 Vs originais do Big Data: Volume, Velocidade, Variedade. Veracidade e Valor vieram depois (5 Vs).",
+    "certa": "A definição clássica de Big Data (Laney/Gartner) usa volume, velocidade e variedade.",
+    "alternativas": {
+      "A": "Valor e veracidade são Vs posteriores; 'variança' não é V.",
+      "B": "Validade e vocabulário não fazem parte dos 3 Vs.",
+      "C": "Valor é V posterior; variabilidade e viscosidade não são os originais.",
+      "E": "Valor e volatilidade não fazem parte dos 3 Vs clássicos."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-31": {
+    "regra": "Kudu = armazenamento colunar do Hadoop; Kafka = streaming de mensagens. Cuidado com descrição de um atribuída a outro.",
+    "certa": "II e III estão certos: Impala lê e escreve no Kudu via SQL e JDBC/ODBC, e o Kudu integra-se ao Hive Metastore. I descreve o Kudu, não o Kafka.",
+    "alternativas": {
+      "A": "I é falso: armazenamento colunar com consistência forte é o Kudu, não o Kafka.",
+      "B": "Deixa de fora o III, que também está correto.",
+      "C": "Deixa de fora o II, que também está correto.",
+      "D": "Inclui o I, que atribui ao Kafka características do Kudu."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-32": {
+    "regra": "Lambda = dois caminhos (lote + velocidade); Kappa = caminho único de streaming, e veio depois. Cuidado com a troca.",
+    "certa": "Só I está certo. II descreve a lambda (dois caminhos) chamando-a de kappa; III descreve a kappa (fluxo único) chamando-a de lambda e diz que ela é posterior.",
+    "alternativas": {
+      "B": "II é falso: dois caminhos (lote e velocidade) é a arquitetura lambda.",
+      "C": "III é falso: fluxo único é a kappa, e a lambda é anterior.",
+      "D": "Inclui o II, que troca lambda por kappa.",
+      "E": "II e III trocam os nomes das arquiteturas."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-37": {
+    "regra": "Confiança(X→Y) = sup(X∪Y)/sup(X). Suporte = sup(X∪Y)/N.",
+    "certa": "Confiança é a fração das transações com X que também têm Y: sup(X ∪ Y) dividido por sup(X).",
+    "alternativas": {
+      "A": "sup(X∪Y)/N é a fórmula do suporte, não da confiança.",
+      "B": "Usa interseção e N², fórmula inexistente.",
+      "C": "Divide por sup(Y) em vez de sup(X); X∩Y é vazio por definição.",
+      "E": "sup(X∗Y) não existe; o denominador é sup(X)."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-39": {
+    "regra": "Regressão logística: calcule p(x) e compare com 0,5; p < 0,5 → classe negativa.",
+    "certa": "p(ln 3) = 1/(1 + e^ln3) = 1/(1+3) = 0,25. Como 0,25 < 0,5, a observação é classificada como não pertencente ao grupo.",
+    "alternativas": {
+      "A": "p = 0,25 está abaixo de 0,5; não pertence.",
+      "B": "Só seria limítrofe com p = 0,5; aqui p = 0,25.",
+      "C": "Classificador binário escolhe uma classe só.",
+      "E": "Classificador binário sempre põe a observação em uma das duas classes."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-40": {
+    "regra": "Deep learning = redes neurais com muitas camadas; muitos parâmetros; serve para visão, texto, multiclasse.",
+    "certa": "Aprendizado profundo é a família de métodos baseados em redes neurais com múltiplas camadas ocultas.",
+    "alternativas": {
+      "A": "Deep learning faz classificação multiclasse, regressão, geração etc.",
+      "B": "Perceptron de camada única é o oposto de rede profunda.",
+      "D": "Visão computacional é uma das principais aplicações (CNNs).",
+      "E": "Redes profundas têm muitos parâmetros, frequentemente milhões."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-41": {
+    "regra": "KNN = supervisionado (usa rótulos dos vizinhos) e não paramétrico. Não confundir com k-means (não supervisionado).",
+    "certa": "O KNN classifica pelo rótulo majoritário dos k vizinhos mais próximos, então precisa de dados rotulados: é supervisionado.",
+    "alternativas": {
+      "A": "KNN não usa recompensas nem agente interagindo com ambiente.",
+      "B": "Confusão com k-means; o KNN depende de rótulos.",
+      "D": "KNN não reduz dimensões; classifica ou faz regressão.",
+      "E": "KNN é não paramétrico: não aprende parâmetros fixos, guarda os dados."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-42": {
+    "regra": "Validação cruzada: treino e teste são partes disjuntas dos dados; nunca avaliar com os dados de treino.",
+    "certa": "Em cada rodada, os dados são particionados em treino e teste sem sobreposição, para medir o erro em dados não vistos.",
+    "alternativas": {
+      "A": "Medir o erro nos dados de treino é justamente o que a validação cruzada evita.",
+      "B": "Treino e teste iguais anulariam a avaliação.",
+      "C": "Treino não pode conter o teste; devem ser disjuntos.",
+      "D": "Teste não pode conter o treino; devem ser disjuntos."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-43": {
+    "regra": "Jaccard = |interseção| / |união|. Conte elementos comuns e total de elementos distintos.",
+    "certa": "Interseção = {vela, faca} → 2. União = {bolo, vela, faca, aniversário, crime, polícia} → 6. J = 2/6 = 1/3.",
+    "alternativas": {
+      "A": "1/2 usaria 4 como denominador (tamanho de um conjunto), não a união.",
+      "B": "2/3 não corresponde a interseção/união (2/6).",
+      "D": "3/4 supõe 3 itens comuns, mas só há 2.",
+      "E": "1/4 erra a contagem; o correto é 2/6."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-tarde-44": {
+    "regra": "PCA: 1ª componente principal = direção de MÁXIMA variância; as seguintes têm variância decrescente.",
+    "certa": "Por definição, a primeira componente principal w é a direção em que a variância dos dados projetados é máxima.",
+    "alternativas": {
+      "A": "As variâncias não são iguais; decrescem da 1ª para as demais componentes.",
+      "B": "Inverteu: w tem a maior variância, não a menor.",
+      "C": "A variância ao longo de w é o maior autovalor, não necessariamente 1.",
+      "D": "Não há regra de ser menor que 1; é o maior autovalor."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-41": {
+    "regra": "Veracidade = confiabilidade (IBM); Velocidade = rapidez de geração/processamento; Volume = quantidade; Variedade = formatos.",
+    "certa": "1º descreve confiabilidade dos dados (3-Veracidade); 2º, celeridade (4-Velocidade); 3º, quantidade crescente (1-Volume); 4º, tipos e formatos (2-Variedade): 3-4-1-2.",
+    "alternativas": {
+      "A": "Põe velocidade no 1º item, que fala de confiabilidade (veracidade).",
+      "B": "Põe volume no 2º item, que fala de celeridade (velocidade).",
+      "C": "Põe velocidade no 1º item, que trata de veracidade.",
+      "E": "Põe variedade no 1º item, que trata de veracidade."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-42": {
+    "regra": "DAMA: accuracy = dado representa corretamente a 'vida real'; validity = obedece formato/domínio.",
+    "certa": "Accuracy (exatidão) é o grau em que o dado representa corretamente a entidade do mundo real.",
+    "alternativas": {
+      "A": "Validity é conformidade com formato, tipo e domínio, não com a realidade.",
+      "C": "Consistency é coerência entre representações do mesmo dado.",
+      "D": "Uniqueness é ausência de duplicidade.",
+      "E": "Completeness é presença de todos os dados exigidos."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-51": {
+    "regra": "CPU = muito cache/controle; GPU = muitos núcleos simples, esconde latência com muitas threads. 'Quantidade de MMU' não é ponto-chave.",
+    "certa": "I e II corretos: CPU e GPU dedicam área do chip de forma muito diferente, e a GPU oculta latência executando mais threads que núcleos. III erra ao citar 'quantidade de MMU' como nuance relevante das memórias.",
+    "alternativas": {
+      "A": "Inclui o III, que traz o critério indevido de 'quantidade de MMU'.",
+      "B": "Exclui o II, que descreve corretamente o ocultamento de latência na GPU.",
+      "D": "Exclui o I, correto, e inclui o III, falso.",
+      "E": "Inclui o III, falso, e exclui o II, correto."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-52": {
+    "regra": "MapReduce esconde detalhes da PARALELIZAÇÃO e faz balanceamento de CARGA. Cuidado com 'processamento em série' e 'balanceamento de memória'.",
+    "certa": "V: dividir e juntar é a ideia central. V: as etapas split, map, shuffle, reduce e output estão certas. F: ele esconde detalhes da paralelização (não do processamento em série) e balanceia carga, não memória.",
+    "alternativas": {
+      "A": "Marca o 1º como F, mas dividir e combinar é a essência do MapReduce.",
+      "B": "Marca o 3º como V, mas 'processamento em série' e 'balanceamento de memória' estão errados.",
+      "C": "Marca as etapas (2º) como F, mas estão corretas; e valida o 3º, falso.",
+      "E": "Nega os dois primeiros, corretos, e valida o 3º, falso."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-61": {
+    "regra": "Etapas básicas da visão computacional: aquisição, processamento e análise/compreensão da imagem. Segmentação é técnica dentro do processamento.",
+    "certa": "Aquisição e processamento da imagem são etapas básicas; a terceira é a análise/compreensão, não a segmentação, que é uma técnica do processamento.",
+    "alternativas": {
+      "A": "Inclui segmentação como etapa básica e omite o processamento.",
+      "B": "Omite a aquisição e inclui segmentação.",
+      "D": "Omite o processamento, também etapa básica.",
+      "E": "Inclui segmentação, que é técnica, não etapa básica."
+    }
+  },
+  "fgv-sjc-2024-analista-ti-62": {
+    "regra": "Tipos de dado ausente: MCAR, MAR (aleatório) e MNAR. MICE é técnica de imputação, não tipo.",
+    "certa": "MCAR (completamente aleatório) e MAR (aleatório) são categorias de dados ausentes. MICE é um método para preencher ausentes.",
+    "alternativas": {
+      "B": "Inclui MICE, que é método de imputação, e omite MAR.",
+      "C": "Inclui MICE e omite MCAR.",
+      "D": "Omite MCAR, que também é categoria.",
+      "E": "Inclui MICE, que não é categoria de dado ausente."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-47": {
+    "regra": "Ciência de dados: dados vêm de várias fontes (sensores, apps), têm ruído, podem ser reutilizados e têm valor estratégico.",
+    "certa": "A aquisição de dados realmente pode vir de diversas tecnologias, como sensores e aplicativos.",
+    "alternativas": {
+      "A": "Dados reais têm ruídos e desvios; pré-processamento é essencial.",
+      "C": "Segurança e integridade dos dados são, sim, preocupação da ciência de dados.",
+      "D": "Dados podem e costumam ser reutilizados em novas análises.",
+      "E": "Dados têm valor estratégico e mercadológico, não só financeiro."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-49": {
+    "regra": "Ruído = desvio por imprecisão de coleta; redundância = repetição; enviesamento = não representa a realidade (preconceito); inconsistência = preenchimento incorreto.",
+    "certa": "Imprecisão dos dispositivos = 2-ruído; repetição = 4-redundância; modelo preconceituoso = 1-enviesamento; atributos preenchidos errado = 3-inconsistência: 2, 4, 1, 3.",
+    "alternativas": {
+      "A": "Põe redundância no 1º item, que trata de imprecisão de coleta (ruído).",
+      "C": "Põe inconsistência no 1º item, que é ruído.",
+      "D": "Põe enviesamento no 1º item, que é ruído.",
+      "E": "Põe inconsistência no 2º item, que é redundância."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-50": {
+    "regra": "Relacional = estruturado. A banca tratou grafos de rede social e e-mail (texto + imagem) como não estruturados.",
+    "certa": "Banco relacional é estruturado. A banca considerou não estruturados o grafo de relações sociais e o e-mail com texto e imagens. Muitos autores classificam e-mail e grafos como semiestruturados.",
+    "alternativas": {
+      "A": "Omite o e-mail, que a banca considerou não estruturado.",
+      "B": "Inclui o banco relacional, que é estruturado.",
+      "D": "Inclui o banco relacional, que é estruturado.",
+      "E": "Omite o grafo, que a banca considerou não estruturado."
+    },
+    "confianca": "media"
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-51": {
+    "regra": "Apriori = algoritmo iterativo de itens frequentes. Acrescentar item ao conjunto nunca AUMENTA o suporte (antimonotonia).",
+    "certa": "O Apriori gera candidatos nível a nível (k = 1, 2, 3...) de forma iterativa, podando conjuntos não frequentes.",
+    "alternativas": {
+      "A": "A frequência (suporte) é base para descobrir regras de associação.",
+      "B": "FP-Growth foi criado para ser mais eficiente que o Apriori em bases grandes.",
+      "C": "Suporte mede a frequência do conjunto nas transações, não seu tamanho.",
+      "D": "Superconjunto nunca tem frequência maior que o conjunto original."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-55": {
+    "regra": "Pearson varia de −1 a 1. Um único outlier derruba a correlação, mas mexe pouco na mediana.",
+    "certa": "I é falso: Pearson vai de −1 a 1. II: trocar um só valor por 100 não alterou a mediana. III: a banca considerou falso; 0,31 vem do outlier distorcendo séries quase idênticas, e há quem classifique 0,31 como moderado.",
+    "alternativas": {
+      "B": "I é falso: o coeficiente de Pearson pode ser negativo (−1 a 1).",
+      "C": "Inclui o I, falso, e o III, que a banca considerou falso.",
+      "D": "Inclui o III, que a banca não aceitou como 'fraca relação linear'.",
+      "E": "Inclui o I, falso, pois Pearson vai de −1 a 1."
+    },
+    "confianca": "media"
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-56": {
+    "regra": "Porta E com neurônio: soma ponderada só passa do limiar quando ambas as entradas são 1 (w1=w2=1, T entre 1 e 2).",
+    "certa": "Com w1 = w2 = 1 e T = 1,5: (1,1) dá 2 > 1,5 → 1; (1,0) e (0,1) dão 1 < 1,5 → 0; (0,0) dá 0 → 0. Reproduz a tabela do E.",
+    "alternativas": {
+      "A": "Com w2 = −1, (1,1) soma 0, abaixo de T = 1; a saída seria 0.",
+      "B": "Com T = 0, (1,0) soma 1 e dispara; vira porta OU.",
+      "C": "Pesos zero nunca atingem T = 1; saída sempre 0.",
+      "E": "Pesos negativos com T = 0 fazem (0,0) disparar, invertendo a lógica."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-57": {
+    "regra": "k-NN: classifica pela distância aos k vizinhos; escolha de k importa; exige normalização por ser sensível à escala.",
+    "certa": "I e III corretos: k-NN usa distâncias aos vizinhos e é sensível à escala, pedindo normalização. II é falso: k afeta muito o desempenho e não deve ser aleatório.",
+    "alternativas": {
+      "A": "Omite o III, que também está correto.",
+      "B": "II é falso: o valor de k impacta o modelo.",
+      "C": "Inclui o II, falso.",
+      "E": "Inclui o II, falso, e omite o I, correto."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-58": {
+    "regra": "Minimizar a diferença entre saída desejada e saída da rede = aprendizagem por correção de erro (regra delta).",
+    "certa": "A pista 'diferença entre o valor desejado e o valor da saída' define o sinal de erro; ajustar pesos para minimizá-lo é aprendizagem por correção de erro.",
+    "alternativas": {
+      "B": "Baseada em memória armazena exemplos (ex.: vizinho mais próximo), sem minimizar erro.",
+      "C": "Hebbiana reforça conexões entre neurônios ativados juntos, sem saída desejada.",
+      "D": "Competitiva faz neurônios disputarem a ativação (vencedor leva tudo).",
+      "E": "Boltzmann é estocástica, baseada em energia, não no erro direto."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-64": {
+    "regra": "NumPy = arrays homogêneos; SciPy tem scipy.sparse. A banca negou ao pandas métodos 'próprios' de gráfico (ele usa matplotlib).",
+    "certa": "V: arrays NumPy são multidimensionais e homogêneos. F para a banca: o .plot do pandas delega ao matplotlib, sem motor próprio. V: SciPy tem o pacote scipy.sparse para matrizes esparsas.",
+    "alternativas": {
+      "A": "Marca SciPy sparse como F, mas o pacote scipy.sparse existe.",
+      "C": "Nega o NumPy homogêneo e o SciPy sparse, ambos verdadeiros.",
+      "D": "Nega que NumPy trabalha com arrays homogêneos multidimensionais.",
+      "E": "Marca pandas como V, mas a banca considerou que ele não tem gráficos próprios."
+    },
+    "confianca": "media"
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-65": {
+    "regra": "Naive Bayes supõe atributos INDEPENDENTES dada a classe; redes bayesianas usam independência condicional.",
+    "certa": "I: métodos bayesianos lidam bem com dados incompletos ou imprecisos. III: redes bayesianas se baseiam em independência condicional. II é falso: o naive Bayes assume independência, não dependência, entre atributos dada a classe.",
+    "alternativas": {
+      "A": "Omite o III, também correto.",
+      "B": "Inclui o II, que troca independência por dependência.",
+      "D": "Inclui o II, falso, e omite o I, correto.",
+      "E": "Inclui o II, falso."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-69": {
+    "regra": "Análise lexical = tokenizar (lista de termos sem pontuação). Stopwords, stemming e pesos são etapas seguintes.",
+    "certa": "A análise lexical quebra o texto em termos, eliminando pontuação e caracteres desnecessários.",
+    "alternativas": {
+      "B": "Remover artigos, pronomes etc. é eliminação de termos irrelevantes (stopwords).",
+      "C": "Remover sufixos/prefixos é redução ao radical (stemming).",
+      "D": "Atribuir pesos aos termos é construção da representação vetorial.",
+      "E": "Associar termo a radical é stemming, não análise lexical."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-70": {
+    "regra": "Neurônio com limiar: soma Σwi·xi; se ≥ T, saída 1; senão, 0. A saída é binária, não a soma.",
+    "certa": "Soma = 0,4·1 + (−0,5)·1 + 0,6·0 = −0,1. Como −0,1 < T = 0,2, a saída y é 0.",
+    "alternativas": {
+      "A": "−0,1 é a soma ponderada, não a saída após o limiar.",
+      "C": "0,1 não sai de nenhum cálculo correto; a saída é binária.",
+      "D": "0,2 é o limiar T, não a saída.",
+      "E": "Saída 1 exigiria soma ≥ 0,2; a soma é −0,1."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-55": {
+    "regra": "Broadcast join é mais leve (tabela pequena copiada); shuffle hash join gasta MAIS processamento e rede.",
+    "certa": "V: consulta busca dados; transformação persiste resultados para consumo. F: shuffle hash join exige mais processamento que broadcast join. V: pipelines de transformação atravessam sistemas, não só tabelas.",
+    "alternativas": {
+      "A": "Marca o 3º como F, mas pipelines abrangem vários sistemas.",
+      "B": "Marca o 2º como V, mas shuffle join é mais custoso que broadcast.",
+      "C": "Nega o 1º, correto, e valida o 2º, falso.",
+      "D": "Nega o 1º, que distingue corretamente consulta e transformação."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-75": {
+    "regra": "Feedforward = sem retroalimentação (fluxo só para frente). Recorrência é das RNNs.",
+    "certa": "I: ReLU devolve 0 para negativos e o próprio valor caso contrário. III: MLP tem entrada, uma ou mais ocultas e saída. II é falso: feedforward não tem retroalimentação.",
+    "alternativas": {
+      "A": "Omite o III, também correto.",
+      "B": "Inclui o II: feedforward não tem retroalimentação.",
+      "D": "Inclui o II, falso, e omite o I, correto.",
+      "E": "Inclui o II, falso."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-78": {
+    "regra": "Acurácia = (VP+VN)/total; revocação = VP/(VP+FN).",
+    "certa": "Total = 100+40+35+25 = 200. Acurácia = 140/200 = 0,7. Revocação = 100/(100+25) = 0,8.",
+    "alternativas": {
+      "A": "Acurácia não é 0,3 e 0,47 não corresponde à revocação.",
+      "B": "Acurácia é 0,7; 0,3 seria a taxa de erro.",
+      "C": "Revocação é 100/125 = 0,8, não 0,47.",
+      "D": "Acurácia é 0,7; 0,3 é o erro."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-79": {
+    "regra": "PCA = autovalores/autovetores da covariância; projeta em MENOS dimensões mantendo a MAIOR variância. Separar classes é LDA.",
+    "certa": "PCA usa autovalores e autovetores para projetar os dados num espaço de menor dimensão, preservando o máximo de variância.",
+    "alternativas": {
+      "A": "Amostragem aleatória reduz registros, não é PCA.",
+      "B": "Testar subconjuntos de atributos é seleção de atributos (wrapper), não PCA.",
+      "C": "Maximizar separação entre classes com suposição normal é LDA.",
+      "D": "PCA captura a MAIOR variabilidade e projeta em espaço MENOR, não ampliado."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-80": {
+    "regra": "Árvores de decisão sofrem overfitting; o Gini tende a cair do pai para o filho; o nó define a partição para os FILHOS.",
+    "certa": "F: árvores são propensas a overfitting. V: cada divisão busca reduzir impureza, então o Gini do filho costuma ser menor. F: a decisão do nó determina como os dados se dividem para os filhos, não 'pelos pais'.",
+    "alternativas": {
+      "B": "Marca o 3º como V, mas o nó particiona para os filhos, não pelos pais.",
+      "C": "Marca o Gini como F, mas ele geralmente diminui do pai para o filho.",
+      "D": "Marca como V a imunidade a overfitting, que é falsa.",
+      "E": "Valida a imunidade a overfitting e nega a queda do Gini."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-66": {
+    "regra": "RNN = processamento sequencial; transformers/LLM = paralelo. PCA reduz dimensões, não é reamostragem.",
+    "certa": "V: scripts R no Power BI rodam em sandbox. F: o item inverte, RNN é sequencial e LLM (transformer) é paralelo. F: PCA não é método de reamostragem.",
+    "alternativas": {
+      "B": "Nega o sandbox, correto, e valida a lista com PCA como reamostragem.",
+      "C": "Valida o 2º, que troca sequencial por paralelo entre RNN e LLM.",
+      "D": "Valida o 2º e o 3º, ambos com trocas indevidas."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-67": {
+    "regra": "Normalização = ajustar escala, não trata valores ausentes. Criptografia ponta a ponta prejudica a deduplicação.",
+    "certa": "V: pipeline move, transforma e armazena dados prontos para uso. F: normalização não é método para valores ausentes. V: dados cifrados parecem distintos, o que reduz a eficácia da deduplicação.",
+    "alternativas": {
+      "A": "Valida o 2º, que trata normalização como método de valores ausentes.",
+      "C": "Nega a definição correta de pipeline e valida o 2º, falso.",
+      "D": "Nega o 1º e o 3º, que estão corretos."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-68": {
+    "regra": "Prever variável dependente a partir de independentes = supervisionado (regressão). Reforço = agente aprende por recompensas.",
+    "certa": "V: supervisionado usa dados rotulados. V: não supervisionado descobre estrutura em dados sem rótulo. F: o 3º descreve regressão supervisionada, não aprendizado por reforço.",
+    "alternativas": {
+      "A": "Valida o 3º, que confunde reforço com regressão.",
+      "B": "Nega o 1º, que define corretamente o supervisionado.",
+      "C": "Nega o 2º, que define corretamente o não supervisionado."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-69": {
+    "regra": "IA fraca = uma tarefa; IA forte = qualquer tarefa ao nível humano; IA generativa = cria conteúdo novo; Turing = passar-se por humano.",
+    "certa": "Única tarefa = 1 (fraca); gera novos resultados = 3 (generativa); gama ampla e arbitrária = 2 (forte); passar-se por humano = 4 (Turing): 1-3-2-4.",
+    "alternativas": {
+      "B": "Põe IA forte na definição de IA generativa e Turing na de IA forte.",
+      "C": "Põe Turing na definição de IA fraca.",
+      "D": "Põe IA generativa na definição de IA fraca."
+    }
+  }
+}

@@ -1,0 +1,429 @@
+{
+ "materia": "logica-estatistica",
+ "topicos": [
+  {
+   "id": "analise-combinatoria",
+   "status": "rascunho",
+   "resumo": "Contagem aparece sozinha (anagramas) ou como base de probabilidade (casos favoráveis / casos possíveis). Os três instrumentos são o princípio multiplicativo, a permutação (com repetição) e a combinação.",
+   "conteudo": "## Conceitos\n\n- **Princípio fundamental da contagem**: etapas independentes multiplicam-se.\n- **Permutação simples**: n!. **Com repetição**: n!/(a!·b!·…), dividindo pelos fatoriais das letras repetidas.\n- **\"Letras juntas\"**: trate o grupo como um bloco; multiplique as arrumações **dentro** do bloco pelas arrumações dos blocos/letras **fora** dele.\n- **Combinação**: C(n, k) = n!/(k!(n − k)!), quando a ordem não importa (grupos, comissões, apostas).\n- **Arranjo**: A(n, k) = n!/(n − k)!, quando a ordem importa.\n- **Hipergeométrica** (sorteio sem reposição de grupos): P = C(a, i)·C(b, j)/C(a + b, i + j).",
+   "pontosCobrados": [
+    "**RFB 2023 AFRFB, q. 23** (C): DEMOCRACIA com vogais juntas e consoantes juntas: 2 · (5!/2!) · (5!/2!) = 7200.",
+    "**RFB 2023 ATRFB, q. 31** (B): SAUDADE com vogais juntas: (4!/2!) · (4!/2!) = 144.",
+    "**RFB 2023 AFRFB, q. 20** (A): Mega-Sena após acertar 3 bolas: 1 em C(57, 3) = 29.260.",
+    "**RFB 2023 AFRFB, q. 28** (B): 2 analistas e 1 auditor entre 6 + 4: C(6,2)·C(4,1)/C(10,3) = 0,5."
+   ],
+   "pegadinhas": [
+    "Esquecer de dividir pelas letras repetidas (A em DEMOCRACIA, D e A em SAUDADE).",
+    "Quando os dois grupos devem ficar juntos, há 2 ordens de blocos (vogais–consoantes ou consoantes–vogais).",
+    "Em loterias, a ordem do sorteio não importa: use combinação, não arranjo."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax, Contemporary Mathematics (cap. 7, Probability: counting, permutations, combinations)",
+     "url": "https://openstax.org/details/books/contemporary-mathematics"
+    },
+    {
+     "titulo": "Provas FGV Receita Federal 2023 (AFRFB e ATRFB), Tipo 1",
+     "url": "https://conhecimento.fgv.br/concursos/rfb22"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-19",
+    "fgv-rfb-2023-auditor-fiscal-20",
+    "fgv-rfb-2023-auditor-fiscal-23",
+    "fgv-rfb-2023-auditor-fiscal-28",
+    "fgv-rfb-2023-analista-tributario-31",
+    "fgv-sjc-2024-analista-ti-17",
+    "fgv-pbh-2023-apg-ciencia-computacao-20",
+    "fgv-mpgo-2022-analista-informatica-16",
+    "fgv-mpgo-2022-analista-informatica-19",
+    "fgv-mpsc-2022-analista-ti-24",
+    "fgv-trt13-2022-analista-ti-15",
+    "fgv-trt16-2022-analista-ti-15",
+    "fgv-trt16-2022-analista-ti-20",
+    "fgv-tcepe-2025-analista-ti-8",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-8",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-18"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 16,
+    "percentualMateria": 0.09
+   }
+  },
+  {
+   "id": "estatistica-descritiva",
+   "status": "rascunho",
+   "resumo": "Medidas de **posição** (média, mediana, moda) e de **dispersão** (amplitude, variância, desvio padrão, coeficiente de variação). A FGV gosta de comparar dispersões sem fazer conta pesada e de pedir média × mediana em listas curtas.",
+   "conteudo": "## Conceitos\n\n- **Média**: x̄ = Σxi/n. **Ponderada**: Σwi·xi/Σwi.\n- **Mediana**: valor central dos dados **ordenados** (n ímpar: posição (n + 1)/2; n par: média dos dois centrais). Robusta a valores extremos.\n- **Moda**: valor mais frequente.\n- **Variância amostral**: s² = Σ(xi − x̄)²/(n − 1); populacional divide por n. **Desvio padrão** = raiz da variância; **CV** = s/x̄.\n- **Propriedades**: somar uma constante desloca a média e não muda o desvio padrão; multiplicar por c multiplica média e desvio padrão por |c| (variância por c²).\n- **Progressão aritmética** de razão r com n termos: desvio padrão populacional = r·√((n² − 1)/12). Mais termos ou maior razão ⇒ mais dispersão.\n- **Assimetria**: média > mediana sugere cauda à direita.",
+   "pontosCobrados": [
+    "**RFB 2023 AFRFB, q. 27** (C): entre cinco amostras, a de menor desvio padrão é 100, 101, 102, 103 (razão 1, só 4 termos); o nível alto (100) não importa.",
+    "**RFB 2023 ATRFB, q. 32** (C): 11 salários, média 2,5 e mediana 2,3 ⇒ diferença 0,2.",
+    "Tabelas com médias ponderadas aparecem como probabilidade total (AFRFB q. 19; ATRFB q. 29)."
+   ],
+   "pegadinhas": [
+    "Calcular a mediana sem ordenar os dados.",
+    "Confundir \"valores grandes\" com \"dados dispersos\": o desvio padrão é invariante a translação.",
+    "Variância amostral (n − 1) × populacional (n): leia o enunciado; em comparações, tanto faz."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST/SEMATECH e-Handbook, 1.3.5.1 Measures of Location",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm"
+    },
+    {
+     "titulo": "NIST/SEMATECH e-Handbook, 1.3.5.6 Measures of Scale",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm"
+    },
+    {
+     "titulo": "OpenStax, Introductory Statistics 2e (cap. 2)",
+     "url": "https://openstax.org/details/books/introductory-statistics-2e"
+    },
+    {
+     "titulo": "Provas FGV Receita Federal 2023 (AFRFB e ATRFB), Tipo 1",
+     "url": "https://conhecimento.fgv.br/concursos/rfb22"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-rfb-2023-auditor-fiscal-19",
+    "fgv-rfb-2023-auditor-fiscal-27",
+    "fgv-rfb-2023-analista-tributario-29",
+    "fgv-rfb-2023-analista-tributario-32",
+    "fgv-sjc-2024-analista-ti-25",
+    "fgv-smfcuiaba-2024-auditor-manha-11",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-15",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-46",
+    "fgv-mpgo-2022-analista-informatica-22",
+    "fgv-tjdft-2022-analista-dados-26",
+    "fgv-tjdft-2022-analista-dados-28",
+    "fgv-tcepe-2025-auditor-ti-7",
+    "fgv-tcepe-2025-analista-ti-7",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-7",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-9",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-61",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-63",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-64",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-74",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-75",
+    "fgv-tcees-2023-auditor-ti-27",
+    "fgv-tcees-2023-auditor-ti-28"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 22,
+    "percentualMateria": 0.12
+   }
+  },
+  {
+   "id": "inferencia-regressao",
+   "status": "rascunho",
+   "resumo": "Distribuições amostrais, intervalo de confiança, teste de hipóteses e regressão linear simples. A FGV cobra a relação IC × teste, o cálculo do IC com variância conhecida e a interpretação de r e R².",
+   "conteudo": "## Conceitos\n\n- **Média amostral** de população normal: X̄ ~ N(μ, σ²/n). Pelo TCL, vale aproximadamente para n grande, qualquer que seja a população.\n- **Soma dos quadrados dos desvios**: Q = Σ(Xi − X̄)²; em amostra normal, Q/σ² = (n − 1)S²/σ² ~ χ² com n − 1 g.l., e **X̄ e S² são independentes**.\n- **IC para μ (σ conhecido)**: x̄ ± z·σ/√n (z = 1,96 para 95%). σ desconhecido: x̄ ± t(n − 1)·s/√n.\n- **IC para proporção**: p̂ ± z·√(p̂(1 − p̂)/n).\n- **Teste × IC**: no teste bilateral ao nível α, rejeita-se H0: θ = θ0 se θ0 cair **fora** do IC de confiança 1 − α; dentro, não se rejeita. Não existe \"inconclusivo\".\n- **Erros**: tipo I = rejeitar H0 verdadeira (prob. α); tipo II = não rejeitar H0 falsa (β); poder = 1 − β. **p-valor** < α ⇒ rejeita.\n- **Regressão linear simples** Y = a + bX + e por mínimos quadrados: b = Sxy/Sxx; a = ȳ − b·x̄. O **sinal de b** (igual ao de r) indica relação crescente ou decrescente; o intercepto é o valor previsto para X = 0.\n- **R² = r²** (na simples): fração da variação total explicada pela regressão.",
+   "pontosCobrados": [
+    "**RFB 2023 AFRFB, q. 30** (C): X̄ ~ N(μ, σ²/n) e Q/σ² ~ χ²(n − 1) corretas; \"X̄ e Q fortemente correlacionadas\" errada (são independentes).",
+    "**RFB 2023 AFRFB, q. 31** (E): IC (0,18; 0,22): p0 = 0,2 não é rejeitado; 0,15 e 0,23 são rejeitados ⇒ F, F, F.",
+    "**RFB 2023 AFRFB, q. 32** (D): r = 0,756 ⇒ R² ≈ 0,57.",
+    "**RFB 2023 ATRFB, q. 34** (A): 44,65 ± 1,96·10/8 = (42,2; 47,1).",
+    "**RFB 2023 ATRFB, q. 35** (B): r = 0,9 ⇒ R² = 0,81 (bom ajuste); o intercepto não indica relação crescente."
+   ],
+   "pegadinhas": [
+    "Usar a variância (100) no lugar do desvio padrão (10) no IC.",
+    "R² é r², não r; r = 0,9 explica 81%, não 90%.",
+    "Inclinação × intercepto: só a inclinação (ou r) fala da direção da relação.",
+    "Não rejeitar H0 não \"prova\" H0; e não há zona inconclusiva no teste com IC."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST/SEMATECH e-Handbook, 1.3.5.2 Confidence Limits for the Mean",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm"
+    },
+    {
+     "titulo": "NIST/SEMATECH e-Handbook, 1.3.6.6.6 Chi-Square Distribution",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3666.htm"
+    },
+    {
+     "titulo": "NIST/SEMATECH e-Handbook, 7.1.3.1 Critical values and p values",
+     "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm"
+    },
+    {
+     "titulo": "NIST/SEMATECH e-Handbook, 4.4.4 How can I tell if a model fits my data?",
+     "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"
+    },
+    {
+     "titulo": "OpenStax, Introductory Statistics 2e (caps. 7–9 e 12)",
+     "url": "https://openstax.org/details/books/introductory-statistics-2e"
+    },
+    {
+     "titulo": "Provas FGV Receita Federal 2023 (AFRFB e ATRFB), Tipo 1",
+     "url": "https://conhecimento.fgv.br/concursos/rfb22"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-rfb-2023-auditor-fiscal-30",
+    "fgv-rfb-2023-auditor-fiscal-31",
+    "fgv-rfb-2023-auditor-fiscal-32",
+    "fgv-rfb-2023-analista-tributario-34",
+    "fgv-rfb-2023-analista-tributario-35",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-52",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-53",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-54",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-55",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-56",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-57",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-58",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-59",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-60",
+    "fgv-tjdft-2022-analista-dados-26",
+    "fgv-tjdft-2022-analista-dados-27",
+    "fgv-tjdft-2022-analista-dados-29",
+    "fgv-tcepe-2025-auditor-ti-9",
+    "fgv-tcepe-2025-analista-ti-9",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-9"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 20,
+    "percentualMateria": 0.11
+   }
+  },
+  {
+   "id": "matematica-basica",
+   "status": "rascunho",
+   "resumo": "Boa parte das questões de \"Raciocínio Lógico Matemático\" da FGV é **matemática básica contextualizada**: razão e proporção, porcentagem, regra de três, MDC, equações com inteiros, geometria plana simples e um pouco de matemática financeira. São questões curtas, resolvidas com uma ou duas contas bem montadas.",
+   "conteudo": "## Conceitos\n\n- **Razão e proporção**: \"para cada 2 brancas há 3 vermelhas\" ⇒ B = 2k, V = 3k. Com várias razões, iguale a grandeza comum (V) usando o MMC.\n- **Porcentagem**: trabalhe com 100 unidades. Média de taxas com pesos iguais = média simples; com pesos diferentes, média ponderada. Percentual de votos válidos = votos do candidato / (total − brancos − nulos).\n- **Regra de três composta / produtividade**: calcule a taxa unitária (m² por trabalhador-hora) e multiplique.\n- **Divisibilidade, MDC e MMC**: maior quadrado que ladrilha um retângulo tem lado = MDC dos lados (converta para inteiros: cm → mm).\n- **Equações com inteiros**: fatore (ex.: Y(2X − 1) = 36) e percorra os divisores, respeitando paridade e sinal.\n- **Geometria**: triângulos com a mesma altura têm áreas proporcionais às bases; ponto que divide um segmento na razão m : n: C = A + m/(m + n)·(B − A).\n- **Matemática financeira**: compare opções pelo **valor presente**, descontando cada pagamento por (1 + i)ⁿ, com i = custo de oportunidade.",
+   "pontosCobrados": [
+    "**TCE-SC 2026, q. 16** (D): razões na urna ⇒ B = 4k, V = 6k, P = 3k ⇒ k = 10 ⇒ 130 bolas.",
+    "**TCE-SC 2026, q. 17** (E): de 80 mulheres devem sair 60 ⇒ 75%.",
+    "**TCE-SC 2026, q. 18** (D): 24 m² por jardineiro-hora ⇒ 144 m².",
+    "**TCE-SC 2026, q. 20** (E): (−5% + r)/2 = 10% ⇒ r = 25%.",
+    "**TCE-SC 2026, q. 15** (A): Y(2X − 1) = 36 ⇒ X ∈ {1, 2, 5}.",
+    "**RFB 2023 AFRFB, q. 24** (A): 41/82 = 50% dos votos válidos. **q. 26** (C): área proporcional à base ⇒ 18 cm².",
+    "**RFB 2023 ATRFB, q. 28** (A): MDC(810, 702) = 54 ⇒ 15 × 13 = 195 quadrados. **q. 30** (C): ponto a 2/3 do segmento ⇒ x + y = 40.",
+    "**RFB 2023 AFRFB, q. 21 e 22**: anuladas (valor presente com entrada máxima; circunferências na diagonal), sinal de que a FGV às vezes erra nos detalhes do enunciado."
+   ],
+   "pegadinhas": [
+    "Prejuízo de 5% entra com sinal negativo na média.",
+    "\"X% das mulheres\" é percentual sobre as mulheres, não sobre o total.",
+    "Converta unidades antes do MDC (81,0 cm e 70,2 cm ⇒ 810 mm e 702 mm).",
+    "Na divisão de segmento, \"distância a A é o dobro da distância a B\" põe o ponto mais perto de B."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax, Contemporary Mathematics (números, porcentagem, geometria, matemática financeira)",
+     "url": "https://openstax.org/details/books/contemporary-mathematics"
+    },
+    {
+     "titulo": "Prova FGV TCE-SC 2026, Auditor Fiscal de Controle Externo (Computação), Tipo 2",
+     "url": "https://conhecimento.fgv.br/concursos/tcesc26"
+    },
+    {
+     "titulo": "Provas FGV Receita Federal 2023 (AFRFB e ATRFB), Tipo 1",
+     "url": "https://conhecimento.fgv.br/concursos/rfb22"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-11",
+    "fgv-tcesc-2026-auditor-ti-13",
+    "fgv-tcesc-2026-auditor-ti-14",
+    "fgv-tcesc-2026-auditor-ti-15",
+    "fgv-tcesc-2026-auditor-ti-16",
+    "fgv-tcesc-2026-auditor-ti-17",
+    "fgv-tcesc-2026-auditor-ti-18",
+    "fgv-tcesc-2026-auditor-ti-20",
+    "fgv-rfb-2023-auditor-fiscal-21",
+    "fgv-rfb-2023-auditor-fiscal-22",
+    "fgv-rfb-2023-auditor-fiscal-24",
+    "fgv-rfb-2023-auditor-fiscal-26",
+    "fgv-rfb-2023-analista-tributario-28",
+    "fgv-rfb-2023-analista-tributario-30",
+    "fgv-sjc-2024-analista-ti-16",
+    "fgv-sjc-2024-analista-ti-19",
+    "fgv-sjc-2024-analista-ti-20",
+    "fgv-sjc-2024-analista-ti-21",
+    "fgv-sjc-2024-analista-ti-22",
+    "fgv-sjc-2024-analista-ti-24",
+    "fgv-smfcuiaba-2024-auditor-manha-12",
+    "fgv-smfcuiaba-2024-auditor-manha-13",
+    "fgv-smfcuiaba-2024-auditor-manha-15",
+    "fgv-smfcuiaba-2024-auditor-manha-19",
+    "fgv-smfcuiaba-2024-auditor-manha-20",
+    "fgv-seplagniteroi-2024-appgg-ti-21",
+    "fgv-seplagniteroi-2024-appgg-ti-22",
+    "fgv-seplagniteroi-2024-appgg-ti-23",
+    "fgv-seplagniteroi-2024-appgg-ti-24",
+    "fgv-seplagniteroi-2024-appgg-ti-25",
+    "fgv-pbh-2023-apg-ciencia-computacao-12",
+    "fgv-pbh-2023-apg-ciencia-computacao-13",
+    "fgv-pbh-2023-apg-ciencia-computacao-14",
+    "fgv-pbh-2023-apg-ciencia-computacao-15",
+    "fgv-pbh-2023-apg-ciencia-computacao-17",
+    "fgv-pbh-2023-apg-ciencia-computacao-18",
+    "fgv-pbh-2023-apg-ciencia-computacao-19",
+    "fgv-cgmcuiaba-2024-auditor-9",
+    "fgv-cgmcuiaba-2024-auditor-11",
+    "fgv-cvm-2024-analista-ti-38",
+    "fgv-cvm-2024-analista-ti-39",
+    "fgv-mpgo-2022-analista-informatica-17",
+    "fgv-mpgo-2022-analista-informatica-18",
+    "fgv-mpgo-2022-analista-informatica-21",
+    "fgv-mpsc-2022-analista-ti-21",
+    "fgv-mpsc-2022-analista-ti-22",
+    "fgv-mpsc-2022-analista-ti-25",
+    "fgv-mpsc-2022-analista-ti-26",
+    "fgv-mpsc-2022-analista-ti-27",
+    "fgv-trt13-2022-analista-ti-11",
+    "fgv-trt13-2022-analista-ti-12",
+    "fgv-trt13-2022-analista-ti-13",
+    "fgv-trt13-2022-analista-ti-15",
+    "fgv-trt13-2022-analista-ti-16",
+    "fgv-trt13-2022-analista-ti-17",
+    "fgv-trt13-2022-analista-ti-18",
+    "fgv-trt13-2022-analista-ti-19",
+    "fgv-trt16-2022-analista-ti-12",
+    "fgv-trt16-2022-analista-ti-14",
+    "fgv-trt16-2022-analista-ti-16",
+    "fgv-trt16-2022-analista-ti-17",
+    "fgv-trt16-2022-analista-ti-18",
+    "fgv-trt16-2022-analista-ti-19",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-15",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-16",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-19",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-20"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 67,
+    "percentualMateria": 0.38
+   }
+  },
+  {
+   "id": "probabilidade",
+   "status": "rascunho",
+   "resumo": "A FGV cobra probabilidade de forma aplicada: probabilidade total com tabelas, complementar, independência, binomial, esperança (jogo honesto) e leitura de função de probabilidade. Quase tudo se resolve com P(A) = Σ P(A | Bi)·P(Bi) ou com 1 − P(complementar).",
+   "conteudo": "## Conceitos\n\n- **Clássica**: P = casos favoráveis / casos possíveis (equiprováveis).\n- **Complementar**: P(pelo menos um) = 1 − P(nenhum).\n- **Independência**: P(A ∩ B) = P(A)·P(B). **União**: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).\n- **Condicional**: P(A | B) = P(A ∩ B)/P(B). **Probabilidade total**: P(A) = Σ P(A | Bi)·P(Bi). **Bayes**: P(Bi | A) = P(A | Bi)·P(Bi)/P(A).\n- **Variável aleatória discreta**: função de probabilidade p(x), Σ p(x) = 1; E(X) = Σ x·p(x); Var(X) = E(X²) − [E(X)]².\n- **Jogo honesto**: esperança de ganho zero ⇒ P(ganhar)·prêmio = P(perder)·perda.\n- **Binomial(n, p)**: n ensaios independentes (com reposição); P(X = k) = C(n,k)·pᵏ·(1 − p)ⁿ⁻ᵏ; média np, variância np(1 − p).\n- **Hipergeométrica**: sem reposição (ver análise combinatória).\n- **Normal**: simétrica em torno de μ; padronização Z = (X − μ)/σ; P(−1,96 < Z < 1,96) = 0,95.",
+   "pontosCobrados": [
+    "**RFB 2023 AFRFB, q. 19** (D): probabilidade total em tabela de renda × saídas: 0,59.",
+    "**RFB 2023 AFRFB, q. 25** (E): goleiro presente/ausente: 0,6·0,7 + 0,4·0,25 = 0,52.",
+    "**RFB 2023 AFRFB, q. 29** (D): Binomial(4; 0,5), P(X > 1) = 1 − 5/16 = 0,6875.",
+    "**RFB 2023 AFRFB, q. 28** (B): hipergeométrica, 0,5.",
+    "**RFB 2023 ATRFB, q. 26** (C): jogo honesto com dois dados: (1/4)·X = (3/4)·10 ⇒ X = 30.",
+    "**RFB 2023 ATRFB, q. 27** (D): pelo menos um dia sem chuva: 1 − 0,3·0,4 = 0,88.",
+    "**RFB 2023 ATRFB, q. 29** (B): probabilidade total em tabela de livros: 0,41.",
+    "**RFB 2023 ATRFB, q. 33** (B): P(X > 2) = p(3) = 0,2."
+   ],
+   "pegadinhas": [
+    "\"Maior que 2\" não inclui o 2; \"mais de uma\" = 2 ou mais.",
+    "\"Com reposição\" ⇒ binomial; \"sem reposição\" ⇒ hipergeométrica.",
+    "Ler o enunciado para saber qual evento é pedido: em \"ir à praia sem pegar chuva\" no fim de semana, a FGV considerou \"ao menos um dia sem chuva\" (0,88), não \"dois dias sem chuva\" (0,42, ausente das opções).",
+    "Em tabelas, as linhas somam 1 dentro de cada subpopulação; o peso de cada linha vem da coluna de percentual."
+   ],
+   "fontes": [
+    {
+     "titulo": "NIST/SEMATECH e-Handbook, 1.3.6.6.18 Binomial Distribution",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366i.htm"
+    },
+    {
+     "titulo": "NIST/SEMATECH e-Handbook, 1.3.6.6.1 Normal Distribution",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm"
+    },
+    {
+     "titulo": "OpenStax, Introductory Statistics 2e (caps. 3–6)",
+     "url": "https://openstax.org/details/books/introductory-statistics-2e"
+    },
+    {
+     "titulo": "Provas FGV Receita Federal 2023 (AFRFB e ATRFB), Tipo 1",
+     "url": "https://conhecimento.fgv.br/concursos/rfb22"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-rfb-2023-auditor-fiscal-19",
+    "fgv-rfb-2023-auditor-fiscal-20",
+    "fgv-rfb-2023-auditor-fiscal-25",
+    "fgv-rfb-2023-auditor-fiscal-28",
+    "fgv-rfb-2023-auditor-fiscal-29",
+    "fgv-rfb-2023-auditor-fiscal-30",
+    "fgv-rfb-2023-analista-tributario-26",
+    "fgv-rfb-2023-analista-tributario-27",
+    "fgv-rfb-2023-analista-tributario-29",
+    "fgv-rfb-2023-analista-tributario-33",
+    "fgv-sjc-2024-analista-ti-23",
+    "fgv-smfcuiaba-2024-auditor-manha-14",
+    "fgv-smfcuiaba-2024-auditor-manha-17",
+    "fgv-seplagniteroi-2024-appgg-ti-24",
+    "fgv-cgmcuiaba-2024-auditor-10",
+    "fgv-cvm-2024-analista-ti-37",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-48",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-49",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-50",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-51",
+    "fgv-mpgo-2022-analista-informatica-25",
+    "fgv-mpsc-2022-analista-ti-23",
+    "fgv-tcepe-2025-auditor-ti-8",
+    "fgv-tcepe-2025-analista-ti-8",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-7",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-8",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-17"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 27,
+    "percentualMateria": 0.15
+   }
+  },
+  {
+   "id": "raciocinio-logico",
+   "status": "rascunho",
+   "resumo": "Na FGV, \"Raciocínio Lógico\" costuma vir como **problemas de raciocínio** (verdades e mentiras, quebra-cabeças numéricos, calendário, ordenação), mais do que como cálculo formal de proposições. A técnica é sempre a mesma: testar hipóteses e eliminar as que levam a contradição.",
+   "conteudo": "## Conceitos\n\n- **Proposição**: frase declarativa com valor V ou F. Conectivos: negação (¬p), conjunção (p ∧ q), disjunção (p ∨ q), disjunção exclusiva, condicional (p → q, só falsa com V → F) e bicondicional (p ↔ q).\n- **Equivalências mais cobradas**: p → q ≡ ¬q → ¬p (contrapositiva) ≡ ¬p ∨ q. De Morgan: ¬(p ∧ q) ≡ ¬p ∨ ¬q; ¬(p ∨ q) ≡ ¬p ∧ ¬q. Negação da condicional: ¬(p → q) ≡ p ∧ ¬q.\n- **Quantificadores**: a negação de \"todo A é B\" é \"algum A não é B\"; a de \"nenhum A é B\" é \"algum A é B\".\n- **\"Apenas uma afirmação é verdadeira\"**: suponha cada uma verdadeira e as demais falsas; descarte as suposições contraditórias. Procure primeiro afirmações que **implicam** outras (se a 1ª implica a 3ª, a 1ª não pode ser a única verdadeira).\n- **Calendário**: um mês de 31 dias = 4 semanas + 3 dias; os três dias da semana que aparecem 5 vezes são os dos dias 1, 2 e 3 (e 29, 30, 31). Dias que distam múltiplos de 7 caem no mesmo dia da semana.\n- **Ordenação por trocas de vizinhos**: o número mínimo de trocas adjacentes para ordenar uma sequência é o **número de inversões** (pares fora de ordem).\n- **Quebra-cabeças de soma** (círculos, quadrados mágicos, criptoaritmética): monte equações por coluna/região, começando pelo que tem menos incógnitas; use o \"vai-um\" na adição.",
+   "pontosCobrados": [
+    "**TCE-SC 2026, q. 12** (A): três afirmações, só uma verdadeira; a 1ª implica a 3ª, então a 2ª é a única verdadeira ⇒ Catarina comprou a bolsa.",
+    "**TCE-SC 2026, q. 14** (C): maio com 5 quartas e 4 quintas ⇒ 29, 30, 31 = seg, ter, qua ⇒ dia 15 = segunda.",
+    "**TCE-SC 2026, q. 19** (B): menor número de \"pulos\" para ordenar 6 3 5 1 4 2 = 11 inversões.",
+    "**TCE-SC 2026, q. 11** (D) e **q. 13** (E): quebra-cabeças numéricos (cinco círculos com soma 20; criptoaritmética ABA + DCCD = 2026).",
+    "Não há, nas provas importadas, questão de tabela-verdade ou equivalência formal; elas são comuns em outras provas FGV (a confirmar para o BACEN)."
+   ],
+   "pegadinhas": [
+    "\"Apenas uma é verdadeira\" ≠ \"apenas uma é falsa\": releia o comando.",
+    "Negar \"Laura comprou a bolsa\" não diz o que Laura comprou: diz só que não foi a bolsa.",
+    "Condicional com antecedente falso é verdadeira.",
+    "Em criptoaritmética, letras diferentes ⇒ algarismos diferentes: use isso para descartar casos (ex.: C = A)."
+   ],
+   "fontes": [
+    {
+     "titulo": "OpenStax, Contemporary Mathematics (cap. 2, Logic)",
+     "url": "https://openstax.org/details/books/contemporary-mathematics"
+    },
+    {
+     "titulo": "Prova FGV TCE-SC 2026, Auditor Fiscal de Controle Externo (Computação), Tipo 2",
+     "url": "https://conhecimento.fgv.br/concursos/tcesc26"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcesc-2026-auditor-ti-11",
+    "fgv-tcesc-2026-auditor-ti-12",
+    "fgv-tcesc-2026-auditor-ti-13",
+    "fgv-tcesc-2026-auditor-ti-14",
+    "fgv-tcesc-2026-auditor-ti-19",
+    "fgv-sjc-2024-analista-ti-18",
+    "fgv-smfcuiaba-2024-auditor-manha-16",
+    "fgv-pbh-2023-apg-ciencia-computacao-11",
+    "fgv-pbh-2023-apg-ciencia-computacao-16",
+    "fgv-cvm-2024-analista-ti-36",
+    "fgv-cvm-2024-analista-ti-40",
+    "fgv-mpgo-2022-analista-informatica-16",
+    "fgv-mpgo-2022-analista-informatica-17",
+    "fgv-mpgo-2022-analista-informatica-20",
+    "fgv-mpgo-2022-analista-informatica-23",
+    "fgv-mpgo-2022-analista-informatica-24",
+    "fgv-mpgo-2022-analista-informatica-35",
+    "fgv-trt13-2022-analista-ti-13",
+    "fgv-trt13-2022-analista-ti-14",
+    "fgv-trt13-2022-analista-ti-20",
+    "fgv-trt16-2022-analista-ti-11",
+    "fgv-trt16-2022-analista-ti-13",
+    "fgv-trt16-2022-analista-ti-18",
+    "fgv-trt16-2022-analista-ti-19",
+    "fgv-trt16-2022-analista-ti-20"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 25,
+    "percentualMateria": 0.14
+   }
+  }
+ ]
+}

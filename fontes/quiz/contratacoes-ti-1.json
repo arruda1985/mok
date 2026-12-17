@@ -1,0 +1,64 @@
+{
+  "fgv-tcego-2024-analista-ti-97": [
+    {"p": "Na análise de amostras e certificações de licitantes, a comissão deve usar qual critério?", "o": ["Apenas as exigências previstas no edital", "Normas internacionais não citadas no edital", "Superioridade tecnológica da proposta"], "porque": "Vinculação ao edital e julgamento objetivo: nem mais nem menos do que o edital exige."}
+  ],
+  "fgv-tcego-2024-analista-ti-98": [
+    {"p": "Qual a primeira providência da Administração quando o fornecedor descumpre o SLA?", "o": ["Notificar formalmente o fornecedor para correção", "Rescindir o contrato sem aviso", "Aguardar a renovação contratual", "Reduzir pagamento independentemente do contrato"], "porque": "Notificação formal garante contraditório antes de sanções; glosas seguem o contrato."}
+  ],
+  "fgv-tcego-2024-analista-ti-99": [
+    {"p": "Produto entregue fora da especificação, com SLA e condições de aceite no contrato: o que fazer?", "o": ["Exigir correção sem custo adicional", "Aceitar o produto pelo esforço da contratada", "Rescindir de imediato com pena máxima", "Fazer aditivo unilateral premiando a contratada"], "porque": "Não se aceita nem se perdoa: a contratada corrige às suas custas, conforme contrato."}
+  ],
+  "fgv-tcego-2024-analista-ti-100": [
+    {"p": "Quem aplica sanções à contratada quando o fiscal constata irregularidades?", "o": ["A autoridade competente", "O próprio fiscal do contrato", "O preposto da contratada"], "porque": "Fiscal acompanha, registra e comunica; a autoridade competente decide as sanções."},
+    {"p": "Quem representa a contratada perante a Administração na execução do contrato?", "o": ["O preposto", "O fiscal do contrato", "O gestor do contrato"], "porque": "Fiscal representa a Administração; preposto representa a contratada."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-39": [
+    {"p": "Pela IN SGD 94/2022, o Estudo Técnico Preliminar pertence a qual fase da contratação de TIC?", "o": ["Planejamento da contratação", "Seleção do fornecedor", "Gestão do contrato"], "porque": "O ETP define necessidades de negócio e tecnológicas logo no planejamento."},
+    {"p": "Como a IN SGD 94/2022 trata o pagamento por reembolso de salários da contratada?", "o": ["É vedado; paga-se por resultado", "É a forma preferencial", "É permitido em serviços contínuos"], "porque": "Remuneração vinculada a resultados, nunca mero reembolso de salários."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-31": [
+    {"p": "Quais são as três fases da contratação de TIC na IN SGD 94/2022?", "o": ["Planejamento, seleção do fornecedor e gestão do contrato", "Planejamento, audiência pública e execução", "Licitação, homologação e pagamento"], "porque": "Três fases, com a contratação alinhada ao PDTIC; audiência pública não é obrigatória."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-32": [
+    {"p": "Qual documento caracteriza a necessidade, aponta a melhor solução e embasa o Termo de Referência?", "o": ["Estudo Técnico Preliminar (ETP)", "PDTIC", "Mapa de Riscos", "Plano de Necessidades de TIC"], "porque": "ETP é o primeiro documento do planejamento; o TR é construído a partir dele."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-33": [
+    {"p": "Contratações de nuvem no SISP devem observar normas de segurança de qual órgão?", "o": ["GSI/PR", "Anatel", "CGI.br"], "porque": "Segurança da informação no governo federal segue normas do GSI/PR; não há restrição a fornecedor nacional."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-34": [
+    {"p": "Na contratação de TIC, o fiscal indicado pela área de TIC é o:", "o": ["Fiscal técnico", "Fiscal requisitante", "Preposto"], "porque": "Técnico = área de TIC; requisitante = área de negócio; preposto = contratada."},
+    {"p": "O gestor do contrato de TIC precisa ser servidor da área de TI?", "o": ["Não, não é obrigatório", "Sim, sempre", "Só em contratos de nuvem"], "porque": "A norma não exige que o gestor do contrato seja da área de TI."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-78": [
+    {"p": "Pela Lei 14.133/2021, qual sanção impede licitar e contratar com todos os entes federativos?", "o": ["Declaração de inidoneidade", "Impedimento de licitar e contratar", "Multa", "Advertência"], "porque": "Inidoneidade: todos os entes, 3 a 6 anos; impedimento: só o ente sancionador, até 3 anos."},
+    {"p": "A suspensão temporária de licitar existe na Lei 14.133/2021?", "o": ["Não, era sanção da Lei 8.666/93", "Sim, por até 2 anos", "Sim, só para obras"], "porque": "A Lei 14.133 traz advertência, multa, impedimento e inidoneidade."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-39": [
+    {"p": "Edital de TI pode indicar pessoas para compor o quadro da contratada?", "o": ["Não, é vedado", "Sim, se forem certificadas", "Sim, com justificativa técnica"], "porque": "Vedado interferir no pessoal da contratada: indicar pessoas, fixar salários ou exigir certificados prévios."}
+  ],
+  "fgv-tcepe-2025-analista-ti-46": [
+    {"p": "Quem responde pelo risco de designar um fiscal de contrato sem capacitação?", "o": ["A autoridade que fez a designação", "Apenas o fiscal designado", "A empresa contratada"], "porque": "Para o TCU, quem designa servidor não capacitado assume o risco."},
+    {"p": "A quantidade estimada de serviços numa licitação de TI precisa ser justificada?", "o": ["Sim, pois define o porte das licitantes", "Não, é escolha livre do órgão", "Só se passar do valor global"], "porque": "Estimativa de volume motivada evita restringir ou distorcer a competição."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-48": [
+    {"p": "O que torna válida a remuneração por UST em contrato de TI?", "o": ["Catálogo e critérios objetivos ligados a entregas", "Pagamento fixo por horas disponíveis", "Ficar dentro do valor estimado"], "porque": "UST não é vedada; exige métrica objetiva e vínculo entre demanda, aceite e pagamento."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-52": [
+    {"p": "Qual métrica mede o tamanho funcional percebido pelo usuário, independente da linguagem?", "o": ["Pontos de Função", "Unidade de Serviço Técnico (UST)", "Posto de trabalho"], "porque": "PF mede funcionalidade; UST usa catálogo de serviços; posto remunera equipe com níveis de serviço."},
+    {"p": "Contrato com catálogo de serviços classificados por complexidade e esforço usa qual modelo?", "o": ["UST", "Pontos de Função", "Posto de trabalho"], "porque": "UST = catálogo de serviços com complexidade/esforço definidos."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-56": [
+    {"p": "Serviço de TI com padrões definidos por especificações usuais de mercado deve ser licitado por qual modalidade?", "o": ["Pregão", "Concorrência", "Diálogo competitivo"], "porque": "Serviço comum vai para pregão, Lei 14.133/2021."},
+    {"p": "Quais critérios de julgamento o pregão admite na Lei 14.133/2021?", "o": ["Menor preço ou maior desconto", "Somente menor preço", "Técnica e preço"], "porque": "Pregão: menor preço OU maior desconto, não apenas menor preço."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-57": [
+    {"p": "Pela IN SGD/ME 1/2019, pode-se contratar mais de uma solução de TIC em um único contrato?", "o": ["Não, é vedado", "Sim, se houver economia", "Sim, via diálogo competitivo"], "porque": "Cada solução de TIC distinta deve ter sua própria contratação."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-58": [
+    {"p": "Pela IN 1/2019, quem atualiza o Mapa de Riscos na fase de seleção do fornecedor?", "o": ["Integrante Administrativo, apoiado pelos demais", "Tribunal de Contas", "Secretário do órgão"], "porque": "Na seleção, o Integrante Administrativo, com Técnico e Requisitante, atualiza o mapa."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-59": [
+    {"p": "Pela Lei 8.666/93, quem representa o contratado no local da obra ou serviço?", "o": ["Preposto aceito pela Administração", "Fiscal do contrato", "Gestor do contrato"], "porque": "Art. 68: o contratado mantém preposto aceito pela Administração."},
+    {"p": "Na Lei 8.666/93, quem paga a correção de vícios decorrentes de materiais empregados?", "o": ["O contratado, às suas expensas", "A Administração, com revisão de valores", "Dividido entre as partes"], "porque": "Art. 69: o contratado corrige vícios às próprias custas."}
+  ]
+}

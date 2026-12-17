@@ -1,0 +1,728 @@
+[
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-41",
+  "topico": "babok",
+  "regra": "BACCM: Valor inclui intangíveis; Solução = forma de satisfazer necessidades; Necessidade = problema ou oportunidade. Desconfie de \"apenas monetário\".",
+  "certa": "II e III reproduzem as definições do BABOK para Solução e Necessidade. A I é falsa: Valor pode ser tangível ou intangível (satisfação, moral).",
+  "erradas": {
+   "A": "A I é falsa: o Valor no BACCM não é só monetário.",
+   "B": "Omite a II, que também está correta.",
+   "C": "Inclui a I (valor só monetário), que é falsa.",
+   "E": "Inclui a I, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-42",
+  "topico": "bpm-automacao",
+  "regra": "Processo que entrega valor direto ao cliente externo = primário/finalístico (aqui chamado operacional); suporte apoia; gestão coordena.",
+  "certa": "Processos que executam as atividades principais e entregam produto/serviço ao cliente final, visíveis a ele, são os processos operacionais (primários/finalísticos).",
+  "erradas": {
+   "B": "Processo de suporte apoia os primários e não entrega valor direto ao cliente externo.",
+   "C": "Processo de gestão mede, monitora e controla; não entrega o produto ao cliente.",
+   "D": "Processo estratégico define rumos; não é a entrega direta de valor.",
+   "E": "Melhoria contínua é abordagem de gestão, não categoria de processo que entrega valor."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-43",
+  "topico": "analise-estrategica",
+  "regra": "7 perguntas (What, Why, Who, When, Where, How, How much) = 5W2H.",
+  "certa": "O 5W2H responde a cinco perguntas com W (o quê, por quê, quem, quando, onde) e duas com H (como, quanto), formando um plano de ação simples.",
+  "erradas": {
+   "A": "SWOT analisa forças, fraquezas, oportunidades e ameaças.",
+   "B": "Matriz GUT prioriza por Gravidade, Urgência e Tendência.",
+   "C": "Ishikawa organiza causas de um efeito (espinha de peixe).",
+   "E": "PDCA é ciclo de melhoria: planejar, executar, verificar e agir."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-44",
+  "topico": "bpm-automacao",
+  "regra": "AS-IS = processo atual e seus problemas; TO-BE = processo futuro, construído a partir do AS-IS e com stakeholders.",
+  "certa": "I e III são verdadeiras. II é falsa (TO-BE parte do estado atual e não se limita a tecnologia) e IV é falsa (stakeholders são essenciais). Logo V – F – V – F.",
+  "erradas": {
+   "A": "Marca a III como falsa e a IV como verdadeira; é o inverso.",
+   "C": "Marca a I como falsa e a II como verdadeira; é o inverso.",
+   "D": "Inverte todas as afirmativas.",
+   "E": "I e III são verdadeiras e a IV é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-45",
+  "topico": "bpm-automacao",
+  "regra": "Integrar fornecedores, produção e distribuição, da matéria-prima ao consumidor = SCM (gestão da cadeia de suprimentos).",
+  "certa": "A pista é \"visão completa da cadeia de suprimentos, desde a aquisição de matérias-primas até a entrega ao consumidor\", que é o escopo do Supply Chain Management.",
+  "erradas": {
+   "A": "BPR é redesenho radical de processos, não solução de integração da cadeia de suprimentos.",
+   "B": "ERP integra processos internos; o foco da questão é a cadeia externa com fornecedores e distribuidores.",
+   "C": "CRM gerencia o relacionamento com clientes, não fornecedores e produção.",
+   "D": "EAI é técnica de integração entre aplicações, não a solução de gestão da cadeia."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-46",
+  "topico": "babok",
+  "regra": "BABOK: \"Planejar engajamento de stakeholders\" é tarefa de Planejamento e Monitoramento da Análise de Negócios.",
+  "certa": "A área Planejamento e Monitoramento da Análise de Negócios inclui as tarefas de planejar a abordagem, o engajamento de stakeholders, a governança e a gestão da informação.",
+  "erradas": {
+   "B": "Análise de Requisitos e Definição de Design especifica e modela requisitos.",
+   "C": "Elicitação e Colaboração prepara, conduz e confirma a elicitação, além de gerir a colaboração (não planeja o engajamento).",
+   "D": "Gerenciamento do Ciclo de Vida trata de rastrear, manter, priorizar e aprovar requisitos.",
+   "E": "Análise de Estratégia define estado atual, futuro, riscos e estratégia de mudança."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-47",
+  "topico": "babok",
+  "regra": "Elicitação e Colaboração (BABOK v3): preparar, conduzir, confirmar resultados, comunicar informação e gerenciar colaboração.",
+  "certa": "As três descrevem corretamente tarefas da área: preparação para elicitação, confirmar os resultados da elicitação e comunicar a informação de análise de negócios.",
+  "erradas": {
+   "A": "Omite II e III, que também estão corretas.",
+   "B": "Omite I e II, que também estão corretas.",
+   "C": "Omite a III, que também é tarefa da área.",
+   "D": "Omite a I, que também está correta."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-48",
+  "topico": "requisitos",
+  "regra": "Elicitação usa várias técnicas (inclui observação); histórias cobrem também restrições; MVP testa hipóteses com o essencial.",
+  "certa": "Só a III está correta: o MVP valida relevância e viabilidade em mercados incertos com as funcionalidades essenciais para testar hipóteses.",
+  "erradas": {
+   "A": "A I é falsa: elicitação inclui observação, etnografia e outras técnicas, não só entrevistas e questionários.",
+   "C": "I e II são falsas; a II erra ao dizer que histórias tratam \"exclusivamente\" de requisitos funcionais detalhados.",
+   "D": "A II é falsa: histórias são breves e podem incluir restrições e aspectos não funcionais.",
+   "E": "I e II são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-49",
+  "topico": "requisitos",
+  "regra": "Gerar muitas ideias sem críticas imediatas = brainstorming.",
+  "certa": "A pista \"todas as sugestões são bem-vindas, sem críticas imediatas\" e \"amplo leque de ideias\" define o brainstorming.",
+  "erradas": {
+   "A": "Entrevista é conversa dirigida com um stakeholder, não geração livre de ideias em grupo.",
+   "B": "Grupo focal coleta opiniões e percepções sobre um tema, não geração criativa sem críticas.",
+   "C": "Observação acompanha o trabalho real do usuário; não gera ideias.",
+   "E": "Workshop de requisitos é sessão estruturada para definir requisitos, não a técnica de ideias sem crítica."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-50",
+  "topico": "requisitos",
+  "regra": "Validação de requisitos: revisão, prototipação e casos de teste se complementam; desconfie de \"exclusivamente\", \"independentes\", \"substitui\".",
+  "certa": "Prototipação e revisão de requisitos se complementam e dão base sólida para criar casos de teste eficazes.",
+  "erradas": {
+   "A": "Ajustes nos requisitos afetam protótipos; e a prototipação não precisa vir só depois da revisão.",
+   "C": "As técnicas se influenciam: casos de teste e protótipos revelam problemas que alimentam a revisão.",
+   "D": "Revisão também se relaciona com prototipação; uma alimenta a outra.",
+   "E": "Casos de teste sozinhos não substituem prototipação e revisão."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-52",
+  "topico": "visualizacao-dados",
+  "regra": "Dispersão = multivariado; mapa de calor = espacial; linha = série temporal; pizza = categórico.",
+  "certa": "Matriz de dispersão mostra relações entre várias variáveis (2); mapa de calor representa dados espaciais (3); gráfico de linha mostra séries temporais (1); pizza mostra proporções de categorias (4).",
+  "erradas": {
+   "A": "Linha é para séries temporais, não matriz de dispersão.",
+   "B": "Mapa de calor não é para séries temporais nem linha para categorias.",
+   "D": "Matriz de dispersão é para multivariados, não para dados espaciais.",
+   "E": "Pizza é para categóricos, não para dados multivariados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-54",
+  "topico": "bpm-automacao",
+  "regra": "BPM e RPA se complementam: BPM = processo ponta a ponta; RPA = robô para tarefas repetitivas sem julgamento.",
+  "certa": "II e III estão corretas: o RPA pode ser componente de uma estratégia de BPM, automatizando tarefas discretas, enquanto o BPM trata o processo de ponta a ponta.",
+  "erradas": {
+   "A": "A I é falsa: BPM e RPA não são mutuamente exclusivos.",
+   "B": "Omite a III, que também está correta.",
+   "C": "Omite a II, que também está correta.",
+   "E": "Inclui a I, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-stn-2024-auditor-ti-transformacao-digital-55",
+  "topico": "bpm-automacao",
+  "regra": "No-code/low-code: low-code ainda exige algum conhecimento técnico; exige entender o negócio; desconfie de \"dependem unicamente\".",
+  "certa": "I, II e IV estão corretas. A III é falsa: escalabilidade e segurança não dependem unicamente da nuvem do fornecedor; há configurações e otimizações conforme o contexto.",
+  "erradas": {
+   "A": "Omite a II, que também está correta.",
+   "B": "Inclui a III, que é falsa, e omite I e IV.",
+   "D": "Inclui a III, que é falsa.",
+   "E": "Inclui a III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-88",
+  "topico": "bpm-automacao",
+  "regra": "BPMN: caminhos simultâneos sem condição = gateway paralelo (+); um caminho por condição = exclusivo (X); um ou mais = inclusivo (O).",
+  "certa": "Para dividir o fluxo em dois caminhos executados ao mesmo tempo, sem avaliar condições, usa-se o gateway paralelo (+).",
+  "erradas": {
+   "A": "Exclusivo escolhe apenas um caminho com base em condição.",
+   "C": "Inclusivo ativa um ou mais caminhos conforme condições avaliadas.",
+   "D": "Baseado em eventos escolhe o caminho pelo primeiro evento que ocorrer.",
+   "E": "Evento de tempo intermediário apenas faz o fluxo aguardar um prazo; não divide o fluxo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesc-2026-auditor-ti-90",
+  "topico": "visualizacao-dados",
+  "regra": "Extrair, transformar e combinar dados de várias fontes com atualização automática no Excel = Power Query.",
+  "certa": "O Power Query conecta-se às 12 planilhas, transforma e consolida os dados, e basta atualizar a consulta para refletir mudanças nas fontes.",
+  "erradas": {
+   "A": "Atalhos só abrem arquivos; não consolidam dados.",
+   "B": "Colar valores copia dados estáticos e não atualiza automaticamente.",
+   "D": "Macro de formatação de cabeçalho não extrai nem consolida dados.",
+   "E": "Gráfico de pizza é visualização, não extração e transformação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-33",
+  "topico": "analise-estrategica",
+  "regra": "Forças, fraquezas (internas), oportunidades e ameaças (externas) = análise SWOT.",
+  "certa": "A análise SWOT identifica forças e fraquezas internas e oportunidades e ameaças externas.",
+  "erradas": {
+   "A": "Brainstorming gera ideias, sem a estrutura forças/fraquezas/oportunidades/ameaças.",
+   "B": "Decomposição divide entregas em partes menores (ex.: EAP).",
+   "C": "Prototipagem cria modelos para validar requisitos.",
+   "E": "Causa e efeito (Ishikawa) busca causas de um problema."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-63",
+  "topico": "bpm-automacao",
+  "regra": "BPM CBOK, benefícios por parte interessada: melhoria de planejamento e projeções beneficia a gerência.",
+  "certa": "No BPM CBOK, a melhoria do planejamento e das projeções aparece entre os benefícios para a gerência, que usa essas informações para decidir e prever.",
+  "erradas": {
+   "A": "Para a organização, os benefícios citados são outros (ex.: alinhamento, agilidade, controle de custos).",
+   "B": "Ao cliente, o benefício é melhor atendimento e cumprimento de expectativas.",
+   "D": "Ao ator do processo, o benefício é clareza de papéis e responsabilidades.",
+   "E": "\"Colaborador\" não é a parte associada a planejamento e projeções."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-64",
+  "topico": "bpm-automacao",
+  "regra": "AS-IS = retrato da situação atual; TO-BE = redesenho/futuro.",
+  "certa": "O mapeamento AS-IS documenta como o processo funciona hoje, servindo de base para análise.",
+  "erradas": {
+   "B": "Definir indicadores para aperfeiçoamento é parte da análise/melhoria, não do AS-IS em si.",
+   "C": "\"Implementar modelagem técnica\" não descreve o objetivo do AS-IS.",
+   "D": "Colocar o modelo em prática é implementação, posterior ao TO-BE.",
+   "E": "Redesenhar o processo é o TO-BE."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-65",
+  "topico": "bpm-automacao",
+  "regra": "BPMN: notação para modelar processos, compreensível por todos; um único diagrama já pode expressar o processo.",
+  "certa": "I e II estão corretas: o BPMN fornece elementos para modelar processos e foi feito para ser entendido por analistas, técnicos e usuários.",
+  "erradas": {
+   "A": "Omite a II, que também está correta.",
+   "B": "Omite a I, que também está correta.",
+   "C": "A III é falsa: não é obrigatório usar vários diagramas para expressar o processo.",
+   "E": "Inclui a III, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-66",
+  "topico": "bpm-automacao",
+  "regra": "RPA = robô de software que executa tarefas humanas repetitivas de rotina, pela interface, sem integração customizada.",
+  "certa": "O RPA imita a ação humana na interface para executar tarefas de rotina, repetitivas e baseadas em regras.",
+  "erradas": {
+   "A": "RPA tem alta precisão, pois executa sempre as mesmas regras sem erro humano.",
+   "C": "Não se limita a cálculos; faz qualquer tarefa repetitiva baseada em regras.",
+   "D": "RPA interage pela interface existente, sem precisar customizar os sistemas.",
+   "E": "Soluções de RPA usam uma control room para orquestrar e monitorar robôs."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-67",
+  "topico": "bpm-automacao",
+  "regra": "Processos que apoiam os demais setores (TI, manutenção, licenças) = processos de suporte.",
+  "certa": "A TI presta apoio a todos os setores (internet, licenças, manutenção), sem entregar o produto final ao cliente; logo, são processos de suporte.",
+  "erradas": {
+   "A": "Gerenciais medem, monitoram e controlam o negócio, o que não é o caso.",
+   "B": "\"Organizacionais\" não é a classificação adequada a atividades de apoio.",
+   "D": "Processos de negócio/primários entregam valor ao cliente (projetos de engenharia).",
+   "E": "Finalísticos são os ligados à atividade-fim, aqui os projetos de engenharia."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-68",
+  "topico": "bpm-automacao",
+  "regra": "AS-IS vem antes (estado atual); TO-BE vem depois (melhorias).",
+  "certa": "Só a III está correta: o AS-IS é feito antes do TO-BE. I e II trocam os conceitos.",
+  "erradas": {
+   "A": "A I é falsa: quem incorpora melhorias é o TO-BE.",
+   "B": "A II é falsa: quem retrata o estado atual é o AS-IS.",
+   "D": "Inclui a I, que troca AS-IS por TO-BE.",
+   "E": "Inclui a II, que troca TO-BE por AS-IS."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-manha-69",
+  "topico": "bpm-automacao",
+  "regra": "Transmitir história, valores e exemplos a novos colaboradores = desenvolver cultura organizacional (fator crítico do BPM).",
+  "certa": "Apresentar a história da empresa, a busca por melhoria e colaboradores exemplares visa disseminar valores e comportamentos, ou seja, a cultura organizacional.",
+  "erradas": {
+   "A": "Governança trata de papéis, responsabilidades e decisão sobre processos.",
+   "B": "Método refere-se às técnicas e ferramentas de BPM.",
+   "C": "TI é o suporte tecnológico, sem relação com integrar novos colaboradores.",
+   "D": "Alinhamento estratégico liga processos à estratégia, não à transmissão de valores."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sefazam-2022-analista-ti-tarde-38",
+  "topico": "visualizacao-dados",
+  "regra": "Gestalt: mesma cor, forma, tamanho ou orientação = similaridade; perto = proximidade; contorno completado = fechamento.",
+  "certa": "Elementos semelhantes em cor, forma, tamanho ou orientação são vistos como do mesmo grupo: é o princípio da similaridade.",
+  "erradas": {
+   "A": "\"Acercamento\" não é princípio da Gestalt (o correto seria cercamento/enclosure, por bordas).",
+   "B": "Proximidade agrupa por distância entre elementos, não por semelhança.",
+   "C": "Fechamento é a mente completar formas incompletas.",
+   "E": "\"Reconexão\" não é princípio da Gestalt."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-sjc-2024-analista-ti-47",
+  "topico": "bpm-automacao",
+  "regra": "Modelo de processo formal: N = NA ∪ NE ∪ NG (UNIÃO de conjuntos disjuntos), E ⊆ N × N, tipo: NG → C.",
+  "certa": "I é falsa porque usa interseção (∩); conjuntos disjuntos teriam interseção vazia, o correto é união. II e III estão corretas. Logo F – V – V.",
+  "erradas": {
+   "A": "II e III estão corretas.",
+   "B": "A II é verdadeira: arestas direcionadas entre nós, E ⊆ N × N.",
+   "D": "A I é falsa (interseção em vez de união) e a II é verdadeira.",
+   "E": "A I é falsa: o operador correto é a união."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-25",
+  "topico": "bpm-automacao",
+  "regra": "AS-IS → TO-BE → TO-RUN: documentar a transição e operar o novo processo com monitoramento e controle.",
+  "certa": "Para evitar falhas e apoiar a operação contínua, documenta-se a transição e implementa-se o TO-RUN, com monitoramento e controle de desempenho.",
+  "erradas": {
+   "A": "Igualar TO-BE ao AS-IS anula as melhorias propostas.",
+   "C": "O TO-RUN se baseia no TO-BE, não no AS-IS.",
+   "D": "Treinar no AS-IS reforça o processo que se quer mudar.",
+   "E": "Dispensar o TO-RUN deixa a implementação sem gestão contínua."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-28",
+  "topico": "bpm-automacao",
+  "regra": "Boa prática BPMN: modularizar com subprocessos e usar gateways para decisões; NÃO colocar o máximo de detalhes.",
+  "certa": "II e III estão corretas: subprocessos facilitam a leitura de processos complexos e gateways deixam as decisões claras. A I é falsa: excesso de detalhe prejudica o entendimento.",
+  "erradas": {
+   "A": "A I é falsa: detalhe máximo polui o diagrama.",
+   "B": "Inclui a I, que é falsa, e omite a II.",
+   "C": "Inclui a I, que é falsa, e omite a III.",
+   "E": "Inclui a I, que é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-33",
+  "topico": "bpm-automacao",
+  "regra": "PDCA: Plan = definir metas e métodos; Do = executar; Check = comparar resultado com meta; Act = corrigir/padronizar.",
+  "certa": "Comparar resultados com a meta é Verificação (Check); estabelecer metas é Planejamento (Plan).",
+  "erradas": {
+   "A": "Comparar com a meta não é planejamento, e estabelecer metas não é execução.",
+   "C": "Execução realiza o plano; atuação corretiva corrige desvios. Nenhuma define metas.",
+   "D": "Inverte: comparar é verificação, e metas são estabelecidas no planejamento.",
+   "E": "Comparar resultados não é planejamento; metas não são definidas na atuação corretiva."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-38",
+  "topico": "requisitos",
+  "regra": "Requisitos conflitantes: negociar entre stakeholders, analisar trade-offs e documentar a decisão.",
+  "certa": "A engenharia de requisitos resolve conflitos por negociação e análise de trade-offs, buscando equilíbrio e documentando os compromissos acordados.",
+  "erradas": {
+   "A": "Priorizar um lado sem negociação ignora o outro stakeholder.",
+   "C": "Ignorar o conflito e delegar aos desenvolvedores gera requisitos inconsistentes.",
+   "D": "Priorizar um lado sem negociação é unilateral; adiar restrições gera retrabalho.",
+   "E": "Votação majoritária não resolve tecnicamente o conflito nem considera necessidades de negócio."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-smfcuiaba-2024-auditor-ti-tarde-52",
+  "topico": "visualizacao-dados",
+  "regra": "Power BI: colabora (workspaces), tem KPIs, integra fontes (OneDrive, Azure SQL), tem serviço em nuvem e trata dados no Power Query.",
+  "certa": "O Power Query, no Power BI, permite limpar e transformar dados, tratando erros, inconsistências e valores atípicos.",
+  "erradas": {
+   "A": "Workspaces existem justamente para colaboração entre usuários.",
+   "B": "O Power BI tem visual de KPI.",
+   "D": "O Power BI integra-se com muitos serviços, como OneDrive e Azure SQL.",
+   "E": "O Power BI Service é um serviço em nuvem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-62",
+  "topico": "bpm-automacao",
+  "regra": "BPMN: decisão = gateway (losango); evento = círculo; atividade = retângulo; fluxo = seta.",
+  "certa": "Elementos de decisão (gateways) são losangos e direcionam o fluxo conforme condições.",
+  "erradas": {
+   "A": "Retângulo é atividade, e o término é evento de fim (círculo de borda grossa).",
+   "B": "Círculo é evento; início é evento de início, não decisão.",
+   "C": "Setas são fluxos de sequência, não decisões.",
+   "D": "Gateways influenciam diretamente o fluxo; agrupar é função do elemento grupo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-47",
+  "topico": "bpm-automacao",
+  "regra": "AS-IS = mapear estado atual; TO-BE = processo futuro melhorado; Design Thinking não é receita rígida em dias sequenciais.",
+  "certa": "I é verdadeira (mapeamento x padronização). II é falsa: inverte AS-IS e TO-BE. III é falsa: Design Thinking é iterativo e flexível. Logo V – F – F.",
+  "erradas": {
+   "A": "A I é verdadeira e a II inverte AS-IS e TO-BE.",
+   "C": "A I é verdadeira e a III é falsa.",
+   "D": "II e III são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-41",
+  "topico": "requisitos",
+  "regra": "Statechart (diagrama de estados) = modela comportamento (estados e transições).",
+  "certa": "O statechart descreve como o sistema muda de estado em resposta a eventos, isto é, a perspectiva comportamental.",
+  "erradas": {
+   "A": "Perspectiva financeira não é perspectiva de modelagem de requisitos.",
+   "B": "Perspectiva estrutural usa diagramas como o de classes, não statecharts.",
+   "C": "Ergonomia não é perspectiva de modelagem de sistema."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-20",
+  "topico": "requisitos",
+  "regra": "Card sorting = usuários agrupam cartões; gera informação bem estruturada para organizar conteúdo (arquitetura da informação).",
+  "certa": "No card sorting os usuários classificam e agrupam cartões, o que fornece informações bem estruturadas sobre como eles organizam o conteúdo.",
+  "erradas": {
+   "A": "É técnica barata e rápida.",
+   "B": "Produz dados qualitativos e quantitativos, não exclusivamente quantitativos.",
+   "C": "Não serve para definir arquiteturas complexas de sistemas ou interoperabilidade.",
+   "E": "Pode ser feito de forma remota/online."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-67",
+  "topico": "analise-estrategica",
+  "regra": "Sistema de planejamento e gestão estratégica que alinha atividades à visão e estratégia e mede desempenho = Balanced Scorecard.",
+  "certa": "O BSC é um sistema de gestão estratégica que traduz a visão e a estratégia em objetivos e indicadores, alinhando as atividades do negócio.",
+  "erradas": {
+   "A": "RACI define responsabilidades (responsável, aprovador, consultado, informado).",
+   "B": "SWOT analisa ambiente interno e externo; não é sistema de gestão do desempenho.",
+   "C": "Val IT trata de valor dos investimentos em TI, não é esse sistema de gestão estratégica.",
+   "D": "Gap analysis compara estado atual e desejado; não é sistema de gestão estratégica."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-7",
+  "topico": "visualizacao-dados",
+  "regra": "Inserir relatórios/dashboards do Power BI em site ou aplicação = Embedded Analytics (Power BI Embedded).",
+  "certa": "Para colocar os dashboards dentro do portal web, usa-se a análise integrada (Embedded Analytics), que incorpora relatórios em páginas e aplicações.",
+  "erradas": {
+   "A": "Modelo semântico é a camada de dados do relatório, não serve para publicar em página web.",
+   "B": "Relatório paginado é formato para impressão/exportação, não incorporação.",
+   "C": "Conexão Web é para importar dados de uma URL, não para publicar dashboards.",
+   "E": "Smart Narrative gera textos explicativos sobre os visuais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-54",
+  "topico": "requisitos",
+  "regra": "\"Em tempo real\" é restrição de desempenho = requisito não funcional; requisito funcional descreve o que o sistema faz.",
+  "certa": "Exibir o saldo em tempo real é restrição de desempenho sobre uma função já existente, portanto requisito não funcional.",
+  "erradas": {
+   "A": "A função saldo já existe; o novo é a restrição de tempo, que é não funcional.",
+   "C": "Entrevista é técnica de elicitação, não de prototipação.",
+   "D": "Brainstorming é técnica válida de elicitação; não há regra de usar só entrevistas formais.",
+   "E": "Engenharia de requisitos ocorre antes e ao longo do desenvolvimento, não após a implementação."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-42",
+  "topico": "bpm-automacao",
+  "regra": "Passagem de trabalho entre departamentos = handoff; representa-se com swim lanes (raias).",
+  "certa": "Interfaces em que trabalho ou informação passa de um departamento a outro são handoffs, modelados com swim lanes para mostrar as transferências.",
+  "erradas": {
+   "A": "Automatizar atividades manuais não identifica as interfaces entre departamentos.",
+   "B": "Repositório de processos cataloga modelos; não aponta handoffs.",
+   "D": "Atividades atômicas são o menor nível de detalhe; não mostram transferências entre áreas.",
+   "E": "KPIs medem desempenho, mas não identificam as interfaces entre departamentos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-46",
+  "topico": "visualizacao-dados",
+  "regra": "Power BI: clicar e abrir OUTRA página filtrada pelo item = drillthrough; descer nível no mesmo visual = drilldown.",
+  "certa": "O drillthrough leva o usuário a uma página de destino filtrada pelo item clicado (o Estado); basta criar a página destino e configurar o campo de drillthrough.",
+  "erradas": {
+   "A": "Slicer filtra a página atual; não abre nova página.",
+   "B": "Agrupar e ocultar visuais (bookmarks/seleção) não abre página filtrada pelo clique.",
+   "C": "Relatório paginado é outro tipo de relatório; não é a navegação pedida.",
+   "D": "Drilldown desce na hierarquia dentro do mesmo visual, sem abrir nova página."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-alema-2023-analista-sistemas-32",
+  "topico": "requisitos",
+  "regra": "Extrair requisitos a partir do código-fonte de sistema legado = arqueologia de sistemas.",
+  "certa": "Arqueologia de sistemas analisa documentação e código de sistemas legados para recuperar regras e requisitos do novo sistema.",
+  "erradas": {
+   "B": "Entrevista obtém informação de pessoas, não do código-fonte.",
+   "C": "Leitura baseada em perspectiva é técnica de inspeção/revisão de documentos.",
+   "D": "Mapas mentais organizam ideias, não extraem informação de código.",
+   "E": "Observação de campo acompanha usuários trabalhando, não analisa código."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-66",
+  "topico": "requisitos",
+  "regra": "Sommerville: requisito vindo de lei/regulação = requisito EXTERNO (legal); produto = comportamento do sistema; organizacional = políticas internas.",
+  "certa": "Atender à legislação federal de proteção e privacidade de dados é requisito não funcional externo (legislativo), pois vem de fora do sistema e da organização.",
+  "erradas": {
+   "B": "Requisitos de produto restringem o comportamento do software (desempenho, usabilidade).",
+   "C": "Proteção é subtipo de produto; a origem aqui é a lei, o que a torna externa.",
+   "D": "\"De confiança\" (dependability) é subtipo de produto, não requisito legal.",
+   "E": "Organizacionais vêm de políticas internas do cliente/desenvolvedor, não de leis."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-41",
+  "topico": "visualizacao-dados",
+  "regra": "Power BI: várias dimensões + drill down + realce cruzado + ícones condicionais = visual Matriz.",
+  "certa": "A Matriz exibe dados em linhas e colunas de várias dimensões, agrega automaticamente com drill down, permite realce cruzado e aceita ícones de formatação condicional.",
+  "erradas": {
+   "B": "Visual de script R gera gráficos via R; não atende ao conjunto de requisitos.",
+   "C": "Árvore de decomposição explora causas por dimensões, mas não exibe tabela multidimensional com ícones.",
+   "D": "Cartões de várias linhas mostram valores resumidos, sem drill down multidimensional.",
+   "E": "Gráfico de combinação/faixa não exibe dados tabulares multidimensionais com ícones."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-47",
+  "topico": "analise-estrategica",
+  "regra": "Tipos de Key Results em OKR: baseline, milestone, métricas positivas e negativas e threshold.",
+  "certa": "Os resultados-chave podem ser do tipo baseline, milestone (marco), métricas positivas/negativas e threshold (limite).",
+  "erradas": {
+   "A": "\"Teóricos e experimentais\" não são tipos de resultados-chave.",
+   "B": "Regulatório, estratégico e tático não é a classificação de KRs.",
+   "C": "Formatos de exibição não são tipos de KRs.",
+   "E": "Áreas da empresa não são tipos de resultados-chave."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-52",
+  "topico": "bpm-automacao",
+  "regra": "Ação simultânea = gateway paralelo; prazo = evento de tempo; integração externa em tempo real = conector (API REST) com padrão e-PING.",
+  "certa": "CGU e AGU avaliam ao mesmo tempo (gateway paralelo); o prazo de 48h usa evento de tempo seguido de notificação por mensagem; o envio ao TCU em tempo real usa conector REST seguindo a e-PING.",
+  "erradas": {
+   "B": "OR \"conforme disponibilidade\" não garante as duas avaliações; evento de erro encerra em vez de notificar; lanes não integram com o TCU.",
+   "C": "XOR escolhe só um órgão; timer sem ação não notifica; SOAP sem validação ignora padrões.",
+   "D": "Notificação sem prazo descumpre as 48h e não há integração com o TCU.",
+   "E": "Compensação desfaz ações; sincronização manual por planilha não é tempo real."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-62",
+  "topico": "requisitos",
+  "regra": "Definir funções, dados, comportamento e interfaces do sistema (entender, modelar, especificar, revisar) = análise de requisitos.",
+  "certa": "A etapa que entende o problema, modela, especifica e revisa funções, dados, comportamento e interfaces do software é a análise de requisitos.",
+  "erradas": {
+   "A": "Desenho (design) define como construir, depois da análise.",
+   "B": "Geração de código é implementação, bem depois.",
+   "D": "Arquitetura define a estrutura de alto nível, após os requisitos.",
+   "E": "Manutenção ocorre após a entrega do software."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-52",
+  "topico": "bpm-automacao",
+  "regra": "BPMN/BPMS: processos misturam tarefas manuais e automáticas; gateway exclusivo e evento de mensagem são válidos; automação parcial é normal.",
+  "certa": "Os elementos (tarefa manual, gateway exclusivo, tarefa de serviço, evento de mensagem, indicadores) estão bem usados e permitem automação parcial e monitoramento pelo BPMS.",
+  "erradas": {
+   "A": "BPMS orquestra também tarefas humanas; não precisam ficar fora da plataforma.",
+   "B": "Conceder ou negar é decisão exclusiva; paralelo não faz sentido, e XOR não gera atraso por si.",
+   "C": "Evento de mensagem intermediário é elemento comum e suportado em BPMS.",
+   "E": "O gargalo se trata com análise de indicadores; coreografia não é necessária."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-68",
+  "topico": "requisitos",
+  "regra": "Funcional = o que o sistema faz (cadastro, login); tempo de resposta e carga de usuários = não funcional.",
+  "certa": "Só a I é funcional: cadastrar e fazer login são funções do sistema. II (tempo de resposta) e III (usuários simultâneos) são requisitos de desempenho.",
+  "erradas": {
+   "B": "Tempo de resposta é requisito não funcional (desempenho).",
+   "C": "Inclui a II, que é não funcional.",
+   "D": "Inclui a III (carga), que é não funcional.",
+   "E": "II e III são não funcionais."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-50",
+  "topico": "bpm-automacao",
+  "regra": "Um caminho por condição = gateway exclusivo; caminhos em paralelo = gateway paralelo; executar/controlar o fluxo = BPMS (BPMN só modela).",
+  "certa": "I = gateway exclusivo; II = gateway paralelo; III = BPMS, a ferramenta que executa e controla o fluxo (BPMN é apenas a notação).",
+  "erradas": {
+   "A": "BPMN é notação de modelagem; quem executa o fluxo é o BPMS.",
+   "B": "Troca exclusivo e paralelo nas situações I e II.",
+   "D": "Troca os gateways e usa BPMN para execução.",
+   "E": "A situação I exige gateway exclusivo, não paralelo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-63",
+  "topico": "requisitos",
+  "regra": "Requisito não funcional deve ser mensurável e verificável (tempo de resposta, disponibilidade); \"rápido\" e \"fácil\" são vagos.",
+  "certa": "Requisitos não funcionais devem ser expressos, sempre que possível, com métricas verificáveis, como tempo de resposta, disponibilidade e taxa de erros.",
+  "erradas": {
+   "A": "Descreve requisitos funcionais (operações, casos de uso, regras de negócio).",
+   "C": "Manter em termos qualitativos impede a verificação; métricas são recomendadas.",
+   "D": "Aprovação formal não torna verificáveis termos vagos como \"rápido\".",
+   "E": "Requisitos não funcionais costumam afetar a arquitetura e o sistema como um todo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-81",
+  "topico": "analise-estrategica",
+  "regra": "SWOT = interno (forças/fraquezas) + externo (oportunidades/ameaças); PESTEL = 6 fatores externos. Não troque.",
+  "certa": "Só a III está correta: CRM ajuda a rastrear e gerenciar interações com clientes e stakeholders. I e II trocam as descrições de PESTEL e SWOT.",
+  "erradas": {
+   "A": "A I descreve a SWOT, não a PESTEL.",
+   "B": "A II descreve a PESTEL (seis áreas), não a SWOT.",
+   "D": "Inclui a I, que troca PESTEL por SWOT.",
+   "E": "Inclui a II, que troca SWOT por PESTEL."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-97",
+  "topico": "requisitos",
+  "regra": "Para a banca, rastreabilidade de casos de uso é comprometida sobretudo pela falta de cenários alternativos e de exceção.",
+  "certa": "A banca entendeu que, sem detalhar cenários alternativos e exceções, parte dos requisitos fica sem ligação com os casos de uso, prejudicando a rastreabilidade.",
+  "erradas": {
+   "A": "Basear-se só em entrevistas limita a elicitação, mas não é o principal fator de rastreabilidade.",
+   "C": "Falta de revisão afeta a qualidade; a banca não a considerou o principal risco à rastreabilidade.",
+   "D": "Linguagem compreensível pelos usuários é boa prática, não problema.",
+   "E": "Detalhes técnicos poluem o caso de uso, mas não comprometem principalmente a rastreabilidade."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-100",
+  "topico": "bpm-automacao",
+  "regra": "Automatizar não elimina gargalos por si; metas de longo prazo orientam (não dificultam) indicadores; banca: Pareto retrata melhor a realidade operacional.",
+  "certa": "A banca considerou só a III correta: Pareto, baseado em dados de ocorrência, daria visão mais próxima da realidade operacional do que o brainstorming, que é opinativo.",
+  "erradas": {
+   "A": "A II é falsa: indicadores ligados às metas de longo prazo ajudam a otimizar os processos.",
+   "C": "I e II são falsas: automatizar um processo ruim não elimina seus gargalos.",
+   "D": "Inclui a I, que é falsa: automação não implica eliminação de ineficiências.",
+   "E": "Inclui a II, que é falsa."
+  },
+  "discutivel": true
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-51",
+  "topico": "requisitos",
+  "regra": "Requisito decorrente de lei (LGPD) = requisito externo (legal), na classificação de Sommerville.",
+  "certa": "Pedir autorização para coletar dados pessoais decorre da LGPD; por vir de legislação externa, é requisito não funcional externo.",
+  "erradas": {
+   "B": "Organizacionais vêm de políticas e padrões internos da organização.",
+   "C": "Confiança (dependability) é requisito de produto, não derivado de lei.",
+   "D": "Confidencialidade é atributo de segurança do produto; a origem aqui é a lei.",
+   "E": "Adequação funcional é característica de qualidade (ISO 25010), não origem legal."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-52",
+  "topico": "requisitos",
+  "regra": "Funcionar 24x7 com no máximo X de parada = disponibilidade, enquadrada como requisito de confiabilidade.",
+  "certa": "Exigir operação contínua tolerando no máximo 1 hora de interrupção por mês é requisito de disponibilidade, classificado como confiabilidade.",
+  "erradas": {
+   "A": "\"Instabilidade\" não é categoria de requisito.",
+   "C": "Manutenibilidade trata da facilidade de modificar o sistema, não do tempo em operação.",
+   "D": "Tempo de resposta mede rapidez da resposta, não disponibilidade.",
+   "E": "Accountability trata de rastrear responsáveis por ações, não de disponibilidade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-30",
+  "topico": "visualizacao-dados",
+  "regra": "Power BI: dados de uma página/URL da internet = fonte \"Web\".",
+  "certa": "Para importar tabelas de uma página na internet (URL da Wikipédia), usa-se o conector Web do Power BI.",
+  "erradas": {
+   "A": "CSV é para arquivos de texto delimitado, não páginas web.",
+   "C": "Excel é para pastas de trabalho, não para URL de página.",
+   "D": "Arquivo é para arquivos locais ou de rede.",
+   "E": "Banco de dados conecta a SGBDs, não a páginas web."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-7",
+  "topico": "requisitos",
+  "regra": "Não funcional = restrição/qualidade (plataforma, disponibilidade 99,99%); funcional = o que o sistema faz (perfis, pesquisa, exibir dados).",
+  "certa": "Só são não funcionais a disponibilidade na Web e no Android (plataforma) e a disponibilidade de 99,99%. Perfis, pesquisa e exibição de vendas são funções. Logo F – V – F – V – F.",
+  "erradas": {
+   "A": "Inverte tudo: marca as funções como não funcionais e vice-versa.",
+   "B": "Marca funções (perfis, pesquisa, exibir dados) como não funcionais e a disponibilidade como falsa.",
+   "D": "Marca perfis, pesquisa e exibição como não funcionais e a plataforma como funcional.",
+   "E": "Inverte quase tudo; plataforma e 99,99% são os não funcionais."
+  },
+  "discutivel": false
+ }
+]

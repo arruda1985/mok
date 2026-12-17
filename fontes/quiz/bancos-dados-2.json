@@ -1,0 +1,219 @@
+{
+  "fgv-cvm-2024-analista-ti-infra-tarde-52": [
+    {"p": "Como se chama a anomalia em que uma agregação mistura valores antes e depois de atualização concorrente?", "o": ["Resumo incorreto", "Atualização perdida", "Leitura suja", "Leitura não repetitiva"], "porque": "O total lê parte dos itens antes e parte depois das alterações de outra transação."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-53": [
+    {"p": "Que índice indexa o resultado de uma expressão, como UPPER(nome)?", "o": ["Índice funcional", "Índice bitmap", "Índice multitabela", "Árvore B multinível dinâmica"], "porque": "Indexa o valor calculado pela função, não o valor bruto da coluna."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-55": [
+    {"p": "No SQL Server Audit, qual grupo registra CREATE, ALTER e DROP em objetos de servidor?", "o": ["SERVER_OBJECT_CHANGE_GROUP", "SERVER_OPERATION_GROUP", "SERVER_STATE_CHANGE_GROUP", "SERVER_OBJECT_OWNERSHIP_CHANGE_GROUP"], "porque": "OWNERSHIP registra troca de dono; STATE, iniciar/parar o serviço."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-56": [
+    {"p": "No Oracle, em qual tablespace fica por padrão a trilha de auditoria unificada?", "o": ["SYSAUX", "SYSTEM", "USERS", "UNDO"], "porque": "SYSAUX cresce sem controle; a Oracle recomenda mover a trilha para tablespace dedicada."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-57": [
+    {"p": "No PostgreSQL, onde consultar o número de páginas de disco de uma tabela?", "o": ["pg_class.relpages", "pg_database.relsize", "pg_relations", "pg_data"], "porque": "relpages é atualizado por VACUUM, ANALYZE e CREATE INDEX; filtre por relname."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-58": [
+    {"p": "No PostgreSQL, o que GRANT USAGE ON SCHEMA permite?", "o": ["Localizar e acessar objetos do esquema", "Criar tipos e domínios no esquema", "Usar nextval em sequences", "Criar funções numa linguagem"], "porque": "Acessar cada objeto ainda depende dos privilégios dele; criar exige CREATE no esquema."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-59": [
+    {"p": "Qual NoSQL guarda relações explicitamente e serve para rastrear ligações entre itens?", "o": ["Banco de grafos", "Chave-valor", "Colunar", "Documentos"], "porque": "Grafos dispensam esquema fixo e armazenam as associações como arestas."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-60": [
+    {"p": "No CAP, o que significa disponibilidade?", "o": ["Toda requisição recebe resposta válida", "Todos veem o dado mais recente", "Dado mais recente ou erro", "Replicar antes de confirmar a escrita"], "porque": "Nós falhos são ignorados e o sistema segue respondendo; os demais são consistência."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-31": [
+    {"p": "No modelo relacional formal, como são os valores de um domínio?", "o": ["Atômicos (indivisíveis)", "Multivalorados", "Ordenados pela chave", "Compostos por tuplas"], "porque": "Domínios atômicos são a base da 1FN; tuplas não têm ordem."},
+    {"p": "Qual restrição proíbe chave primária nula?", "o": ["Integridade de entidade", "Integridade referencial", "Restrição de domínio", "Superchave padrão"], "porque": "Referencial é a da chave estrangeira apontar para valor existente."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-32": [
+    {"p": "Qual propriedade ACID garante que o efeito confirmado persiste após falhas?", "o": ["Durabilidade", "Atomicidade", "Consistência", "Isolamento"], "porque": "Depende do log e da recuperação; só outra transação muda o dado confirmado."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-33": [
+    {"p": "Por que o otimizador aplica seleções o mais cedo possível?", "o": ["Para reduzir o número de tuplas", "Para reduzir o número de atributos", "Para fazer junções antes", "Para gerar produto cartesiano"], "porque": "Seleção corta tuplas; projeção corta atributos."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-34": [
+    {"p": "Que índice usar em campo não chave com valores repetidos, já havendo índice primário?", "o": ["Secundário com nível extra de indireção", "Índice de agrupamento", "Índice primário adicional", "Índice em chave candidata"], "porque": "A entrada aponta para um bloco de ponteiros, um por registro com aquele valor."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-35": [
+    {"p": "No PostgreSQL, o que um usuário comum precisa para criar objetos num tablespace?", "o": ["Privilégio CREATE nesse tablespace", "Ser superusuário obrigatoriamente", "Anexar o tablespace a outro cluster", "Nada; tablespaces são públicos"], "porque": "Tablespace depende do cluster; não é autônomo nem anexável a outro cluster."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-36": [
+    {"p": "Qual técnica de Kimball integra data marts por dimensões conformadas?", "o": ["Arquitetura e matriz de barramento", "Data mart dependente", "Modelo normalizado corporativo", "Data mart híbrido"], "porque": "A matriz de barramento padroniza e compartilha dimensões entre os marts."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-37": [
+    {"p": "Como modelar um fato ligado a vários valores da mesma dimensão?", "o": ["Tabela ponte (bridge)", "Dimensão degenerada", "Fato sem fatos", "Dimensão role-playing"], "porque": "A ponte liga o fato a um grupo de membros da dimensão multivalorada."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-38": [
+    {"p": "Segundo Kimball, como tratar transações em várias moedas?", "o": ["Valor original e convertido na fato, com dimensão moeda", "Só o valor convertido na fato", "Minidimensão de moeda", "Snowflake da dimensão moeda"], "porque": "Guardar só o convertido perde o valor original da transação."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-39": [
+    {"p": "Qual operação OLAP extrai subcubo selecionando valores em duas ou mais dimensões?", "o": ["Dice", "Slice", "Pivot", "Roll-up"], "porque": "Slice fixa uma dimensão; pivot reorienta eixos; roll-up agrega."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-41": [
+    {"p": "Qual repositório guarda dados de qualquer formato no original, para processar depois?", "o": ["Data lake", "Data warehouse", "Stage area", "ODS"], "porque": "DW guarda dados estruturados e transformados; stage é temporária do ETL."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-44": [
+    {"p": "Num INNER JOIN, o que acontece com linhas de chave estrangeira nula?", "o": ["Ficam fora do resultado", "Aparecem com colunas nulas", "Causam erro", "Casam com todas as linhas"], "porque": "INNER JOIN traz só pares que casam; NULL nunca é igual a nada."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-45": [
+    {"p": "No LIKE, o que significam _ e %?", "o": ["_ um caractere; % zero ou mais", "_ zero ou mais; % um caractere", "Ambos um caractere", "_ espaço; % qualquer dígito"], "porque": "'A_A%' exige A, um caractere qualquer, A e depois qualquer coisa."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-59": [
+    {"p": "Qual o objetivo do ETL?", "o": ["Extrair, padronizar e carregar dados no DW", "Criar dashboards para gestores", "Treinar modelos de machine learning", "Controlar acesso ao DW"], "porque": "Análise, visualização e modelos vêm depois, sobre os dados carregados."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-60": [
+    {"p": "Que tipos de decisão um SAD apoia?", "o": ["Estruturadas, semiestruturadas e não estruturadas", "Apenas estruturadas", "Apenas não estruturadas", "Apenas semiestruturadas"], "porque": "SADs são flexíveis e não se limitam a um tipo de problema ou área."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-61": [
+    {"p": "Coletar todas as fontes, mesmo inconsistentes, só para ter volume é boa prática de BI?", "o": ["Não, compromete a qualidade", "Sim, mais volume sempre ajuda", "Sim, se houver data lake", "Sim, na fase inicial"], "porque": "Boas práticas: levantar requisitos, avaliar qualidade e documentar fontes."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-65": [
+    {"p": "Qual abordagem é típica de OLAP?", "o": ["Multidimensional (dimensões e medidas)", "Relacional normalizada", "Chave-valor", "Hierárquica"], "porque": "Relacional serve ao OLTP; multidimensional facilita agregações e análise."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-66": [
+    {"p": "Qual o foco de projeto dos bancos NoSQL?", "o": ["Escala horizontal e alta disponibilidade", "ACID estrito em tudo", "Modelo relacional", "Só armazenamento em grafo"], "porque": "NoSQL costuma seguir BASE, com consistência eventual."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-67": [
+    {"p": "Onde e quando o ELT é vantajoso?", "o": ["Grandes volumes, transformando no destino", "Pequenos volumes, transformando fora", "Grandes volumes, transformando antes da carga", "Só em DW tradicional"], "porque": "ELT usa o poder de processamento do destino; DW tradicional usa ETL."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-43": [
+    {"p": "Como fica SELECT c FROM t WHERE cond em álgebra relacional?", "o": ["π c (σ cond (t))", "σ c (π cond (t))", "π cond (σ c (t))", "σ cond (t) ∩ π c"], "porque": "WHERE vira seleção (σ) por dentro; a lista do SELECT vira projeção (π) por fora."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-44": [
+    {"p": "A seleção (σ) da álgebra relacional corresponde a qual cláusula SQL?", "o": ["WHERE", "SELECT", "HAVING", "EXISTS"], "porque": "A cláusula SELECT do SQL é a projeção (π); HAVING filtra grupos."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-45": [
+    {"p": "A relação da álgebra relacional equivale a quê no MongoDB?", "o": ["Coleção", "Documento", "Campo", "Chave estrangeira"], "porque": "Relação = tabela = coleção; tupla = linha = documento; atributo = coluna = campo."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-48": [
+    {"p": "No MongoDB, como buscar documentos cujo array tem exatamente 2 elementos?", "o": ["{\"campo\": {$size: 2}}", "{\"campo\": \"2\"}", "{$count: 2}", "{\"campo\": {$dataSize: 2}}"], "porque": "$size testa o tamanho exato; campo aninhado usa notação de ponto entre aspas."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-49": [
+    {"p": "Qual comando remove a tabela inteira, estrutura e dados?", "o": ["DROP TABLE", "TRUNCATE", "DELETE", "ALTER TABLE"], "porque": "DELETE e TRUNCATE só apagam linhas; a tabela continua existindo."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-54": [
+    {"p": "Um número de processo guardado na fato, sem tabela própria, é o quê?", "o": ["Dimensão degenerada", "Fato aditivo", "Tabela ponte", "Dimensão conformada"], "porque": "Não é métrica nem tem atributos; serve para voltar ao sistema de origem."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-56": [
+    {"p": "Qual objeto é uma tabela virtual definida por uma consulta?", "o": ["VIEW", "TRIGGER", "SEQUENCE", "DOMAIN"], "porque": "A VIEW guarda a consulta e é usada como se fosse tabela."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-59": [
+    {"p": "No PostgreSQL, quem pode alterar a estrutura de uma tabela com ALTER TABLE?", "o": ["O dono da tabela", "Quem tem GRANT ALL na tabela", "Quem tem SELECT e UPDATE", "Qualquer usuário em READ WRITE"], "porque": "Para dar controle total, transfira a posse: ALTER TABLE ... OWNER TO."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-60": [
+    {"p": "No PostgreSQL, qual operador compara texto ignorando maiúsculas e minúsculas?", "o": ["ILIKE", "LIKE", "=", "POSITION"], "porque": "'=' e LIKE diferenciam a caixa; ILIKE não."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-61": [
+    {"p": "Qual NoSQL modela naturalmente uma rede social de pessoas e relações?", "o": ["Grafo", "Colunar", "Chave-valor", "Documentos"], "porque": "Pessoas viram nós e relações viram arestas."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-62": [
+    {"p": "No PostgreSQL, ao liberar (RELEASE) um savepoint de nome repetido, o que ocorre?", "o": ["O nome volta a indicar o savepoint anterior", "Os dois savepoints são liberados", "A transação é desfeita", "Gera erro de nome duplicado"], "porque": "O savepoint novo esconde o antigo; liberado o novo, o antigo volta a valer."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-41": [
+    {"p": "No PostgreSQL, como conceder privilégio em tabelas que ainda serão criadas?", "o": ["ALTER DEFAULT PRIVILEGES", "CREATE PRIVILEGES", "SET PRIVILEGES", "GRANT USAGE ON SCHEMA"], "porque": "Vale para objetos futuros; CREATE SCHEMA ... AUTHORIZATION define o dono do esquema."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-42": [
+    {"p": "Qual índice é indicado para coluna de baixa cardinalidade, como UF, em DW?", "o": ["Bitmap", "Hash", "Árvore B non-clustered", "Clustered"], "porque": "Um mapa de bits por valor distinto é compacto e rápido com poucos valores."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-43": [
+    {"p": "Como se chama a chave artificial do DW, independente das chaves de origem?", "o": ["Chave surrogada", "Chave natural", "Chave de barramento", "Chave de hierarquia"], "porque": "Inteiro sequencial gerado no ETL, sem significado de negócio, evita conflito entre fontes."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-45": [
+    {"p": "No aggregate do MongoDB, qual estágio junta documentos de outra coleção?", "o": ["$lookup", "$match", "$group", "$sort"], "porque": "$match filtra, $group agrega, $sort ordena, $skip pula."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-46": [
+    {"p": "No MongoDB, o que é necessário para usar busca $text?", "o": ["Índice do tipo \"text\"", "Índice \"hashed\"", "Índice \"2dsphere\"", "Índice \"2d\""], "porque": "2d e 2dsphere são geoespaciais; hashed serve a igualdade e sharding."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-53": [
+    {"p": "Como impedir inferência de dados individuais em banco estatístico?", "o": ["Ruído nos resultados e particionamento", "Bind de parâmetros e escape", "Bloquear funções de agregação", "Criptografar os dados"], "porque": "Bind evita SQL injection; criptografia não impede inferir por agregados."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-61": [
+    {"p": "O que é fragmentação horizontal em banco distribuído?", "o": ["Dividir a tabela em subconjuntos de linhas", "Dividir em subconjuntos de colunas", "Copiar os dados em vários nós", "Executar transação em vários nós"], "porque": "Vertical é por colunas; cópias são replicação."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-62": [
+    {"p": "Atualização adiada (grava no banco só após commit) usa qual algoritmo?", "o": ["NO-UNDO/REDO", "UNDO/REDO", "UNDO/NO-REDO", "NO-UNDO/NO-REDO"], "porque": "Nada não confirmado chega ao banco; após falha, refaz-se pelo log o confirmado."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-73": [
+    {"p": "Na otimização heurística, quais folhas da árvore se posicionam primeiro?", "o": ["As com seleções mais restritivas", "As com projeções mais restritivas", "As com produtos cartesianos", "As maiores relações"], "porque": "Também: cascata de seleções, empurrar seleções e projeções para baixo, produto+seleção vira junção."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-57": [
+    {"p": "LEFT JOIN de tabela com 5 linhas, cada uma casando no máximo uma vez, retorna quantas?", "o": ["5", "Só as que casam", "Menos de 5", "Mais de 5"], "porque": "LEFT preserva todas da esquerda; só multiplica com mais de um casamento."}
+  ],
+  "fgv-alema-2023-analista-sistemas-59": [
+    {"p": "Segundo Elmasri, o que é DW virtual?", "o": ["Visões materializadas dos bancos operacionais", "Projeto imenso de toda a organização", "Repositório departamental", "Data lake em nuvem"], "porque": "DW empresarial é o projeto imenso; data mart foca um setor."}
+  ],
+  "fgv-alema-2023-analista-sistemas-60": [
+    {"p": "Qual operação OLAP generaliza, subindo para menos detalhe?", "o": ["Roll-up", "Drill-down", "Slice-and-dice", "Pivot"], "porque": "Drill-down revela detalhes; roll-up agrega."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-31": [
+    {"p": "No Oracle, onde ficam os redo logs?", "o": ["Em redo log files próprios", "Na tablespace LOG", "Na tablespace SYSTEM", "Nos datafiles de usuário"], "porque": "Não existe tablespace LOG; tablespace é lógica e mapeia para datafiles."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-33": [
+    {"p": "Quando uma árvore B é balanceada?", "o": ["Todas as folhas no mesmo nível", "Chaves ordenadas nos nós", "Busca por intervalo possível", "Mesmo número de ponteiros por nó"], "porque": "Busca logarítmica é consequência do balanceamento, não sua definição."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-36": [
+    {"p": "Quais comandos de permissão o SQL Server usa?", "o": ["GRANT, DENY e REVOKE", "GRANT, ALLOW e REVOKE", "ALLOW, PERMIT e REMOVE", "CREATE, PERMIT e DROP"], "porque": "DENY nega explicitamente e prevalece; REVOKE remove concessão ou negação."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-38": [
+    {"p": "Qual o equivalente do AUTO_INCREMENT do MySQL no SQL Server?", "o": ["IDENTITY(1,1)", "AUTO_NUMBER", "COUNTER", "TIMESTAMP"], "porque": "IDENTITY(início, passo). AutoNumber e Counter são do Access."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-42": [
+    {"p": "Para BCNF, o que fazer com cada regra de negócio de unicidade?", "o": ["Declarar um UNIQUE para ela", "Incluí-la na chave primária composta", "Criar índice não único", "Tratá-la só na aplicação"], "porque": "Cada conjunto que determina a linha precisa ser chave, logo vira UNIQUE."}
+  ],
+  "fgv-mpsc-2022-analista-ti-58": [
+    {"p": "Com índices bitmap, como se resolve A OR B?", "o": ["OR bit a bit dos mapas", "AND bit a bit dos mapas", "Soma das contagens de cada mapa", "Varredura completa da tabela"], "porque": "Cada bit é uma linha; somar contagens contaria duas vezes linhas comuns."}
+  ],
+  "fgv-mpsc-2022-analista-ti-59": [
+    {"p": "No Oracle, para que servem PARTITION BY RANGE, HASH e LIST?", "o": ["Definir tabelas particionadas", "Criar índices clusterizados", "Criar tabelas organizadas por índice", "Definir nested tables"], "porque": "IOT usa ORGANIZATION INDEX; clusters usam CLUSTER."}
+  ],
+  "fgv-mpsc-2022-analista-ti-60": [
+    {"p": "Na lógica de três valores, quanto vale FALSE AND UNKNOWN?", "o": ["FALSE", "UNKNOWN", "TRUE", "NULL"], "porque": "O desconhecido se propaga, exceto F AND ? = F e V OR ? = V."}
+  ],
+  "fgv-mpsc-2022-analista-ti-61": [
+    {"p": "Os curingas % e _ do LIKE funcionam igual no SQL Server e no MySQL?", "o": ["Sim, são do padrão SQL", "Não, o MySQL usa *", "Não, o SQL Server usa ?", "Não, o MySQL exige REGEXP"], "porque": "% é vários caracteres e _ é um, nos dois SGBDs."}
+  ],
+  "fgv-mpsc-2022-analista-ti-62": [
+    {"p": "Num FULL OUTER JOIN, nenhuma linha de TB aparece. O que se conclui?", "o": ["TB está vazia", "Todas as linhas de TB casaram", "TB só tem nulos na chave", "TB tem chaves duplicadas"], "porque": "FULL OUTER mostra todas as linhas dos dois lados, casando ou não."}
+  ],
+  "fgv-mpsc-2022-analista-ti-63": [
+    {"p": "Pelo axioma do aumento de Armstrong, de X → Y se obtém o quê?", "o": ["XW → YW", "XW → ZW", "X → YW", "Y → X"], "porque": "Reflexividade: Y ⊆ X ⇒ X → Y. Transitividade: X → Y e Y → Z ⇒ X → Z."}
+  ],
+  "fgv-mpsc-2022-analista-ti-64": [
+    {"p": "DELETE com EXISTS de linha idêntica na mesma tabela, sem identificador, apaga o quê?", "o": ["Todas as linhas", "Só as duplicatas", "Só as linhas únicas", "Nenhuma linha"], "porque": "Cada linha encontra a si mesma; o EXISTS é sempre verdadeiro."}
+  ],
+  "fgv-mpsc-2022-analista-ti-65": [
+    {"p": "O que o ORDER BY aceita?", "o": ["Coluna fora do SELECT, posição e expressão", "Só colunas do SELECT", "Só posição numérica", "Só colunas indexadas"], "porque": "O erro comum é outro: agregação com colunas comuns sem GROUP BY."}
+  ],
+  "fgv-tjdft-2022-analista-dados-30": [
+    {"p": "Como achar o último colocado de cada páreo em SQL?", "o": ["NOT EXISTS outro no páreo com tempo maior", "EXISTS outro no páreo com tempo maior", "NOT EXISTS outro no páreo com tempo menor", "WHERE tempo FOR ALL"], "porque": "Ninguém mais lento no mesmo páreo: é o último. Tempo menor daria o vencedor."}
+  ],
+  "fgv-tjdft-2022-analista-dados-32": [
+    {"p": "Uma subconsulta escalar no SELECT altera o número de linhas do resultado?", "o": ["Não; sai uma linha por linha da tabela", "Sim; agrupa pela coluna da subconsulta", "Sim; elimina repetições", "Sim; retorna só uma linha"], "porque": "Sem GROUP BY nem DISTINCT, a subconsulta só acrescenta uma coluna."}
+  ],
+  "fgv-tjdft-2022-analista-dados-37": [
+    {"p": "No MySQL 8, qual sintaxe faz busca full-text?", "o": ["MATCH(colunas) AGAINST(expressão)", "SEARCH colunas FOR expressão", "LIKE com FULLTEXT", "CONTAINS(colunas, expressão)"], "porque": "O índice FULLTEXT pode ser criado em CREATE TABLE ou ALTER TABLE."}
+  ],
+  "fgv-tjdft-2022-analista-dados-38": [
+    {"p": "Numa tabela temporária global do Oracle, quem vê os dados inseridos?", "o": ["Só a própria sessão", "Todas as sessões", "Só o dono da tabela", "Todas, após o commit"], "porque": "Dados somem ao fim da sessão; com ON COMMIT DELETE ROWS, a cada commit."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-37": [
+    {"p": "Como achar o vencedor de cada páreo em SQL?", "o": ["NOT EXISTS outro no páreo com tempo menor", "EXISTS outro no páreo com tempo menor", "NOT EXISTS outro no páreo com tempo maior", "EXISTS outro no páreo com tempo maior"], "porque": "Ninguém mais rápido no mesmo páreo: é o vencedor."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-38": [
+    {"p": "NOT EXISTS (corrida do cavalo em que outro teve tempo maior) retorna quem?", "o": ["Quem foi último em todas as corridas", "Quem nunca foi último", "Quem venceu todas", "Quem venceu ao menos uma"], "porque": "Se em nenhuma corrida houve alguém mais lento, ele chegou em último sempre."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-39": [
+    {"p": "SELECT col, (SELECT AVG(...) ...) FROM t, sem GROUP BY nem DISTINCT, retorna quantas linhas?", "o": ["Uma por linha de t", "Uma por grupo", "Uma só", "Uma por valor distinto de col"], "porque": "Subconsulta escalar não agrupa; só adiciona o valor calculado."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-46": [
+    {"p": "No MySQL 8, quais motores suportam índice FULLTEXT?", "o": ["InnoDB e MyISAM", "Só MyISAM", "Só InnoDB", "MEMORY e CSV"], "porque": "A busca usa MATCH ... AGAINST, não SEARCH ... FOR."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-48": [
+    {"p": "Quais ações ON DELETE/ON UPDATE o SQL Server aceita?", "o": ["NO ACTION, CASCADE, SET NULL, SET DEFAULT", "RESTRICT, CASCADE, SET NULL", "RAISE ERROR, CASCADE, NO ACTION", "RESTRICT, SET DEFAULT, SET NULL"], "porque": "RESTRICT existe no MySQL/PostgreSQL, não no SQL Server; RAISE ERROR não existe."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-50": [
+    {"p": "Limpar, formatar e derivar atributos antes de minerar é tarefa de qual ferramenta?", "o": ["ETL", "OLAP", "Apriori", "Data mart"], "porque": "Pré-processamento é transformação; Apriori minera regras de associação."}
+  ]
+}

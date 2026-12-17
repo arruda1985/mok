@@ -1,0 +1,248 @@
+{
+  "fgv-cvm-2024-analista-ti-infra-tarde-1": [
+    {"p": "Na ICP-Brasil, quem fornece o carimbo do tempo?", "o": ["ACT (Autoridade de Carimbo do Tempo)", "AR (Autoridade de Registro)", "PSS"], "porque": "O carimbo do tempo prova que a assinatura existia em determinado momento."},
+    {"p": "Na ICP-Brasil, uma AC pode ser entidade privada?", "o": ["Sim, pública ou privada", "Não, só órgão público", "Só se for AC Raiz"], "porque": "ACs podem ser públicas ou privadas; a AC Raiz (ITI) fiscaliza."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-2": [
+    {"p": "O que contém o Anexo A da ISO 27001?", "o": ["Lista de controles de referência", "Escopo do SGSI", "Papéis da alta direção"], "porque": "O corpo (cláusulas 4–10) traz requisitos; o Anexo A lista controles detalhados na 27002."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-3": [
+    {"p": "No CIS Controls v8, qual controle trata de classificar, reter e descartar dados?", "o": ["CIS 3 – Proteção de Dados", "CIS 1 – Inventário de Ativos", "CIS 8 – Logs de Auditoria"], "porque": "CIS 3 cobre todo o ciclo de manuseio seguro dos dados."},
+    {"p": "No CIS Controls v8, qual é o controle de configuração segura?", "o": ["CIS 4", "CIS 5", "CIS 7"], "porque": "CIS 4 configuração segura; 5 contas; 6 acesso; 7 vulnerabilidades."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-4": [
+    {"p": "Quais os usos da chave pública?", "o": ["Cifrar para o dono e verificar assinatura", "Apenas decifrar mensagens", "Assinar o hash do documento"], "porque": "Cifra para sigilo (só a privada abre) e verifica o que a privada assinou."},
+    {"p": "Em sistemas híbridos, para que serve a criptografia assimétrica?", "o": ["Trocar a chave simétrica", "Cifrar todo o volume de dados", "Substituir a simétrica"], "porque": "Simétrica é rápida para dados; assimétrica transporta a chave."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-5": [
+    {"p": "Qual é uma boa prática de hardening de equipamentos de rede?", "o": ["Desabilitar protocolos de descoberta (CDP/LLDP)", "Usar conta compartilhada entre administradores", "Manter portas padrão dos serviços"], "porque": "Desativar o que não é usado reduz exposição; contas devem ser individuais."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-6": [
+    {"p": "Na ISO 27001, priorizar riscos para tratamento faz parte de qual etapa?", "o": ["Avaliação de riscos", "Tratamento de riscos", "Definição do escopo"], "porque": "Avaliação identifica, analisa, avalia e prioriza; tratamento escolhe controles."},
+    {"p": "Na ISO 27001, aprovar o risco residual faz parte de qual etapa?", "o": ["Tratamento de riscos", "Avaliação de riscos", "Contexto da organização"], "porque": "No tratamento os proprietários aprovam riscos residuais."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-7": [
+    {"p": "Segundo a ISO 27002, como devem ser os acessos de testes de auditoria?", "o": ["Somente leitura, monitorados e registrados", "Irrestritos em produção", "Sem registro, para não afetar logs"], "porque": "Acordados com a gerência e feitos fora do expediente se afetarem disponibilidade."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-8": [
+    {"p": "Phishing personalizado mirando alvos específicos é qual ataque?", "o": ["Spear phishing", "Pharming", "Phishing genérico"], "porque": "Personalização para alvos escolhidos define o spear phishing."},
+    {"p": "Redirecionar vítimas via DNS ou hosts, sem link na mensagem, é qual ataque?", "o": ["Pharming", "Spear phishing", "Ransomware"], "porque": "Pharming desvia a resolução de nomes, sem depender de isca."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-9": [
+    {"p": "Alterar o IP associado a um nome no servidor DNS é qual ataque?", "o": ["DNS spoofing (cache poisoning)", "IP spoofing", "Sniffing"], "porque": "IP spoofing falsifica origem de pacotes; DNS spoofing envenena a resolução."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-10": [
+    {"p": "Na ISO 27001, o que considerar ao definir o escopo do SGSI?", "o": ["Questões internas/externas e partes interessadas", "Critérios de aceitação de riscos", "Recursos e orçamento"], "porque": "O escopo (4.3) usa 4.1, 4.2 e interfaces/dependências."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-11": [
+    {"p": "Incluir, alterar ou remover controles para reduzir o risco é qual opção de tratamento?", "o": ["Modificação do risco", "Retenção do risco", "Compartilhamento do risco"], "porque": "Opções: modificar, reter, evitar, compartilhar; só modificar mexe em controles."},
+    {"p": "Contratar seguro é qual opção de tratamento de risco?", "o": ["Compartilhar", "Evitar", "Reter"], "porque": "Compartilhar transfere parte do risco a terceiros."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-12": [
+    {"p": "Qual solução correlaciona logs de vários ativos para detectar ameaças?", "o": ["SIEM", "IPS", "IAM"], "porque": "Correlação de eventos de segurança de múltiplas fontes é a função do SIEM."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-13": [
+    {"p": "IDS que monitora a rede e compara com o comportamento normal é o quê?", "o": ["Baseado em rede, por anomalia", "Baseado em host, por assinatura", "Baseado em rede, por assinatura"], "porque": "Monitora rede = NIDS; desvio do normal = anomalia."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-14": [
+    {"p": "Qual ferramenta reproduz tráfego DNS capturado para testes de carga?", "o": ["drool", "Dyninst", "Sooty"], "porque": "O drool (DNS-OARC) faz replay de DNS, simulando carga como DDoS."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-19": [
+    {"p": "No SPF, qual resultado aceita mas marca e-mail de IP não autorizado?", "o": ["SoftFail (~all)", "Fail (-all)", "Neutral (?all)"], "porque": "-all rejeita; ~all aceita e marca; ?all não afirma nada."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-20": [
+    {"p": "Qual política DMARC envia e-mails reprovados para spam?", "o": ["p=quarantine", "p=none", "p=reject"], "porque": "none só monitora; quarantine manda ao spam; reject recusa."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-22": [
+    {"p": "Qual a recomendação básica de segurança em tenant Microsoft 365?", "o": ["Habilitar MFA para todas as contas", "Liberar encaminhamento automático externo", "Manter POP3 habilitado"], "porque": "MFA para todos e bloqueio de auto-forward externo e protocolos legados."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-30": [
+    {"p": "Confirmar a identidade alegada pelo usuário é o quê?", "o": ["Autenticação", "Autorização", "Auditoria"], "porque": "Autenticação = quem você é; autorização = o que pode fazer."},
+    {"p": "Senha e PIN são qual tipo de fator?", "o": ["Algo que você sabe", "Algo que você tem", "Algo que você é"], "porque": "Token e celular são 'ter'; biometria é 'ser'."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-33": [
+    {"p": "Para restaurar usando backups diferenciais, o que é necessário?", "o": ["Último completo e último diferencial", "Último completo e todos os diferenciais", "Só o último diferencial"], "porque": "Cada diferencial já contém tudo desde o completo; descarte cópias feitas após invasão."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-38": [
+    {"p": "Qual método EAP usa túnel TLS com certificado só no servidor?", "o": ["EAP-TTLS", "EAP-TLS", "EAP-MD5"], "porque": "EAP-TLS exige certificado também no cliente; EAP-MD5 não tem autenticação mútua."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-47": [
+    {"p": "Quais os quatro controles clássicos de um firewall (Stallings)?", "o": ["Serviço, direção, usuário e comportamento", "Assinatura, anomalia, host e rede", "Sigilo, integridade, origem e tempo"], "porque": "Com esses controles o firewall impõe a política de acesso."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-66": [
+    {"p": "No COBIT, o que inclui manter o plano de ação de risco?", "o": ["Aprovar ações e aceitar riscos residuais", "Investir conforme o gerente de TI", "Considerar impactos que não afetam objetivos"], "porque": "Ações são atribuídas aos donos dos processos, balizadas pelo apetite a risco."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-24": [
+    {"p": "Remover nomes de uma base garante anonimização?", "o": ["Não, o cruzamento com bases externas reidentifica", "Sim, sempre", "Sim, se houver ID numérico"], "porque": "Ataques de ligação cruzam campos restantes com dados externos."},
+    {"p": "Qual técnica adiciona ruído calibrado para limitar reidentificação?", "o": ["Privacidade diferencial", "Hash dos campos", "Embaralhamento de colunas"], "porque": "O ruído calibrado limita o que se infere sobre cada indivíduo."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-62": [
+    {"p": "Rótulos de sigilo comparados à habilitação do sujeito caracterizam qual controle?", "o": ["Mandatório (MAC)", "Discricionário (DAC)", "Por papéis (RBAC)"], "porque": "No MAC o sistema impõe o acesso; no DAC o dono decide."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-63": [
+    {"p": "Qual categoria é a A10 do OWASP Top 10:2021?", "o": ["SSRF", "Cadeia de suprimentos", "Broken Access Control"], "porque": "SSRF entrou como A10 em 2021; Broken Access Control é A01."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-64": [
+    {"p": "No X.800, o preenchimento de tráfego é mecanismo de que tipo?", "o": ["Específico", "Disseminado (pervasivo)", "Físico"], "porque": "Específicos incluem cifração, assinatura e traffic padding; disseminados incluem trilha e rótulo."},
+    {"p": "No X.800, a trilha de auditoria é mecanismo de que tipo?", "o": ["Disseminado (pervasivo)", "Específico", "De notarização"], "porque": "Disseminados: funcionalidade confiável, rótulo, detecção de evento, trilha, recuperação."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-48": [
+    {"p": "No IPSec, qual protocolo troca chaves e negocia SAs?", "o": ["IKE", "ESP", "SPD"], "porque": "AH e ESP protegem pacotes; SPD e SPI são estruturas, não protocolos."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-49": [
+    {"p": "O CRC é função criptográfica de integridade?", "o": ["Não, só detecta erros acidentais", "Sim, como o SHA-2", "Sim, é usado em assinaturas"], "porque": "Para integridade contra adulteração use hash criptográfico (SHA-1, SHA-2)."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-51": [
+    {"p": "IDS que compara pacotes com padrões armazenados detecta por quê?", "o": ["Assinatura", "Anomalia", "Reputação"], "porque": "Assinatura = padrão conhecido; anomalia = desvio do normal."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-52": [
+    {"p": "IPS em pontos estratégicos inspecionando tráfego de rede cabeada é o quê?", "o": ["NIPS", "HIPS", "WIPS"], "porque": "HIPS fica no host; WIPS é sem fio; NBA analisa fluxos."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-53": [
+    {"p": "Qual a ordem do ciclo de BAS (Breach and Attack Simulation)?", "o": ["Simular, ver resultados, priorizar, corrigir", "Relatar, simular, corrigir, priorizar", "Configurar defesas, simular, relatar"], "porque": "Primeiro simula ataques; por fim orienta a correção."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-55": [
+    {"p": "Quando usar supressão de atributo na anonimização?", "o": ["Atributo desnecessário ou impossível de anonimizar", "Sempre para datas e números", "Quando o atributo é muito genérico"], "porque": "Supressão remove o atributo inteiro; datas e números costumam ser generalizados."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-56": [
+    {"p": "Qual o propósito do controle 5.24 da ISO 27002:2022?", "o": ["Resposta rápida e ordenada a incidentes", "Coleta de evidências", "Segurança durante disrupção"], "porque": "5.24 planeja a gestão de incidentes; 5.28 evidências; 5.29 disrupção."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-57": [
+    {"p": "Na ISO 31000, quais as etapas do processo de avaliação de riscos?", "o": ["Identificação, análise e avaliação", "Escopo, tratamento e monitoramento", "Análise, tratamento e aceitação"], "porque": "Compreender natureza, fontes e consequências é a análise, dentro da avaliação."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-58": [
+    {"p": "No NIST 800-61, qual fator considera tempo e recursos para recuperar?", "o": ["Recuperabilidade", "Impacto funcional", "Impacto na informação"], "porque": "Prioriza-se por impacto funcional, impacto na informação e recuperabilidade."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-69": [
+    {"p": "No PaaS, o que é responsabilidade do cliente?", "o": ["Aplicação, dados e acessos", "Sistema operacional", "Rede física e armazenamento"], "porque": "O provedor gerencia até a plataforma, incluindo o SO."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-79": [
+    {"p": "Na ISO 27001:2022, mídia de armazenamento é controle de qual tema?", "o": ["Físico", "Tecnológico", "Pessoas"], "porque": "Mídia de armazenamento é o 7.10 (físico); trabalho remoto é 6.7 (pessoas)."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-80": [
+    {"p": "Qual claim do JWT indica o horário de emissão?", "o": ["iat", "exp", "jti"], "porque": "iat = issued at; exp = expiração; jti = ID do token."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-49": [
+    {"p": "No modelo de três linhas, quem é a primeira linha?", "o": ["Gestores e proprietários dos processos", "Auditoria interna", "Gestão de riscos e conformidade"], "porque": "1ª operação; 2ª riscos/conformidade; 3ª auditoria interna."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-63": [
+    {"p": "Impedir que informação de nível alto vá a canal de nível baixo é qual controle?", "o": ["Controle de fluxo", "Controle de inferência", "Controle de acesso"], "porque": "Fluxo regula o caminho da informação; acesso regula quem acessa o objeto."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-64": [
+    {"p": "Qual a fraqueza do modo ECB?", "o": ["Vaza padrões do texto claro", "Não é paralelizável", "Não exige padding"], "porque": "Blocos iguais geram cifrados iguais; serve para dados curtos e aleatórios."},
+    {"p": "Qual modo usa IV e encadeia blocos, ocultando padrões?", "o": ["CBC", "ECB", "CTR"], "porque": "CBC combina cada bloco com o cifrado anterior, partindo do IV."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-65": [
+    {"p": "Forjar outro arquivo com o mesmo hash de um arquivo conhecido ataca qual propriedade?", "o": ["Resistência à segunda pré-imagem", "Resistência à primeira pré-imagem", "Resistência a colisão"], "porque": "Segunda pré-imagem fixa uma entrada; colisão busca quaisquer duas iguais."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-66": [
+    {"p": "Multiplicar o cifrado RSA por aleatório antes da exponenciação mitiga qual ataque?", "o": ["Ataque de temporização", "Ataque de colisão", "Força bruta de chave"], "porque": "O blinding mascara os valores e torna o tempo imprevisível."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-68": [
+    {"p": "Qual princípio da ISO 31000 envolve as partes interessadas?", "o": ["Inclusiva", "Dinâmica", "Integrada"], "porque": "Envolvimento apropriado e oportuno traz conhecimentos e percepções."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-74": [
+    {"p": "Na ISO 27005, o que são ativos primários?", "o": ["Processos de negócio e informação", "Hardware e software", "Pessoal e instalações"], "porque": "Hardware, software, rede, pessoal e local são ativos de suporte."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-77": [
+    {"p": "Qual criptografia o WPA2 usa?", "o": ["AES-CCMP", "TKIP", "RC4"], "porque": "WEP = RC4; WPA = TKIP; WPA2 = AES-CCMP; WPA3 = SAE."},
+    {"p": "Qual padrão Wi-Fi introduziu o SAE?", "o": ["WPA3", "WPA2", "WEP"], "porque": "SAE substitui o PSK do WPA2 no WPA3."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-80": [
+    {"p": "O que é a âncora de confiança na validação de certificados?", "o": ["Certificado da raiz confiável pré-carregada", "A LCR da AC emissora", "O certificado do servidor"], "porque": "O caminho de certificação é montado a partir da raiz confiável."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-41": [
+    {"p": "O que o backup completo copia?", "o": ["Todos os dados selecionados", "Só o modificado desde o último backup", "Só o modificado desde o último completo"], "porque": "Completo copia tudo, alterado ou não."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-56": [
+    {"p": "O que guarda o arquivo known_hosts do SSH?", "o": ["Chaves públicas dos servidores acessados", "Chaves dos usuários autorizados", "Chaves privadas do cliente"], "porque": "known_hosts fica no cliente; authorized_keys fica no servidor."}
+  ],
+  "fgv-alema-2023-analista-sistemas-47": [
+    {"p": "DDoS é que tipo de ataque?", "o": ["Inundação (flood)", "Engenharia social", "Acesso oculto (backdoor)"], "porque": "Inunda o alvo com tráfego de muitas origens para esgotar recursos."}
+  ],
+  "fgv-alema-2023-analista-sistemas-48": [
+    {"p": "O que é o Blowfish?", "o": ["Cifra simétrica de bloco de 64 bits", "Função hash", "Criptossistema assimétrico"], "porque": "Chave variável de 32 a 448 bits; MD5 e SHA-2 são hash."}
+  ],
+  "fgv-alema-2023-analista-sistemas-52": [
+    {"p": "Na ISO 27001:2022, classificação da informação é controle de qual tema?", "o": ["Organizacional", "Tecnológico", "Físico"], "porque": "Classificação é 5.12; criptografia e DLP são tecnológicos."},
+    {"p": "Na ISO 27001:2022, acordo de confidencialidade é controle de qual tema?", "o": ["Pessoas", "Organizacional", "Tecnológico"], "porque": "NDA é o controle 6.6, tema pessoas."}
+  ],
+  "fgv-alema-2023-analista-sistemas-53": [
+    {"p": "Na ISO 27005, para quais cenários determinar o nível de risco?", "o": ["Todos os cenários de incidente relevantes", "Só os de consequência permanente", "Só os de fonte interna"], "porque": "Fontes externas e consequências temporárias também contam."},
+    {"p": "Na ISO 27005, o impacto pode ser expresso qualitativamente?", "o": ["Sim, qualitativa ou quantitativamente", "Não, só em valores monetários", "Não, só em probabilidades"], "porque": "A norma admite ambas as formas de expressar impacto."}
+  ],
+  "fgv-mpsc-2022-analista-ti-76": [
+    {"p": "Qual controle garante proteção proporcional à importância da informação?", "o": ["Classificação da informação", "Controle de acesso", "Conformidade legal"], "porque": "Classificar define o nível de proteção adequado à sensibilidade."}
+  ],
+  "fgv-mpsc-2022-analista-ti-79": [
+    {"p": "Site legítimo abrindo página idêntica em IP desconhecido indica qual ataque?", "o": ["Spoofing (DNS/pharming)", "Negação de serviço", "Backdoor"], "porque": "A resolução do site foi falsificada; DoS deixaria o site indisponível."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-29": [
+    {"p": "Usuário que executa ações além de suas permissões explora qual categoria OWASP?", "o": ["Broken Access Control", "Injection", "Identification and Authentication Failures"], "porque": "Ele autenticou legitimamente; a falha é de autorização (A01:2021)."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-56": [
+    {"p": "Para que só o destinatário leia, cifra-se com qual chave?", "o": ["Pública do destinatário", "Privada do remetente", "Pública do remetente"], "porque": "Só a privada do destinatário decifra; a privada do remetente serve para assinar."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-57": [
+    {"p": "Na ISO 27001:2013, sistema de gerenciamento de senhas pertence a qual objetivo?", "o": ["A.9.4 – acesso ao sistema e aplicação", "A.9.2 – gestão de acesso do usuário", "A.9.1 – política de controle de acesso"], "porque": "O controle A.9.4.3 é o sistema de gerenciamento de senhas."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-33": [
+    {"p": "O que o CCMP do WPA2 usa?", "o": ["AES-CTR e CBC-MAC de 128 bits", "RC4 com XOR de fluxo", "CRC-32 como ICV"], "porque": "CTR dá sigilo, CBC-MAC dá integridade; CRC-32 é do WEP."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-36": [
+    {"p": "Usar pretexto por telefone para obter dados de alguém é o quê?", "o": ["Engenharia social", "Poisoning", "Sniffing"], "porque": "Manipular pessoas para obter informação é engenharia social."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-38": [
+    {"p": "No STRIDE, qual ameaça viola a confidencialidade?", "o": ["Information Disclosure", "Tampering", "Repudiation"], "porque": "Spoofing-autenticidade, Tampering-integridade, Repudiation-não repúdio, DoS-disponibilidade."},
+    {"p": "No STRIDE, Elevation of Privilege viola qual propriedade?", "o": ["Autorização", "Integridade", "Disponibilidade"], "porque": "Escalar privilégio burla os limites de autorização."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-39": [
+    {"p": "Software que testa combinações até descobrir a senha realiza qual ataque?", "o": ["Força bruta", "Session hijacking", "Man in the middle"], "porque": "Senhas fortes são a defesa contra força bruta."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-40": [
+    {"p": "Inserir muitos dados variados e observar travamentos é qual técnica?", "o": ["Fuzzing", "Spoofing", "Exploração de porta aberta"], "porque": "Fuzzing revela vulnerabilidades pela reação a entradas malformadas."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-41": [
+    {"p": "No MITRE ATT&CK, criar uma conta no sistema é técnica de qual tática?", "o": ["Persistência", "Evasão de defesa", "Exfiltração"], "porque": "A conta garante retorno após reinícios ou troca de senhas."},
+    {"p": "No MITRE ATT&CK, packing de binário serve a qual tática?", "o": ["Evasão de defesa", "Persistência", "Acesso inicial"], "porque": "Packing e ADS ocultam o malware das defesas."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-42": [
+    {"p": "Digitar ' or '1'='1 no login é qual ataque?", "o": ["SQL injection para burlar autenticação", "Cross-site scripting", "Command injection"], "porque": "A condição do WHERE fica sempre verdadeira."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-43": [
+    {"p": "Qual operador do Google restringe resultados a um domínio?", "o": ["site:", "inurl:", "intitle:"], "porque": "inurl: busca na URL; intitle: no título; link: links para a página."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-44": [
+    {"p": "O que é uma rainbow table?", "o": ["Tabela pré-computada de hash para senha", "Ferramenta de quebra como o Hashcat", "Reuso do hash para autenticar"], "porque": "Muito eficaz contra hashes sem salt; pass the hash é outra técnica."},
+    {"p": "Qual defesa neutraliza rainbow tables?", "o": ["Usar salt nos hashes", "Usar CRC nas senhas", "Trocar o hash por Base64"], "porque": "O salt torna inútil a tabela pré-computada."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-45": [
+    {"p": "Qual backup copia o alterado desde o último completo?", "o": ["Diferencial", "Incremental", "Completo"], "porque": "Incremental usa como base o último backup de qualquer tipo."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-46": [
+    {"p": "O que a BIA (análise de impacto no negócio) define?", "o": ["Período máximo tolerável de disrupção", "Estrutura de resposta e comunicação", "Prazo padrão único para tudo"], "porque": "A BIA mede impactos no tempo; estratégias e planos vêm depois."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-47": [
+    {"p": "Na NC 05, ETIR central coordenando ETIRs distribuídas é qual modelo?", "o": ["Combinado ou misto", "Centralizado", "Descentralizado"], "porque": "A central define estratégias e fala com o CTIR Gov; as regionais executam."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-49": [
+    {"p": "Quantos níveis de severidade tem o syslog?", "o": ["Oito (0 a 7)", "Cinco (1 a 5)", "Dez (0 a 9)"], "porque": "Na RFC 5424 o originador pode ainda enviar a vários coletores."},
+    {"p": "A RFC 5424 (syslog) obriga o uso de TCP?", "o": ["Não, o transporte é independente", "Sim, sempre TCP", "Sim, sempre TLS"], "porque": "São três camadas: conteúdo, aplicação e transporte separado."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-51": [
+    {"p": "Que tipo de controle de acesso o SELinux implementa?", "o": ["Mandatório (MAC)", "Só discricionário (DAC)", "Por papéis apenas"], "porque": "SELinux e AppArmor usam o framework LSM para impor MAC."},
+    {"p": "O KPTI mitiga qual vulnerabilidade?", "o": ["Meltdown", "Heartbleed", "Shellshock"], "porque": "KPTI isola as tabelas de páginas do kernel do espaço de usuário."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-52": [
+    {"p": "Qual cabeçalho HTTP previne clickjacking?", "o": ["X-Frame-Options", "Strict-Transport-Security", "Expect-CT"], "porque": "Impede carregar a página em iframe; CSP frame-ancestors também serve."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-55": [
+    {"p": "Keylogger e screenlogger são tipos de quê?", "o": ["Spyware", "Worm", "Botnet"], "porque": "Capturam o que o usuário digita ou vê e enviam ao atacante."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-33": [
+    {"p": "Provar a autoria de uma operação e impedir sua negação é qual princípio?", "o": ["Irretratabilidade", "Autenticidade", "Integridade"], "porque": "Autenticidade confirma identidade; não repúdio impede negar autoria."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-34": [
+    {"p": "Qual cifra usa matriz 4x4 (state) e 10, 12 ou 14 rodadas?", "o": ["AES", "DES", "3DES"], "porque": "Rodadas variam com a chave de 128/192/256 bits; DES tem 16 rodadas fixas."}
+  ]
+}

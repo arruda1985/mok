@@ -1,0 +1,2510 @@
+[
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-36",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Prefeito do Município Beta deu ao seu chefe de gabinete a incumbência de realizar estudos a respeito da possibilidade de ser apresentado projeto de lei à Câmara Municipal dispondo que os servidores que exercessem funções de confiança pelo lapso temporal de oito anos consecutivos teriam o direito de continuar a receber o respectivo valor, mesmo após a sua exoneração, juntamente com a contraprestação pecuniária relativa ao cargo.\n\nA respeito da medida alvitrada pelo Prefeito Municipal, segundo a Constituição Federal de 1988 (CF88), assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "É vedada apenas em relação ao exercício da função de confiança, mas é admitida em relação ao exercício de cargo em comissão."
+   },
+   {
+    "letra": "B",
+    "texto": "Somente é admitida caso haja contribuição, incidente sobre o respectivo valor, para o regime próprio de previdência social mantido pelo respectivo ente federativo."
+   },
+   {
+    "letra": "C",
+    "texto": "É vedada, não sendo admitida em relação a qualquer vantagem de caráter temporário ou vinculada ao exercício de função de confiança ou cargo em comissão."
+   },
+   {
+    "letra": "D",
+    "texto": "É expressamente admitida pela ordem constitucional, o que decorre do princípio da segurança jurídica, mas pressupõe o exercício da função de confiança por dez anos consecutivos."
+   },
+   {
+    "letra": "E",
+    "texto": "Somente é admitida em relação ao recebimento de vantagem de caráter temporário pelo ocupante de cargo efetivo, não pelo desempenho de função de confiança ou de cargo em comissão, cujos ocupantes são demissíveis ad nutum."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-40",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A respeito do ato normativo editado pelo Estado Alfa que disciplinou as competências do Tribunal de Contas do respectivo ente federativo, analise as afirmativas a seguir.\n\nI. Estatuiu que constatada ilegalidade em algum feito, deve ser assinado prazo para a sua correção.\n\nII. Estatuiu que a sustação de contratos administrativos deve ser sucedida de comunicação à Assembleia Legislativa.\n\nIII. Estatuiu que a alteração do ato de aposentação, por ocasião da análise de sua legalidade para fins de registro, deve ser antecedida de observância das garantias do contraditório e da ampla defesa.\n\nConsiderando os balizamentos estabelecidos pela Constituição da República e a simetria que deve ser observada na organização do Tribunal de Contas do Estado Alfa, está correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-57",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando os conceitos básicos e os aspectos da aplicabilidade da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), analise as afirmativas a seguir.\n\nI. Qualquer informação relacionada a uma pessoa identificada ou identificável é considerada dado pessoal.\n\nII. As organizações podem, em alguns casos, adotar medidas de segurança para proteger os dados pessoais contra acessos não autorizados e vazamentos.\n\nIII. Apenas os dados necessários para o cumprimento da finalidade devem ser coletados e tratados.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-21",
+  "topicos": [
+   {
+    "id": "responsabilidade-civil-estado",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Antônio foi recentemente investido no cargo de analista de planejamento e gestão governamental do Município de Belo Horizonte, após aprovação em concurso público.\n\nNo exercício de suas atribuições, Antônio praticou ato ilícito que causou prejuízo a Júlio. Em razão disso, está receoso de o prejudicado ajuizar diretamente, em face dele, ação de responsabilização civil.\n\nNessa situação hipotética, à luz da orientação do Supremo Tribunal Federal, Júlio deverá ajuizar ação de responsabilização civil em face",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "apenas de Antônio, na qualidade de mandatário do ente federativo."
+   },
+   {
+    "letra": "B",
+    "texto": "de Antônio ou da Prefeitura, pois o agente expressa a vontade do órgão."
+   },
+   {
+    "letra": "C",
+    "texto": "apenas do Município, cuja vontade foi manifestada por meio do agente Antônio."
+   },
+   {
+    "letra": "D",
+    "texto": "apenas da Prefeitura, que é o órgão responsável pela manifestação da vontade do ente federativo em questão."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-22",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao estudar os contratos da Administração Pública, Maria verificou que existe uma característica marcante e diferenciadora do regime jurídico daqueles designados de contratos administrativos, sendo correto afirmar que se trata",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "das cláusulas exorbitantes."
+   },
+   {
+    "letra": "B",
+    "texto": "do prazo determinado."
+   },
+   {
+    "letra": "C",
+    "texto": "do formalismo."
+   },
+   {
+    "letra": "D",
+    "texto": "da pessoalidade."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-23",
+  "topicos": [
+   {
+    "id": "poderes-administrativos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Poder Público, de forma proporcional, utilizou-se da força para dissolver um tumulto ocorrido em praça pública, que estava colocando em risco a incolumidade física e a segurança das pessoas, sem amparo em decisão judicial.\n\nNessa situação hipotética, observa-se a manifestação de um poder da Administração Pública e de um atributo que lhe é atinente.\n\nAssinale a opção que os indica.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Poder de polícia e imperatividade."
+   },
+   {
+    "letra": "B",
+    "texto": "Poder disciplinar e discricionariedade."
+   },
+   {
+    "letra": "C",
+    "texto": "Poder disciplinar e coercitividade."
+   },
+   {
+    "letra": "D",
+    "texto": "Poder de polícia e autoexecutoriedade."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-24",
+  "topicos": [
+   {
+    "id": "bens-intervencao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No exercício de suas atribuições como analista de planejamento e gestão governamental do Município de Belo Horizonte, José foi questionado acerca do conceito de domínio público.\n\nJosé respondeu, corretamente, que os bens públicos são aqueles pertencentes",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "às autarquias."
+   },
+   {
+    "letra": "B",
+    "texto": "às sociedades de economia mista federais."
+   },
+   {
+    "letra": "C",
+    "texto": "às empresas públicas estaduais."
+   },
+   {
+    "letra": "D",
+    "texto": "às entidades qualificadas como organizações sociais."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-25",
+  "topicos": [
+   {
+    "id": "processo-administrativo",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Fátima, ao ser investida em cargo efetivo após a realização de concurso público, decidiu se inteirar acerca das questões atinentes ao exercício da respectiva competência, bem como quanto a viabilidade, as peculiaridades e os limites da delegação das respectivas atribuições.\n\nAssinale a opção que indica, corretamente, a conclusão a que ela chegou.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A delegação de competência é irrevogável."
+   },
+   {
+    "letra": "B",
+    "texto": "As matérias de competência exclusiva, em regra, podem ser objeto de delegação."
+   },
+   {
+    "letra": "C",
+    "texto": "As decisões adotadas por delegação considerar-se-ão editadas pelo delegado."
+   },
+   {
+    "letra": "D",
+    "texto": "A competência é renunciável, submetendo-se à discricionariedade do agente que ocupa o cargo."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-22",
+  "topicos": [
+   {
+    "id": "anticorrupcao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Karla, servidora pública do Município de Cuiabá, foi questionada sobre as peculiaridades da Lei nº 12.846/2013 (Lei Anticorrupção), notadamente em relação aos aspectos atinentes à competência.\n\nDiante dessa situação hipotética, assinale a assertiva que indica a resposta correta a ser dada por Karla, com base no aludido Diploma Legal.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A competência para a instauração e o julgamento do processo administrativo de apuração de responsabilidade da pessoa jurídica poderá ser delegada, bem como objeto de subdelegação."
+   },
+   {
+    "letra": "B",
+    "texto": "O processo administrativo para apuração da responsabilidade de pessoa jurídica será conduzido por comissão designada pela autoridade instauradora e composta por 2 (dois) ou mais servidores ocupantes de cargos efetivos, que não precisam ter alcançado a estabilidade."
+   },
+   {
+    "letra": "C",
+    "texto": "A comissão responsável por conduzir o processo administrativo de responsabilização poderá, cautelarmente, propor à autoridade instauradora que suspenda os efeitos do ato ou processo objeto da investigação, além de ser competente determinar medida de busca e apreensão."
+   },
+   {
+    "letra": "D",
+    "texto": "Caso as autoridades administrativas competentes fiquem omissas em promover a responsabilização administrativa com base na lei em comento, a aplicação de tais penalidades poderá ser objeto de ação ajuizada pelo Ministério Público."
+   },
+   {
+    "letra": "E",
+    "texto": "É vedada a desconsideração da personalidade jurídica no exercício da competência administrativa, havendo expressa proibição quanto à extensão dos efeitos das sanções aplicadas à pessoa jurídica aos seus administradores e sócios com poderes de administração, em qualquer caso."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-23",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com vistas a regulamentar os dispositivos constitucionais que conferem ênfase ao controle interno, o Município de Cuiabá fez editar a Lei nº 5.494/2011, que dispõe sobre a implantação do Sistema de Controle Interno da Administração Pública Municipal e dá outras providências, com vistas a assegurar a fiscalização contábil, financeira, orçamentária, operacional e patrimonial. À luz do disposto expressamente no Art. 70 da CRFB/88 e textualmente referido na mencionada norma municipal, é correto afirmar que a aludida fiscalização é realizada quanto à",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "conveniência, oportunidade e efetividade."
+   },
+   {
+    "letra": "B",
+    "texto": "legalidade, legitimidade e economicidade."
+   },
+   {
+    "letra": "C",
+    "texto": "motivação, eficiência e relatividade."
+   },
+   {
+    "letra": "D",
+    "texto": "consensualidade, obrigatoriedade e exigibilidade."
+   },
+   {
+    "letra": "E",
+    "texto": "efetividade, eficiência e executoriedade."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-24",
+  "topicos": [
+   {
+    "id": "responsabilidade-civil-estado",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sociedade Borabombar desenvolve atividade empresarial relacionada a venda de artigos para festas, mas, seus representantes, cladestinamente, decidiram vender fogos de artifício para incrementar o negócio, sendo certo que foram realizadas inúmeras denúncias junto ao poder público local acerca de tal fato, sem que qualquer providência fosse adotada pelos agentes competentes municipais.\n\nDiante do indevido acondicionamento dos referidos produtos irregulares no fundo do depósito da respectiva loja, houve uma explosão que ocasionou danos materiais e morais a Amaury, que foi atingido pelos destroços quando transitava na localidade no momento do trágico evento.\n\nPor considerar que o Município deve ser civilmente responsabilizado, em decorrência de sua obrigação de fiscalizar tais atividades empresariais, Amaury visa a ajuizar ação indenizatória em face do mencionado ente federativo.\n\nDiante dessa situação hipotética, assinale a opção correta, à luz da orientação do Supremo Tribunal Federal.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Considerando que o comércio de fogos de artifício é uma atividade que põe em risco à coletividade, o ordenamento prevê a responsabilização do Município com base na teoria do risco integral com relação ao exercício da respectiva fiscalização."
+   },
+   {
+    "letra": "B",
+    "texto": "Não é cabível a responsabilização do Município por omissão no dever de fiscalização, em qualquer caso, na medida em que os entes federativos não podem ser considerados seguradores universais, sendo uma das situações em que o ordenamento prevê expressamente a irresponsabilidade do Estado."
+   },
+   {
+    "letra": "C",
+    "texto": "Tendo em vista que a ausência de fiscalização corresponde a uma conduta omissiva do ente federativo, a responsabilização civil do Município na hipótese narrada é subjetiva, sendo indispensável a demonstração do elemento subjetivo para a sua caracterização."
+   },
+   {
+    "letra": "D",
+    "texto": "Considerando que a responsabilidade pela explosão é da sociedade que acondicionou os produtos indevidamente, eventual responsabilização do Município apenas pode ser subsidiária, na medida em que não há causalidade imediata entre a sua omissão e o dano."
+   },
+   {
+    "letra": "E",
+    "texto": "A caracterização da responsabilidade objetiva do Município em tais casos exige a violação de um dever jurídico específico de agir, como se infere do caso narrado, em que as inúmeras denúncias demonstram que as irregularidades praticadas pelo particular eram de conhecimento do poder público."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-25",
+  "topicos": [
+   {
+    "id": "bens-intervencao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Marlon, servidor público do Município Ômega, passou a exercer atribuições relacionadas à gestão dos bens públicos do referido ente federativo, razão pela qual teve que aprofundar os seus conhecimentos acerca do respectivo regime jurídico.\n\nTendo em conta a classificação dos bens públicos e as peculiaridades do respectivo regime jurídico, à luz do ordenamento pátrio, assinale a alternativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Os bens de dominicais são os únicos que podem ser usucapidos, mas são considerados inalienáveis."
+   },
+   {
+    "letra": "B",
+    "texto": "Os bens de uso comum do povo são imprescritíveis e inalienáveis, mas podem ser penhorados no âmbito da execução contra a Fazenda Pública."
+   },
+   {
+    "letra": "C",
+    "texto": "Apenas os bens dominicais são considerados passíveis de alienação, preenchidos os demais requisitos legais, pois estão desafetados."
+   },
+   {
+    "letra": "D",
+    "texto": "Os bens de uso comum e os de uso especial podem ser usucapidos, sendo, no entanto, inviável a sua alienação enquanto mantida a respectiva destinação."
+   },
+   {
+    "letra": "E",
+    "texto": "Somente os bens de uso comum do povo não podem usucapidos, considerando a sua especial afetação."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-27",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em determinado Município, após a realização de estudos acerca da melhor forma de impulsionar a eficiência da Administração Pública, concluiu-se que seria pertinente a criação de uma entidade administrativa para exercer atividade regulatória no âmbito dos serviços públicos locais, a qual deveria ser dotada das seguintes características: personalidade jurídica de direito público, autonomia funcional, decisória, administrativa e financeira reforçadas, ausência de subordinação hierárquica, investidura a termo de seus dirigentes e estabilidade durante os mandatos.\n\nNesse contexto, à luz da jurisprudência do Supremo Tribunal Federal acerca do tema, assinale a alternativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "As características apontadas delimitam uma Agência Reguladora, entidade que, contudo, não pode ser criada pelos Municípios no âmbito de sua organização administrativa, na medida em que apenas podem ser instituídas pela União."
+   },
+   {
+    "letra": "B",
+    "texto": "O Município deveria criar um órgão colegiado na estrutura da Secretaria dos serviços públicos em análise, a fim de conferir-lhe as características delineadas nos mencionados estudos para o exercício da atividade regulatória."
+   },
+   {
+    "letra": "C",
+    "texto": "Diante das características narradas, deve ser criada uma empresa pública, a qual deverá ser outorgado o monopólio dos serviços públicos em questão, a fim de que lhe seja conferido o tratamento de Fazenda Pública."
+   },
+   {
+    "letra": "D",
+    "texto": "Não é viável a criação da referida entidade administrativa com a característica de ausência de subordinação hierárquica, pois necessariamente existe hierarquia entre a Administração Direta e a Indireta."
+   },
+   {
+    "letra": "E",
+    "texto": "Considerando a característica atinente à investidura de seus dirigentes, a norma que venha a criar a entidade administrativa em comento não poderá estabelecer a viabilidade de exoneração ad nutum de tais dirigentes."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-28",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Instada a se manifestar acerca da viabilidade de uma decisão administrativa, controladora ou judicial ser tomada com base em valores jurídicos abstratos, à luz do disposto na Lei nº 4.657/42, com a redação conferida pela Lei nº 13.655/2018, Vanessa esclareceu corretamente que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a tomada de decisão com base em valores jurídicos abstratos, sem que sejam consideradas as consequências práticas da decisão é aplicável apenas na esfera administrativa, não sendo pertinente em relação às esferas controladora e judicial;"
+   },
+   {
+    "letra": "B",
+    "texto": "somente a esfera judicial não se submete à proibição de que sejam tomadas decisões com bases em valores abstratos, sem que sejam consideradas as consequências práticas da decisão, diferentemente das esferas administrativa e controladora;"
+   },
+   {
+    "letra": "C",
+    "texto": "a vedação quanto à decisão com base em valores jurídicos abstratos é absoluta no âmbito da esfera controladora da Administração, persistindo a proibição mesmo que sejam indicadas as consequências práticas da decisão;"
+   },
+   {
+    "letra": "D",
+    "texto": "a esfera administrativa é a única ressalvada da proibição de que não se decidirá com base em valores abstratos, desde que indicadas as consequências práticas da decisão;"
+   },
+   {
+    "letra": "E",
+    "texto": "a restrição quanto à tomada de decisão pautada em valores abstratos, sem que sejam consideradas suas consequências práticas, é aplicável nas esferas administrativa e controladora, bem como na judicial."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-50",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em decorrência de uma situação fática em que foi necessário explicar as fases do procedimento licitatório, à luz do disposto na Lei nº 14.133/2021, especificamente em relação à fase de habilitação, Yanna asseverou corretamente que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a fase de habilitação será necessariamente posterior à fase de julgamento, de modo que, em qualquer caso, será exigida apenas a apresentação dos documentos de habilitação jurídica e técnica apenas do licitante vencedor."
+   },
+   {
+    "letra": "B",
+    "texto": "na análise dos documentos de habilitação, a comissão de licitação não poderá sanar eventuais erros ou falhas, mesmo que não alterem a substância e validade jurídica dos documentos, devendo necessariamente inabilitar o licitante."
+   },
+   {
+    "letra": "C",
+    "texto": "a habilitação fiscal, social e trabalhista visa a demonstrar a capacidade de o licitante exercer direitos e assumir obrigações, sendo certo que a documentação a ser apresentada por ele limita-se à comprovação de existência jurídica da pessoa e, quando cabível, de autorização para o exercício da atividade a ser contratada."
+   },
+   {
+    "letra": "D",
+    "texto": "após a entrega dos documentos para habilitação, não será permitida a substituição ou a apresentação de novos documentos, salvo em situações excepcionais, em sede de diligência, tais como para atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas."
+   },
+   {
+    "letra": "E",
+    "texto": "a habilitação econômico-financeira deve ser comprovada de forma objetiva, por coeficientes e índices econômicos previstos no edital, que poderá criar índices e valores para a avaliação de situação econômico-financeira suficiente para o cumprimento das obrigações decorrentes da licitação, ainda que não sejam usualmente adotados."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-51",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Acerca da penalidade de impedimento de licitar e contratar com a Administração Pública, nos termos da Lei nº 14.133/2021, é correto afirmar que tal sanção",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é a mais grave prevista na norma em comento, de modo que é a única que não pode ser cumulada com a multa, diferentemente das demais penalidades administrativas."
+   },
+   {
+    "letra": "B",
+    "texto": "admite a reabilitação do licitante ou contratado, mediante o preenchimento cumulativo dos requisitos legais, dentre os quais, o transcurso do prazo mínimo de 1 (um) ano da aplicação da penalidade."
+   },
+   {
+    "letra": "C",
+    "texto": "não poderá ser aplicada nas infrações em que o responsável deixar de entregar a documentação exigida, nem naquela em que ele não mantiver a proposta, salvo em decorrência de fato superveniente devidamente justificado."
+   },
+   {
+    "letra": "D",
+    "texto": "impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos."
+   },
+   {
+    "letra": "E",
+    "texto": "quando aplicada por órgão do Poder Executivo, será de competência exclusiva de Ministro de Estado, de Secretário Estadual ou de Secretário Municipal e, quando aplicada por autarquia ou fundação, será de competência exclusiva da autoridade máxima da entidade."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-53",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Diante das definições constantes da Lei nº 13.019/2014, com as alterações promovidas pela Lei nº 13.204/2015, que estabelece o regime jurídico das parcerias entre Administração Pública e as organizações da sociedade civil, assinale a alternativa que indica a correta delimitação de instrumento por ela definido e que se submete às exigências da mencionada norma.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Termo de parceria é o instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil para a consecução de finalidades de interesse público e recíproco que não envolvam a transferência de recursos financeiros."
+   },
+   {
+    "letra": "B",
+    "texto": "Termo de colaboração é o instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil de interesse público, devidamente qualificadas nos termos da legislação de regência, para a consecução de finalidades de interesse público e recíproco."
+   },
+   {
+    "letra": "C",
+    "texto": "Acordo de cooperação é instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil para a consecução de finalidades de interesse público e recíproco propostas pela administração pública que envolvam a transferência de recursos financeiros."
+   },
+   {
+    "letra": "D",
+    "texto": "Termo de fomento é o instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil para a consecução de finalidades de interesse público e recíproco propostas pelas organizações da sociedade civil, que envolvam a transferência de recursos financeiros."
+   },
+   {
+    "letra": "E",
+    "texto": "Contrato de gestão é o instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil para a consecução de finalidades de interesse público e recíproco propostas tanto pelas organizações da sociedade civil quanto pela Administração, desde que não envolvam a transferência de recursos financeiros."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-54",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "As situações a seguir elencadas, em relação às quais existem diversos fornecedores e viabilidade de competição, foram submetidas à apreciação para fins de aferir a possibilidade de realização de uma contratação direta:\n\nI. Contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano, considerando que naquela licitação não foram apresentadas propostas válidas.\n\nII. Contratação que tenha por objeto aquisição de medicamentos destinados exclusivamente ao tratamento de doenças raras definidas pelo Ministério da Saúde.\n\nIII. Contratação que tenha por objeto bens ou serviços produzidos ou prestados no País que envolvam, cumulativamente, alta complexidade tecnológica e defesa nacional.\n\nNesse cenário, assinale a alternativa que indica corretamente as situações que são consideradas de inexigibilidade de licitação nos termos da Lei nº 14.133/2021.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Todas as situações descritas."
+   },
+   {
+    "letra": "B",
+    "texto": "Apena a situação descrita em I."
+   },
+   {
+    "letra": "C",
+    "texto": "Apenas a situação descrita em III."
+   },
+   {
+    "letra": "D",
+    "texto": "Apenas nas situações descritas em II e III."
+   },
+   {
+    "letra": "E",
+    "texto": "Nenhuma das situações descritas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-55",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considerando as impugnações previstas na Lei nº 14.133/2021, bem como as normas atinentes ao controle das licitações e contratações, assinale a opção correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A impugnação do edital de licitação para solicitar esclarecimentos sobre seus termos somente pode ser realizada pelos licitantes habilitados, que são os únicos legitimados para tanto;"
+   },
+   {
+    "letra": "B",
+    "texto": "Os integrantes de todas as linhas de defesa, têm o dever de prontamente invalidar as licitações e contratações que apresentem vício na sua realização, inclusive em relação às simples impropriedades formais;"
+   },
+   {
+    "letra": "C",
+    "texto": "A resposta à impugnação ou ao pedido de esclarecimento devidamente realizado, deve ser divulgada em sítio eletrônico oficial imediatamente após a data designada para a abertura do certame;"
+   },
+   {
+    "letra": "D",
+    "texto": "É vedado aos tribunais de contas suspender o procedimento licitatório, no âmbito do controle que por ele é exercido sobre as licitações e contratações, que integra a terceira linha de defesa;"
+   },
+   {
+    "letra": "E",
+    "texto": "Qualquer licitante, contratado ou pessoa física ou jurídica poderá representar aos órgãos de controle interno ou ao tribunal de contas competente contra irregularidades na aplicação da lei de licitações."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cgmcuiaba-2024-auditor-56",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao analisar as disposições da Lei nº 14.133/2021 que versam sobre as cláusulas que devem constar do edital de licitação para registro de preços, Rosalina verificou corretamente que tal instrumento convocatório deverá dispor sobre",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "as especificações da licitação, sendo vedado indicar a quantidade máxima de cada item que poderá adquirida;"
+   },
+   {
+    "letra": "B",
+    "texto": "as hipóteses de cancelamento da ata de registro de preços e suas consequências;"
+   },
+   {
+    "letra": "C",
+    "texto": "o critério de julgamento da licitação que será de melhor técnica ou conteúdo artístico ou de menor preço;"
+   },
+   {
+    "letra": "D",
+    "texto": "a impossibilidade de prever preços diferentes quando o objeto for realizado ou entregue em locais diferentes;"
+   },
+   {
+    "letra": "E",
+    "texto": "a possibilidade de participação do órgão ou entidade em várias atas de registro de preços com o mesmo objeto no prazo de validade daquela de que já tiver participado."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-sistemas-tarde-64",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Lei nº 13.709/2018 - Lei Geral de Proteção de Dados Pessoais (LGPD) impõe às pessoas jurídicas de direito público obrigações de transparência ativa. Um conjunto de informações previstos na LGPD, para o qual deve ser dada publicidade, inclui:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "e-mail funcional, além de primeiro e último nome do controlador, do operador e do encarregado;"
+   },
+   {
+    "letra": "B",
+    "texto": "nome e cargo do encarregado, juntamente com telefone e e-mail específico para orientação e esclarecimento de dúvidas;"
+   },
+   {
+    "letra": "C",
+    "texto": "nome completo e matrícula do controlador, juntamente com e-mail funcional para orientação e esclarecimento de dúvidas;"
+   },
+   {
+    "letra": "D",
+    "texto": "e-mail e telefone, para ligações gratuitas, da pessoa jurídica de direito público ou privado responsável pelos agentes de tratamento;"
+   },
+   {
+    "letra": "E",
+    "texto": "CNPJ do operador, quando pessoa jurídica de direito público ou privado, além de e-mail específico para pleito de direitos por parte da pessoa natural."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-10",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O sistema CVMWeb armazena os dados pessoais dos consultores de valores mobiliários, como nome, telefone e e-mail. Uma entidade financeira privada solicita, ao setor de recursos humanos da CVM, os dados de contato dos consultores cadastrados para oferecer linhas de crédito e financiamento imobiliário. Nesse contexto, é correto afirmar que o pedido foi:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "negado, pois há incompatibilidade entre a finalidade original da coleta e a finalidade proposta para o compartilhamento, além de não haver enquadramento em uma das exceções previstas (Art. 26º, § 1, da LGPD);"
+   },
+   {
+    "letra": "B",
+    "texto": "analisado pela autoridade competente, que decidiu que os dados dos consultores inativos poderão ser compartilhados atendendo ao princípio da não discriminação (Art. 6º, IX, da LGPD);"
+   },
+   {
+    "letra": "C",
+    "texto": "enviado para a Autoridade Nacional de Privacidade de Dados, que deverá emitir um parecer autorizando o compartilhamento (Art. 30º, da LGPD);"
+   },
+   {
+    "letra": "D",
+    "texto": "atendido, com base no Art. 7º, II, da LGPD, segundo o qual o compartilhamento de dados pessoais pelo Poder Público poderá ser realizado “para o cumprimento de obrigação legal ou regulatória pelo controlador”;"
+   },
+   {
+    "letra": "E",
+    "texto": "legitimado pelo Art. 26º § 1º da LGPD: “É autorizado ao Poder Público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso desde que previamente tratados.”"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-36",
+  "topicos": [
+   {
+    "id": "lai",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Lei nº 12.527, de 18 de novembro de 2011, dispõe sobre as restrições de acesso à informação. Nesses termos, a lei traz diversos temas que permeiam a classificação da informação. Sobre esse assunto, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "as informações podem ser classificadas como ultrassigilosas, sigilosas ou reservadas, sendo certo que a decisão respectiva é discricionária, porquanto a lei não prevê balizas."
+   },
+   {
+    "letra": "B",
+    "texto": "a decisão de classificação de uma informação é pública e de acesso a qualquer interessado, independentemente de demonstração de interesse, embora classificada a informação."
+   },
+   {
+    "letra": "C",
+    "texto": "findo o prazo de classificação ou ocorrido o evento constituidor do termo final, para que o acesso se torne público são necessários procedimento próprio e decisão específica."
+   },
+   {
+    "letra": "D",
+    "texto": "a informação que verse sobre conduta que implique violação dos direitos humanos praticada por agentes públicos ou a mando de autoridades públicas não pode ser objeto de restrição de acesso."
+   },
+   {
+    "letra": "E",
+    "texto": "a lei permite a desclassificação, mas não a redução de prazo de informação classificada, devendo a reavaliação ser feita pela autoridade classificadora ou outra superior, mediante provocação ou de ofício."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-39",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "As sanções administrativas estão positivadas na Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), em capítulo intitulado de fiscalização. Com relação ao quadro legal sancionatório mencionado, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é possível a aplicação de sanções sem a formalização de processo administrativo correspondente, em caso no qual se constate que o agente de tratamento de dados é violador contumaz da citada lei."
+   },
+   {
+    "letra": "B",
+    "texto": "a lei contempla expressamente diversos parâmetros e critérios a serem considerados na aplicação da sanção, como, por exemplo, a gravidade da infração, a boa fé e o fato de o infrator ter nacionalidade estrangeira."
+   },
+   {
+    "letra": "C",
+    "texto": "eventual aplicação da sanção de multa simples a órgão público deverá considerar a arrecadação tributária do ente federativo a que pertença e o orçamento afetado para o desenvolvimento de suas atividades."
+   },
+   {
+    "letra": "D",
+    "texto": "o produto da arrecadação das multas aplicadas pela Autoridade Nacional de Proteção de Dados, inscritas ou não em dívida ativa, será destinado diretamente às pessoas naturais cujo direito à proteção de dados foi violado."
+   },
+   {
+    "letra": "E",
+    "texto": "em caso de vazamento individual, a lei contempla a possibilidade de conciliação direta entre controlador e titular, estando aquele, na hipótese de inexistência de acordo, sujeito à aplicação das penalidades previstas no capítulo mencionado."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-40",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Lei nº 13.709, de 14 de agosto de 2018, trouxe ao ordenamento jurídico duas figuras jurídicas importantes no sistema de proteção de dados pessoais. Sobre o desenho legal da Autoridade Nacional de Proteção de Dados e o Conselho Nacional de Proteção de Dados Pessoais e da Privacidade, é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "atualmente, Conselho Nacional de Proteção de Dados Pessoais e da Privacidade possui natureza de empresa pública federal e a Autoridade Nacional de Proteção de Dados é órgão da administração pública federal."
+   },
+   {
+    "letra": "B",
+    "texto": "o Conselho Diretor é composto de representantes, titulares e suplentes, da Câmara dos Deputados, do Comitê Gestor da Internet do Brasil, do Senado Federal, do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público."
+   },
+   {
+    "letra": "C",
+    "texto": "o Conselho Nacional de Proteção de Dados Pessoais e da Privacidade possui atribuição de sugerir ações a serem realizadas pela Autoridade Nacional de Proteção de Dados e disseminar o conhecimento sobre a proteção de dados pessoais e da privacidade à população."
+   },
+   {
+    "letra": "D",
+    "texto": "os membros do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade somente perderão seus cargos em virtude de renúncia, condenação judicial transitada em julgado ou pena de demissão decorrente de processo administrativo disciplinar."
+   },
+   {
+    "letra": "E",
+    "texto": "a Autoridade Nacional de Proteção de Dados é uma das integrantes do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade, figurando como conselheira presidente, na hipótese de nomeação pelo Presidente da República."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-50",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma agência governamental, que gerencia dados pessoais, precisa se adequar à lei no 13.709/2018, no que tange ao tratamento de dados pessoais sensíveis sem fornecimento de consentimento do titular. Nesse caso, um sistema dessa agência, para tratar desse tipo de dados, deve estar de acordo com uma das hipóteses indispensáveis observadas nessa lei, para o qual utiliza-se tais dados para",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o acesso aos dados pessoais sensíveis que servem para divulgação de resultados de quaisquer estudos ou pesquisas de saúde pública."
+   },
+   {
+    "letra": "B",
+    "texto": "o acesso como dados pessoais para àqueles dados utilizados para definição comportamental de determinada pessoa natural identificada."
+   },
+   {
+    "letra": "C",
+    "texto": "a realização de estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais sensíveis."
+   },
+   {
+    "letra": "D",
+    "texto": "a realização de filtros para separar dados pessoais sensíveis dos dados pessoais comuns, de modo que a proteção aos dados seja equânime."
+   },
+   {
+    "letra": "E",
+    "texto": "a utilização de dados anonimizados, considerados como dados pessoais irreversíveis para fins de propaganda e marketing protegidos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-36",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Poder Executivo Federal promoveu, de ofício, o deslocamento de cargo de provimento efetivo ocupado, no âmbito do quadro geral de pessoal, para outro órgão do mesmo Poder, com prévia apreciação do órgão central do Sistema de Pessoal Civil da Administração Federal (SIPEC). A medida foi adotada para ajustamento de lotação e da força de trabalho às necessidades dos serviços. Nessa situação, é correto afirmar que ocorreu uma:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "redistribuição;"
+   },
+   {
+    "letra": "B",
+    "texto": "remoção;"
+   },
+   {
+    "letra": "C",
+    "texto": "readaptação;"
+   },
+   {
+    "letra": "D",
+    "texto": "reversão;"
+   },
+   {
+    "letra": "E",
+    "texto": "substituição."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-37",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A autoridade administrativa federal competente, no intuito de eliminar situação contenciosa na aplicação do direito público, resolveu celebrar compromisso com os interessados, observando as formalidades previstas na Lei de Introdução às Normas do Direito Brasileiro. A respeito do compromisso em questão, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pode conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral;"
+   },
+   {
+    "letra": "B",
+    "texto": "deve prever com clareza as obrigações das partes, o prazo para seu cumprimento e as sanções aplicáveis em caso de descumprimento;"
+   },
+   {
+    "letra": "C",
+    "texto": "deve produzir automaticamente efeitos retroativos, por expressa determinação legal;"
+   },
+   {
+    "letra": "D",
+    "texto": "tem como pressuposto a existência de razões de relevante interesse particular ou geral;"
+   },
+   {
+    "letra": "E",
+    "texto": "exige a prévia realização de consulta pública, dispensada a oitiva do órgão jurídico."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-38",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Determinado órgão da Administração Pública promoveu licitação para a contratação de serviços de engenharia com vistas à reforma de sua sede. Na etapa de julgamento, duas propostas foram idênticas conforme os critérios previstos em edital. Dentre os critérios de desempate entre duas ou mais propostas adotados pela Lei Federal nº 14.133/2021, é correto apontar:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle;"
+   },
+   {
+    "letra": "B",
+    "texto": "a contratação, pelo licitante, de mulheres vítimas de violência doméstica;"
+   },
+   {
+    "letra": "C",
+    "texto": "a utilização, pelo licitante, de bens reciclados, recicláveis ou biodegradáveis;"
+   },
+   {
+    "letra": "D",
+    "texto": "a contratação, pelo licitante, de oriundos ou egressos do sistema prisional;"
+   },
+   {
+    "letra": "E",
+    "texto": "a utilização, pelo licitante, de bens manufaturados e serviços originários de Estados Partes do Mercado Comum do Sul (Mercosul)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-39",
+  "topicos": [
+   {
+    "id": "responsabilidade-civil-estado",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Adalgisa ajuizou ação de indenização por danos morais em face da concessionária de serviço público que realiza a coleta e o tratamento de esgoto em sua cidade. Na inicial, Adalgisa afirmou morar nas redondezas de uma estação de tratamento de esgoto operada pela ré, que emitiria um mau odor causador de profunda violação à sua dignidade humana. Os elementos de prova produzidos ao longo do processo demonstraram que, de fato, a atividade exercida pela estação de tratamento de esgoto descumpria as normas de regência e causava a emissão de odores fétidos que atingiam a região em que residia Adalgisa, gerando nesta desconforto, frustração, desespero e problemas de saúde, principalmente respiratórios. Nessa situação, é possível afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a responsabilidade da concessionária de serviço público por danos a terceiros exige a demonstração de dolo ou culpa, sendo possível a inversão do ônus da prova ope judicis;"
+   },
+   {
+    "letra": "B",
+    "texto": "a responsabilidade da concessionária de serviço público e do poder concedente é solidária, sendo facultado a Adalgisa exigir o pagamento de quaisquer deles na fase de cumprimento de sentença;"
+   },
+   {
+    "letra": "C",
+    "texto": "a responsabilidade civil da concessionária de serviço público é objetiva, não havendo necessidade de demonstração de culpa ou dolo de seus agentes;"
+   },
+   {
+    "letra": "D",
+    "texto": "a responsabilidade da concessionária de serviço público por danos a terceiros exige a demonstração de dolo ou culpa, assegurada a inversão do ônus da prova ope legis;"
+   },
+   {
+    "letra": "E",
+    "texto": "a responsabilidade civil da concessionária de serviço público é baseada na teoria do risco integral, não havendo necessidade de demonstração do nexo causal entre conduta e resultado danoso."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-40",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Bertoldo, servidor público federal, praticou conduta escandalosa na repartição e insubordinação grave em serviço, pois, instado pelo seu superior ao cumprimento de certa tarefa inserida nas suas atribuições, respondeu aos gritos que não iria obedecer a ordem, deu um soco no rosto de seu superior e atirou o monitor de seu computador contra a parede. Foi ajuizada ação penal em face de Bertoldo, no bojo da qual foi instaurado incidente de insanidade mental. Os laudos médicos constataram a enfermidade psíquica de Bertoldo, indicando que o acusado era, ao tempo da ação, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento. Com base nisso, o juízo criminal proferiu sentença absolutória imprópria, com imposição de medida de segurança. Nessa situação, é correto afirmar que, no processo administrativo disciplinar instaurado em desfavor de Bertoldo pelos mesmos fatos:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é possível a aplicação de pena de demissão, dado o caráter subjetivo das infrações disciplinares e a independência entre as instâncias criminal e administrativa;"
+   },
+   {
+    "letra": "B",
+    "texto": "é obrigatória a aplicação de pena de demissão, dado o caráter objetivo das infrações disciplinares e a independência entre as instâncias criminal e administrativa;"
+   },
+   {
+    "letra": "C",
+    "texto": "é obrigatória a aplicação de pena de suspensão, dado o caráter objetivo das infrações disciplinares e a independência entre as instâncias criminal e administrativa;"
+   },
+   {
+    "letra": "D",
+    "texto": "é possível a aplicação de pena de suspensão, dado o caráter subjetivo das infrações disciplinares e a independência entre as instâncias criminal e administrativa;"
+   },
+   {
+    "letra": "E",
+    "texto": "descabe a fixação de sanção administrativa, impondo-se à Administração Pública o dever de avaliar a eventual concessão de licença para tratamento de saúde ou de aposentadoria por invalidez."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-57",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O gestor de pessoal do MPU Antônio precisa da lista dos funcionários contendo diversos dados pessoais. Para agir de acordo com a LGPD, Antônio solicitou ao analista José que realizasse um tratamento no cadastro de pessoal para que o dado perdesse a possibilidade de associação, direta ou indireta, ao indivíduo. Para atender Antônio, José deve realizar nos dados a ação de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "difusão;"
+   },
+   {
+    "letra": "B",
+    "texto": "bloqueio;"
+   },
+   {
+    "letra": "C",
+    "texto": "indexação;"
+   },
+   {
+    "letra": "D",
+    "texto": "classificação;"
+   },
+   {
+    "letra": "E",
+    "texto": "anonimização."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-29",
+  "topicos": [
+   {
+    "id": "ato-administrativo",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Márcio, prefeito do Município Gama, praticou ato administrativo consistente na remoção do servidor público estável João, do Departamento X para o Departamento Y, e apresentou expressamente como motivação do ato o fato de que no Departamento Y só havia dois servidores na área de apoio administrativo. Inconformado, João ajuizou ação judicial, pleiteando o retorno à sua lotação no Departamento X, haja vista que comprovou inequivocamente que no Departamento Y estavam lotados oito servidores da área de apoio administrativo. De acordo com a doutrina de Direito Administrativo, a pretensão de João:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não merece prosperar, pois ato de remoção de pessoal é classificado como ato discricionário, portanto cabe ao gestor verificar a oportunidade e a conveniência em sua prática;"
+   },
+   {
+    "letra": "B",
+    "texto": "não merece prosperar, pois ato de remoção de pessoal é classificado como ato vinculado, de maneira que não cabe ao Judiciário se imiscuir no mérito administrativo;"
+   },
+   {
+    "letra": "C",
+    "texto": "merece prosperar, diante da teoria dos motivos determinantes, já que os motivos expostos por Márcio não correspondem à realidade fática;"
+   },
+   {
+    "letra": "D",
+    "texto": "merece prosperar, diante da teoria da intranscendência subjetiva das sanções, uma vez que o servidor não pode ser penalizado por erro do gestor;"
+   },
+   {
+    "letra": "E",
+    "texto": "não merece prosperar, pois não restaram violados princípios da administração pública, e se presume legítima a decisão do prefeito Márcio."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-30",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João, novo procurador-geral de Justiça do Ministério Público de determinado Estado que acabou de tomar posse, com o objetivo de reduzir gastos públicos e atender ao princípio da eficiência, anunciou que irá reunir dois órgãos distintos, o órgão Alfa e o órgão Beta, no âmbito daquele Ministério Público, que serão agrupados em um só novo órgão público chamado órgão Alfa Beta, ocasionando economia de pessoal, de material e de gastos com energia elétrica. De acordo com a doutrina de Direito Administrativo, trata-se do fenômeno administrativo da:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "descentralização;"
+   },
+   {
+    "letra": "B",
+    "texto": "outorga;"
+   },
+   {
+    "letra": "C",
+    "texto": "centralização;"
+   },
+   {
+    "letra": "D",
+    "texto": "avocação;"
+   },
+   {
+    "letra": "E",
+    "texto": "concentração."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-31",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Nova Lei de Licitações estabelece que o ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial. Nesse contexto, consoante dispõe a Lei nº 14.133/2021, é hipótese de dispensa de licitação quando o Estado Alfa realiza:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;"
+   },
+   {
+    "letra": "B",
+    "texto": "aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;"
+   },
+   {
+    "letra": "C",
+    "texto": "aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha, observados os requisitos legais;"
+   },
+   {
+    "letra": "D",
+    "texto": "celebração de contrato de programa com ente federativo ou com entidade de sua Administração Pública indireta que envolva prestação de serviços públicos de forma associada nos termos autorizados em contrato de consórcio público ou em convênio de cooperação;"
+   },
+   {
+    "letra": "E",
+    "texto": "contratação dos serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, de estudos técnicos, planejamentos, projetos básicos ou projetos executivos, na forma da lei."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-32",
+  "topicos": [
+   {
+    "id": "improbidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João, analista de Dados e Pesquisa do Ministério Público do Estado Alfa, em maio de 2022, dolosamente, no exercício da função, revelou fato de que tinha ciência em razão de suas atribuições, pois está lotado em órgão de inteligência do parquet, e que devia permanecer em segredo, propiciando beneficiamento por informação privilegiada e até colocando em risco a segurança da sociedade e do Estado. De acordo com a tipologia da Lei de Improbidade Administrativa em sua atual redação, no caso em tela, João, em tese:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "praticou ato de improbidade administrativa que causou prejuízo ao erário;"
+   },
+   {
+    "letra": "B",
+    "texto": "praticou ato de improbidade administrativa que atentou contra os princípios da administração pública;"
+   },
+   {
+    "letra": "C",
+    "texto": "praticou ato de improbidade administrativa que importou em enriquecimento ilícito;"
+   },
+   {
+    "letra": "D",
+    "texto": "não praticou ato de improbidade administrativa, diante da ausência de previsão legal, desde a redação originária da lei de improbidade;"
+   },
+   {
+    "letra": "E",
+    "texto": "não praticou ato de improbidade administrativa, diante da revogação do dispositivo que previa o ato narrado como ato de improbidade."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-16",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O prefeito do Município Alfa decidiu promover uma ampla reestruturação da Administração pública indireta. Para tanto, decidiu que fosse elaborado um estudo preliminar, de modo a delinear os contornos gerais de: (1) duas entidades com personalidade jurídica própria, para a execução dos serviços públicos de limpeza urbana e de administração de cemitérios públicos; e (2) de órgãos específicos, a serem criados no âmbito da Secretaria de Saúde e da Secretaria de Ordem Pública, de modo a aumentar a especialização e, consequentemente, o nível de eficiência estatal.\n\nÉ correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "em (1) são mencionados exemplos de descentralização administrativa por especificação e em (2) de descentralização administrativa por serviços;"
+   },
+   {
+    "letra": "B",
+    "texto": "em (1) são mencionados exemplos de desconcentração administrativa por especificação e em (2) de desconcentração administrativa por serviços;"
+   },
+   {
+    "letra": "C",
+    "texto": "em (1) são mencionados exemplos de descentralização administrativa por serviços e em (2) de desconcentração administrativa;"
+   },
+   {
+    "letra": "D",
+    "texto": "em (1) são mencionados exemplos de desestatização por serviços e em (2) de descentralização administrativa por eficiência;"
+   },
+   {
+    "letra": "E",
+    "texto": "em (1) são mencionados exemplos de desestatização por serviços e em (2) de estatização por padrão de eficiência."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-17",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria, servidora pública federal, foi aposentada por incapacidade permanente. Após algum tempo, junta médica oficial declarou insubsistentes os motivos da aposentadoria. Como Maria estava plenamente apta ao exercício das funções que sempre desempenhou, deve ocorrer o(a) seu/sua:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "aproveitamento;"
+   },
+   {
+    "letra": "B",
+    "texto": "reintegração;"
+   },
+   {
+    "letra": "C",
+    "texto": "readaptação;"
+   },
+   {
+    "letra": "D",
+    "texto": "recondução;"
+   },
+   {
+    "letra": "E",
+    "texto": "reversão."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-sistemas-21",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João, servidor público federal ocupante de cargo efetivo, no exercício das funções, opôs resistência injustificada ao andamento de documento e processo.\n\nDe acordo com o regime jurídico disciplinar da Lei nº 8.112/1990, que lhe é aplicável, observadas as cautelas procedimentais legais, em tese, João, que até então nunca havia praticado qualquer infração funcional, está sujeito à sanção de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "advertência, que terá seu registro cancelado, após o decurso de três anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar;"
+   },
+   {
+    "letra": "B",
+    "texto": "suspensão, que terá seu registro cancelado, após o decurso de três anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar;"
+   },
+   {
+    "letra": "C",
+    "texto": "suspensão, que terá seu registro cancelado, após o decurso de cinco anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar;"
+   },
+   {
+    "letra": "D",
+    "texto": "demissão, que terá seu registro cancelado, após o decurso de três anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar;"
+   },
+   {
+    "letra": "E",
+    "texto": "demissão, que terá seu registro cancelado, após o decurso de cinco anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-50",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Empresas privadas e órgãos públicos vêm adequando seus processos de coleta, armazenamento e manipulação dos dados pessoais a fim de operarem em conformidade com os requisitos legais da Lei Geral de Proteção de Dados (LGPD). A LGPD define vários agentes com distintas responsabilidades para o tratamento dos dados pessoais. O titular do dado pessoal tem assegurado direitos diante desses agentes para garantir que seus dados sejam tratados corretamente enquanto se mantiver a necessidade de seu tratamento. De acordo com a LGPD e os “Guias operacionais para adequação à LGPD da Secretaria de Governo Digital”, o titular de dados pode solicitar alguns direitos sobre seus dados pessoais à administração pública.\n\nUm dos direitos do titular dos dados relacionado no Art. 18 da Lei, cujas instruções encontram-se no Guia de Boas Práticas relacionado à Lei Geral de Proteção de Dados é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "tratamento de seus dados para fins exclusivos de segurança do Estado;"
+   },
+   {
+    "letra": "B",
+    "texto": "transferência da titularidade de seus dados de saúde para seu médico;"
+   },
+   {
+    "letra": "C",
+    "texto": "dessensibilização de seus dados pessoais sensíveis para igualar o tratamento de seus dados pessoais;"
+   },
+   {
+    "letra": "D",
+    "texto": "anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto na LGPD;"
+   },
+   {
+    "letra": "E",
+    "texto": "transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro por transferência de sede organizacional."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-56",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com a composição da ANPD (Autoridade Nacional de Proteção de Dados) prevista na LGPD (Lei Geral de Proteção de Dados Pessoais), disseminar o conhecimento sobre a proteção de dados pessoais e da privacidade à população é uma atribuição do(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Conselho Diretor;"
+   },
+   {
+    "letra": "B",
+    "texto": "Unidades especializadas;"
+   },
+   {
+    "letra": "C",
+    "texto": "Unidades administrativas;"
+   },
+   {
+    "letra": "D",
+    "texto": "Coordenação-Geral de Administração;"
+   },
+   {
+    "letra": "E",
+    "texto": "Conselho Nacional de Proteção de Dados Pessoais e da Privacidade."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-57",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com o Art. 37 da LGPD (Lei Geral de Proteção de Dados Pessoais), as operações de tratamento realizadas nos dados pessoais devem ser registradas. Para isso, o controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem. O registro das operações é realizado por meio do:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "inventário de dados pessoais;"
+   },
+   {
+    "letra": "B",
+    "texto": "catálogo de base de dados;"
+   },
+   {
+    "letra": "C",
+    "texto": "relatório de impacto à proteção de dados pessoais;"
+   },
+   {
+    "letra": "D",
+    "texto": "serviços notariais e de registro;"
+   },
+   {
+    "letra": "E",
+    "texto": "termo de consentimento."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-seguranca-informacao-58",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Antônio recebeu o conjunto de dados pessoais A para realizar um tratamento e gerar o conjunto de dados pessoais B.\n\nConjunto de dados pessoais A\nID | Nome | Ocupação | CEP\n1 | João da Silva | Programador | 21321-540\n2 | Maria das Flores | Arquiteto de SW | 12123-450\n3 | Maia Kala | Testadora | 40670-200\n\nConjunto de dados pessoais B\nID | Nome | Ocupação | CEP\n45 | José da Silva | Profissional TI | 21321\n22 | Julia das Rosas | Profissional TI | 12123\n12 | Mia Souza | Profissional TI | 40670\n\nDe acordo com a LGPD, o tratamento realizado por Antônio foi:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "difusão;"
+   },
+   {
+    "letra": "B",
+    "texto": "bloqueio;"
+   },
+   {
+    "letra": "C",
+    "texto": "eliminação;"
+   },
+   {
+    "letra": "D",
+    "texto": "adequação;"
+   },
+   {
+    "letra": "E",
+    "texto": "anonimização."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-26",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Joana, servidora pública federal, ocupante de cargo de provimento efetivo há uma década, almejava obter licença para resolver um grave problema particular, afeto à administração de uma empresa deixada por seu falecido pai.\n\nAo se inteirar sobre a existência de licença dessa natureza no âmbito da Lei nº 8.112/1990, foi-lhe corretamente informado que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "em razão da prevalência do interesse público sobre o privado, a lei não prevê licença dessa natureza."
+   },
+   {
+    "letra": "B",
+    "texto": "a licença alvitrada pode ser deferida pelo prazo máximo de dois anos, sendo que Joana somente receberia sua remuneração no primeiro ano."
+   },
+   {
+    "letra": "C",
+    "texto": "a licença alvitrada pode ser deferida por até três anos, sem remuneração, não podendo ter a sua duração reduzida ou cessada por decisão superveniente."
+   },
+   {
+    "letra": "D",
+    "texto": "a licença alvitrada pode ser deferida por até três anos, sem remuneração, podendo ser interrompida a qualquer tempo, a pedido de Joana ou no interesse do serviço."
+   },
+   {
+    "letra": "E",
+    "texto": "a licença alvitrada pode ser deferida por até um ano, sem prejuízo da remuneração, podendo ser interrompida a qualquer tempo, a pedido de Joana ou no interesse do serviço."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-27",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Determinado órgão de segurança pública almejava realizar o tratamento dos dados pessoais de diversos indivíduos, sendo que todos eram pessoas naturais, para um objetivo estritamente relacionado às suas atividades finalísticas.\n\nAo tomar conhecimento dessa iniciativa, a organização não governamental “amigos da privacidade” consultou o seu advogado a respeito de sua compatibilidade com a Lei Geral de Proteção de Dados (LGPD), sendo corretamente esclarecido que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a LGPD não é aplicada à referida espécie de tratamento, que deve ser regida por legislação específica."
+   },
+   {
+    "letra": "B",
+    "texto": "a LGPD autoriza expressamente essa espécie de tratamento, que pode ser livremente realizado por órgão público ou por pessoa jurídica de direito privado."
+   },
+   {
+    "letra": "C",
+    "texto": "a LGPD veda expressamente essa espécie de tratamento, salvo se houver prévia e expressa autorização do titular dos dados pessoais."
+   },
+   {
+    "letra": "D",
+    "texto": "a LGPD veda expressamente essa espécie de tratamento, ressalvada, apenas, a possibilidade de ponderação, no caso concreto, à luz dos interesses envolvidos;"
+   },
+   {
+    "letra": "E",
+    "texto": "a LGPD somente permite o arquivamento dos dados pessoais, não o tratamento almejado pelo órgão de segurança pública, sem o consentimento do titular dos dados."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-28",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Igor, servidor público federal ocupante de cargo de provimento efetivo, encontrava-se em débito com o erário. Apesar disso, ao fim de processo administrativo disciplinar, no qual lhe foram assegurados o contraditório e a ampla defesa, a autoridade competente decidiu demiti-lo, mas foi informada por um assessor a respeito do referido débito.\n\nÀ luz dessa narrativa e considerando os balizamentos estabelecidos pela Lei nº 8.112/1990, é correto afirmar que a autoridade competente",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não pode demitir João, que será posto em disponibilidade até a quitação do débito."
+   },
+   {
+    "letra": "B",
+    "texto": "pode demitir João, que terá o prazo de sessenta dias para quitar o débito, sob pena de inscrição em dívida ativa."
+   },
+   {
+    "letra": "C",
+    "texto": "pode demitir João, que terá o prazo de sessenta dias para quitar o débito, sob pena de sofrer a penhora de seus vencimentos."
+   },
+   {
+    "letra": "D",
+    "texto": "pode demitir João, que terá o prazo de sessenta dias para quitar o débito, sob pena de sofrer o arresto de seus vencimentos."
+   },
+   {
+    "letra": "E",
+    "texto": "não pode demitir João, que permanecerá exercendo suas funções até quitar o débito existente, mediante desconto mensal não superior a 10% dos seus vencimentos."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-29",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Maria forneceu os seus dados pessoais para usufruir determinado benefício assistencial ofertado pelo Estado Alfa. Considerando que Maria figurava como parte interessada em um processo administrativo no qual certo órgão da Administração Pública lhe aplicara a sanção de multa, um servidor constatou que as referidas informações poderiam ser utilizadas, neste último processo, para demonstrar que Maria não tinha razão em suas alegações.\n\nÀ luz da sistemática estabelecida pela Lei Geral de Proteção de Dados (LGPD), é correto afirmar que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "é vedado que órgão da Administração Pública, enquanto controlador dos dados pessoais, os utilize para qualquer outro fim que não aquele indicado pelo titular."
+   },
+   {
+    "letra": "B",
+    "texto": "o princípio da universalidade das provas, contemplado na LGPD, autoriza a utilização dos dados pessoais de Maria para os fins pretendidos pelo servidor."
+   },
+   {
+    "letra": "C",
+    "texto": "como os dados pessoais foram apresentados por Maria, para o exercício regular de um direito, não poderiam ser utilizados em seu prejuízo."
+   },
+   {
+    "letra": "D",
+    "texto": "a Administração Pública, sempre que figure como operadora dos dados pessoais, pode utilizá-los da forma que melhor lhe aprouver."
+   },
+   {
+    "letra": "E",
+    "texto": "a LGPD autoriza a utilização dos dados fornecidos por Maria caso o bem jurídico a ser tutelado seja de interesse público."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-30",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João, servidor público federal ocupante de cargo de provimento efetivo, sofreu grave acidente quando se encontrava no exercício de suas funções regulares. Em razão da limitação que sofreu em sua capacidade física, conforme verificado em inspeção médica, viu-se impossibilitado de voltar a exercer a função anterior.\n\nConsiderando os termos dessa narrativa, é correto afirmar que João deve ser",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "necessariamente aposentado."
+   },
+   {
+    "letra": "B",
+    "texto": "necessariamente exonerado."
+   },
+   {
+    "letra": "C",
+    "texto": "readaptado, se estiverem presentes os requisitos exigidos e, caso não haja cargo vago, atuará como excedente, até a ocorrência da vaga."
+   },
+   {
+    "letra": "D",
+    "texto": "readaptado, se estiverem presentes os requisitos exigidos e, caso não haja cargo vago, posto em disponibilidade, até a ocorrência de vaga."
+   },
+   {
+    "letra": "E",
+    "texto": "transferido para cargo diverso, de carreira distinta, de atribuições afins, respeitada a habilitação exigida, nível de escolaridade e equivalência de vencimentos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-43",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "De acordo com a Lei Geral de Proteção de Dados Pessoais (LGPD), o controlador é a pessoa natural ou jurídica, de direito público ou privado",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "que realiza o tratamento de dados pessoais em nome dos órgãos setoriais do Poder Público."
+   },
+   {
+    "letra": "B",
+    "texto": "responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional."
+   },
+   {
+    "letra": "C",
+    "texto": "a quem competem as decisões referentes ao tratamento de dados pessoais."
+   },
+   {
+    "letra": "D",
+    "texto": "responsável por realizar pesquisa aplicada de caráter estatístico para validar a segurança da informação."
+   },
+   {
+    "letra": "E",
+    "texto": "a quem se referem os dados pessoais que são objeto de tratamento."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-31",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "João, Diretor de Licitações no âmbito da Administração Pública direta do Município Alfa, foi consultado por Maria sobre o documento necessário, previsto na Lei nº 14.133/2021, para a contratação de bens e serviços, isto com o objetivo de estabelecer os contornos básicos do objeto a ser contratado.\n\nJoão respondeu corretamente que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o projeto básico é o documento necessário à contratação de bens."
+   },
+   {
+    "letra": "B",
+    "texto": "o anteprojeto é o documento necessário à contratação de bens e serviços."
+   },
+   {
+    "letra": "C",
+    "texto": "o termo de referência é o documento necessário à referida contratação."
+   },
+   {
+    "letra": "D",
+    "texto": "o projeto executivo é o documento necessário à contratação de bens e serviços."
+   },
+   {
+    "letra": "E",
+    "texto": "a matriz de objeto e riscos é o documento necessário à contratação de serviços."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-32",
+  "topicos": [
+   {
+    "id": "lgpd",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A sociedade empresária Alfa recebeu dados cadastrais de um consumidor. Ato contínuo, decidiu que esses atos seriam avaliados, para determinados fins da atividade empresarial, por João, pessoa natural.\n\nConsiderando a sistemática estabelecida pela Lei nº 13.709/2018, é correto afirmar que Alfa deve ser considerada",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "controladora, enquanto João é o operador, que realiza uma atividade de tratamento."
+   },
+   {
+    "letra": "B",
+    "texto": "operadora, enquanto João é o controlador, que realiza uma atividade de tratamento."
+   },
+   {
+    "letra": "C",
+    "texto": "repassadora, enquanto João é o controlador da avaliação, que realiza uma atividade de tratamento."
+   },
+   {
+    "letra": "D",
+    "texto": "operadora, enquanto João é o controlador, sendo que ambos realizaram uma atividade de tratamento."
+   },
+   {
+    "letra": "E",
+    "texto": "receptora, enquanto João é o destinatário, sendo que não há atividade de tratamento por nenhum dos dois."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-36",
+  "topicos": [
+   {
+    "id": "processo-administrativo",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Presidente da autarquia federal XX delegou a órgão hierarquicamente inferior, por tempo indeterminado, a competência para praticar certos atos administrativos de natureza não normativa. Apesar da plena vigência da delegação, esse agente desejava praticar, ele próprio, certo ato administrativo.\n\nÀ luz da sistemática estabelecida pela Lei nº 9.784/1999, é correto afirmar que o Presidente da autarquia federal XX",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pode exercer, no momento em que melhor lhe aprouver, independente de qualquer motivação, a competência que fora delegada, desde que comunique ao órgão delegado."
+   },
+   {
+    "letra": "B",
+    "texto": "está impedido de exercer a competência que fora delegada, sem exceções, enquanto perdurar a delegação, pois se trata de uma nova regra de competência, de natureza derivada."
+   },
+   {
+    "letra": "C",
+    "texto": "somente pode exercer a competência que fora delegada após o decurso de trinta dias, contados da notificação administrativa do órgão hierarquicamente inferior."
+   },
+   {
+    "letra": "D",
+    "texto": "pode avocar temporariamente a competência que fora delegada, o que se dará em caráter excepcional e por motivos relevantes devidamente justificados."
+   },
+   {
+    "letra": "E",
+    "texto": "possui competência concorrente com o órgão hierarquicamente inferior para o exercício da competência que fora delegada a este último."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-37",
+  "topicos": [
+   {
+    "id": "improbidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Antônio, agente público, foi acusado, por seu superior hierárquico, de ter causado dano ao Erário, o que foi reduzido a termo em representação na qual lhe atribuiu ato de improbidade tipificado na Lei nº 8.429/1992. À luz da sistemática legal, é correto afirmar que a tipologia da Lei nº 8.429/1992, na qual pode ser enquadrada a mencionada conduta de Antônio, é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "taxativa, admitindo apenas o dolo."
+   },
+   {
+    "letra": "B",
+    "texto": "taxativa, admitindo o dolo e a culpa."
+   },
+   {
+    "letra": "C",
+    "texto": "exemplificativa, admitindo apenas o dolo."
+   },
+   {
+    "letra": "D",
+    "texto": "exemplificativa, admitindo o dolo e a culpa."
+   },
+   {
+    "letra": "E",
+    "texto": "exemplificativa, sendo estruturada com base na responsabilidade objetiva."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-38",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Pedro, servidor público federal ocupante de cargo de provimento efetivo, respondia a processo administrativo disciplinar sob a imputação de ter desviado recursos públicos. Para sua surpresa, pouco tempo depois, antes da conclusão do processo administrativo, tornou-se réu em um processo criminal, sendo acusado com base nos mesmos fatos.\n\nConsiderando a sistemática estabelecida no regime jurídico dos servidores públicos civis da União,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Pedro não poderia ser responsabilizado em duas instâncias distintas com base nos mesmos fatos."
+   },
+   {
+    "letra": "B",
+    "texto": "Pedro somente poderia ser responsabilizado perante a instância criminal após o trânsito em julgado da decisão proferida na instância administrativa."
+   },
+   {
+    "letra": "C",
+    "texto": "Pedro somente poderia ser responsabilizado perante a instância administrativa após o trânsito em julgado da decisão proferida na instância criminal."
+   },
+   {
+    "letra": "D",
+    "texto": "a responsabilização administrativa e a penal se interpenetram caso seja reconhecida, em uma ou outra, que o fato não existiu ou que Pedro não foi o seu autor."
+   },
+   {
+    "letra": "E",
+    "texto": "a responsabilidade administrativa de Pedro será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria, mas a recíproca não é verdadeira em se tratando de absolvição administrativa."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-39",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ana, servidora pública federal, solicitou o seu afastamento para participar de programa de pós-graduação stricto sensu no País.\n\nÀ luz da disciplina estabelecida no regime jurídico dos servidores públicos civis da União, a pretensão de Ana, preenchidos outros requisitos eventualmente exigidos,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pode ser acolhida, mas apenas se Ana for ocupante de cargo de provimento efetivo."
+   },
+   {
+    "letra": "B",
+    "texto": "pode ser acolhida, caso Ana jamais tenha se afastado por licença para tratar de assuntos particulares."
+   },
+   {
+    "letra": "C",
+    "texto": "não pode ser acolhida, pois a legislação de regência somente permite o afastamento para participar de programa de pós-graduação lato sensu."
+   },
+   {
+    "letra": "D",
+    "texto": "pode ser acolhida, caso Ana seja titular de cargo no respectivo órgão ou entidade há pelo menos 5 (cinco) anos, incluído o período de estágio probatório."
+   },
+   {
+    "letra": "E",
+    "texto": "pode ser acolhida, desde que Ana se comprometa a permanecer no exercício de suas funções, após o retorno, por período correspondente ao dobro do afastamento concedido."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-40",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Inês, servidora pública federal investida em cargo de direção, foi afastada de suas funções, vindo a ser substituída por Bruna, conforme dispunha o regimento interno da estrutura orgânica em que atuava.\n\nConsiderando a sistemática estabelecida no regime jurídico dos servidores públicos civis da União, Bruna",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "fará jus à retribuição pelo exercício do cargo de direção, desde o primeiro dia de substituição a Inês, independentemente do período de afastamento."
+   },
+   {
+    "letra": "B",
+    "texto": "somente fará jus à retribuição pelo exercício do cargo de direção caso o afastamento de Inês perdure mais de trinta dias consecutivos."
+   },
+   {
+    "letra": "C",
+    "texto": "somente fará jus à retribuição pelo exercício do cargo de direção quando deixar de ser interina e for investida no referido cargo."
+   },
+   {
+    "letra": "D",
+    "texto": "somente fará jus à retribuição pelo exercício do cargo de direção caso o afastamento de Inês perdure mais de quinze dias úteis."
+   },
+   {
+    "letra": "E",
+    "texto": "não fará jus à retribuição pelo exercício do cargo de direção, pois Inês foi tão somente afastada, não exonerada."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-26",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Ao cumprir o feixe de atribuições previstas no ordenamento jurídico, o Tribunal de Contas do Estado de Pernambuco, por meio de auditores de controle externo, procedeu à fiscalização da atuação da Secretaria de Saúde do Município Alfa e da autarquia Mais Saúde, no âmbito do Município Beta.\n\nNesse cenário, considerando os entendimentos doutrinário e jurisprudencial dominantes, é correto afirmar que a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Secretaria de Saúde do Município Alfa é manifestação da descentralização administrativa. Lado outro, a autarquia Mais Saúde não é proveniente da desconcentração, tampouco da descentralização administrativa."
+   },
+   {
+    "letra": "B",
+    "texto": "Secretaria de Saúde do Município Alfa é manifestação da desconcentração administrativa. Lado outro, a autarquia Mais Saúde é proveniente da descentralização administrativa."
+   },
+   {
+    "letra": "C",
+    "texto": "Secretaria de Saúde do Município Alfa é manifestação da descentralização administrativa. Lado outro, a autarquia Mais Saúde é proveniente da desconcentração administrativa."
+   },
+   {
+    "letra": "D",
+    "texto": "Secretaria de Saúde do Município Alfa e a autarquia Mais Saúde são manifestações da desconcentração administrativa."
+   },
+   {
+    "letra": "E",
+    "texto": "Secretaria de Saúde do Município Alfa e a autarquia Mais Saúde são manifestações da descentralização administrativa."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-27",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Município Alfa pretende publicar edital de licitação visando à aquisição de insumos de saúde para abastecer a rede local de hospitais, implementando os direitos fundamentais insculpidos no texto constitucional.\n\nDe acordo com a narrativa, e considerando as disposições da Lei nº 14.133/2021, analise as afirmativas a seguir.\n\nI. O desatendimento de exigências meramente formais que não comprometam a aferição da qualificação do licitante ou a compreensão do conteúdo de sua proposta não importará seu afastamento da licitação ou a invalidação do processo.\n\nII. A prova de autenticidade de cópia de documento público ou particular poderá ser feita perante agente da Administração, mediante apresentação de original ou de declaração de autenticidade por advogado, sob sua responsabilidade pessoal.\n\nIII. Os atos serão preferencialmente digitais, de forma a permitir que sejam produzidos, comunicados, armazenados e validados por meio eletrônico.\n\nÉ correto afirmar que, no processo licitatório, observar-se-á o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-28",
+  "topicos": [
+   {
+    "id": "improbidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante a construção de um novo hospital público, Caio, servidor no Município Alfa, Estado de Pernambuco, liberou, dolosamente, verba pública sem a estrita observância das normas pertinentes, dando azo à lesividade relevante ao bem jurídico tutelado.\n\nRegistre-se que os fatos chegaram ao conhecimento do Tribunal de Contas estadual.\n\nDe acordo com a narrativa, e considerando as disposições da Lei nº 8.429/1992, analise as afirmativas a seguir.\n\nI. Caio responderá pela prática de ato de improbidade administrativa que causa prejuízo ao erário.\n\nII. Em caso de condenação, Caio perderá a função pública, terá a suspensão dos direitos políticos por até catorze anos, pagará multa civil equivalente ao valor do dano e estará sujeito à proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a catorze anos.\n\nIII. A ação para a aplicação das sanções previstas na Lei de Improbidade Administrativa em detrimento de Caio prescreve em quatro anos, contados a partir da ocorrência do fato.\n\nEstá correto o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-29",
+  "topicos": [
+   {
+    "id": "poderes-administrativos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "José, Secretário do Município Alfa, no Estado de Pernambuco, tinha audiência marcada com auditores externos do Tribunal de Contas estadual. Ao conduzir o seu veículo automotor até o local da reunião, José, em excesso de velocidade, acabou por ser multado por um radar devidamente sinalizado e em funcionamento.\n\nNesse cenário, considerando o entendimento doutrinário dominante e a jurisprudência consolidada do Supremo Tribunal Federal, a multa de trânsito é uma manifestação do poder (de):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "disciplinar, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta."
+   },
+   {
+    "letra": "B",
+    "texto": "hierárquico, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta."
+   },
+   {
+    "letra": "C",
+    "texto": "disciplinar, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta."
+   },
+   {
+    "letra": "D",
+    "texto": "polícia, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta."
+   },
+   {
+    "letra": "E",
+    "texto": "polícia, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-30",
+  "topicos": [
+   {
+    "id": "servicos-publicos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Estado de Pernambuco publicou edital de licitação visando à celebração de contrato administrativo de concessão de serviço público. Interessada em participar do referido processo licitatório, a sociedade empresária Emprega Mais, por meio dos seus representantes legais, buscou maiores informações sobre os regramentos aplicáveis à futura avença.\n\nNesse cenário, considerando as disposições da Lei nº 8.987/1995, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) Incumbe à concessionária a execução do serviço concedido, cabendo-lhe responder por todos os prejuízos causados ao poder concedente, aos usuários ou a terceiros, sem que a fiscalização exercida pelo órgão competente exclua ou atenue essa responsabilidade.\n\n( ) É admitida a subconcessão, nos termos previstos no contrato de concessão, desde que expressamente autorizada pelo poder concedente.\n\n( ) A outorga de subconcessão será facultativamente precedida de concorrência.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V– V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-39",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.85
+   },
+   {
+    "id": "ato-administrativo",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os atos administrativos constituem a exteriorização da vontade da Administração Pública. Em tal contexto, o controle judicial dos atos administrativos é vetor de checagem da legalidade da atuação da Administração.\n\nTomando a jurisprudência do Superior Tribunal de Justiça e do Supremo Tribunal como premissas, sobre o controle judicial dos atos administrativos, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cabe ao Poder Judiciário, em regra, se imiscuir nos critérios de correção de provas e de atribuição de notas em concurso público."
+   },
+   {
+    "letra": "B",
+    "texto": "é vedado à Justiça reapreciar os aspectos vinculados do ato administrativo que exclui candidato em concurso público."
+   },
+   {
+    "letra": "C",
+    "texto": "a motivação do ato administrativo deve ser anterior ou concomitante à sua prática, não podendo ser construída em virtude de ação judicial."
+   },
+   {
+    "letra": "D",
+    "texto": "o controle jurisdicional do processo administrativo disciplinar é amplo, podendo adentrar no mérito administrativo."
+   },
+   {
+    "letra": "E",
+    "texto": "é ônus da Administração Pública provar a legitimidade e a veracidade do ato administrativo em juízo, por se tratar de fato constitutivo de seu direito."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-48",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Lei nº 14.133/2021, estabelece normas gerais de licitação e contratação para as Administrações Públicas no Brasil.\n\nConsiderando a norma citada, verificar a aceitabilidade ou a desclassificação da proposta envolve:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "desclassificar a que contiver vícios insanáveis, mesmo quando há possibilidade de saneamento sem que prejudique a competitividade e a isonomia no certame."
+   },
+   {
+    "letra": "B",
+    "texto": "aplicar o princípio do formalismo moderado, sendo inaceitável o desatendimento de exigências meramente formais que não comprometam a aferição da qualificação do licitante ou a compreensão do conteúdo de sua proposta."
+   },
+   {
+    "letra": "C",
+    "texto": "analisar sua adequação ao objeto definido no edital e a compatibilidade do valor proposto com o preço estimado para a contratação."
+   },
+   {
+    "letra": "D",
+    "texto": "desclassificar a que apresentar desconformidade com quaisquer outras exigências do edital, mesmo que sanáveis."
+   },
+   {
+    "letra": "E",
+    "texto": "deferir, quando exigido pela Administração, a que tiver, pelo menos, sua exequibilidade demonstrada parcialmente."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-26",
+  "topicos": [
+   {
+    "id": "improbidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Durante atividade fiscalizatória realizada por servidores públicos do Tribunal de Contas do Estado de Pernambuco, descobriu-se que João, agente público no âmbito do Município Alfa, agindo de forma negligente, descumpriu normas relativas à aprovação de contas de parceria firmada pelo poder público com a entidade privada ABC.\n\nNesse cenário, considerando as disposições da Lei nº 8.429/1992, é correto afirmar que João:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não responderá por ato de improbidade administrativa, salvo se restar demonstrada a ocorrência de lesividade relevante ao bem jurídico tutelado."
+   },
+   {
+    "letra": "B",
+    "texto": "responderá por ato de improbidade administrativa que atenta contra os princípios da Administração Pública."
+   },
+   {
+    "letra": "C",
+    "texto": "responderá por ato de improbidade administrativa que importa enriquecimento ilícito."
+   },
+   {
+    "letra": "D",
+    "texto": "responderá por ato de improbidade administrativa que causa prejuízo ao erário."
+   },
+   {
+    "letra": "E",
+    "texto": "não responderá por ato de improbidade administrativa."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-27",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em conformidade com a legislação de regência, a empresa pública e a sociedade de economia mista adotarão regras de estruturas e práticas de gestão de riscos e controle interno que abranjam, dentre outras, área responsável pela verificação de cumprimento de obrigações e de gestão de riscos e auditoria interna e Comitê de Auditoria Estatutário.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº 13.303/2016, analise as afirmativas a seguir.\n\nI. O estatuto social deverá prever a possibilidade de que a área de compliance se reporte diretamente ao Conselho de Administração em situações em que se suspeite do envolvimento do diretor-presidente em irregularidades ou quando este se furtar à obrigação de adotar medidas necessárias em relação à situação a ele relatada.\n\nII. A auditoria interna deverá ser responsável por aferir a adequação do controle interno, a efetividade do gerenciamento dos riscos e dos processos de governança e a confiabilidade do processo de coleta, mensuração, classificação, acumulação, registro e divulgação de eventos e transações, visando ao preparo de demonstrações financeiras.\n\nIII. É possível, excepcionalmente, que a auditoria interna seja vinculada ao Conselho de Administração, diretamente ou por meio do Comitê de Auditoria Estatutário, desde que haja justificativa idônea para tanto.\n\nEstá correto o que se afirma em:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-28",
+  "topicos": [
+   {
+    "id": "licitacoes-contratos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Marcos, autoridade máxima de determinado órgão público no Município Alfa, Estado de Pernambuco, pretende designar agente público para o desempenho das funções essenciais à execução da Lei de Licitações e Contratos Administrativos. Para tanto, Marcos consultou a legislação de regência, com o objetivo de conhecer, em tese, os requisitos que devem ser preenchidos pela pessoa a ser escolhida.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº 14.133/2021, analise os requisitos elencados a seguir.\n\nI. Exercer, preferencialmente, cargo em comissão ou função de confiança na Administração Pública.\n\nII. Ter atribuições relacionadas a licitações e contratos ou possuir formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público.\n\nIII. Não ser cônjuge ou companheiro de licitantes ou contratados habituais da Administração, nem ter com eles vínculo de parentesco, colateral ou por afinidade, até o quarto grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.\n\nO agente público designado para o desempenho das funções essenciais à execução da Lei nº 14.133/2021 deve preencher o(s) requisito(s):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-29",
+  "topicos": [
+   {
+    "id": "lai",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Tribunal de Contas do Estado de Pernambuco tomou ciência, por meio de denúncia anônima, de que órgãos públicos e entidades da Administração Indireta do Município Alfa estariam dificultando o acesso a informações de interesse público por parte da sociedade civil. Desta forma, a Corte de Contas adotou as medidas necessárias para sanar a situação posta.\n\nNesse cenário, considerando as disposições da Lei nº 12.527/2011, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) Para o acesso a informações de interesse público, a identificação do requerente não pode conter exigências que inviabilizem a solicitação.\n\n( ) Os órgãos do poder público devem viabilizar alternativa de encaminhamento de pedidos de acesso por meio de seus sítios oficiais na internet, obrigação não extensível às entidades da Administração Indireta.\n\n( ) O Poder Público poderá condicionar o acesso às informações de interesse público à demonstração, pelo interessado, dos motivos determinantes da solicitação.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "V – V – V."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-30",
+  "topicos": [
+   {
+    "id": "servidores-8112",
+    "confianca": 0.5
+   },
+   {
+    "id": "controle-administracao",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Lucas, servidor público no Município Alfa, Estado de Pernambuco, respondeu, em juízo, pela prática do crime de abuso de autoridade. Contudo, encerrada a persecução penal processual, concluiu-se que Lucas agiu sob o manto da legítima defesa, em sentença penal transitada em julgado.\n\nNesse cenário, considerando as disposições da Lei nº 13.869/2019, é correto afirmar que Lucas:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não poderá ser responsabilizado na seara administrativa, em razão da formação de coisa julgada proveniente da persecução penal processual. Contudo, nada impede a responsabilização civil do agente público, ante o princípio da independência das instâncias."
+   },
+   {
+    "letra": "B",
+    "texto": "não poderá ser responsabilizado na seara civil, em razão da formação de coisa julgada proveniente da persecução penal processual. Contudo, nada impede a responsabilização administrativa do agente público, ante o princípio da independência das instâncias."
+   },
+   {
+    "letra": "C",
+    "texto": "poderá ser responsabilizado nas searas civil e administrativa, desde que se demonstre, concretamente, a gravidade da conduta perpetrada pelo referido agente público."
+   },
+   {
+    "letra": "D",
+    "texto": "não poderá ser responsabilizado nas searas civil e administrativa, em razão da formação de coisa julgada proveniente da persecução penal processual."
+   },
+   {
+    "letra": "E",
+    "texto": "poderá ser responsabilizado nas searas civil e administrativa, ante o princípio da independência das instâncias."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-26",
+  "topicos": [
+   {
+    "id": "organizacao-administrativa",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em observância às formalidades constitucionais e legais, o Tribunal de Contas do Estado de Pernambuco, visando à otimização do trabalho dos seus servidores, criou, no interior da estrutura da referida entidade, o órgão público Alfa, com atribuições claras e previamente definidas.\n\nNesse cenário, considerando o entendimento doutrinário dominante, é correto afirmar que a criação do órgão público Alfa é fruto da",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "desconcentração administrativa e da descentralização administrativa por colaboração, a um só tempo."
+   },
+   {
+    "letra": "B",
+    "texto": "descentralização administrativa por colaboração."
+   },
+   {
+    "letra": "C",
+    "texto": "descentralização administrativa funcional."
+   },
+   {
+    "letra": "D",
+    "texto": "descentralização administrativa técnica."
+   },
+   {
+    "letra": "E",
+    "texto": "desconcentração administrativa."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-27",
+  "topicos": [
+   {
+    "id": "controle-administracao",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "A associação Alfa, entidade privada sem fins lucrativos, ingressou com ação popular em detrimento do Município Beta/PE, visando à anulação de ato lesivo ao patrimônio público e à moralidade administrativa. Registre-se que a demanda foi proposta em nome da referida entidade privada, representada por João, seu associado, o qual é maior e capaz e está com os direitos políticos em dia.\n\nNesse cenário, considerando as disposições da Constituição Federal, é correto afirmar que a associação Alfa",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "não é parte legítima para propor ação popular, salvo se o ato impugnado for cabalmente lesivo ao patrimônio público e à moralidade administrativa, a critério do juízo competente."
+   },
+   {
+    "letra": "B",
+    "texto": "é parte legítima para propor ação popular, por estar representada por João, seu associado, maior e capaz e com os direitos políticos em dia."
+   },
+   {
+    "letra": "C",
+    "texto": "é parte legítima para propor ação popular, com o objetivo de tutelar o patrimônio público e a moralidade administrativa."
+   },
+   {
+    "letra": "D",
+    "texto": "é parte legítima para propor ação popular, por cumprir todos os requisitos constitucionais e legais para tanto."
+   },
+   {
+    "letra": "E",
+    "texto": "não é parte legítima para propor ação popular."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ }
+]

@@ -1,0 +1,204 @@
+{
+  "fgv-tjdft-2022-analista-suporte-ti-26": [
+    {"p": "Numa collation, o que significam CI e AI?", "o": ["Ignora caixa e ignora acentos", "Diferencia caixa e acentos", "Ignora caixa, diferencia acentos", "Diferencia caixa, ignora acentos"], "porque": "CI/CS: sem/com distinção de maiúsculas. AI/AS: sem/com distinção de acentos."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-27": [
+    {"p": "O pg_dump inclui roles e tablespaces no backup?", "o": ["Não; use pg_dumpall --globals-only", "Sim, sempre", "Só com a opção --roles", "Só rodando no próprio servidor"], "porque": "pg_dump salva um banco e roda remotamente; roles e tablespaces são do cluster."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-28": [
+    {"p": "Na carga em InnoDB, por que ordenar os dados pela chave primária ajuda?", "o": ["A tabela é clusterizada pela PK", "Desliga a verificação de unicidade", "Evita gravar no redo log", "Dispensa índices secundários"], "porque": "Para suspender checagem de unicidade use unique_checks=0; util.importTable paraleliza a importação."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-32": [
+    {"p": "Em PL/SQL, como ler a próxima linha de um cursor explícito?", "o": ["FETCH cursor INTO variáveis", "GET cursor INTO variáveis", "RETRIEVE cursor", "NEXT cursor INTO variáveis"], "porque": "Declara-se CURSOR nome IS SELECT ...; no laço, FETCH e teste de %NOTFOUND."}
+  ],
+  "fgv-trt13-2022-analista-ti-64": [
+    {"p": "Num trigger Oracle, como acessar os valores novos e antigos da linha?", "o": [":NEW e :OLD", "inserted e deleted", "PRE e POST", "ROW e COLUMN"], "porque": "As tabelas inserted e deleted são do SQL Server."}
+  ],
+  "fgv-trt13-2022-analista-ti-65": [
+    {"p": "De qual SGBD é a função nativa de busca full-text FT_SEARCH?", "o": ["H2", "Oracle", "PostgreSQL", "SQL Server"], "porque": "Oracle usa CONTAINS (Oracle Text); PostgreSQL usa to_tsvector/to_tsquery."}
+  ],
+  "fgv-trt13-2022-analista-ti-66": [
+    {"p": "O que significa ETL?", "o": ["Extração, transformação e carga", "Exploração, tabulação e listagem", "Execução de transações online", "Extensão de tabelas lógicas"], "porque": "Leva dados das fontes ao repositório analítico; transações online são OLTP."}
+  ],
+  "fgv-trt13-2022-analista-ti-67": [
+    {"p": "Em PL/SQL, após um UPDATE, qual atributo informa quantas linhas foram afetadas?", "o": ["SQL%ROWCOUNT", "SQL%COUNT", "SQL.RECORD_COUNT", "SQL_ROWCOUNT"], "porque": "Cursor implícito: SQL%FOUND, SQL%NOTFOUND e SQL%ROWCOUNT, sempre com %."}
+  ],
+  "fgv-trt13-2022-analista-ti-68": [
+    {"p": "Quais são as opções do SHUTDOWN no Oracle?", "o": ["NORMAL, TRANSACTIONAL, IMMEDIATE, ABORT", "NORMAL, IMMEDIATE, DISMOUNT, ABORT", "TRANSACTIONAL, DISMOUNT, ABORT", "NORMAL, FORCE, DISMOUNT"], "porque": "DISMOUNT é de ALTER DATABASE, não do SHUTDOWN."}
+  ],
+  "fgv-trt13-2022-analista-ti-69": [
+    {"p": "Subconsulta correlacionada na mesma tabela, comparando a linha consigo, torna NOT EXISTS o quê?", "o": ["Sempre falso", "Sempre verdadeiro", "UNKNOWN", "Erro de sintaxe"], "porque": "A linha sempre acha a si mesma: EXISTS verdadeiro, NOT EXISTS falso."}
+  ],
+  "fgv-trt13-2022-analista-ti-70": [
+    {"p": "No PostgreSQL, o TRUNCATE dispara triggers ON DELETE?", "o": ["Não", "Sim, por linha", "Sim, por comando", "Só com CASCADE"], "porque": "Exige privilégio TRUNCATE, aceita RESTART IDENTITY e várias tabelas no mesmo comando."}
+  ],
+  "fgv-trt16-2022-analista-ti-49": [
+    {"p": "Se Y.A é UNIQUE e FK para X.A, como se comparam as cardinalidades?", "o": ["|Y| ≤ |X|", "|Y| ≥ |X|", "|Y| = |X| sempre", "Nada se pode afirmar"], "porque": "Cada linha de Y aponta para uma linha diferente de X."}
+  ],
+  "fgv-trt16-2022-analista-ti-50": [
+    {"p": "Com FK válida, uma consulta por filhos sem pai correspondente retorna o quê?", "o": ["Sempre vazio", "Os filhos órfãos", "Os pais sem filhos", "Erro de integridade"], "porque": "A FK garante que todo valor do filho existe no pai."}
+  ],
+  "fgv-trt16-2022-analista-ti-51": [
+    {"p": "Um DELETE que não encontra nenhuma linha gera erro?", "o": ["Não; afeta zero linhas", "Sim, sempre", "Só se houver FK", "Só com ON DELETE CASCADE"], "porque": "ON DELETE CASCADE apaga os filhos junto; apagar filho antes do pai é sempre permitido."}
+  ],
+  "fgv-trt16-2022-analista-ti-52": [
+    {"p": "No Oracle, quantas vezes NEXTVAL incrementa numa consulta?", "o": ["Uma vez por linha retornada", "Uma vez por tabela no FROM", "Uma vez por coluna", "Nenhuma, até o commit"], "porque": "DUAL tem uma linha, e o produto de DUALs também; CURRVAL repete o valor na sessão."}
+  ],
+  "fgv-trt16-2022-analista-ti-53": [
+    {"p": "O que é o tipo SERIAL do PostgreSQL?", "o": ["Inteiro autoincrementado por sequence", "Código aleatório (UUID)", "Hash da linha", "Timestamp de inserção"], "porque": "Cria uma sequence e define o default da coluna como nextval."}
+  ],
+  "fgv-trt16-2022-analista-ti-54": [
+    {"p": "Qual destes NÃO é operação de análise OLAP?", "o": ["ETL", "Drill-down", "Roll-up", "Pivot"], "porque": "ETL é processo de carga; OLAP opera sobre cubos com drill, roll-up, slice, dice e pivot."}
+  ],
+  "fgv-trt16-2022-analista-ti-55": [
+    {"p": "Qual a sintaxe da forma simples do CASE em SQL?", "o": ["CASE expr WHEN v THEN r ELSE r END", "CASE expr EQUAL TO v OTHERWISE r", "FOR expr CASE v THEN r", "CASE expr WHEN v r OTHERWISE r END"], "porque": "Começa com CASE, cada ramo WHEN ... THEN, ELSE opcional e termina em END."}
+  ],
+  "fgv-trt16-2022-analista-ti-62": [
+    {"p": "Quais tipos de backup o SQL Server oferece?", "o": ["Completo, diferencial e de log", "Completo, incremental e de log", "Incremental de transações e diferencial", "Lógico e incremental"], "porque": "Diferencial copia extensões alteradas desde o completo; não há 'incremental'."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-18": [
+    {"p": "O que caracteriza um banco relacional?", "o": ["Esquema rígido e tabelas ligadas por chaves", "JSON sem esquema", "Vetores agrupados por similaridade", "Sem vínculos, focado em escala horizontal"], "porque": "Uso típico transacional; vetores são bancos vetoriais e JSON livre é documento."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-69": [
+    {"p": "Qual propriedade ACID garante que o commit não se perde em falhas?", "o": ["Durabilidade", "Atomicidade", "Isolamento", "Consistência"], "porque": "Atomicidade é tudo ou nada; o log é mecanismo, não propriedade."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-70": [
+    {"p": "Qual é o representante clássico do banco orientado a documentos?", "o": ["MongoDB", "Neo4j", "Cassandra", "Redis"], "porque": "Neo4j: grafo. Cassandra: família de colunas. Redis: chave-valor."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-75": [
+    {"p": "Qual a ordem das etapas do ETL?", "o": ["Extrair, transformar, carregar", "Carregar, extrair, transformar", "Extrair, carregar, transformar", "Transformar, extrair, carregar"], "porque": "Integra várias fontes, aplica regras de negócio e carrega por último no DW."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-78": [
+    {"p": "INSERT, UPDATE e DELETE pertencem a qual grupo SQL?", "o": ["DML", "DDL", "DCL", "TCL"], "porque": "CREATE/ALTER são DDL; GRANT/REVOKE são DCL."}
+  ],
+  "fgv-tcepe-2025-auditor-ti-80": [
+    {"p": "Em que tipo de consulta o banco de grafos se destaca?", "o": ["Travessias e caminhos entre entidades", "Inserção em massa sem relações", "Estatísticas em nós isolados", "ACID em escrita distribuída"], "porque": "Percorre arestas diretamente, sem junções caras, mesmo em caminhos profundos."}
+  ],
+  "fgv-tcepe-2025-analista-ti-69": [
+    {"p": "Qual comando limpa a tabela mantendo sua estrutura?", "o": ["TRUNCATE", "DROP", "SAVEPOINT", "REVOKE"], "porque": "DROP elimina a estrutura; SAVEPOINT é controle de transação (TCL)."}
+  ],
+  "fgv-tcepe-2025-analista-ti-70": [
+    {"p": "Qual NoSQL torna intuitivas muitas relações muitos-para-muitos?", "o": ["Grafos", "Chave-valor", "Documentos", "Séries temporais"], "porque": "Relações viram arestas; documentos favorecem dados aninhados."}
+  ],
+  "fgv-tcepe-2025-analista-ti-77": [
+    {"p": "Qual nível de isolamento impede alteração dos dados lidos e inserção de fantasmas?", "o": ["Serializable", "Repeatable Read", "Read Committed", "Read Uncommitted"], "porque": "Pelo padrão SQL, Repeatable Read ainda permite fantasmas."}
+  ],
+  "fgv-tcepe-2025-analista-ti-78": [
+    {"p": "Perfis com estrutura variável e análise de vínculos pedem, respectivamente, quais modelos?", "o": ["Documentos e grafos", "Grafos e documentos", "Chave-valor e documentos", "Colunar e documentos"], "porque": "Documentos são flexíveis; conexões entre entidades são o forte dos grafos."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-17": [
+    {"p": "Como achar servidores ativos em pelo menos dois órgãos distintos?", "o": ["GROUP BY servidor HAVING COUNT(DISTINCT orgao) >= 2", "GROUP BY servidor HAVING COUNT(*) >= 2", "GROUP BY servidor, orgao HAVING COUNT(*) >= 2", "GROUP BY orgao HAVING COUNT(*) >= 2"], "porque": "Filtre ativos no WHERE; dois registros podem ser do mesmo órgão."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-69": [
+    {"p": "Na normalização, como a tabela de fatos operacionais referencia órgão e auditor?", "o": ["Por chaves estrangeiras para tabelas próprias", "Repetindo os nomes em cada linha", "Usando os nomes como chave", "Com uma tabela por município"], "porque": "Cada entidade em sua tabela elimina redundância; nomes como chave são instáveis."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-70": [
+    {"p": "Uma transação leu valor ainda não confirmado de outra. Qual propriedade ACID falhou?", "o": ["Isolamento", "Atomicidade", "Durabilidade", "Consistência"], "porque": "Parcial gravado: atomicidade. Commit perdido: durabilidade. Regra violada: consistência."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-71": [
+    {"p": "CREATE TABLE, INSERT e GRANT são, respectivamente:", "o": ["DDL, DML e DCL", "DML, DDL e DCL", "DCL, DML e DDL", "DDL, DCL e DML"], "porque": "Definir estrutura, manipular dados, controlar acesso."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-72": [
+    {"p": "Qual objeto reage automaticamente a cada alteração numa tabela?", "o": ["Trigger", "Procedure", "View", "Sequence"], "porque": "View consulta sem copiar dados; procedure roda quando chamada, com parâmetros."}
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-73": [
+    {"p": "Qual modelo NoSQL serve para identificar conexões diretas e indiretas entre entidades?", "o": ["Grafos", "Documentos", "Chave-valor", "Colunar"], "porque": "Documentos servem a estruturas variáveis com campos em comum."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-91": [
+    {"p": "Qual a vantagem principal do MVCC?", "o": ["Leitores não bloqueiam escritores e vice-versa", "Elimina o controle de concorrência", "Executa transações em sequência", "Bloqueia leitura por registro"], "porque": "Cada transação lê uma versão consistente enquanto outras gravam novas versões."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-92": [
+    {"p": "Como listar cada vendedor uma vez, entre vendas acima de 10000?", "o": ["SELECT DISTINCT vendedor ... WHERE valor > 10000", "SELECT vendedor ... WHERE SUM(valor) > 10000", "SELECT vendedor ... HAVING valor > 10000", "SELECT vendedor ... WHERE MAX(valor) > 10000"], "porque": "WHERE filtra linhas; DISTINCT tira repetições; agregação não vai no WHERE."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-83": [
+    {"p": "Qual cláusula elimina linhas repetidas do resultado de uma consulta?", "o": ["DISTINCT", "INTERSECT", "WITH", "VIEW"], "porque": "INTERSECT traz linhas comuns a duas consultas; WITH define CTE."}
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-84": [
+    {"p": "O que é preciso para usar ST_Area no PostgreSQL?", "o": ["Instalar extensão espacial, como PostGIS", "Criar índice espacial", "Escrever a função manualmente", "Usar a função AREA nativa"], "porque": "Funções ST_* vêm da extensão; índice espacial só acelera."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-37": [
+    {"p": "LEFT JOIN em que nenhuma linha casa retorna quantas linhas?", "o": ["Todas as da esquerda, com nulos", "Nenhuma", "Só as da direita", "O produto cartesiano"], "porque": "LEFT JOIN nunca retorna menos linhas que a tabela da esquerda."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-38": [
+    {"p": "Em SQL, quanto vale NULL IN (1, 2, 3)?", "o": ["UNKNOWN", "TRUE", "FALSE", "Erro de sintaxe"], "porque": "Comparação com NULL é UNKNOWN; a linha não passa pela condição."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-39": [
+    {"p": "Com ON DELETE CASCADE, o que ocorre ao apagar a linha pai?", "o": ["Os filhos que a referenciam são apagados", "O DELETE é rejeitado", "A FK dos filhos vira NULL", "Os filhos ficam órfãos"], "porque": "CASCADE propaga a exclusão; SET NULL é que anularia a FK."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-40": [
+    {"p": "Como um índice bitmap representa uma coluna?", "o": ["Um vetor de bits por valor distinto", "O valor de cada linha em binário", "Uma árvore B de bits", "Um hash por linha"], "porque": "Bit i vale 1 se a linha i tem aquele valor."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-41": [
+    {"p": "Qual estrutura de índice suporta buscas por intervalo?", "o": ["Árvore B", "Hash", "Bitmap de hash", "Lista não ordenada"], "porque": "Hash faz busca exata em O(1) médio, sem intervalo; árvore B mantém ordem, O(log N)."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-42": [
+    {"p": "Qual destas cláusulas NÃO impede uma view de ser atualizável?", "o": ["ORDER BY", "GROUP BY", "DISTINCT", "UNION"], "porque": "ORDER BY só ordena; as outras fundem linhas e quebram o mapeamento à tabela base."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-43": [
+    {"p": "Como o SGBD garante durabilidade?", "o": ["Log e dados em armazenamento estável, com redundância", "Two-phase locking", "Timestamp ordering", "Triggers de auditoria"], "porque": "2PL e timestamp tratam isolamento e concorrência, não persistência."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-62": [
+    {"p": "O que é AVG(x) OVER (PARTITION BY y)?", "o": ["Função de janela", "Função escalar", "Agregação comum que reduz linhas", "Função matemática"], "porque": "Com OVER, calcula a média por partição sem reduzir as linhas."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-79": [
+    {"p": "Que ferramenta de Kimball planeja data marts incrementais com dimensões conformadas?", "o": ["Matriz de barramento", "Data lake", "Regras de associação", "Pipeline de dados"], "porque": "Cruza processos de negócio com dimensões compartilhadas, guiando a integração."}
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-80": [
+    {"p": "Qual tipo de SCD guarda o valor anterior numa nova coluna da mesma linha?", "o": ["Tipo 3", "Tipo 1", "Tipo 2", "Tipo 0"], "porque": "Tipo 1 sobrescreve; tipo 2 cria nova linha; tipo 0 mantém o original."}
+  ],
+  "fgv-tcees-2023-auditor-ti-65": [
+    {"p": "Qual comando retira um privilégio concedido?", "o": ["REVOKE", "GRANT", "DELETE", "TRUNCATE"], "porque": "GRANT concede, REVOKE cancela o que foi concedido."}
+  ],
+  "fgv-tcees-2023-auditor-ti-67": [
+    {"p": "Como se chama a chave sequencial sem significado de negócio que substitui chaves naturais no DW?", "o": ["Surrogate key", "Business key", "Chave composta", "Chave estrangeira"], "porque": "Gerada no ETL, protege contra chaves naturais instáveis e integra fontes."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-11": [
+    {"p": "Tendências de mercado e vendas por estado são informações de que tipo?", "o": ["Analíticas", "Transacionais", "Operacionais de registro", "De controle de acesso"], "porque": "Analítico é agregado; transacional registra um evento, como venda ou ingresso."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-12": [
+    {"p": "No modelo estrela, a redundância nas dimensões é problema?", "o": ["Não; é desnormalizado de propósito", "Sim; deve estar na 3FN", "Sim; causa anomalias de consulta", "Só em dimensões pequenas"], "porque": "O objetivo é simplicidade e desempenho de consulta, não normalização."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-13": [
+    {"p": "Segundo Inmon, como o DW é orientado, em contraste ao transacional?", "o": ["Por assunto", "Por aplicação", "Por transação", "Por usuário operacional"], "porque": "Transacional atende uma aplicação; DW organiza por assuntos como cliente e produto."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-14": [
+    {"p": "Quais são os componentes da arquitetura de DW de Kimball?", "o": ["Origem, ETL, apresentação e aplicações de BI", "Só ETL e área de apresentação", "Origem, ETL e área de apresentação", "Data lake, ETL e BI"], "porque": "Fontes operacionais alimentam o ETL, que carrega a apresentação usada pelo front-end."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-15": [
+    {"p": "Na fato de vendas com grão por item, qual a chave primária?", "o": ["Número da transação + produto", "Só o número da transação", "Só o produto", "Transação + cliente"], "porque": "Uma transação tem vários produtos; o número da transação é dimensão degenerada."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-16": [
+    {"p": "Para guardar histórico numa dimensão, como tratar a chave natural?", "o": ["Atributo comum, não único, com surrogate como PK", "Chave primária única", "Remover da dimensão", "Parte de chave composta com a data"], "porque": "Várias versões do mesmo item repetem a chave natural, que liga as versões."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-19": [
+    {"p": "O modelo dimensional atende bem consultas ad hoc e imprevistas?", "o": ["Sim, é flexível para elas", "Não, só relatórios previsíveis", "Só com cubos pré-calculados", "Só no grão sumarizado"], "porque": "Também cobre dados atômicos e sumarizados e escala para toda a empresa."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-33": [
+    {"p": "Qual backup é mais rápido para criar e restaurar?", "o": ["Físico", "Lógico", "Exportação em SQL", "Dump em texto"], "porque": "Físico copia arquivos; lógico é legível e portável, porém mais lento."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-39": [
+    {"p": "Num índice de cobertura, onde vão as colunas só exibidas no SELECT?", "o": ["Na cláusula INCLUDE", "Na chave do índice clusterizado", "Num índice UNIQUE separado", "Num índice XML"], "porque": "Chave nas colunas filtradas/ordenadas; INCLUDE nas exibidas; a consulta usa só o índice."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-40": [
+    {"p": "No SQL Server, como sortear uma linha aleatória?", "o": ["SELECT TOP 1 ... ORDER BY NEWID()", "SELECT TOP 1 ... sem ORDER BY", "ROW_NUMBER() sem OVER", "SELECT DISTINCT TOP 1"], "porque": "NEWID() gera GUID aleatório por linha; sem ORDER BY sai sempre a mesma."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-41": [
+    {"p": "A normalização melhora consultas analíticas no DW em estrela?", "o": ["Não; serve ao OLTP", "Sim, sempre", "Sim, nas tabelas fato", "Sim, até a 3FN"], "porque": "Normalizar evita repetição e facilita UPDATE; o modelo estrela é desnormalizado."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-43": [
+    {"p": "O que significa especialização total e disjunta?", "o": ["Toda instância em exatamente uma subclasse", "Instância em várias subclasses", "Pode haver instância sem subclasse", "Subclasses sem atributos próprios"], "porque": "Total: toda instância em alguma subclasse. Disjunta: no máximo uma ('ou', não 'e')."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-44": [
+    {"p": "No SQL Server, quando uma view aceita INSERT, UPDATE ou DELETE?", "o": ["Se afetar uma só tabela base", "Nunca", "Só se tiver GROUP BY", "Só se juntar várias tabelas"], "porque": "Views também simplificam, dão segurança e emulam esquemas antigos."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-46": [
+    {"p": "Qual o efeito de muitos índices numa tabela?", "o": ["Encarecem INSERT, UPDATE e DELETE", "Aceleram todas as operações", "São obrigatórios em toda tabela", "Eliminam a necessidade de árvore B+"], "porque": "Cada índice é ajustado a cada alteração; tabela pode não ter índice; B+ é o padrão."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-47": [
+    {"p": "Quais modos de parâmetro uma procedure MySQL aceita?", "o": ["IN, OUT e INOUT", "Só IN", "IN e RETURN", "INPUT e OUTPUT"], "porque": "RETURN é de FUNCTION; para criar a procedure, redefine-se o DELIMITER."}
+  ],
+  "fgv-cgesc-2023-auditor-computacao-tarde-48": [
+    {"p": "No SQL Server, a chave primária cria qual índice por padrão?", "o": ["Clusterizado, se não houver outro", "Não clusterizado sempre", "Nenhum índice", "Índice hash"], "porque": "PK não aceita NULL; FK não cruza bancos e pode referenciar coluna UNIQUE."},
+    {"p": "No SQL Server, uma FK pode referenciar coluna UNIQUE que não é PK?", "o": ["Sim", "Não, só a PK", "Só em outro banco", "Só se a coluna aceitar NULL"], "porque": "Basta a coluna referenciada ter PK ou UNIQUE; tabelas devem estar no mesmo banco."}
+  ]
+}

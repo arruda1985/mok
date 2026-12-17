@@ -1,0 +1,674 @@
+{
+ "materia": "ciencia-dados",
+ "topicos": [
+  {
+   "id": "aprendizado-maquina",
+   "status": "revisado",
+   "resumo": "Aprendizado de máquina (ML) = algoritmos que aprendem padrões a partir de dados para prever/decidir sem regras explícitas. Núcleo cobrado: famílias de algoritmos (regressão, classificação, agrupamento, associação, redução de dimensionalidade, regularização), avaliação (treino/validação/teste, **validação cruzada**, métricas como **recall**), *overfitting*/*underfitting*, Naive Bayes, K-means e marcos históricos da IA.",
+   "conteudo": "## Conceitos\n\n- **Supervisionado** (dados rotulados: classificação, regressão) × **não supervisionado** (sem rótulos: agrupamento, associação, redução de dimensionalidade) × por reforço. Ver `tipos-aprendizado`.\n- **Overfitting** (decora o treino, generaliza mal; alta variância) × **underfitting** (modelo simples demais; alto viés). Avaliar no próprio treino é erro metodológico.\n- **Divisão**: treino / validação (ajuste de hiperparâmetros) / teste (avaliação final). `train_test_split` faz divisão aleatória.\n- **Validação cruzada k-fold**: divide o treino em k partes; para cada uma, treina em **k − 1 folds** e valida no fold restante; a métrica é a **média** das k rodadas. Aproveita melhor os dados e estima a generalização (ajuda a detectar over/underfitting); o conjunto de teste final ainda deve ser reservado. Variantes: `StratifiedKFold` (mantém proporção de classes), `LeaveOneOut` (n rodadas; mais caro e com alta variância — 5 ou 10 folds são preferidos), `TimeSeriesSplit` (treino sempre no passado).\n- **Métricas de classificação**: acurácia = acertos/total; **precisão** = TP/(TP+FP); **recall (sensibilidade)** = TP/(TP+FN); F1 = média harmônica de precisão e recall; acurácia balanceada = média do recall por classe; ROC AUC; *average precision*. Em dados **desbalanceados** a acurácia engana; para \"não deixar escapar positivos\" (fraude, doença), foque em **recall**. Regressão: MSE, MAE, R².\n- **Naive Bayes**: aplica Bayes assumindo **independência condicional entre os atributos dado a classe**; treino rápido, bom em texto. Variantes: GaussianNB (contínuo), MultinomialNB (contagens/texto), ComplementNB (desbalanceado/texto), BernoulliNB (binário), CategoricalNB. Bom classificador, mas estimador de probabilidade ruim.\n- **K-means**: particiona em **K** grupos (K definido previamente) minimizando a inércia (soma dos quadrados intra-cluster); alterna atribuição ao centróide mais próximo e recálculo dos centróides; converge para mínimo **local** (inicialização `k-means++` por padrão); supõe clusters convexos/isotrópicos. Outros: DBSCAN (densidade, não exige K, marca ruído), hierárquico aglomerativo (dendrograma; ligações ward, completa, média, simples).\n- **Famílias de algoritmos**: regressão (linear, logística — apesar do nome, classifica —, MARS, LOESS); agrupamento (K-means, K-medians, hierárquico); **regularização** (Ridge/L2, LASSO/L1, Elastic Net, LARS) — **acrescenta** penalidade/informação para evitar overfitting; redução de dimensionalidade (PCA, PCR); regras de associação (Apriori, Eclat); árvores, SVM, k-NN, *ensembles* (random forest, boosting).\n- **Escore Z** para outliers: z = (x − μ)/σ (μ = média, σ = desvio padrão).\n- **Marcos da IA**: \"invernos da IA\" = períodos de **corte de financiamento e descrença**; ML ganhou força (não foi abandonado) nos anos 1990/2000; **AlexNet** (2012, ImageNet) = virada do deep learning; **GPT-3** (OpenAI, 2020) = salto em geração de texto. **ANI** (estreita, a que existe hoje, não evolui sozinha para AGI), **AGI** (geral, hipotética), **ASI** (superinteligência, hipotética, levanta riscos de controle).",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 Q99** — fraude rara (1/10.000), acurácia enganosa, foco em detectar o máximo de fraudes reais → **recall** → **B**.",
+    "**FGV TCE-GO 2024 Q87** — princípio do Naive Bayes: **independência condicional entre os atributos** → **C**.",
+    "**FGV TCE-GO 2024 Q90** — supervisionados **requerem dados rotulados**; não supervisionados funcionam sem rótulos → **C**.",
+    "**FGV STN 2024 (Transf. Digital) Q63** — K-means com notas A4, B2, C10, D8, E7, F5, G1, H4 em 4 grupos → **G0(C,D) G1(E,F) G2(B,G) G3(A,H)** → **E** (centróides 9; 6; 1,5; 4; soma dos quadrados intra-grupo = 4,5). Obs.: a partição ótima {1,2} {4,4,5} {7,8} {10} (SSE ≈ 1,67) **não** está entre as opções; E é a de menor inércia entre as alternativas e é um ponto fixo do algoritmo (cada nota fica com o centróide mais próximo; a nota 5 empata entre 4 e 6). As alternativas B e C nem formam grupos contíguos.",
+    "**FGV STN 2024 (Transf. Digital) Q2** — história da IA: F (invernos = avanço acelerado), V (AlexNet 2012), F (ML abandonado nos anos 90/2000), V (GPT-3) → **D (F–V–F–V)**.",
+    "**FGV STN 2024 (Transf. Digital) Q8** — ANI/AGI/ASI: F (ANI evolui sozinha para AGI), V (AGI ainda não alcançada), V (ASI e preocupações éticas/existenciais) → **A (F–V–V)**.",
+    "**FGV SEFAZ-MG 2023 Q7** (**anulada**) — famílias de algoritmos de ML, marcar a **incorreta**. Pelo conteúdo, o erro está na de **regularização**, descrita como \"processo de **diminuir** informações adicionais\" (regularização **acrescenta** informação/penalidade). Também há a logística listada como \"regressão\", que é ambígua.",
+    "**Cebraspe BCB 2024 Q52** — validação cruzada provê/estima a generalização e ajuda a identificar overfitting/underfitting → **Certo**.",
+    "**Cebraspe BCB 2024 Q54** — k=5 \"com subconjunto de tamanho k−1 para teste e o restante para validação\" → **Errado** (k−1 folds treinam, 1 fold testa/valida)."
+   ],
+   "pegadinhas": [
+    "k-fold: **k−1 para treino, 1 para teste**, repetido k vezes, média no final.",
+    "Regressão **logística** é classificação; regularização **adiciona** penalidade.",
+    "Acurácia alta em base desbalanceada não significa modelo bom; recall ↔ falsos negativos, precisão ↔ falsos positivos.",
+    "K-means exige K e pode cair em mínimo local; não é supervisionado.",
+    "Invernos da IA = retração, não euforia."
+   ],
+   "fontes": [
+    {
+     "titulo": "scikit-learn — Cross-validation",
+     "url": "https://scikit-learn.org/stable/modules/cross_validation.html"
+    },
+    {
+     "titulo": "scikit-learn — Naive Bayes",
+     "url": "https://scikit-learn.org/stable/modules/naive_bayes.html"
+    },
+    {
+     "titulo": "scikit-learn — Model evaluation (métricas)",
+     "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+    },
+    {
+     "titulo": "scikit-learn — Clustering",
+     "url": "https://scikit-learn.org/stable/modules/clustering.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-52",
+    "bcb2024-ti-54",
+    "fgv-tcego-2024-analista-ti-87",
+    "fgv-tcego-2024-analista-ti-90",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-2",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-8",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-63",
+    "fgv-sefmg-2023-auditor-ti-7",
+    "fgv-tcesc-2026-auditor-ti-99",
+    "fgv-sefazam-2022-analista-ti-tarde-29",
+    "fgv-sefazam-2022-analista-ti-tarde-37",
+    "fgv-sefazam-2022-analista-ti-tarde-39",
+    "fgv-sefazam-2022-analista-ti-tarde-42",
+    "fgv-sefazam-2022-analista-ti-tarde-43",
+    "fgv-sefazam-2022-analista-ti-tarde-44",
+    "fgv-sjc-2024-analista-ti-61",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-51",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-53",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-54",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-57",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-65",
+    "fgv-seplagniteroi-2024-appgg-ti-78",
+    "fgv-seplagniteroi-2024-appgg-ti-79",
+    "fgv-seplagniteroi-2024-appgg-ti-80",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-66",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-70",
+    "fgv-cvm-2024-analista-ti-31",
+    "fgv-cvm-2024-analista-ti-33",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-4",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-5",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-13",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-14",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-16",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-18",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-19",
+    "fgv-dataprev-2024-ati-desenvolvimento-58",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-55",
+    "fgv-tjdft-2022-analista-dados-44",
+    "fgv-tjdft-2022-analista-dados-45",
+    "fgv-tjdft-2022-analista-dados-49",
+    "fgv-tjdft-2022-analista-sistemas-49",
+    "fgv-trt13-2022-analista-ti-51",
+    "fgv-trt13-2022-analista-ti-54",
+    "fgv-tcepe-2025-auditor-ti-20",
+    "fgv-tcepe-2025-auditor-ti-72",
+    "fgv-tcepe-2025-analista-ti-17",
+    "fgv-tcepe-2025-analista-ti-20",
+    "fgv-tcepe-2025-analista-ti-71",
+    "fgv-tcepe-2025-analista-ti-72",
+    "fgv-tcepe-2025-analista-ti-75",
+    "fgv-tcepe-2025-analista-ti-80",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-19",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-75",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-80",
+    "fgv-tcepi-2025-auditor-ti-dados-66",
+    "fgv-tcepi-2025-auditor-ti-dados-67",
+    "fgv-tcepi-2025-auditor-ti-dados-70",
+    "fgv-tcepi-2025-auditor-ti-dados-71",
+    "fgv-tcepi-2025-auditor-ti-dados-72",
+    "fgv-tcepi-2025-auditor-ti-dados-73",
+    "fgv-tcepi-2025-auditor-ti-dados-90",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-73",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-76",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-78",
+    "fgv-tcees-2023-auditor-ti-79",
+    "fgv-tcees-2023-auditor-ti-80",
+    "fgv-cgesc-2023-auditor-computacao-tarde-49",
+    "fgv-cgesc-2023-auditor-computacao-tarde-50",
+    "fgv-cgesc-2023-auditor-computacao-tarde-52",
+    "fgv-cgesc-2023-auditor-computacao-tarde-54"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 70,
+    "percentualMateria": 0.31
+   }
+  },
+  {
+   "id": "big-data",
+   "status": "revisado",
+   "resumo": "Big Data = volume, velocidade e variedade (+ veracidade, valor) que exigem processamento **distribuído**. Ecossistema Hadoop: **HDFS** (armazenamento), **YARN** (gerência de recursos), **MapReduce** (processamento em lote). **Spark** processa em memória com RDDs/DataFrames, avaliação preguiçosa e otimizações como **AQE**. A banca cobra detalhes literais das documentações oficiais.",
+   "conteudo": "## Conceitos\n\n- **HDFS**: arquivos grandes divididos em **blocos** (típico 128 MB), replicados entre DataNodes. **NameNode** gerencia o *namespace* (abrir, fechar, renomear) e o mapeamento de blocos; **DataNodes** armazenam blocos e enviam *Heartbeat* e *Blockreport*. Metadados: **EditLog** (alterações) + **FsImage** (imagem do namespace), consolidados em *checkpoint*.\n  - Fator de replicação: definido na criação do arquivo e **pode ser alterado depois**.\n  - Arquivos **write-once** (exceto *append* e *truncate*), com **estritamente um escritor** por vez.\n  - **Safemode**: no início, o NameNode **não replica blocos**; um bloco é \"replicado com segurança\" quando o **número mínimo** de réplicas fez *check-in* com o NameNode.\n  - O NameNode não deixa um DataNode ter mais de uma réplica do mesmo bloco → máximo de réplicas = nº de DataNodes. Política *rack-aware* (fator 3): uma réplica local, duas em outro rack.\n- **YARN**: separa gerência de recursos e agendamento/monitoramento em *daemons*. **ResourceManager** (autoridade máxima que arbitra recursos) = **Scheduler** (aloca recursos sob restrições de capacidade/filas; \"puro\": não monitora nem rastreia status, não reinicia tarefas) + **ApplicationsManager** (aceita jobs, negocia o 1º contêiner para o ApplicationMaster e o reinicia em falha). **NodeManager**: agente por máquina, responsável pelos contêineres **e por monitorar seu uso de recursos** (CPU, memória, disco, rede), reportando ao RM. **ApplicationMaster**: um por aplicação, negocia recursos e acompanha tarefas.\n- **MapReduce**: *input splits* (uma tarefa map por split) → **Map** (transforma pares de entrada em **pares chave-valor intermediários**) → **Shuffle** (cada reducer busca sua partição das saídas dos mappers) e **Sort** (agrupa por chave) → **Reduce** (agrega valores de mesma chave). *Combiner* = agregação local antes do shuffle. Contagem de palavras: Splitting → Mapping → Shuffling → Reducing.\n- **Spark (artigo de 2010)**: RDD = coleção **somente leitura** de objetos particionada entre máquinas, reconstruível se uma partição se perde (**linhagem**/*lineage*). O artigo descreve \"duas abstrações principais\": **RDDs e operações paralelas**, além de **dois tipos restritos de variáveis compartilhadas**: **broadcast** e **acumuladores**. Usuário pode fazer **cache** explícito de RDDs em memória para reuso.\n- **RDD (guia atual)**: **transformações** criam novo dataset (ex.: `map`, `filter`) e são **lazy**; **ações** retornam valor ao *driver* (ex.: `reduce`, `count`, `collect`, `first`). Em `lines = sc.textFile(\"data.txt\")`, o dataset **não é carregado**: `lines` é **apenas um ponteiro para o arquivo**; `lineLengths = lines.map(...)` não é calculado de imediato; `reduce` é ação e dispara a execução. `cache()` = `persist(MEMORY_ONLY)`.\n- **Shuffle**: redistribuição de dados entre partições/executores — caro. Causado por `repartition`/`coalesce`, operações **ByKey** (`groupByKey`, `reduceByKey`…) e **joins**. Para agregação, prefira `reduceByKey`/`aggregateByKey` a `groupByKey`.\n- **AQE (Adaptive Query Execution)**: usa estatísticas **em tempo de execução**; ativa por padrão desde Spark 3.2.0. Recursos: coalescer partições pós-shuffle; converter *sort-merge join* em *broadcast hash join*; **skew join optimization** (divide — e replica se preciso — partições enviesadas em tarefas menores; partição é \"skewed\" se > 5× a mediana e > 256 MB). `spark.sql.autoBroadcastJoinThreshold` padrão 10 MB.\n- **Streaming em micro-batch** (Spark Streaming): acumula tuplas por um intervalo de lote, particiona em blocos e processa como *pipeline* map/reduce em memória; o *stream* é obtido repetindo batching+processing. Em implementações como o Spark Streaming, os receptores continuam recebendo dados enquanto o lote anterior é processado, ou seja, as fases de lotes consecutivos normalmente **se sobrepõem** (acumula-se o lote n+1 enquanto se processa o n) — a fonte exata usada pela banca fica **a confirmar** (a questão da SEFAZ-MG sobre isso foi anulada).\n- **Deduplicação**: dividir em *chunks*, calcular *hash/fingerprint*, comparar com índice de hashes existentes; se coincidir, apenas referencia o bloco existente; senão, armazena e indexa.\n- **Outliers**: escore Z = (x − μ)/σ, μ = **média**, σ = **desvio padrão**.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (Transf. Digital) Q64** — contagem de palavras: **Splitting – Mapping – Shuffling – Reducing** → **E**.",
+    "**FGV STN 2024 (Transf. Digital) Q66** — escore Z: μ = **média aritmética**, σ = **desvio padrão** → **D**.",
+    "**FGV TCE-SC 2026 Q84** — fase MAP: **transformar dados de entrada em pares chave-valor** → **C**.",
+    "**FGV TCE-SC 2026 Q73** — operação que causa shuffle e exige cautela: **groupByKey()** → **C**.",
+    "**FGV TCE-SC 2026 Q91** — desbalanceamento em join, dividir partição sobrecarregada em tempo de execução → **Adaptive Query Execution com Skew Join Optimization** → **B**.",
+    "**FGV SEFAZ-MG 2023 Q8** — replicação no HDFS, marcar a **incorreta**: \"bloco replicado com segurança quando **as três réplicas** são verificadas\" (a doc diz **número mínimo** de réplicas) → **D**.",
+    "**FGV SEFAZ-MG 2023 Q9** — característica que **não** é do Spark: \"Spark provê **três** abstrações: RDDs, operações paralelas e operações de comunicação\" (o artigo fala em RDDs + operações paralelas + 2 tipos de variáveis compartilhadas) → **B**.",
+    "**FGV SEFAZ-MG 2023 Q10** — RDDs, marcar a incorreta: \"transformações só são computadas quando uma ação **ou determinadas transformações** exigem resultado no driver\" (pela doc, **só ações** disparam a computação) → **E**.",
+    "**FGV SEFAZ-MG 2023 Q11** (**anulada**) — processamento stream em micro-batches (fases batching/processing, estágios map e reduce).",
+    "**FGV SEFAZ-MG 2023 Q13** — o que **não** é característica do YARN: \"NodeManager **não** é responsável pelo monitoramento de recursos\" (a doc diz que **é**) → **D**.",
+    "**FGV SEFAZ-MG 2023 Q14** — código PySpark, marcar a incorreta: \"A variável `linhas` **não** é apenas um ponteiro para o arquivo\" (a doc diz que **é** apenas um ponteiro) → **B**.",
+    "**FGV SEFAZ-MG 2023 Q16** (**anulada**) — passos de uma técnica genérica de deduplicação (chunking, hash/fingerprint, comparação com índice de hashes).",
+    "**Cebraspe BCB 2024 Q55** (**anulada**) — Secondary NameNode faz *checkpoints* periódicos e controla o tamanho do EditLog; gabarito preliminar **Certo**, anulado porque \"o item possibilita mais de uma interpretação\" (justificativa oficial do Cebraspe)."
+   ],
+   "pegadinhas": [
+    "Safemode: **sem** replicação; \"seguro\" = número **mínimo** de réplicas, não \"três\".",
+    "Scheduler do YARN é \"puro\" (não monitora); quem monitora recursos do nó é o **NodeManager**.",
+    "`textFile` não carrega nada; transformações são lazy; só ações executam.",
+    "`groupByKey` move todos os valores pela rede; `reduceByKey` combina localmente antes.",
+    "Broadcast **evita** shuffle (envia tabela pequena a todos os executores).",
+    "Secondary NameNode **não** é *hot standby* do NameNode."
+   ],
+   "fontes": [
+    {
+     "titulo": "HDFS Architecture",
+     "url": "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html"
+    },
+    {
+     "titulo": "Apache Hadoop YARN",
+     "url": "https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/YARN.html"
+    },
+    {
+     "titulo": "MapReduce Tutorial",
+     "url": "https://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html"
+    },
+    {
+     "titulo": "Spark — RDD Programming Guide",
+     "url": "https://spark.apache.org/docs/latest/rdd-programming-guide.html"
+    },
+    {
+     "titulo": "Spark SQL — Performance Tuning (AQE)",
+     "url": "https://spark.apache.org/docs/latest/sql-performance-tuning.html"
+    },
+    {
+     "titulo": "Zaharia et al., Spark: Cluster Computing with Working Sets (HotCloud 2010)",
+     "url": "https://www.usenix.org/legacy/event/hotcloud10/tech/full_papers/Zaharia.pdf"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-55",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-64",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-66",
+    "fgv-sefmg-2023-auditor-ti-8",
+    "fgv-sefmg-2023-auditor-ti-9",
+    "fgv-sefmg-2023-auditor-ti-10",
+    "fgv-sefmg-2023-auditor-ti-11",
+    "fgv-sefmg-2023-auditor-ti-13",
+    "fgv-sefmg-2023-auditor-ti-14",
+    "fgv-sefmg-2023-auditor-ti-16",
+    "fgv-tcesc-2026-auditor-ti-73",
+    "fgv-tcesc-2026-auditor-ti-84",
+    "fgv-tcesc-2026-auditor-ti-91",
+    "fgv-sefazam-2022-analista-ti-tarde-29",
+    "fgv-sefazam-2022-analista-ti-tarde-30",
+    "fgv-sefazam-2022-analista-ti-tarde-31",
+    "fgv-sefazam-2022-analista-ti-tarde-32",
+    "fgv-sjc-2024-analista-ti-41",
+    "fgv-sjc-2024-analista-ti-51",
+    "fgv-sjc-2024-analista-ti-52",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-47",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-50",
+    "fgv-seplagniteroi-2024-appgg-ti-55",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-67",
+    "fgv-cvm-2024-analista-ti-34",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-11",
+    "fgv-tcepe-2025-auditor-ti-79",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-79",
+    "fgv-tcepi-2025-auditor-ti-dados-86",
+    "fgv-tcepi-2025-auditor-ti-dados-87",
+    "fgv-tcepi-2025-auditor-ti-dados-88",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-65"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 32,
+    "percentualMateria": 0.14
+   }
+  },
+  {
+   "id": "deep-learning",
+   "status": "revisado",
+   "resumo": "Deep learning = redes neurais com muitas camadas que aprendem representações diretamente dos dados (menos engenharia manual de atributos), treinadas por **retropropagação** + **descida do gradiente**. Arquiteturas cobradas: **CNN** (visão), **RNN/LSTM/GRU** (sequências), Transformers, autoencoders/GANs. Ferramentas: TensorFlow, PyTorch, **Keras**; estrutura de dados central: **tensor**.",
+   "conteudo": "## Conceitos\n\n- **Neurônio/MLP**: soma ponderada + função de ativação (ReLU, sigmoide, tanh, softmax). *Perceptron multicamadas* (MLP) = rede densa *feedforward*.\n- **Treino**: função de perda → **retropropagação** calcula gradientes → **descida do gradiente** (SGD, Adam) atualiza pesos; épocas, *batch*, taxa de aprendizado. Regularização: *dropout*, *weight decay*, *early stopping*, *batch normalization*.\n- **Desvanecimento/explosão do gradiente**: em redes profundas e RNNs, gradientes encolhem/explodem ao propagar por muitas camadas/passos.\n- **CNN**: convoluções + *pooling*; visão computacional (classificação, detecção). **AlexNet** (2012) popularizou.\n- **RNN**: processa sequências passando estado oculto; sofre com dependências longas. **LSTM** (Hochreiter & Schmidhuber): **estado da célula** + portões de **esquecimento**, **entrada** e **saída**, mantém informação por longos períodos — é uma rede **recorrente**, não convolucional. **GRU** (Cho et al., 2014): variante mais simples (portão de atualização).\n- **Transformer**: atenção (self-attention), base dos LLMs. **Autoencoders/VAE**, **GANs** (gerador × discriminador) — modelos generativos.\n- **Visão computacional — tarefas**: classificação, **detecção de objetos** (caixas + classes), segmentação, **estimativa de pose** (localiza articulações/pontos-chave do corpo e sua configuração), reconhecimento de atividade, SfM (estrutura 3D a partir de movimento), SLAM (mapeamento + localização simultâneos, robótica).\n- **Tensor**: array multidimensional de tipo uniforme (`dtype`), com *rank* (nº de eixos), *shape*, *size*. No TensorFlow tensores são imutáveis; `reshape` é barato pois aponta para os mesmos dados (layout *row-major*). Implementações mantêm metadados (forma, *strides*) + ponteiro para um buffer contíguo, permitindo **views** que compartilham dados.\n- **Broadcasting** (NumPy/TF/PyTorch): ao operar arrays de formas diferentes, o menor é \"esticado\" automaticamente; dimensões compatíveis quando **iguais ou uma delas é 1** (comparando da direita para a esquerda). Em geral não materializa a cópia expandida.\n- **Keras**: API de alto nível em Python; estruturas centrais **camadas (layers)** e **modelos (models)**; APIs Sequential, Funcional e *subclassing*; foi a API de alto nível oficial do TensorFlow (`tf.keras`); **Keras 3** é multi-backend (JAX, TensorFlow, PyTorch) e um modelo Keras pode ser instanciado como `torch.nn.Module`. Não é restrito a arquiteturas específicas.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (Transf. Digital) Q9** — rede projetada para superar desvanecimento do gradiente em sequências longas, com células de memória → **LSTM** → **B**.",
+    "**FGV STN 2024 (Transf. Digital) Q12** — reabilitação física, identificar posições e partes do corpo, postura → **Estimativa de Pose** → **A**.",
+    "**FGV TCE-GO 2024 Q93** — Keras, marcar a **incorreta**: \"é **restrito** a arquiteturas específicas de redes neurais\" → **D**. (Corretas: layers/models; API de alto nível do TF; tensores; modelo Keras como módulo PyTorch.)",
+    "**FGV SEFAZ-MG 2023 Q15** — tensores, marcar a incorreta. A incorreta é a que chama a operação automática de compatibilização de dimensões de \"**replicação**\" (o nome é **broadcasting**) → **E**.",
+    "**Cebraspe BCB 2024 Q53** (**anulada**) — DL como subconjunto de ML que elimina parte do pré-processamento; anulada pela expressão \"descente de gradiente\".",
+    "**Cebraspe BCB 2024 Q61** (**anulada**) — \"LSTM é um tipo de rede neural convolucional\" (erro de grafia \"convulacional\"); conceitualmente LSTM é **recorrente**."
+   ],
+   "pegadinhas": [
+    "LSTM/GRU = **recorrentes**; CNN = convolucional; SVM nem é rede neural.",
+    "RNN \"pura\" sofre com o desvanecimento; LSTM foi criada para mitigá-lo.",
+    "Detecção de objetos ≠ estimativa de pose ≠ reconhecimento de atividade.",
+    "Broadcasting ≠ \"replicação\"/\"expansão\" (nomes inventados em distratores).",
+    "Keras não é só TensorFlow desde a versão 3 (JAX e PyTorch)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Keras — Getting started",
+     "url": "https://keras.io/getting_started/"
+    },
+    {
+     "titulo": "Keras 3 — Multi-backend",
+     "url": "https://keras.io/keras_3/"
+    },
+    {
+     "titulo": "TensorFlow — Introduction to Tensors",
+     "url": "https://www.tensorflow.org/guide/tensor"
+    },
+    {
+     "titulo": "NumPy — Broadcasting",
+     "url": "https://numpy.org/doc/stable/user/basics.broadcasting.html"
+    },
+    {
+     "titulo": "Understanding LSTM Networks (C. Olah)",
+     "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-53",
+    "bcb2024-ti-61",
+    "fgv-tcego-2024-analista-ti-93",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-9",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-12",
+    "fgv-sefmg-2023-auditor-ti-15",
+    "fgv-sefazam-2022-analista-ti-tarde-40",
+    "fgv-sjc-2024-analista-ti-51",
+    "fgv-sjc-2024-analista-ti-61",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-56",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-58",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-70",
+    "fgv-seplagniteroi-2024-appgg-ti-75",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-1",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-3",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-23",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-26",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-44",
+    "fgv-tjdft-2022-analista-dados-48",
+    "fgv-tjdft-2022-analista-dados-55",
+    "fgv-trt13-2022-analista-ti-52",
+    "fgv-trt16-2022-analista-ti-70",
+    "fgv-tcepe-2025-auditor-ti-71",
+    "fgv-tcepe-2025-auditor-ti-77",
+    "fgv-tcepe-2025-analista-ti-74",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-76",
+    "fgv-tcees-2023-auditor-ti-78",
+    "fgv-cgesc-2023-auditor-computacao-tarde-51",
+    "fgv-cgesc-2023-auditor-computacao-tarde-55"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 29,
+    "percentualMateria": 0.13
+   }
+  },
+  {
+   "id": "ferramentas-python",
+   "status": "revisado",
+   "resumo": "O ecossistema Python de ciência de dados: **NumPy** (arrays n-dimensionais, cálculo numérico), **pandas** (dados tabulares rotulados), **Matplotlib/Seaborn** (gráficos), **scikit-learn** (ML clássico), **TensorFlow/Keras/PyTorch** (deep learning), **NLTK/spaCy** (PLN), **PySpark** (processamento distribuído). A banca pergunta \"para que serve cada biblioteca\" e operações distribuídas sobre arrays (MPI).",
+   "conteudo": "## Conceitos\n\n- **NumPy**: `ndarray` multidimensional homogêneo, operações vetorizadas, álgebra linear, *broadcasting* (dimensões compatíveis quando iguais ou uma é 1). Base de pandas e scikit-learn.\n- **pandas**: estruturas **Series** (1D rotulada) e **DataFrame** (2D rotulada, colunas de tipos heterogêneos); construída sobre NumPy. Recursos: tratamento de faltantes (NaN), `groupby` (split-apply-combine), `merge`/`join`, séries temporais (intervalos de datas, janelas móveis, *shift*), leitura/escrita de CSV, Excel, bancos SQL, HDF5.\n- **scikit-learn**: API `fit`/`predict`/`transform`, *pipelines*, pré-processamento, seleção de modelos (`train_test_split`, `cross_val_score`, `GridSearchCV`), métricas.\n- **Matplotlib/Seaborn/Plotly**: visualização. **SciPy**: estatística/otimização. **statsmodels**: modelos estatísticos.\n- **Deep learning**: TensorFlow, Keras (alto nível), PyTorch.\n- **PLN**: NLTK, spaCy, Hugging Face Transformers.\n- **PySpark**: API Python do Spark (`SparkContext`/`SparkSession`, RDD, DataFrame).\n- **Operações coletivas (MPI)** sobre arrays: **Broadcast** (um processo envia o mesmo dado a todos), **Reduce** (combina dados de todos — soma, min, max, prod — em um), **AllReduce** (reduce + resultado para todos), **Gather** (coleta em um), **AllGather** (coleta para todos), **Scatter** (divide os dados de um processo e entrega uma parte diferente a cada um), **AllToAll** (cada processo envia mensagem distinta a cada outro), **Barrier**, **Scan/prefix sum**. Não existe operação MPI padrão chamada \"Expand/OneToAll\".",
+   "pontosCobrados": [
+    "**FGV TCE-GO 2024 Q88** — objetivo principal do pandas: **facilitar a manipulação e análise de dados estruturados disponibilizando estruturas de dados** → **A**. (Cálculo numérico com arrays = NumPy; redes neurais = Keras/TF; texto = NLTK/spaCy.)",
+    "**FGV SEFAZ-MG 2023 Q12** (**anulada**) — operação que **não** é MPI. Pelo conteúdo, a candidata é \"**Expand/OneToAll**: distribui arrays para diferentes processos\" (essa operação se chama *Scatter*). Mas a alternativa \"Scatter/AllToAll\" também agrupava operações distintas."
+   ],
+   "pegadinhas": [
+    "pandas ≠ NumPy: pandas é para dados **tabulares rotulados**; NumPy para arrays numéricos.",
+    "Manipulação de datas existe no pandas, mas não é seu \"objetivo principal\".",
+    "Scatter (um → partes diferentes para cada) ≠ Broadcast (um → mesmo dado para todos).",
+    "AllReduce = Reduce + distribuição do resultado a todos."
+   ],
+   "fontes": [
+    {
+     "titulo": "pandas — Package overview",
+     "url": "https://pandas.pydata.org/docs/getting_started/overview.html"
+    },
+    {
+     "titulo": "NumPy — Broadcasting",
+     "url": "https://numpy.org/doc/stable/user/basics.broadcasting.html"
+    },
+    {
+     "titulo": "Collective operation (MPI) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Collective_operation"
+    },
+    {
+     "titulo": "scikit-learn — User Guide",
+     "url": "https://scikit-learn.org/stable/user_guide.html"
+    },
+    {
+     "titulo": "Spark — RDD Programming Guide (PySpark)",
+     "url": "https://spark.apache.org/docs/latest/rdd-programming-guide.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-88",
+    "fgv-sefmg-2023-auditor-ti-12",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-55",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-64",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-61",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-27",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-29",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-42",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-43",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-51",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-52",
+    "fgv-trt13-2022-analista-ti-51",
+    "fgv-trt13-2022-analista-ti-52",
+    "fgv-trt13-2022-analista-ti-53",
+    "fgv-trt13-2022-analista-ti-54",
+    "fgv-trt16-2022-analista-ti-70",
+    "fgv-tcepe-2025-auditor-ti-76",
+    "fgv-tcepe-2025-analista-ti-76",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-80",
+    "fgv-tcepi-2025-auditor-ti-dados-73",
+    "fgv-tcepi-2025-auditor-ti-dados-74",
+    "fgv-tcepi-2025-auditor-ti-dados-75"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 22,
+    "percentualMateria": 0.1
+   }
+  },
+  {
+   "id": "governanca-etica-ia",
+   "status": "revisado",
+   "resumo": "Governança e ética de IA buscam IA **confiável**: transparente/explicável, justa (sem discriminação), segura e robusta, com privacidade e **responsabilização (accountability)** humana. Referências: Princípios da OCDE, LGPD (decisões automatizadas), AI Act europeu (abordagem baseada em risco).",
+   "conteudo": "## Conceitos\n\n- **Princípios da OCDE para IA** (baseados em valores): crescimento inclusivo, desenvolvimento sustentável e bem-estar; direitos humanos e valores democráticos, incluindo justiça (*fairness*) e privacidade; **transparência e explicabilidade**; robustez, segurança e proteção; **accountability**. Recomendações a governos: investir em P&D, ecossistema inclusivo, ambiente regulatório interoperável, capacitação/transição do trabalho, cooperação internacional.\n- **Transparência/explicabilidade (XAI)**: informar que há IA, quais critérios e dados; técnicas como SHAP, LIME, importância de atributos. Opacidade (\"caixa-preta\") é **risco** a mitigar, não prática recomendada.\n- **Justiça e vieses**: viés nos dados (histórico, amostragem), no modelo e no uso; métricas de *fairness*; auditoria algorítmica.\n- **Privacidade**: minimização, anonimização/pseudonimização, privacidade diferencial, aprendizado federado; LGPD aplica-se a dados pessoais usados em treino e inferência.\n- **LGPD art. 20**: o titular pode pedir **revisão de decisões tomadas unicamente com base em tratamento automatizado** que afetem seus interesses (perfil pessoal, profissional, de consumo, de crédito); o controlador deve fornecer informações claras sobre **critérios e procedimentos**, observados segredos comercial e industrial; se recusar por segredo, a ANPD pode auditar aspectos discriminatórios.\n- **AI Act (UE)**: abordagem por risco — **inaceitável** (proibido), **alto risco** (requisitos rígidos: gestão de risco, dados, documentação, supervisão humana), **transparência/risco limitado** (ex.: avisar que é chatbot/conteúdo gerado), **mínimo**. Em vigor desde 1º/08/2024; proibições aplicáveis desde 02/02/2025; aplicação geral a partir de 02/08/2026. O **Digital Omnibus on AI** (Regulamento (UE) 2026/1744, publicado no JO em 24/07/2026) adiou as obrigações de alto risco: sistemas do **Anexo III** (autônomos) para **02/12/2027** e do **Anexo I** (embarcados em produtos regulados) para **02/08/2028**.\n- **Brasil**: PL 2338/2023 (marco regulatório de IA) — aprovado no Senado em dez/2024 e enviado à Câmara, onde foi analisado por comissão especial; até meados de 2026 a votação na Câmara vinha sendo adiada. Situação atual **a confirmar**.\n- **Governança organizacional**: comitês de IA, inventário de modelos, avaliação de impacto, *human-in-the-loop*, monitoramento contínuo, documentação (*model cards*, *datasheets*).",
+   "pontosCobrados": [
+    "**Cebraspe BCB 2024 Q64** — \"a opacidade sobre os algoritmos é encorajada como prática padrão para garantir a eficácia\" → **Errado** (princípios pedem transparência e explicabilidade).",
+    "Nenhuma questão FGV deste tópico na base; esperar itens sobre princípios (transparência, accountability, não discriminação), LGPD art. 20 e classificação de risco do AI Act."
+   ],
+   "pegadinhas": [
+    "Transparência não exige revelar código-fonte; exige informar critérios e procedimentos (respeitado segredo comercial).",
+    "LGPD art. 20 fala em decisões **unicamente** automatizadas e em **revisão** (a lei não exige expressamente revisão por humano no texto atual).",
+    "*Accountability* recai sobre pessoas/organizações, não sobre o sistema de IA.",
+    "AI Act proíbe práticas de risco inaceitável; alto risco é permitido com obrigações."
+   ],
+   "fontes": [
+    {
+     "titulo": "OECD AI Principles",
+     "url": "https://oecd.ai/en/ai-principles"
+    },
+    {
+     "titulo": "LGPD — Lei nº 13.709/2018 (art. 20)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    {
+     "titulo": "Comissão Europeia — AI Act (regulatory framework)",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+     "titulo": "AI Act — implementation timeline",
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+     "titulo": "Parlamento Europeu — Legislative Train: Digital Omnibus on AI",
+     "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai"
+    },
+    {
+     "titulo": "Senado Federal — PL 2338/2023",
+     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-64"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 1,
+    "percentualMateria": 0.0
+   }
+  },
+  {
+   "id": "llm-ia-generativa",
+   "status": "revisado",
+   "resumo": "IA generativa cria conteúdo novo (texto, imagem, áudio, vídeo). **LLMs** são modelos Transformer pré-treinados em grandes corpora que preveem o próximo *token*; ajustados por *fine-tuning*/RLHF e controlados por *prompts* e parâmetros de amostragem. **RAG** conecta o LLM a bases externas (via banco vetorial) para reduzir alucinação e usar dados atualizados/privados.",
+   "conteudo": "## Conceitos\n\n- **Modelos generativos** capturam p(X, Y) ou p(X) e geram novas instâncias; **discriminativos** modelam p(Y|X). Famílias generativas: **VAE** (autocodificadores variacionais), **GAN** (redes adversariais: gerador × discriminador), modelos de **difusão**, **Transformers** autoregressivos (GPT). MLP e retropropagação **não** são \"categorias de modelos generativos\" (são arquitetura genérica e algoritmo de treino).\n- **LLM**: tokens, janela de contexto, *embeddings*, atenção; pré-treino → ajuste por instruções → RLHF. **Alucinação**: resposta plausível mas falsa.\n- **Parâmetros de amostragem** (API OpenAI): `temperature` 0–2 (padrão 1) — valores maiores (0,8) deixam a saída mais aleatória/diversa; menores (0,2) mais focada/determinística. `top_p` (amostragem por núcleo) restringe aos tokens que somam a massa de probabilidade p. Recomenda-se alterar um **ou** outro, não ambos.\n- **Engenharia de prompt**: **zero-shot** (só a instrução, **sem exemplos**); **few-shot** (alguns exemplos no prompt — sem re-treino); **Chain-of-Thought** (Wei et al., 2022: induzir passos intermediários de raciocínio, geralmente com exemplos); **Zero-shot CoT** (Kojima et al., 2022: acrescentar \"Let's think step by step\", sem exemplos); Auto-CoT, self-consistency, Tree of Thoughts, ReAct, prompt chaining.\n- **RAG** (Lewis et al., 2020): combina memória **paramétrica** (pesos do modelo seq2seq) e **não paramétrica** (índice vetorial denso, acessado por um recuperador neural). Fluxo: dividir documentos em *chunks* → gerar **embeddings** → armazenar em **banco vetorial** → na pergunta, buscar por **similaridade semântica** os trechos relevantes → injetar no prompt → LLM gera a resposta fundamentada. Não re-treina o modelo.\n- **Fine-tuning** (ajusta pesos; caro, conhecimento \"congelado\") × **RAG** (conhecimento externo atualizável, citável).\n- **Assistants API (OpenAI)** — termos: **Assistant** = configuração reunindo modelo, instruções e ferramentas; **Thread** = coleção de mensagens no servidor (só armazena mensagens); **Message**; **Run** = execução de um assistant sobre uma thread. API encerrada em 26/08/2026, substituída por Responses API + Conversations + Prompts.\n- **Agentes**: LLM + ferramentas (*function calling*) + memória + planejamento.",
+   "pontosCobrados": [
+    "**FGV TCE-SC 2026 Q76** — papel do banco vetorial no RAG: **armazenar representações matemáticas (embeddings) dos documentos para busca por similaridade semântica** → **A**.",
+    "**FGV STN 2024 (Transf. Digital) Q10** — objetivo do RAG: **enriquecer o modelo com informações de bases externas no momento da geração**, elevando precisão → **E**.",
+    "**FGV STN 2024 (Transf. Digital) Q11** — técnicas de prompt: F (zero-shot exige muitos exemplos), V (CoT decompõe o raciocínio), V (few-shot usa poucos exemplos), V (zero-shot CoT) → **E (F–V–V–V)**.",
+    "**FGV TCE-GO 2024 Q94** — categorias amplas de modelos generativos: **Autocodificadores variacionais e Redes Adversariais** → **C**.",
+    "**Cebraspe BCB 2024 Q59** — `temperature` regula a diversidade/criatividade das previsões → **Certo**.",
+    "**Cebraspe BCB 2024 Q60** — \"uma *thread* é a entidade configurável com modelo, instruções e ferramentas\" → **Errado** (isso é o **Assistant**; thread é a conversa/sequência de mensagens)."
+   ],
+   "pegadinhas": [
+    "Zero-shot = **nenhum** exemplo; few-shot = **poucos** exemplos no próprio prompt, sem treino.",
+    "RAG **não** treina nem reduz dados de treino; recupera contexto em tempo de inferência.",
+    "Banco vetorial não gera texto nem guarda o modelo; guarda embeddings para busca semântica.",
+    "Temperatura alta ≠ \"mais preciso\"; temperatura 0 tende ao determinismo.",
+    "Assistant (configuração) ≠ Thread (conversa) ≠ Run (execução)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+     "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+     "titulo": "Prompt Engineering Guide — Techniques",
+     "url": "https://www.promptingguide.ai/techniques"
+    },
+    {
+     "titulo": "Prompt Engineering Guide — Chain-of-Thought",
+     "url": "https://www.promptingguide.ai/techniques/cot"
+    },
+    {
+     "titulo": "OpenAI API Reference — Chat (temperature, top_p)",
+     "url": "https://developers.openai.com/api/reference/resources/chat"
+    },
+    {
+     "titulo": "OpenAI — Assistants API migration guide",
+     "url": "https://developers.openai.com/api/docs/assistants/migration"
+    },
+    {
+     "titulo": "Google ML — Generative models",
+     "url": "https://developers.google.com/machine-learning/gan/generative"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-59",
+    "bcb2024-ti-60",
+    "fgv-tcego-2024-analista-ti-94",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-10",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-11",
+    "fgv-tcesc-2026-auditor-ti-76",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-69",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-21",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-22",
+    "fgv-tcepe-2025-auditor-ti-19",
+    "fgv-tcepe-2025-auditor-ti-71",
+    "fgv-tcepe-2025-auditor-ti-74",
+    "fgv-tcepe-2025-auditor-ti-77",
+    "fgv-tcepe-2025-analista-ti-18",
+    "fgv-tcepe-2025-analista-ti-79",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-20",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-77",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-78"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 18,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "mlops",
+   "status": "revisado",
+   "resumo": "MLOps aplica práticas de DevOps ao ciclo de vida de ML: **unificar desenvolvimento (Dev) e operação (Ops) de sistemas de ML** com automação e monitoramento de ponta a ponta — da ingestão de dados à implantação e monitoramento — incluindo versionamento de dados, código e modelos para **reprodutibilidade e auditabilidade**.",
+   "conteudo": "## Conceitos\n\n- **Etapas do processo de ML** (Google): extração de dados → análise exploratória → preparação (limpeza, divisão, transformação, *feature engineering*) → treinamento (com ajuste de hiperparâmetros) → avaliação (em *holdout*) → validação (supera *baseline*?) → *serving* (online, embarcado, lote) → monitoramento.\n- **Níveis de maturidade (Google)**:\n  - **Nível 0**: processo manual, orientado a scripts/notebooks; entrega de modelo \"por cima do muro\" para engenharia; releases raros; sem CI/CD; pouco monitoramento; risco de *training-serving skew*.\n  - **Nível 1**: **automação do pipeline de ML** para **treinamento contínuo (CT)**; implanta-se o *pipeline* de treino (não só o modelo); validação de dados e de modelo, gatilhos, gestão de metadados.\n  - **Nível 2**: **CI/CD do pipeline** — controle de versão, testes e build automatizados, *model registry*, *feature store*, *metadata store*, orquestrador.\n- **CT (Continuous Training)**: propriedade específica de ML — retreinar e servir modelos automaticamente; gatilhos: agenda, novos dados, queda de desempenho, *concept drift*.\n- **Feature store**: repositório centralizado que padroniza definição, armazenamento e acesso a *features* para treino e serving (evita skew, permite reuso).\n- **Metadados de ML**: registram cada execução (versões, parâmetros, artefatos, métricas) → linhagem, reprodutibilidade, depuração, *rollback*.\n- **Validação**: de dados (antes do treino: *schema skew* interrompe o pipeline; *data value skew* dispara retreino) e de modelo (supera o atual, consistente entre segmentos, compatível com a infraestrutura; depois *canary*/teste A/B).\n- **Versionamento**: código (Git), dados e modelos (ex.: DVC, MLflow Model Registry), ambiente (contêineres) — garante reprodutibilidade e auditoria.\n- **Monitoramento em produção**: *data drift* (mudança na distribuição de entrada), *concept drift* (mudança na relação entrada–alvo), latência, métricas de negócio.",
+   "pontosCobrados": [
+    "**Cebraspe BCB 2024 Q62** — automação do ciclo de produção de modelos vai da ingestão de dados à implantação, incluindo pré-processamento, treino e validação → **Certo**.",
+    "**Cebraspe BCB 2024 Q63** — em MLOps, controle de versão abrange as mudanças nos ativos de ML para assegurar **reprodutibilidade e auditabilidade** → **Certo**.",
+    "Nenhuma questão FGV deste tópico na base; esperar níveis de maturidade, CT, feature store, drift e versionamento."
+   ],
+   "pegadinhas": [
+    "CT (treino contínuo) é o diferencial de MLOps em relação ao DevOps clássico (CI/CD).",
+    "No nível 1 implanta-se o **pipeline** de treinamento, não apenas o modelo treinado.",
+    "Versionar só o código não basta: dados e modelos também.",
+    "*Data drift* ≠ *concept drift*."
+   ],
+   "fontes": [
+    {
+     "titulo": "Google Cloud — MLOps: Continuous delivery and automation pipelines in machine learning",
+     "url": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-62",
+    "bcb2024-ti-63"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 2,
+    "percentualMateria": 0.01
+   }
+  },
+  {
+   "id": "pln",
+   "status": "revisado",
+   "resumo": "Processamento de Linguagem Natural (PLN) = fazer computadores processarem e \"compreenderem\" linguagem humana. Evoluiu de abordagens **simbólicas** (regras) para **estatísticas** (ML sobre corpora) e **neurais** (embeddings, Transformers, LLMs). Representações clássicas: **Bag of Words** e **TF-IDF**.",
+   "conteudo": "## Conceitos\n\n- **Paradigmas/abordagens**: **simbólico** (regras escritas à mão, dicionários; ex.: ELIZA, SHRDLU; ~1950–início dos 1990), **estatístico** (aprendizado sobre grandes corpora; fim dos 1980–1990), **neural** (redes neurais e *word embeddings* desde ~2015, reduzindo engenharia manual de atributos). Abordagens híbridas combinam simbólico e neural.\n- **Pré-processamento**: tokenização, normalização (minúsculas, acentos), remoção de *stopwords*, **stemming** (corta sufixos, raiz pode não ser palavra) × **lematização** (forma canônica do dicionário).\n- **Análise**: POS *tagging* (classes gramaticais), análise sintática (*parsing*), **NER** (entidades nomeadas), desambiguação de sentido, análise de sentimento, sumarização, tradução, QA.\n- **Bag of Words (BoW)**: tokenização + contagem (+ normalização); o documento vira vetor de frequências **ignorando completamente a posição relativa/ordem das palavras**. **n-gramas** (bigramas etc.) recuperam um pouco da ordem local.\n- **TF-IDF**: tf(t,d) × idf(t) — pondera termos frequentes no documento mas raros no corpus.\n- **Embeddings**: vetores densos que capturam semântica (Word2Vec, GloVe, FastText); **contextuais** com Transformers (BERT, GPT), em que o vetor de uma palavra depende do contexto.\n- Modelos de linguagem: n-gramas → RNN/LSTM → Transformer (atenção) → LLMs.",
+   "pontosCobrados": [
+    "**FGV TCE-GO 2024 Q92** — paradigmas de PLN: **Neural e Simbólico** → **A** (\"sentimental\" e \"regressivo\" são distratores; sentimento é tarefa, não paradigma).",
+    "**Cebraspe BCB 2024 Q51** — \"BoW transforma texto em vetor considerando a frequência **e a ordem ou contexto** das palavras\" → **Errado** (BoW considera só frequência/ocorrência, ignora ordem)."
+   ],
+   "pegadinhas": [
+    "BoW **não** preserva ordem nem contexto; embeddings contextuais sim.",
+    "Stemming ≠ lematização.",
+    "Análise de sentimento é **tarefa**, não paradigma.",
+    "TF-IDF dá peso **baixo** a termos que aparecem em quase todos os documentos."
+   ],
+   "fontes": [
+    {
+     "titulo": "scikit-learn — Text feature extraction (Bag of Words, tf-idf, n-grams)",
+     "url": "https://scikit-learn.org/stable/modules/feature_extraction.html"
+    },
+    {
+     "titulo": "Natural language processing (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Natural_language_processing"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-51",
+    "fgv-tcego-2024-analista-ti-92",
+    "fgv-sefazam-2022-analista-ti-tarde-43",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-69",
+    "fgv-cvm-2024-analista-ti-32",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-12",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-25",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-28",
+    "fgv-tjdft-2022-analista-dados-50",
+    "fgv-tjdft-2022-analista-dados-51",
+    "fgv-tjdft-2022-analista-dados-52",
+    "fgv-tjdft-2022-analista-dados-53",
+    "fgv-tjdft-2022-analista-dados-54",
+    "fgv-tjdft-2022-analista-dados-55",
+    "fgv-tcepe-2025-analista-ti-18",
+    "fgv-tcepi-2025-auditor-ti-dados-68",
+    "fgv-tcepi-2025-auditor-ti-dados-69",
+    "fgv-tcees-2023-auditor-ti-77",
+    "fgv-cgesc-2023-auditor-computacao-tarde-53"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 19,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "qualidade-dados",
+   "status": "revisado",
+   "resumo": "Qualidade de dados = adequação dos dados ao uso. Avaliada por **dimensões**; as seis \"primárias\" do DAMA UK (white paper de 2013), adotadas pelo governo britânico, são **completude, unicidade, pontualidade (timeliness), validade, acurácia e consistência**. Na ciência de dados, a qualidade é tratada no pré-processamento (limpeza, deduplicação, faltantes, outliers) e governada por processos do DMBOK (perfilamento, regras, monitoramento).",
+   "conteudo": "## Conceitos\n\n- **Dimensões (DAMA UK)**:\n  - **Acurácia**: o dado reflete a realidade (cor dos olhos \"azul\" é válida mas incorreta se forem castanhos).\n  - **Completude**: todos os valores obrigatórios estão presentes.\n  - **Unicidade**: cada entidade registrada uma única vez (sem duplicatas).\n  - **Validade**: conforme formato, tipo, domínio e faixa definidos (cor \"pálida\" é inválida).\n  - **Consistência**: grau em que os valores de um conjunto de dados **não contradizem outros valores que representam a mesma entidade** (Government Data Quality Framework, citando DAMA UK) — vale dentro de um conjunto ou entre conjuntos/sistemas.\n  - **Pontualidade/atualidade (timeliness)**: grau em que o dado é um reflexo preciso do período que representa e está disponível quando necessário (Government Data Quality Framework).\n  - O conjunto não é universal: fornecedores trocam ou acrescentam dimensões (ex.: integridade, conformidade, precisão).\n- **Atividades**: *data profiling* (perfilamento), definição de regras e métricas, limpeza (*data cleansing*), padronização, deduplicação/*matching*, enriquecimento, monitoramento contínuo e tratamento de causa raiz; papéis de *data owner*/*data steward*.\n- **Pré-processamento em ciência de dados**: valores faltantes (remoção, imputação por média/mediana/moda/modelo; pandas usa NaN), outliers (escore Z = (x − μ)/σ, IQR), duplicatas, tipos/formatos, normalização/padronização, inconsistências de categorias.\n- \"*Garbage in, garbage out*\": modelo não corrige dado ruim.",
+   "pontosCobrados": [
+    "**Cebraspe BCB 2024 Q56** (**anulada**) — \"a consistência dos dados é crucial para sua qualidade, pois **garante que não haja** discrepâncias entre conjuntos de dados ou dentro do mesmo conjunto\"; gabarito preliminar **Certo**; anulada porque, segundo a justificativa oficial, \"o emprego da expressão 'garante que não haja discrepâncias' prejudicou o julgamento objetivo do item\" (consistência é grau/objetivo, não garantia absoluta).",
+    "Nenhuma questão FGV deste tópico na base; esperar identificação de dimensões a partir de exemplos (duplicata → unicidade; campo vazio → completude; formato errado → validade; valor errado mas válido → acurácia; dado desatualizado → pontualidade; sistemas divergentes → consistência)."
+   ],
+   "pegadinhas": [
+    "**Validade ≠ acurácia**: um valor pode estar no formato certo e ainda ser falso.",
+    "Duplicidade é problema de **unicidade**, não de completude.",
+    "Dimensões variam entre autores (DAMA UK × DMBOK × ISO/IEC 25012); responda pelo enunciado.",
+    "Afirmações absolutas (\"garante que não haja\") costumam ser o erro do item."
+   ],
+   "fontes": [
+    {
+     "titulo": "UK Government — The Government Data Quality Framework",
+     "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+    },
+    {
+     "titulo": "UK Government — Meet the data quality dimensions",
+     "url": "https://www.gov.uk/government/news/meet-the-data-quality-dimensions"
+    },
+    {
+     "titulo": "IBM — Data quality dimensions",
+     "url": "https://www.ibm.com/docs/en/DSXDOC/wsj/quality/dq-dimensions.html"
+    },
+    {
+     "titulo": "Pandas — Package overview (tratamento de faltantes)",
+     "url": "https://pandas.pydata.org/docs/getting_started/overview.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-56",
+    "fgv-sjc-2024-analista-ti-42",
+    "fgv-sjc-2024-analista-ti-62",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-47",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-49",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-8",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-20",
+    "fgv-tcepe-2025-auditor-ti-76",
+    "fgv-tcepe-2025-analista-ti-17",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-18",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-79",
+    "fgv-tcepi-2025-auditor-ti-dados-66",
+    "fgv-tcepi-2025-auditor-ti-dados-72",
+    "fgv-tcepi-2025-auditor-ti-dados-90",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-73",
+    "fgv-cgesc-2023-auditor-computacao-tarde-49"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 16,
+    "percentualMateria": 0.07
+   }
+  },
+  {
+   "id": "tipos-aprendizado",
+   "status": "revisado",
+   "resumo": "Tipos de aprendizado de máquina pela natureza da supervisão: **supervisionado** (dados rotulados), **não supervisionado** (sem rótulos), **semissupervisionado** (poucos rótulos + muitos não rotulados), **autossupervisionado** (rótulos gerados dos próprios dados, base dos LLMs) e **por reforço** (agente aprende por recompensas). **Aprendizado por transferência** reaproveita conhecimento de uma tarefa/domínio em outro.",
+   "conteudo": "## Conceitos\n\n- **Supervisionado**: aprende mapeamento X → y a partir de exemplos rotulados. **Classificação** (y categórico: árvore, SVM, Naive Bayes, regressão logística, k-NN) e **regressão** (y contínuo: linear, Ridge, LASSO).\n- **Não supervisionado**: encontra estrutura sem rótulos. **Agrupamento/clustering** (organiza itens em grupos por similaridade: K-means, DBSCAN, hierárquico), **regras de associação** (Apriori), **redução de dimensionalidade** (PCA, t-SNE), detecção de anomalias.\n- **Semissupervisionado**: combina poucos rótulos com muitos dados não rotulados.\n- **Por reforço**: agente, ambiente, estado, ação, recompensa, política; equilíbrio exploração × *exploitation* (ex.: Q-learning).\n- **Aprendizado por transferência**: conhecimento aprendido numa tarefa é reutilizado para melhorar outra relacionada (ex.: *fine-tuning* de rede pré-treinada). Taxonomia de **Pan & Yang (2010)** (conforme fontes secundárias consultadas; texto literal **a confirmar** no artigo):\n  - **Indutiva**: **tarefas de origem e alvo diferentes** (domínios podem ou não ser iguais); exige alguns dados rotulados no alvo.\n  - **Transdutiva**: **mesma tarefa**, **domínios diferentes** (ex.: adaptação de domínio); rótulos só na origem.\n  - **Não supervisionada**: tarefas diferentes, sem dados rotulados (foco em clustering, redução de dimensionalidade).",
+   "pontosCobrados": [
+    "**FGV TCE-GO 2024 Q90** (ver `aprendizado-maquina`) — supervisionado exige dados **rotulados**; não supervisionado funciona com dados não rotulados → **C**.",
+    "**Cebraspe BCB 2024 Q57** — agrupamento é método **não supervisionado** que busca similaridade e organiza itens em clusters → **Certo**.",
+    "**Cebraspe BCB 2024 Q58** — \"transferência **transdutiva** ocorre quando os domínios são os mesmos, mas as tarefas diferentes\" → **Errado** (isso descreve a **indutiva**; na transdutiva a tarefa é a mesma e os domínios diferem)."
+   ],
+   "pegadinhas": [
+    "Indutiva = **tarefa** muda; transdutiva = **domínio** muda (tarefa igual). A banca inverte.",
+    "Clustering é não supervisionado; classificação é supervisionada (não confunda \"grupos\" com \"classes\").",
+    "Supervisionado não é \"só classificação\": inclui regressão. Não supervisionado não é \"só agrupamento\".",
+    "Reforço não usa rótulos, usa **recompensas**."
+   ],
+   "fontes": [
+    {
+     "titulo": "scikit-learn — Clustering",
+     "url": "https://scikit-learn.org/stable/modules/clustering.html"
+    },
+    {
+     "titulo": "Pan & Yang, A Survey on Transfer Learning (IEEE TKDE, 2010)",
+     "url": "https://www.cse.ust.hk/~qyang/Docs/2009/tkde_transfer_learning.pdf"
+    },
+    {
+     "titulo": "Transfer learning (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Transfer_learning"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-57",
+    "bcb2024-ti-58",
+    "fgv-sefazam-2022-analista-ti-tarde-41",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-68",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-2",
+    "fgv-trt13-2022-analista-ti-53",
+    "fgv-trt16-2022-analista-ti-72",
+    "fgv-tcepe-2025-auditor-ti-20",
+    "fgv-tcepe-2025-auditor-ti-72",
+    "fgv-tcepe-2025-auditor-ti-73",
+    "fgv-tcepe-2025-analista-ti-72",
+    "fgv-tcepe-2025-analista-ti-73",
+    "fgv-tcepe-2025-analista-ti-80",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-19",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-74",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-75",
+    "fgv-tcepi-2025-auditor-ti-dados-67",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-77",
+    "fgv-cgesc-2023-auditor-computacao-tarde-52"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 19,
+    "percentualMateria": 0.08
+   }
+  }
+ ]
+}

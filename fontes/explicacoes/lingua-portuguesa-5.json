@@ -1,0 +1,94 @@
+{
+  "fgv-cgesc-2023-auditor-computacao-manha-6": {
+    "regra": "\"É preciso se livrar da convicção de que...\" = o texto contraria uma ideia corrente.",
+    "certa": "A resposta rejeita a crença comum de que só se audita quando as coisas vão mal: a auditoria deve ser feita também quando tudo está bem.",
+    "alternativas": {
+      "A": "Conversar com funcionários é orientação, não pedido de permissão.",
+      "C": "Inverte o texto: a auditoria é indicada quando as informações NÃO são claras e seguras.",
+      "D": "Não fala em desinformação geral.",
+      "E": "O texto diz \"mesmo quando tudo está bem\", não \"mesmo que não vão bem\"."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-7": {
+    "regra": "Termo dispensável = sinônimo perfeito do anterior (\"está tudo bem\" = \"tudo está em perfeitas condições\").",
+    "certa": "\"Quando tudo está em perfeitas condições\" repete a ideia de \"quando está tudo bem\"; pode ser retirado sem perda.",
+    "alternativas": {
+      "B": "\"Completas\" e \"frequentes\" são qualidades diferentes.",
+      "C": "Especialistas internos e consultores externos são opções diferentes.",
+      "D": "Transparentes, claras e seguras indicam qualidades distintas.",
+      "E": "Requisitos burocráticos e legais são tipos diferentes."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-8": {
+    "regra": "SE conjunção integrante introduz oração objetiva (considere se..., sabem se...); SE pronome acompanha verbo pronominal (livrar-se).",
+    "certa": "Em \"se livrar\", o \"se\" é pronome do verbo pronominal livrar-se; nas demais, é conjunção integrante.",
+    "alternativas": {
+      "A": "\"Considere se...\": conjunção integrante.",
+      "B": "\"Determinar se...\": conjunção integrante.",
+      "D": "\"Sabem se...\": conjunção integrante.",
+      "E": "\"(sabem) se os requisitos...\": conjunção integrante."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-9": {
+    "regra": "Função do 1º parágrafo: situar o leitor e o tema; aqui, a importância atual do Pix, base para falar da fiscalização.",
+    "certa": "O parágrafo destaca que o Pix já é a modalidade mais usada e superou TED e DOC: realça sua importância no momento atual.",
+    "alternativas": {
+      "A": "Não explica as modalidades a leitores leigos.",
+      "C": "Não fala em descrédito das outras modalidades.",
+      "D": "Não antecipa perigos do Pix.",
+      "E": "A banca entendeu que o foco do parágrafo é o Pix, não a atualização das instituições."
+    },
+    "confianca": "media"
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-10": {
+    "regra": "Expressão partitiva (a maioria de + plural) admite verbo no singular ou no plural.",
+    "certa": "\"A maioria das transações... é realizada\" poderia ser \"são realizadas\": concordância facultativa com expressão partitiva.",
+    "alternativas": {
+      "A": "\"Estamos\" inclui autor e leitores, todos no tempo presente.",
+      "B": "\"Neste\" indica o momento presente de quem fala, não algo anunciado antes.",
+      "D": "Citar o Banco Central dá credibilidade, não a retira.",
+      "E": "\"A TED\" (transferência) é feminino; o artigo está correto."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-11": {
+    "regra": "Leia a sequência: primeiro o delito (sonegação), depois a reação do fisco (\"Porém... está a Receita\").",
+    "certa": "A banca entendeu que o fragmento apresenta primeiro a sonegação e depois a ação da Receita: as providências aparecem após os delitos.",
+    "alternativas": {
+      "A": "O texto diz o contrário: há tecnologia e analistas bem treinados.",
+      "B": "Não afirma que a sonegação vai desaparecer.",
+      "C": "A ordem é inversa: \"porém\" opõe ilegalidade (sonegação) e legalidade (Receita).",
+      "E": "\"Órgão\" retoma \"Receita Federal\", não \"supercomputadores\"."
+    },
+    "confianca": "media"
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-12": {
+    "regra": "Questão pede a observação EM DESACORDO. O adjetivo pode concordar com o núcleo (Secretarias), não com o termo preposicionado.",
+    "certa": "\"Estaduais\" qualifica \"Secretarias\" (são as secretarias que são estaduais); a concordância está correta. Dizer que está errada é o desacordo.",
+    "alternativas": {
+      "B": "De acordo: o DF com a Malha Fiscal exemplifica a modernização.",
+      "C": "De acordo: o uso de tecnologia valoriza a fiscalização.",
+      "D": "De acordo: nominalização equivalente à oração \"para que se tratem\".",
+      "E": "De acordo: \"a fim de\" indica a finalidade de evitar a sonegação e não deixar de arrecadar."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-13": {
+    "regra": "Questão pede a INCORRETA. DOC não é abreviação de \"documento\": é sigla de Documento de Ordem de Crédito.",
+    "certa": "DOC é sigla de \"Documento de Ordem de Crédito\", não simples abreviação de \"documento\". Por isso A é a incorreta.",
+    "alternativas": {
+      "B": "Correta: SPED é explicada por ser pouco conhecida.",
+      "C": "Correta: TED e DOC aparecem sem explicação, tidas como conhecidas.",
+      "D": "Correta: siglas economizam espaço.",
+      "E": "A banca considerou correta: as letras vêm das palavras significativas."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-14": {
+    "regra": "\"Verdadeiro\" antes do substantivo pode ser intensificador (= autêntico, um real...), não \"não falso\".",
+    "certa": "\"Verdadeira armadilha\" e \"verdadeiros espiões\" usam o adjetivo como intensificador figurado (funcionam como armadilha/espiões de fato).",
+    "alternativas": {
+      "A": "\"Verdadeiras\" = não falsas (cédulas autênticas): sentido literal.",
+      "B": "\"Verdadeiras afirmações\" = não falsas.",
+      "C": "\"Verdadeiras\" = autênticas (moedas).",
+      "E": "\"Verdadeira\" = não falsa."
+    }
+  }
+}

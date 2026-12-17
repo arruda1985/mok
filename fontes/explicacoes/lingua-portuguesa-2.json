@@ -1,0 +1,693 @@
+{
+  "fgv-smfcuiaba-2024-auditor-manha-5": {
+    "regra": "Pronome retoma o termo com que concorda e que faz sentido: quem caminha e é virada de costas é a tartaruga.",
+    "certa": "Em \"virou-a de costas\", o \"-a\" retoma \"tartaruga\" (que caminhava e pode ser virada de costas), não \"a paz\". A identificação está errada.",
+    "alternativas": {
+      "A": "\"Elas\" retoma \"alianças\"; identificação correta.",
+      "B": "\"Lá\" retoma \"Washington\"; correta.",
+      "C": "\"A das\" = a aristocracia das; correta.",
+      "E": "\"No cargo\" retoma \"presidência\"; correta."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-6": {
+    "regra": "Opinião própria x opinião atribuída: \"como dizem os ingleses\" transfere a autoria da ideia a terceiros.",
+    "certa": "Em E, o enunciador não assume a opinião: atribui-a aos ingleses (\"Como dizem os ingleses\"). As demais são juízos do próprio autor.",
+    "alternativas": {
+      "A": "Juízo do próprio enunciador sobre a corrupção.",
+      "B": "Conselho/opinião do próprio enunciador.",
+      "C": "Definição irônica pessoal do enunciador.",
+      "D": "Opinião pessoal sobre o poder."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-7": {
+    "regra": "Termo preposicionado que completa substantivo abstrato (tendência de quê?) é complemento nominal, dependente desse substantivo.",
+    "certa": "\"De esquecer\" completa o sentido de \"tendência\" (tendência de esquecer): depende sintaticamente desse substantivo.",
+    "alternativas": {
+      "A": "\"Romântica\" = idealizada; não é elogio à estrutura.",
+      "B": "\"Complexa\" e \"tecnológica\" se somam, não se opõem.",
+      "D": "A opinião é do autor, não da sociedade moderna.",
+      "E": "\"Menos... mais\" gradua os dois aspectos; não exclui o primeiro."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-8": {
+    "regra": "Desenvolver reduzida: conjunção + verbo flexionado, mantendo sentido, concordância e correlação temporal com a principal.",
+    "certa": "\"Para fazer um bom soldado\" vira \"Para que se faça um bom soldado\": finalidade mantida, presente do subjuntivo coerente com \"é necessária\".",
+    "alternativas": {
+      "B": "\"Para o esquecimento do presente\" é nominalização, não oração desenvolvida.",
+      "C": "Com sujeito plural (\"espécies\") a passiva pediria \"a que se preservem\".",
+      "D": "Faltou sujeito e correlação com \"deu\": seria \"de que eu escolhesse\".",
+      "E": "Com \"é\" no presente, o certo seria \"para que se rompa\", não \"rompesse\"."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-9": {
+    "regra": "Início com personagem, lugar e ação habitual (\"todo dia passava\") apresenta uma cena, não uma sequência de ações nem problema.",
+    "certa": "A frase pinta um quadro: o índio, as obras, o menino nas mãos e os livros debaixo do braço. É a descrição de uma cena habitual.",
+    "alternativas": {
+      "A": "Ainda não há problema ou conflito apresentado.",
+      "C": "Há uma ação habitual só, não uma sequência de ações.",
+      "D": "Não há fala de personagem.",
+      "E": "Não se descreve paisagem, mas uma cena com personagem."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-10": {
+    "regra": "Interpelação = o narrador se dirige diretamente ao leitor (vocativo + imperativo: \"Preste atenção, meu querido leitor\").",
+    "certa": "O narrador chama o leitor (\"meu querido leitor\") e lhe dá uma ordem (\"Preste atenção\"): interpelação direta.",
+    "alternativas": {
+      "A": "Não há presente com valor de verdade geral.",
+      "B": "Não há máxima ou provérbio.",
+      "D": "Não há pronome inclusivo (nós) unindo narrador e leitor.",
+      "E": "Não comenta fato narrado; chama a atenção do leitor."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-2": {
+    "regra": "Suspense = informação retida e expectativa não resolvida; desfecho já revelado não gera suspense.",
+    "certa": "O conteúdo do embrulho fica desconhecido e a revelação é adiada (esperar a irmã abrir): cria expectativa, suspense.",
+    "alternativas": {
+      "A": "O desfecho trágico já está dado; não há expectativa.",
+      "B": "O assalto é narrado como fato consumado.",
+      "C": "A busca se resolve: os óculos são encontrados.",
+      "D": "Situação resolvida no próprio trecho (vai para o fim da fila)."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-3": {
+    "regra": "Hiperônimo = palavra de sentido mais geral que retoma a específica (escultura → obra).",
+    "certa": "\"A obra\" retoma \"a escultura\" com termo mais genérico: substituição por hiperônimo.",
+    "alternativas": {
+      "A": "Não há termo retomado por palavra mais geral.",
+      "B": "\"A motocicleta\" é retomada pelo pronome \"ela\", não por hiperônimo.",
+      "D": "\"Gatunos\" é sinônimo de \"ladrões\", não hiperônimo.",
+      "E": "\"O discurso\" é retomado pelo pronome \"-lo\"."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-4": {
+    "regra": "Conectivo temporal marca a sucessão dos fatos na narrativa: \"então\" = em seguida, naquele momento.",
+    "certa": "\"Luís viu-lhe então\": \"então\" situa a ação na sequência temporal (naquele momento, depois da fala de Estêvão).",
+    "alternativas": {
+      "A": "\"A que\" é pronome relativo, não conectivo temporal.",
+      "B": "\"Mas\" é conectivo adversativo.",
+      "D": "\"Dali\" indica lugar de origem (daquele lugar).",
+      "E": "\"Ao mesmo tempo\" indica acumulação de funções do cômodo, não sucessão narrativa."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-5": {
+    "regra": "Narrativo = personagem + ação no tempo (\"entrou\", \"pôde verificar\"); injuntivo = ordens; descritivo = características.",
+    "certa": "C conta um fato (o rapaz entra na festa e percebe o sucesso das camisas) e o usa para anunciar a marca Flexa: narração + publicidade.",
+    "alternativas": {
+      "A": "Texto injuntivo (\"faça\", \"use\"), sem narração.",
+      "B": "Injuntivo condicional (\"faça\", \"vista\"), sem narração.",
+      "D": "Descreve a boneca e ordena compra; descritivo-injuntivo.",
+      "E": "Descreve o automóvel; descritivo, não narrativo."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-6": {
+    "regra": "Termo repetido como objeto direto vira \"que\" (o qual); \"cujo\" indica posse e \"onde\" só lugar.",
+    "certa": "O romance repetido é objeto de \"comprei\": vira \"que\". \"Li o novo romance..., que comprei na livraria do shopping.\"",
+    "alternativas": {
+      "B": "\"Cujo\" indica posse e exige substantivo depois; uso errado.",
+      "C": "Reestrutura mal: \"onde\" e \"o li\" mudam o foco e o sentido.",
+      "D": "\"Onde\" não retoma livro (não é lugar) e sobra \"o\".",
+      "E": "\"A qual\" passa a se referir à livraria, como se ela fosse de Suassuna."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-8": {
+    "regra": "Redundância (pleonasmo vicioso): termo que repete ideia já contida em outro, como \"cada... individualmente\".",
+    "certa": "\"Cada candidato\" já indica individualidade; \"individualmente\" repete a ideia sem necessidade.",
+    "alternativas": {
+      "A": "Não há repetição de ideia.",
+      "C": "\"Reunida ao redor\" não é redundante.",
+      "D": "\"Atracado no cais\" informa lugar; não é pleonasmo vicioso.",
+      "E": "\"Estacionado diante de minha casa\" não repete ideia."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-9": {
+    "regra": "Verbo único deve ter o mesmo sentido da locução: fazer renascer o fogo = reacender; pagar totalmente = quitar.",
+    "certa": "\"Fez renascer o fogo\" equivale exatamente a \"reacendeu o fogo\".",
+    "alternativas": {
+      "B": "\"Desmoronar\" é para construções; pessoa que cai \"tombou\".",
+      "C": "\"Prender-se\" não equivale a dedicar-se integralmente (seria entregar-se).",
+      "D": "Pagar totalmente = quitar; \"renovar\" é o contrário.",
+      "E": "Destruir completamente = arrasar; \"afundar\" muda o sentido."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-10": {
+    "regra": "Ao trocar \"porque\" (causa) mantenha a relação; \"logo\" introduz conclusão e inverte o raciocínio.",
+    "certa": "No original, não enxergar é a causa de procurar o oculista. Com \"logo\", ir ao oculista vira premissa e a dificuldade de visão vira conclusão: relação alterada.",
+    "alternativas": {
+      "A": "\"Em confiança\" mantém a ideia causal de confiar.",
+      "B": "\"Por exigência dos pais\" mantém a causa.",
+      "D": "\"Graças ao incentivo\" mantém a causa.",
+      "E": "\"Por estar chovendo\" é causal reduzida; sentido mantido."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-11": {
+    "regra": "Atenuação por negação = negar o oposto (odiar → não gostar); não pode mudar o fato descrito.",
+    "certa": "Proibir de \"sair\" da cadeia não equivale a \"não entrar\" na cadeia; a negação muda o fato, não atenua.",
+    "alternativas": {
+      "A": "\"Não gosta de você\" suaviza \"te odeia\"; adequado.",
+      "C": "\"Não vai viver muito\" suaviza \"vai morrer brevemente\".",
+      "D": "\"Não dava conforto suficiente\" suaviza \"era desconfortável\".",
+      "E": "\"Não está fresca\" suaviza \"está azeda\"."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-12": {
+    "regra": "POR pode indicar troca (dar X por Y), agente da passiva, causa, aproximação (por umas 50) e pendência (estar por).",
+    "certa": "\"Daria todas as minhas posses por uma fração de tempo\" = em troca de uma fração de tempo.",
+    "alternativas": {
+      "B": "\"Por pessoas\" é agente da passiva, não \"em nome de\".",
+      "C": "\"Por ter nascido\" indica causa, não condição.",
+      "D": "\"Por umas cinquenta\" indica aproximação (cerca de).",
+      "E": "\"Está por uma autorização\" = depende/aguarda autorização."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-13": {
+    "regra": "Preposição nocional traz sentido (matéria, lugar); a gramatical é exigida pela regência (preocupar-se com, fugir de, esquecer-se de, necessidade de).",
+    "certa": "\"Relógios de ouro\": \"de\" indica a matéria; nenhum termo anterior a exige.",
+    "alternativas": {
+      "A": "\"Preocupar-se com\": regência do verbo.",
+      "B": "\"Fugir de\": regência do verbo.",
+      "C": "\"Esquecer-se de\": regência do verbo pronominal.",
+      "E": "\"Necessidade de\": regência do nome."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-14": {
+    "regra": "\"Não + verbo\" só equivale ao antônimo se a negação implicar a ação oposta; \"não abrir\" não é \"fechar\".",
+    "certa": "\"Não abriu a casa\" = manteve-a fechada, sem ação; \"fechou\" indica ação de fechar algo aberto. Sentido diferente.",
+    "alternativas": {
+      "A": "A banca aceitou \"recuasse\" por \"não avançasse\", embora não avançar possa ser só parar.",
+      "B": "\"Carecia\" = não dispunha; equivalente.",
+      "C": "\"Recusou\" = não aceitou; equivalente.",
+      "E": "\"Economizar\" = não gastar; equivalente."
+    },
+    "confianca": "media"
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-1": {
+    "regra": "Tipos de retomada: hiperônimo (termo mais geral), elipse/grupo nominal, sinônimo, repetição com flexão (mulher → mulheres).",
+    "certa": "\"Mulheres\" retoma \"a mulher\" repetindo a mesma palavra, agora no plural: repetição com flexão diferente.",
+    "alternativas": {
+      "A": "\"Artigos\" é hiperônimo (termo geral para esferográficas, lápis, papel), não sinônimo.",
+      "B": "\"Os seus velhos\" retoma por elipse de \"patins\", não por hiperônimo.",
+      "C": "\"Medicamento\" é hiperônimo de aspirina, não simples grupo nominal."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-2": {
+    "regra": "Alguns adjetivos mudam de sentido conforme a posição: \"próprias asas\" (suas) x \"asas próprias\" (adequadas).",
+    "certa": "\"Próprias asas\" = as asas dele mesmo; \"asas próprias\" pode significar asas adequadas. A inversão muda o sentido.",
+    "alternativas": {
+      "A": "\"Excelente índole\" = \"índole excelente\"; sem mudança.",
+      "C": "\"Trabalho natural\" e \"natural trabalho\" mantêm o sentido.",
+      "D": "\"Mais belas coisas\" = \"coisas mais belas\"; sem mudança."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-4": {
+    "regra": "Coerência = sem contradição interna; frase pode ser irônica e ainda coerente.",
+    "certa": "Incluir diamantes entre os essenciais é humor, mas não há contradição lógica: a frase é internamente coerente.",
+    "alternativas": {
+      "A": "Contraditória: não lembra a causa da morte, mas diz que não era nada sério.",
+      "B": "Contraditória: certidão velha implica idade avançada.",
+      "D": "Absurda: punir suicídio com pena de morte não contém suicídios."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-5": {
+    "regra": "Comparação explicada = segunda parte mostra o traço comum entre os termos; condição ou conselho não explica a comparação.",
+    "certa": "\"Basta você prestar atenção\" diz como aproveitar o circo, não em que a vida se parece com ele; a comparação fica sem explicação.",
+    "alternativas": {
+      "B": "Explica: alma e nuvem estão sempre em movimento e mudando.",
+      "C": "Explica: temos marchas (capacidades) que não usamos.",
+      "D": "Explica: a cabeça não é o mais importante."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-1": {
+    "regra": "Questão pede a inferência INCOMPATÍVEL. \"Aceito o argumento, mas...\" = tolera a contragosto, não apoia.",
+    "certa": "O eu lírico só tolera as mudanças e pede que não alterem tanto; não as apoia. Dizer que ele \"apoia mudanças\" contraria o texto.",
+    "alternativas": {
+      "A": "Compatível: \"não me altere o samba tanto assim\" indica mudanças em curso.",
+      "B": "Compatível: \"aceito o argumento\" mostra tolerância.",
+      "C": "Compatível: sente-se falta de cavaco, pandeiro e tamborim."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-2": {
+    "regra": "Coesão: o último verso completa o substantivo \"falta\" (falta de quê?).",
+    "certa": "\"De um cavaco, de um pandeiro ou de um tamborim\" completa \"a falta\": o último verso se liga coesivamente a esse vocábulo.",
+    "alternativas": {
+      "B": "Os instrumentos são citados em sentido literal.",
+      "C": "Há informalidade (\"Tá legal\"), mas não erros gramaticais.",
+      "D": "Só há uma voz (o sambista) falando; não há diálogo de dois grupos."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-3": {
+    "regra": "Na troca da relativa pelo particípio, o sujeito da ativa vira agente da passiva: \"que o gerente enviou\" = \"enviadas pelo gerente\".",
+    "certa": "Quem enviou foi o gerente; \"enviadas pelas filiais\" troca o agente e muda o sentido.",
+    "alternativas": {
+      "A": "\"Dadas pelo técnico\" mantém o agente; correto.",
+      "C": "\"Apresentadas pelo ministro\" mantém o agente.",
+      "D": "\"Contadas pelos meninos\" mantém o agente."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-4": {
+    "regra": "\"Haver\" existencial e \"fazer\" de tempo são impessoais (singular, e contaminam o auxiliar); \"haver de\" + infinitivo é auxiliar e varia.",
+    "certa": "Em \"há de existir\", \"haver\" é auxiliar de \"existir\" (pessoal); concorda com o sujeito: \"hão de existir novas bibliotecas\".",
+    "alternativas": {
+      "A": "A banca não aceitou; a frase plural é correta, mas mudou também \"você\" para \"vocês\", além do segmento pedido.",
+      "B": "\"Fazer\" indicando tempo é impessoal: \"Já faz anos\".",
+      "D": "\"Haver\" existencial é impessoal e o auxiliar fica no singular: \"Não poderá haver\"."
+    },
+    "confianca": "media"
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-5": {
+    "regra": "Ordem direta = sujeito + verbo + complementos, com oração principal antes da subordinada.",
+    "certa": "\"Um poema (sujeito) nasce (verbo) quando...\": principal primeiro e subordinada temporal depois, tudo na ordem direta.",
+    "alternativas": {
+      "B": "A oração condicional vem antes da principal: ordem inversa.",
+      "C": "Verbo antes do sujeito (\"É a cultura\").",
+      "D": "O predicativo vem antes do sujeito (os críticos)."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-7": {
+    "regra": "Linguagem lógica = palavras em sentido literal; trocadilho e metáfora são figurados.",
+    "certa": "\"Vencer é fruto de trabalho e de técnica\" é afirmação direta, em sentido literal (\"fruto\" = resultado, uso já lexicalizado).",
+    "alternativas": {
+      "A": "Trocadilho com \"adianta\" (avançar x ser útil).",
+      "B": "Personifica a Internet \"à procura\" de problema: figurado.",
+      "D": "\"Prótese\" é metáfora para o celular."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-8": {
+    "regra": "A oração adjetiva deve virar NOME (adjetivo ou substantivo); gerúndio continua sendo forma verbal.",
+    "certa": "\"Proibindo\" é gerúndio, forma verbal; a troca não foi por substantivo ou adjetivo, como pedia a operação (seria \"leis proibitivas\").",
+    "alternativas": {
+      "A": "\"Instrutivos\" é adjetivo equivalente a \"que instruem\".",
+      "C": "\"Comovedores\" é adjetivo equivalente a \"que comovem\".",
+      "D": "\"Com a indicação\" usa substantivo; equivalente."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-9": {
+    "regra": "Objeto indireto (a alguém) = LHE; objeto direto = O/A; advérbio negativo (\"nunca mais\") atrai o pronome (próclise).",
+    "certa": "\"Disseram ao policial\": objeto indireto de pessoa vira \"lhe\" — \"Disseram-lhe que a informação estava errada\".",
+    "alternativas": {
+      "A": "Mistura regências: \"informaram-lhe que\" ou \"informaram-no de que\"; \"lhe de que\" está errado.",
+      "B": "\"Nunca mais\" exige próclise: \"nunca mais o viram\".",
+      "C": "\"A ele\" é objeto indireto: \"deram-lhe\", não \"deram-no\"."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-10": {
+    "regra": "Simplificação exagerada = reduzir problema complexo a uma única causa ou solução (\"todos os problemas estariam resolvidos\").",
+    "certa": "Atribuir a solução de todos os problemas do país apenas ao amor à pátria é reduzir uma realidade complexa a um único fator: simplificação exagerada.",
+    "alternativas": {
+      "A": "Não há estatística no texto.",
+      "C": "Não parte de casos particulares para generalizar.",
+      "D": "Não há inversão de causa e consequência."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-2": {
+    "regra": "Visão positiva = justiça apresentada como valor nobre; ironia, impossibilidade ou corrupção = visão negativa.",
+    "certa": "Condorcet associa a justiça a uma \"alma nobre\" que a pratica até com quem a recusa: valorização positiva.",
+    "alternativas": {
+      "A": "Critica a justiça como cega e alerta contra paralisá-la; visão crítica.",
+      "C": "Nega a possibilidade de ser justo: visão negativa.",
+      "D": "Ironiza a justiça que não se envergonha: visão negativa.",
+      "E": "Sugere justiça comprada: visão negativa."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-3": {
+    "regra": "\"Não somente X; também Y\" afirma X e acrescenta Y: o direito se impõe pela força E pelo povo.",
+    "certa": "\"Não se impõe somente com o peso dos exércitos\" admite que a força também impõe o direito; o povo é acréscimo (e melhor).",
+    "alternativas": {
+      "B": "\"Também\" mostra que não é só pela força popular.",
+      "C": "O texto fala justamente da ação de exércitos e povos sobre o direito.",
+      "D": "Exércitos e povos são agentes (exercem peso e pressão), não pacientes.",
+      "E": "\"E melhor\" acrescenta avaliação, não corrige erro."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-4": {
+    "regra": "Se a recusa a participar gera punição, o texto valoriza o oposto: participar.",
+    "certa": "Os bons que não participam do governo são \"punidos\" com o governo dos maus; logo, Platão valoriza a participação política.",
+    "alternativas": {
+      "A": "Não fala de pobres.",
+      "B": "Não trata de bondade com inimigos.",
+      "C": "Não fala em vigilância, mas em tomar parte no governo.",
+      "E": "Não propõe revolta, mas participação."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-5": {
+    "regra": "Comparação explicada = traz o ponto comum após dois-pontos ou frase seguinte; sem isso, fica implícita.",
+    "certa": "E só compara o elefante a um camundongo feito segundo o Estado; não diz em que se parecem (o leitor infere exagero/burocracia).",
+    "alternativas": {
+      "A": "Explica: se você se mexer, não sai.",
+      "B": "Explica: não exagere.",
+      "C": "Explica: os vermes estão dentro.",
+      "D": "Explica: há um monte de gente embaixo de você."
+    }
+  },
+  "fgv-cgmcuiaba-2024-auditor-6": {
+    "regra": "Desenvolver a reduzida mantendo o tempo: verbo principal no presente (\"consegue\") pede presente do subjuntivo na subordinada.",
+    "certa": "\"Consegue eleger os melhores\" = \"consegue que se elejam os melhores\": passiva sintética no presente do subjuntivo, concordando com \"os melhores\" e com \"consegue\".",
+    "alternativas": {
+      "A": "\"A eleição dos melhores\" é nominalização, não oração desenvolvida.",
+      "C": "\"Fossem eleitos\" (pretérito) não combina com \"consegue\" (presente).",
+      "D": "\"Elegessem\" (pretérito) não combina com o presente \"consegue\".",
+      "E": "\"Elegerem-se\" continua no infinitivo: ainda é reduzida."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-1": {
+    "regra": "Bom resumo conserva a ideia central e todos os pontos essenciais (aqui, as diferenças entre os cultos), cortando só o acessório.",
+    "certa": "A mantém a dificuldade de distinguir os cultos e todas as diferenças-chave: iniciação, ajuda aos homens, oráculo com intermediário no candomblé; trabalho e contato direto na umbanda.",
+    "alternativas": {
+      "B": "Omite a iniciação, a ajuda aos homens e o oráculo do candomblé, que contrastam com a umbanda.",
+      "C": "Omite a ideia inicial e as características do oráculo no candomblé.",
+      "D": "Omite que o candomblé funciona por oráculo com intermediário, essencial ao contraste.",
+      "E": "Só repete a introdução; não traz nenhuma diferença."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-2": {
+    "regra": "Apresentar e comentar = expõe uma posição e acrescenta ressalvas/avaliações a ela (\"no entanto, temos que ter cuidado\").",
+    "certa": "O autor apresenta a opinião (o currículo precisa mudar) e a comenta, com ressalva (\"no entanto\", cuidado com mudanças de fachada) e proposta (amplo estudo).",
+    "alternativas": {
+      "A": "Não só apresenta: acrescenta ressalvas e propostas, comentando a opinião.",
+      "B": "Não atribui a opinião a todos como verdade geral.",
+      "C": "A opinião não é atribuída a terceiros.",
+      "E": "Não há confronto entre opiniões diferentes."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-3": {
+    "regra": "Premissa implícita = ideia que precisa ser verdadeira para a conclusão decorrer da premissa dita.",
+    "certa": "Só se conclui que as gengivas vão melhorar porque o dentista recomendou se se aceita que ele é competente: essa é a ideia intermediária.",
+    "alternativas": {
+      "A": "A ideia implícita é que o motorista atende a uma emergência, não que dirige mal.",
+      "B": "A ideia implícita é suspeita de traição, não gosto por profissionais de saúde.",
+      "D": "A ideia implícita é que o cartaz diz a verdade, não que engana.",
+      "E": "A ideia implícita é que o relógio está certo e o compromisso é mais tarde."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-4": {
+    "regra": "Limitação psicológica = preconceito ou juízo do observador interfere na descrição; distância e desgaste são limitações físicas.",
+    "certa": "Em B o observador projeta um juízo social (nobreza ostentando diante dos pobres) que não está no quadro: sua visão é filtrada por uma posição pessoal.",
+    "alternativas": {
+      "A": "Descrição objetiva da composição.",
+      "C": "Limitação material (ação do tempo), não psicológica.",
+      "D": "Limitação física (distância e público), não psicológica.",
+      "E": "Interpretação da postura, sem preconceito do observador."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-5": {
+    "regra": "Falsa analogia = comparar coisas que diferem justamente no ponto relevante (professores x deuses).",
+    "certa": "Comparar professores a deuses do Olimpo por bondade e cultura é falsa analogia: os termos diferem em pontos essenciais.",
+    "alternativas": {
+      "A": "A falácia é apelo a qualidades irrelevantes (bom filho), não relação causa-efeito.",
+      "B": "A falácia é atribuir a queda do desemprego só ao ministro (falsa causa), não estereótipo.",
+      "C": "Não há apelo a autoridade; é hipótese simplificadora.",
+      "E": "Não há generalização a partir de casos; é simplificação condicional."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-6": {
+    "regra": "Narrativa contínua = só ações em sequência; descrições, comentários gerais ou lembranças interrompem a linha principal.",
+    "certa": "Em B há só ações em sequência: levantou-se, observou, viu, decidiu chamar o agrônomo. Nada interrompe a narrativa.",
+    "alternativas": {
+      "A": "Interrompe com descrição da personagem (\"Não era linda nem feia...\").",
+      "C": "Interrompe com comentário geral (\"Como sempre acontece nessas ocasiões\").",
+      "D": "Interrompe com lembrança da fala da mãe.",
+      "E": "Interrompe com descrição do cenário e sentimento."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-7": {
+    "regra": "Preparação = frase narrativa que introduz o que será descrito (olhou pela janela, apontou para); descrição direta não tem preparação.",
+    "certa": "Em E a descrição da camisa começa direto, sem ação ou situação que a introduza; o comentário final vem depois.",
+    "alternativas": {
+      "A": "\"Passou pela janela\" prepara a cena descrita abaixo.",
+      "B": "A banca viu preparação: a casa é apresentada e leva ao retrato descrito.",
+      "C": "\"Apontou para uma cena distante\" introduz a descrição.",
+      "D": "\"O lugar era fantástico, como dizia o vendedor\" prepara a descrição."
+    },
+    "confianca": "media"
+  },
+  "fgv-cvm-2024-analista-ti-8": {
+    "regra": "Parágrafo bom: uma só ideia (unidade), sem frases soltas, tempos verbais coerentes e frases sem encadeamento cansativo.",
+    "certa": "D mantém o mesmo tema (a vista do veleiro), tempos coerentes no pretérito e frases equilibradas: unidade, coerência, variedade e harmonia.",
+    "alternativas": {
+      "A": "Frases sem relação (\"Eu não estou de acordo com o aborto livre\") quebram unidade.",
+      "B": "Mistura presente (\"se produz\") e passado (\"saíram\"): falta coerência.",
+      "C": "Encadeamento de vários \"que\" num só período: falta variedade e harmonia.",
+      "E": "Frase pessoal solta (\"Eu nunca ganhei uma bolsa\") quebra a unidade."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-9": {
+    "regra": "Procure a frase feita ou provérbio retrabalhado; se não há expressão conhecida alterada, não há paródia.",
+    "certa": "B apenas narra a dúvida sobre se chorou ou só enxugou os olhos; não recria nenhum ditado ou sentença conhecida.",
+    "alternativas": {
+      "A": "Parodia Pascal: \"caniço pensante\" vira \"errata pensante\".",
+      "C": "Recria \"desconfiar dos gregos e seus presentes\".",
+      "D": "Retoma o truísmo \"tudo acaba\" e o corrige.",
+      "E": "Adapta \"rir a bandeiras despregadas\" para \"pétalas despregadas\"."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-10": {
+    "regra": "Modalização = marcas de certeza/dúvida (\"é provável\", \"talvez\", \"prestes a\") que graduam a força das afirmações.",
+    "certa": "\"É provável que\", \"talvez já tenha desaparecido\": o autor apresenta as ideias como possibilidades, modalizando os argumentos.",
+    "alternativas": {
+      "A": "As afirmações são atenuadas, não firmes e certas.",
+      "B": "Não há demonstração lógica com cadeia de causa e consequência.",
+      "D": "Não há ironia; o tom é de constatação cautelosa.",
+      "E": "Não há posições contrárias apresentadas."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-1": {
+    "regra": "Questão pede a INCORRETA. \"É preciso + infinitivo\" = oração substantiva subjetiva; delimitar sentido é papel da adjetiva restritiva.",
+    "certa": "\"Estar atento e forte\" é sujeito de \"é preciso\" (substantiva subjetiva reduzida); não delimita nada, por isso E é a incorreta.",
+    "alternativas": {
+      "A": "Correta: a reduzida é o sujeito de \"é preciso\".",
+      "B": "Correta: oração substantiva, com função de substantivo.",
+      "C": "Correta: verbo no infinitivo, oração reduzida.",
+      "D": "Correta: desenvolvida fica \"que se esteja atento e forte\"."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-3": {
+    "regra": "Em \"Autopsicografia\", fingir não é mentir: é transformar a dor real em criação poética.",
+    "certa": "O poeta finge até a dor que sente: o fingimento é o próprio processo de criação, matéria-prima da poesia.",
+    "alternativas": {
+      "A": "\"Fingidor\" não é crítica; descreve o fazer poético.",
+      "B": "Não há insubmissão ao sentimento; ele parte da dor real.",
+      "D": "O poeta sente a dor (\"deveras sente\"); não é imune.",
+      "E": "Não há ironia; é definição do processo criativo."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-4": {
+    "regra": "Paradoxo = ideias aparentemente contraditórias juntas: felicidade \"oposta à vida\" e vivida nela.",
+    "certa": "Dizer que a felicidade é oposta à vida e que, nela, esquecemos que vivemos une ideias contraditórias: relação paradoxal.",
+    "alternativas": {
+      "A": "A frase não diz que é impossível; diz que na felicidade se esquece que se vive.",
+      "B": "Não afirma que viver pressupõe felicidade.",
+      "D": "Não fala em esquecer a felicidade para obtê-la.",
+      "E": "Não trata da duração da felicidade."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-5": {
+    "regra": "Obedecer a; simpatizar com (sem \"se\"); residir em; pagar algo a alguém (lhe); lembrar-se de / lembrar algo.",
+    "certa": "\"Obedecer\" é transitivo indireto e pede \"a\": \"obedecer a leis absurdas\" está correto.",
+    "alternativas": {
+      "B": "\"Simpatizar\" não é pronominal: \"simpatizei com\".",
+      "C": "\"Residir\" pede \"em\": \"residem na rua\".",
+      "D": "Pagar a pessoa é objeto indireto: \"paguei-lhe\".",
+      "E": "\"Lembrar\" com \"de\" exige pronome: \"se lembra do\"; ou \"lembra o aniversário\"."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-7": {
+    "regra": "Vírgula separa oração subordinada adverbial anteposta à principal (\"se...\", \"quando...\").",
+    "certa": "\"Quando este acudiu,\" é oração adverbial temporal anteposta, separada por vírgula como a condicional \"se as duas tribos dividirem...\".",
+    "alternativas": {
+      "A": "Vírgulas isolam expressão intercalada (\"em verdade\").",
+      "B": "Vírgulas isolam oração intercalada de citação (\"disse ainda Rubião\").",
+      "D": "Vírgula antes de \"e\" com sujeitos diferentes, entre coordenadas.",
+      "E": "Vírgula após adjunto adverbial anteposto, não oração."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-8": {
+    "regra": "Questão pede a INCORRETA. Absorver e interpretar a fala alheia no próprio discurso é marca do discurso indireto, não do direto.",
+    "certa": "No discurso direto a fala é reproduzida separada (aspas, travessão); o narrador não a absorve nem interpreta. Isso é próprio do indireto.",
+    "alternativas": {
+      "A": "Correta: reproduzir a fala cria efeito de realidade.",
+      "B": "Correta: preserva o discurso citado, dando efeito de verdade.",
+      "C": "Correta: aspas, travessão e verbos de elocução marcam a fronteira.",
+      "E": "Correta: reproduz as palavras como foram ditas."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-11": {
+    "regra": "Anexo, incluso, obrigado concordam; meio (= um pouco) não varia; \"é proibido\" varia só com artigo.",
+    "certa": "\"Anexas\" é adjetivo e concorda com \"certidões\" (feminino plural).",
+    "alternativas": {
+      "A": "\"Meio\" = um pouco, advérbio invariável: \"meio confusa\".",
+      "B": "Com artigo (\"a entrada\"), concorda: \"É proibida a entrada\".",
+      "C": "Com \"um e outro\", o adjetivo vai para o plural: \"funcionário cumpridores\".",
+      "D": "\"Caro\" deve concordar com \"entrada\": \"está muito cara\"."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-12": {
+    "regra": "\"Oiei\", \"preguntei\", \"uai\", \"judiação\" = variedade regional usada para caracterizar a cultura do interior/sertão.",
+    "certa": "As formas \"oiei\", \"preguntei\" e \"uai\" reproduzem a fala regional, caracterizando o modo de vida sertanejo narrado.",
+    "alternativas": {
+      "B": "\"Qual\" comparativo existe, mas não é a construção própria (regional) pedida.",
+      "C": "A oralidade não tem poucos recursos; a ideia é falsa e preconceituosa.",
+      "D": "\"Judiação\" expressa sofrimento, mas o ponto é o registro regional, não o termo isolado.",
+      "E": "O uso regional não serve para apontar desigualdade social."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-1": {
+    "regra": "Reformulação = repetir a ideia com outras palavras para esclarecer, marcada por \"em outros termos\", \"ou seja\".",
+    "certa": "\"Em outros termos, quando escutamos, nos resta algum tempo livre\" reexpressa o que já foi dito de forma mais simples: reformulação.",
+    "alternativas": {
+      "A": "O texto não anuncia sua estrutura no início.",
+      "B": "Não há exemplos práticos.",
+      "D": "Não há troca pontual de termos difíceis por sinônimos.",
+      "E": "A repetição é feita com outros termos, não com os mesmos."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-2": {
+    "regra": "Questão pede onde o pleonasmo PERMANECE: \"eliminar completamente\" é redundante (eliminar já é por completo).",
+    "certa": "A reescrita só tirou \"de insetos\"; \"eliminaram completamente\" continua redundante.",
+    "alternativas": {
+      "A": "\"Rever de novo\" virou \"ver de novo\": pleonasmo eliminado.",
+      "B": "Tirou \"Segundo ele\" redundante com \"ele crê\".",
+      "C": "Tirou \"mutuamente\", redundante com \"se ajudam\".",
+      "E": "Tirou \"depois\", redundante com \"em seguida\"."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-3": {
+    "regra": "\"Porque\" afirma um fato como causa; \"se\" transforma a causa em hipótese (condição).",
+    "certa": "\"Se ele correu muito\" apresenta a corrida como hipótese, não como fato causador: o sentido muda de causa para condição.",
+    "alternativas": {
+      "B": "\"Por ter corrido\" mantém a causa.",
+      "C": "\"Já que\" mantém a causa.",
+      "D": "\"Porque\" anteposto mantém a causa.",
+      "E": "Nominalização com \"por ter corrido\" mantém a causa."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-4": {
+    "regra": "Hiperônimo = termo de sentido mais amplo que inclui o específico (tambor → instrumento).",
+    "certa": "\"O instrumento\" retoma \"tambor\" com termo mais geral: hiperônimo.",
+    "alternativas": {
+      "A": "\"Eles\" é pronome pessoal, não hiperônimo.",
+      "C": "\"Aqueles\" é pronome demonstrativo.",
+      "D": "\"Esse grande orador\" é caracterização/epíteto, não hiperônimo.",
+      "E": "\"Fotos\" é forma reduzida/sinônimo de \"fotografias\"."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-6": {
+    "regra": "O adjetivo deve ter o mesmo sentido da oração: \"que se comunica facilmente\" = contagiante, não estridente.",
+    "certa": "Risada que se comunica facilmente é contagiante; \"estridente\" significa aguda, ruidosa. Sentido diferente.",
+    "alternativas": {
+      "A": "\"Instável\" = que muda frequentemente; equivalente.",
+      "C": "\"Esperto\" = que sabe tirar partido; equivalente.",
+      "D": "\"Honrado\" = que mantém a palavra; equivalente.",
+      "E": "\"Faminta\" = que morria de fome; equivalente."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-7": {
+    "regra": "Progressão ascendente = o substituto intensifica o sentido (talentoso → genial).",
+    "certa": "\"Genial\" é grau superior a \"talentoso\": o novo termo sobe a intensidade.",
+    "alternativas": {
+      "B": "\"Diferença\" é mais fraco que \"conflito\": progressão descendente.",
+      "C": "\"Apreciáveis\" é igual ou mais fraco que \"notáveis\".",
+      "D": "\"Delicada\" é praticamente sinônimo de \"polida\".",
+      "E": "\"Vulgares\" é equivalente a \"grosseiros\", sem intensificação clara."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-8": {
+    "regra": "Definição deve ter a mesma classe do termo: substantivo por substantivo, verbo por verbo, adjetivo por adjetivo, advérbio por advérbio.",
+    "certa": "\"Correto\" (adjetivo) é definido por expressão adjetiva (\"aquele que age com correção\"): respeita a classe da palavra.",
+    "alternativas": {
+      "A": "Substantivo definido por verbo; seria \"ato de destruir...\".",
+      "B": "Verbo definido com \"quando\"; seria \"provocar violência\".",
+      "C": "Adjetivo definido por verbo; seria \"que deixa de trabalhar\".",
+      "D": "Advérbio definido por verbo; seria \"em poucas palavras\"."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-9": {
+    "regra": "Citação de autoridade introduzida por \"como dizia\" serve de apoio (exemplo/argumento) à ideia do texto.",
+    "certa": "O texto afirma que ditados nem sempre ensinam algo positivo; a frase de Millôr ilustra e reforça essa ideia.",
+    "alternativas": {
+      "A": "Não se trata de partilhar prazer de leitura.",
+      "B": "A função não é enriquecer culturalmente, mas sustentar a tese.",
+      "C": "A opinião de Millôr coincide com a do autor.",
+      "E": "Não serve para exemplificar estilo do autor citado."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-10": {
+    "regra": "Passiva sintética: verbo transitivo direto + SE, com o objeto direto virando sujeito (dá-se o dinheiro).",
+    "certa": "\"Dá-se-lhes o dinheiro necessário\": \"o dinheiro\" passa a sujeito com o pronome apassivador \"se\", mantendo o verbo \"dar\" no presente.",
+    "alternativas": {
+      "A": "Muda o modo para subjuntivo (\"que seja dado\"), segundo a banca, alterando a forma original.",
+      "C": "Muda o tempo para futuro (\"será dado\").",
+      "D": "\"Tem-lhes dado\" é tempo composto ativo, não passiva.",
+      "E": "Muda para futuro do pretérito composto (\"teria sido dado\")."
+    },
+    "confianca": "media"
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-11": {
+    "regra": "Forma indireta = o conselho não é dito; fica implícito numa afirmação (trabalhe como seu pai).",
+    "certa": "\"Se seu pai venceu, ele trabalhou muito\" não manda nada explicitamente, mas sugere: trabalhe muito também. Conselho indireto.",
+    "alternativas": {
+      "A": "Oferta direta em forma de pergunta.",
+      "B": "Proibição explícita (\"Proíbo\").",
+      "C": "Conselho explícito (\"Aconselho\").",
+      "D": "Pedido explícito (\"Eu te peço\")."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-13": {
+    "regra": "Depois de \"se\" condicional usa-se futuro do subjuntivo: disser, vir, dispuser, intervier, requerer.",
+    "certa": "O futuro do subjuntivo de \"dizer\" é \"disser\": \"Se você disser a verdade\". \"Se você dizer\" é inaceitável.",
+    "alternativas": {
+      "A": "\"Requerer\" é regular no futuro do subjuntivo: correto.",
+      "B": "\"Dispuser\" (de dispor): correto.",
+      "C": "\"Vir\" é o futuro do subjuntivo de \"ver\": correto.",
+      "D": "\"Intervier\" (de intervir, como vir): correto."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-14": {
+    "regra": "Próclise no início e imperativo \"dá\" com \"você\" = registro coloquial; reduz a formalidade, não a ordem.",
+    "certa": "\"Me dá aquela caixa\" usa registro informal (pronome no início, mistura de tratamento), atenuando a formalidade de \"Dê-me\".",
+    "alternativas": {
+      "B": "Não reforça a ordem; só muda o registro.",
+      "C": "Não elimina polidez; é apenas informal.",
+      "D": "O pedido continua igual; só a formalidade cai.",
+      "E": "Não há realce de tempo."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-15": {
+    "regra": "Assistir a = ver, presenciar; assistir (a) alguém = ajudar; assistir a alguém = caber, competir.",
+    "certa": "No original \"assistir\" é ver (o show). Em \"assistir parado a uma agressão\" também é presenciar.",
+    "alternativas": {
+      "A": "\"Assiste a você o dever\" = cabe a você; outro sentido.",
+      "B": "\"Assistir a todos os alunos\" = ajudar, dar assistência.",
+      "C": "\"Foi assistido\" = foi amparado.",
+      "E": "\"Lhe assistiu\" = socorreu, acompanhou."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-1": {
+    "regra": "Inferência válida decorre da frase sem acrescentar ideias estranhas a ela.",
+    "certa": "Se a criança mimada não ama a mãe, infere-se que educar bem (sem mimar) é indispensável.",
+    "alternativas": {
+      "A": "A frase não diz que velhos trabalham mais.",
+      "C": "A frase recomenda adiar; não diz que a pressa traz perfeição.",
+      "D": "Não há referência a finanças.",
+      "E": "Não há referência à disciplina militar."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-2": {
+    "regra": "Identifique as sequências: verbos de ação (narração), estado/características (descrição) e avaliação final (reflexão).",
+    "certa": "Começa narrando (Dvorak aproximou-se), passa a descrever a caverna (restos, desenhos, teto) e termina com a reflexão dele (\"Certamente o grupo poderia proteger-se ali\").",
+    "alternativas": {
+      "A": "Há partes descritivas e reflexivas, não só narração.",
+      "B": "Há ações e reflexão; não é integralmente descritivo.",
+      "D": "Não é dissertativo; é narrativo-descritivo.",
+      "E": "O final é reflexão do personagem, não argumentação dirigida ao leitor."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-3": {
+    "regra": "Frase com \"devemos\" orienta conduta (injuntiva); as demais constatam ou opinam (declarativas/argumentativas).",
+    "certa": "\"Não devemos acreditar em tudo\" é um conselho, de caráter injuntivo; as outras afirmam ideias sobre a ciência.",
+    "alternativas": {
+      "A": "Afirma uma ideia sobre a ciência; declarativa.",
+      "B": "Constata impossibilidades; declarativa.",
+      "C": "Raciocínio com conclusão (\"portanto\"); argumentativa.",
+      "E": "Afirmação sobre onde está o mal; declarativa."
+    }
+  }
+}

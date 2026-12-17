@@ -1,0 +1,697 @@
+{
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-59": {
+    "regra": "Kimball: tabelas fato são de transação, snapshot periódico ou snapshot acumulado. Estrela/floco de neve são esquemas.",
+    "certa": "Os três tipos de tabela fato de Kimball são transaction (um evento por linha), periodic snapshot (situação em intervalos regulares) e accumulating snapshot (processo com marcos, atualizado ao longo do tempo).",
+    "alternativas": {
+      "A": "Star e snowflake são tipos de esquema dimensional, não de tabela fato.",
+      "B": "'Multivalorate dataset' não existe e surrogate é tipo de chave.",
+      "C": "Uncommitted dataset e dynamic dataset não são tipos de tabela fato."
+    }
+  },
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-60": {
+    "regra": "Arquitetura medalhão = Bronze (bruto) → Prata (limpo/integrado) → Ouro (pronto para consumo). Não há Platina nem Diamante.",
+    "certa": "As três afirmativas são falsas: as camadas são Bronze, Prata e Ouro. Dados brutos ficam no Bronze, não no Ouro; Platina e Diamante não existem nesse padrão.",
+    "alternativas": {
+      "B": "A 1ª é falsa: a camada de dados brutos é Bronze, e Ouro é a de consumo.",
+      "C": "Platina e Diamante não existem; as descrições pertencem à Prata e ao Ouro.",
+      "D": "Nenhuma é verdadeira, pois os nomes das camadas estão errados."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-44": {
+    "regra": "Drill-down = desce para mais detalhe (menor grão); roll-up = sobe agregando.",
+    "certa": "O drill-down navega para níveis cada vez mais detalhados, por exemplo de ano para mês e de mês para dia.",
+    "alternativas": {
+      "A": "Slice fixa um valor de uma dimensão; não muda o nível de detalhe.",
+      "B": "Pivot gira os eixos de visualização do cubo.",
+      "C": "Roll-up faz o oposto: agrega para níveis menos detalhados."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-57": {
+    "regra": "Oracle: tablespace pode ser READ ONLY, OFFLINE e pode ser renomeada (ALTER TABLESPACE ... RENAME TO).",
+    "certa": "I e III corretas: tablespace pode ficar somente leitura e pode ser colocada offline com o banco funcionando. II é falsa: o Oracle permite renomear tablespaces desde a versão 10g.",
+    "alternativas": {
+      "A": "Incompleta: III também é correta.",
+      "B": "II é falsa: tablespace pode ser renomeada.",
+      "C": "Incompleta: I também é correta."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-58": {
+    "regra": "BULK INSERT (SQL Server) = carga rápida de arquivo de dados para tabela.",
+    "certa": "BULK INSERT importa dados de um arquivo externo para uma tabela ou view de forma rápida, em lote.",
+    "alternativas": {
+      "B": "O modelo de log é configurado no banco (recovery model), não pelo BULK INSERT.",
+      "C": "Otimização de índices se faz com REBUILD/REORGANIZE, não com BULK INSERT.",
+      "D": "Permissões são geridas com GRANT/DENY/REVOKE."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-59": {
+    "regra": "Em junções encadeadas, resolva da esquerda para a direita; RIGHT JOIN preserva todas as linhas da tabela da direita.",
+    "certa": "t1 LEFT JOIN t2 dá 4 linhas (t2.b = nulo, 2, 3, 4). No RIGHT JOIN com t3, cada linha de t3 aparece: c=3 casa uma vez, c=4 casa uma vez, e as duas com c nulo aparecem sozinhas. Total: 4.",
+    "alternativas": {
+      "A": "As 4 linhas de t3 sempre aparecem por causa do RIGHT JOIN; não podem ser 3.",
+      "C": "Cada valor de t3.c casa com no máximo uma linha; não há duplicação.",
+      "D": "Não há casamentos múltiplos que gerem 6 linhas."
+    }
+  },
+  "fgv-pbh-2023-apg-ciencia-computacao-60": {
+    "regra": "Coluna da tabela preservada pelo outer join (lado RIGHT) nunca fica nula se a coluna não tem nulos.",
+    "certa": "X7 é t3.A. O RIGHT JOIN preserva todas as linhas de t3, e a coluna A não tem nulos (1, 2, 3, 4); logo X7 não tem nulo.",
+    "alternativas": {
+      "A": "X1 (t1.A) fica nulo nas linhas de t3 sem correspondência.",
+      "B": "X3 (t1.C) tem nulos na própria tabela e nas linhas sem correspondência.",
+      "D": "X9 é t1.C, que também tem nulos."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-15": {
+    "regra": "CTE (WITH) só existe dentro do comando em que foi definida; outra consulta não a enxerga.",
+    "certa": "A CTE recursiva gera 2020 a 2025: seis tuplas. A segunda consulta é outro comando e referencia 'anos', que não existe mais; dá erro.",
+    "alternativas": {
+      "A": "A recursão gera 2020, 2021, ..., 2025: seis tuplas, não uma.",
+      "C": "A primeira consulta é válida; a CTE recursiva funciona.",
+      "D": "A primeira traz seis tuplas e a segunda dá erro.",
+      "E": "A segunda dá erro, pois a CTE não existe fora do seu comando."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-36": {
+    "regra": "'Por todos' = divisão relacional: NOT EXISTS (médico NOT IN atendimentos do paciente).",
+    "certa": "B seleciona o paciente para o qual não existe médico que não esteja entre os que o atenderam; ou seja, foi atendido por todos.",
+    "alternativas": {
+      "A": "= ALL exige que um mesmo idmedico seja igual a todos os ids; só funciona se houver um médico.",
+      "C": "Traz quem teve qualquer atendimento, não por todos os médicos.",
+      "D": "Conta atendimentos, não médicos distintos; vários atendimentos com o mesmo médico enganam a contagem.",
+      "E": "= ANY traz quem foi atendido por pelo menos um médico."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-51": {
+    "regra": "TIMESTAMP WITH LOCAL TIME ZONE: guarda normalizado e exibe no fuso da sessão de quem consulta.",
+    "certa": "Com TIMESTAMP WITH LOCAL TIME ZONE, o valor é convertido para o fuso de quem consulta; por isso João, no Rio, viu o horário no fuso da filial.",
+    "alternativas": {
+      "A": "LOCALTIMESTAMP é função que devolve a hora atual, não tipo de coluna.",
+      "B": "CURRENT_TIMESTAMP é função, não tipo de coluna.",
+      "C": "TIMESTAMP simples não guarda nem converte fuso.",
+      "D": "WITH TIME ZONE guarda o fuso original (Califórnia) e o exibiria assim."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-52": {
+    "regra": "Resumo incorreto: agregação lê alguns valores antes e outros depois de uma atualização concorrente.",
+    "certa": "O total de reservas misturava dados de antes e de depois de atualizações feitas por outras transações durante o cálculo: é o problema do resumo incorreto.",
+    "alternativas": {
+      "A": "Atualização temporária (leitura suja) é ler dado de transação que depois falha.",
+      "B": "Atualização perdida é uma gravação sobrescrever outra.",
+      "D": "Leitura não repetitiva é ler o mesmo item duas vezes com valores diferentes.",
+      "E": "Bloqueio exclusivo é mecanismo de controle, não problema."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-53": {
+    "regra": "Índice funcional (baseado em função) indexa o resultado de uma expressão, ex.: UPPER(nome).",
+    "certa": "Indexar o resultado de uma função aplicada aos valores, e não os valores em si, é exatamente o índice funcional.",
+    "alternativas": {
+      "A": "Índice multitabela (de junção) indexa colunas de várias tabelas, não resultado de função.",
+      "B": "Bitmap usa mapa de bits por valor; não indexa resultado de função.",
+      "D": "Multinível dinâmico (árvore B/B+) indexa valores, não funções.",
+      "E": "Árvore B é estrutura; não se define pelo uso de função."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-54": {
+    "regra": "Auditoria focada em áreas críticas, fora do ciclo anual, foi chamada pela banca de 'exclusão de riscos'.",
+    "certa": "A banca considerou que a auditoria direcionada às áreas críticas, fora do ciclo tradicional, é a de exclusão de riscos. A classificação usada não é padronizada na literatura.",
+    "alternativas": {
+      "A": "A auditoria tradicional é a periódica e abrangente, feita pela empresa X.",
+      "C": "Auditoria de alterações acompanha mudanças no banco, não áreas críticas.",
+      "D": "Análise de desempenho avalia performance, não riscos de segurança.",
+      "E": "Auditoria de integridade verifica a correção dos dados, não o foco em áreas críticas."
+    },
+    "confianca": "media"
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-55": {
+    "regra": "SQL Server Audit: CREATE/ALTER/DROP em objetos de servidor = SERVER_OBJECT_CHANGE_GROUP.",
+    "certa": "SERVER_OBJECT_CHANGE_GROUP registra CREATE, ALTER e DROP em qualquer objeto de servidor.",
+    "alternativas": {
+      "B": "Esse grupo registra mudança de dono (ownership), não CREATE/ALTER/DROP.",
+      "C": "SERVER_OPERATION_GROUP registra operações de segurança como alterar configurações.",
+      "D": "Registra impersonação (EXECUTE AS), não alteração de objetos.",
+      "E": "Registra mudanças de estado do serviço (iniciar, parar)."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-56": {
+    "regra": "Oracle: trilha de auditoria fica por padrão na SYSAUX; recomenda-se movê-la para tablespace própria.",
+    "certa": "A trilha de auditoria unificada fica por padrão na SYSAUX, que cresce sem controle; a Oracle recomenda movê-la para uma tablespace dedicada.",
+    "alternativas": {
+      "A": "A banca considerou a SYSAUX como tablespace padrão da auditoria, não a SYSTEM.",
+      "B": "USERS é tablespace de dados de usuários, não de auditoria.",
+      "C": "TEMP guarda dados temporários de ordenação.",
+      "E": "UNDO guarda dados para desfazer transações."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-57": {
+    "regra": "PostgreSQL: tamanho em páginas fica em pg_class.relpages, atualizado por VACUUM/ANALYZE.",
+    "certa": "O catálogo pg_class guarda relpages (número de páginas de disco) por relação, atualizado por VACUUM, ANALYZE e CREATE INDEX; basta filtrar por relname.",
+    "alternativas": {
+      "B": "pg_database lista bancos e não tem relsize nem relname.",
+      "C": "pg_relations não é catálogo do PostgreSQL.",
+      "D": "pg_table_size é função, não tabela de catálogo para usar no FROM com WHERE.",
+      "E": "pg_data não é catálogo do sistema."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-58": {
+    "regra": "GRANT USAGE ON SCHEMA = permite localizar/acessar objetos do esquema (ainda depende dos privilégios de cada objeto).",
+    "certa": "No PostgreSQL, USAGE em esquema permite à role procurar (lookup) e acessar objetos contidos nele.",
+    "alternativas": {
+      "B": "currval/nextval dependem de USAGE na SEQUENCE, não no esquema.",
+      "C": "Criar funções numa linguagem exige USAGE na LANGUAGE.",
+      "D": "Definir tipos e domínios exige CREATE no esquema, não USAGE.",
+      "E": "Ler nomes no catálogo não depende do USAGE no esquema."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-59": {
+    "regra": "Rastrear relações entre itens = banco de grafos: sem esquema fixo e relações armazenadas explicitamente.",
+    "certa": "A rastreabilidade das relações entre documentos pede um banco de grafos, que dispensa esquema e guarda as associações (arestas) direta e explicitamente.",
+    "alternativas": {
+      "A": "Esquemas semânticos estruturados descrevem RDF/ontologias, não o modelo NoSQL pedido.",
+      "B": "Células agrupadas em colunas descrevem banco colunar.",
+      "C": "Registros com chaves exclusivas descrevem chave-valor/documento.",
+      "D": "Matriz associativa chave → valor é banco chave-valor."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-infra-tarde-60": {
+    "regra": "Disponibilidade (CAP): toda requisição recebe resposta válida, mesmo com nós falhos sendo ignorados.",
+    "certa": "Responder sempre, em tempo razoável, é disponibilidade; a banca a descreveu como ignorar partes desativadas do banco e seguir respondendo.",
+    "alternativas": {
+      "A": "Mesma visão dos dados para todos é consistência.",
+      "B": "Manter cópias visíveis a várias transações é multiversão, não disponibilidade.",
+      "C": "Dado mais recente ou erro é a definição de consistência no CAP.",
+      "E": "Replicar antes de confirmar a gravação garante consistência, não disponibilidade."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-31": {
+    "regra": "Modelo relacional formal: domínios atômicos, tuplas sem ordem; integridade de entidade proíbe PK nula.",
+    "certa": "No modelo relacional formal, cada domínio é um conjunto de valores atômicos (indivisíveis) — base da 1FN.",
+    "alternativas": {
+      "A": "Não existe 'superchave padrão'; qualquer conjunto que contenha a chave é superchave.",
+      "B": "O estado da relação é um subconjunto do produto cartesiano dos domínios, não reflete sua cardinalidade.",
+      "C": "Tuplas não têm ordem; mudar a ordem não altera a relação.",
+      "E": "PK não nula é integridade de entidade, não referencial."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-32": {
+    "regra": "ACID: durabilidade = efeito confirmado persiste (via log/recuperação) e só muda por outra transação.",
+    "certa": "Durabilidade depende do subsistema de recuperação e do log: o que foi confirmado persiste mesmo após falhas e só é alterado por outra transação futura.",
+    "alternativas": {
+      "A": "Desfazer transações incompletas garante atomicidade.",
+      "B": "Respeitar restrições de integridade é consistência.",
+      "D": "Ocultar atualizações até o commit é isolamento.",
+      "E": "Níveis de 0 a 3 são níveis de isolamento, não de durabilidade."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-33": {
+    "regra": "Heurística: aplicar seleções cedo reduz TUPLAS; projeções cedo reduzem ATRIBUTOS.",
+    "certa": "O otimizador usa regras heurísticas para executar seleções antes de projeções e junções, diminuindo o número de tuplas processadas nas etapas seguintes.",
+    "alternativas": {
+      "A": "Seleção reduz tuplas, não atributos; quem reduz atributos é a projeção.",
+      "B": "Mistura estimativa de custo com objetivo trocado (menos atributos).",
+      "D": "Fazer junções antes das seleções aumenta o volume; é o contrário da otimização.",
+      "E": "Eliminar produto cartesiano é uma regra, mas a assertiva mistura conceitos de forma imprecisa."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-34": {
+    "regra": "Campo não chave com repetição: índice secundário com nível extra de indireção (blocos de ponteiros).",
+    "certa": "Já há índice primário; para um campo de pesquisa com valores repetidos cria-se índice secundário, cuja entrada aponta para um bloco com vários ponteiros (indireção extra).",
+    "alternativas": {
+      "A": "Chave candidata não repete valores, e o campo do enunciado repete.",
+      "B": "Índice de agrupamento usa o campo de ordenação física, que já é do índice primário.",
+      "C": "Bitmap serve para poucos valores distintos, não grandes variações.",
+      "D": "O campo do índice primário não é o campo de pesquisa citado."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-35": {
+    "regra": "Tablespace PostgreSQL depende do cluster; usuário comum precisa de privilégio CREATE nele.",
+    "certa": "Para usuário comum criar objetos num tablespace, um superusuário (ou o dono) precisa conceder CREATE nesse tablespace.",
+    "alternativas": {
+      "A": "O tablespace depende dos metadados do diretório de dados principal.",
+      "B": "Não é coleção autônoma; sem o cluster, seus arquivos são inúteis.",
+      "C": "Não pode ser anexado a outro cluster.",
+      "D": "Não tem backup isolado; faz parte do backup do cluster."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-36": {
+    "regra": "Integrar data marts com dimensões conformadas = arquitetura e matriz de barramento (Kimball).",
+    "certa": "A matriz de barramento de Kimball padroniza e compartilha dimensões conformadas entre data marts, permitindo análises integradas.",
+    "alternativas": {
+      "A": "Data mart híbrido mistura fontes; não padroniza dimensões entre marts.",
+      "B": "Data mart dependente nasce de um DW central (Inmon); não é a técnica de dimensões conformadas.",
+      "C": "Modelo normalizado é abordagem Inmon, não compartilhamento de dimensões.",
+      "D": "Repositório de metadados mestres não integra as dimensões dos marts."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-37": {
+    "regra": "Dimensão multivalorada (fato com vários valores da dimensão) = tabela ponte (bridge).",
+    "certa": "Uma fundação pode ter vários fundadores; a tabela ponte liga o fato a um grupo de fundadores, resolvendo a dimensão multivalorada.",
+    "alternativas": {
+      "B": "Fato sem fatos registra eventos sem medidas; não resolve multivaloração.",
+      "C": "Dimensão degenerada é atributo dimensional guardado na fato, sem tabela própria.",
+      "D": "Floco de neve normaliza a dimensão; não trata vários valores por fato.",
+      "E": "Role-playing é a mesma dimensão em papéis diferentes, ex.: datas."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-38": {
+    "regra": "Kimball, múltiplas moedas: na fato, valor na moeda da transação + valor convertido; dimensão moeda.",
+    "certa": "Kimball recomenda guardar na fato o valor na moeda original e o valor em moeda padrão, com dimensão indicando a moeda da transação.",
+    "alternativas": {
+      "B": "Minidimensão serve a atributos que mudam muito, não a valores monetários.",
+      "C": "Snowflake da moeda não dá o valor convertido para análise.",
+      "D": "Dimensão de auditoria registra dados do processo de carga, não moeda.",
+      "E": "Guardar só o valor convertido perde o valor original da transação."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-39": {
+    "regra": "Slice = fixa uma dimensão; dice = seleciona em duas ou mais dimensões, gerando subcubo.",
+    "certa": "Dice extrai um subcubo selecionando valores em duas ou mais dimensões.",
+    "alternativas": {
+      "A": "Slice fixa um valor em uma só dimensão.",
+      "C": "Pivot só reorienta os eixos.",
+      "D": "Roll up agrega para nível menos detalhado.",
+      "E": "Drill down detalha; não seleciona subcubo."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-41": {
+    "regra": "Dados brutos, de qualquer formato, guardados no original para processar depois = data lake.",
+    "certa": "O data lake armazena dados estruturados, semiestruturados e não estruturados no formato original, para seleção e processamento sob demanda.",
+    "alternativas": {
+      "A": "Stage area é área temporária do ETL, não repositório permanente.",
+      "C": "Data mining é técnica de análise, não armazenamento.",
+      "D": "Data warehouse guarda dados estruturados e já transformados.",
+      "E": "ODS guarda dados operacionais integrados, não dados brutos variados."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-44": {
+    "regra": "INNER JOIN traz só os pares que casam; linhas com FK nula ficam fora.",
+    "certa": "O INNER JOIN por ID_A traz Maite–Felipe e Lucca–Stella; Patricia tem ID_A nulo e Maria Clara não audita ninguém, então ficam de fora.",
+    "alternativas": {
+      "A": "Retorna só uma coluna e compara ID com nome; não gera o par.",
+      "B": "HAVING sem GROUP BY no lugar do WHERE não faz a junção corretamente.",
+      "D": "Mostra só o nome dos auditores, sem a coluna Auditado.",
+      "E": "UNION empilha todos os nomes numa coluna só."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-45": {
+    "regra": "LIKE: _ = um caractere, % = vários; trecho entre /* */ é comentário e não é avaliado.",
+    "certa": "'A_A%' casa com 'Ana Luca' (comparação sem diferenciar maiúsculas); 'R%' casa com 'Rosa Flor'; '%F' não casa com nada. As condições '%BEL' e '%T%' estão comentadas.",
+    "alternativas": {
+      "B": "Lara Bel só casaria com '%BEL', que está comentado; e falta Ana Luca.",
+      "C": "Tania e Lara dependem dos filtros comentados.",
+      "D": "Antonio não casa com 'A_A%' (3ª letra 't') e Tania depende do filtro comentado.",
+      "E": "Inclui nomes que só casariam com os filtros comentados."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-59": {
+    "regra": "ETL = extrair das fontes, transformar/padronizar e carregar no DW. Análise e visualização vêm depois.",
+    "certa": "O objetivo do ETL é extrair dados de várias fontes, padronizá-los e torná-los consistentes, e carregá-los no data warehouse.",
+    "alternativas": {
+      "A": "Dashboards são da camada de apresentação/BI.",
+      "B": "Análise estatística e preditiva é mineração/analytics.",
+      "C": "Treinar modelos é tarefa de machine learning.",
+      "E": "Controle de acesso é segurança do DW, não do ETL."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-60": {
+    "regra": "SAD apoia decisões estruturadas, semiestruturadas e não estruturadas.",
+    "certa": "SADs são flexíveis e apoiam decisões de todos os tipos, dos problemas bem definidos aos que dependem de julgamento.",
+    "alternativas": {
+      "A": "SAD não se limita a problemas estruturados.",
+      "B": "SAD não serve apenas a problemas não estruturados.",
+      "C": "Restringe a eficácia aos semiestruturados, e o enunciado pede a amplitude total.",
+      "E": "SAD não é limitado a uma área funcional."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-61": {
+    "regra": "Assinale a NÃO recomendada. Coletar tudo sem critério, incluindo dados ruins, prejudica o BI.",
+    "certa": "C é má prática: juntar todas as fontes, mesmo inconsistentes ou irrelevantes, só para ter volume compromete a qualidade.",
+    "alternativas": {
+      "A": "Recomendada: entrevistar usuários levanta requisitos reais.",
+      "B": "Recomendada: analisar documentos e sistemas identifica fontes.",
+      "D": "Recomendada: avaliar qualidade garante dados confiáveis.",
+      "E": "Recomendada: documentar fontes apoia governança e auditoria."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-65": {
+    "regra": "Relacional → OLTP (transações); multidimensional → OLAP (análise por dimensões e métricas).",
+    "certa": "A abordagem multidimensional organiza dados em dimensões e medidas, facilitando análise de grandes volumes.",
+    "alternativas": {
+      "A": "Para OLTP, o relacional é que é mais eficiente.",
+      "B": "Inverte: o relacional é usado em OLTP e o multidimensional em OLAP.",
+      "D": "Cubos pertencem à abordagem multidimensional.",
+      "E": "A abordagem multidimensional é feita justamente para agregações (somas, médias)."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-66": {
+    "regra": "NoSQL: modelos variados, BASE em vez de ACID estrito, foco em disponibilidade e escala horizontal.",
+    "certa": "Bancos NoSQL foram projetados para escalar horizontalmente e manter alta disponibilidade.",
+    "alternativas": {
+      "A": "NoSQL costuma seguir BASE (consistência eventual), não ACID estrito.",
+      "B": "NoSQL justamente não usa o modelo relacional.",
+      "D": "Grafo é apenas um dos tipos; há chave-valor, documento, colunar.",
+      "E": "ERPs e CRMs exigem transações ACID, típicas do relacional."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-67": {
+    "regra": "Assinale a INCORRETA. ELT brilha com GRANDES volumes, transformando dentro do destino.",
+    "certa": "D é incorreta: o ELT é vantajoso com grande volume e processa dentro do sistema de destino, não fora dele.",
+    "alternativas": {
+      "A": "Correta: no ETL a transformação ocorre antes da carga.",
+      "B": "Correta: DW tradicional usa ETL.",
+      "C": "Correta: ELT usa o poder de processamento do destino.",
+      "E": "Correta: com destino potente, o ELT tende a ser mais rápido."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-43": {
+    "regra": "SELECT colunas = projeção (π); WHERE = seleção (σ). Lê-se: π colunas (σ condição (tabela)).",
+    "certa": "A condição do WHERE vira σ autor='Maria' ∧ situacao='Ativo' sobre Processos, e a lista do SELECT vira π processo_id aplicada por fora.",
+    "alternativas": {
+      "A": "Projeta autor e situacao (deveria ser processo_id) e usa σ com condição sem sentido.",
+      "C": "Troca σ e π: seleção é a condição e projeção é a coluna.",
+      "D": "Usa ∩ (interseção de conjuntos) como E lógico e não projeta processo_id.",
+      "E": "Usa ∪ como OU e junção indevida; não corresponde à consulta."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-44": {
+    "regra": "Cuidado: seleção (σ) da álgebra = WHERE; a cláusula SELECT do SQL corresponde à projeção (π).",
+    "certa": "A seleção filtra tuplas por uma condição, papel da cláusula WHERE.",
+    "alternativas": {
+      "B": "A cláusula SELECT escolhe colunas: corresponde à projeção.",
+      "C": "EXISTS é operador de subconsulta, não a seleção.",
+      "D": "LIMIT restringe a quantidade de linhas; não existe na álgebra clássica.",
+      "E": "HAVING filtra grupos após agregação, não tuplas da relação base."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-45": {
+    "regra": "Relação = tabela (MySQL) = coleção (MongoDB); tupla = linha = documento; atributo = coluna = campo.",
+    "certa": "A relação da álgebra relacional equivale à table no MySQL e à collection no MongoDB.",
+    "alternativas": {
+      "A": "Column/field correspondem a atributo, não a relação.",
+      "B": "Row/document correspondem a tupla.",
+      "D": "Tupla e atributo são partes da relação, não a relação.",
+      "E": "Chave estrangeira e hierarquia não equivalem a relação."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-47": {
+    "regra": "Use só as ferramentas disponíveis no enunciado: ETL (Pentaho) → data mart relacional (PostgreSQL) → dashboard (MicroStrategy).",
+    "certa": "Pentaho faz o ETL do MongoProc para o data mart no PostgreSQL (fato e dimensões), e o MicroStrategy exibe o dashboard: todas ferramentas disponíveis.",
+    "alternativas": {
+      "A": "Tableau não está entre as ferramentas disponíveis e minerar não alimenta as tabelas pedidas.",
+      "B": "Flyway é ferramenta de migração de esquema, não de visualização.",
+      "C": "Metadados não transformam os dados nem alimentam fato e dimensões.",
+      "D": "GraphDB não está disponível e não é banco para data mart."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-48": {
+    "regra": "MongoDB: tamanho exato de array = $size; campo aninhado com notação de ponto entre aspas.",
+    "certa": "find({\"partes.reu\": {$size: 2}}) retorna documentos cujo array partes.reu tem exatamente dois elementos.",
+    "alternativas": {
+      "A": "Sintaxe inexistente no MongoDB.",
+      "B": "count com vírgula no lugar de dois-pontos é inválido, e não filtra pelo tamanho.",
+      "C": "dataSize devolve tamanho em bytes da coleção; sintaxe inválida.",
+      "E": "Compara reu com a string \"2\" e apenas conta; não lista os processos."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-49": {
+    "regra": "Remover a tabela inteira (estrutura + dados) = DROP TABLE. DELETE/TRUNCATE só apagam linhas.",
+    "certa": "DROP TABLE remove a tabela do banco, com sua estrutura e dados.",
+    "alternativas": {
+      "B": "ALTER modifica a estrutura, não remove a tabela.",
+      "C": "DELETE apaga linhas; a tabela continua.",
+      "D": "UPDATE altera valores de linhas.",
+      "E": "TRUNCATE esvazia a tabela, mas mantém a estrutura."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-53": {
+    "regra": "Fato aditivo pode ser somado em todas as dimensões (setor, dia, período).",
+    "certa": "A banca considerou a quantidade de pessoal alocado por dia como medida aditiva, somável por setor e ao longo do período. Ressalva: contagem de pessoal costuma ser tratada como semiaditiva no tempo.",
+    "alternativas": {
+      "B": "Fato derivado é calculado a partir de outros fatos; aqui é contagem direta.",
+      "C": "Fato ausente (factless) não tem medida, e aqui há quantidade.",
+      "D": "A banca não considerou a medida semiaditiva no tempo.",
+      "E": "Conformado se aplica a fatos padronizados entre marts, não ao tipo de agregação."
+    },
+    "confianca": "media"
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-54": {
+    "regra": "Número de documento/transação (ex.: nº do processo) guardado na fato sem tabela própria = dimensão degenerada.",
+    "certa": "num_processo não é métrica nem tem atributos próprios; fica na tabela fato como dimensão degenerada, permitindo voltar ao sistema de origem.",
+    "alternativas": {
+      "A": "Não é fato, é atributo identificador.",
+      "B": "Tabela ponte resolve dimensões multivaloradas.",
+      "C": "Drill across é operação OLAP entre fatos, não técnica de modelagem.",
+      "E": "Data mart dependente é tipo de arquitetura, não modelagem de atributo."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-56": {
+    "regra": "VIEW = tabela virtual definida por uma consulta, usada como se fosse tabela.",
+    "certa": "Uma VIEW guarda a consulta e permite acessá-la repetidamente como uma tabela virtual.",
+    "alternativas": {
+      "B": "TRIGGER é procedimento disparado por evento.",
+      "C": "DOMAIN define tipo com restrições para colunas.",
+      "D": "SEQUENCE gera números sequenciais.",
+      "E": "FUNCTION retorna valor/conjunto, mas não é a tabela virtual pedida."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-59": {
+    "regra": "PostgreSQL: alterar estrutura (ALTER TABLE) exige ser dono; controle total = ALTER TABLE ... OWNER TO.",
+    "certa": "Só o dono pode alterar a estrutura da tabela. Transferir a posse com ALTER TABLE processo OWNER TO dadosadm dá controle total.",
+    "alternativas": {
+      "A": "Dá acesso a dados, mas não permite alterar estrutura (ALTER TABLE).",
+      "B": "REVOKE retira privilégios.",
+      "C": "ALTER DEFAULT PRIVILEGES vale para objetos futuros, e a sintaxe 'ON processo' é inválida.",
+      "D": "SET TRANSACTION READ WRITE define o modo da transação, não privilégios."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-60": {
+    "regra": "PostgreSQL: ILIKE compara sem diferenciar maiúsculas/minúsculas; '=' e LIKE diferenciam.",
+    "certa": "O valor gravado é 'Trabalhista' (T maiúsculo). descricao ILIKE 'trabalhista' ignora a caixa e encontra o registro.",
+    "alternativas": {
+      "A": "'=' diferencia maiúsculas; 'Trabalhista' ≠ 'trabalhista'.",
+      "C": "Com != os curingas não valem; retorna todas as linhas.",
+      "D": "Sintaxe inválida: IN espera lista, não padrão LIKE.",
+      "E": "POSITION retorna número, não booleano; o WHERE dá erro no PostgreSQL."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-61": {
+    "regra": "Rede de relacionamentos entre entidades = banco de grafos (nós e arestas).",
+    "certa": "Uma rede social de pessoas e suas relações é modelada naturalmente como grafo: pessoas como nós e relações como arestas.",
+    "alternativas": {
+      "A": "Banco colunar serve a análise de grandes volumes por coluna, não a relações.",
+      "B": "Chave-valor não representa relacionamentos.",
+      "C": "Documentos guardam registros aninhados, não redes de relações.",
+      "E": "'Matricial com dimensões hierárquicas' não é tipo NoSQL usual."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-62": {
+    "regra": "Savepoint com nome repetido: o novo esconde o antigo; RELEASE libera o mais recente e o antigo volta a valer.",
+    "certa": "1º ROLLBACK volta ao 2º savepoint e desfaz o registro 3. RELEASE libera esse savepoint, e o nome passa a indicar o 1º. 2º ROLLBACK volta ao 1º e desfaz o registro 2. Fica só o 1.",
+    "alternativas": {
+      "B": "O registro 1 foi inserido antes de qualquer savepoint e nunca é desfeito.",
+      "C": "O registro 3 é desfeito no primeiro ROLLBACK TO.",
+      "D": "O registro 2 é desfeito no segundo ROLLBACK TO, que volta ao primeiro savepoint.",
+      "E": "Os registros 2 e 3 são desfeitos; o 1 permanece."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-41": {
+    "regra": "PostgreSQL: CREATE SCHEMA ... AUTHORIZATION; privilégio para tabelas futuras = ALTER DEFAULT PRIVILEGES; apagar com condição = DELETE.",
+    "certa": "Cria o esquema com dono dadosadm e, via ALTER DEFAULT PRIVILEGES, dá DELETE a ad1 nas tabelas que dadosadm criar; DELETE aceita WHERE.",
+    "alternativas": {
+      "A": "'CREATE PRIVILEGES' não existe, e TRUNCATE apaga tudo sem condição.",
+      "B": "SET SCHEMA não cria esquema e USAGE não permite apagar linhas.",
+      "C": "'INSERT SCHEMA' não existe e UPDATE não apaga registros.",
+      "E": "'BEGIN SCHEMA' e 'SET PRIVILEGES' não existem, e REVOKE retira privilégio."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-42": {
+    "regra": "Baixa cardinalidade (poucos valores distintos, ex.: UF) em DW = índice bitmap.",
+    "certa": "O índice bitmap guarda um mapa de bits por valor distinto; é compacto e rápido para colunas com poucos valores, como UF.",
+    "alternativas": {
+      "A": "Hash serve a igualdade exata em alta cardinalidade.",
+      "C": "Caching não é tipo de índice.",
+      "D": "Clustered ordena fisicamente; não é o indicado para baixa cardinalidade.",
+      "E": "Non-clustered (árvore B) é ruim para poucos valores distintos."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-43": {
+    "regra": "Chave artificial no DW, independente das chaves de origem = chave surrogada (gerada pelo ETL).",
+    "certa": "Para evitar conflito entre chaves naturais de várias fontes, o ETL gera chaves surrogadas, inteiros sequenciais sem significado de negócio.",
+    "alternativas": {
+      "A": "Controle de versões não gera chaves de dimensão.",
+      "B": "Barramento integra data marts, não cria chaves.",
+      "C": "SCD trata mudanças de atributos; usa surrogate, mas não é a técnica pedida.",
+      "D": "Gerenciador de hierarquias organiza níveis, não chaves."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-45": {
+    "regra": "MongoDB: junção entre coleções = $lookup no aggregate.",
+    "certa": "O $lookup junta documentos de outra coleção (Endereco) por um campo, gerando o array detalhes_endereco.",
+    "alternativas": {
+      "A": "$skip pula documentos.",
+      "B": "$sort ordena.",
+      "C": "$match filtra documentos.",
+      "D": "$group agrupa e agrega."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-46": {
+    "regra": "Busca por palavras ($text) no MongoDB exige índice do tipo 'text'.",
+    "certa": "$text com $search só funciona com índice de texto; createIndex({\"descricao\":\"text\"}) o cria.",
+    "alternativas": {
+      "A": "\"2\" não é tipo de índice válido.",
+      "B": "\"2d\" é índice geoespacial plano.",
+      "D": "\"hashed\" serve a igualdade/sharding, não busca textual.",
+      "E": "2dsphere é geoespacial, e unique impediria descrições repetidas."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-53": {
+    "regra": "Banco estatístico: impedir inferir dados individuais com ruído nos resultados e particionamento.",
+    "certa": "Para liberar só estatísticas sem revelar indivíduos, introduz-se ruído nos resultados e particiona-se o banco, dificultando inferências.",
+    "alternativas": {
+      "A": "Bind e escape previnem SQL injection, não inferência estatística.",
+      "B": "Bloquear funções de agregação impede o próprio uso estatístico.",
+      "C": "Criptografar dados não impede inferência por consultas agregadas.",
+      "E": "Classe de segurança por programa é controle obrigatório de acesso, não proteção estatística."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-61": {
+    "regra": "Fragmentação horizontal = subconjunto de LINHAS; vertical = subconjunto de COLUNAS; replicação = cópias.",
+    "certa": "Na fragmentação horizontal, uma tabela é dividida em subconjuntos de linhas distribuídos pelos nós da rede.",
+    "alternativas": {
+      "A": "Copiar os mesmos dados em vários nós é replicação.",
+      "C": "Emitir comando independente do local é transparência de localização.",
+      "D": "Distribuir transação entre nós é transação distribuída.",
+      "E": "Subconjunto de colunas é fragmentação vertical."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-62": {
+    "regra": "Atualização adiada (grava no banco só após commit) = NO-UNDO/REDO.",
+    "certa": "Como as atualizações só iam ao banco após a confirmação, nada precisa ser desfeito; na falha, refazem-se pelo log as transações confirmadas: NO-UNDO/REDO.",
+    "alternativas": {
+      "B": "UNDO/REDO é da atualização imediata, que grava antes do commit.",
+      "C": "UNDO/NO-REDO exige gravar tudo antes do commit.",
+      "D": "Write-ahead logging é regra de gravação do log, não o algoritmo descrito.",
+      "E": "Steal/no-force é política de buffer que exige UNDO e REDO."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-73": {
+    "regra": "Heurística: reordenar folhas para executar primeiro as SELEÇÕES mais restritivas, não projeções.",
+    "certa": "O erro está em C: a etapa correta posiciona primeiro as relações com as operações de seleção mais restritivas, não de projeção.",
+    "alternativas": {
+      "A": "Etapa correta: desmembrar seleções conjuntivas em cascata.",
+      "B": "Etapa correta: empurrar seleções para baixo na árvore.",
+      "D": "Etapa correta: produto cartesiano seguido de seleção vira junção.",
+      "E": "Etapa correta: empurrar projeções para baixo."
+    }
+  },
+  "fgv-alema-2023-analista-suporte-rede-57": {
+    "regra": "LEFT JOIN mantém todas as linhas da esquerda; só multiplica se houver mais de um casamento.",
+    "certa": "TB_STUDENT_A tem 5 linhas; Maria e João casam com uma linha cada em B, e as outras três vêm com nulos. Total: 5.",
+    "alternativas": {
+      "A": "2 seria só os casamentos (INNER JOIN).",
+      "B": "O LEFT JOIN mantém as 5 linhas da tabela A.",
+      "C": "Nenhuma linha de A é perdida.",
+      "E": "Não há casamento duplo; seriam 6 só se algum nome repetisse em B."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-59": {
+    "regra": "Elmasri: DW empresarial = projeto imenso; DW virtual = visões materializadas dos bancos operacionais; data mart = departamental.",
+    "certa": "Só II: data mart tem foco específico num setor da organização. I e III trocam as definições de DW empresarial e virtual.",
+    "alternativas": {
+      "A": "I descreve DW virtual, não empresarial.",
+      "C": "III descreve DW empresarial, não data mart virtual.",
+      "D": "I é falsa.",
+      "E": "III é falsa."
+    }
+  },
+  "fgv-alema-2023-analista-sistemas-60": {
+    "regra": "Roll-up = agrega (menos detalhe); drill-down = detalha (mais detalhe). Cuidado com inversões.",
+    "certa": "I e II invertem os conceitos: roll-up generaliza e drill-down revela detalhes. III é verdadeira: slice-and-dice faz projeções nas dimensões.",
+    "alternativas": {
+      "A": "I e II estão invertidas.",
+      "B": "I e II estão invertidas e III é verdadeira.",
+      "D": "II descreve roll-up, não drill-down.",
+      "E": "III é verdadeira."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-31": {
+    "regra": "Oracle: tablespace (lógico) ↔ datafiles (físico); SYSTEM é criada automaticamente; não existe tablespace LOG.",
+    "certa": "I e II corretas. III é falsa: redo logs são arquivos próprios (redo log files), não uma tablespace chamada LOG.",
+    "alternativas": {
+      "A": "Incompleta: II também é correta.",
+      "B": "Incompleta: I também é correta.",
+      "D": "III é falsa.",
+      "E": "III é falsa."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-33": {
+    "regra": "Árvore balanceada = todas as folhas à mesma distância da raiz.",
+    "certa": "Uma árvore B é balanceada quando todas as folhas estão no mesmo nível, ou seja, o caminho de cada folha até a raiz tem o mesmo comprimento.",
+    "alternativas": {
+      "A": "Busca logarítmica é consequência do balanceamento, não sua definição.",
+      "B": "Chaves ordenadas valem para qualquer árvore de busca, balanceada ou não.",
+      "C": "Busca por intervalo é recurso, não definição de balanceamento.",
+      "D": "O número de ponteiros varia entre o mínimo e o máximo permitidos."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-36": {
+    "regra": "SQL Server: permissões = GRANT, DENY, REVOKE. Não existem ALLOW nem PERMIT.",
+    "certa": "GRANT concede, DENY nega explicitamente (prevalece) e REVOKE remove uma concessão ou negação.",
+    "alternativas": {
+      "A": "Allow e Remove não existem; Create é DDL.",
+      "B": "Allow não é comando do SQL Server.",
+      "C": "Create e Drop são DDL e Permit não existe.",
+      "E": "Drop é DDL e Permit não existe."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-38": {
+    "regra": "Autoincremento: MySQL AUTO_INCREMENT = SQL Server IDENTITY(início, passo).",
+    "certa": "No SQL Server, IDENTITY(1,1) gera valores automáticos sequenciais, como o AUTO_INCREMENT do MySQL.",
+    "alternativas": {
+      "A": "AUTO_NUMBER não existe no SQL Server (AutoNumber é do Access).",
+      "B": "COUNTER é do Access, não do SQL Server.",
+      "D": "INCREMENT não é cláusula de coluna no SQL Server.",
+      "E": "TIMESTAMP (rowversion) é versão binária da linha, não contador."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-39": {
+    "regra": "Gerar 1..1000 com tabela 1..10: produto cartesiano de três cópias, cada uma como dígito (n−1), e somar 1.",
+    "certa": "(n1−1)*100 + (n2−1)*10 + (n3−1) vai de 0 a 999 sem repetição; somando 1, de 1 a 1000. O ORDER BY 1 ordena.",
+    "alternativas": {
+      "B": "Sem o +1, gera 0 a 999.",
+      "C": "Sem subtrair 1, gera valores de 111 em diante, com repetições.",
+      "D": "Usa só n1, gerando 10 linhas.",
+      "E": "Gera de 111 a 1110, com repetições e sem cobrir 1..1000."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-40": {
+    "regra": "Monte as linhas na ordem do ORDER BY e conte; aplique o WHERE a cada par.",
+    "certa": "n2 = 10 − n1, ordenado por n1: (1,9)=19, (2,8)=28, (3,7)=37, (4,6)=46. A quarta linha é 46.",
+    "alternativas": {
+      "A": "45 não surge: n1=4 exige n2=6, dando 46.",
+      "C": "54 não ocorre; n1=5 dá n2=5, que é 55 e é a quinta linha.",
+      "D": "55 é a quinta linha (n1=5).",
+      "E": "64 é a sexta linha (n1=6)."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-41": {
+    "regra": "EXISTS correlacionado: teste cada linha; aqui, quais números de 1 a 10 são a² + b³ com a, b em 1..10.",
+    "certa": "b=1: a²+1 dá 2, 5, 10. b=2: a²+8 dá 9. b≥3 passa de 10. Números: 2, 5, 9, 10 — quatro linhas.",
+    "alternativas": {
+      "A": "Há valores que satisfazem a soma, ex.: 2 = 1 + 1.",
+      "B": "Além de 2 e 5, também há 9 e 10.",
+      "C": "São quatro: 2, 5, 9 e 10.",
+      "E": "Nem todos os números de 1 a 10 são a² + b³; 1, 3, 4, 6, 7, 8 não são."
+    }
+  },
+  "fgv-mpgo-2022-analista-informatica-42": {
+    "regra": "Para BCNF, todo determinante vira chave: cada regra de negócio de unicidade gera um UNIQUE.",
+    "certa": "Cada par mandante×visitante ocorre uma vez: (mandante, visitante). Um time não joga duas vezes no mesmo dia: (mandante, data) e (visitante, data). As três determinam o jogo.",
+    "alternativas": {
+      "A": "Faltam (mandante, data) e (visitante, data), que também determinam o jogo.",
+      "B": "Falta (mandante, visitante), pois cada confronto com mando ocorre uma vez.",
+      "C": "Incluir gols torna as chaves não mínimas e não garante a regra de data.",
+      "D": "(visitante, mandante) é o mesmo conjunto de colunas; faltam as restrições com data."
+    }
+  }
+}

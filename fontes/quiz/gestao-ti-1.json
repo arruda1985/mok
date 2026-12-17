@@ -1,0 +1,240 @@
+{
+  "bcb2024-ti-117": [
+    {"p": "No Scrum, quem decide como transformar itens do backlog em incremento?", "o": ["Os Developers", "O Product Owner", "O Scrum Master"], "porque": "PO diz o quê e o porquê; Developers decidem o como."}
+  ],
+  "bcb2024-ti-119": [
+    {"p": "No DAMA-DMBOK, o planejamento da governança de dados inclui qual objetivo?", "o": ["Criar e manter a estratégia de dados", "Escolher o SGBD da empresa", "Desenvolver os sistemas transacionais"], "porque": "Entender as necessidades estratégicas de dados e manter a estratégia de dados."}
+  ],
+  "bcb2024-ti-120": [
+    {"p": "No ITIL 4, a prática de gerenciamento de riscos se aplica a quais outras práticas?", "o": ["A todas, inclusive nível de serviço", "Apenas à segurança da informação", "Apenas à gestão de projetos"], "porque": "Prática geral: no nível de serviço, identifica e relata riscos às metas acordadas."}
+  ],
+  "fgv-tcego-2024-analista-ti-61": [
+    {"p": "Qual framework trata da governança de riscos de TI?", "o": ["COBIT", "ITIL", "PMBOK"], "porque": "COBIT = governança de TI; ITIL = riscos em serviços; PMBOK = projetos em geral."}
+  ],
+  "fgv-tcego-2024-analista-ti-62": [
+    {"p": "Qual a etapa crítica antes de terceirizar serviços de TI?", "o": ["Analisar necessidades e impactos da terceirização", "Demitir a equipe interna", "Automatizar todos os processos"], "porque": "Primeiro entender a necessidade do negócio e o impacto no ambiente e nas pessoas."}
+  ],
+  "fgv-tcego-2024-analista-ti-63": [
+    {"p": "Que integração de frameworks apoia o alinhamento estratégico TI-negócio no PETI?", "o": ["COBIT e ITIL", "ITIL e Scrum", "PMBOK e Kanban"], "porque": "COBIT dá a governança, ITIL os serviços; juntos sustentam objetivos de negócio e TI."}
+  ],
+  "fgv-tcego-2024-analista-ti-64": [
+    {"p": "Qual arranjo respeita a segregação de funções?", "o": ["Equipes distintas para incidentes e problemas", "Mesma pessoa desenvolve e audita o código", "Mesmo gestor aprova e controla custos"], "porque": "Separar papéis conflitantes: dev x operação, dev x auditoria, aprovação x controle."}
+  ],
+  "fgv-tcego-2024-analista-ti-65": [
+    {"p": "Qual o objetivo central da segregação de funções?", "o": ["Evitar conflito de interesses e fraudes", "Centralizar decisões", "Reduzir a supervisão"], "porque": "Ninguém controla todo o ciclo: quem define, executa e controla são pessoas diferentes."}
+  ],
+  "fgv-tcego-2024-analista-ti-66": [
+    {"p": "Qual o foco do ITIL 4?", "o": ["Gestão de serviços de TI", "Governança corporativa", "Gestão de projetos"], "porque": "COBIT 2019 = governança de I&T; ITIL 4 = serviços; PMBOK = projetos."}
+  ],
+  "fgv-tcego-2024-analista-ti-91": [
+    {"p": "Dados abertos linkados a outros dados (linked data) recebem quantas estrelas?", "o": ["5 estrelas", "4 estrelas", "3 estrelas"], "porque": "3 = estruturado não proprietário; 4 = RDF/URI; 5 = linkado."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-26": [
+    {"p": "Qual princípio da ISO/IEC 38500 diz que todos entendem e aceitam seus papéis na oferta e demanda de TI?", "o": ["Responsabilidade", "Estratégia", "Aquisição", "Comportamento humano"], "porque": "Responsabilidade = papéis aceitos; Estratégia considera capacidades atuais e futuras."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-27": [
+    {"p": "Na cadeia de valor do ITIL 4, qual atividade gera relatórios de desempenho para clientes?", "o": ["Engajar", "Desenho e transição", "Obter/construir"], "porque": "Engajar cuida do relacionamento com stakeholders."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-28": [
+    {"p": "Qual é um princípio do sistema de governança do COBIT 2019?", "o": ["Distinguir governança de gestão", "Cobrir apenas as funções de TI", "Ser estático diante de mudanças"], "porque": "Princípios: valor, holístico, dinâmico, governança ≠ gestão, adaptado, ponta a ponta."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-29": [
+    {"p": "Na ISO/IEC 38500, a governança pode delegar a responsabilização pelo uso da TI?", "o": ["Não, a responsabilização permanece com ela", "Sim, à área de TI", "Sim, aos fornecedores"], "porque": "Delega-se a execução, não a responsabilização."},
+    {"p": "Na tarefa Avaliar da ISO/IEC 38500, o que a governança deve considerar?", "o": ["Pressões externas e internas", "Somente a opinião dos investidores", "Somente fornecedores internos"], "porque": "Avaliar uso atual e futuro da TI diante das pressões sobre a organização."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-30": [
+    {"p": "Papéis, autoridade, cultura e comunicação pertencem a qual dimensão do ITIL 4?", "o": ["Organizações e pessoas", "Fluxos de valor e processos", "Parceiros e fornecedores"], "porque": "As quatro dimensões não incluem 'social e ambiental', que é fator externo."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-31": [
+    {"p": "No COBIT 2019, em que nível de capacidade padrões corporativos orientam toda a empresa?", "o": ["Nível 3 (definido)", "Nível 2", "Nível 4"], "porque": "1 informal; 2 planejamento básico; 3 padrões corporativos; 4 quantitativo; 5 otimização."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-32": [
+    {"p": "No PMBOK 7, como se chama adaptar deliberadamente abordagem, governança e processos ao projeto?", "o": ["Tailoring", "Stewardship", "Acordo de trabalho da equipe"], "porque": "Tailoring = adaptação ao contexto; stewardship = administração diligente."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-33": [
+    {"p": "Empatia e escuta ativa pertencem a qual aspecto da inteligência emocional?", "o": ["Consciência social", "Autogerenciamento", "Autoconsciência"], "porque": "Autoconsciência = próprias emoções; autogerenciamento = controlá-las; consciência social = emoções dos outros."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-34": [
+    {"p": "O que um gráfico burndown mostra?", "o": ["Trabalho restante ao longo do tempo", "Itens já concluídos acumulados", "Lista de impedimentos"], "porque": "Burndown desce com o trabalho que falta; burnup sobe com o concluído."}
+  ],
+  "fgv-stn-2024-auditor-ti-transformacao-digital-35": [
+    {"p": "O formato \"Como [quem], quero [o quê], para [por quê]\" descreve um(a):", "o": ["User story", "Use case", "Timebox"], "porque": "User story expressa o requisito pela perspectiva do usuário."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-21": [
+    {"p": "Qual parte da ISO/IEC 20000 traz os requisitos do sistema de gestão de serviços?", "o": ["Parte 1", "Parte 2", "Parte 3"], "porque": "20000-1 = requisitos; 20000-2 = orientação. Originou-se da BS 15000."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-22": [
+    {"p": "Organizações e pessoas, informação e tecnologia, parceiros e fornecedores, fluxos de valor e processos são:", "o": ["As quatro dimensões do ITIL 4", "Os princípios orientadores do ITIL 4", "As fases do ciclo de vida do ITIL v3"], "porque": "Princípios orientadores são sete; ciclo de vida é do ITIL v3."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-23": [
+    {"p": "Qual princípio do ITIL 4 manda avaliar e reaproveitar o que já existe?", "o": ["Comece onde você está", "Progrida iterativamente com feedback", "Pense e trabalhe holisticamente"], "porque": "Não se começa do zero: avalia-se a situação atual e aproveita-se o útil."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-24": [
+    {"p": "No SVS do ITIL 4, qual elemento central transforma demanda em valor?", "o": ["A cadeia de valor de serviço", "A governança", "Os princípios orientadores"], "porque": "Atividades interligadas da cadeia de valor convertem demanda em valor."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-25": [
+    {"p": "A prioridade de um incidente é definida por quê?", "o": ["Impacto e urgência", "Somente a severidade do impacto", "Ordem de chegada"], "porque": "Prioridade = impacto + urgência; categorização permite ver tendências."}
+  ],
+  "fgv-stn-2024-auditor-ti-operacao-infraestrutura-26": [
+    {"p": "Ao aplicar ITIL a um ambiente IaaS, qual prática deve ser ajustada à elasticidade?", "o": ["Gestão de capacidade e desempenho", "Nenhuma, a nuvem dispensa ITIL", "Gestão de incidentes deve ser extinta"], "porque": "Adaptam-se as práticas à nuvem; incidentes e problemas continuam relevantes."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-17": [
+    {"p": "No Scrum, quem prioriza o Product Backlog para maximizar valor?", "o": ["Product Owner", "Scrum Master", "Developers"], "porque": "PO ordena o backlog; Scrum Master cuida da eficácia do time."}
+  ],
+  "fgv-sefmg-2023-auditor-ti-27": [
+    {"p": "No DAMA-DMBOK, qual função central exerce autoridade e controle sobre a gestão de dados?", "o": ["Governança de dados", "Arquitetura de dados", "Segurança de dados"], "porque": "Governança fica no centro da roda DAMA e orienta as demais funções."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-71": [
+    {"p": "No COBIT 2019, o domínio EDM corresponde a governança ou gestão?", "o": ["Governança", "Gestão", "Auditoria externa"], "porque": "EDM = governança; APO, BAI, DSS e MEA = gestão."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-79": [
+    {"p": "Como se calcula o CPI em gerenciamento de valor agregado?", "o": ["VA / CR", "VA / VP", "CR / VA"], "porque": "CPI = VA/CR; SPI = VA/VP; abaixo de 1 é ruim."},
+    {"p": "SPI menor que 1 indica que o projeto está:", "o": ["Atrasado", "Adiantado", "Abaixo do orçamento"], "porque": "SPI = VA/VP: agregou menos que o planejado até a data."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-81": [
+    {"p": "Pela regra dos 100% da EAP, o nível pai equivale a quê?", "o": ["Soma exata do trabalho dos filhos", "Mais que a soma, incluindo reservas", "Apenas às atividades do cronograma"], "porque": "Nem mais nem menos: se os filhos somam menos, a EAP está incompleta."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-83": [
+    {"p": "Um diretor pede nova funcionalidade no meio da sprint. O que o Scrum Master deve fazer?", "o": ["Orientá-lo a falar com o Product Owner", "Incluí-la direto no Sprint Backlog", "Cancelar a sprint"], "porque": "Nova demanda vai ao Product Backlog via PO, protegendo a meta da sprint."},
+    {"p": "No Scrum, quem pode cancelar uma sprint?", "o": ["Apenas o Product Owner", "O Scrum Master", "Qualquer stakeholder"], "porque": "Só o PO, e quando a meta da sprint se torna obsoleta."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-85": [
+    {"p": "Qual prática ITIL identifica causas raiz e gerencia soluções de contorno e erros conhecidos?", "o": ["Gerenciamento de problemas", "Gerenciamento de incidentes", "Habilitação de mudanças"], "porque": "Incidente = restaurar rápido; problema = causa raiz."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-87": [
+    {"p": "No ITIL 4, como se chama o conjunto de componentes e atividades que juntos criam valor?", "o": ["Sistema de Valor de Serviço (SVS)", "Ciclo de vida do serviço", "Acordo de nível de serviço"], "porque": "SVS é o modelo central do ITIL 4; ciclo de vida é do ITIL v3."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-94": [
+    {"p": "Marcar como pronto um item sem testes, contrariando a Definição de Pronto, gera o quê?", "o": ["Dívida técnica oculta e falso progresso", "Aumento real de velocidade", "Entrega contínua mais segura"], "porque": "Item fora da DoD não está Done; o custo aparece depois."}
+  ],
+  "fgv-tcesc-2026-auditor-ti-95": [
+    {"p": "O que caracteriza o caminho crítico de um projeto?", "o": ["Sequência mais longa, com folga zero", "Sequência mais curta", "Atividades de maior custo"], "porque": "Folga de uma atividade = diferença para o caminho mais longo."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-27": [
+    {"p": "Qual estrutura padroniza a governança de projetos e compartilha metodologias e ferramentas?", "o": ["Escritório de projetos (PMO)", "Comitê de controle de mudanças", "Área comercial"], "porque": "PMBOK: o PMO padroniza processos e facilita compartilhar recursos e técnicas."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-28": [
+    {"p": "Para que serve o Planning Poker?", "o": ["Estimar esforço colaborativamente", "Inspecionar o incremento", "Sincronizar o dia do time"], "porque": "Cartas para estimar story points; review inspeciona; daily sincroniza."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-31": [
+    {"p": "Cartões movidos entre colunas \"a fazer\", \"fazendo\" e \"feito\" caracterizam:", "o": ["Kanban", "Gráfico de Gantt", "Diagrama de Ishikawa"], "porque": "Kanban é gestão visual do fluxo de trabalho."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-32": [
+    {"p": "O que é o processo Criar a EAP?", "o": ["Decompor entregas em componentes gerenciáveis", "Definir hierarquia de responsáveis", "Coletar requisitos"], "porque": "Hierarquia de responsáveis é a OBS; requisitos vêm antes."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-35": [
+    {"p": "Quantos domínios de governança o COBIT 2019 possui?", "o": ["Um: EDM", "Dois: EDM e APO", "Quatro"], "porque": "Governança = EDM; gestão = APO, BAI, DSS e MEA."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-36": [
+    {"p": "Qual o objetivo da prática de gestão de ativos de TI no ITIL 4?", "o": ["Gerenciar o ciclo de vida dos ativos", "Restaurar serviços após incidentes", "Responder a eventos da infraestrutura"], "porque": "Planejar e gerir todo o ciclo de vida para maximizar valor e controlar custos e riscos."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-41": [
+    {"p": "Na MGP-SISP, em que fase a EAP é elaborada?", "o": ["Planejamento", "Iniciação", "Execução"], "porque": "Na iniciação sai o Termo de Abertura; a EAP vem no planejamento."}
+  ],
+  "fgv-sefazam-2022-analista-ti-manha-42": [
+    {"p": "No Guia de PDTIC do SISP, consolidar o inventário de necessidades é atividade de qual subprocesso?", "o": ["Diagnóstico", "Planejamento", "Preparação"], "porque": "Preparação = abrangência e período; Diagnóstico = necessidades; Planejamento = metas e ações."}
+  ],
+  "fgv-sjc-2024-analista-ti-45": [
+    {"p": "Quais modelos operacionais de governança de dados o DMBOK2 descreve?", "o": ["Centralizado, replicado e federado", "On premises e cloud", "Startup e avançado"], "porque": "Três modelos: centralizado, replicado e federado."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-22": [
+    {"p": "Estimar cada atividade detalhada e somar para obter o total é qual técnica?", "o": ["Estimativa bottom-up", "Estimativa análoga", "Estimativa paramétrica", "Estimativa de três pontos"], "porque": "Análoga usa projetos anteriores; paramétrica, relações estatísticas."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-24": [
+    {"p": "Após o plano aprovado surge mudança de requisito. O que fazer pelo PMBOK?", "o": ["Avaliar impacto e submeter ao comitê de mudanças", "Alterar o cronograma diretamente", "Atualizar o termo de abertura"], "porque": "Mudança na linha de base passa pelo Controle Integrado de Mudanças."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-26": [
+    {"p": "No COBIT 2019, o que permite adaptar o sistema de governança ao perfil de risco da organização?", "o": ["Fatores de design", "Níveis de maturidade", "Domínio MEA"], "porque": "Fatores de design personalizam a governança; risco não fica para o fim."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-27": [
+    {"p": "A cadeia de valor do ITIL 4 é uma estrutura fixa de processos?", "o": ["Não, atividades combinadas com flexibilidade", "Sim, sequência rígida", "Sim, igual ao ciclo de vida v3"], "porque": "Atividades se combinam em fluxos de valor conforme o cenário."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-29": [
+    {"p": "Identificar, avaliar e reduzir a chance de ocorrências negativas é qual área da governança de TI?", "o": ["Gestão de riscos", "Conformidade", "Entrega de valor"], "porque": "Conformidade = cumprir normas; entrega de valor = benefícios dos investimentos."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-30": [
+    {"p": "No COBIT, MEA (Monitorar, Avaliar e Analisar) é domínio de governança?", "o": ["Não, é de gestão", "Sim, junto com EDM", "Sim, é o único"], "porque": "Só EDM (Avaliar, Dirigir e Monitorar) é governança."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-31": [
+    {"p": "No alinhamento TI-negócio, um ambiente colaborativo entre as áreas reflete qual fator?", "o": ["Cultura organizacional", "Objetivos comuns", "Integração de processos"], "porque": "Cultura = colaboração; objetivos comuns = metas; integração = operação harmonizada."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-32": [
+    {"p": "Qual o objetivo principal do planejamento estratégico de TI?", "o": ["Alinhar a TI aos objetivos do negócio", "Reduzir custos de TI", "Adotar tecnologias de ponta"], "porque": "Redução de custo pode ser consequência; o foco é o alinhamento."}
+  ],
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-37": [
+    {"p": "Nova funcionalidade surge durante a sprint. Onde ela deve entrar?", "o": ["No Product Backlog, para próximas sprints", "No Sprint Backlog atual", "Na Sprint Review, encerrando a sprint"], "porque": "Preserva-se a meta da sprint; o PO prioriza a demanda."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-52": [
+    {"p": "Qual indicador mais usado para disponibilidade em um SLA?", "o": ["Percentual de tempo disponível (uptime)", "MTTR", "Throughput"], "porque": "MTBF = confiabilidade; MTTR = recuperação; throughput = vazão."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-61": [
+    {"p": "No Scrum, quem facilita eventos e remove impedimentos?", "o": ["Scrum Master", "Product Owner", "Developers"], "porque": "PO gerencia o backlog; Developers decidem a técnica; SM facilita."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-68": [
+    {"p": "Um SLA que cobre um único serviço (ex.: e-mail) para todos os clientes é:", "o": ["SLA baseado em serviço", "SLA baseado em cliente", "SLA multinível"], "porque": "Baseado no cliente = vários serviços de um cliente num documento."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-71": [
+    {"p": "O framework COBIT 2019 é baseado em modelo conceitual ou empírico?", "o": ["Conceitual", "Empírico", "Proprietário e fechado"], "porque": "Princípios do framework: modelo conceitual, aberto e flexível, alinhado a padrões."}
+  ],
+  "fgv-seplagniteroi-2024-appgg-ti-72": [
+    {"p": "O gerenciamento do escopo garante que o projeto inclua qual trabalho?", "o": ["Todo o necessário e somente ele", "O máximo possível de funcionalidades", "Apenas o mais barato"], "porque": "Nada falta e nada sobra: evita gold plating."}
+  ],
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-55": [
+    {"p": "No DMBOK2, em qual modelo de governança cada unidade de negócio adota o mesmo modelo e padrões?", "o": ["Replicado", "Centralizado", "Federado"], "porque": "Replicado: cada unidade replica o mesmo modelo localmente."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-43": [
+    {"p": "No Scrum, qual evento serve para o time refletir sobre como melhorar?", "o": ["Sprint Retrospective", "Sprint Review", "Daily Scrum"], "porque": "Review inspeciona o incremento; retrospectiva melhora o time."}
+  ],
+  "fgv-pbh-2023-apg-ciencia-computacao-48": [
+    {"p": "Qual prática ITIL 4 garante a combinação certa de programas, projetos, produtos e serviços?", "o": ["Gerenciamento de portfólio", "Gerenciamento de projetos", "Mudança organizacional"], "porque": "Portfólio executa a estratégia dentro das restrições de recursos."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-19": [
+    {"p": "Qual a duração máxima da Daily Scrum?", "o": ["15 minutos", "1 hora", "30 minutos"], "porque": "Daily 15 min; sprint até 1 mês; planning até 8 h para sprint de um mês."},
+    {"p": "No XP, que prática dissemina conhecimento e melhora a qualidade do código?", "o": ["Programação em pares com rodízio", "Desenvolvimento antes dos testes", "Documentação extensa"], "porque": "XP usa pares rotativos e testes primeiro (TDD)."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-61": [
+    {"p": "Atividades em sequência e orçamento disponível: qual técnica encurta o cronograma?", "o": ["Compressão (crashing)", "Paralelismo (fast tracking)", "Redução de escopo"], "porque": "Crashing adiciona recursos (mais custo); fast tracking paraleliza (mais risco)."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-62": [
+    {"p": "Uma parte interessada-chave está pouco comprometida. O que o gerente deve fazer primeiro?", "o": ["Agir para engajá-la e monitorá-la", "Pedir sua substituição imediata", "Cortar a comunicação com ela"], "porque": "Engajamento e análise contínua das partes interessadas reduzem atrasos."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-63": [
+    {"p": "O patrocinador pede mudança no projeto. Qual a postura correta do gerente?", "o": ["Acolher e avaliar riscos e impactos", "Recusar por estar fora da fase", "Implementar sem análise"], "porque": "Mudanças são normais; passam por análise de impacto e controle de mudanças."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-65": [
+    {"p": "No Guia de PDTIC do SISP, quem prioriza ações e direciona investimentos de TI?", "o": ["Comitê de TI", "Autoridade máxima do órgão", "Equipe de elaboração"], "porque": "Comitê prioriza; autoridade máxima apoia, aprova e publica o PDTIC."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-66": [
+    {"p": "Qual é ponto crítico para implantar governança de TIC?", "o": ["Comprometimento da alta direção", "Premiar a equipe de TI", "Definir receitas futuras"], "porque": "Apoio da alta direção, mudança cultural e capacitação são decisivos."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-68": [
+    {"p": "No ITIL 4, recomendações universais e duradouras, válidas em qualquer circunstância, são:", "o": ["Princípios orientadores", "Práticas", "Governança"], "porque": "Princípios orientam independentemente de metas, estratégia ou estrutura."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-69": [
+    {"p": "Atividades, fluxo de trabalho, controles e procedimentos compõem qual dimensão do ITIL 4?", "o": ["Fluxos de valor e processos", "Organizações e pessoas", "Informação e tecnologia"], "porque": "Essa dimensão define como as atividades se organizam para entregar valor."}
+  ],
+  "fgv-cvm-2024-analista-ti-sistemas-tarde-70": [
+    {"p": "Serviço já restabelecido, mas o incidente se repete. Qual prática busca solução definitiva?", "o": ["Gerenciamento de problemas", "Gerenciamento de incidentes", "Gerenciamento de requisições"], "porque": "Incidente recorrente + causa raiz = problema."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-61": [
+    {"p": "Um corte de 10% no orçamento do projeto é classificado como:", "o": ["Restrição", "Requisito", "Tendência"], "porque": "Limite imposto ao projeto (prazo, custo, recursos) é restrição."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-62": [
+    {"p": "A EAP mostra as interdependências entre atividades?", "o": ["Não, isso é o diagrama de rede", "Sim, é sua função principal", "Sim, como organograma"], "porque": "EAP decompõe hierarquicamente o escopo; sequência fica no diagrama de rede."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-63": [
+    {"p": "Se VA é menor que VP e menor que CR, o projeto está:", "o": ["Atrasado e acima do custo", "Adiantado e abaixo do custo", "No prazo e acima do custo"], "porque": "VA < VP = atraso; VA < CR = gasta mais do que agrega."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-64": [
+    {"p": "Requisitos claros e estáveis, baixa inovação e entrega única no final indicam qual abordagem?", "o": ["Preditiva", "Ágil", "Adaptativa"], "porque": "Ágil/adaptativa servem a requisitos incertos e entregas frequentes."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-65": [
+    {"p": "Quais os tipos de impacto dos fatores de design no COBIT 2019?", "o": ["Prioridade, variantes de componentes e áreas de foco", "Conformidade e auditoria", "Serviços de segurança gerenciados"], "porque": "Três impactos: prioridade dos objetivos, variantes de componentes e áreas de foco."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-68": [
+    {"p": "Qual atividade da cadeia de valor ITIL 4 garante qualidade, custo e tempo de mercado?", "o": ["Desenho e transição", "Obter/construir", "Entregar e suportar"], "porque": "Desenho e transição atende expectativas de qualidade, custo e time-to-market."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-69": [
+    {"p": "Qual o propósito da gestão do catálogo de serviços?", "o": ["Ser fonte única e consistente sobre os serviços", "Garantir continuidade em desastres", "Definir metas de nível de serviço"], "porque": "Catálogo = informação única sobre serviços e ofertas para o público certo."}
+  ]
+}

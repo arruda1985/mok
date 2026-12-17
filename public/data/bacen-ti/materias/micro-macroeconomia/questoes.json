@@ -1,0 +1,1956 @@
+{
+ "materia": "micro-macroeconomia",
+ "questoes": [
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-86",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 86,
+   "topicos": [
+    {
+     "id": "macro-contas-nacionais",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em uma economia aberta e com governo, avalie as afirmativas a seguir sobre identidades macroeconômicas e mensuração do produto e da renda nacional.\n\nI. Pela ótica da despesa, o produto interno bruto (PIB) pode ser expresso por PIB = C + I + G + (X − M).\n\nII. Se os impostos indiretos líquidos de subsídios forem positivos, então o PIB a preços de mercado (PIBpm) será maior que o PIB a custo de fatores (PIBcf).\n\nIII. Se a renda líquida enviada ao exterior (RLEE) for positiva, então o produto nacional bruto (PNB) será maior que o produto interno bruto.\n\nIV. Um bem produzido no ano corrente e vendido apenas no ano seguinte deve ser contabilizado no PIB do ano da venda.\n\nEstão corretas as afirmativas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III e IV, apenas."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-87",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 87,
+   "topicos": [
+    {
+     "id": "macro-modelo-keynesiano",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em uma economia fechada e sem governo, o consumo agregado é dado por C = 200 + 0,75Y e o investimento autônomo inicial é I = 100. Em seguida, ocorre uma queda do investimento autônomo para I = 60, mas a propensão marginal a consumir sobe para 0,80, mantendo-se inalterado o consumo autônomo.\n\nNesse caso, portanto, a renda de equilíbrio",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cai para 1.000, porque a queda do investimento sempre reduz a renda na mesma magnitude."
+    },
+    {
+     "letra": "B",
+     "texto": "permanece em 1.200, porque a alta da propensão marginal a consumir apenas compensa exatamente a queda do investimento."
+    },
+    {
+     "letra": "C",
+     "texto": "sobe para 1.300, porque o aumento da propensão marginal a consumir eleva o multiplicador e mais do que compensa a queda do investimento autônomo."
+    },
+    {
+     "letra": "D",
+     "texto": "sobe para 1.400, porque o aumento da propensão marginal a consumir eleva o multiplicador mais do que proporcionalmente à queda do investimento autônomo."
+    },
+    {
+     "letra": "E",
+     "texto": "cai para 1.100, porque o multiplicador keynesiano depende apenas do investimento."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-88",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 88,
+   "topicos": [
+    {
+     "id": "macro-inflacao-desemprego",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere as seguintes assertivas a respeito da Curva de Phillips e da abordagem pós-keynesiana da fragilidade financeira.\n\nI. Na versão aceleracionista da Curva de Phillips, sustentar o desemprego abaixo da taxa natural de forma permanente exige taxas de inflação sucessivamente maiores que as esperadas, isto é, aceleração inflacionária, à medida que as expectativas se ajustam, razão pela qual a Curva de Phillips é vertical no longo prazo.\n\nII. Um choque adverso de oferta desloca a Curva de Phillips para cima; se a autoridade econômica optar por acomodá-lo para preservar produto e emprego, tenderá a aceitar maior inflação corrente.\n\nIII. Na tradição pós-keynesiana associada a Minsky, a incerteza e as decisões de portfólio ligam moeda, investimento e demanda agregada, de modo que a estabilidade pode induzir maior fragilidade financeira.\n\nIV. Em uma crise financeira, queda de preços de ativos, insolvência de instituições financeiras, perda de confiança, aperto de crédito e recessão podem reforçar-se mutuamente, formando um círculo vicioso compatível com a ideia de fragilidade financeira endógena.\n\nEstão corretas as afirmativas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II, III e IV."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-89",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 89,
+   "topicos": [
+    {
+     "id": "macro-politica-fiscal",
+     "confianca": 0.9
+    },
+    {
+     "id": "macro-modelo-keynesiano",
+     "confianca": 0.6
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Sobre política fiscal, suas diferentes visões teóricas, seus objetivos, seus instrumentos e sua coordenação com a política monetária, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na tradição keynesiana, a política fiscal restringe-se a mudanças tributárias, não envolvendo gastos públicos, e seu objetivo central é apenas conter a inflação."
+    },
+    {
+     "letra": "B",
+     "texto": "Para os keynesianos, a política fiscal é anticíclica, opera via gastos e tributos e não sustenta o produto no longo prazo."
+    },
+    {
+     "letra": "C",
+     "texto": "Na teoria dos ciclos reais, a política fiscal é irrelevante, pois não afeta incentivos, preços relativos nem a oferta agregada."
+    },
+    {
+     "letra": "D",
+     "texto": "Sob câmbio fixo e perfeita mobilidade de capitais, a coordenação entre política fiscal e monetária exige esterilização monetária da expansão fiscal, tornando-a ineficaz sobre o produto."
+    },
+    {
+     "letra": "E",
+     "texto": "Em situação de armadilha da liquidez, a política fiscal perde eficácia, ao passo que a política monetária se torna plenamente eficaz para elevar o produto."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-90",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 90,
+   "topicos": [
+    {
+     "id": "macro-agregados-monetarios",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em uma pequena economia aberta, exportadores vendem divisas aos bancos comerciais, que creditam depósitos à vista em moeda doméstica; em seguida, o Banco Central adquire essas divisas dos bancos, expandindo a base monetária.\n\nPosteriormente, para esterilizar esse efeito, vende títulos públicos no mercado aberto. Adicionalmente, a elevação da taxa de juros induz os bancos a reduzir a razão reservas voluntárias/depósitos à vista, elevando o multiplicador monetário.\n\nÀ luz desses mecanismos, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A compra inicial de divisas destrói meios de pagamento, e a esterilização apenas aprofunda essa contração."
+    },
+    {
+     "letra": "B",
+     "texto": "A venda de títulos públicos ao público sempre anula integralmente qualquer expansão de M1, ainda que o multiplicador monetário se altere."
+    },
+    {
+     "letra": "C",
+     "texto": "A venda de títulos públicos ao público aumenta diretamente os meios de pagamento, porque títulos públicos compõem M1."
+    },
+    {
+     "letra": "D",
+     "texto": "A compra de divisas expande os meios de pagamento; a venda de títulos esteriliza a base, mas M1 pode não voltar ao nível inicial se o multiplicador aumentar."
+    },
+    {
+     "letra": "E",
+     "texto": "A operação cambial só afeta o setor externo, sem impacto sobre liquidez doméstica ou agregados monetários."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-91",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 91,
+   "topicos": [
+    {
+     "id": "fundamentos-economia",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em uma economia de mercado, famílias e empresas tomam decisões de forma descentralizada, e o sistema de preços atua como sinalizador para orientar produção e consumo. Considere que essa economia produza apenas os bens X e Y, opere sobre sua fronteira de possibilidades de produção (FPP) e não tenha sofrido alteração tecnológica nem aumento na disponibilidade de fatores de produção.\n\nSe o preço do bem X aumentar e os produtores decidirem ampliar sua produção, então",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a produção de X pode aumentar sem qualquer impacto sobre Y, pois os preços eliminam a escassez dos recursos."
+    },
+    {
+     "letra": "B",
+     "texto": "a produção de X pode aumentar e a de Y também, desde que a economia continue sobre a fronteira."
+    },
+    {
+     "letra": "C",
+     "texto": "o aumento da produção de X exigirá redução da produção de Y, evidenciando o custo de oportunidade da escolha produtiva."
+    },
+    {
+     "letra": "D",
+     "texto": "o aumento do preço de X desloca automaticamente a fronteira de possibilidades de produção para a direita."
+    },
+    {
+     "letra": "E",
+     "texto": "a elevação do preço de X torna a economia equivalente a uma economia centralmente planificada."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-92",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 92,
+   "topicos": [
+    {
+     "id": "micro-consumidor",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere um consumidor com preferências representadas por\n\nu(x, y) = x^(1/2) · y^(1/2),\n\nrenda monetária m = 120, preço inicial de y igual a py = 1 e preço inicial de x igual a px = 4. Em seguida, o preço de x cai para px = 1, mantendo-se constantes a renda monetária e o preço de y.\n\nNesse caso, analise as afirmativas a seguir.\n\nI. No equilíbrio inicial, a cesta ótima é (x, y) = (15, 60), e a elasticidade-preço da demanda marshalliana por x é unitária em módulo.\n\nII. A queda do preço de x eleva a quantidade demandada de x em 45 unidades, sendo 30 unidades explicadas pelo efeito substituição de Hicks e 15 pelo efeito renda.\n\nIII. Como a demanda marshalliana por x tem elasticidade-preço unitária, a despesa total com o bem x permanece inalterada após a queda de seu preço.\n\nIV. Como as preferências são homotéticas, a curva renda-consumo é uma reta que parte da origem.\n\nEstão corretas apenas as afirmativas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I, III e IV."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-93",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 93,
+   "topicos": [
+    {
+     "id": "micro-producao-custos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere uma firma cuja função de custo total de curto prazo é dada por\n\nCTcp(q) = 216 + 12q − 6q² + q³, q ≥ 0\n\ne cuja função de custo total de longo prazo é dada por\n\nCTlp(q) = 60q − 12q² + q³, q ≥ 0\n\nem que, q representa a quantidade produzida nas duas funções acima.\n\nNesse caso, analise as afirmativas a seguir.\n\nI. No curto prazo, o custo fixo é 216, o custo variável é 12q − 6q² + q³, e o custo fixo médio é estritamente decrescente com o aumento de q.\n\nII. No curto prazo, o custo marginal intercepta o custo variável médio em seu ponto mínimo quando q = 3, e intercepta o custo total médio em seu ponto mínimo quando q = 6.\n\nIII. A área sob a curva de custo marginal, entre 0 e q, mede o custo total de curto prazo.\n\nIV. No longo prazo, não há custo fixo; além disso, para q = 6, o custo médio de longo prazo é menor que o custo total médio de curto prazo.\n\nEstá correto apenas o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e IV."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-94",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 94,
+   "topicos": [
+    {
+     "id": "micro-estrutura-mercado",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em determinado mercado, há um número reduzido de empresas com participação relevante na oferta, existem barreiras significativas à entrada de novos concorrentes e cada firma, ao definir preço, produção ou investimento, leva em conta as possíveis reações das demais.\n\nA estrutura de mercado descrita é classificada como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concorrência perfeita."
+    },
+    {
+     "letra": "B",
+     "texto": "monopólio."
+    },
+    {
+     "letra": "C",
+     "texto": "concorrência monopolística."
+    },
+    {
+     "letra": "D",
+     "texto": "oligopólio."
+    },
+    {
+     "letra": "E",
+     "texto": "monopsônio."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-95",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 95,
+   "topicos": [
+    {
+     "id": "micro-falhas-mercado",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em uma pequena cidade, a prefeitura estuda financiar a iluminação das ruas por meio de contribuições voluntárias dos moradores. Como é difícil excluir do uso do sistema aqueles que não pagam, cada morador tem incentivo a contribuir menos do que contribuiria se pudesse ser cobrado individualmente pelo benefício recebido.\n\nDo ponto de vista microeconômico, a principal razão para a tendência à provisão ineficiente desse serviço é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o problema do carona, associado à não exclusão característica dos bens públicos."
+    },
+    {
+     "letra": "B",
+     "texto": "a rivalidade no consumo do bem, que exige alocação por preços."
+    },
+    {
+     "letra": "C",
+     "texto": "a existência de economias de escala, que transforma o serviço em monopólio natural."
+    },
+    {
+     "letra": "D",
+     "texto": "a presença de externalidade positiva, decorrente do problema de não rivalidade no consumo."
+    },
+    {
+     "letra": "E",
+     "texto": "o fato de o bem ser de clube, permitindo exclusão sem custo relevante."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-tcesc-2026-auditor-economia-96",
+   "prova": "fgv-tcesc-2026-auditor-economia",
+   "numero": 96,
+   "topicos": [
+    {
+     "id": "micro-estrutura-mercado",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em um setor caracterizado como monopólio natural, e supondo ausência de subsídios governamentais, a regra regulatória mais usual para permitir a cobertura dos custos da firma é o órgão regulador",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fixar o preço igual ao custo médio."
+    },
+    {
+     "letra": "B",
+     "texto": "fixar o preço igual ao custo marginal, em qualquer caso."
+    },
+    {
+     "letra": "C",
+     "texto": "fixar o preço abaixo do custo marginal."
+    },
+    {
+     "letra": "D",
+     "texto": "proibir a existência de apenas uma firma no setor."
+    },
+    {
+     "letra": "E",
+     "texto": "eliminar as economias de escala por via administrativa."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos da Área de Habilitação",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-51",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 51,
+   "topicos": [
+    {
+     "id": "macro-contas-nacionais",
+     "confianca": 0.9
+    },
+    {
+     "id": "macro-politica-fiscal",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere os seguintes dados de uma economia hipotética:\n\n• Impostos Indiretos = 300\n• Impostos Diretos = 500\n• Receita de aluguéis dos imóveis da União = 50\n• Transferências de Renda às Famílias = 100\n• Subsídios Financeiros = 200\n• Poupança Pública = 200\n\nCom base nessas informações, a Renda Líquida e os Gastos do governo são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "550 e 350."
+    },
+    {
+     "letra": "B",
+     "texto": "550 e 150."
+    },
+    {
+     "letra": "C",
+     "texto": "450 e 50."
+    },
+    {
+     "letra": "D",
+     "texto": "450 e 0."
+    },
+    {
+     "letra": "E",
+     "texto": "350 e 150."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-52",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 52,
+   "topicos": [
+    {
+     "id": "macro-modelo-keynesiano",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere o modelo keynesiano, em que o consumo e a importação dependem da renda disponível e de um componente autônomo. Ademais, o investimento das empresas e tributação dependem da renda bruta total.\n\nAdote os seguintes termos:\n\nc = propensão marginal a consumir; t = alíquota tributária; i = propensão marginal a investir e m = propensão marginal a importar.\n\nLogo, o multiplicador keynesiano será igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1/[1 − c(1 − t) − i + m]."
+    },
+    {
+     "letra": "B",
+     "texto": "1/[1 − (c − m)(1 − t) − i]."
+    },
+    {
+     "letra": "C",
+     "texto": "1/[1 − (c − m − i)(1 − t)]."
+    },
+    {
+     "letra": "D",
+     "texto": "1/[1 − c − t − i + m]."
+    },
+    {
+     "letra": "E",
+     "texto": "1/[1 − (c − i)(1 − t) + m]."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-53",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 53,
+   "topicos": [
+    {
+     "id": "macro-modelo-keynesiano",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A curva IS do modelo IS-LM não se torna mais horizontal quando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a propensão marginal a poupar diminuir."
+    },
+    {
+     "letra": "B",
+     "texto": "a propensão marginal a consumir aumentar."
+    },
+    {
+     "letra": "C",
+     "texto": "o multiplicador keynesiano aumentar."
+    },
+    {
+     "letra": "D",
+     "texto": "a elasticidade do investimento em relação à taxa de juros aumentar."
+    },
+    {
+     "letra": "E",
+     "texto": "a propensão marginal a tributar aumentar."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-54",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 54,
+   "topicos": [
+    {
+     "id": "macro-inflacao-desemprego",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em relação à Curva de Phillips (CP), avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) Em sua versão original (1958), a CP mostra um trade-off entre a taxa de inflação salarial e a taxa de crescimento do desemprego.\n( ) Em sua versão atual, elaborada por Paul Samuelson e Robert Solow, quanto mais horizontal a CP, mais custosa a política de combate à inflação, pois exige uma maior ampliação da taxa de desemprego.\n( ) Inflação de demanda provoca deslocamentos da CP para a direita.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – F."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-55",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 55,
+   "topicos": [
+    {
+     "id": "macro-crescimento",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Os modelos de crescimento de longo prazo fornecem explicações relevantes para um país que pretende se tornar desenvolvido ao longo do tempo. Esses modelos podem ser divididos entre modelos de crescimento exógenos e endógenos.\n\nEntre os modelos de crescimento exógeno, existe o modelo de Solow, de cunho neoclássico, e o modelo de Harrod-Domar (H-D), de cunho keynesiano. Esse último leva em conta três fatores importantes para o crescimento: taxa de investimento, taxa de poupança e relação produto-capital.\n\nPartindo desse modelo de H-D, suponha a função poupança igual a S = 0,5y, em que y é a renda e uma relação produto-capital igual a 0,2.\n\nConsiderando que a oferta agregada é igual à demanda agregada e que há pleno emprego dos fatores de produção, a taxa de crescimento natural do produto será igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2,5%."
+    },
+    {
+     "letra": "B",
+     "texto": "5,0%."
+    },
+    {
+     "letra": "C",
+     "texto": "7,5%"
+    },
+    {
+     "letra": "D",
+     "texto": "10,0%."
+    },
+    {
+     "letra": "E",
+     "texto": "250,0%."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-56",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 56,
+   "topicos": [
+    {
+     "id": "micro-consumidor",
+     "confianca": 0.7
+    },
+    {
+     "id": "macro-modelo-keynesiano",
+     "confianca": 0.4
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere o modelo de escolha intertemporal de consumo desenvolvido por Irving Fisher. Nese modelo, as famílias se deparam com uma restrição orçamentária intertemporal – por simplicidade, o modelo considera dois períodos (presente e futuro) – e, portanto, devem escolher o nível de consumo e poupança entre os períodos.\n\nAssim, um aumento na taxa de juros gera",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumento do consumo no presente e futuro, se a família for tomadora de empréstimo."
+    },
+    {
+     "letra": "B",
+     "texto": "aumento do consumo no presente e futuro, se a família for poupadora no presente e os bens forem normais."
+    },
+    {
+     "letra": "C",
+     "texto": "efeito ambíguo sobre o consumo no presente e futuro, independente das preferências da família."
+    },
+    {
+     "letra": "D",
+     "texto": "aumento de consumo no presente e efeito ambíguo no futuro, se a família for poupadora no presente e os bens forem normais."
+    },
+    {
+     "letra": "E",
+     "texto": "aumento de consumo no futuro e efeito ambíguo no presente, se a família for poupadora no presente e os bens forem normais."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-57",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 57,
+   "topicos": [
+    {
+     "id": "macro-politica-fiscal",
+     "confianca": 0.9
+    },
+    {
+     "id": "macro-modelo-keynesiano",
+     "confianca": 0.5
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta uma diferença entre a abordagem keynesiana e a abordagem clássica em relação à política fiscal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A abordagem keynesiana enfatiza a necessidade de intervenção do governo na economia por meio de gastos públicos para estimular a demanda agregada, enquanto a abordagem clássica defende a ideia de que a economia se autorregula e que o governo deve manter um papel mínimo em relação a ela."
+    },
+    {
+     "letra": "B",
+     "texto": "Ambas as abordagens concordam que o governo deve aumentar os impostos para reduzir o déficit fiscal."
+    },
+    {
+     "letra": "C",
+     "texto": "Tanto a abordagem keynesiana quanto a abordagem clássica defendem o uso exclusivo de políticas monetárias para estabilizar a economia."
+    },
+    {
+     "letra": "D",
+     "texto": "A abordagem clássica apoia fortemente a ideia de que o governo deve intervir na economia por meio de programas de bem-estar social, enquanto a abordagem keynesiana se concentra principalmente em investimentos em infraestrutura."
+    },
+    {
+     "letra": "E",
+     "texto": "A abordagem keynesiana e a abordagem clássica concordam que o déficit fiscal é sempre prejudicial para a economia."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-58",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 58,
+   "topicos": [
+    {
+     "id": "macro-agregados-monetarios",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Os agregados monetários são uma medida importante no sistema monetário, pois estão relacionados à liquidez na economia.\n\nNesse caso, os meios de pagamento (M1) apresentam as seguintes características, à exceção de uma. Assinale-a.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É igual à soma do papel moeda em poder do público e os depósitos à vista nos bancos comerciais."
+    },
+    {
+     "letra": "B",
+     "texto": "É o passivo monetário do sistema bancário."
+    },
+    {
+     "letra": "C",
+     "texto": "É a obrigação monetária do BACEN e dos bancos comerciais."
+    },
+    {
+     "letra": "D",
+     "texto": "É igual ao dinheiro criado pelo BACEN e, portanto, composto de moeda fiduciária."
+    },
+    {
+     "letra": "E",
+     "texto": "É igual à soma do papel moeda em circulação e dos depósitos à vista nos bancos comerciais, deduzido os valores em seu caixa."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-59",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 59,
+   "topicos": [
+    {
+     "id": "macro-agregados-monetarios",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As seguintes transações podem criar liquidez na economia, à exceção de uma. Assinale-a.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aumento das operações de redesconto."
+    },
+    {
+     "letra": "B",
+     "texto": "Um banco comercial compra um prédio de uma empresa não bancária, pagando à vista."
+    },
+    {
+     "letra": "C",
+     "texto": "A União enviar recursos para um ente subnacional, usando os seus rendimentos depositados no BACEN."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma pessoa física transfere recursos da sua conta-poupança para sua conta-corrente em um banco comercial."
+    },
+    {
+     "letra": "E",
+     "texto": "Um aumento do passivo não monetário do sistema bancário."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-60",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 60,
+   "topicos": [
+    {
+     "id": "macro-inflacao-desemprego",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em relação ao sistema de metas de inflação adotado no Brasil, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) A meta para a inflação é definida pelo Conselho Monetário Nacional (CMN) e cabe ao Banco Central (BC) adotar as medidas necessárias para alcançá-la.\n( ) O índice de preços utilizado como referência para a meta de inflação é o Índice Nacional de Preços ao Consumidor Amplo (IPCA), calculado pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Essa meta se refere à inflação acumulada no ano.\n( ) A meta de inflação para o período de 2024 a 2026 é de uma inflação de 3,0%, com intervalo de tolerância de 1,5% a 4,5%.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – F."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Macroeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-61",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 61,
+   "topicos": [
+    {
+     "id": "micro-consumidor",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere uma função de utilidade Cobb-Douglas dada por:\n\nu(x, y) = x⁵y¹⁵.\n\nLogo, na escolha ótima, o total de gasto no bem y em percentual da renda será igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15%."
+    },
+    {
+     "letra": "B",
+     "texto": "25%."
+    },
+    {
+     "letra": "C",
+     "texto": "50%."
+    },
+    {
+     "letra": "D",
+     "texto": "75%."
+    },
+    {
+     "letra": "E",
+     "texto": "85%."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-62",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 62,
+   "topicos": [
+    {
+     "id": "micro-producao-custos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Assinale a opção que indica uma função de produção com retornos constantes a escala.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "f(x, y) = xy."
+    },
+    {
+     "letra": "B",
+     "texto": "f(x, y) = x + y."
+    },
+    {
+     "letra": "C",
+     "texto": "f(x, y) = (xy)^(1/2) + k, k > 0."
+    },
+    {
+     "letra": "D",
+     "texto": "f(x, y), sendo f(.) homogênea de grau k, k > 0."
+    },
+    {
+     "letra": "E",
+     "texto": "f(x, y) = (xy)^(1/4)."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-63",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 63,
+   "topicos": [
+    {
+     "id": "micro-incerteza-jogos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere a seguinte função de utilidade esperada:\n\nU(w) = w^(1/2).\n\nConsidere que o agente jogue uma loteria em que w pode assumir valores iguais a 4 e 64, com 50% de chances cada.\n\nO valor da utilidade esperada e do equivalente de certeza (ou equivalente seguro) são iguais, respectivamente, a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5 e 34."
+    },
+    {
+     "letra": "B",
+     "texto": "5 e 25."
+    },
+    {
+     "letra": "C",
+     "texto": "5 e 9."
+    },
+    {
+     "letra": "D",
+     "texto": "34^(1/2) e 34."
+    },
+    {
+     "letra": "E",
+     "texto": "34^(1/2) e 9."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-64",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 64,
+   "topicos": [
+    {
+     "id": "micro-estrutura-mercado",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Um problema de um mercado monopolista é a ineficiência, pois ele gera um peso morto e, assim, a quantidade comercializada se situa abaixo do socialmente eficiente.\n\nO governo responde ao problema do monopólio das seguintes formas, com exceção de uma. Assinale-a.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Instituir leis antitruste que proporcionem ao governo várias formas de promover a competição."
+    },
+    {
+     "letra": "B",
+     "texto": "Regulamentar os preços que o monopólio determina, buscando igualá-los ao custo marginal."
+    },
+    {
+     "letra": "C",
+     "texto": "Escolher transformar o monopólio privado em empresa estatal."
+    },
+    {
+     "letra": "D",
+     "texto": "Instituir um imposto de mesma magnitude do peso morto."
+    },
+    {
+     "letra": "E",
+     "texto": "Não fazer nada se a falha de mercado é considerada pequena comparada às imperfeições das políticas públicas."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-65",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 65,
+   "topicos": [
+    {
+     "id": "micro-incerteza-jogos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere a seguinte matriz de ganhos de um jogo:\n\n```\n                   Jogador B\n                Esquerda   Direita\nJogador A  Alto    1,9        1,9\n           Baixo   0,0        2,1\n```\n\nO primeiro payoff em cada célula da matriz é do jogador A, enquanto o segundo payoff é do jogador B.\n\nSuponha que esse jogo seja sequencial, em que o jogador A escolhe primeiro entre Alto e Baixo e, depois, o jogador B escolhe entre Esquerda e Direita, já sabendo a escolha que o jogador A fez.\n\nLogo, o(s) equilíbrio(s) de Nash em estratégia pura é (são)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "(Alto, Esquerda) e (Baixo, Direita)."
+    },
+    {
+     "letra": "B",
+     "texto": "(Alto, Esquerda)."
+    },
+    {
+     "letra": "C",
+     "texto": "(Baixo, Direita)."
+    },
+    {
+     "letra": "D",
+     "texto": "(Baixo, Esquerda)."
+    },
+    {
+     "letra": "E",
+     "texto": "(Baixo, Esquerda) e (Alto, Direita)."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-66",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 66,
+   "topicos": [
+    {
+     "id": "micro-falhas-mercado",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em relação ao tópico de informação assimétrica, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) No mercado de seguros de saúde, se as companhias de seguro não conseguem identificar indivíduos com risco elevado, o problema de risco moral faz com que apenas indivíduos de alto risco adquiram seguros, tornando a atividade de venda pouco lucrativa para a companhia.\n( ) Devido à presença de informação assimétrica, o problema de seleção adversa faz com que apenas indivíduos com alto risco de inadimplência decidam tomar empréstimos. Assim, os históricos de crédito podem contribuir para tornar esse mercado mais eficiente e reduzir o custo do crédito.\n( ) O principal (empregador) contrata o agente (empregado) para trabalhar em sua empresa, mas as atividades do agente não podem ser monitoradas e, portanto, geram-se problemas de ação oculta (risco moral), pois o agente pode imprimir um esforço baixo nas tarefas.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "E",
+     "texto": "F – V – F."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-67",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 67,
+   "topicos": [
+    {
+     "id": "micro-falhas-mercado",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em relação ao tópico de externalidades, avalie as afirmativas a seguir.\n\nI. Quando há externalidades negativas na produção, o custo marginal social é igual à soma do custo marginal privado com o dano marginal da externalidade (Custo adicional do processo de produção que recai sobre terceiros e pelo qual a firma não paga).\n\nII. Na presença de externalidades, a quantidade ótima escolhida pela firma não é Pareto-eficiente.\n\nIII. Quando há externalidades negativas no consumo, o benefício marginal social é igual à soma do benefício marginal privado com o dano marginal da externalidade (Custo adicional de consumo que recai sobre terceiros e pelo qual o consumidor não paga).\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-68",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 68,
+   "topicos": [
+    {
+     "id": "micro-falhas-mercado",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Relacione cada tipo de bem a seguir com sua respectiva característica:\n\n1. Bem privado.\n2. Bem comum.\n3. Bem de clube.\n4. Bem público.\n\n( ) São bens excludentes e rivais.\n( ) São bens rivais, mas não excludentes.\n( ) São bens excludentes, mas não rivais.\n( ) São bens não rivais e não excludentes.\n\nA relação correta, na ordem apresentada, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 – 2 – 3 – 4."
+    },
+    {
+     "letra": "B",
+     "texto": "1 – 3 – 2 – 4."
+    },
+    {
+     "letra": "C",
+     "texto": "2 – 1 – 4 – 3."
+    },
+    {
+     "letra": "D",
+     "texto": "2 – 4 – 3 – 1."
+    },
+    {
+     "letra": "E",
+     "texto": "4 – 2 – 3 – 1."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-69",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 69,
+   "topicos": [
+    {
+     "id": "micro-equilibrio-geral-bem-estar",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere um modelo de troca com dois consumidores e dois bens e sem produção. Esse modelo pode ser representado de forma didática por meio da caixa de Edgeworth.\n\nAssinale a opção que não representa uma característica ou dedução desse modelo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A curva de contrato representa o conjunto de alocações ótimas e inclui o ponto de origem dos eixos de cada consumidor."
+    },
+    {
+     "letra": "B",
+     "texto": "O conjunto de Pareto quando os consumidores possuem preferências idênticas e homotéticas é uma linha reta que liga os pontos de origem dos eixos."
+    },
+    {
+     "letra": "C",
+     "texto": "Se as preferências dos consumidores são bem-comportadas, a alocação eficiente é dada pela igualdade das taxas marginais de substituição entre os consumidores."
+    },
+    {
+     "letra": "D",
+     "texto": "Quando uma alocação na curva de contrato é alcançada, todos os ganhos com as trocas se exauriram."
+    },
+    {
+     "letra": "E",
+     "texto": "Toda alocação econômica factível de consumo na caixa de Edgeworth é uma alocação sem desperdício."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-stn-2024-auditor-economico-financeira-70",
+   "prova": "fgv-stn-2024-auditor-economico-financeira",
+   "numero": 70,
+   "topicos": [
+    {
+     "id": "micro-equilibrio-geral-bem-estar",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Caso as preferências sejam convexas e os conjuntos de produção sejam também convexos, então, toda alocação eficiente é um equilíbrio geral competitivo para alguma realocação das dotações iniciais e das participações dos consumidores nos lucros das empresas.\n\nA afirmação acima se refere",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao 1º Teorema do Bem-Estar Social."
+    },
+    {
+     "letra": "B",
+     "texto": "ao 2º Teorema do Bem-Estar Social."
+    },
+    {
+     "letra": "C",
+     "texto": "ao Teorema de Coase."
+    },
+    {
+     "letra": "D",
+     "texto": "à Tragédia dos Comuns."
+    },
+    {
+     "letra": "E",
+     "texto": "ao 3º Teorema do Bem-Estar Social."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Microeconomia",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-31",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 31,
+   "topicos": [
+    {
+     "id": "fundamentos-economia",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A teoria econômica pode ser analisada por intermédio de argumentos positivos ou normativos.\n\nAssinale a afirmativa que não se refere a um argumento normativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O combate da inflação deve ser prioridade do Banco Central vis a vis o combate ao desemprego e busca pelo crescimento potencial."
+    },
+    {
+     "letra": "B",
+     "texto": "Criar alíquotas novas do Imposto sobre a Renda para as faixas de renda maiores é desejável do ponto de vista da desigualdade social."
+    },
+    {
+     "letra": "C",
+     "texto": "O novo arcabouço fiscal deveria equilibrar responsabilidade fiscal com responsabilidade social."
+    },
+    {
+     "letra": "D",
+     "texto": "O governo deve aumentar o salário-mínimo para melhorar o poder de compras da população mais pobre."
+    },
+    {
+     "letra": "E",
+     "texto": "Os modelos econômicos são simplificações da realidade que buscam captar um retrato de sua essência."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-32",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 32,
+   "topicos": [
+    {
+     "id": "micro-consumidor",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "A função utilidade",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "representa preferências entre bens e serviços diferentes, com impacto apenas positivo na satisfação do consumidor."
+    },
+    {
+     "letra": "B",
+     "texto": "pode atribuir valores maiores a cestas de bens menos preferidas."
+    },
+    {
+     "letra": "C",
+     "texto": "pode representar as mesmas preferências que outra função utilidade se uma é transformação monotônica da outra."
+    },
+    {
+     "letra": "D",
+     "texto": "tem taxa marginal de substituição que é igual à razão entre as utilidades marginais entre dois bens."
+    },
+    {
+     "letra": "E",
+     "texto": "apresenta monotonicidade forte, ao comparar dois vetores de bens x e y, se x >> y implicar que U(x) > U(y)."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-33",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 33,
+   "topicos": [
+    {
+     "id": "micro-oferta-demanda",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere os dados abaixo dos pontos A e B de uma curva de demanda:\n\n• Ponto A: Preço = 4; Quantidade = 120\n• Ponto B: Preço = 6; Quantidade = 90\n\nDo ponto A para o ponto B dessa curva de demanda, a elasticidade-preço dessa demanda será igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0, ou seja, será perfeitamente inelástica nesse trecho."
+    },
+    {
+     "letra": "B",
+     "texto": "-0,5, ou seja, será inelástica nesse trecho."
+    },
+    {
+     "letra": "C",
+     "texto": "-1, ou seja, apresentará elasticidade unitária."
+    },
+    {
+     "letra": "D",
+     "texto": "- 2, ou seja, será elástica nesse trecho."
+    },
+    {
+     "letra": "E",
+     "texto": "- 3/5, ou seja, será elástica nesse trecho."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-34",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 34,
+   "topicos": [
+    {
+     "id": "micro-producao-custos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Na teoria de custos, uma propriedade das curvas de custo de curto prazo é que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o custo total no ponto y é igual ao custo variável no ponto y."
+    },
+    {
+     "letra": "B",
+     "texto": "a derivada do custo total no ponto y é igual ao custo variável médio nesse ponto y."
+    },
+    {
+     "letra": "C",
+     "texto": "o custo fixo médio atinge seu ponto de mínimo no ponto que iguala o custo marginal."
+    },
+    {
+     "letra": "D",
+     "texto": "a inclinação da curva de custo médio no ponto y é igual à diferença entre o custo marginal e o custo médio, dividida por y."
+    },
+    {
+     "letra": "E",
+     "texto": "o custo total médio tende para o custo marginal, quando o nível de produção tende para zero."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-35",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 35,
+   "topicos": [
+    {
+     "id": "micro-estrutura-mercado",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "As opções a seguir apresentam características de um monopsônio, à exceção de uma. Assinale-a.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Trata-se de um mercado com apenas um comprador."
+    },
+    {
+     "letra": "B",
+     "texto": "O poder de um monopsônio é tornar o preço inferior ao nível prevalecente em um mercado competitivo."
+    },
+    {
+     "letra": "C",
+     "texto": "O preço pago pelo produto será igual ou inferior ao valor marginal do produto."
+    },
+    {
+     "letra": "D",
+     "texto": "Quanto menos elástica é a oferta de mercado, maior será o poder de monopsônio."
+    },
+    {
+     "letra": "E",
+     "texto": "Quanto mais elástica é a demanda de mercado, maior será o poder de monopsônio."
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-36",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 36,
+   "topicos": [
+    {
+     "id": "micro-estrutura-mercado",
+     "confianca": 0.85
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Em relação ao mercado de fatores de produção, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) Considerando o mercado de trabalho em concorrência perfeita entre trabalhadores, o salário é constante.\n( ) No monopólio bilateral, há apenas um demandante e um ofertante do fator de produção.\n( ) Em um mercado de oligopsônio, existem poucos ofertantes do fator de produção, como, por exemplo, a indústria de laticínios.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – F."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-37",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 37,
+   "topicos": [
+    {
+     "id": "micro-producao-custos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere uma função de produção com apenas um insumo (trabalho), o qual é variável. Em relação às curvas de produção, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o produto médio do trabalho é dado pela inclinação da linha traçada do ponto de origem ao ponto correspondente à curva do produto marginal."
+    },
+    {
+     "letra": "B",
+     "texto": "o produto total do trabalho em determinado ponto é dado pela inclinação da curva de produto marginal naquele ponto."
+    },
+    {
+     "letra": "C",
+     "texto": "o uso de um trabalhador adicional, a partir de dado momento, resulta em adições ao produto que serão cada vez menores."
+    },
+    {
+     "letra": "D",
+     "texto": "as curvas de produto médio e marginal se cruzam apenas no ponto de máximo do produto médio."
+    },
+    {
+     "letra": "E",
+     "texto": "a produtividade da mão de obra é dada pelo produto marginal do fator trabalho em determinado setor ou na economia como um todo."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-38",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 38,
+   "topicos": [
+    {
+     "id": "micro-oferta-demanda",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere as seguintes funções de demanda e oferta em um mercado, respectivamente:\n\nQd = 120 – P\nQs = 2P\n\nem que Qd é a quantidade demandada, Qs é a quantidade ofertada e P é o preço.\n\nConsiderando a situação de equilíbrio desse mercado, o preço, a quantidade, os excedentes do consumidor e do produtor são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "40, 80, 3200 e 1600."
+    },
+    {
+     "letra": "B",
+     "texto": "40, 80, 1600 e 3200."
+    },
+    {
+     "letra": "C",
+     "texto": "40, 80, 1600 e 1600."
+    },
+    {
+     "letra": "D",
+     "texto": "80, 40, 1600 e 3200."
+    },
+    {
+     "letra": "E",
+     "texto": "80, 40, 3200 e 3200."
+    }
+   ],
+   "gabarito": "A",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-40",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 40,
+   "topicos": [
+    {
+     "id": "macro-contas-nacionais",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Produto Nacional Bruto a custo de fatores é definido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o PIB a preços de mercado deduzidos os impostos diretos e somados os subsídios."
+    },
+    {
+     "letra": "B",
+     "texto": "o PIB a preços de mercado deduzidos os impostos indiretos e a renda líquida enviada ao exterior e somados os subsídios."
+    },
+    {
+     "letra": "C",
+     "texto": "o Produto Nacional Líquido a preços de mercado somadas às depreciações."
+    },
+    {
+     "letra": "D",
+     "texto": "o Produto Interno Líquido a custo de fatores deduzida a renda líquida enviada ao exterior."
+    },
+    {
+     "letra": "E",
+     "texto": "a soma das poupanças pública, privada e externa."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-41",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 41,
+   "topicos": [
+    {
+     "id": "macro-modelo-keynesiano",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere o modelo keynesiano de determinação da renda de curto prazo, com consumo, investimento e gasto do governo autônomos. Ademais, considere que o nível de arrecadação é fixo, ou seja, independe da renda.\n\nConsidere que a propensão marginal a consumir seja igual a 0,5.\n\nLogo, o multiplicador de gastos e o multiplicador de impostos serão iguais, respectivamente, a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,5 e 0,5."
+    },
+    {
+     "letra": "B",
+     "texto": "1 e 0,5."
+    },
+    {
+     "letra": "C",
+     "texto": "2 e 0."
+    },
+    {
+     "letra": "D",
+     "texto": "2 e 1."
+    },
+    {
+     "letra": "E",
+     "texto": "5 e 2,5."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-43",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 43,
+   "topicos": [
+    {
+     "id": "macro-inflacao-desemprego",
+     "confianca": 0.9
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O desemprego friccional é caracterizado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo arrefecimento da atividade econômica e a consequente redução da demanda por trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo poder de barganha dos trabalhadores, afetando inclusive o nível salarial."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo tempo necessário para que o mercado de trabalho se ajuste, afetado, por exemplo, por deslocamentos geográficos."
+    },
+    {
+     "letra": "D",
+     "texto": "pela destruição criativa de emprego decorrente de inovações tecnológicas que elevam a produtividade do trabalhador."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo processo de downsizing das empresas que visam a elevar a eficiência na alocação dos recursos frente a uma recessão."
+    }
+   ],
+   "gabarito": "C",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-44",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 44,
+   "topicos": [
+    {
+     "id": "macro-balanco-pagamentos",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Considere a 6ª edição do Manual de Balanço de Pagamentos do FMI (BPM6).\n\nSuponha que uma subsidiária offshore tenha captado recursos e emprestado esses recursos para a matriz no Brasil.\n\nO ingresso desses recursos no Brasil é registrado no Balanço de Pagamentos como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "redução do Investimento Brasileiro Direto (IBD) no exterior, na conta de empréstimos intercompanhia."
+    },
+    {
+     "letra": "B",
+     "texto": "elevação do Investimento Direto de não residentes, na conta de empréstimos intercompanhia."
+    },
+    {
+     "letra": "C",
+     "texto": "elevação do Investimento Estrangeiro Direto (IED), na conta de participação no capital."
+    },
+    {
+     "letra": "D",
+     "texto": "redução do Investimento Direto Brasileiro (IDB) no exterior, na conta de participação no capital."
+    },
+    {
+     "letra": "E",
+     "texto": "elevação das Transferências de Capital, na conta de capital."
+    }
+   ],
+   "gabarito": "B",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-45",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 45,
+   "topicos": [
+    {
+     "id": "macro-politica-fiscal",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "O Resultado Primário das contas do governo pode ser definido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Receita Financeira deduzida das Despesas Financeiras."
+    },
+    {
+     "letra": "B",
+     "texto": "o Resultado Nominal, deduzido dos juros reais da dívida pública."
+    },
+    {
+     "letra": "C",
+     "texto": "a diferença entre o Resultado Nominal e o Resultado Operacional."
+    },
+    {
+     "letra": "D",
+     "texto": "as Necessidades Nominais de Financiamento do Setor Público deduzida a correção monetária."
+    },
+    {
+     "letra": "E",
+     "texto": "as Necessidades Operacionais de Financiamento, deduzidos os juros reais da dívida pública"
+    }
+   ],
+   "gabarito": "E",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  },
+  {
+   "id": "fgv-alema-2023-economista-46",
+   "prova": "fgv-alema-2023-economista",
+   "numero": 46,
+   "topicos": [
+    {
+     "id": "macro-crescimento",
+     "confianca": 0.95
+    }
+   ],
+   "tipo": "multipla-escolha",
+   "comando": null,
+   "enunciado": "Na teoria de crescimento econômico, o resíduo de Solow é caracterizado como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a variação percentual no estoque de fatores adicionado do avanço tecnológico."
+    },
+    {
+     "letra": "B",
+     "texto": "a contribuição da variação na quantidade de trabalho e capital à variação do produto."
+    },
+    {
+     "letra": "C",
+     "texto": "a soma das produtividades marginais do trabalho e do capital."
+    },
+    {
+     "letra": "D",
+     "texto": "a diferença entre a variação do produto e a parcela explicada pela variação dos fatores."
+    },
+    {
+     "letra": "E",
+     "texto": "a produtividade total dos fatores ponderada pela função de produção."
+    }
+   ],
+   "gabarito": "D",
+   "comentario": null,
+   "status": "ativa",
+   "justificativaAnulacao": null,
+   "revisado": false,
+   "secaoProva": "Conhecimentos Específicos",
+   "textoBase": null
+  }
+ ]
+}

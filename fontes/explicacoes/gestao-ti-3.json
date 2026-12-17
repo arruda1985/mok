@@ -1,0 +1,84 @@
+{
+  "fgv-cgesc-2023-auditor-computacao-tarde-4": {
+    "regra": "Retrospectiva = melhorar o processo/time para a próxima sprint; Review = inspecionar o incremento; Planning = planejar a sprint.",
+    "certa": "A Retrospectiva olha para como o time trabalhou (pessoas, processos, ferramentas) e define melhorias a aplicar na próxima sprint.",
+    "alternativas": {
+      "A": "Atualizar o Product Backlog é resultado da Sprint Review e do refinamento, não da Retrospectiva.",
+      "B": "Avaliar o progresso/incremento da sprint é objetivo da Sprint Review.",
+      "C": "Planejar a próxima sprint é a Sprint Planning.",
+      "E": "O Sprint Backlog é criado na Planning e atualizado pelos Developers no dia a dia, não na Retrospectiva."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-5": {
+    "regra": "DoR = item (história) está pronto para ENTRAR na sprint; DoD = item está CONCLUÍDO. Ambos se aplicam à história de usuário.",
+    "certa": "A Definição de Pronto (Ready) diz quando a história de usuário pode começar a ser trabalhada; a Definição de Feito (Done) diz quando ela está concluída.",
+    "alternativas": {
+      "A": "Troca o objeto: DoR/DoD se aplicam a itens do backlog (histórias), não a tarefas técnicas.",
+      "B": "Usa \"recurso\" como objeto; DoR/DoD tratam de histórias de usuário/itens do backlog.",
+      "C": "DoR e DoD não são critérios de aceitação; e não se dividem entre tarefa e história.",
+      "D": "Confunde com critérios de aceitação e coloca a DoD no nível de lançamento, o que está errado."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-20": {
+    "regra": "Para a banca, prática COBIT de proteção/integridade = verificar vulnerabilidades com testes de penetração periódicos.",
+    "certa": "A banca escolheu os testes de penetração periódicos como prática de monitoramento e garantia de segurança (gestão de serviços de segurança) que ajuda a cumprir integridade e proteção de dados.",
+    "alternativas": {
+      "A": "Política de privacidade já está implícita no cenário; a banca não a aceitou como a \"outra prática\" pedida.",
+      "B": "Gestão de mudanças trata do controle de alterações, não diretamente de transparência e proteção de dados.",
+      "C": "Criar uma equipe é estrutura organizacional, não a prática específica que a banca quis.",
+      "E": "Medidas genéricas de criptografia/autenticação não foram consideradas pela banca como a prática COBIT pedida."
+    },
+    "confianca": "media"
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-24": {
+    "regra": "Ágil/lean no ITIL 4 = responder rápido a mudanças e feedback; desconfie de \"garante tudo\", \"única forma\", \"nenhum impacto\".",
+    "certa": "A integração ágil/lean permite reagir rapidamente a mudanças no ambiente digital e ao feedback do cliente, podendo aumentar satisfação e receita (\"pode\", sem absolutos).",
+    "alternativas": {
+      "A": "Promete lucro significativo de curto prazo; o foco é cocriação de valor e agilidade, não lucro imediato.",
+      "B": "\"Garante a eliminação de todos os problemas\" é absoluto e falso.",
+      "C": "\"Única forma\" de ser competitivo é exagero absoluto.",
+      "D": "O próprio enunciado cita implicações na prática e na cultura; dizer que não há impacto é falso."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-29": {
+    "regra": "Garantir que os serviços atendem às necessidades atuais do negócio = Service Level Management, via revisões de serviço.",
+    "certa": "O gerenciamento de nível de serviço faz revisões periódicas dos serviços para confirmar que continuam atendendo às necessidades atuais da organização e dos clientes.",
+    "alternativas": {
+      "A": "Gestão de força de trabalho cuida de pessoas e competências, não da adequação do portfólio de serviços.",
+      "B": "Segurança da informação protege informação; além disso, recuperação de incidentes não é o foco dela.",
+      "C": "Gestão do conhecimento cuida do uso de informação e conhecimento, não de verificar se os serviços atendem às necessidades.",
+      "E": "Gestão de disponibilidade trata só da disponibilidade acordada, não da adequação geral dos serviços."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-30": {
+    "regra": "Otimizar requisições de serviço = padronizar e pré-aprovar (políticas para cumprir sem aprovação adicional).",
+    "certa": "No ITIL 4, requisições devem ser padronizadas e, sempre que possível, ter políticas que dispensem aprovação, simplificando e automatizando o fluxo de cumprimento.",
+    "alternativas": {
+      "A": "O ITIL recomenda definir tempos esperados de cumprimento; não fixá-los prejudica a gestão do SLA.",
+      "B": "O ITIL recomenda padronizar e automatizar ao máximo, não limitar a padronização.",
+      "D": "Mudanças não devem ser desviadas para requisições; e isso nada tem a ver com Gestão de Capacidade e Desempenho.",
+      "E": "Calendário de lançamentos é da gestão de liberação/implantação, não da otimização de requisições."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-31": {
+    "regra": "COBIT 2019 tem modelo próprio de desempenho (CPM) alinhado e estendido a partir do CMMI; substituiu a ISO 15504 do COBIT 5.",
+    "certa": "O COBIT Performance Management (CPM) é um modelo próprio do COBIT 2019, baseado em níveis de capacidade/maturidade alinhados ao CMMI (Development).",
+    "alternativas": {
+      "B": "O CPM se alinha ao CMMI, não ao TOGAF nem ao SAFe.",
+      "C": "O CPM não é independente nem vem do COBIT 5; o COBIT 5 usava o modelo baseado na ISO/IEC 15504.",
+      "D": "O COBIT 2019 tem modelo próprio (CPM); TOGAF é framework de arquitetura, não de avaliação de desempenho.",
+      "E": "O COBIT 2019 tem modelo próprio (CPM); SFIA é referência de competências, não de capacidade de processos."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-tarde-32": {
+    "regra": "Para a banca, EG03/EG11 (conformidade) ligam-se diretamente a EDM03 (otimização de risco), com métrica de atualização do perfil de risco.",
+    "certa": "A banca considerou EDM03 (Garantir Otimização de Risco) como objetivo que apoia diretamente a conformidade, com a métrica de frequência de atualização do perfil de risco.",
+    "alternativas": {
+      "A": "EDM04 trata de otimização de recursos; a métrica citada não é de conformidade.",
+      "B": "APO07 trata de recursos humanos e produtividade, não de conformidade.",
+      "C": "A banca não aceitou APO01 com essa métrica como ligação direta às metas de conformidade.",
+      "E": "APO04 trata de inovação; a métrica não condiz com esse objetivo."
+    },
+    "confianca": "media"
+  }
+}

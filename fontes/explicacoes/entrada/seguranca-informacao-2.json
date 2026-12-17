@@ -1,0 +1,2490 @@
+[
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-67",
+  "topicos": [
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.6
+   },
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A norma ISO 27002, versão 2013, prevê diversas sugestões para implementação de controles de segurança da informação. Nesse contexto, analise as afirmativas a seguir.\n\nI. A segurança física e do ambiente deve ser levada em conta, para prevenir acesso físico não autorizado e danos aos ativos da organização.\n\nII. Deve ser estabelecida uma política de controle de acesso, considerando tanto acesso lógico quanto físico aos ativos da organização.\n\nIII. A segurança em recursos humanos deve ser iniciada logo após a contratação e encerrada apenas após o encerramento do contrato de um colaborador.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-74",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O traffic shaping é uma técnica usada em redes de computadores para gerenciar o fluxo de dados, permitindo um controle mais eficiente sobre os pacotes transmitidos. Essa abordagem não apenas influencia o desempenho geral da rede, mas também pode impactar a segurança das comunicações.\n\nNesse contexto, assinale a opção que apresenta um benefício relevante do traffic shaping em termos de segurança de redes.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Impede que usuários acessem sites maliciosos por meio de filtros de conteúdo."
+   },
+   {
+    "letra": "B",
+    "texto": "Garante a criptografia de todos os pacotes transmitidos entre dispositivos na rede."
+   },
+   {
+    "letra": "C",
+    "texto": "Realiza a inspeção profunda de pacotes para detectar ameaças em tempo real."
+   },
+   {
+    "letra": "D",
+    "texto": "Limita a quantidade de dispositivos simultâneos na rede para garantir a disponibilidade."
+   },
+   {
+    "letra": "E",
+    "texto": "Diminui a probabilidade de ataques de negação de serviço (DoS) ao controlar a taxa de transmissão de pacotes."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-76",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um ambiente corporativo, a equipe de segurança analisa diferentes soluções de proteção para mitigar a ação de malwares e ataques de rede. Durante essa análise, são considerados antivírus, IDS e IPS. Cada solução tem características e funcionalidades específicas, seja na forma de detecção de ameaças, na capacidade de resposta ou no tipo de tráfego e dados monitorados.\n\nCom base nas diferenças entre antivírus, IDS e IPS, assinale a opção que descreve, corretamente, os métodos de detecção usados por cada uma dessas soluções.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O IDS atua de forma proativa, bloqueando ameaças identificadas em tempo real, enquanto o IPS e o antivírus atuam de forma preventiva, detectando e alertando sobre possíveis ameaças."
+   },
+   {
+    "letra": "B",
+    "texto": "O antivírus e o IPS usam assinaturas para identificar ameaças, enquanto o IDS está baseado em análise comportamental, prevenindo e bloqueando ataques em tempo real, sem depender de assinaturas."
+   },
+   {
+    "letra": "C",
+    "texto": "Antivírus, IDS e IPS atuam de forma muito parecida e, além de suas funções individuais, todos os três monitoram e controlam o tráfego de rede de forma proativa, para detectar, alertar e bloquear ameaças em tempo real."
+   },
+   {
+    "letra": "D",
+    "texto": "Antivírus, IDS e IPS podem usar tanto assinaturas quanto análise comportamental, mas o antivírus é especializado em detectar ameaças nos endpoints, enquanto o IDS e o IPS monitoram o tráfego de rede, com o IDS bloqueando ameaças em tempo real."
+   },
+   {
+    "letra": "E",
+    "texto": "O IDS monitora o tráfego de rede, mas não toma ações corretivas, como o bloqueio de possíveis ameaças. O IPS, além de monitorar a rede, pode bloquear o tráfego suspeito de forma ativa, enquanto o antivírus opera em endpoints para detectar ameaças com base em técnicas como assinaturas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-seplagniteroi-2024-appgg-ti-77",
+  "topicos": [
+   {
+    "id": "iam-sso-saml-oauth",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A SEPLAG está implementando uma política de controle de acesso para garantir que os funcionários acessem apenas os recursos necessários para realizar suas funções específicas. O objetivo é simplificar a gestão, agrupando permissões de acordo com os papéis, em vez de usuários individuais.\n\nNesse sentido, assinale a opção que apresenta o tipo de controle de acesso que o analista responsável deverá implementar.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Discretionary Access Control."
+   },
+   {
+    "letra": "B",
+    "texto": "Mandatory Access Control."
+   },
+   {
+    "letra": "C",
+    "texto": "Role-Based Access Control."
+   },
+   {
+    "letra": "D",
+    "texto": "Rule-Based Access Control."
+   },
+   {
+    "letra": "E",
+    "texto": "Attribute-Based Access Control."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-71",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.6
+   },
+   {
+    "id": "iam-sso-saml-oauth",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à arquitetura de confiança zero, iniciativa estratégica que ajuda as organizações a prevenir violações de dados, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A rede é sempre considerada hostil e as ameaças externas e internas existem na rede o tempo todo.\n\n( ) A localidade da rede não é suficiente para decidir sobre a confiança em uma rede e cada dispositivo, usuário e fluxo de rede deve ser autenticado e autorizado.\n\n( ) As políticas da rede devem ser dinâmicas e calculadas a partir de tantas fontes de dados quanto possíveis e recomenda-se evitar o uso de softwares open-source.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-72",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à segurança dos endpoints, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A segurança de endpoint é uma técnica que visa a impedir que atores e campanhas hostis ataquem endpoints ou pontos de entrada de dispositivos dos usuários finais, por exemplo, desktops, laptops e smartphones. A segurança de endpoint evoluiu de um software antivírus típico para fornecer proteções mais abrangentes contra malware avançado e outras ameaças.\n\n( ) É uma estratégia multicamadas e as soluções de endpoint usam software centralizado que deve ser instalado em cada dispositivo. As plataformas de endpoint usam firewalls, controle de acesso e avaliação de vulnerabilidades para proteção contra ameaças, assim como sistemas maiores.\n\n( ) Os recursos de segurança de endpoint, que devem ser considerados, são a categorização de dados e prevenção de perdas, o monitoramento de ameaças internas, o gerenciamento de rede e o acesso de usuários privilegiados, anti-malware, gateways de e-mails e resposta de detecção de endpoint.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-73",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O ataque do tipo ransomware, em que o invasor ameaça publicar informações privadas sobre a vítima na Internet, por meio do uso de malwares que capturam telas e outras informações privadas, para humilhá-la e fazê-la pagar um resgate, é denominado",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "mobileware."
+   },
+   {
+    "letra": "B",
+    "texto": "adware."
+   },
+   {
+    "letra": "C",
+    "texto": "doxware."
+   },
+   {
+    "letra": "D",
+    "texto": "hoax."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-74",
+  "topicos": [
+   {
+    "id": "continuidade-backup",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à gestão de segurança da informação, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A Gestão da Continuidade de Negócios (GCN) visa a manter as operações mesmo diante de eventos disruptivos, principalmente identificando ameaças potenciais para a organização e os possíveis impactos nas operações de negócio, caso estas ameaças se concretizem.\n\n( ) A Gestão da Continuidade de Negócios (GCN) trata da capacidade estratégica e tática da organização de se planejar e responder a incidentes e interrupções dos negócios, mantendo suas operações em um nível previamente definido pelos gestores.\n\n( ) O Plano de Continuidade de Negócios (PCN) é uma ferramenta de gestão que reconhece ameaças potenciais a uma organização e analisa o impacto que elas podem ter nas operações do dia a dia, bem como fornece uma maneira de mitigar essas ameaças, colocando em prática uma estrutura que permite que as funções-chave do negócio continuem, mesmo que o pior aconteça.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "F – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-75",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à segurança da informação, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A arquitetura Zero Trust implementa práticas de gestão de identidade/acesso e gestão de riscos de segurança da informação, tendo como princípios a verificação implícita, o uso de acesso de privilégio flexível e a suposição de violações."
+   },
+   {
+    "letra": "B",
+    "texto": "O monitoramento de comportamento em redes de computadores permite a implementação de controles de segurança, que representam medidas ou contramedidas de segurança para evitar, impedir, detectar, neutralizar ou minimizar os riscos de segurança para pessoas, propriedades físicas, informações, sistemas de computador ou outros ativos."
+   },
+   {
+    "letra": "C",
+    "texto": "A ferramenta SIEM (Security Information and Event Management) realiza processamento em lotes de registros de logs e eventos, para identificação, análise e correção de vulnerabilidades, buscando implementar abordagem de segurança cibernética com dados de segurança de diversas fontes."
+   },
+   {
+    "letra": "D",
+    "texto": "Os ataques phishing geram dupla preocupação empresarial pela necessidade de retomar os dados que foram corrompidos e pelo risco de vazamento de dados, tendo como medidas preventivas a criação de senhas fortes e a habilitação da verificação em duas etapas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-76",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação às práticas de segurança da informação, analise as afirmativas a seguir.\n\nI. Para garantir a segurança e a integridade das informações em ambientes corporativos devem ser implementadas a Segurança de Endpoints, que se preocupa com a implementação de políticas e ferramentas para proteção de dados confidenciais, e a Prevenção de Perda de Dados (DLP), que se refere à proteção de dispositivos finais, evitando que sejam inadvertidamente compartilhados, acessados ou perdidos.\n\nII. Os testes de segurança realizados para descobrir possíveis falhas, vulnerabilidades e problemas que facilitam ciberataques nos sistemas da organização, são o Red Team, que simula ataques nos sistemas da empresa; o Pentest, para procurar pontos fracos; o de vulnerabilidade, para buscar falhas no sistema da empresa; a avaliação de postura da empresa, tendo como foco o fator humano; e o Bug Bounty, que oferece recompensas a hackers-éticos que encontram vulnerabilidades e falhas nos sistemas.\n\nIII. A segurança em recursos humanos implica a implementação de práticas de gestão correta de dados dos funcionários e clientes, em especial para atender a Lei Geral de Proteção de Dados (LGPD), pois qualquer vazamento de informação pode dar origem ao pagamento de multas e até mesmo a publicização da infração.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-78",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à gestão de riscos de segurança da informação, analise as afirmativas a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) A vida útil do gerenciamento de risco em segurança da informação é uma atividade ampla e organizacional.\n\n( ) A análise de risco qualitativa envolve a avaliação subjetiva de ameaças.\n\n( ) A seleção de controles de segurança, no processo de gerenciamento de riscos em segurança da informação, não é necessária.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – F."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-79",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação ao monitoramento de comportamento em redes de computadores, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Rastreia o tráfego de rede para identificar ameaças e anomalias.\n\n( ) É capaz de detectar atividades suspeitas, como tentativas de acesso a portas não autorizadas e varreduras de rede.\n\n( ) É uma ferramenta usada exclusivamente para fins de conformidade regulatória.\n\nAs afirmativas são, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V"
+   },
+   {
+    "letra": "D",
+    "texto": "V – V – V."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-auditor-interno-ciencia-computacao-80",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Com relação à Data Loss Prevention (DLP), analise as afirmativas a seguir.\n\nI. A DLP ajuda a proteger informações confidenciais, identificando e monitorando o uso de dados sensíveis dentro e fora de uma organização.\n\nII. A DLP geralmente é implementada por meio de soluções de software que podem ser personalizadas de acordo com as necessidades da organização.\n\nIII. A DLP se concentra apenas em prevenir a perda de dados intencional por parte dos empregados, não levando em conta as ameaças externas.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, II e III."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-49",
+  "topicos": [
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.6
+   },
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.5
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Norma NBR ISO/IEC 27001:2013 descreve requisitos para implementar um sistema de gestão de segurança da informação.\n\nDe acordo com esta norma, a organização deve",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "controlar as mudanças planejadas e analisar criticamente as consequências de mudanças não previstas."
+   },
+   {
+    "letra": "B",
+    "texto": "eliminar os resultados das avaliações de risco porque revelam brechas de segurança da informação."
+   },
+   {
+    "letra": "C",
+    "texto": "assegurar que os resultados das auditorias são mantidos inacessíveis aos diretores para impedir ingerências."
+   },
+   {
+    "letra": "D",
+    "texto": "evitar reagir à não conformidade e, conforme apropriado, aceitar as consequências."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-pbh-2023-apg-ciencia-computacao-50",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Diretrizes para o processo de gestão de riscos de segurança da informação são estabelecidas pela Norma NBR ISO/IEC 27005:2019.\n\nDe acordo com esta norma, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Convém que a atividade ou condição que dá origem a um determinado risco seja incentivada."
+   },
+   {
+    "letra": "B",
+    "texto": "Convém que a identificação de riscos exclua aqueles cujas fontes estão além do controle da organização."
+   },
+   {
+    "letra": "C",
+    "texto": "Convém que a responsabilidade pelos ativos seja institucional sem promover responsabilização individualizada."
+   },
+   {
+    "letra": "D",
+    "texto": "Convém que o nível dos riscos seja comparado com os critérios de avaliação e com os critérios para a aceitação do risco."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-1",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A Infraestrutura de Chaves Públicas Brasileira – ICP-Brasil é uma cadeia hierárquica de confiança que viabiliza a emissão de certificados digitais para identificação virtual de cidadãos e de empresas. Sobre a hierarquia da ICP-Brasil, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a Autoridade Certificadora do Tempo (ACT) tem a responsabilidade geral pelo fornecimento do Carimbo do Tempo, que é o conjunto de atributos fornecidos pela parte confiável do tempo que, associado a uma assinatura digital, confere prova da sua existência em determinado período de tempo;"
+   },
+   {
+    "letra": "B",
+    "texto": "o Prestador de Serviço de Suporte (PSS) é responsável pela interface entre o usuário e a Autoridade Certificadora (AC), tendo por objetivo o recebimento, a validação e o encaminhamento de solicitações de emissão ou revogação de certificados digitais;"
+   },
+   {
+    "letra": "C",
+    "texto": "uma Autoridade Certificadora (AC) é uma entidade pública, subordinada à hierarquia da ICP-Brasil, responsável por emitir, distribuir, renovar, revogar e gerenciar certificados digitais;"
+   },
+   {
+    "letra": "D",
+    "texto": "a Autoridade de Registro (AR) verifica se as ACs estão atuando em conformidade com as diretrizes e normas técnicas estabelecidas pelo Comitê Gestor da ICP-Brasil;"
+   },
+   {
+    "letra": "E",
+    "texto": "os Prestadores de Serviço Biométrico (PSBios) gerenciam bancos de dados biométricos e emitem certificados digitais."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-2",
+  "topicos": [
+   {
+    "id": "iso-27001-27002",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A norma ISO/IEC 27001 é um padrão internacional que define requisitos a que um Sistema de Gestão de Segurança da Informação (SGSI) deve atender. Ela se divide em duas partes: o texto da norma em si, que descreve os requisitos de forma abrangente, e o Anexo A, mais detalhado e objetivo, que tem por função:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estabelecer a política de certificação digital;"
+   },
+   {
+    "letra": "B",
+    "texto": "especificar os papéis e responsabilidades da alta administração;"
+   },
+   {
+    "letra": "C",
+    "texto": "delinear o processo de avaliação de riscos;"
+   },
+   {
+    "letra": "D",
+    "texto": "fornecer orientação sobre a implementação de controles de segurança da informação;"
+   },
+   {
+    "letra": "E",
+    "texto": "definir o escopo do Sistema de Gestão de Segurança da Informação."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-3",
+  "topicos": [
+   {
+    "id": "frameworks-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "As recomendações de segurança CIS Critical Security Controls, estruturadas em camadas, envolvem à implementação de um conjunto de controles de segurança. Em sua versão 8, são compostas por 18 níveis ou controles macro. Sobre esses controles, aquele que está definido corretamente de acordo com a especificação é o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "controle CIS 5: Gerenciamento de Controle de Acesso - visa a\nestabelecer e manter a configuração segura de ativos\ncorporativos (dispositivos de usuário final, incluindo portáteis\ne móveis; dispositivos de rede; dispositivos não\ncomputacionais/IoT; e servidores) e software (sistemas\noperacionais e aplicativos);"
+   },
+   {
+    "letra": "B",
+    "texto": "controle CIS 7: Gerenciamento de Controle de Acesso - usa processos e ferramentas para atribuir e gerenciar a autorização de credenciais para contas de usuário, incluindo contas de administrador, bem como contas de serviço, para ativos e software corporativos;"
+   },
+   {
+    "letra": "C",
+    "texto": "controle CIS 1: Gerenciamento Contínuo de Vulnerabilidades - coleta, alerta, revisão e retenção de logs de auditoria de eventos que podem ajudar a detectar, entender ou se recuperar de um ataque;"
+   },
+   {
+    "letra": "D",
+    "texto": "controle CIS 11: Teste de Penetração - indica processos e ferramentas para estabelecer e manter monitoramento de rede abrangente e defesa contra ameaças de segurança em toda a infraestrutura de rede e base de usuários da empresa;"
+   },
+   {
+    "letra": "E",
+    "texto": "controle CIS 3: Proteção de dados - desenvolve processos e controles técnicos para identificar, classificar, manipular, reter e descartar dados com segurança."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-4",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "João foi incumbido de implementar criptografia em seus sistemas de informação para aprimorar o nível de segurança na troca de informações sigilosas entre os analistas da CVM. Entre outras decisões, deve definir se e quando empregar os modelos de criptografia simétrica e assimétrica. Para isso, é necessário levar em consideração que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a criptografia assimétrica utiliza um par de chaves, em que a chave pública é usada para decriptação de mensagens encriptadas pela chave privada correspondente;"
+   },
+   {
+    "letra": "B",
+    "texto": "na criptografia assimétrica, a chave pública pode ser utilizada tanto para autenticação de uma mensagem encriptada pela chave privada correspondente, como para encriptação de mensagens, as quais só podem ser decriptadas pela chave privada correspondente;"
+   },
+   {
+    "letra": "C",
+    "texto": "para autenticação de mensagens na criptografia assimétrica, gera-se um hash da mensagem, que é encriptado com a chave pública, gerando uma assinatura digital;"
+   },
+   {
+    "letra": "D",
+    "texto": "a criptografia assimétrica veio substituir os algoritmos de criptografia simétrica, principalmente em grandes volumes de dados, em virtude de o esforço computacional envolvido na criptografia assimétrica ser normalmente muito menor;"
+   },
+   {
+    "letra": "E",
+    "texto": "a criptografia assimétrica e a simétrica coexistem, sendo a simétrica normalmente utilizada para compartilhar as chaves utilizadas na criptografia assimétrica."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-5",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A equipe de Tecnologia da Informação (TI) de um órgão realizou o processo de hardening nos ativos da organização para minimizar a possibilidade de acessos não autorizados, garantir a disponibilidade do serviço e assegurar a integridade dos dados, mantendo os sistemas estáveis e fidedignos. Uma boa prática de hardening, baseada em IPV4, adotada pela equipe de TI é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "utilizar usuário comum para todos os administradores do ativo para reduzir a quantidade de usuários no sistema, visando a reduzir o acesso indevido e manter a confidencialidade;"
+   },
+   {
+    "letra": "B",
+    "texto": "manter o registro dos usuários sem suas respectivas permissões para preservar a confidencialidade;"
+   },
+   {
+    "letra": "C",
+    "texto": "manter a porta padrão do serviço, garantindo o seu acesso, a fim de preservar a integridade e disponibilidade do ativo;"
+   },
+   {
+    "letra": "D",
+    "texto": "desabilitar os protocolos de descoberta de vizinhança para impedir a inundação da rede com mensagens desnecessárias, mantendo a disponibilidade;"
+   },
+   {
+    "letra": "E",
+    "texto": "ativar serviços não utilizados para usá-los como honey pot no ambiente de produção, garantindo a disponibilidade do serviço principal."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-6",
+  "topicos": [
+   {
+    "id": "iso-27001-27002",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A implementação de um sistema de gestão de segurança da informação (SGSI) baseado na ISO/IEC 27001 envolve diversos processos. Durante o processo de avaliação de riscos da segurança, deve-se:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "priorizar os riscos analisados para o seu tratamento;"
+   },
+   {
+    "letra": "B",
+    "texto": "determinar os controles para implementar as ações para o tratamento dos riscos;"
+   },
+   {
+    "letra": "C",
+    "texto": "obter a aprovação dos proprietários dos riscos para definir a aceitação dos riscos residuais;"
+   },
+   {
+    "letra": "D",
+    "texto": "considerar as interfaces e dependências entre as atividades do órgão;"
+   },
+   {
+    "letra": "E",
+    "texto": "selecionar as opções de tratamento dos riscos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-7",
+  "topicos": [
+   {
+    "id": "iso-27001-27002",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Regularmente, a equipe de gestão de vulnerabilidades realiza auditorias internas nos sistemas operacionais dos ativos escolhidos para verificar a conformidade dos requisitos de segurança estabelecidos para cada ativo. Conforme a ISO/IEC 27002, convém que a equipe observe a seguinte diretriz para a realização das auditorias internas:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os requisitos de auditoria para acesso aos sistemas devem ser definidos pelo proprietário do risco do ativo;"
+   },
+   {
+    "letra": "B",
+    "texto": "os testes de auditoria devem possuir acessos de leitura e escrita para validar as ações realizadas nos softwares e nos dados no ambiente de produção;"
+   },
+   {
+    "letra": "C",
+    "texto": "os testes de auditoria devem ser realizados durante o horário de expediente para refletir o comportamento real do sistema;"
+   },
+   {
+    "letra": "D",
+    "texto": "os acessos devem ser monitorados e registrados para produzir uma trilha de referência;"
+   },
+   {
+    "letra": "E",
+    "texto": "um prazo deve ser definido para a reação a notificações de potenciais vulnerabilidades técnicas relevantes."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-8",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Os gerentes dos departamentos de um órgão público receberam um e-mail com informações específicas sobre suas carreiras, informando-os de que haviam sido selecionados para um evento de mentoria com um especialista em design thinking, que seria totalmente custeado pelo órgão, e que deveriam fazer suas inscrições. No e-mail constava o link para a inscrição, no qual seria necessário se autenticar com as credenciais do sistema de Single Sign-On do órgão. A ETIR (Equipe de Tratamento de Incidentes em Redes) do órgão identificou que os gerentes sofreram um ataque do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "e-mail spoofing;"
+   },
+   {
+    "letra": "B",
+    "texto": "ransomware;"
+   },
+   {
+    "letra": "C",
+    "texto": "phishing;"
+   },
+   {
+    "letra": "D",
+    "texto": "pharming;"
+   },
+   {
+    "letra": "E",
+    "texto": "spear phishing."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-9",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Alguns usuários da rede local de um órgão perceberam que, ao tentar acessar um determinado site, eram sempre direcionados para uma página diferente da dos outros usuários do mesmo órgão. O incidente foi relatado para a ETIR (Equipe de Tratamento de Incidentes em Redes), que identificou que o servidor de DNS que esses usuários consultavam estava desviando o tráfego para um site falso, pois o endereço IP que constava na tabela de tradução de nomes havia sido alterado. A ETIR analisou o incidente e detectou que o servidor DNS consultado havia sofrido um ataque devido a uma vulnerabilidade do DNS. A vulnerabilidade explorada permitiu que o servidor sofresse um ataque do tipo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "IP spoofing;"
+   },
+   {
+    "letra": "B",
+    "texto": "DNS spoofing;"
+   },
+   {
+    "letra": "C",
+    "texto": "phishing;"
+   },
+   {
+    "letra": "D",
+    "texto": "defacement;"
+   },
+   {
+    "letra": "E",
+    "texto": "sniffing."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-10",
+  "topicos": [
+   {
+    "id": "iso-27001-27002",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um sistema de gestão de segurança da informação (SGSI) deve contemplar os requisitos de segurança necessários para assegurar a confidencialidade, integridade e disponibilidade da informação gerada pela organização. É necessário estabelecer o escopo e limites para a abrangência do SGSI. Um aspecto que deve ser considerado na determinação do escopo do SGSI é (são):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a liderança e o comprometimento da Alta Direção com o SGSI;"
+   },
+   {
+    "letra": "B",
+    "texto": "a promoção da melhoria contínua do SGSI;"
+   },
+   {
+    "letra": "C",
+    "texto": "os critérios para aceitação dos riscos a serem tratados pelo SGSI;"
+   },
+   {
+    "letra": "D",
+    "texto": "as questões internas e externas que afetam o alcance dos resultados do SGSI;"
+   },
+   {
+    "letra": "E",
+    "texto": "os recursos para o alcance dos objetivos do SGSI."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-11",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um plano de gerenciamento de riscos deve identificar os riscos dos ativos, determinando o seu nível, a probabilidade de sua ocorrência e seu impacto para a organização. Após a avaliação dos riscos, deve-se escolher a opção mais adequada para seu tratamento, considerando o custo para sua implementação e os benefícios esperados. A opção de tratamento de risco que permite gerenciar o seu nível por meio da inclusão, exclusão ou alteração de controles, a fim de que o risco residual seja aceitável, é o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "modificação do risco;"
+   },
+   {
+    "letra": "B",
+    "texto": "retenção do risco;"
+   },
+   {
+    "letra": "C",
+    "texto": "ação de evitar o risco;"
+   },
+   {
+    "letra": "D",
+    "texto": "compartilhamento do risco;"
+   },
+   {
+    "letra": "E",
+    "texto": "aceitação do risco."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-12",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A fim de complementar o trabalho de gestão de vulnerabilidades nos ativos da organização, a equipe de segurança implementou uma solução para auxiliar no tratamento das vulnerabilidades residuais que podem colocar a organização em risco de ataques cibernéticos. A solução detecta precocemente as ameaças, correlacionando os eventos de segurança dos ativos, por meio da análise de seus logs, com comportamentos anômalos e ofensivos contra eles, permitindo algumas ações automáticas de resposta ao incidente. A solução contratada pela equipe de segurança é um:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "IDS (Intrusion Detection System);"
+   },
+   {
+    "letra": "B",
+    "texto": "IPS (Intrusion Prevention System);"
+   },
+   {
+    "letra": "C",
+    "texto": "IAM (Identity Access Management);"
+   },
+   {
+    "letra": "D",
+    "texto": "firewall;"
+   },
+   {
+    "letra": "E",
+    "texto": "SIEM (Security Information and Event Management)."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-13",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A fim de incrementar a segurança da rede da organização, a equipe de segurança instalou sistemas de detecção de intrusão (IDS – Intrusion Detection System) para monitorar a rede, identificando os eventos que violem suas regras de segurança. O IDS instalado baseia sua detecção na análise do comportamento do tráfego, comparando-o com seu comportamento padrão. O tipo de IDS instalado foi o:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "host-based com detecção de anomalia;"
+   },
+   {
+    "letra": "B",
+    "texto": "network-based com detecção de anomalia;"
+   },
+   {
+    "letra": "C",
+    "texto": "host-based com detecção de assinatura;"
+   },
+   {
+    "letra": "D",
+    "texto": "network-based com detecção de assinatura;"
+   },
+   {
+    "letra": "E",
+    "texto": "host-based com análise de protocolo."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-14",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Wallace pertence a um Blue Team da Comissão de Valores Mobiliários (CVM) e tem a função de proteger as infraestruturas, tecnologias e aplicações corporativas. Deve ainda ter a prontidão necessária para prevenir, identificar, conter, mitigar e responder a qualquer tentativa de acesso indevido ou ataque cibernético. Como forma de testar sua equipe, Wallace simulou um ataque de negação de serviço distribuído (DDoS) no DNS por meio de DNS Replay. Para executar essa simulação, Wallace fez uso da ferramenta:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "drool;"
+   },
+   {
+    "letra": "B",
+    "texto": "manuka;"
+   },
+   {
+    "letra": "C",
+    "texto": "dyninst;"
+   },
+   {
+    "letra": "D",
+    "texto": "eztools;"
+   },
+   {
+    "letra": "E",
+    "texto": "sooty."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-19",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para reduzir o recebimento de e-mails falsos de outros domínios, a equipe de Tecnologia da Informação (TI) do órgão configurou o SPF (Sender Policy Framework) em seus servidores de domínio que estão hospedados na nuvem. Foi realizada uma configuração no SPF para permitir que uma mensagem não seja rejeitada caso a consulta ao domínio de origem informe que o IP do servidor de e-mail não está cadastrado, implementando-se assim a técnica de greylisting. A configuração SPF realizada pela equipe de TI foi:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Fail;"
+   },
+   {
+    "letra": "B",
+    "texto": "SoftFail;"
+   },
+   {
+    "letra": "C",
+    "texto": "Pass;"
+   },
+   {
+    "letra": "D",
+    "texto": "Neutral;"
+   },
+   {
+    "letra": "E",
+    "texto": "TempError."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-20",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A fim de incrementar a reputação do domínio da organização, a equipe de Tecnologia da Informação (TI) adotou o DMARC (Domain-based Message Authentication, Reporting & Conformance) para a autenticação de seus e-mails, implementando uma política que salva e-mails que apresentam falhas de autenticação na pasta de spam. A política DMARC implementada pela equipe de TI é a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "none;"
+   },
+   {
+    "letra": "B",
+    "texto": "relaxed mode;"
+   },
+   {
+    "letra": "C",
+    "texto": "quarantine;"
+   },
+   {
+    "letra": "D",
+    "texto": "strict mode;"
+   },
+   {
+    "letra": "E",
+    "texto": "reject."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-21",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma organização, para garantir a autenticidade do emissor e a integridade do e-mail enviado, foi implementado o processo de autenticação DKIM. Sobre o DKIM é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "utiliza criptografia simétrica;"
+   },
+   {
+    "letra": "B",
+    "texto": "a chave pública para validação da assinatura fica disponível no servidor de DNS;"
+   },
+   {
+    "letra": "C",
+    "texto": "a chave privada para assinatura do e-mail fica disponível no servidor de e-mail;"
+   },
+   {
+    "letra": "D",
+    "texto": "seu uso não altera o cabeçalho da mensagem;"
+   },
+   {
+    "letra": "E",
+    "texto": "criptografa o e-mail inteiro."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-22",
+  "topicos": [
+   {
+    "id": "mfa",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Vanesa foi designada para configurar um Tenant do Office 365 para uma empresa de médio porte que deseja migrar todos os seus serviços de e-mail para a nuvem. Ela precisa garantir que a configuração esteja otimizada para segurança, desempenho e conformidade. Considerando as melhores práticas para a configuração de um Tenant do Office 365, a ação que a analista Vanesa deve executar é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "definir políticas de senha fracas para facilitar o acesso dos usuários;"
+   },
+   {
+    "letra": "B",
+    "texto": "habilitar o Multi-Factor Authentication (MFA) para todas as contas de usuário;"
+   },
+   {
+    "letra": "C",
+    "texto": "configurar todos os usuários para usar apenas o protocolo POP3, pois é o mais antigo e testado;"
+   },
+   {
+    "letra": "D",
+    "texto": "desativar o acesso ao Exchange Online para evitar possíveis ataques cibernéticos;"
+   },
+   {
+    "letra": "E",
+    "texto": "permitir o auto-forwarding de e-mails para domínios externos para promover a flexibilidade de comunicação."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-30",
+  "topicos": [
+   {
+    "id": "iam-sso-saml-oauth",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista André foi contratado para aprimorar os protocolos de segurança de uma organização. Ele está ciente de que a eficácia do sistema de segurança depende crucialmente da correta implementação e compreensão dos mecanismos de autenticação e autorização. Nesse contexto, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a importância da autenticação reside em assegurar que os usuários acessem exclusivamente os recursos que lhes são explicitamente permitidos;"
+   },
+   {
+    "letra": "B",
+    "texto": "a autorização é caracterizada por elementos que apenas os usuários possuem e conhecem, podendo ser implementada através de diversas metodologias;"
+   },
+   {
+    "letra": "C",
+    "texto": "a expressão \"algo que você tem\" é aplicável a elementos como senhas, PINs e respostas para perguntas de segurança;"
+   },
+   {
+    "letra": "D",
+    "texto": "o foco da autenticação está em confirmar a identidade alegada pelo usuário, assegurando que ele é, de fato, quem diz ser;"
+   },
+   {
+    "letra": "E",
+    "texto": "o objetivo da autenticação é definir as permissões e atividades acessíveis ao usuário após sua identidade ser confirmada."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-33",
+  "topicos": [
+   {
+    "id": "continuidade-backup",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um sistema de gestão de documentos administrativos possui o plano de backup a seguir, com a execução das cópias dos dados, realizadas sempre às 23:00 do dia, com RPO (Recovery Point Object) de 24 horas. O backup completo possui duração de 240 minutos e o backup diferencial, de 25 minutos. Dia 1 – backup completo Dia 2 – backup diferencial Dia 3 – backup diferencial Dia 4 – backup diferencial No dia 5, o administrador do sistema identificou uma invasão no servidor que acarretou o comprometimento dos dados a partir de 22:15h do dia 4. Para recuperar o sistema, o administrador instalou um novo servidor e precisou restaurar o backup íntegro e mais atualizado anterior à invasão, que atendesse ao RPO definido. Para atender aos requisitos de recuperação do sistema, o administrador restaurou sequencialmente os backups dos dias:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Dia 1 + Dia 2 + Dia 3 + Dia 4;"
+   },
+   {
+    "letra": "B",
+    "texto": "Dia 1 + Dia 2 + Dia 3;"
+   },
+   {
+    "letra": "C",
+    "texto": "Dia 1 + Dia 2;"
+   },
+   {
+    "letra": "D",
+    "texto": "Dia 1 + Dia 3;"
+   },
+   {
+    "letra": "E",
+    "texto": "Dia 1 + Dia 4."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-38",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "A empresa K está implementando uma solução de autenticação de segurança baseada no protocolo RADIUS com objetivo de melhorar a segurança em sua rede sem fio. Para a execução dessa tarefa, a empresa está buscando um arcabouço de autenticação que forneça autenticação mútua e baseada em certificados do cliente e da rede por meio de um canal criptografado (ou túnel), bem como um meio para derivar chaves WEP dinâmicas, por usuário e por sessão. O arcabouço também deve requerer apenas certificados do lado do servidor. A empresa K implementará o método de protocolo de autenticação extensível (EAP) denominado:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "EAP-MD5;"
+   },
+   {
+    "letra": "B",
+    "texto": "EAP-TLS;"
+   },
+   {
+    "letra": "C",
+    "texto": "AP-SIM;"
+   },
+   {
+    "letra": "D",
+    "texto": "EAP-AKA;"
+   },
+   {
+    "letra": "E",
+    "texto": "EAP-TTLS."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-46",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Foi configurado o Snort com a seguinte regra:\n\nAlert tcp $BINARIO any - > $HEXA any\\\n(msg: “SCAN SYN FIN” flags: SF, 12;\\\nreference: arachnids, 198: classtype: attempted\n\nAnalisando a regra acima, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "está sendo especificada a porta 12 como origem;"
+   },
+   {
+    "letra": "B",
+    "texto": "está sendo especificada a porta 198 como destino;"
+   },
+   {
+    "letra": "C",
+    "texto": "está sendo verificado apenas se os bits SYN e FIN estão com valor 1;"
+   },
+   {
+    "letra": "D",
+    "texto": "a “\\” é reservada no Snort e está sendo usada para escrever instruções em uma única linha;"
+   },
+   {
+    "letra": "E",
+    "texto": "os nomes $BINARIO e $HEXA são nomes de variáveis predefinidos para especificar tipos de arquivos."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-47",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Luís, analista da CVM, recebeu do encarregado de segurança a demanda de especificar um equipamento que seja capaz de fazer o controle de serviço, de direção, de usuário e de comportamento. Luís especificou um:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ids;"
+   },
+   {
+    "letra": "B",
+    "texto": "snort;"
+   },
+   {
+    "letra": "C",
+    "texto": "dnssec;"
+   },
+   {
+    "letra": "D",
+    "texto": "firewall;"
+   },
+   {
+    "letra": "E",
+    "texto": "proxy de aplicação."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-infra-tarde-66",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "A gestão de riscos relacionados à TI deve ser realizada de forma integrada à gestão corporativa de riscos, com uma abordagem de balanceamento de custos e benefícios. Diante do contexto apresentado, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "o investimento necessário para a mitigação do risco deverá ser balizado pelo desejo do gerente de TI. É importante comunicar a tolerância e as probabilidades de ocorrência do risco correspondente;"
+   },
+   {
+    "letra": "B",
+    "texto": "em organizações com qualquer nível de governança corporativa, é estabelecido um sistema de gestão de riscos operacionais já com metodologias estabelecidas e com mapas de risco por processo de negócio ou por serviços;"
+   },
+   {
+    "letra": "C",
+    "texto": "a avaliação de riscos implica coletar dados e identificar eventos (importantes ameaças reais que exploram significativas vulnerabilidades) com potenciais impactos negativos nos objetivos ou nas operações da organização;"
+   },
+   {
+    "letra": "D",
+    "texto": "a manutenção e monitoramento do plano de ação de risco envolvem também a obtenção de aprovações para ações recomendadas, a aceitação de quaisquer riscos residuais e a garantia de que as ações aprovadas sejam assumidas pelos donos dos processos afetados;"
+   },
+   {
+    "letra": "E",
+    "texto": "qualquer impacto em potencial, independente de afetar ou não os objetivos da empresa, causado por um evento não planejado deve ser identificado, analisado e avaliado. Estratégias de mitigação de risco devem ser adotadas para minimizar o risco residual a níveis aceitáveis."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-6",
+  "topicos": [
+   {
+    "id": "privacidade-por-padrao",
+    "confianca": 0.75
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe os conjuntos de dados a seguir.\n\nConjunto de Dados Sensíveis A:\nID | Nome | Profissão | CEP | Situação\n10 | Luis Alberto Nascimento | Agente Autonomo | 20321-560 | Em Análise\n11 | Juliana Lopes Quinta | Agente Fiduciário | 70125-120 | Suspenso\n12 | Dércio Roberto Cunha | Analista de Sistemas | 15080-121 | Cancelado\n13 | Edson Nilo do Nascimento | Engenheiro de Software | 32800-090 | Normal\n\nConjunto de Dados B:\nID | Nome | Profissão | CEP | Situação\n2 | Luis Alberto Souza | Agente | 20321 | Sem acesso\n4 | Juliana Lima Quinta | Agente | 70125 | Sem acesso\n6 | Dércio Rui Cunha | Profissional de TI | 15080 | Sem acesso\n8 | Edson Nilo da Silva | Profissional de TI | 32800 | Com acesso\n\nPara desidentificar o Conjunto de Dados Sensíveis A e gerar o Conjunto de Dados B, a técnica de anonimização que deve ser aplicada é o(a):",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "adição de ruído no atributo ID;"
+   },
+   {
+    "letra": "B",
+    "texto": "truncagem no atributo Nome;"
+   },
+   {
+    "letra": "C",
+    "texto": "encobrimento no atributo Profissão;"
+   },
+   {
+    "letra": "D",
+    "texto": "supressão no atributo CEP;"
+   },
+   {
+    "letra": "E",
+    "texto": "blurring no atributo Situação."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-24",
+  "topicos": [
+   {
+    "id": "privacidade-por-padrao",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma certa organização gostaria de compartilhar dados com um grupo de pesquisadores de uma universidade para a condução de um estudo sobre problemas ergonômicos nos seus escritórios. Entre os dados coletados, há informações sensíveis sobre seus funcionários; portanto, o responsável pela coleta decidiu anonimizar os dados. Isso foi feito removendo-se nomes e outros campos identificadores e adicionando-se um número identificador próprio a cada funcionário. Dessa forma, a identidade dos funcionários seria preservada. Após a verificação de uma amostra, o pesquisador responsável pelo estudo recomendou medidas que deveriam ser aplicadas antes que os dados pudessem ser aceitos para o estudo. O problema que mais provavelmente motivou a recomendação do pesquisador e uma medida que pode mitigar esse problema são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os dados podem ser reidentificados usando uma combinação dos campos restantes → embaralhamento dos campos;"
+   },
+   {
+    "letra": "B",
+    "texto": "o número identificador não é suficiente para separar os dados → hashing usando os campos restantes;"
+   },
+   {
+    "letra": "C",
+    "texto": "os dados podem ser reidentificados utilizando dados externos ao conjunto compartilhado → privacidade diferencial;"
+   },
+   {
+    "letra": "D",
+    "texto": "os dados podem ser reidentificados através de engenharia reversa do número identificador → randomização não linear dos identificadores;"
+   },
+   {
+    "letra": "E",
+    "texto": "o campos restantes podem ser usados para deduzir informação não inclusa no conjunto de dados → k-anonimato."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-62",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.75
+   }
+  ],
+  "comando": null,
+  "enunciado": "As políticas de controle de acesso em sistemas computacionais são fundamentais para garantir a segurança e a integridade dos dados, regulando quem pode acessar, modificar ou interagir com recursos específicos. A política de controle de acesso cujo procedimento baseia-se na comparação de rótulos de segurança com autorizações que indicam quais entidades do sistema têm direito a acessar determinados recursos é a de controle de acesso",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "discricionário."
+   },
+   {
+    "letra": "B",
+    "texto": "mandatório."
+   },
+   {
+    "letra": "C",
+    "texto": "por entrada confiável."
+   },
+   {
+    "letra": "D",
+    "texto": "por papéis."
+   },
+   {
+    "letra": "E",
+    "texto": "por privilégio mínimo."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-63",
+  "topicos": [
+   {
+    "id": "seguranca-web",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A OWASP Top 10 é uma lista amplamente reconhecida das vulnerabilidades mais críticas em aplicações web, criada pela Open Web Application Security Project (OWASP). Atualizada periodicamente, a lista destaca as principais falhas de segurança que podem ser exploradas por atacantes. Com foco em orientar desenvolvedores e equipes de segurança, a OWASP Top 10 serve como uma referência essencial para proteger aplicações web e melhorar as práticas de desenvolvimento seguro. Em sua versão OWASP Top 10:2021, identificamos como uma categoria de vulnerabilidade",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a falsificação de solicitação do lado do servidor."
+   },
+   {
+    "letra": "B",
+    "texto": "a proteção da cadeia de suprimentos de software."
+   },
+   {
+    "letra": "C",
+    "texto": "a proteção do ambiente de engenharia."
+   },
+   {
+    "letra": "D",
+    "texto": "o treinamento operacional."
+   },
+   {
+    "letra": "E",
+    "texto": "o uso de recursos de linguagens e frameworks."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-desenvolvimento-64",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.75
+   }
+  ],
+  "comando": null,
+  "enunciado": "A arquitetura de segurança X.800 para o modelo OSI define mecanismos de segurança próprios, que podem ser incorporados à uma camada de protocolo específica com o objetivo de oferecer serviços de segurança OSI, ou mecanismos de segurança disseminados, que não são específicos de uma camada ou serviço. Assinale a opção que indica um mecanismo de segurança específico.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Detecção de evento."
+   },
+   {
+    "letra": "B",
+    "texto": "Funcionalidade confiável."
+   },
+   {
+    "letra": "C",
+    "texto": "Preenchimento de tráfego."
+   },
+   {
+    "letra": "D",
+    "texto": "Rótulo de segurança."
+   },
+   {
+    "letra": "E",
+    "texto": "Trilha de auditoria de segurança."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-48",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um administrador de rede está configurando um dos protocolos de segurança da família IPSec, sendo que este é o que realiza a troca e gerenciamento de chaves entre remetente e destinatário, auxiliando também na troca de mensagens dos outros algoritmos e protocolos. Esse protocolo do IPSec é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "ESP."
+   },
+   {
+    "letra": "B",
+    "texto": "IKE."
+   },
+   {
+    "letra": "C",
+    "texto": "NAT."
+   },
+   {
+    "letra": "D",
+    "texto": "SPD."
+   },
+   {
+    "letra": "E",
+    "texto": "SPI."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-49",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um ambiente de rede de computadores, utilizado para transmissão e recepção de mensagens, implementou-se um sistema para envio e admissão segura das mesmas, utilizando algoritmos com funções criptográficas, que são aplicados para prover a integridade das mensagens, permitindo-se verificar se a mensagem enviada foi ou não alterada. Um exemplo de algoritmo que utiliza esse modelo de função é o",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CRC3."
+   },
+   {
+    "letra": "B",
+    "texto": "DSA."
+   },
+   {
+    "letra": "C",
+    "texto": "L2TP."
+   },
+   {
+    "letra": "D",
+    "texto": "PPTP."
+   },
+   {
+    "letra": "E",
+    "texto": "SHA-1."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-51",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa de dados computacionais precisa instalar um sistema de detecção de intrusos (IDS) que funciona verificando trechos de código, guardados em um banco de dados, que são usados para comparar com trechos de pacotes recebidos e possibilitam detectar e impedir variantes de malwares ou vírus de infectar todo a rede da empresa. Esse tipo de IDS é o de detecção baseado em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "anomalias."
+   },
+   {
+    "letra": "B",
+    "texto": "assinaturas."
+   },
+   {
+    "letra": "C",
+    "texto": "protocolos."
+   },
+   {
+    "letra": "D",
+    "texto": "reputação."
+   },
+   {
+    "letra": "E",
+    "texto": "comportamento."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-52",
+  "topicos": [
+   {
+    "id": "solucoes-seguranca",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um administrador de uma rede cabeada providenciou uma instalação de um sistema de prevenção de intrusos (IPS), no qual ele é instalado apenas em pontos estratégicos da rede para monitorar todo o tráfego dessa rede e verificar de forma proativa se há ameaças ou ataques. Esse tipo de IPS é identificado como",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "NBA."
+   },
+   {
+    "letra": "B",
+    "texto": "AIPS."
+   },
+   {
+    "letra": "C",
+    "texto": "HIPS."
+   },
+   {
+    "letra": "D",
+    "texto": "NIPS."
+   },
+   {
+    "letra": "E",
+    "texto": "WIPS."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-53",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma empresa, foi resolvido, para aumentar o grau de segurança da rede, instalar uma solução de segurança baseada no método Breach and Attack Simulation (BAS). Para que essa solução seja bem-sucedida, é necessário que seja conduzido o ciclo de vida dessa solução na ordem correta e de forma plena. Sendo assim, esse ciclo de vida de testes BAS precisa ser constituído das seguintes etapas:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "configurar defesas contra ameaças e ataques; simular e\n     comparar resultados desses ataques; identificar ataques e\n     informar relatórios diários de ataques."
+   },
+   {
+    "letra": "B",
+    "texto": "configurar defesas contra ameaças e ataques; visualizar\n     relatório com os resultados; realizar simulações de ataques e\n     corrigir e mitigar as vulnerabilidades encontradas."
+   },
+   {
+    "letra": "C",
+    "texto": "inserir dados novos de segurança; testar ameaças e ataques\n     comuns; alterar os relatórios de resultados e simular outras\n     vulnerabilidades sobre demanda."
+   },
+   {
+    "letra": "D",
+    "texto": "simular as ameaças possíveis; alterar dados de segurança\n     conforme as vulnerabilidades; classificar e priorizar as\n     vulnerabilidades e informar relatórios diários de ataques."
+   },
+   {
+    "letra": "E",
+    "texto": "simular ameaças e ataques; visualizar relatórios com os\n     resultados; classificar e priorizar as vulnerabilidades e corrigir\n     e mitigar as vulnerabilidades encontradas."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-55",
+  "topicos": [
+   {
+    "id": "privacidade-por-padrao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma equipe de gerência de dados de uma rede de computadores de um órgão público, buscando utilizar técnicas de anonimização, pretende aplicar a técnica de supressão de atributos. Essa técnica é utilizada quando",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "for o caso do atributo ser data ou numérico, mesmo que não seja identificador único, de modo a facilitar a anonimização dos dados associados."
+   },
+   {
+    "letra": "B",
+    "texto": "for o caso do atributo ser muito genérico gerando informações muito comuns, dificultando a intenção de manter dados de forma anônima."
+   },
+   {
+    "letra": "C",
+    "texto": "o valor de um atributo é composto por uma cadeia de caracteres cuja supressão seja necessária para fornecer o grau de anonimidade a informação completa."
+   },
+   {
+    "letra": "D",
+    "texto": "um atributo não é necessário no conjunto de dados anonimizado, ou quando o atributo não pode, de outra forma, ser anonimizado adequadamente com outra técnica."
+   },
+   {
+    "letra": "E",
+    "texto": "um atributo precisa ser distinguido de outros, de modo que nenhum valor desse ou nenhuma referência implícita dele deve ser mantida."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-56",
+  "topicos": [
+   {
+    "id": "iso-27001-27002",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa, aplicando a ABNT NBR ISO/IEC 27002: 2022, viu-se diante da aplicação do controle organizacional, no item de preparação e planejamento de gerenciamento de incidentes de segurança da informação. Segundo essa norma, o propósito desse item é garantir",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "conformidade da política de segurança com os requisitos legais, estatutários, regulatórios e contratuais relacionados a situação."
+   },
+   {
+    "letra": "B",
+    "texto": "implantação de uma política de segurança da informação que é operada de acordo com a política organizacional"
+   },
+   {
+    "letra": "C",
+    "texto": "gerenciamento de evidências consistentes e eficazes relacionado aos incidentes de segurança da informação, para ações disciplinares."
+   },
+   {
+    "letra": "D",
+    "texto": "proteção das informações e outros ativos associados no momento em que uma falha na segurança de informação ocorrer."
+   },
+   {
+    "letra": "E",
+    "texto": "rapidez, eficácia, consistência e respostas ordenadas aos incidentes de Segurança da Informação, incluindo comunicação nos eventos."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-57",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Caso uma empresa, aplicando a NBR ISO 31000:2018, que trata de gestão de riscos, esteja trabalhando no processo de compreensão da natureza de riscos físicos e tecnológicos da empresa, procurando considerar de forma detalhada, incertezas, fontes de risco, consequências, cenários, controles e eficácia dos controles, significa que está se trabalhando com o processo de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Avaliação de riscos."
+   },
+   {
+    "letra": "B",
+    "texto": "Definição de escopo."
+   },
+   {
+    "letra": "C",
+    "texto": "Monitoramento dos riscos."
+   },
+   {
+    "letra": "D",
+    "texto": "Seleção das soluções contra riscos."
+   },
+   {
+    "letra": "E",
+    "texto": "Tratamento das situações de riscos."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-58",
+  "topicos": [
+   {
+    "id": "tratamento-incidentes",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa aplicando a norma NIST SP 800-61 para tratamento e gerência de respostas a incidentes, precisa definir as regras para priorizar o tratamento do incidente. De acordo com essa norma, um dos fatores de relevância para determinar essa prioridade diz respeito ao tamanho do incidente e o tipo de recursos que ele afeta, influenciando na quantidade de tempo e recursos que deverão ser gastos no restabelecimento ao normal, por conta desse incidente. Esse fator é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a sinalização de incidentes."
+   },
+   {
+    "letra": "B",
+    "texto": "a recuperabilidade do incidente."
+   },
+   {
+    "letra": "C",
+    "texto": "a preparação contra os incidentes."
+   },
+   {
+    "letra": "D",
+    "texto": "o impacto da informação envolvida."
+   },
+   {
+    "letra": "E",
+    "texto": "a funcionalidade envolvida no incidente."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-dataprev-2024-ati-seguranca-69",
+  "topicos": [
+   {
+    "id": "seguranca-nuvem-conteineres",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa de TI está instalando um sistema de segurança para um ambiente em nuvem de Plataforma como Serviço (PaaS). Nesse caso, precisa-se dividir as responsabilidades relativas à segurança de todo ambiente de nuvem (infraestrutura, acesso, banco de dados etc). Nesse tipo de aplicação (a PaaS), cabe ao provedor de serviços de nuvem ser responsável por proteger",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "os dados, aplicativos, controles de rede virtual, sistema operacional e acessos de usuários."
+   },
+   {
+    "letra": "B",
+    "texto": "o controle de rede virtual, dados internos, middleware, rede física e aplicativos."
+   },
+   {
+    "letra": "C",
+    "texto": "a computação, acesso de usuários, acesso de administradores, middleware e configurações específicas."
+   },
+   {
+    "letra": "D",
+    "texto": "o middleware, controle de rede virtual, dados internos, configurações específicas e aplicativos."
+   },
+   {
+    "letra": "E",
+    "texto": "a rede física, computação, armazenamento, os controles de rede virtual e o sistema operacional."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-79",
+  "topicos": [
+   {
+    "id": "iso-27001-27002",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O analista Tiago foi incumbido de implementar, em determinado setor do MPU, dois controles previstos na NBR ISO/IEC 27001: o controle de trabalho remoto e o controle de mídia de armazenamento. A fim de harmonizar essa implementação com outras determinações do MPU que podem ser aplicáveis ao escopo de determinado controle, o analista deve ter em mente qual é o tipo de controle que está sendo implementado, à luz da norma. À luz da NBR ISO/IEC 27001, os controles sendo implementados por Tiago pertencem, respectivamente, às categorias:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pessoal e físico;"
+   },
+   {
+    "letra": "B",
+    "texto": "tecnológico e físico;"
+   },
+   {
+    "letra": "C",
+    "texto": "tecnológico e pessoal;"
+   },
+   {
+    "letra": "D",
+    "texto": "tecnológico e organizacional;"
+   },
+   {
+    "letra": "E",
+    "texto": "organizacional e tecnológico."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-desenvolvimento-sistemas-80",
+  "topicos": [
+   {
+    "id": "iam-sso-saml-oauth",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A analista Daniela está implementando o módulo de autenticação de um sistema, com base no protocolo OpenID Connect (OIDC). Na rotina de verificação da autenticação, Daniela deve avaliar se o ID Token, retornado pelo servidor OIDC, foi emitido em um horário considerado válido. Para avaliar o horário de emissão do token, Daniela deve extrair do ID Token o valor do atributo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "jti;"
+   },
+   {
+    "letra": "B",
+    "texto": "iat;"
+   },
+   {
+    "letra": "C",
+    "texto": "tid;"
+   },
+   {
+    "letra": "D",
+    "texto": "rat;"
+   },
+   {
+    "letra": "E",
+    "texto": "exp."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-49",
+  "topicos": [
+   {
+    "id": "politica-normas-gsi",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "O diretor de TIC Bruno está implementando o Framework de Privacidade e Segurança da Informação no MPU de acordo com o Guia da Secretaria de Governo Digital. A metodologia para implementação desse framework é composta pela atuação de um Sistema de Controle Interno (SCI) que é dividido em linhas de defesa. A primeira linha de defesa é responsável por identificar, avaliar, controlar e mitigar os riscos, guiando o desenvolvimento e a implementação de políticas e procedimentos internos destinados a garantir que as atividades sejam realizadas de acordo com as metas e objetivos da organização. Para atuar na primeira linha de defesa do SCI, Bruno deve coordenar ações para a definição:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "dos proprietários de ativos;"
+   },
+   {
+    "letra": "B",
+    "texto": "da Auditoria Interna (Audin);"
+   },
+   {
+    "letra": "C",
+    "texto": "da Secretaria de Controle Interno (Ciset);"
+   },
+   {
+    "letra": "D",
+    "texto": "da Autoridade Corporativa de Proteção de Dados;"
+   },
+   {
+    "letra": "E",
+    "texto": "da Equipe de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos (ETIR)."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-51",
+  "topicos": [
+   {
+    "id": "seguranca-nuvem-conteineres",
+    "confianca": 0.75
+   }
+  ],
+  "comando": null,
+  "enunciado": "A empresa Y foi contratada para eliminar/mitigar as ameaças existentes após a migração dos serviços de uma multinacional para a nuvem. A empresa Y iniciou o processo de identificação dessas ameaças na nova infraestrutura utilizada e elencou como principais ameaças a serem trabalhadas: funcionários maliciosos, perda de dados ou vazamento e perfis de risco desconhecido. Como contramedidas a essas ameaças, a empresa Y deverá implementar, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a adoção de técnicas de autenticação fortes de dois fatores, sempre que possível (monitoramento e envio de alertas sobre informações necessárias) e processos iniciais mais rigorosos de registro e validação;"
+   },
+   {
+    "letra": "B",
+    "texto": "o monitoramento de listas negras públicas para os seus próprios blocos de rede, e a garantia de que os fortes controles de autenticação e de acesso estejam implementados com as transmissões sendo encriptadas;"
+   },
+   {
+    "letra": "C",
+    "texto": "a determinação de processos de notificação de violação de segurança, a análise da proteção dos dados em tempo de projeto e de execução, e a divulgação dos registros históricos e dos dados correlatos;"
+   },
+   {
+    "letra": "D",
+    "texto": "a proibição do compartilhamento das credenciais da conta entre usuários e serviços, a utilização de técnicas de autenticação fortes de dois fatores, sempre que possível, e o emprego de monitoração proativa para detectar atividades não autorizadas;"
+   },
+   {
+    "letra": "E",
+    "texto": "a condução de varreduras de vulnerabilidades e auditorias de configuração, o monitoramento do ambiente para mudanças/atividades não autorizadas, e a exigência de transparência nas práticas gerais de segurança e de gerenciamento de informações, bem como de relatórios de conformidade."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-55",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Departamento de Segurança do Ministério Público da União (MPU) precisa cifrar um documento para outro departamento de forma a reduzir a necessidade de processamento. Resolveu fazer uso de uma cifra de transposição com a técnica cerca de trilho, pois esse tipo de cifra é um componente das cifras simétricas. A intenção é escrever a mensagem linha a linha e ler por coluna. A ordem de leitura das colunas determina a chave do algoritmo. O texto cifrado é: MINISTERIOPUBLICODAUNIAO. Após a execução da cifra, o Departamento de Segurança terá como saída, sendo a chave 4132:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "MSIBONITOLDINEPIAAIRUCUO;"
+   },
+   {
+    "letra": "B",
+    "texto": "IRUCUONEPIAAITOLDIMSIBON;"
+   },
+   {
+    "letra": "C",
+    "texto": "ITOLDIIRUCUONEPIAAMSIBON;"
+   },
+   {
+    "letra": "D",
+    "texto": "NEPIAAMSIBONITOLDIIRUCUO;"
+   },
+   {
+    "letra": "E",
+    "texto": "ITOLDIMSIBONIRUCUONEPIAA."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-56",
+  "topicos": [
+   {
+    "id": "ataques-vulnerabilidades",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Lara é analista de segurança e está trabalhando em uma aplicação de detecção de cor da pele que seja capaz de identificar características faciais em indivíduos. Após muitos testes, Lara identificou uma brecha de segurança que usa a esteganografia para a ocultação de informações dentro de mídias digitais, adaptando o processo de incorporação às características específicas da mídia de cobertura. Tal fato dificulta a descoberta de um ataque via ocultação da informação. A brecha de segurança descoberta por Lara faz uso da esteganografia:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "social;"
+   },
+   {
+    "letra": "B",
+    "texto": "em mídia de streaming;"
+   },
+   {
+    "letra": "C",
+    "texto": "adaptativa;"
+   },
+   {
+    "letra": "D",
+    "texto": "física;"
+   },
+   {
+    "letra": "E",
+    "texto": "em sistemas IoT (Internet das coisas)."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-57",
+  "topicos": [
+   {
+    "id": "iso-27001-27002",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Karen é funcionária pública do Ministério Público da União (MPU) e foi designada para determinar e implementar controles de acordo com a Norma ABNT NBR ISO/IEC 27002:2022 para tratamento de riscos de segurança da informação em um sistema de gestão de segurança da informação (SGSI) do MPU, baseado na ABNT NBR ISO/IEC 27001. Entretanto, para iniciar esse processo, Karen precisará determinar, junto com a organização, os requisitos de segurança necessários para atender a demanda do MPU. Para identificar esses requisitos, as principais fontes de requisitos, segundo a Norma ABNT NBR ISO/IEC 27002:2022, observadas por Karen, são:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "avaliação de riscos da organização, considerando estratégia e os objetivos globais de negócios e requisitos legais que devem ser cumpridos;"
+   },
+   {
+    "letra": "B",
+    "texto": "plano estratégico de Tecnologia da Informação, além de seus requisitos contratuais com as partes interessadas e seu ambiente sociocultural;"
+   },
+   {
+    "letra": "C",
+    "texto": "plano de continuidade de negócios e conjunto de princípios, objetivos e requisitos de negócios para as etapas do ciclo de vida da informação do MPU;"
+   },
+   {
+    "letra": "D",
+    "texto": "sistema de gestão e continuidade de negócios e avaliação de riscos da organização;"
+   },
+   {
+    "letra": "E",
+    "texto": "plano de continuidade de negócios e requisitos regulamentares a serem cumpridos pela organização, assim como suas partes interessadas."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-63",
+  "topicos": [
+   {
+    "id": "fundamentos-seguranca",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma multinacional está implementando um banco de dados distribuído com a intenção de disponibilizar o acesso às suas filiais. Após o sistema entrar em produção, foi identificado um percurso dos dados que violam a política de segurança da empresa. Tal fato permite a redução da classificação por meios impróprios, de forma que uma informação que possui um grau de sigilo maior consegue ser tramitada por um caminho com nível de classificação mais baixo. A multinacional precisou tomar, como medida, o controle:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "de acesso;"
+   },
+   {
+    "letra": "B",
+    "texto": "de inferência;"
+   },
+   {
+    "letra": "C",
+    "texto": "da atribuição do nível de segurança;"
+   },
+   {
+    "letra": "D",
+    "texto": "da concessão de privilégios;"
+   },
+   {
+    "letra": "E",
+    "texto": "de fluxo."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-64",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Virgínia enviará uma informação confidencial a João por um canal não seguro. Ela fará uso de algoritmos simétricos com dois modos de operação diferentes para cada objetivo. O modo de operação A será utilizado para transmitir uma mensagem de baixa entropia (caracteres de inicialização para o modo de operação B) e poderá usar o paralelismo. Já o modo de operação B deverá cifrar o conteúdo da mensagem usando o número de inicialização enviado pelo modo de operação A e, mesmo que a mensagem tenha baixa entropia, o modo de operação B conseguirá remover as estatísticas da mensagem. Os modos A e B fazem uso do completamento da mensagem ao seu final para adequar ao tamanho do bloco. Portanto, Virgínia fará uso dos modos de operação A e B, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Counter - OFB;"
+   },
+   {
+    "letra": "B",
+    "texto": "OFB - CFB;"
+   },
+   {
+    "letra": "C",
+    "texto": "CFB - CBC;"
+   },
+   {
+    "letra": "D",
+    "texto": "ECB - CBC;"
+   },
+   {
+    "letra": "E",
+    "texto": "ECB - CFB."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-65",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O Departamento de Segurança da Informação implementou um sistema de segurança no Ministério Público da União (MPU) para detectar intrusão e vírus em sua rede local. Eles efetuaram o cálculo da função de hash dos arquivos existentes e guardaram-no de forma segura. Caso houvesse dúvida quanto a algum arquivo malicioso, seu hash seria calculado e comparado com o hash arquivado anteriormente. A garantia da integridade dos dados para a aplicação de detecção de intrusão e vírus deverá ser conseguida, no mínimo, pela propriedade de resistência:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "à segunda pré-imagem somente;"
+   },
+   {
+    "letra": "B",
+    "texto": "à primeira pré-imagem somente;"
+   },
+   {
+    "letra": "C",
+    "texto": "a nenhuma pré-imagem nem colisões;"
+   },
+   {
+    "letra": "D",
+    "texto": "às primeira e segunda pré-imagens além de colisões;"
+   },
+   {
+    "letra": "E",
+    "texto": "a colisões somente."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-66",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa de segurança observou que os pacotes transmitidos começaram a não chegar em seus destinos. Suas mensagens eram cifradas com o RSA e estavam sendo direcionadas para uma outra máquina intrusa. O responsável pela segurança foi informado e conseguiu invadir a máquina do destino dos pacotes e identificou que os pacotes sofriam ataques de temporização, ou seja, tentava identificar a variação de tempo em implementações da exponenciação modular (como no RSA). Para dificultar o ataque, foi utilizada a técnica de multiplicar o texto cifrado por um número aleatório antes de realizar a exponenciação. Em seu relatório, o responsável pela segurança descreveu a técnica usada como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "tempo de exponenciação constante;"
+   },
+   {
+    "letra": "B",
+    "texto": "atraso aleatório;"
+   },
+   {
+    "letra": "C",
+    "texto": "análise eletromagnética simples;"
+   },
+   {
+    "letra": "D",
+    "texto": "ofuscação;"
+   },
+   {
+    "letra": "E",
+    "texto": "análise de potência simples."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-68",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A empresa Y está revisando sua estrutura e processo de gestão de riscos. Ela se baseia na norma NBR ISO 31000:2018, pois nela existem princípios que convém ser aplicados para que essa gestão seja feita de forma eficaz. A empresa Y está analisando o envolvimento apropriado e oportuno das partes interessadas de forma a obter conhecimentos, pontos de vista e percepções que possam ser considerados. Tal fato resulta em melhor conscientização e gestão de riscos. Nesse processo, está sendo trabalhado pela empresa Y o princípio:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "personalizado;"
+   },
+   {
+    "letra": "B",
+    "texto": "inclusivo;"
+   },
+   {
+    "letra": "C",
+    "texto": "dinâmico;"
+   },
+   {
+    "letra": "D",
+    "texto": "integrado;"
+   },
+   {
+    "letra": "E",
+    "texto": "dos fatores humanos e culturais."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-74",
+  "topicos": [
+   {
+    "id": "gestao-riscos",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Mário trabalha em uma empresa que está elaborando seu plano de gerenciamento de riscos. Com o objetivo de estabelecer o valor de cada ativo na organização, ela precisa inicialmente identificar seus riscos em um nível de detalhamento adequado. Baseando-se na norma ABNT NBR ISO/IEC 27005:2019, sabe-se que os ativos são divididos em primários e de suporte. Para facilitar o processo de identificação, Mário iniciou seu documento de ativos primários pelo:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "equipamento automático de processamento de dados, incluindo os itens necessários para sua operação independente;"
+   },
+   {
+    "letra": "B",
+    "texto": "software para o gerenciamento de bases de dados e software de gerenciamento de fluxo de trabalho;"
+   },
+   {
+    "letra": "C",
+    "texto": "pessoal de produção/manutenção e desenvolvedores;"
+   },
+   {
+    "letra": "D",
+    "texto": "processo que contém procedimentos secretos e processos envolvendo tecnologia proprietária;"
+   },
+   {
+    "letra": "E",
+    "texto": "meio físico e a infraestrutura, pontes (“relays”) passivas ou ativas e interface de comunicação."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-77",
+  "topicos": [
+   {
+    "id": "seguranca-redes",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Davi é gerente de segurança em uma multinacional e recebeu a demanda de implementar a segurança na rede Wi-Fi de uma das filiais. Ele buscou por um protocolo que conseguisse ter um bom nível de segurança e não consumisse muitos recursos com criptografia. Após alguns estudos, Davi selecionou o WPA2 em virtude de ser um modelo de criptografia mais utilizado em redes sem fio e possuir características voltadas para o uso empresarial e corporativo, além de ter um nível de segurança considerado:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "médio, protocolo de criptografia TKIP e método de autenticação PSK;"
+   },
+   {
+    "letra": "B",
+    "texto": "alto, protocolo de criptografia AES e método de autenticação PSK;"
+   },
+   {
+    "letra": "C",
+    "texto": "baixo, protocolo de criptografia RC4 e método de autenticação CRC;"
+   },
+   {
+    "letra": "D",
+    "texto": "altíssimo, protocolo de criptografia AES e método de autenticação SAE;"
+   },
+   {
+    "letra": "E",
+    "texto": "baixo, protocolo de criptografia EAP-MD5 e método de autenticação RADIUS."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpu-2025-analista-suporte-infraestrutura-80",
+  "topicos": [
+   {
+    "id": "criptografia-certificacao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Joana estava acessando algumas páginas na Internet e recebia a mensagem com problemas por falta de verificação de certificado. Ela sabe que, para evitar um gargalo no acesso a certificados, não existe uma única raiz, e sim várias raízes com suas autoridades de registro e autoridades certificadoras. Contudo, Joana identificou que seu problema consistia no não carregamento, efetuado por padrão, das chaves públicas das raízes principais em seu navegador. Para resolver o problema, Joana, corretamente, fez uma recarga manual:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "da corrente de confiança;"
+   },
+   {
+    "letra": "B",
+    "texto": "do caminho de certificação;"
+   },
+   {
+    "letra": "C",
+    "texto": "da lista de certificados revogados;"
+   },
+   {
+    "letra": "D",
+    "texto": "nos dados de autoridades regionais;"
+   },
+   {
+    "letra": "E",
+    "texto": "da âncora de confiança."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-alema-2023-analista-suporte-rede-41",
+  "topicos": [
+   {
+    "id": "continuidade-backup",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O backup é a cópia de segurança dos dados, essencial para proteger informações contra perdas e garantir a recuperação em caso de falhas ou desastres.\n\nNesse contexto, assinale a opção que representa corretamente a política de backup completo.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A política de backup completo copia apenas os arquivos modificados desde o último backup incremental."
+   },
+   {
+    "letra": "B",
+    "texto": "A política de backup completo envolve a cópia de todos os dados selecionados em cada execução, independentemente de terem sido modificados ou não."
+   },
+   {
+    "letra": "C",
+    "texto": "A política de backup completo copia apenas os arquivos modificados desde o último backup diferencial."
+   },
+   {
+    "letra": "D",
+    "texto": "A política de backup completo copia apenas os arquivos mais recentes desde o último backup completo."
+   },
+   {
+    "letra": "E",
+    "texto": "A política de backup completo copia apenas os arquivos mais antigos desde o último backup completo."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ }
+]

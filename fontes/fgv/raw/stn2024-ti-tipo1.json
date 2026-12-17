@@ -1,0 +1,1892 @@
+[
+ {
+  "numero": 1,
+  "secao": null,
+  "enunciado": "A transformação digital refere-se ao processo de utilização de tecnologias digitais para criar ou modificar processos empresariais, cultura e experiências do cliente, visando a atender às mudanças de mercado e expectativas da sociedade. Nesse contexto, em relação ao impacto da transformação digital nas organizações, assinale a afirmativa correta.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A transformação digital é primariamente focada na automação de processos empresariais existentes, visando reduzir custos operacionais."
+   },
+   {
+    "letra": "B",
+    "texto": "É um conceito aplicável apenas a empresas do setor tecnológico, tendo impacto limitado em setores tradicionais como manufatura, saúde e educação."
+   },
+   {
+    "letra": "C",
+    "texto": "Envolve a reimaginação de como as organizações utilizam tecnologia, pessoas e processos para fundamentalmente mudar o desempenho do negócio."
+   },
+   {
+    "letra": "D",
+    "texto": "Refere-se exclusivamente à adoção de plataformas de mídia social por empresas para melhorar o engajamento com o cliente e a promoção de produtos."
+   },
+   {
+    "letra": "E",
+    "texto": "Limita-se à implementação de novas tecnologias sem considerar mudanças na cultura organizacional ou nos processos de negócios."
+   }
+  ]
+ },
+ {
+  "numero": 2,
+  "secao": null,
+  "enunciado": "Na trajetória evolutiva da Inteligência Artificial (IA), diversos marcos e transições têm delineado seu progresso e desafios. Nesse contexto, avalie se as afirmativas a seguir, que destacam momentos críticos na história da IA, são verdadeiras (V) ou falsas (F).\n( ) Os Invernos da IA representam períodos de avanço tecnológico acelerado e investimento maciço em pesquisa de IA, marcados pela rápida adoção de tecnologias de IA em diversos setores sem qualquer ceticismo ou crítica.\n( ) Introduzida em 2012, AlexNet é uma rede neural convolucional que competiu no desafio ImageNet, marcando um ponto de inflexão significativo para o campo do Deep Learning ao demonstrar a capacidade das redes neurais profundas em tarefas de visão computacional.\n( ) O aprendizado de máquina (Machine Learning) foi abandonado nos anos 90 e 2000 devido à falta de progresso teórico e prático, com a comunidade de IA se movendo unicamente para o estudo teórico da computação.\n( ) O lançamento do GPT-3 pela OpenAI representou um avanço substancial na geração automática de texto, oferecendo capacidades impressionantes de geração de linguagem natural e abrindo novas possibilidades para a aplicação de IA em diversos domínios. As afirmativas são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – V – F."
+   }
+  ]
+ },
+ {
+  "numero": 3,
+  "secao": null,
+  "enunciado": "Ted Nelson é uma figura pioneira no campo da tecnologia da informação, conhecido por contribuições visionárias que anteciparam muitos dos conceitos fundamentais da era digital moderna. Na década de 1960, ele cunhou o seguinte termo que descreve uma forma não linear de organizar e acessar informações por intermédio de textos interconectados e outros dados em um sistema de computador:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Processador de Texto."
+   },
+   {
+    "letra": "B",
+    "texto": "Internet."
+   },
+   {
+    "letra": "C",
+    "texto": "Hipertexto."
+   },
+   {
+    "letra": "D",
+    "texto": "World Wide Web."
+   },
+   {
+    "letra": "E",
+    "texto": "Browser."
+   }
+  ]
+ },
+ {
+  "numero": 4,
+  "secao": null,
+  "enunciado": "No contexto da cultura digital, em especial no que tange às discussões acerca do futuro da Web, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) A Web 3.0, conhecida como Web Semântica, tem como objetivo principal tornar os dados na internet compreensíveis por máquinas, facilitando uma navegação mais eficiente e personalizada para os usuários.\n( ) A Web3, um conceito cunhado por Gavin Wood, co-fundador do Ethereum, consiste em uma nova fase da internet, baseada em tecnologias descentralizadas, como Blockchain e aplicações descentralizadas dApps.\n( ) NFTs (Non-Fungible Tokens) são ativos digitais intercambiáveis que funcionam como criptomoedas, permitindo a troca de itens digitais de igual valor entre usuários dentro de um mercado específico.\n( ) O Metaverso representa um conjunto de espaços virtuais interconectados onde os usuários podem interagir dentro de ambientes tridimensionais, realizar atividades diversas como jogar, trabalhar, e fazer transações comerciais, sendo uma realidade ampliada que pode, mas não necessariamente, utilizar a tecnologia blockchain. As afirmações são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – F – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F – V."
+   }
+  ]
+ },
+ {
+  "numero": 5,
+  "secao": null,
+  "enunciado": "No contexto da Internet das Coisas (IoT), uma abordagem comum para estruturar sistemas é o modelo de três níveis, que organiza a arquitetura de IoT em camadas distintas, cada uma desempenhando funções específicas. Relacione as camadas listadas a seguir com suas respectivas funções.\n1. Sensores\n2. Edge\n3. Cloud\n( ) Coleta de dados físicos para conversão em sinais digitais processáveis.\n( ) Centraliza armazenamento e análise de dados.\n( ) Realiza processamento local de dados.\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 2 – 3."
+   },
+   {
+    "letra": "B",
+    "texto": "1 – 3 – 2."
+   },
+   {
+    "letra": "C",
+    "texto": "2 – 1 – 3."
+   },
+   {
+    "letra": "D",
+    "texto": "2 – 3 – 1."
+   },
+   {
+    "letra": "E",
+    "texto": "3 – 1 – 2."
+   }
+  ]
+ },
+ {
+  "numero": 6,
+  "secao": null,
+  "enunciado": "Na vanguarda da tecnologia da Internet das Coisas (IoT), diversas tecnologias e variados protocolos têm sido desenvolvidos para otimizar a comunicação e o gerenciamento de dispositivos IoT espalhados por todo o globo. Essas tecnologias abrangem desde protocolos de comunicação especializados até sistemas operacionais robustos projetados para atender às necessidades específicas dos dispositivos IoT. Em relação ao tema, avalie se as seguintes afirmações são verdadeiras (V) ou falsas (F).\n( ) Um RTOS é um sistema operacional projetado para aplicações que requerem processamento de dados em tempo real, garantindo tempos de resposta previsíveis para o processamento de tarefas críticas em sistemas embarcados e dispositivos IoT.\n( ) O MQTT é um protocolo de mensageria que emprega um modelo de publicação/assinatura (pub/sub) para otimizar a comunicação entre dispositivos IoT, sendo conhecido por sua leveza e eficiência em ambientes de largura de banda limitada.\n( ) LoRaWAN é uma tecnologia conhecida por seu baixo consumo de energia e capacidade de oferecer altas taxas de dados, o que o torna ideal para aplicações IoT que demandam transmissão intensiva de dados em áreas urbanas densas.\n( ) CoAP é um protocolo de aplicação Web especializado que suporta interações no modelo RESTful entre dispositivos IoT, facilitando a interoperabilidade. As afirmações são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – F – V."
+   }
+  ]
+ },
+ {
+  "numero": 7,
+  "secao": null,
+  "enunciado": "No contexto da Internet das Coisas (IoT), a técnica que possibilita a colaboração de vários dispositivos distribuídos no treinamento de um modelo de inteligência artificial, enquanto mantém os dados sensíveis armazenados localmente em cada dispositivo, é conhecida como",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Aprendizado Federado."
+   },
+   {
+    "letra": "B",
+    "texto": "Aprendizado Colaborativo."
+   },
+   {
+    "letra": "C",
+    "texto": "Aprendizado Remoto."
+   },
+   {
+    "letra": "D",
+    "texto": "Aprendizado Supervisionado."
+   },
+   {
+    "letra": "E",
+    "texto": "Aprendizado por Reforço."
+   }
+  ]
+ },
+ {
+  "numero": 8,
+  "secao": null,
+  "enunciado": "No estudo avançado da Inteligência Artificial (IA), pesquisadores e desenvolvedores exploram as nuances e os potenciais futuros da tecnologia, distinguindo entre Inteligência Artificial Estreita (ANI), Geral (AGI) e Superinteligente (ASI). Cada uma dessas categorias representa um marco distinto no desenvolvimento da IA, com implicações profundas para a sociedade, economia e filosofia. Acerca do tema, avalie se as seguintes afirmações são verdadeiras (V) ou falsas (F).\n( ) ANI, embora seja a forma mais comum de IA atualmente, possui capacidades de aprendizado e adaptação que permitem a transição natural para AGI sem intervenção humana direta, já que se baseia em algoritmos que podem evoluir autonomamente.\n( ) AGI representa um ponto de inflexão teórico na pesquisa de IA, onde máquinas adquirem a habilidade de realizar qualquer tarefa cognitiva humana, incluindo aquelas que exigem compreensão emocional e social, algo que ainda não foi alcançado devido às limitações atuais da tecnologia e compreensão da consciência.\n( ) ASI, como conceito, introduz a possibilidade de uma IA com capacidades que transcendem amplamente a inteligência humana, incluindo a habilidade de gerar inovações científicas e tecnológicas de forma independente, levantando preocupações éticas e existenciais sobre o controle humano sobre tais entidades. As afirmações são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "F – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – F."
+   }
+  ]
+ },
+ {
+  "numero": 9,
+  "secao": null,
+  "enunciado": "Assinale a opção que corresponde à rede neural especialmente projetada para superar o problema do desvanecimento do gradiente em sequências longas, empregando células de memória capazes de manter informações por períodos extensos, tornando-a ideal para processar e prever eventos em dados de série temporal com dependências de longo prazo.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "CNN"
+   },
+   {
+    "letra": "B",
+    "texto": "LSTM"
+   },
+   {
+    "letra": "C",
+    "texto": "SVM"
+   },
+   {
+    "letra": "D",
+    "texto": "RNN"
+   },
+   {
+    "letra": "E",
+    "texto": "MLP"
+   }
+  ]
+ },
+ {
+  "numero": 10,
+  "secao": null,
+  "enunciado": "No contexto do Processamento de Linguagem Natural, a geração aumentada de recuperação (ou RAG, do inglês Retrieval- Augmented Generation) é uma técnica que visa a melhorar a acurácia e a confiabilidade de modelos de IA Generativa. O objetivo principal dessa técnica é",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "facilitar a interação entre modelos de IA generativa e interfaces de usuário, melhorando a experiência do usuário ao gerar respostas mais interativas."
+   },
+   {
+    "letra": "B",
+    "texto": "diminuir o volume de dados necessário para o treinamento de modelos de IA concentrando-se exclusivamente em dados de alta qualidade."
+   },
+   {
+    "letra": "C",
+    "texto": "aumentar a capacidade dos modelos de IA generativa de produzir conteúdo visual, como imagens e vídeos, a partir de descrições textuais."
+   },
+   {
+    "letra": "D",
+    "texto": "integrar técnicas de aprendizado por reforço para permitir que modelos de IA generativa aprendam com seus próprios erros e sucessos durante a geração de texto."
+   },
+   {
+    "letra": "E",
+    "texto": "enriquecer os modelos de IA generativa com informações obtidas de bases de dados externas no momento da geração, elevando a precisão e a riqueza dos textos gerados."
+   }
+  ]
+ },
+ {
+  "numero": 11,
+  "secao": null,
+  "enunciado": "Na área de Engenharia de Prompt, várias técnicas são usadas para melhorar a capacidade de modelos de linguagem em entender e responder perguntas complexas ou realizar tarefas específicas.\nCom base na compreensão dessas técnicas, avalie se as seguintes afirmações são verdadeiras (V) ou falsas (F).\n( ) Zero-Shot Prompting é uma técnica que requer um grande conjunto de exemplos específicos para treinar o modelo antes de ser capaz de realizar uma tarefa ou responder a uma pergunta.\n( ) Chain-of-Thought (COT) envolve instruir o modelo de linguagem para decompor um problema complexo em etapas menores e mais gerenciáveis, detalhando o processo de raciocínio para chegar à resposta.\n( ) Few-Shot Prompting utiliza apenas alguns exemplos selecionados para guiar o modelo na execução de uma tarefa, demonstrando como realizar a tarefa com um número limitado de referências.\n( ) Zero-Shot COT combina a técnica de Chain-of-Thought com a abordagem Zero-Shot, permitindo que o modelo decomponha e resolva problemas complexos sem a necessidade de exemplos específicos de treinamento prévio. As afirmativas são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – V – F."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – F – V."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – V – V."
+   }
+  ]
+ },
+ {
+  "numero": 12,
+  "secao": null,
+  "enunciado": "Em um projeto de pesquisa avançado na área de reabilitação física, uma equipe multidisciplinar está desenvolvendo uma solução inovadora baseada em Visão Computacional e IA para auxiliar na recuperação de pacientes que sofreram lesões musculoesqueléticas. A tecnologia precisa capturar e analisar os movimentos do corpo humano, avaliando a execução correta dos exercícios e sugerindo ajustes para garantir a eficácia da reabilitação. A tecnologia deve, ainda, ser capaz de interpretar a complexidade dos movimentos humanos, identificando posições e partes específicas do corpo e garantindo que os pacientes mantenham a postura adequada durante toda a sessão de exercícios.\nCom base nessas informações, assinale a técnica de visão computacional e Inteligência Artificial fundamental para o desenvolvimento desse sistema.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Estimativa de Pose (Pose Estimation)."
+   },
+   {
+    "letra": "B",
+    "texto": "Detecção de Objeto (Object Detection)."
+   },
+   {
+    "letra": "C",
+    "texto": "Reconhecimento de Atividade (Activity Recognition)."
+   },
+   {
+    "letra": "D",
+    "texto": "Structure from Motion (SfM)."
+   },
+   {
+    "letra": "E",
+    "texto": "Localização e Mapeamento Simultâneos (SLAM)."
+   }
+  ]
+ },
+ {
+  "numero": 13,
+  "secao": null,
+  "enunciado": "No contexto da computação em nuvem, líderes do setor como AWS, Microsoft e Google adotam seus próprios Well-Architected Frameworks, documentos que orientam a melhor prática na arquitetura de soluções na nuvem, em que, apesar das diferenças individuais, esses frameworks compartilham cinco pilares fundamentais comuns.\nAssinale o pilar que inclui a capacidade de oferecer suporte ao desenvolvimento e de executar cargas de trabalho com eficácia, obter insights sobre as operações e melhorar continuamente processos e procedimentos de suporte para oferecer valor empresarial.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Excelência Operacional."
+   },
+   {
+    "letra": "B",
+    "texto": "Segurança."
+   },
+   {
+    "letra": "C",
+    "texto": "Confiabilidade."
+   },
+   {
+    "letra": "D",
+    "texto": "Eficiência de Performance."
+   },
+   {
+    "letra": "E",
+    "texto": "Otimização de Custos."
+   }
+  ]
+ },
+ {
+  "numero": 14,
+  "secao": null,
+  "enunciado": "Joselito, recentemente contratado como arquiteto de soluções pela Banana Inc., foi incumbido de melhorar a eficiência do serviço de hospedagem de páginas web estáticas da empresa, originalmente executada em uma configuração mínima de máquina virtual (1 vCPU e 512 MiB de RAM). Joselito decidiu então aumentar a configuração da máquina virtual para 208 vCPUs e 2TB de RAM, o que resolveu o problema do servidor web, porém resultou em custos consideráveis para a empresa. Diante deste contexto, para obter a melhoria do serviço, sem aumento considerável dos custos, Joselito deveria",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "migrar para uma VM ainda maior para antecipar demandas futuras."
+   },
+   {
+    "letra": "B",
+    "texto": "usar múltiplos servidores Web em regiões diversas para balanceamento de carga."
+   },
+   {
+    "letra": "C",
+    "texto": "desenvolver uma nova aplicação web dinâmica que substitua a página estática."
+   },
+   {
+    "letra": "D",
+    "texto": "hospedar a página em um serviço de armazenamento de objetos (como o AWS S3) e utilizar uma CDN."
+   },
+   {
+    "letra": "E",
+    "texto": "implementar um cluster Kubernetes para orquestração do servidor Web."
+   }
+  ]
+ },
+ {
+  "numero": 15,
+  "secao": null,
+  "enunciado": "A estratégia de gestão de infraestrutura em tecnologia da informação que busca a flexibilidade operacional por meio do uso combinado de diferentes serviços de nuvem pública, como Amazon Web Services (AWS), Microsoft Azure e Google Cloud Platform, permitindo que uma organização se beneficie das características únicas de cada serviço, conforme suas necessidades específicas, é conhecida como",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Infraestrutura Hiperconvergente (HCI)."
+   },
+   {
+    "letra": "B",
+    "texto": "Multi Cloud."
+   },
+   {
+    "letra": "C",
+    "texto": "Híbrida."
+   },
+   {
+    "letra": "D",
+    "texto": "Edge."
+   },
+   {
+    "letra": "E",
+    "texto": "Privada."
+   }
+  ]
+ },
+ {
+  "numero": 16,
+  "secao": null,
+  "enunciado": "No ecossistema do Bitcoin, o halving é um evento programado que ocorre a cada 210.000 blocos, reduzindo pela metade a recompensa por bloco que os mineradores recebem por validar transações e adicionar novos blocos à blockchain. Esse mecanismo tem um impacto significativo na economia do Bitcoin, influenciando a",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "velocidade de transação na rede, aumentando-a significativamente à medida que mais mineradores se juntam à rede em busca de recompensas maiores."
+   },
+   {
+    "letra": "B",
+    "texto": "quantidade total de bitcoins em circulação, duplicando-a instantaneamente para incentivar a mineração."
+   },
+   {
+    "letra": "C",
+    "texto": "taxa em que novos bitcoins são gerados, diminuindo-a e, consequentemente, aumentando a escassez de bitcoin ao longo do tempo."
+   },
+   {
+    "letra": "D",
+    "texto": "segurança da rede Bitcoin, diminuindo-a ao reduzir o número de mineradores devido à menor rentabilidade."
+   },
+   {
+    "letra": "E",
+    "texto": "capacidade de processamento necessário para a mineração de bitcoins, reduzindo-a pela metade e tornando a mineração acessível a mais pessoas."
+   }
+  ]
+ },
+ {
+  "numero": 17,
+  "secao": null,
+  "enunciado": "Em sistemas de blockchain que interagem com o mundo real, uma questão fundamental surge quando contratos inteligentes necessitam de dados externos para executar suas funções. Essa questão representa um desafio significativo na integração confiável de informações fora da blockchain. O nome dado ao problema que descreve a dificuldade inerente em acessar informações verídicas e atualizadas do mundo externo, sem comprometer a segurança e a descentralização do sistema blockchain é",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "dupla despesa."
+   },
+   {
+    "letra": "B",
+    "texto": "ataque de 51%."
+   },
+   {
+    "letra": "C",
+    "texto": "oráculo."
+   },
+   {
+    "letra": "D",
+    "texto": "volatilidade."
+   },
+   {
+    "letra": "E",
+    "texto": "escalabilidade."
+   }
+  ]
+ },
+ {
+  "numero": 18,
+  "secao": null,
+  "enunciado": "No dinâmico ecossistema de tecnologias blockchain, diversas inovações têm surgido, remodelando a maneira como interagimos digitalmente e gerenciamos criptoativos online. Nesse contexto, avalie se as seguintes afirmações são verdadeiras (V) ou falsas (F).\n( ) Uma carteira (wallet) baseada em hardware caracteriza um exemplo típico de Hot Wallet ou carteira quente.\n( ) A guarda de criptoativos pode ser feito também por Paper Wallets ou carteiras de papel.\n( ) O DeFi (Decentralized Finance) é um sistema financeiro que utiliza a tecnologia blockchain para realizar transações financeiras sem a necessidade de intermediários, como bancos ou corretoras.\n( ) As exchanges e corretoras centralizadas oferecem carteiras integradas para armazenar ativos, mas a custódia das chaves é de responsabilidade dos usuários. As afirmações são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – V – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – F – V."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – V – F."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – F – F."
+   }
+  ]
+ },
+ {
+  "numero": 19,
+  "secao": null,
+  "enunciado": "As tecnologias de Realidade Aumentada (RA) e Realidade Virtual (RV) estão abrindo novas fronteiras em diversas indústrias, desde manufatura até saúde e educação, oferecendo oportunidades sem precedentes para treinamento, manutenção e análise. Considerando as aplicações inovadoras dessas tecnologias, analise as afirmativas a seguir.\nI. Um tablet com um software que utiliza sua câmera para auxiliar na manutenção de equipamentos por meio da sobreposição de um modelo virtual detalhado em cima do equipamento a ser consertado, com vista explodida, é um exemplo de aplicação de Realidade Aumentada (RA).\nII. O uso de ambientes virtuais imersivos para simulação de evacuação em grandes instalações, permitindo que os ocupantes pratiquem rotas de fuga em situações de emergência de forma segura e efetiva, é uma aplicação de Realidade Aumentada (RA) para preparação e resposta a emergências.\nIII. Dispositivos do tipo smart glasses ou óculos inteligentes são considerados dispositivos de Realidade Virtual (RV).\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III, apenas."
+   }
+  ]
+ },
+ {
+  "numero": 20,
+  "secao": null,
+  "enunciado": "Com o lançamento do Apple Vision Pro, um dispositivo inovador no espectro de XR (Realidade Estendida), a Apple enfrentou desafios técnicos significativos para assegurar uma experiência de usuário imersiva e confortável. Esse HMD (Head-Mounted Display) avançado, equipado com câmeras externas, permite aos usuários alternar sem esforço entre realidade virtual, mista e aumentada, simplesmente girando um botão. A capacidade de alterar a percepção do ambiente sem induzir desorientação ou desconforto é fundamental, especialmente ao interagir com o mundo real em modo de realidade aumentada. Neste contexto, o aspecto técnico particularmente importante para evitar desorientação ou desconforto, de modo a otimizar o tempo mínimo necessário para que uma alteração na imagem seja percebida pelo olho humano, é a(o)",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Latência Fóton-Olho."
+   },
+   {
+    "letra": "B",
+    "texto": "Resolução."
+   },
+   {
+    "letra": "C",
+    "texto": "Campo de Visão."
+   },
+   {
+    "letra": "D",
+    "texto": "Taxa de Atualização."
+   },
+   {
+    "letra": "E",
+    "texto": "Taxa de Quadros."
+   }
+  ]
+ },
+ {
+  "numero": 21,
+  "secao": null,
+  "enunciado": "No campo de desenvolvimento de tecnologias para realidade virtual (VR), a seguinte técnica é empregada para otimizar o processamento gráfico, concentrando os recursos de renderização na área da visão onde o olhar do usuário está focado, enquanto reduz a qualidade gráfica nas periferias da visão, resultando em uma experiência de alta qualidade visual com menor demanda computacional:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Foveated Rendering."
+   },
+   {
+    "letra": "B",
+    "texto": "Gaze Tracking."
+   },
+   {
+    "letra": "C",
+    "texto": "Ambient Occlusion."
+   },
+   {
+    "letra": "D",
+    "texto": "Raytracing."
+   },
+   {
+    "letra": "E",
+    "texto": "Global Illumination."
+   }
+  ]
+ },
+ {
+  "numero": 22,
+  "secao": null,
+  "enunciado": "Na arquitetura orientada a serviços (SOA) e no universo dos Web Services, diversos padrões e protocolos foram desenvolvidos para facilitar a interoperabilidade e a comunicação entre diferentes sistemas e aplicações na web. Nesse contexto, relacione os padrões listados a seguir a suas respectivas funções:\n1. SOAP\n2. UDDI\n3. WSDL\n4. WSIL\n( ) Define um formato de mensagem para a troca de informações estruturadas.\n( ) Linguagem usada para inspecionar descrições de serviços web.\n( ) Linguagem baseada em XML que descreve como acessar serviços web.\n( ) Registro baseado em padrões para listar serviços web. A relação correta, na ordem apresentada, é:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 3 – 2 – 4."
+   },
+   {
+    "letra": "B",
+    "texto": "1 – 4 – 3 – 2."
+   },
+   {
+    "letra": "C",
+    "texto": "2 – 1 – 3 – 4."
+   },
+   {
+    "letra": "D",
+    "texto": "2 – 3 – 4 – 1."
+   },
+   {
+    "letra": "E",
+    "texto": "3 – 2 – 4 – 1."
+   }
+  ]
+ },
+ {
+  "numero": 23,
+  "secao": null,
+  "enunciado": "Considerando a Lei nº 14.129, de 29 de março de 2021, que dispõe sobre princípios, regras e instrumentos para o Governo Digital, visando ao aumento da eficiência pública por meio da desburocratização, inovação, e participação do cidadão, analise as afirmações a seguir.\nI. A Lei se aplica aos órgãos da administração pública direta e indireta federal, incluindo os Poderes Executivo, Legislativo e Judiciário, o Tribunal de Contas da União e o Ministério Público da União, podendo ser adotada pelos demais entes federados mediante atos normativos próprios.\nII. O estímulo ao uso das assinaturas eletrônicas nas interações entre órgãos públicos e entre estes e os cidadãos é uma diretriz estabelecida pela Lei.\nIII. Um dos princípios fundamentais do Governo Digital é a desburocratização e a simplificação da relação do poder público com a sociedade, por meio de serviços digitais acessíveis, incluindo o uso de dispositivos móveis.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 24,
+  "secao": null,
+  "enunciado": "No contexto do OCDE Toolkit para o projeto Going Digital, que fornece uma análise comparativa entre os países membros e não membros em aspectos cruciais da transformação digital, o Brasil mostra resultados variados em indicadores de liderança, atraso e mudança rápida. Esses indicadores revelam áreas nas quais o Brasil se destaca, tem oportunidades de avançar e aquelas que estão rapidamente melhorando ou piorando. Nesse contexto, analise as afirmações a seguir.\nI. Um dos indicadores de liderança (leading) para o Brasil é o número de jovens programadoras, o que destaca o país como um ambiente promissor para o talento feminino na tecnologia.\nII. Entre os indicadores de liderança (leading), destaca-se a quantidade de cartões SIM M2M (machine-to-machine) por 100 habitantes, sugerindo um significativo de crescimento na adoção de tecnologias IoT.\nIII. O número de cartões SIM M2M por 100 habitantes é reconhecido como indicador de atraso (lagging) e, ao mesmo tempo, um indicador de mudança rápida, indicando um campo de rápida evolução e adaptação às novas tecnologias.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 25,
+  "secao": null,
+  "enunciado": "No contexto dos componentes do GovTech Maturity Index (GTMI), avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) O CGSI (Índice de Sistemas Governamentais Centrais) aborda elementos essenciais para uma abordagem integrada de governo, incluindo a nuvem governamental e frameworks de interoperabilidade, destacando a importância de plataformas unificadas.\n( ) O PSDI (Índice de Prestação de Serviços Públicos) avalia a maturidade de portais de serviços públicos online, enfatizando o design centrado no cidadão e a acessibilidade universal, refletindo a importância da facilidade de uso e do acesso equitativo.\n( ) O DCEI (Índice de Engajamento do Cidadão Digital) analisa a participação de cidadãos em redes sociais, empregando dados fechados e APIs para uma integração entre sistemas do governo.\n( ) O GTEI (Índice de Habilitadores GovTech) captura aspectos como estratégia, instituições, leis, regulamentações, habilidades digitais e políticas e programas de inovação, sublinhando os fatores que habilitam e promovem a tecnologia governamental. As afirmativas são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – V – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – V – F – F."
+   },
+   {
+    "letra": "C",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – F – V – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – V – F – V."
+   }
+  ]
+ },
+ {
+  "numero": 26,
+  "secao": "Governança de TI",
+  "enunciado": "A norma ABNT NBR ISO/IEC 38500:2018 oferece princípios orientativos para os membros das estruturas de governança das organizações.\nCom base nessa norma, assinale a opção que apresenta um princípio para o uso efetivo, eficiente e aceitável de TI.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Indivíduos e grupos dentro da organização compreendem e aceitam suas responsabilidades em relação ao fornecimento e a demanda por TI."
+   },
+   {
+    "letra": "B",
+    "texto": "Os planos para o uso da TI se atém estritamente em atender às necessidades e capacidades atuais da estratégia de negócios da organização."
+   },
+   {
+    "letra": "C",
+    "texto": "As aquisições de TI são feitas com base em análises meramente técnicas, preterindo o equilíbrio entre benefícios e oportunidades de negócios."
+   },
+   {
+    "letra": "D",
+    "texto": "As políticas, práticas e decisões de TI apoiam a organização, fornecendo os níveis de serviço e a qualidade do serviço desconsiderando o comportamento humano."
+   },
+   {
+    "letra": "E",
+    "texto": "Políticas e práticas de governança de TI são definidas e implementadas sob demanda conforme exigências manifestadas por investidores e reguladores."
+   }
+  ]
+ },
+ {
+  "numero": 27,
+  "secao": "Governança de TI",
+  "enunciado": "No ITIL 4, os relatórios de desempenho de serviço para clientes é um resultado chave da atividade da cadeia de valor de serviço denominada",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "design."
+   },
+   {
+    "letra": "B",
+    "texto": "build."
+   },
+   {
+    "letra": "C",
+    "texto": "engage."
+   },
+   {
+    "letra": "D",
+    "texto": "support."
+   },
+   {
+    "letra": "E",
+    "texto": "transition."
+   }
+  ]
+ },
+ {
+  "numero": 28,
+  "secao": "Governança de TI",
+  "enunciado": "O COBIT 2019 tem como princípio que um sistema de governança deve",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cobrir a empresa de ponta a ponta e focar apenas nas funções de TI."
+   },
+   {
+    "letra": "B",
+    "texto": "ser viável, estático, estável e blindado às mudanças dos fatores de design."
+   },
+   {
+    "letra": "C",
+    "texto": "satisfazer as metas de venda da empresa em detrimento dos riscos."
+   },
+   {
+    "letra": "D",
+    "texto": "tratar dados como um produto residual para maximizar o valor aos stakeholder."
+   },
+   {
+    "letra": "E",
+    "texto": "distinguir claramente entre atividades de governança e gestão."
+   }
+  ]
+ },
+ {
+  "numero": 29,
+  "secao": "Governança de TI",
+  "enunciado": "Ao avaliar o uso da TI, de acordo com a edição do ano de 2018 da norma ABNT NBR ISO/IEC 38500, convém que as estruturas de governança",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "deleguem aos gerentes da organização a responsabilização pelo uso efetivo, eficiente e aceitável da TI."
+   },
+   {
+    "letra": "B",
+    "texto": "assegurem a estabilidade das políticas de TI evitando realizar avaliações sempre que as circunstâncias mudam."
+   },
+   {
+    "letra": "C",
+    "texto": "examinem e façam julgamentos sobre o uso da TI ignorando os atuais arranjos internos e externos de fornecimento."
+   },
+   {
+    "letra": "D",
+    "texto": "considerem as pressões externas ou internas que atuam sobre a organização."
+   },
+   {
+    "letra": "E",
+    "texto": "se abstenham de estabelecer a direção dos investimentos em TI e o que convém que a TI alcance."
+   }
+  ]
+ },
+ {
+  "numero": 30,
+  "secao": "Governança de TI",
+  "enunciado": "Entre as dimensões do gerenciamento de serviços introduzidas pelo ITIL 4 listadas a seguir, assinale a que abrange funções, responsabilidades, sistemas de autoridade e comunicação de modo a apoiar a estratégia global e modelo operacional.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Fluxos de valor e processos."
+   },
+   {
+    "letra": "B",
+    "texto": "Informação e tecnologia."
+   },
+   {
+    "letra": "C",
+    "texto": "Organizações e pessoas."
+   },
+   {
+    "letra": "D",
+    "texto": "Parceiros e fornecedores."
+   },
+   {
+    "letra": "E",
+    "texto": "Social e ambiental."
+   }
+  ]
+ },
+ {
+  "numero": 31,
+  "secao": "Governança de TI",
+  "enunciado": "O COBIT 2019 define níveis de maturidade como uma medida de desempenho das áreas de foco em governança de TI. O menor nível de maturidade a partir do qual já se observa que os padrões corporativos fornecem orientação para toda a empresa é o",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nível 1 - inicial."
+   },
+   {
+    "letra": "B",
+    "texto": "nível 2 - gerenciado."
+   },
+   {
+    "letra": "C",
+    "texto": "nível 3 - definido."
+   },
+   {
+    "letra": "D",
+    "texto": "nível 4 - quantitativo."
+   },
+   {
+    "letra": "E",
+    "texto": "nível 5 - otimização."
+   }
+  ]
+ },
+ {
+  "numero": 32,
+  "secao": "Governança de TI",
+  "enunciado": "De acordo com o PMBOK 7ª Edição, tailoring é",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a administração diligente dos recursos da organização que compreende o uso apropriado de autoridade, prestação de contas e responsabilidade nas posições de liderança."
+   },
+   {
+    "letra": "B",
+    "texto": "o conjunto de parâmetros de comportamento e normas de trabalho estabelecidos pela equipe do projeto e mantidos pelo comprometimento pessoal e da equipe do projeto."
+   },
+   {
+    "letra": "C",
+    "texto": "o procedimento de proteção e segurança que visa limitar o acesso, estabelecer níveis de confidencialidade, proteger dados e segredos proprietários."
+   },
+   {
+    "letra": "D",
+    "texto": "a etapa relacionada à percepção e manutenção de benefícios, subsequente às entregas do projeto, mas antes do encerramento formal do projeto."
+   },
+   {
+    "letra": "E",
+    "texto": "a adaptação deliberada da abordagem, da governança e dos processos de gerenciamento de projetos para torná-los mais adequados a determinado ambiente e ao trabalho a realizar."
+   }
+  ]
+ },
+ {
+  "numero": 33,
+  "secao": "Governança de TI",
+  "enunciado": "A inteligência emocional é uma habilidade interpessoal fundamental em ambientes de equipe de projeto. Ser empático e empregar a escuta ativa são capacidades do aspecto da inteligência emocional denominado",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "autoconsciência."
+   },
+   {
+    "letra": "B",
+    "texto": "autogerenciamento."
+   },
+   {
+    "letra": "C",
+    "texto": "consciência social."
+   },
+   {
+    "letra": "D",
+    "texto": "habilidade social."
+   },
+   {
+    "letra": "E",
+    "texto": "tomada de decisão."
+   }
+  ]
+ },
+ {
+  "numero": 34,
+  "secao": "Governança de TI",
+  "enunciado": "O gráfico de burndown é frequentemente utilizado em metodologias ágeis de desenvolvimento de software, como o Scrum. Esse artefato é uma representação visual",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "do trabalho a ser realizado em relação ao tempo necessário para a sua conclusão."
+   },
+   {
+    "letra": "B",
+    "texto": "de todos os requisitos necessários e desejáveis que agregam valor ao produto."
+   },
+   {
+    "letra": "C",
+    "texto": "dos itens do backlog do produto completados durante as sprints anteriores."
+   },
+   {
+    "letra": "D",
+    "texto": "do nível de estresse e exaustão relacionada ao trabalho da equipe."
+   },
+   {
+    "letra": "E",
+    "texto": "da lista de impedimentos que impossibilitam a equipe de entregar o que foi acordado."
+   }
+  ]
+ },
+ {
+  "numero": 35,
+  "secao": "Governança de TI",
+  "enunciado": "Em gerenciamento ágil de projetos de software com Scrum, uma unidade de documentação que declara cada um dos requisitos da solução desejada, escritos pela perspectiva dos stakeholders envolvidos, indicando quem quer, o que, e o porquê, é denominado",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "use case."
+   },
+   {
+    "letra": "B",
+    "texto": "user story."
+   },
+   {
+    "letra": "C",
+    "texto": "timebox."
+   },
+   {
+    "letra": "D",
+    "texto": "standups."
+   },
+   {
+    "letra": "E",
+    "texto": "release."
+   }
+  ]
+ },
+ {
+  "numero": 36,
+  "secao": "Governança de TI",
+  "enunciado": "SIAFI é o Sistema Integrado de Administração Financeira do Governo Federal, o principal instrumento utilizado para registro, acompanhamento e controle da execução orçamentária, financeira e patrimonial do Governo. Para se estabelecer uma conexão segura entre o SIAFI Web e o sistema cliente, faz-se necessária uma Autenticação Mútua entre os sistemas. Para viabilizar esse canal seguro, o sistema cliente deverá possuir um certificado digital",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "cac digital A3."
+   },
+   {
+    "letra": "B",
+    "texto": "e-CNPJ A1."
+   },
+   {
+    "letra": "C",
+    "texto": "e-CPF S4."
+   },
+   {
+    "letra": "D",
+    "texto": "e-PF T2."
+   },
+   {
+    "letra": "E",
+    "texto": "equipamento A1."
+   }
+  ]
+ },
+ {
+  "numero": 37,
+  "secao": "Governança de TI",
+  "enunciado": "A arquitetura ePING define um conjunto mínimo de premissas, políticas e especificações técnicas que regulamentam a utilização da tecnologia de informação e comunicação na interoperabilidade de serviços de Governo Eletrônico. A ePING estabelece que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a publicidade dos dados é uma exceção porque a garantia à privacidade de informação é regra fundamental."
+   },
+   {
+    "letra": "B",
+    "texto": "é prioridade o uso de software proprietário para funções de segurança cibernética."
+   },
+   {
+    "letra": "C",
+    "texto": "é vedado o uso de taxonomias e ontologias visando facilitar o cruzamento de diferentes fontes de informação."
+   },
+   {
+    "letra": "D",
+    "texto": "devem ser adotados, preferencialmente, padrões abertos nas especificações técnicas."
+   },
+   {
+    "letra": "E",
+    "texto": "os padrões estabelecidos são um fator restritivo para inibir alterações de demanda no sistema."
+   }
+  ]
+ },
+ {
+  "numero": 38,
+  "secao": "Governança de TI",
+  "enunciado": "As recomendações do Modelo de Acessibilidade em Governo Eletrônico (eMAG) permitem que a implementação da acessibilidade digital seja conduzida de forma padronizada, de fácil implementação, coerente com as necessidades brasileiras e em conformidade com os padrões internacionais. De acordo com o eMAG, versão 3.1, é recomendável",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "disponibilizar o bloco de menu antes do bloco de conteúdo principal da página."
+   },
+   {
+    "letra": "B",
+    "texto": "evitar que rolagens, movimentações ou animações sejam disparadas automaticamente sem o controle do usuário."
+   },
+   {
+    "letra": "C",
+    "texto": "criar páginas com atualização automática periódica a cada 30 segundos."
+   },
+   {
+    "letra": "D",
+    "texto": "evitar âncoras que apontem para links que levem direto a um bloco de conteúdo."
+   },
+   {
+    "letra": "E",
+    "texto": "abrir novas janelas para acesso a páginas e serviços sem a solicitação do usuário."
+   }
+  ]
+ },
+ {
+  "numero": 39,
+  "secao": "Governança de TI",
+  "enunciado": "No processo de contratação de soluções de tecnologia da informação e comunicação disciplinado pela instrução normativa SGD/ME nº 94, de 23 de dezembro de 2022, é permitido",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "estabelecer vínculo de subordinação com funcionário de empresa prestadora de serviço terceirizado."
+   },
+   {
+    "letra": "B",
+    "texto": "indicar pessoas expressamente nominadas para executar direta ou indiretamente o objeto contratado."
+   },
+   {
+    "letra": "C",
+    "texto": "aceitar declarações emitidas pela empresa proponente afirmando que seu próprio produto é exclusivo no mercado."
+   },
+   {
+    "letra": "D",
+    "texto": "elaborar estudo técnico preliminar da contratação para definir as necessidades de negócio e tecnológicas."
+   },
+   {
+    "letra": "E",
+    "texto": "definir forma de pagamento mediante exclusivo reembolso dos salários pagos."
+   }
+  ]
+ },
+ {
+  "numero": 40,
+  "secao": "Governança de TI",
+  "enunciado": "O Decreto no 7579/2011 dispõe sobre o Sistema de Administração dos Recursos de Tecnologia da Informação - SISP, do Poder Executivo federal. O SISP tem por finalidade",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "assegurar ao governo federal suporte de informação adequado, dinâmico, confiável e eficaz."
+   },
+   {
+    "letra": "B",
+    "texto": "inibir adaptações dos mecanismos de gestão dos recursos de tecnologia da informação da administração pública federal."
+   },
+   {
+    "letra": "C",
+    "texto": "promover a formação e o treinamento do corpo discente de escolas federais na área de tecnologia da informação."
+   },
+   {
+    "letra": "D",
+    "texto": "estimular o uso indistinto de recursos federais visando à vanguarda tecnológica e a disseminação de informações."
+   },
+   {
+    "letra": "E",
+    "texto": "estorvar aos interessados a obtenção das informações disponíveis, resguardados os aspectos de integridade."
+   }
+  ]
+ },
+ {
+  "numero": 41,
+  "secao": "Análise de Negócio",
+  "enunciado": "O Business Analysis Core Concept Model™ (BACCM™) é um framework conceitual que serve como alicerce para a prática de análise de negócios. Ele é construído sobre seis conceitos essenciais: Mudança, Necessidade, Solução, Stakeholder, Valor e Contexto.\nCom base no entendimento dos conceitos essenciais do BACCM, avalie as afirmativas a seguir:\nI. O \"Valor\" é considerado apenas em termos monetários, desconsiderando aspectos intangíveis como satisfação do cliente ou melhora da moral dos funcionários.\nII. \"Solução\" é entendida como qualquer intervenção específica destinada a satisfazer uma ou mais necessidades identificadas, podendo ser uma mudança em processos, sistemas ou comportamentos.\nIII. \"Necessidade\" é identificada como um problema ou oportunidade a ser abordado, podendo motivar os stakeholders a buscar mudanças ou ajustar soluções existentes para entregar maior valor.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 42,
+  "secao": "Análise de Negócio",
+  "enunciado": "Na gestão de processos de negócio, os processos podem ser classificados em diferentes categorias, cada uma desempenhando um papel específico dentro da organização. Uma dessas categorias é essencial para a entrega direta de valor ao cliente, envolvendo as atividades principais que resultam em um produto ou serviço entregue ao consumidor final. Este tipo de processo é fundamental para a realização da missão da empresa e geralmente é o mais visível para os clientes externos. Este tipo de processo é conhecido como Processo",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Operacional."
+   },
+   {
+    "letra": "B",
+    "texto": "de Suporte."
+   },
+   {
+    "letra": "C",
+    "texto": "de Gestão."
+   },
+   {
+    "letra": "D",
+    "texto": "Estratégico."
+   },
+   {
+    "letra": "E",
+    "texto": "de Melhoria Contínua."
+   }
+  ]
+ },
+ {
+  "numero": 43,
+  "secao": "Análise de Negócio",
+  "enunciado": "Na gestão de projetos e análise de negócios, uma técnica de planejamento estratégico é reconhecida por sua simplicidade e eficiência. Esta técnica emprega um método que consiste na resposta detalhada a sete perguntas-chave: \"O quê\", \"Por quê\", \"Quem\", \"Quando\", \"Onde\", \"Como\" e \"Quanto\". A técnica mencionada é conhecida como",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Análise SWOT."
+   },
+   {
+    "letra": "B",
+    "texto": "Matriz GUT."
+   },
+   {
+    "letra": "C",
+    "texto": "Diagrama de Ishikawa."
+   },
+   {
+    "letra": "D",
+    "texto": "5W2H."
+   },
+   {
+    "letra": "E",
+    "texto": "Ciclo PDCA."
+   }
+  ]
+ },
+ {
+  "numero": 44,
+  "secao": "Análise de Negócio",
+  "enunciado": "No contexto de gestão de processos de negócio, as modelagens AS-IS e TO-BE desempenham papéis fundamentais no diagnóstico e no redesenho de processos, respectivamente. Considerando essas abordagens, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) A modelagem AS-IS é responsável por documentar o processo atual da organização, identificando pontos de ineficiência e áreas de melhoria.\n( ) A modelagem TO-BE ignora o estado atual dos processos e foca exclusivamente na implementação de novas tecnologias para automação.\n( ) A transição do estado AS-IS para o TO-BE requer uma análise detalhada dos processos atuais, envolvendo a identificação de gargalos e a proposição de melhorias específicas.\n( ) Em um projeto de modelagem TO-BE, a participação dos stakeholders é opcional, visto que a ênfase está no uso de melhores práticas de mercado, independentemente do contexto específico da organização. As afirmativas são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F – V."
+   }
+  ]
+ },
+ {
+  "numero": 45,
+  "secao": "Análise de Negócio",
+  "enunciado": "Para melhorar a eficiência operacional e responder prontamente às demandas do mercado, a XPTO, uma fabricante de bebidas identificou a necessidade de fortalecer a sinergia e o intercâmbio de informações entre seus fornecedores, processos de produção e redes de distribuição. A estratégia adotada deve assegurar um planejamento preciso, execução rápida de pedidos e uma visão completa da cadeia de suprimentos, desde a aquisição de matérias-primas até a entrega dos produtos finais aos consumidores.\nCom base nesse contexto, escolha a opção que representa a solução mais adequada para uma integração efetiva dos processos mencionados, com foco na otimização de custos e eficiência.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Business Process Reengineering (BPR)."
+   },
+   {
+    "letra": "B",
+    "texto": "Enterprise Resource Planning (ERP)."
+   },
+   {
+    "letra": "C",
+    "texto": "Customer Relationship Management (CRM)."
+   },
+   {
+    "letra": "D",
+    "texto": "Enterprise Application Integration (EAI)."
+   },
+   {
+    "letra": "E",
+    "texto": "Supply Chain Management (SCM)."
+   }
+  ]
+ },
+ {
+  "numero": 46,
+  "secao": "Análise de Negócio",
+  "enunciado": "No contexto do Corpo de Conhecimento de Análise de Negócios - Guia BABOK®, a área de conhecimento que tem como uma de suas tarefas planejar o engajamento de stakeholders é a de",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Planejamento e Monitoramento da Análise de Negócios."
+   },
+   {
+    "letra": "B",
+    "texto": "Análise de Requisitos."
+   },
+   {
+    "letra": "C",
+    "texto": "Elicitação e Colaboração."
+   },
+   {
+    "letra": "D",
+    "texto": "Gerenciamento do Ciclo de Vida de Requisitos."
+   },
+   {
+    "letra": "E",
+    "texto": "Análise de Estratégia."
+   }
+  ]
+ },
+ {
+  "numero": 47,
+  "secao": "Análise de Negócio",
+  "enunciado": "Considerando a área de conhecimento de \"Elicitação e Colaboração\", conforme descrito no Guia BABOK® V3, analise as afirmações a seguir acerca de suas tarefas:\nI. A \"Preparação para a Elicitação\" envolve a seleção de técnicas de elicitação adequadas e o planejamento de materiais e recursos de apoio, garantindo que os stakeholders estejam prontos e informados sobre as atividades de elicitação a serem realizadas.\nII. Na tarefa \"Confirmar os Resultados da Elicitação\", o analista de negócios deve verificar as informações coletadas durante as sessões de elicitação para assegurar sua precisão e consistência com outras informações coletadas anteriormente.\nIII. \"Comunicar a Informação de Análise de Negócios\" envolve garantir que os stakeholders tenham uma compreensão compartilhada das informações de análise de negócios, utilizando os meios de comunicação mais eficazes baseados nas preferências dos stakeholders e na complexidade das informações.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 48,
+  "secao": "Análise de Negócio",
+  "enunciado": "Na Engenharia de Requisitos, considerando as diversas atividades e técnicas utilizadas para a descoberta, a análise, a especificação e a validação de requisitos em projetos de desenvolvimento de software, avalie as afirmativas a seguir.\nI. A Elicitação de Requisitos é limitada à coleta de informações através de entrevistas e questionários, excluindo métodos como a observação direta ou a integração no ambiente de trabalho dos stakeholders para entender suas necessidades e processos.\nII. Histórias de Usuários, como principais instrumentos da Engenharia de Requisitos em Métodos Ágeis de Desenvolvimento, servem exclusivamente para documentar requisitos funcionais de forma detalhada, sem considerar aspectos não-funcionais ou restrições operacionais.\nIII. O conceito de Produto Mínimo Viável (MVP) é empregado para validar a relevância e viabilidade de um produto em mercados desconhecidos ou incertos, focando-se no desenvolvimento de funcionalidades essenciais para testar hipóteses críticas de negócios.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 49,
+  "secao": "Análise de Negócio",
+  "enunciado": "Durante a fase inicial de um projeto de desenvolvimento de software, uma equipe procura empregar uma técnica de elicitação de requisitos que estimule a criatividade e encoraje a participação de todos os stakeholders para gerar um amplo leque de ideias e soluções para problemas potenciais. Essa técnica favorece um ambiente em que todas as sugestões são bem-vindas, sem críticas imediatas, permitindo que a equipe explore possibilidades inovadoras e identifique requisitos que podem não ser evidentes em uma análise inicial. A técnica descrita é conhecida como",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "entrevista."
+   },
+   {
+    "letra": "B",
+    "texto": "grupo focal."
+   },
+   {
+    "letra": "C",
+    "texto": "observação"
+   },
+   {
+    "letra": "D",
+    "texto": "brainstorm."
+   },
+   {
+    "letra": "E",
+    "texto": "workshops de requisitos."
+   }
+  ]
+ },
+ {
+  "numero": 50,
+  "secao": "Análise de Negócio",
+  "enunciado": "Na validação de requisitos de software, acerca das interações entre a Criação de Casos de Teste, Prototipação e Revisão de Requisitos é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a Prototipação deve ser realizada exclusivamente após a Revisão de Requisitos, pois ajustes nos requisitos não afetam os protótipos já desenvolvidos."
+   },
+   {
+    "letra": "B",
+    "texto": "Prototipação e Revisão de Requisitos são técnicas complementares que, juntas, fornecem uma base sólida para a Criação de Casos de Teste eficaz."
+   },
+   {
+    "letra": "C",
+    "texto": "a Criação de Casos de Teste e a Prototipação são etapas independentes e não influenciam a Revisão de Requisitos."
+   },
+   {
+    "letra": "D",
+    "texto": "Revisão de Requisitos é uma pré-condição para a Criação de Casos de Teste, mas não tem relação direta com a Prototipação."
+   },
+   {
+    "letra": "E",
+    "texto": "Criação de Casos de Teste substitui a necessidade de Prototipação e Revisão de Requisitos, sendo suficiente para garantir a qualidade do software."
+   }
+  ]
+ },
+ {
+  "numero": 51,
+  "secao": "Análise de Negócio",
+  "enunciado": "No Design Thinking é fundamental compreender a distinção entre tipos de problemas, em especial aqueles denominados Wicked Problems (Problemas Perversos). Nesse contexto, assinale a opção que melhor descreve a natureza dos Wicked Problems.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Caracterizam-se pela estabilidade de requisitos e previsibilidade, facilitando a aplicação de soluções duradouras e definitivas."
+   },
+   {
+    "letra": "B",
+    "texto": "São marcados por uma complexa rede de fatores interconectados e variáveis, apresentando uma dificuldade intrínseca para sua resolução definitiva, onde soluções tentativas podem apenas mitigar o problema sem resolvê-lo por completo."
+   },
+   {
+    "letra": "C",
+    "texto": "Definem-se pela possibilidade de serem completamente isolados de outros desafios, permitindo uma análise e solução independentes sem considerar o contexto externo ou influências interdisciplinares."
+   },
+   {
+    "letra": "D",
+    "texto": "Destacam-se por não terem objetivos claros ou soluções pré- determinadas, necessitando uma abordagem iterativa que explore diversas possibilidades sem garantia de sucesso imediato."
+   },
+   {
+    "letra": "E",
+    "texto": "Requerem a intervenção exclusiva de uma única disciplina para alcançar uma solução efetiva, minimizando a necessidade de perspectivas multidisciplinares no processo de solução."
+   }
+  ]
+ },
+ {
+  "numero": 52,
+  "secao": "Análise de Negócio",
+  "enunciado": "No contexto da Visualização de Dados, relacione os tipos de dados a seguir com sua representação visual adequada:\n1. Séries Temporais\n2. Dados Multivariados\n3. Dados Espaciais\n4. Dados Categóricos\n( ) Matriz de dispersão\n( ) Mapa de Calor\n( ) Gráfico de índice/linha\n( ) Gráfico tipo pizza\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 – 2 – 3 – 4."
+   },
+   {
+    "letra": "B",
+    "texto": "2 – 1 – 4 – 3."
+   },
+   {
+    "letra": "C",
+    "texto": "2 – 3 – 1 – 4."
+   },
+   {
+    "letra": "D",
+    "texto": "3 – 2 – 1 – 4."
+   },
+   {
+    "letra": "E",
+    "texto": "4 – 1 – 3 – 2."
+   }
+  ]
+ },
+ {
+  "numero": 53,
+  "secao": "Análise de Negócio",
+  "enunciado": "No contexto de Sistemas de Informação Geográfica (GIS) e Cidades Inteligentes (Smart Cities), os Gêmeos Digitais Geoespaciais representam uma evolução na modelagem de cidades, proporcionando uma plataforma para simulação, monitoramento e otimização de sistemas urbanos. Essas réplicas virtuais detalhadas permitem análises preditivas e estratégicas. Avalie se as seguintes afirmativas acerca dos Gêmeos Digitais Geoespaciais são verdadeiras (V) ou falsas (F).\n( ) Viabilizam a modelagem e otimização dinâmica de sistemas de mobilidade, ajustando-se em tempo real às variações no comportamento de transporte e na demanda urbana.\n( ) Devido à sua função dinâmica e capacidade de simulação, existe uma necessidade reduzida de atualização frequente dos dados.\n( ) Propiciam a automatização total do planejamento urbano, eliminando a necessidade de intervenção humana nas decisões.\n( ) Diante de eventos extremos como inundações ou ondas de calor, permitem simulações ajudando no desenvolvimento de estratégias proativas de resiliência e adaptação às mudanças climáticas. As afirmativas são, respectivamente,",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V – F – F – V."
+   },
+   {
+    "letra": "B",
+    "texto": "V – F – V – F."
+   },
+   {
+    "letra": "C",
+    "texto": "F – V – V – F."
+   },
+   {
+    "letra": "D",
+    "texto": "F – V – F – V."
+   },
+   {
+    "letra": "E",
+    "texto": "F – F – F – V."
+   }
+  ]
+ },
+ {
+  "numero": 54,
+  "secao": "Análise de Negócio",
+  "enunciado": "No contexto da automação de processos, em especial Business Process Management (BPM) e Robotic Process Automation (RPA), avalie as afirmativas a seguir.\nI. BPM e RPA são estratégias mutuamente exclusivas; a implementação de uma impede a da outra.\nII. A implementação de RPA pode ser considerada um componente dentro de uma estratégia de BPM mais ampla, automatizando tarefas específicas dentro de processos otimizados.\nIII. BPM enfatiza a automação de processos de ponta a ponta, enquanto RPA é mais adequado para automatizar tarefas discretas que não requerem julgamento humano ou tomada de decisão complexa.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ]
+ },
+ {
+  "numero": 55,
+  "secao": "Análise de Negócio",
+  "enunciado": "As plataformas no-code e low-code têm transformado o desenvolvimento de software, permitindo que usuários com pouca ou nenhuma habilidade de programação criem aplicativos e soluções digitais. Considerando a emergência e o impacto dessas tecnologias, analise as afirmações a seguir sobre ferramentas no-code e low-code.\nI. Plataformas no-code permitem que profissionais não técnicos desenvolvam aplicativos complexos sem escrever uma única linha de código, utilizando interfaces gráficas e funcionalidades de arrastar e soltar.\nII. Embora as ferramentas low-code reduzam a necessidade de codificação, elas ainda exigem algum conhecimento técnico para a implementação de funcionalidades personalizadas e integração com outros sistemas.\nIII. A escalabilidade e a segurança de soluções desenvolvidas com ferramentas no-code e low-code dependem unicamente das infraestruturas de cloud providas pelos fornecedores dessas plataformas, sem espaço para otimizações específicas ao contexto de uso.\nIV. Embora ferramentas no-code e low-code facilitem a prototipagem e o desenvolvimento rápido, elas exigem uma compreensão detalhada dos processos de negócio para que as aplicações finais atendam efetivamente às necessidades dos usuários sem gerar redundâncias funcionais.\nEstá correto o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I e IV, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I, II e IV, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II, III e IV, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II, III e IV."
+   }
+  ]
+ },
+ {
+  "numero": 56,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "No contexto da tabela IPCA, analise o script SQL de criação da view\n“v1”.\ncreate view v1 as\nselect ano, mes, salto from (\nselect y.ano, y.mes, y.indice anterior,\nx.indice novo, y.indice - x.indice salto\nfrom ipca x, ipca y\nwhere\n((x.ano = y.ano and y.mes = x.mes + 1)\nOr\n(y.ano = x.ano + 1 and y.mes = 1 and x.mes = 12))\n) x\nAdmitindo que pode haver empates, assinale o comando SQL que\nemprega corretamente a view v1 para produzir o ano/mês que\nteve o maior salto positivo do índice em relação ao mês anterior,\ne o valor do salto.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select * from v1 where salto = max(salto)"
+   },
+   {
+    "letra": "B",
+    "texto": "select ano, mes, salto from v1 where salto = (select max(salto) from v1)"
+   },
+   {
+    "letra": "C",
+    "texto": "select ano, mes, salto from v1"
+   },
+   {
+    "letra": "D",
+    "texto": "select ano, mes, salto from v1 where salto = max(v1.salto)"
+   },
+   {
+    "letra": "E",
+    "texto": "select ano, mes, salto from v1 where salto > 0"
+   }
+  ]
+ },
+ {
+  "numero": 57,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "No contexto da tabela IPCA apresentada, assinale o comando SQL que produz, corretamente, para cada ano, o mês com o maior índice, ou meses, pois pode haver empate entre os índices de dois ou mais meses num mesmo ano.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "select * from ipca where exists (select mes, ano from ipca x where x.ano = ipca.ano and x.indice > ipca.indice group by ano) order by ano, mês"
+   },
+   {
+    "letra": "B",
+    "texto": "select ano, mes from ipca where not exists (select mes, ano from ipca x where x.ano = ipca.ano and x.indice > ipca.indice) order by ano, mês"
+   },
+   {
+    "letra": "C",
+    "texto": "select ano, mes from ipca where not exists (select mes, ano from ipca x where x.ano >= ipca.ano and x.indice < ipca.indice) order by ano, mês"
+   },
+   {
+    "letra": "D",
+    "texto": "select ano, mes from ipca where exists (select * from ipca x where x.ano = ipca.ano and x.indice = ipca.indice group by mes) order by ano, mês"
+   },
+   {
+    "letra": "E",
+    "texto": "select ano, mes from ipca where exists (select mes, ano from ipca x where x.ano = ipca.ano or x.indice > ipca.indice)"
+   }
+  ]
+ },
+ {
+  "numero": 58,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "No contexto da tabela IPCA apresentada, o comando SQL a seguir\nproduz o índice acumulado a cada ano, que é obtido pela\nmultiplicação acumulativa de um conjunto de termos da forma\n(1 + i/100), onde i é o valor do índice em cada um dos doze meses\nde cada ano.\nselect\nY.ano,\n(1+ m1.indice/100) * (1+ m2.indice/100) *\n(1+ m3.indice/100) * (1+ m4.indice/100) *\n(1+ m5.indice/100) * (1+ m6.indice/100) *\n(1+ m7.indice/100) * (1+ m8.indice/100) *\n(1+ m9.indice/100) * (1+ m10.indice/100) *\n(1+ m11.indice/100) * (1+ m12.indice/100) índice\nfrom IPCA m1, IPCA m2, IPCA m3, IPCA m4,\nIPCA m5, IPCA m6, IPCA m7, IPCA m8,\nIPCA m9, IPCA m10, IPCA m11, IPCA m12,\n. . . . . . . . Y\nwhere\nm12.mes =12 and m11.mes=11 and m10.mes=10\nand m9.mes =9 and m8.mes =8 and m7.mes=7\nand m6.mes =6 and m5.mes =5 and m4.mes=4\nand m3.mes =3 and m2.mes =2 and m1.mes=1\nand m12.ano = m11.ano and m11.ano = m10.ano\nand m10.ano = m9.ano and m9.ano = m8.ano\nand m8.ano = m7.ano and m7.ano = m6.ano\nand m6.ano = m5.ano and m5.ano = m4.ano\nand m4.ano = m3.ano and m3.ano = m2.ano\nand m2.ano = m1.ano\nand m1.ano = Y.ano\norder by 1\nAssinale o trecho que deve substituir o trecho pontilhado do\ncomando acima, de modo que o cálculo e a apresentação sejam\nproduzidos corretamente.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(select ano - 2021 as ano from IPCA)"
+   },
+   {
+    "letra": "B",
+    "texto": "(select ano from IPCA)"
+   },
+   {
+    "letra": "C",
+    "texto": "(select distinct ano from IPCA)"
+   },
+   {
+    "letra": "D",
+    "texto": "(select distinct ano, mes from IPCA)"
+   },
+   {
+    "letra": "E",
+    "texto": "select distinct ano from IPCA"
+   }
+  ]
+ },
+ {
+  "numero": 59,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "No contexto da tabela IPCA apresentada, considere que ocorreu\num acidente que fez com que diversas linhas dessa tabela tenham\nsido aleatoriamente deletadas, embora todos os índices dos meses\nde 2023 tenham permanecido intactos e nenhum dos anos tenha\nsido completamente deletado.\nAnalise as três versões de SQL que, pretensamente, poderiam\nrecompor a tabela corretamente, inserindo os meses deletados\ncom o valor nulo na coluna indice.\nI.   insert into IPCA(indice, ano, mes)\nselect NULL, a.ano, a.mes\nfrom (select distinct ano, mes from IPCA) a\nwhere not exists\n(select * from IPCA x\nwhere x.ano = a.ano\nand x.mes = a.mes)\nII. insert into IPCA(indice, ano, mes)\nselect NULL, a.ano, b.mes\nfrom (select distinct ano from IPCA) a,\n(select distinct mes from IPCA) b\nwhere not exists\n(select * from IPCA x\nwhere x.ano = a.ano\nand x.mes = b.mes)\nIII. insert into IPCA(indice, ano, mes)\nselect NULL, a.ano, a.mes\nfrom IPCA a\nwhere a.ano * 100 + a.mes not in\n(select x.mes + x.ano * 100 from IPCA x)\nA respeito da adequação desses comandos ao que se pretende, é\ncorreto concluir que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nenhum seria adequado."
+   },
+   {
+    "letra": "B",
+    "texto": "somente I seria adequado."
+   },
+   {
+    "letra": "C",
+    "texto": "somente II seria adequado."
+   },
+   {
+    "letra": "D",
+    "texto": "somente III seria adequado."
+   },
+   {
+    "letra": "E",
+    "texto": "todos seriam adequados."
+   }
+  ]
+ },
+ {
+  "numero": 60,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "Com referência à normalização de bancos de dados, considere\numa tabela relacional T, com colunas A, B, C, D, E, na qual as\ndependências funcionais identificadas são exibidas a seguir.\nA   ->   B\nB   ->   A\nA   ->   C\nB   ->   D\nB   ->   E\nD   ->   B\nO comando SQL utilizado na criação dessa tabela é exibido a seguir.\ncreate table T (\nA int not null unique,\nB int not null unique,\nC int not null unique,\nD int not null unique,\nE int not null )\nAssinale a dependência funcional adicional necessária para\nque o esquema acima esteja de acordo com a forma normal Boyce-\nCodd.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A, B, C, D -> E"
+   },
+   {
+    "letra": "B",
+    "texto": "C -> D"
+   },
+   {
+    "letra": "C",
+    "texto": "C -> E"
+   },
+   {
+    "letra": "D",
+    "texto": "E -> A"
+   },
+   {
+    "letra": "E",
+    "texto": "E -> A, B, C D"
+   }
+  ]
+ },
+ {
+  "numero": 61,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "No contexto da base teórica da normalização em projetos de modelagem de bancos de dados, é possível expandir um conjunto de dependências funcionais por meio de deduções de acordo com os Axiomas de Armstrong. À luz desses axiomas, assinale a dedução inválida.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A,B,C -> B,C"
+   },
+   {
+    "letra": "B",
+    "texto": "Se A -> C e C -> D então A -> D"
+   },
+   {
+    "letra": "C",
+    "texto": "Se A -> C,D então A -> C e A -> D"
+   },
+   {
+    "letra": "D",
+    "texto": "Se A,B -> C,D então A,B -> C"
+   },
+   {
+    "letra": "E",
+    "texto": "Se B -> C então B,A -> C,A"
+   }
+  ]
+ },
+ {
+  "numero": 62,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "No contexto da lógica de três estados, normalmente usada em\nexpressões logicas que envolvem valores nulos, considere uma\ntabela relacional exemplo com colunas A, B, C, com apenas uma\nlinha, cujos valores das colunas são, respectivamente, 10, 20 e null,\nalém do comando SQL a seguir.\nselect\ncase when     (not C is null or B = 15)\nthen 1 else 0 end x1,\ncase when not (not C is null or B = 15)\nthen 1 else 0 end y1,\ncase when     (C = null or B <> null)\nthen 1 else 0 end x2,\ncase when not (C = null or B <> null)\nthen 1 else 0 end y2,\ncase when     (C < A or C > A)\nthen 1 else 0 end x3,\ncase when not (C < A or C > A)\nthen 1 else 0 end y3\nfrom exemplo\nAssinale os valores do resultado da execução do comando acima,\nna ordem da colunas x1, y1, x2, y2, x3, y3.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0, 0, 0, 0, 0, 1"
+   },
+   {
+    "letra": "B",
+    "texto": "0, 1, 0, 0, 0, 0"
+   },
+   {
+    "letra": "C",
+    "texto": "0, 1, 0, 1, 0, 1"
+   },
+   {
+    "letra": "D",
+    "texto": "0, 1, 1, 0, 1, 0"
+   },
+   {
+    "letra": "E",
+    "texto": "0, 1, 1, 1, 0, 0"
+   }
+  ]
+ },
+ {
+  "numero": 63,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "Com relação à técnica de clustering (agrupamento) em tarefas de Data Mining, analise a lista das notas de uma turma de alunos. Aluno Nota A 4 B 2 C 10 D 8 E 7 F 5 G 1 H 4 À luz do emprego do algoritmo K-means, assinale a distribuição dos alunos, de acordo com suas notas, em quatro grupos, G0, G1, G2 e G3.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "G0(A,E,F,H) G1(C) G2(D) G3(B,G)"
+   },
+   {
+    "letra": "B",
+    "texto": "G0(A,F,H) G1(C,E) G2(D) G3(B,G)"
+   },
+   {
+    "letra": "C",
+    "texto": "G0(A,E,H) G1(C,D) G2(F) G3(B,G)"
+   },
+   {
+    "letra": "D",
+    "texto": "G0(B) G1(C,D,E) G2(A,F,H) G3(G)"
+   },
+   {
+    "letra": "E",
+    "texto": "G0(C,D) G1(E,F) G2(B,G) G3(A,H)"
+   }
+  ]
+ },
+ {
+  "numero": 64,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "Um exemplo da aplicação do MapReduce bem conhecido é a contagem de palavras num arquivo de texto. A partir de um arquivo com linhas de texto, a tarefa é produzir a lista de palavras acompanhadas com a frequência que aparecem no texto. A sequência mais adequada de aplicação das fases para essa tarefa, além das fases de entrada e saída, é:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Mapping – Reducing – Shuffling – Splitting."
+   },
+   {
+    "letra": "B",
+    "texto": "Splitting – Counting – Mapping – Reducing."
+   },
+   {
+    "letra": "C",
+    "texto": "Splitting – Mapping – Counting – Reducing."
+   },
+   {
+    "letra": "D",
+    "texto": "Splitting – Mapping – Shuffling – Counting;"
+   },
+   {
+    "letra": "E",
+    "texto": "Splitting – Mapping – Shuffling – Reducing;"
+   }
+  ]
+ },
+ {
+  "numero": 65,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "Em 2023, João experimentou e comprou na loja CenterShoes um par de sapatos número 48. No fechamento da venda o atendente da loja indagou se poderia cadastrá-lo no sistema da loja. João concordou, ditou seu CPF, nome e e-mail. Porém, ao cadastrar os dados de João, o atendente incluiu no sistema o número do sapato, sem consentimento. Dois meses depois, a CenterShoes foi adquirida por uma concorrente, NewShoes, que incorporou para si o cadastro de clientes da CenterShoes. Dois meses depois da aquisição, João recebeu um e-mail da NewShoes anunciando uma oferta especial de ponta de estoque exclusivamente de calçados de número 48, no âmbito de uma campanha comercial baseada nos dados incorporados. Nesse contexto, analise as afirmativas a seguir à luz da LGPD.\nI. Há violação porque o número do sapato de João é um dado pessoal sensível.\nII. Há violação porque não houve consentimento explicito de João para incluir o número de sapato no cadastro.\nIII. Há violação porque o cadastro foi transferido para outra empresa sem consentimento explícito de João.\nSobre essas afirmativas, é correto afirmar que",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "nenhuma está correta."
+   },
+   {
+    "letra": "B",
+    "texto": "somente I e II estão corretas."
+   },
+   {
+    "letra": "C",
+    "texto": "somente I e III estão corretas."
+   },
+   {
+    "letra": "D",
+    "texto": "somente II e III estão corretas."
+   },
+   {
+    "letra": "E",
+    "texto": "todas estão corretas."
+   }
+  ]
+ },
+ {
+  "numero": 66,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "No contexto de análise de dados numéricos em aplicações de Big Data, há casos em que é necessário lidar com a identificação/isolamento de outliers. Uma das técnicas utilizadas nesses casos é baseada na fórmula a seguir. Z = (x – µ) / σ Na fórmula, “Z” é um fator (ou escore) que permite estabelecer se o valor numérico “x” deve ser considerado um outlier ou não. Os símbolos “µ” e “σ” empregados na fórmula significam respectivamente:",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "desvio padrão; quantidade de valores avaliados."
+   },
+   {
+    "letra": "B",
+    "texto": "média aritmética; variância."
+   },
+   {
+    "letra": "C",
+    "texto": "mediana; quantidade de valores avaliados."
+   },
+   {
+    "letra": "D",
+    "texto": "média aritmética; desvio padrão."
+   },
+   {
+    "letra": "E",
+    "texto": "variância; desvio padrão."
+   }
+  ]
+ },
+ {
+  "numero": 67,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "Uma das tarefas executadas por Sistemas Gerenciadores de Bancos de Dados, especialmente os relacionais, é a otimização de consultas e operações SQL. Dada uma expressão lógica, especificada por meio dessa linguagem, os gerenciadores buscam estabelecer a melhor estratégia para executar o comando SQL e produzir o resultado desejado. No contexto da execução eficiente de uma consulta, assinale a definição correta para o conceito de Query Plan (Plano de Consulta).",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A execução monitorada da consulta, de modo a identificar um padrão de desempenho em termos de recursos e tempo."
+   },
+   {
+    "letra": "B",
+    "texto": "A identificação do conjunto de índices e chaves estrangeiras existentes no banco de dados que podem ser empregados na execução da consulta."
+   },
+   {
+    "letra": "C",
+    "texto": "Um conjunto de informações sobre tabelas, índices e ordenações do banco de dados, que possivelmente podem ser empregadas na execução da consulta."
+   },
+   {
+    "letra": "D",
+    "texto": "Uma amostra reduzida e representativa dos dados do banco de dados que permite avaliar uma consulta rapidamente."
+   },
+   {
+    "letra": "E",
+    "texto": "Uma sequência de operações para a execução da consulta acompanhada de uma previsão de tempo/espaço com os recursos disponíveis no banco de dados."
+   }
+  ]
+ },
+ {
+  "numero": 68,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "Considere as seguintes afirmativas a respeito da diferença entre data warehouse e data lake.\nI. Tipicamente, data warehouses armazenam dados em esquemas definidos, o que permite otimizar consultas em SQL.\nII. Data lakes prestam-se a armazenar dados oriundos de fontes externas, tais como sensores e mídias sociais, dentre outras, com formatos diversificados e estruturas não completamente definidas.\nIII. Embora haja diferenças importantes, ambos são implementados e operados por meio de Sistemas Gerenciados de Bancos de Dados (SGBD) e coletam dados por meio de ferramentas de ETL.\nEstá correto somente o que se afirma em",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "I."
+   },
+   {
+    "letra": "B",
+    "texto": "II."
+   },
+   {
+    "letra": "C",
+    "texto": "III."
+   },
+   {
+    "letra": "D",
+    "texto": "I e II."
+   },
+   {
+    "letra": "E",
+    "texto": "II e III."
+   }
+  ]
+ },
+ {
+  "numero": 69,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "No contexto de uma Árvore B, estrutura comumente utilizada na indexação de tabelas relacionais, considere as seguintes propriedades numa Árvore B de grau g.\n1. Todas as folhas estão no mesmo nível de profundidade na árvore.\n2. Todos os nós podem conter, no máximo, 2g - 1 chaves.\n3. Exceto pelo nó raiz, todos os demais nós devem conter, no mínimo, g -1 chaves.\n4. Para uma árvore com N chaves, a complexidade do algoritmo de inserção é O(n).\n5. Para uma árvore com N chaves, a complexidade do algoritmo de inserção é O(log n). Estão corretas as afirmativas",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2, 3 e 4, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "1, 2, 3 e 5."
+   },
+   {
+    "letra": "C",
+    "texto": "1, 2, 4 e 5."
+   },
+   {
+    "letra": "D",
+    "texto": "2, 3, 4 e 5."
+   },
+   {
+    "letra": "E",
+    "texto": "1, 3, 4 e 5."
+   }
+  ]
+ },
+ {
+  "numero": 70,
+  "secao": "Banco de Dados e Gestão da Informação",
+  "enunciado": "Com relação aos modelos de dados em aplicações de bancos de dados, a prática adotada em muitos casos é um modelo progressivo, baseado em níveis de abstração.\nAssinale esses níveis, na ordem em que são usualmente empregados nessa estratégia.",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Modelo conceitual – Modelo funcional – Modelo físico."
+   },
+   {
+    "letra": "B",
+    "texto": "Modelo conceitual – Modelo lógico – Modelo físico."
+   },
+   {
+    "letra": "C",
+    "texto": "Modelo funcional – Modelo conceitual – Modelo lógico."
+   },
+   {
+    "letra": "D",
+    "texto": "Modelo funcional – Modelo lógico – Modelo físico."
+   },
+   {
+    "letra": "E",
+    "texto": "Modelo lógico – Modelo físico – Modelo funcional."
+   }
+  ]
+ }
+]

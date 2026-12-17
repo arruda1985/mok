@@ -1,0 +1,223 @@
+{
+  "fgv-cvm-2024-analista-ti-infra-tarde-28": [
+    {"p": "Por que migrar e-mail para a nuvem acelera a recuperação de dados?", "o": ["Redundância embutida em vários data centers", "Exige backups manuais frequentes", "Restringe o acesso a locais fixos"], "porque": "Provedores replicam os dados entre data centers, permitindo restaurar rapidamente."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-29": [
+    {"p": "O que é e-mail na nuvem?", "o": ["Enviar, receber e armazenar e-mail sem servidores próprios", "Servidores de e-mail locais da empresa", "Serviço que converte e-mails em SMS"], "porque": "O serviço é entregue via Internet; a organização não mantém infraestrutura de servidores."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-32": [
+    {"p": "Qual armazenamento se liga direto ao servidor, sem rede?", "o": ["DAS", "NAS", "SAN"], "porque": "DAS usa SCSI, SAS ou USB; NAS usa Ethernet; SAN usa fabric e zoneamento."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-34": [
+    {"p": "A criptografia TLS do Zabbix protege a conexão frontend-navegador?", "o": ["Não; isso é HTTPS no servidor web", "Sim, sempre automaticamente", "Sim, via PSK do agente"], "porque": "O TLS do Zabbix cobre server, proxy, agent e utilitários, com configuração por host."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-35": [
+    {"p": "Qual componente do Kubernetes atribui nó a pods sem nó?", "o": ["kube-scheduler", "kube-controller-manager", "etcd", "cloud-controller-manager"], "porque": "Controller-manager reconcilia estado; etcd guarda dados; cloud-controller integra ao provedor."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-36": [
+    {"p": "Qual serviço do Active Directory provê federação e single sign-on?", "o": ["AD FS", "AD DS", "AD CS", "AD RMS"], "porque": "DS = domínio; CS = certificados; RMS = proteção de documentos; LDS = LDAP leve."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-39": [
+    {"p": "Num serviço Windows, qual método roda ao retomar após pausa?", "o": ["OnContinue", "OnPause", "OnStart", "OnPowerEvent"], "porque": "OnStart inicia, OnPause pausa, OnContinue retoma, OnStop encerra."}
+  ],
+  "fgv-cvm-2024-analista-ti-infra-tarde-40": [
+    {"p": "Qual diretiva do Apache define a pasta raiz dos arquivos servidos?", "o": ["DocumentRoot", "DirectoryIndex", "ServerRoot", "UserDir"], "porque": "DirectoryIndex é o arquivo padrão; ServerRoot é onde ficam configuração e módulos."}
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-9": [
+    {"p": "Servidores, rede e storage sob demanda, instalando seu próprio SO, é qual modelo?", "o": ["IaaS", "PaaS", "FaaS", "SaaS"], "porque": "PaaS e FaaS escondem o SO; só IaaS dá controle do sistema operacional."}
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-46": [
+    {"p": "Qual a relação entre TLS e SSL?", "o": ["TLS é o sucessor do SSL", "Têm a mesma segurança", "SSL é o sucessor do TLS"], "porque": "TLS evoluiu do SSL 3.0 corrigindo falhas (ex.: POODLE); todas as versões SSL estão obsoletas."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-62": [
+    {"p": "Quais componentes pertencem ao back-end da nuvem?", "o": ["Hardware, virtualização e serviços", "Interface do usuário e acesso", "Navegador e rede do cliente"], "porque": "Interface com o usuário e tecnologia de acesso são front-end."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-64": [
+    {"p": "Infraestrutura em arquivos lidos por ferramenta que mantém o estado é:", "o": ["Infraestrutura como código", "Distribuição de carga", "Escalonamento automático"], "porque": "Na IaC (ex.: Terraform) a ferramenta compara o desejado com o real e ajusta."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-65": [
+    {"p": "Qual método da API Resource Manager do Google Cloud exclui um projeto?", "o": ["projects.delete", "projects.erase", "projects.kill", "projects.clean"], "porque": "projects.delete marca o projeto para exclusão; projects.undelete reverte."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-66": [
+    {"p": "O que é nuvem privada on-premises?", "o": ["No data center próprio, gerida pela TI interna", "Recursos multilocatários de terceiros", "Servidores de fornecedor fora da empresa"], "porque": "Recursos compartilhados de terceiros descrevem nuvem pública."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-67": [
+    {"p": "Qual ferramenta dá terminal autenticado no navegador para gerenciar Azure?", "o": ["Azure Cloud Shell", "Portal Azure", "Cloud Explorer"], "porque": "Cloud Shell oferece Bash ou PowerShell pelo navegador; o Portal é interface gráfica."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-68": [
+    {"p": "Qual framework AWS define infraestrutura em linguagem de programação?", "o": ["AWS CDK", "AWS Batch", "Amazon EC2"], "porque": "O CDK aceita TypeScript, Python etc. e sintetiza templates do CloudFormation."}
+  ],
+  "fgv-dataprev-2024-ati-seguranca-70": [
+    {"p": "O que é um resource group no Azure?", "o": ["Contêiner lógico de recursos gerenciados juntos", "Grupo de máquinas físicas", "Banco de dados distribuído"], "porque": "Agrupa recursos que compartilham ciclo de vida e controle de acesso."}
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-73": [
+    {"p": "Quais distribuições Kubernetes da Rancher rodam on-premises sem Docker?", "o": ["RKE2 e K3s", "RKE1 e K3s", "EKS e RKE2"], "porque": "RKE2 e K3s usam containerd; RKE1 depende do Docker; EKS é da AWS."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-52": [
+    {"p": "Qual comando Docker executa um comando dentro de um contêiner rodando?", "o": ["docker exec", "docker pull", "docker ps", "docker pause"], "porque": "ps lista contêineres em execução; exec roda dentro; stop e start reiniciam."}
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-71": [
+    {"p": "Na IaC, qual abordagem descreve o estado desejado em vez de comandos?", "o": ["Declarativa", "Imperativa", "Preditiva"], "porque": "Declarativa (Terraform) guarda o estado; imperativa lista comandos em ordem."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-32": [
+    {"p": "Qual comando do cmd do Windows mostra IP, máscara e gateway?", "o": ["ipconfig", "ifconfig", "netconfig", "systeminfo"], "porque": "ifconfig é do Linux/Unix; no Windows usa-se ipconfig."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-33": [
+    {"p": "PC com 8 GB reconhece só ~4 GB. Qual a solução?", "o": ["Instalar o SO de 64 bits", "Atualizar a BIOS", "Rodar o Windows Update"], "porque": "SO de 32 bits endereça no máximo cerca de 4 GB de RAM."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-34": [
+    {"p": "Para que serve o sudo no Linux?", "o": ["Executar comando com privilégios de outro usuário", "Remover pacotes do sistema", "Buscar atualizações de software"], "porque": "Por padrão eleva ao root, conforme regras do /etc/sudoers."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-35": [
+    {"p": "O que o pipelining faz no processador?", "o": ["Sobrepõe etapas de várias instruções", "Separa memória de dados e instruções", "Executa uma instrução por vez"], "porque": "Enquanto uma executa, outra é decodificada e outra buscada. Memórias separadas é Harvard."},
+    {"p": "Qual arquitetura usa memórias separadas para dados e instruções?", "o": ["Harvard", "Von Neumann", "CISC"], "porque": "Von Neumann usa memória única para dados e instruções."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-36": [
+    {"p": "Qual o benefício principal do alinhamento 4K de partições?", "o": ["Maior velocidade de leitura e gravação", "Mais capacidade no disco", "Mais segurança de acesso"], "porque": "Cada bloco cai num só setor físico de 4 KB, evitando leitura-modificação-escrita extra."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-37": [
+    {"p": "No awk, o que representa $0?", "o": ["A linha inteira", "O primeiro campo", "O nome do arquivo"], "porque": "Campos separados por espaço: $1 é o primeiro, $2 o segundo; $0 é a linha toda."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-39": [
+    {"p": "Qual tipo de hipervisor roda como aplicativo sobre um SO hospedeiro?", "o": ["Tipo 2", "Tipo 1", "Bare metal"], "porque": "Tipo 2: VirtualBox, VMware Workstation. Tipo 1 roda direto no hardware."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-40": [
+    {"p": "Qual o número mínimo de discos do RAID 5?", "o": ["3", "2", "4", "5"], "porque": "RAID 0 e 1: 2; RAID 5: 3; RAID 6 e 10: 4."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-42": [
+    {"p": "Como adicionar permissão de execução sem mudar as demais?", "o": ["chmod +x arquivo", "chmod 644 arquivo", "chmod 664 arquivo"], "porque": "Modo simbólico acrescenta; modo octal substitui todas as permissões."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-44": [
+    {"p": "Qual protocolo distribui endereços IP automaticamente?", "o": ["DHCP", "NAT", "DNS", "FTP"], "porque": "NAT traduz endereços; DNS resolve nomes; DHCP atribui IP, máscara, gateway."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-45": [
+    {"p": "Como garantir IP fixo a impressoras mantendo o DHCP ativo?", "o": ["Reservar endereços no servidor DHCP", "Desligar o DHCP", "Configurar NAT"], "porque": "Reservas dão IP fixo sem abandonar a distribuição dinâmica; .0 e .255 não são atribuíveis."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-48": [
+    {"p": "Rede que cobre países ou o globo é classificada como:", "o": ["WAN", "MAN", "LAN", "PAN"], "porque": "Alcance: PAN < LAN < MAN (cidade) < WAN."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-49": [
+    {"p": "Qual o comprimento máximo do canal de cabeamento metálico na NBR 14565?", "o": ["100 m", "90 m", "200 m", "400 m"], "porque": "90 m de enlace permanente mais até 10 m de cordões."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-50": [
+    {"p": "Qual protocolo permite ler e organizar e-mails mantendo-os no servidor?", "o": ["IMAP", "POP3", "SMTP"], "porque": "POP3 baixa as mensagens; SMTP envia; IMAP mantém no servidor."}
+  ],
+  "fgv-alema-2023-analista-suporte-rede-54": [
+    {"p": "Qual diretiva desliga a listagem de diretórios no Apache?", "o": ["Options -Indexes", "Options +Indexes", "DisableIndexes On", "DenyIndexes"], "porque": "-Indexes remove a opção; +Indexes habilita a listagem."}
+  ],
+  "fgv-alema-2023-analista-sistemas-49": [
+    {"p": "Qual comando Linux mostra processos e uso de CPU em tempo real?", "o": ["top", "df", "cal", "cat"], "porque": "df mostra espaço em disco; cal, calendário; cat exibe arquivos."}
+  ],
+  "fgv-alema-2023-analista-sistemas-50": [
+    {"p": "Qual armazenamento transporta dados em blocos via Fibre Channel ou iSCSI?", "o": ["SAN", "NAS", "DAS"], "porque": "NAS entrega arquivos (NFS/SMB) pela rede; DAS liga direto ao servidor."}
+  ],
+  "fgv-alema-2023-analista-sistemas-51": [
+    {"p": "Qual RAID grava dados idênticos em dois discos?", "o": ["RAID 1", "RAID 0", "RAID 10", "RAID 4"], "porque": "RAID 1 é espelhamento; RAID 0 é striping sem redundância."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-27": [
+    {"p": "O tamanho máximo da Lixeira do Windows pode ser alterado?", "o": ["Sim, nas propriedades da Lixeira", "Não, é fixo pelo sistema", "Só reinstalando o Windows"], "porque": "A Lixeira guarda excluídos para restaurar e não esvazia sozinha a cada 30 dias por padrão."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-30": [
+    {"p": "Qual destas NÃO é tarefa do sistema operacional?", "o": ["Login de aplicativos de terceiros", "Gerenciar memória", "Gerenciar dispositivos de E/S"], "porque": "SO gerencia processos, memória, arquivos e E/S; login do app é do próprio app."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-32": [
+    {"p": "Como se chama o mecanismo que libera memória não mais referenciada?", "o": ["Garbage collector", "Scheduler", "Kernel"], "porque": "O coletor de lixo identifica blocos sem uso e os libera; scheduler escolhe quem usa a CPU."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-50": [
+    {"p": "Para que serve o comando man no Linux?", "o": ["Exibir o manual dos comandos", "Gerenciar contas de usuário", "Listar processos ativos"], "porque": "man mostra páginas de manual de comandos, arquivos de configuração e chamadas."}
+  ],
+  "fgv-mpgo-2022-analista-informatica-51": [
+    {"p": "Qual comando abre o Editor do Registro do Windows?", "o": ["regedit", "powershell", "services.msc"], "porque": "O serviço RemoteRegistry só habilita acesso remoto; não abre o editor."}
+  ],
+  "fgv-mpsc-2022-analista-ti-53": [
+    {"p": "Qual recurso do NTFS não existe no FAT32?", "o": ["Permissões de acesso (ACL)", "Data de modificação", "Desfragmentação"], "porque": "FAT32 não tem ACL, criptografia nem journaling, e limita arquivos a 4 GB."}
+  ],
+  "fgv-mpsc-2022-analista-ti-54": [
+    {"p": "No Windows 10, onde se pareia um dispositivo Bluetooth?", "o": ["Configurações > Dispositivos > Bluetooth", "Configurações > Sistema > Som", "Painel de Controle > Som > Bluetooth"], "porque": "Caminho: Configurações > Dispositivos > Bluetooth e outros dispositivos."}
+  ],
+  "fgv-mpsc-2022-analista-ti-55": [
+    {"p": "Qual ping testa melhor a conexão com a Internet?", "o": ["ping 1.1.1.1", "ping 127.0.0.1", "ping 192.168.0.1"], "porque": "1.1.1.1 é IP público; 127.0.0.1 é loopback; 192.168.x é rede privada."}
+  ],
+  "fgv-mpsc-2022-analista-ti-56": [
+    {"p": "Qual programa edita planilhas Excel no Linux?", "o": ["LibreOffice Calc", "GIMP", "GNU Emacs"], "porque": "Calc é a planilha do LibreOffice e abre arquivos .xlsx."}
+  ],
+  "fgv-mpsc-2022-analista-ti-57": [
+    {"p": "Forma mais segura de instalar software no Linux?", "o": ["Gerenciador de pacotes com repositórios oficiais", "Pacote baixado de site qualquer", "Script de instalação automática"], "porque": "apt/dnf verificam assinaturas e resolvem dependências."}
+  ],
+  "fgv-mpsc-2022-analista-ti-78": [
+    {"p": "Qual esquema HTTP envia usuário:senha em Base64 no cabeçalho?", "o": ["Basic", "Digest", "Bearer"], "porque": "Digest envia hash; Bearer envia token; Basic só codifica em Base64."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-51": [
+    {"p": "No ILM do Elasticsearch, em qual fase se configura o rollover?", "o": ["Hot", "Warm", "Cold", "Delete"], "porque": "Rollover só faz sentido enquanto o índice ainda recebe escrita: fase hot."}
+  ],
+  "fgv-tjdft-2022-analista-sistemas-52": [
+    {"p": "No OLM, qual objeto guarda nome, versão e mantenedores do Operator?", "o": ["ClusterServiceVersion (CSV)", "InstallPlan", "OperatorGroup"], "porque": "InstallPlan é o plano de instalação; OperatorGroup define namespaces observados."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-30": [
+    {"p": "Qual serviço de dados tem pacotes de até 9.188 bytes?", "o": ["SMDS", "ATM", "X.25", "Frame Relay"], "porque": "SMDS é serviço de dados de alta velocidade das operadoras; ATM usa células de 53 bytes."}
+  ],
+  "fgv-tjdft-2022-analista-seguranca-informacao-31": [
+    {"p": "Qual método HTTP grava ou cria um recurso no servidor?", "o": ["PUT", "HEAD", "CONNECT", "OPTIONS"], "porque": "GET obtém, PUT grava, TRACE ecoa a requisição, CONNECT abre túnel."},
+    {"p": "Qual método HTTP faz o servidor devolver a própria requisição recebida?", "o": ["TRACE", "OPTIONS", "HEAD"], "porque": "TRACE é eco; OPTIONS lista métodos; HEAD pede só cabeçalhos."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-39": [
+    {"p": "MPLS e SD-WAN podem coexistir na mesma rede?", "o": ["Sim, MPLS pode ser enlace da SD-WAN", "Não, são mutuamente exclusivos", "Só se a SD-WAN usar um único caminho"], "porque": "A SD-WAN gerencia vários enlaces: MPLS, banda larga, 4G."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-40": [
+    {"p": "Qual topologia a NBR 14565 exige no cabeamento horizontal?", "o": ["Estrela", "Anel", "Barramento", "Árvore"], "porque": "Do distribuidor de piso até cada ponto, inclusive pontos de acesso sem fio."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-47": [
+    {"p": "Autosserviço sob demanda é modelo de serviço de nuvem?", "o": ["Não, é característica essencial", "Sim, equivale ao IaaS", "Sim, equivale ao SaaS"], "porque": "Pelo NIST, autosserviço e serviço medido são características; modelos são IaaS, PaaS, SaaS."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-48": [
+    {"p": "Data center com componentes redundantes mas caminho de distribuição único é qual Tier?", "o": ["Tier II", "Tier I", "Tier III", "Tier IV"], "porque": "I sem redundância; III manutenção simultânea; IV tolerante a falhas."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-50": [
+    {"p": "Servidores compartilhando discos em bloco via switch Fibre Channel formam:", "o": ["SAN", "NAS", "DAS"], "porque": "NAS entrega arquivos via Ethernet; DAS é ligado a um único servidor."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-53": [
+    {"p": "Qual usuário SELinux permite login gráfico, sem sudo, com rede só via navegador?", "o": ["xguest_u", "user_u", "staff_u", "sysadm_u"], "porque": "user_u também barra su/sudo, mas libera a rede normalmente."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-54": [
+    {"p": "Qual objeto Kubernetes roda uma cópia do pod em cada nó?", "o": ["DaemonSet", "ReplicaSet", "StatefulSet", "Deployment"], "porque": "Ideal para coletores de logs e monitoramento; novos nós recebem o pod automaticamente."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-55": [
+    {"p": "Onde alterar a ACL de membros de grupos protegidos do AD para persistir?", "o": ["No objeto AdminSDHolder", "Na conta krbtgt", "No rootDSE"], "porque": "O SDProp sobrescreve periodicamente a ACL dessas contas com a do AdminSDHolder."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-56": [
+    {"p": "Qual comando cria uma imagem a partir do estado atual de um contêiner?", "o": ["docker commit", "docker export", "docker image save", "docker diff"], "porque": "export gera tar do filesystem; save salva imagem existente; diff lista mudanças."}
+  ],
+  "fgv-tjdft-2022-analista-suporte-ti-57": [
+    {"p": "Qual filtro do Logstash estrutura texto livre usando padrões regex?", "o": ["grok", "mutate", "drop", "clone"], "porque": "mutate altera campos existentes; drop descarta eventos; clone duplica."}
+  ],
+  "fgv-trt13-2022-analista-ti-38": [
+    {"p": "Qual RAID faz striping sem espelhamento nem paridade?", "o": ["RAID 0", "RAID 1", "RAID 10", "RAID 50"], "porque": "RAID 0 ganha desempenho mas não tem redundância."}
+  ],
+  "fgv-trt13-2022-analista-ti-39": [
+    {"p": "No bash, o que faz ${var//a/b}?", "o": ["Troca todas as ocorrências de a por b", "Troca só a primeira ocorrência", "Remove a do início"], "porque": "Barra dupla = todas; ${var:7} pega a string a partir do índice 7."}
+  ],
+  "fgv-trt13-2022-analista-ti-40": [
+    {"p": "Como o Prometheus coleta métricas?", "o": ["Pull via HTTP nos alvos", "Push dos agentes via SNMP", "Leitura de logs via syslog"], "porque": "Faz requisições ao endpoint /metrics, guarda séries temporais e consulta via PromQL."}
+  ],
+  "fgv-trt13-2022-analista-ti-48": [
+    {"p": "Qual porta padrão do console de administração do WildFly?", "o": ["9990", "8080", "1433", "5672"], "porque": "8080 serve as aplicações; 9990 é a interface de gerenciamento."}
+  ],
+  "fgv-trt13-2022-analista-ti-50": [
+    {"p": "Qual componente da Elastic Stack faz visualização e dashboards?", "o": ["Kibana", "Logstash", "Beats", "X-Pack"], "porque": "Elasticsearch armazena e busca; Logstash/Beats coletam; Kibana visualiza."}
+  ],
+  "fgv-trt13-2022-analista-ti-57": [
+    {"p": "Como o Ansible se conecta aos hosts gerenciados?", "o": ["Via OpenSSH, sem agente", "Por agente instalado em cada host", "Por servidor central obrigatório"], "porque": "Ansible é agentless e descentralizado, usando as credenciais já existentes do SO."}
+  ],
+  "fgv-trt13-2022-analista-ti-58": [
+    {"p": "Que tipo de banco externo o K3s em alta disponibilidade usa?", "o": ["Relacional (MySQL/PostgreSQL)", "NoSQL (MongoDB)", "Nenhum banco externo"], "porque": "Rancher em K3s HA: dois nós Linux, datastore relacional externo, balanceador e DNS."}
+  ],
+  "fgv-trt16-2022-analista-ti-58": [
+    {"p": "Quais são os componentes de um analisador do Elasticsearch?", "o": ["Filtros de caracteres, tokenizador, filtros de tokens", "Filtros de log e tokenizador", "Filtros padrão e personalizados"], "porque": "Pré-processa o texto, quebra em tokens e depois altera os tokens."}
+  ],
+  "fgv-trt16-2022-analista-ti-60": [
+    {"p": "Qual ferramenta do Kibana testa padrões grok?", "o": ["Grok Debugger (Dev Tools)", "Timelion", "Beats"], "porque": "Fica no Dev Tools e ajuda a estruturar logs não estruturados."}
+  ],
+  "fgv-trt16-2022-analista-ti-63": [
+    {"p": "Quais são modos básicos do RPM?", "o": ["Construir, instalar, desinstalar, atualizar, consultar, verificar", "Instalar, depurar e monitorar", "Instalar, valorar e consultar"], "porque": "São seis modos; depuração e monitoramento não estão entre eles."}
+  ]
+}

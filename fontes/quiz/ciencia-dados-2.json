@@ -1,0 +1,901 @@
+{
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-12": [
+    {
+      "p": "Como se chamam os vetores densos de baixa dimensão gerados pelo word2vec?",
+      "o": [
+        "Word embeddings",
+        "TF-IDF",
+        "Bag of words"
+      ],
+      "porque": "TF-IDF e BoW geram vetores esparsos de alta dimensão."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-13": [
+    {
+      "p": "No KDD, converter textos em vetores pertence a qual fase?",
+      "o": [
+        "Transformação",
+        "Seleção",
+        "Mineração"
+      ],
+      "porque": "Seleção, pré-processamento, transformação, mineração, interpretação. Mudar a representação é transformação."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-14": [
+    {
+      "p": "Pelo critério BIC, qual modelo se escolhe?",
+      "o": [
+        "O de menor BIC",
+        "O de maior BIC",
+        "O de mais parâmetros"
+      ],
+      "porque": "BIC = k·ln(n) − 2·ln(L): penaliza parâmetros e premia verossimilhança; menor é melhor."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-18": [
+    {
+      "p": "Se deixar passar um caso positivo custa muito caro, qual métrica maximizar?",
+      "o": [
+        "Revocação (recall)",
+        "Precisão",
+        "Acurácia"
+      ],
+      "porque": "Recall penaliza falsos negativos; precisão foca em falsos positivos."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-19": [
+    {
+      "p": "Como codificar um atributo nominal sem criar ordem falsa?",
+      "o": [
+        "One-hot, um valor por categoria",
+        "Um único número inteiro",
+        "Um valor escalado"
+      ],
+      "porque": "Nominal vai para one-hot; ordinal pode virar um valor escalado, preservando a ordem."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-20": [
+    {
+      "p": "Quando a imputação multivariada de valores ausentes funciona?",
+      "o": [
+        "Quando há dependência entre atributos",
+        "Quando há poucas observações",
+        "Quando os atributos têm o mesmo intervalo"
+      ],
+      "porque": "Os outros atributos precisam ajudar a prever o ausente. Remover linhas exige muitas observações."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-21": [
+    {
+      "p": "Quantos bytes ocupa cada parâmetro em meia precisão (FP16)?",
+      "o": [
+        "2 bytes",
+        "4 bytes",
+        "1 byte"
+      ],
+      "porque": "Memória dos pesos = nº de parâmetros × bytes por parâmetro; 3 bilhões em FP16 ≈ 6 GB."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-22": [
+    {
+      "p": "Quais técnicas de tokenização usam subpalavras para limitar o vocabulário?",
+      "o": [
+        "BPE e WordPiece",
+        "UMAP e T5",
+        "T5 e GTE"
+      ],
+      "porque": "Dividem palavras em subunidades frequentes e ainda reconstroem qualquer palavra."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-23": [
+    {
+      "p": "Com Softmax na saída, quanto somam os valores previstos?",
+      "o": [
+        "1",
+        "0",
+        "O número de classes"
+      ],
+      "porque": "Softmax transforma as saídas numa distribuição de probabilidade."
+    },
+    {
+      "p": "No PyTorch, o que faz tensor.detach()?",
+      "o": [
+        "Desliga o tensor do grafo de gradientes",
+        "Prepara o tensor para retropropagação",
+        "Copia o tensor para a GPU"
+      ],
+      "porque": "O tensor resultante não acompanha gradientes."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-25": [
+    {
+      "p": "No spaCy, que dep_ recebe o verbo principal da frase?",
+      "o": [
+        "ROOT",
+        "nsubj",
+        "case"
+      ],
+      "porque": "pos_ dá a classe gramatical; dep_ a relação de dependência. nsubj marca o sujeito."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-26": [
+    {
+      "p": "Qual a ativação padrão da camada Dense do Keras sem activation?",
+      "o": [
+        "Linear (identidade)",
+        "ReLU",
+        "Sigmoide"
+      ],
+      "porque": "activation=None significa a(x) = x; as demais precisam ser informadas."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-27": [
+    {
+      "p": "No scikit-learn, quais métodos treinam e preveem com um estimador?",
+      "o": [
+        "fit() e predict()",
+        "train() e predict()",
+        "fit() e estimate()"
+      ],
+      "porque": "train(), test() e estimate() não existem na API do estimador."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-28": [
+    {
+      "p": "Sinais de pontuação estão na lista de stopwords do NLTK?",
+      "o": [
+        "Não",
+        "Sim",
+        "Só em português"
+      ],
+      "porque": "A lista tem só palavras, em minúsculas; 'Eu' maiúsculo não casa com 'eu'."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-29": [
+    {
+      "p": "Em que formato é salvo um notebook Jupyter (.ipynb)?",
+      "o": [
+        "JSON",
+        "XML",
+        "HTML"
+      ],
+      "porque": "Células, metadados e saídas ficam num documento JSON; HTML é só exportação."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-42": [
+    {
+      "p": "O que faz df.dropna() no pandas?",
+      "o": [
+        "Remove linhas com valores vazios",
+        "Remove linhas duplicadas",
+        "Converte tipos de colunas"
+      ],
+      "porque": "Duplicatas saem com drop_duplicates(); tipos mudam com astype()."
+    }
+  ],
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-43": [
+    {
+      "p": "No NumPy, que forma resulta de reshape(2, 3, 2)?",
+      "o": [
+        "2 blocos de 3 linhas com 2 elementos",
+        "2 blocos de 2 linhas com 3 elementos",
+        "3 blocos de 2 linhas com 2 elementos"
+      ],
+      "porque": "reshape(a, b, c) = a blocos, b linhas, c elementos, preenchidos em ordem."
+    }
+  ],
+  "fgv-dataprev-2024-ati-desenvolvimento-58": [
+    {
+      "p": "Qual técnica aprende com dados e melhora com o treino?",
+      "o": [
+        "Redes neurais artificiais",
+        "Algoritmo genético",
+        "Programação linear"
+      ],
+      "porque": "Redes ajustam pesos a partir dos dados; genético e programação linear são otimização."
+    }
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-51": [
+    {
+      "p": "No NumPy, o que vale o atributo base de uma cópia feita com copy()?",
+      "o": [
+        "None",
+        "O array original",
+        "Uma view do original"
+      ],
+      "porque": "copy() é independente; view() compartilha dados e tem base = array original."
+    },
+    {
+      "p": "Qual o shape de um array NumPy 1D com 3 elementos?",
+      "o": [
+        "(3,)",
+        "(3, 1)",
+        "(1, 3)"
+      ],
+      "porque": "Array unidimensional tem shape com um único valor: (n,)."
+    }
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-52": [
+    {
+      "p": "Em plt.pie, qual parâmetro afasta fatias do centro?",
+      "o": [
+        "explode",
+        "startangle",
+        "axis"
+      ],
+      "porque": "explode recebe o deslocamento de cada fatia; startangle só gira o início."
+    }
+  ],
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-55": [
+    {
+      "p": "Um padrão 'antecedente → consequente' com suporte e confiança é o quê?",
+      "o": [
+        "Regra de associação",
+        "Cluster",
+        "Regressão"
+      ],
+      "porque": "Suporte e confiança são as métricas clássicas de regras de associação."
+    }
+  ],
+  "fgv-mpu-2025-analista-suporte-infraestrutura-44": [
+    {
+      "p": "Como se chama uma passada completa pelo conjunto de treino?",
+      "o": [
+        "Época",
+        "Camada",
+        "Feature"
+      ],
+      "porque": "Número de épocas = quantas vezes o modelo percorre todo o treino."
+    }
+  ],
+  "fgv-tjdft-2022-analista-dados-45": [
+    {
+      "p": "Qual Naive Bayes é indicado para atributos binários, como one-hot?",
+      "o": [
+        "Bernoulli",
+        "Multinomial",
+        "Gaussiano"
+      ],
+      "porque": "Bernoulli = binários; Multinomial = contagens; Gaussiano = contínuos."
+    }
+  ],
+  "fgv-tjdft-2022-analista-dados-48": [
+    {
+      "p": "Poucas iterações de treino tendem a causar o quê?",
+      "o": [
+        "Underfitting",
+        "Overfitting",
+        "Vazamento de dados"
+      ],
+      "porque": "O modelo não aprende o suficiente. Excesso de iterações e parâmetros leva a overfitting."
+    }
+  ],
+  "fgv-tjdft-2022-analista-dados-49": [
+    {
+      "p": "Na matriz de confusão com linhas reais e colunas previstas, como se calcula a precisão de uma classe?",
+      "o": [
+        "Acertos / total da coluna prevista",
+        "Acertos / total da linha real",
+        "Acertos / total da matriz"
+      ],
+      "porque": "Precisão olha o previsto (coluna); recall olha o real (linha)."
+    }
+  ],
+  "fgv-tjdft-2022-analista-dados-51": [
+    {
+      "p": "Ligar uma menção no texto a uma URL única da DBpedia é qual tarefa?",
+      "o": [
+        "Desambiguação (entity linking)",
+        "Correferência",
+        "Reconhecimento de entidades"
+      ],
+      "porque": "O link identifica exatamente a entidade; correferência liga menções dentro do texto."
+    }
+  ],
+  "fgv-tjdft-2022-analista-dados-52": [
+    {
+      "p": "Qual a vantagem do PV-DM (Doc2Vec) sobre a média de vetores de palavras?",
+      "o": [
+        "Considera a ordem das palavras",
+        "É mais barato de treinar",
+        "Gera vetores mais compactos"
+      ],
+      "porque": "Captura o contexto e a ordem, mas exige mais computação."
+    }
+  ],
+  "fgv-tjdft-2022-analista-dados-54": [
+    {
+      "p": "Qual modelo de tópicos gera pesos esparsos e não negativos, fáceis de interpretar?",
+      "o": [
+        "NMF",
+        "LSA",
+        "ESA"
+      ],
+      "porque": "NMF só tem valores não negativos; o LSA gera negativos, difíceis de interpretar."
+    }
+  ],
+  "fgv-tjdft-2022-analista-dados-55": [
+    {
+      "p": "O que distingue a tradução neural (NMT) da estatística (SMT)?",
+      "o": [
+        "Todos os parâmetros ajustados juntos, ponta a ponta",
+        "Componentes ajustados separadamente",
+        "Menor dependência de dados"
+      ],
+      "porque": "NMT é um só modelo ponta a ponta, menos interpretável e mais faminto de dados."
+    }
+  ],
+  "fgv-tjdft-2022-analista-sistemas-49": [
+    {
+      "p": "'Quem compra cacau compra chia', com suporte e confiança, é qual técnica?",
+      "o": [
+        "Regra de associação",
+        "Classificação",
+        "Clusterização"
+      ],
+      "porque": "Análise de cesta de compras: regras se-então com suporte e confiança."
+    }
+  ],
+  "fgv-trt13-2022-analista-ti-51": [
+    {
+      "p": "Onde fica a regressão linear por mínimos quadrados no scikit-learn?",
+      "o": [
+        "sklearn.linear_model.LinearRegression",
+        "scikit-learn.LinearRegression",
+        "sklearn.linear.LeastSquare"
+      ],
+      "porque": "Importa-se como sklearn, submódulo linear_model."
+    }
+  ],
+  "fgv-trt13-2022-analista-ti-52": [
+    {
+      "p": "Em qual pacote do PyTorch fica o suporte a GPU/CUDA?",
+      "o": [
+        "torch.cuda",
+        "torch.parallel.gpu",
+        "torch.gpu.elastic"
+      ],
+      "porque": "Cuidado com pacotes inventados; treino elástico fica em torch.distributed.elastic."
+    }
+  ],
+  "fgv-trt13-2022-analista-ti-53": [
+    {
+      "p": "Quais algoritmos são supervisionados?",
+      "o": [
+        "Naive Bayes e árvores de decisão",
+        "BIRCH e clusterização",
+        "PCA e Gaussian Mixture"
+      ],
+      "porque": "BIRCH, PCA, GMM e estimação de densidade são não supervisionados."
+    }
+  ],
+  "fgv-trt13-2022-analista-ti-54": [
+    {
+      "p": "No scikit-learn, o que contém KMeans.cluster_centers_?",
+      "o": [
+        "Os centroides dos clusters",
+        "Os rótulos de cada ponto",
+        "As componentes principais"
+      ],
+      "porque": "Os rótulos ficam em labels_; componentes principais são do PCA."
+    }
+  ],
+  "fgv-trt16-2022-analista-ti-70": [
+    {
+      "p": "Quais são as estruturas de dados centrais do Keras?",
+      "o": [
+        "Camadas (layers) e modelos (models)",
+        "Tensores e pipes",
+        "Neurônios e arrays"
+      ],
+      "porque": "Sequential é um tipo de model; otimizadores são componentes."
+    }
+  ],
+  "fgv-trt16-2022-analista-ti-72": [
+    {
+      "p": "Quais são os três paradigmas de aprendizado de máquina?",
+      "o": [
+        "Supervisionado, não supervisionado e por reforço",
+        "Supervisionado, não supervisionado e profundo",
+        "Clusterização, classificação e regressão"
+      ],
+      "porque": "Deep learning é família de modelos, não paradigma."
+    },
+    {
+      "p": "SVM e Random Forest são técnicas de deep learning?",
+      "o": [
+        "Não, são ML clássico",
+        "Sim, ambas",
+        "Só o Random Forest"
+      ],
+      "porque": "Deep learning se refere a redes neurais com muitas camadas."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-19": [
+    {
+      "p": "O que é um LLM?",
+      "o": [
+        "Modelo de ML treinado com muito texto",
+        "Banco de dados de documentos",
+        "Algoritmo de agrupamento"
+      ],
+      "porque": "LLMs traduzem, resumem e geram código a partir de grandes volumes de dados."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-20": [
+    {
+      "p": "Quais algoritmos são de agrupamento não supervisionado?",
+      "o": [
+        "DBSCAN e K-Means",
+        "Regressão logística e Random Forest",
+        "Naive Bayes e SVM"
+      ],
+      "porque": "DBSCAN agrupa por densidade; K-Means por centroides; os outros são supervisionados."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-71": [
+    {
+      "p": "Que arquitetura predomina nos LLMs?",
+      "o": [
+        "Transformers profundos",
+        "Rede com uma camada oculta",
+        "Árvores de decisão"
+      ],
+      "porque": "LLMs são redes neurais profundas com bilhões de parâmetros."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-72": [
+    {
+      "p": "Sem rótulos, qual técnica encontra grupos semelhantes nos dados?",
+      "o": [
+        "K-means",
+        "Regressão logística",
+        "Random Forest"
+      ],
+      "porque": "Agrupamento não supervisionado; regressão logística e random forest exigem rótulos."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-73": [
+    {
+      "p": "O aprendizado não supervisionado pode gerar rótulos?",
+      "o": [
+        "Sim, como o id do cluster",
+        "Não, exige rótulos prévios",
+        "Só com árvores de decisão"
+      ],
+      "porque": "Descobre grupos sem saídas conhecidas, e o grupo pode virar rótulo."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-74": [
+    {
+      "p": "O que torna um prompt mais eficaz?",
+      "o": [
+        "Instruções claras, exemplos e tarefa delimitada",
+        "Escrevê-lo em Python ou SQL",
+        "Deixá-lo vago para o modelo decidir"
+      ],
+      "porque": "Prompts vagos reduzem a precisão; estrutura e ordem mudam a resposta."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-76": [
+    {
+      "p": "Registros com chave duplicada ferem qual dimensão de qualidade?",
+      "o": [
+        "Unicidade",
+        "Completude",
+        "Conformidade"
+      ],
+      "porque": "Duplicata = unicidade (drop_duplicates); nulo = completude; idade negativa = conformidade."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-77": [
+    {
+      "p": "Sobre o que a Layer Normalization calcula média e variância?",
+      "o": [
+        "Ativações da camada, por exemplo",
+        "Exemplos do lote",
+        "Canais de uma CNN"
+      ],
+      "porque": "LayerNorm independe do lote; normalizar entre exemplos do lote é BatchNorm."
+    }
+  ],
+  "fgv-tcepe-2025-auditor-ti-79": [
+    {
+      "p": "Qual a vantagem principal de um data lake?",
+      "o": [
+        "Guardar dados brutos no formato original",
+        "Guardar só dados filtrados e aprovados",
+        "Modelar dados em tabelas normalizadas"
+      ],
+      "porque": "Schema-on-read: a transformação fica para depois. Dados curados são do data warehouse."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-18": [
+    {
+      "p": "Nos embeddings de um LLM, palavras de sentido parecido ficam como?",
+      "o": [
+        "Próximas no espaço vetorial",
+        "Em posições aleatórias",
+        "Em linhas de uma tabela fixa"
+      ],
+      "porque": "Embeddings são vetores densos aprendidos que aproximam termos semelhantes."
+    },
+    {
+      "p": "Qual mecanismo os transformers usam no lugar de recorrência e convolução?",
+      "o": [
+        "Atenção",
+        "Pooling",
+        "Portas de memória"
+      ],
+      "porque": "A atenção permite processar a sequência em paralelo."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-20": [
+    {
+      "p": "Sortear N registros com reposição para treino e testar nos não sorteados é qual técnica?",
+      "o": [
+        "Bootstrap",
+        "Holdout",
+        "K-fold"
+      ],
+      "porque": "Bootstrap usa reposição; os não sorteados (out-of-bag) viram teste."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-71": [
+    {
+      "p": "O que faz a mineração de dados?",
+      "o": [
+        "Descobre padrões com estatística e ML",
+        "Só coleta e armazena dados",
+        "Remove redundâncias antes da carga"
+      ],
+      "porque": "Aplica estatística, ML e IA a grandes bases, inclusive texto e imagens."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-72": [
+    {
+      "p": "Com transações rotuladas como fraude ou legítima, qual técnica classifica as novas?",
+      "o": [
+        "Árvore de decisão",
+        "K-means",
+        "PCA"
+      ],
+      "porque": "Rótulos históricos + prever classe = classificação supervisionada."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-73": [
+    {
+      "p": "Com que dados o aprendizado supervisionado treina?",
+      "o": [
+        "Entradas com saídas esperadas",
+        "Só entradas, sem rótulo",
+        "Só recompensas de um ambiente"
+      ],
+      "porque": "Aprende pares entrada-saída e generaliza para dados novos."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-74": [
+    {
+      "p": "O que as várias camadas de uma rede profunda aprendem?",
+      "o": [
+        "Características cada vez mais abstratas",
+        "As mesmas características repetidas",
+        "Só a classe final"
+      ],
+      "porque": "Representações hierárquicas extraem automaticamente features de alto nível."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-75": [
+    {
+      "p": "Qual tipo de agente escolhe a ação que maximiza um valor numérico de desempenho?",
+      "o": [
+        "Baseado em utilidade",
+        "Reativo simples",
+        "Baseado em objetivos"
+      ],
+      "porque": "Utilidade mede quão bem a meta é atingida; o reativo age só pela percepção atual."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-79": [
+    {
+      "p": "Dar alguns exemplos resolvidos no prompt antes da tarefa é qual técnica?",
+      "o": [
+        "Few-shot prompting",
+        "Zero-shot prompting",
+        "Self-consistency"
+      ],
+      "porque": "Zero-shot não dá exemplos; self-consistency compara várias respostas."
+    }
+  ],
+  "fgv-tcepe-2025-analista-ti-80": [
+    {
+      "p": "Sem rótulos, qual algoritmo detecta valores atípicos de forma direta?",
+      "o": [
+        "Isolation Forest",
+        "K-means",
+        "PCA"
+      ],
+      "porque": "É feito para isolar anomalias; K-means agrupa e PCA reduz dimensões."
+    }
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-20": [
+    {
+      "p": "Que instrução no prompt combate a alucinação de dados ausentes?",
+      "o": [
+        "Usar só o conteúdo fornecido e declarar ausências",
+        "Pedir a resposta mais provável",
+        "Completar lacunas por inferência"
+      ],
+      "porque": "Pedir para preencher lacunas incentiva o modelo a inventar."
+    }
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-74": [
+    {
+      "p": "Agrupar despesas por semelhança, sem classificação prévia, é que tipo de aprendizado?",
+      "o": [
+        "Não supervisionado",
+        "Supervisionado",
+        "Por reforço"
+      ],
+      "porque": "Rótulo conhecido (classe ou valor) é supervisionado; agrupar sem rótulo é não supervisionado."
+    }
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-75": [
+    {
+      "p": "Uma anomalia encontrada por modelo não supervisionado prova fraude?",
+      "o": [
+        "Não, é só um indício",
+        "Sim, sempre",
+        "Só se houver rótulos"
+      ],
+      "porque": "O resultado exige análise posterior; anomalia não confirma fraude."
+    }
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-77": [
+    {
+      "p": "O que caracteriza um LLM?",
+      "o": [
+        "Gerar texto a partir de linguagem natural",
+        "Agrupar registros sem rótulo",
+        "Disparar ações após eventos no banco"
+      ],
+      "porque": "Agrupar é clustering; ação após evento é trigger."
+    }
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-78": [
+    {
+      "p": "Num fluxo com agente de IA, que papel cabe ao agente?",
+      "o": [
+        "Coordenar só as etapas autorizadas",
+        "Completar lacunas livremente",
+        "Dispensar a revisão humana"
+      ],
+      "porque": "Prompt com restrições, agente limitado a ações previstas e revisão humana no final."
+    }
+  ],
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-79": [
+    {
+      "p": "Como se chama o repositório que guarda dados no formato original?",
+      "o": [
+        "Data lake",
+        "ETL",
+        "Data mart"
+      ],
+      "porque": "Big Data = volume e variedade; data lake = dados brutos; ETL = extrair, transformar, carregar."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-67": [
+    {
+      "p": "Achar itens que aparecem juntos com frequência é que tipo de problema?",
+      "o": [
+        "Padrões frequentes (associação)",
+        "Detecção de outliers",
+        "Classificação"
+      ],
+      "porque": "Segmentar clientes é clustering; classificar com classes conhecidas é supervisionado."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-68": [
+    {
+      "p": "Um modelo de trigrama é Markov de qual ordem?",
+      "o": [
+        "Segunda ordem",
+        "Primeira ordem",
+        "Terceira ordem"
+      ],
+      "porque": "Trigrama condiciona às 2 palavras anteriores; bigrama, a 1 (primeira ordem)."
+    },
+    {
+      "p": "Por que somar logaritmos das probabilidades em modelos de n-gramas?",
+      "o": [
+        "Evitar underflow",
+        "Aumentar as probabilidades",
+        "Normalizar o vocabulário"
+      ],
+      "porque": "Multiplicar muitas probabilidades pequenas zera o número em ponto flutuante."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-69": [
+    {
+      "p": "Um classificador de sentimento que extrai frases por padrões e calcula orientação média, sem rótulos, é?",
+      "o": [
+        "Não supervisionado",
+        "Supervisionado",
+        "Por reforço"
+      ],
+      "porque": "Não usa dados rotulados de treino, como no método de Turney."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-70": [
+    {
+      "p": "Desempenho fraco já nos dados de treino indica o quê?",
+      "o": [
+        "Underfitting",
+        "Overfitting",
+        "Boa generalização"
+      ],
+      "porque": "Overfitting vai bem no treino e mal em dados novos."
+    },
+    {
+      "p": "Dados com muito ruído favorecem qual problema?",
+      "o": [
+        "Overfitting",
+        "Underfitting",
+        "Viés de seleção"
+      ],
+      "porque": "O modelo pode decorar o ruído e superajustar."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-71": [
+    {
+      "p": "Como calcular a acurácia numa matriz de confusão multiclasse?",
+      "o": [
+        "Soma da diagonal / soma da matriz",
+        "Diagonal / total da primeira linha",
+        "Soma fora da diagonal / total"
+      ],
+      "porque": "A diagonal são os acertos de todas as classes."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-72": [
+    {
+      "p": "Quando a seleção de atributos embutida (embedded) ocorre?",
+      "o": [
+        "Durante o treinamento do modelo",
+        "No pré-processamento",
+        "Após a avaliação"
+      ],
+      "porque": "Filtro é pré-processamento; embutida acontece dentro do treino."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-73": [
+    {
+      "p": "O que retorna precision_score com average=None?",
+      "o": [
+        "Um array de precisões por rótulo",
+        "Um valor booleano",
+        "A média das precisões"
+      ],
+      "porque": "Sem média, devolve uma precisão para cada classe."
+    },
+    {
+      "p": "Trocar y_true e y_pred no precision_score mantém o resultado?",
+      "o": [
+        "Não necessariamente",
+        "Sim, sempre",
+        "Só em problemas binários"
+      ],
+      "porque": "Precisão não é simétrica: o denominador são os previstos."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-74": [
+    {
+      "p": "No pandas, o que acessa df[0][1]?",
+      "o": [
+        "Coluna 0, linha de índice 1",
+        "Linha 0, coluna 1",
+        "O primeiro elemento"
+      ],
+      "porque": "O primeiro colchete seleciona a coluna; o segundo, o índice da linha."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-75": [
+    {
+      "p": "Em qual atributo do LinearRegression fica o termo independente?",
+      "o": [
+        "intercept_",
+        "coef_",
+        "fit_"
+      ],
+      "porque": "coef_ guarda os coeficientes das variáveis; fit e predict são métodos."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-86": [
+    {
+      "p": "Qual a característica central de desempenho do Spark?",
+      "o": [
+        "Processamento em memória (RAM)",
+        "Gerenciamento de recursos com YARN",
+        "Gravação em disco a cada etapa"
+      ],
+      "porque": "Evita idas repetidas ao disco. YARN é do Hadoop."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-87": [
+    {
+      "p": "Como o processamento de stream trata os dados?",
+      "o": [
+        "Registro a registro ou microlotes",
+        "Todo o conjunto de uma vez",
+        "Em lotes com latência de horas"
+      ],
+      "porque": "Stream tem baixa latência; lote processa grandes volumes acumulados."
+    }
+  ],
+  "fgv-tcepi-2025-auditor-ti-dados-88": [
+    {
+      "p": "Navegar automaticamente por páginas Web extraindo dados é qual técnica?",
+      "o": [
+        "Raspagem (web scraping)",
+        "Mineração de dados",
+        "KDD"
+      ],
+      "porque": "Mineração busca padrões em dados já coletados."
+    }
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-65": [
+    {
+      "p": "No Kafka, o que aumenta o espaço de armazenamento e a escalabilidade?",
+      "o": [
+        "Adicionar brokers",
+        "Criar mais tópicos",
+        "Adicionar producers"
+      ],
+      "porque": "Brokers são os servidores que persistem as partições."
+    }
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-76": [
+    {
+      "p": "No KDD, aplicar algoritmos a dados já preparados para achar padrões é qual etapa?",
+      "o": [
+        "Mineração de dados",
+        "Pré-processamento",
+        "Interpretação"
+      ],
+      "porque": "Interpretação avalia os padrões já encontrados."
+    }
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-77": [
+    {
+      "p": "Prever um rótulo categórico, como 'gato' ou 'cachorro', é qual tarefa?",
+      "o": [
+        "Classificação",
+        "Regressão",
+        "Agrupamento"
+      ],
+      "porque": "Rótulo categórico = classificação; numérico = regressão."
+    }
+  ],
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-78": [
+    {
+      "p": "Qual modelo gera regras legíveis do tipo se-então para dados tabulares?",
+      "o": [
+        "Árvore de decisão",
+        "SVM",
+        "k-NN"
+      ],
+      "porque": "SVM e CNN são caixas-pretas; k-NN só compara vizinhos."
+    }
+  ],
+  "fgv-tcees-2023-auditor-ti-77": [
+    {
+      "p": "Que problema das representações one-hot e BoW os word embeddings contornam?",
+      "o": [
+        "Alta dimensionalidade esparsa",
+        "Falta de rótulos de sentimento",
+        "Desbalanceamento de classes"
+      ],
+      "porque": "Embeddings são vetores densos de baixa dimensão."
+    }
+  ]
+}

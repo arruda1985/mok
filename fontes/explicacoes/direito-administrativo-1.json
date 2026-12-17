@@ -1,0 +1,707 @@
+{
+  "fgv-stn-2024-auditor-ti-transformacao-digital-65": {
+    "regra": "Dado sensível é só o do rol do art. 5º, II, da LGPD (raça, religião, saúde, biometria...); número de sapato é dado pessoal comum.",
+    "certa": "A banca considerou as três afirmativas corretas: inclusão do número sem consentimento (II) e transferência do cadastro à NewShoes sem consentimento (III). Mas a I é tecnicamente falsa, pois número de sapato não está no rol de dados sensíveis; o defensável seria D.",
+    "alternativas": {
+      "A": "Houve ao menos violação na inclusão de dado sem consentimento e no uso do cadastro pela nova empresa.",
+      "B": "A banca considerou também correta a III (transferência do cadastro sem consentimento).",
+      "C": "A banca considerou também correta a II (número do sapato incluído sem consentimento).",
+      "D": "Tecnicamente seria a resposta, mas a banca considerou a I correta e deu E."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcesc-2026-auditor-ti-21": {
+    "regra": "Lei Anticorrupção, art. 4º: sucessora (fusão/incorporação) e controladora (solidária) respondem só por multa e reparação integral do dano.",
+    "certa": "Pelo art. 4º, §1º, da Lei 12.846/2013, na incorporação a sucessora Beta responde apenas pela multa e reparação integral do dano, até o limite do patrimônio transferido, já que não houve simulação ou fraude.",
+    "alternativas": {
+      "A": "Controladoras respondem solidariamente pela multa e reparação integral do dano (art. 4º, §2º); não há vedação.",
+      "C": "A responsabilidade da controladora é solidária, não subsidiária, e abrange multa e reparação do dano.",
+      "D": "A responsabilidade subsiste também na incorporação (art. 4º, caput), e Beta responde por multa e reparação.",
+      "E": "Há restrição: sucessora e controladora respondem só por multa e reparação, não pelas demais sanções."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-22": {
+    "regra": "Art. 11 da LIA (princípios): só multa até 24x a remuneração e proibição de contratar até 4 anos; sem perda da função; rol taxativo.",
+    "certa": "Após a Lei 14.230/2021, o art. 12, III, prevê para o art. 11 apenas multa civil de até 24 vezes a remuneração e proibição de contratar por até 4 anos. A perda da função pública não está entre elas.",
+    "alternativas": {
+      "A": "Sanções de improbidade só são aplicadas pelo juiz em ação judicial, e a multa do art. 11 vai até 24 vezes.",
+      "B": "A improbidade exige dolo; não há responsabilidade objetiva na LIA.",
+      "D": "Com a Lei 14.230/2021, o rol do art. 11 passou a ser taxativo; conduta fora dos incisos não é improbidade.",
+      "E": "O art. 11, §3º, exige demonstração objetiva da ilegalidade com indicação das normas violadas."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-23": {
+    "regra": "Democracia admite conflito de ideias; cidadania vai além do voto; ética exige reflexão crítica, não só cumprir a lei.",
+    "certa": "Só a I está correta: o conflito de ideias é legítimo e próprio da democracia. A II reduz a cidadania aos direitos políticos e a III reduz a ética à legalidade.",
+    "alternativas": {
+      "B": "A III é falsa: agir eticamente envolve reflexão crítica sobre as escolhas, não só obedecer à lei.",
+      "C": "A II é falsa: cidadania abrange direitos civis, sociais e participação, não só votar e ser votado.",
+      "D": "A III é falsa: ética não se reduz ao crivo da lei.",
+      "E": "A II e a III são falsas; só a I está correta."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-24": {
+    "regra": "ANPC (art. 17-B da LIA) exige oitiva do ente lesado e homologação judicial; leniência não tem esses requisitos.",
+    "certa": "O art. 17-B, §1º, I, da Lei 8.429/1992 exige a oitiva do ente federativo lesado, antes ou depois da ação, para o ANPC. A Lei 12.846/2013 não prevê essa oitiva para o acordo de leniência.",
+    "alternativas": {
+      "A": "O acordo de leniência não depende de homologação judicial; é firmado pela autoridade administrativa.",
+      "B": "O ANPC também exige ressarcimento integral do dano; não há abatimento de metade.",
+      "D": "Os efeitos da leniência se estendem às empresas do mesmo grupo econômico que o firmem em conjunto (art. 16, §5º).",
+      "E": "Na leniência o impedimento após descumprimento é de 3 anos; o prazo de 5 anos é do ANPC."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-27": {
+    "regra": "STF, Tema 1.199: novo regime prescricional da LIA é irretroativo; novos marcos valem a partir da publicação da Lei 14.230/2021.",
+    "certa": "O STF fixou no Tema 1.199 que o novo regime prescricional é irretroativo, aplicando-se os novos marcos temporais a partir da publicação da lei, em nome da segurança jurídica.",
+    "alternativas": {
+      "A": "Após a reforma, todos os atos de improbidade exigem dolo; não há mais culpa grave em nenhuma modalidade.",
+      "B": "A revogação de hipótese do art. 11 alcança processos ainda sem trânsito em julgado, inclusive em fase recursal.",
+      "D": "O STF reconheceu a legitimidade do ente lesado para propor a ação; o MP não é legitimado exclusivo.",
+      "E": "Após a reforma, o art. 10 exige perda patrimonial efetiva; o dano não é presumido."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-30": {
+    "regra": "Lei Anticorrupção: esfera administrativa = multa + publicação extraordinária; o resto (dissolução, suspensão, perdimento, proibição) é judicial.",
+    "certa": "O art. 6º da Lei 12.846/2013 prevê no processo administrativo apenas multa e publicação extraordinária da decisão condenatória.",
+    "alternativas": {
+      "A": "Dissolução compulsória é sanção judicial (art. 19, III), não aplicada em processo administrativo.",
+      "C": "Suspensão ou interdição parcial de atividades é sanção judicial (art. 19, II).",
+      "D": "Perdimento de bens é sanção judicial (art. 19, I).",
+      "E": "Proibição de receber incentivos é sanção judicial, por 1 a 5 anos, não até 10."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-31": {
+    "regra": "Assinale a EXCEÇÃO. Política de transações com partes relacionadas (Lei 13.303, art. 8º): revisão ANUAL e aprovação pelo Conselho de ADMINISTRAÇÃO.",
+    "certa": "A opção C troca dois pontos do art. 8º, VII: a revisão é no mínimo anual (não semestral) e a aprovação cabe ao Conselho de Administração (não ao Conselho Fiscal).",
+    "alternativas": {
+      "A": "A carta anual subscrita pelo Conselho de Administração está no art. 8º, I; não é a exceção.",
+      "B": "A divulgação de informações relevantes está no art. 8º, III; não é a exceção.",
+      "D": "A nota explicativa com dados das atividades de interesse coletivo está no art. 8º, §2º; não é a exceção.",
+      "E": "A política de divulgação de informações está no art. 8º, IV; não é a exceção."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-32": {
+    "regra": "Consórcio (Lei 14.133, art. 15): acréscimo de 10% a 30% na habilitação econômica, registro antes do contrato; limite de consorciadas é PERMITIDO.",
+    "certa": "A I reproduz o art. 15, §1º, e a II, o §3º. A III é falsa, pois o §4º permite que o edital limite o número de consorciadas, mediante justificativa técnica.",
+    "alternativas": {
+      "A": "A II também está correta: o vencedor deve constituir e registrar o consórcio antes do contrato.",
+      "B": "A I também está correta: o acréscimo de 10% a 30% está no art. 15, §1º.",
+      "C": "A III é falsa: o edital pode fixar limite máximo de empresas consorciadas, com justificativa.",
+      "E": "A III é falsa; o art. 15, §4º, admite limitar o número de consorciadas."
+    }
+  },
+  "fgv-tcesc-2026-auditor-ti-33": {
+    "regra": "Multa de até 24x a remuneração = art. 11 (princípios); ache a conduta do art. 11 e descarte as dos arts. 9º e 10.",
+    "certa": "Multa de até 24 vezes a remuneração é a sanção do art. 12, III, para o art. 11. Descumprir normas de celebração, fiscalização e contas de parcerias com entidades privadas é o art. 11, VIII.",
+    "alternativas": {
+      "B": "Frustrar processo seletivo de parcerias com perda patrimonial é ato do art. 10 (prejuízo ao erário).",
+      "C": "Conceder benefício sem as formalidades legais é ato do art. 10, VII (prejuízo ao erário).",
+      "D": "Receber vantagem para intermediar liberação de verba é ato do art. 9º (enriquecimento ilícito).",
+      "E": "Celebrar contrato de rateio sem dotação é ato do art. 10 (prejuízo ao erário)."
+    }
+  },
+  "fgv-stn-2024-auditor-tarde-20": {
+    "regra": "Lei Anticorrupção: responsabilidade objetiva nas duas esferas; prescreve em 5 anos da CIÊNCIA; processo INTERROMPE a prescrição.",
+    "certa": "O art. 26 da Lei 12.846/2013 diz que a pessoa jurídica será representada no processo administrativo na forma do seu estatuto ou contrato social.",
+    "alternativas": {
+      "A": "A responsabilidade é objetiva tanto na esfera administrativa quanto na civil (art. 2º).",
+      "B": "O prazo de 5 anos conta da ciência da infração, não da data do cometimento (art. 25).",
+      "C": "A instauração do processo interrompe a prescrição, não a suspende (art. 25, parágrafo único).",
+      "D": "Multa e perdimento vão preferencialmente aos órgãos ou entidades lesados, não ao Tesouro Nacional (art. 24)."
+    }
+  },
+  "fgv-stn-2024-auditor-tarde-21": {
+    "regra": "Garantia (Lei 14.133): até 5% (até 10% justificado); grande vulto até 30% com cláusula de retomada; bens depositados somam à garantia.",
+    "certa": "O art. 101 da Lei 14.133/2021 manda acrescer ao valor da garantia o valor dos bens entregues pela Administração dos quais o contratado ficará depositário.",
+    "alternativas": {
+      "A": "A lei fala em títulos da dívida PÚBLICA e título de capitalização de pagamento ÚNICO (art. 96, §1º).",
+      "B": "A garantia é de até 5% do valor inicial, podendo chegar a 10% com justificativa (art. 98).",
+      "C": "O seguro-garantia em obras de grande vulto exige cláusula de retomada, não a veda (art. 99).",
+      "D": "A garantia em dinheiro é devolvida com atualização monetária, sem juros de mora (art. 100)."
+    }
+  },
+  "fgv-stn-2024-auditor-tarde-22": {
+    "regra": "Multa administrativa não tem autoexecutoriedade: se o particular não paga, a Administração precisa da execução fiscal no Judiciário.",
+    "certa": "A multa é imperativa e exigível, mas não autoexecutória: a Administração não pode tomar o patrimônio do particular por conta própria e depende de execução fiscal. É exceção à autoexecutoriedade.",
+    "alternativas": {
+      "A": "A multa continua presumidamente legítima e verdadeira; a exceção é à autoexecutoriedade.",
+      "C": "A multa é imposta coercitivamente; o que falta é a autoexecutoriedade, não a coercibilidade.",
+      "D": "A multa não é autoexecutória; a cobrança forçada depende do Judiciário.",
+      "E": "A coercibilidade não permite executar a multa sem o Judiciário."
+    }
+  },
+  "fgv-stn-2024-auditor-tarde-23": {
+    "regra": "Assinale a INCORRETA. Lei 13.460, art. 10: manifestação CONTÉM identificação do requerente (protegida), mas é vedado exigir os motivos.",
+    "certa": "O art. 10 da Lei 13.460/2017 diz que a manifestação conterá a identificação do requerente. A identificação não é vedada; ela é informação pessoal protegida.",
+    "alternativas": {
+      "A": "Correta: na manifestação eletrônica pode ser exigido meio de certificação da identidade (art. 10).",
+      "B": "Correta: sem ouvidoria, a manifestação vai direto ao órgão responsável ou ao que o supervisiona (art. 10).",
+      "C": "Correta: a manifestação pode ser eletrônica, por correspondência ou verbal, reduzida a termo (art. 10).",
+      "D": "Correta: são vedadas exigências sobre os motivos da manifestação (art. 10)."
+    }
+  },
+  "fgv-stn-2024-auditor-tarde-24": {
+    "regra": "Revelar medida política/econômica antes da divulgação oficial = art. 11 (princípios): multa até 24x remuneração e proibição de contratar até 4 anos.",
+    "certa": "A conduta está no art. 11, VII, da LIA. As sanções do art. 12, III, são multa civil de até 24 vezes a remuneração e proibição de contratar por até 4 anos.",
+    "alternativas": {
+      "A": "Classifica certo (princípios), mas lista as sanções do art. 10 (12 anos, multa igual ao dano).",
+      "B": "A conduta é do art. 11, não do art. 10 (prejuízo ao erário).",
+      "C": "A conduta é do art. 11, e as sanções listadas (14 anos) são do art. 9º.",
+      "E": "As sanções estão certas, mas a conduta é do art. 11, não enriquecimento ilícito."
+    }
+  },
+  "fgv-stn-2024-auditor-tarde-25": {
+    "regra": "LAI, art. 24: ultrassecreta 25 anos; secreta 15 anos; reservada 5 anos.",
+    "certa": "O art. 24, §1º, da Lei 12.527/2011 fixa os prazos máximos de restrição: 25 anos (ultrassecreta), 15 anos (secreta) e 5 anos (reservada).",
+    "alternativas": {
+      "A": "Os prazos estão aumentados; o correto é 25, 15 e 5 anos.",
+      "C": "Os prazos não conferem; o correto é 25, 15 e 5 anos.",
+      "D": "Os prazos não conferem; o correto é 25, 15 e 5 anos.",
+      "E": "Os prazos estão reduzidos; o correto é 25, 15 e 5 anos."
+    }
+  },
+  "fgv-stn-2024-auditor-tarde-26": {
+    "regra": "ANPD: órgão máximo = Conselho Diretor (que faz o regimento e indica comissionados); CNPD é só consultivo.",
+    "certa": "O art. 55-J, §4º, da LGPD manda a ANPD manter fórum permanente de comunicação, inclusive por cooperação técnica, com os órgãos reguladores setoriais.",
+    "alternativas": {
+      "B": "Os comissionados são indicados pelo Conselho Diretor, não pelo CNPD, e nomeados pelo Diretor-Presidente.",
+      "C": "O apoio técnico e administrativo transitório vinha da Casa Civil da Presidência, não do TCU.",
+      "D": "O órgão máximo de direção da ANPD é o Conselho Diretor; o CNPD é consultivo.",
+      "E": "Quem dispõe sobre o regimento interno da ANPD é o Conselho Diretor, não o CNPD."
+    }
+  },
+  "fgv-rfb-2023-auditor-fiscal-tarde-1": {
+    "regra": "Lei 8.112, art. 172: servidor em PAD só se aposenta voluntariamente após concluir o processo e cumprir a pena, qualquer que seja ela.",
+    "certa": "O art. 172 não distingue a pena: João só pode se aposentar após a conclusão do PAD e o cumprimento da penalidade. Para Maria, o STJ admite aplicar a Lei 8.112/1990 por analogia na lacuna estadual.",
+    "alternativas": {
+      "A": "O art. 172 vale para qualquer penalidade, não só demissão; João não tem razão.",
+      "B": "Nenhum tem razão: o art. 172 vale para qualquer pena e se aplica por analogia a Maria.",
+      "D": "A aposentadoria vem após o cumprimento da penalidade, e o STJ admite a analogia no caso de Maria.",
+      "E": "O art. 172 exige cumprir a penalidade aplicada, e o STJ admite a aplicação subsidiária a Maria."
+    }
+  },
+  "fgv-rfb-2023-auditor-fiscal-tarde-2": {
+    "regra": "LIA, art. 21 (Lei 14.230): sanções de outras esferas são COMPENSADAS; independe de dano, salvo no art. 10; independe de aprovação de contas.",
+    "certa": "O art. 21, §5º, da Lei 8.429/1992 determina que as sanções aplicadas em outras esferas sejam compensadas com as aplicadas na ação de improbidade.",
+    "alternativas": {
+      "A": "É o contrário: sentenças civis e penais produzem efeitos quando concluem pela inexistência da conduta ou negativa de autoria.",
+      "C": "Os atos do controle interno ou externo serão considerados pelo juiz quando fundamentaram a conduta do agente.",
+      "D": "A aplicação das sanções independe da aprovação ou rejeição das contas (art. 21, II).",
+      "E": "A dispensa de dano efetivo não vale para o art. 10, que exige prejuízo ao erário."
+    }
+  },
+  "fgv-rfb-2023-auditor-fiscal-tarde-3": {
+    "regra": "Publicidade é regra e sigilo é exceção (máxima divulgação); dados de provimento e vacância de cargos não são sigilosos.",
+    "certa": "Pelo art. 37 da CF e pela LAI, vige a máxima divulgação: publicidade é regra e sigilo exceção. Quantos foram nomeados e quantos saíram do cargo é informação pública, e a autonomia da autarquia não justifica sigilo.",
+    "alternativas": {
+      "A": "Existe sigilo legítimo (segurança da sociedade e do Estado, intimidade); não é publicidade \"em qualquer hipótese\".",
+      "B": "Não há presunção de sigilo sobre dados de pessoal, e o cidadão não precisa provar nada para ter acesso.",
+      "D": "Não existe \"sigilo organizacional\" que cubra dados de nomeação e vacância de cargos.",
+      "E": "Autonomia administrativa não autoriza sigilo; as hipóteses e prazos de sigilo estão na lei."
+    }
+  },
+  "fgv-rfb-2023-auditor-fiscal-tarde-4": {
+    "regra": "Ente federativo não requisita bens de outro (pacto federativo); só a União, excepcionalmente, em estado de defesa ou de sítio.",
+    "certa": "O STF entende que a requisição de bens de um ente por outro ofende o pacto federativo. A CF só admite isso à União durante estado de defesa e estado de sítio (arts. 136, §1º, II, e 139, VII).",
+    "alternativas": {
+      "A": "A requisição de bem da União por Estado é inviável, e na requisição a indenização é ulterior, não prévia.",
+      "B": "A requisição é inviável entre entes e não depende de decisão judicial prévia.",
+      "D": "A requisição é inviável, e a indenização na requisição só existe se houver dano.",
+      "E": "Também não cabe requisitar serviço público de outro ente; a vedação federativa vale para bens e serviços."
+    }
+  },
+  "fgv-rfb-2023-auditor-fiscal-tarde-5": {
+    "regra": "Licitação internacional (art. 52 da Lei 14.133): tratamento igual; brasileiro também cota em moeda estrangeira, recebe em real; margem de preferência é admitida.",
+    "certa": "O art. 52, §4º, da Lei 14.133/2021 manda constar do edital os gravames incidentes sobre os preços, definidos a partir de estimativas ou médias dos tributos.",
+    "alternativas": {
+      "B": "O art. 52, §6º, admite margem de preferência para bens e serviços nacionais.",
+      "C": "O pagamento ao licitante brasileiro é feito em moeda corrente nacional, não em dólar (art. 52, §2º).",
+      "D": "O edital NÃO pode prever condições que sejam barreiras ao licitante estrangeiro (art. 52, §6º).",
+      "E": "Se o estrangeiro pode cotar em moeda estrangeira, o brasileiro igualmente pode (art. 52, §1º)."
+    }
+  },
+  "fgv-rfb-2023-auditor-fiscal-tarde-6": {
+    "regra": "STJ: concessionária de rodovia não cobra de prestadora de saneamento pela faixa de domínio; bem continua de uso comum do povo, afetado.",
+    "certa": "Para o STJ, a rodovia cedida à concessionária continua bem de uso comum do povo, afetado à destinação pública. É ilegítimo cobrar por seu uso quando ele viabiliza serviço público de saneamento da autarquia.",
+    "alternativas": {
+      "A": "Receitas alternativas não autorizam cobrar de outro prestador de serviço público pelo uso do bem afetado.",
+      "B": "O equilíbrio do contrato não justifica a cobrança; o STJ a considera indevida.",
+      "C": "A autarquia não é usuária a quem se cobre a faixa de domínio; a cobrança é indevida.",
+      "D": "A rodovia é bem de uso comum do povo, não de uso especial, e não há repasse difuso do valor."
+    }
+  },
+  "fgv-rfb-2023-auditor-fiscal-tarde-7": {
+    "regra": "STF: exigir quitação de multas para expedir o CRV é constitucional; é poder de polícia de trânsito, não sanção política.",
+    "certa": "O STF (ADI 2.998) entendeu que a exigência não é coação para arrecadar, mas condição ligada à fiscalização da circulação de veículos, típica do poder de polícia.",
+    "alternativas": {
+      "A": "A norma é constitucional, e o caso é de poder de polícia, não de poder disciplinar.",
+      "B": "O STF afastou a tese de sanção política; a norma é constitucional.",
+      "C": "A norma é constitucional; não há violação à exigibilidade nem ao direito de propriedade.",
+      "E": "O STF negou que seja coação política, e a matéria é poder de polícia, não disciplinar."
+    }
+  },
+  "fgv-rfb-2023-auditor-fiscal-tarde-8": {
+    "regra": "Matriz de riscos (art. 103 da Lei 14.133): cumprida, há equilíbrio e renúncia ao reequilíbrio, salvo alteração unilateral e mudança de tributos.",
+    "certa": "O art. 103, §5º, considera mantido o equilíbrio quando atendidas as condições da matriz, com renúncia aos pedidos de reequilíbrio pelos riscos assumidos, exceto alterações unilaterais e variação de tributos por lei superveniente.",
+    "alternativas": {
+      "A": "Riscos com cobertura de seguradoras devem ser PREFERENCIALMENTE transferidos ao contratado, não vedados.",
+      "B": "A lei permite (não obriga) métodos de entidades públicas e privadas e não exige manifestação da Receita Federal.",
+      "C": "A alocação considera também o beneficiário das prestações e a capacidade de cada setor de gerenciar o risco.",
+      "E": "A lei admite métodos de entidades públicas E privadas e não exige autorização do Tribunal de Contas."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-15": {
+    "regra": "Servidor estável que assume cargo inacumulável pede vacância (posse em outro cargo) e pode ser reconduzido se inabilitado no estágio probatório.",
+    "certa": "Pelos arts. 29, I, e 33, VIII, da Lei 8.112/1990, a posse em cargo inacumulável gera vacância e, se inabilitada no estágio, Cláudia pode ser reconduzida. A banca admitiu a recondução mesmo sendo o novo cargo de outro ente, ponto controvertido na jurisprudência.",
+    "alternativas": {
+      "A": "A estabilidade não dispensa novo estágio probatório no novo cargo; ela pode ser inabilitada.",
+      "B": "Há previsão de retorno: a recondução do art. 29, I, da Lei 8.112/1990.",
+      "C": "A banca entendeu que a recondução é possível mesmo sendo o novo cargo estadual.",
+      "E": "Disponibilidade decorre de extinção ou desnecessidade do cargo, não de posse em outro cargo."
+    },
+    "confianca": "media"
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-16": {
+    "regra": "STF (Tema 47): a negativa de registro de admissão pelo Tribunal de Contas é competência técnica, sem revisão pelo Legislativo.",
+    "certa": "Em repercussão geral, o STF decidiu que a competência técnica do Tribunal de Contas ao negar registro de admissão de pessoal não se subordina à revisão do Poder Legislativo.",
+    "alternativas": {
+      "A": "Ser órgão auxiliar não torna as decisões técnicas do Tribunal de Contas revisáveis pela Câmara.",
+      "B": "Não há quórum de dois terços para rever registro de admissão; isso vale para o parecer das contas do prefeito.",
+      "D": "Há situações em que o Legislativo revê o Tribunal, como o parecer prévio sobre contas do prefeito.",
+      "E": "A data de criação do Tribunal de Contas não muda a regra; a negativa de registro não é revisável."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-17": {
+    "regra": "Imóvel cujas instalações e localização tornam necessária sua escolha = INEXIGIBILIDADE (art. 74, V, da Lei 14.133), não dispensa.",
+    "certa": "As características de instalação e localização tornam o imóvel de Cristiane necessário, o que inviabiliza a competição. É inexigibilidade (art. 74, V), com a instrução do §5º.",
+    "alternativas": {
+      "B": "Não há licitação: a escolha de imóvel singular é inexigível, e pregão não serve para locação de imóvel.",
+      "C": "Na Lei 14.133 a locação de imóvel singular é inexigibilidade, não dispensa.",
+      "D": "A lei admite expressamente que a Administração alugue imóvel (art. 74, V).",
+      "E": "Com o imóvel singular a competição é inviável; não cabe concorrência."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-18": {
+    "regra": "STF: estatal prestadora de serviço de saúde, sem lucro e sem concorrência, tem imunidade tributária recíproca.",
+    "certa": "O STF (Tema 115) reconheceu imunidade tributária recíproca à sociedade de economia mista que presta serviço de saúde sem intuito lucrativo e em regime não concorrencial.",
+    "alternativas": {
+      "A": "A entidade é pessoa de direito privado; recebe algumas prerrogativas, mas não integra o conceito de Fazenda Pública.",
+      "C": "Prestadora de serviço público responde objetivamente (art. 37, §6º, da CF), sem exigir dolo ou culpa.",
+      "D": "Bens afetados ao serviço público prestado sem concorrência são impenhoráveis, segundo o STF.",
+      "E": "O STF estende a essas estatais algumas prerrogativas dos entes, como a imunidade recíproca."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-19": {
+    "regra": "Agente que presta consultoria remunerada a quem tem interesse em suas atribuições = enriquecimento ilícito (art. 9º, VIII); terceiro beneficiado também responde.",
+    "certa": "A conduta de João está no art. 9º, VIII, da LIA. José concorreu e se beneficiou, respondendo como terceiro (art. 3º). No art. 9º, a multa equivale ao acréscimo patrimonial (art. 12, I).",
+    "alternativas": {
+      "A": "O art. 9º, VIII, não foi revogado; a conduta continua sendo improbidade.",
+      "C": "A conduta é enriquecimento ilícito, e a multa do art. 11 vai até 24 vezes, não 100.",
+      "D": "João, agente público, praticou o ato; José responde como terceiro beneficiário.",
+      "E": "José também responde por improbidade como terceiro que concorreu e se beneficiou (art. 3º)."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-20": {
+    "regra": "Catálogo eletrônico de padronização (art. 19 da Lei 14.133) é previsto, usável por todos os entes; não usá-lo exige justificativa escrita.",
+    "certa": "O art. 19, §2º, da Lei 14.133/2021 exige que a não utilização do catálogo eletrônico de padronização seja justificada por escrito e anexada ao processo.",
+    "alternativas": {
+      "A": "O catálogo tem previsão expressa no art. 19, II, da Lei 14.133/2021.",
+      "B": "A lei estimula modelos padronizados de documentos (art. 19, IV); não os veda.",
+      "C": "O catálogo serve justamente para padronizar especificações, inclusive do termo de referência.",
+      "D": "O art. 19, II, admite a adoção do catálogo federal por todos os entes federativos."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-21": {
+    "regra": "STF (Tema 19): omissão na revisão geral anual não gera indenização, mas o Executivo deve explicar fundamentadamente por que não a propôs.",
+    "certa": "O STF fixou que o não envio de projeto de revisão geral (art. 37, X, da CF) não gera direito subjetivo à indenização, mas o Executivo deve se pronunciar fundamentadamente sobre as razões da omissão.",
+    "alternativas": {
+      "A": "O STF negou o direito à indenização pela omissão na revisão geral.",
+      "B": "O Judiciário não pode aumentar vencimentos (Súmula Vinculante 37).",
+      "D": "O STF não fixou prazo para envio do projeto; exigiu manifestação fundamentada do Executivo.",
+      "E": "Há dever constitucional de revisão geral anual (art. 37, X); a omissão só não gera indenização."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-22": {
+    "regra": "PAD federal: demissão prescreve em 5 anos da CIÊNCIA; instauração interrompe; após 140 dias volta a correr por inteiro (Súmula 635 STJ).",
+    "certa": "O prazo começou na ciência (09/10/2016), foi interrompido na instauração (20/07/2017) e recomeçou por inteiro 140 dias depois (dez/2017). Os 5 anos iriam até dez/2022, e a pena veio em 31/07/2022.",
+    "alternativas": {
+      "B": "O prazo conta da ciência do fato, não da conduta, e foi interrompido pela instauração do PAD.",
+      "C": "O prazo é o de 5 anos da Lei 8.112/1990; o da lei de improbidade não se aplica.",
+      "D": "O prazo penal só se aplica se a falta também for crime, e a conduta não é crime.",
+      "E": "O prazo conta da ciência, não da prática, e não havia se esgotado na data da pena."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-23": {
+    "regra": "Pesquisa em saúde pública (art. 13 da LGPD): órgão responde pela segurança e nunca transfere os dados a terceiros; anonimizar sempre que possível.",
+    "certa": "O art. 13, §2º, da LGPD atribui ao órgão de pesquisa a responsabilidade pela segurança da informação e proíbe, em circunstância alguma, a transferência dos dados a terceiro.",
+    "alternativas": {
+      "A": "Origem étnica é dado sensível (art. 5º, II), e há restrições ao seu tratamento.",
+      "B": "A divulgação dos resultados não pode revelar dados pessoais em nenhuma hipótese (art. 13, §1º).",
+      "D": "O art. 13 exige anonimização ou pseudonimização sempre que possível.",
+      "E": "Estudo por órgão de pesquisa permite tratar dados sensíveis sem consentimento (art. 11, II, c)."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-24": {
+    "regra": "Lei 8.987: transferência de controle = só anuência + requisitos (art. 27, sem licitação); subconcessão = autorização + concorrência (art. 26).",
+    "certa": "O STF (ADI 2.946) validou o art. 27 da Lei 8.987/1995: a transferência do controle acionário dispensa nova licitação, mas exige anuência do poder concedente e que o pretendente cumpra os requisitos e as cláusulas do contrato.",
+    "alternativas": {
+      "A": "O STF admite a transferência do controle acionário, com anuência do poder concedente.",
+      "B": "Os regimes são diferentes: só a subconcessão exige concorrência; a transferência de controle não.",
+      "C": "A subconcessão é sempre precedida de concorrência (art. 26, §1º).",
+      "E": "A subconcessão exige autorização expressa do poder concedente, mesmo prevista no contrato (art. 26)."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-25": {
+    "regra": "Nulidade de contrato (arts. 147-149 da Lei 14.133): pondere impactos; pode modular para o futuro por até 6 meses, prorrogável uma vez.",
+    "certa": "O art. 148, §2º, permite que a autoridade, para não interromper a atividade, dê eficácia futura à nulidade, por até 6 meses prorrogáveis uma única vez, tempo para nova contratação.",
+    "alternativas": {
+      "A": "Assinar o contrato não sana automaticamente vício da licitação.",
+      "B": "Pelo art. 147, a nulidade só é declarada se não for de interesse público manter o contrato.",
+      "C": "O art. 147 manda considerar os impactos econômicos e financeiros antes de declarar a nulidade.",
+      "E": "A Administração deve indenizar o que foi executado se o vício não for imputável ao contratado (art. 149)."
+    }
+  },
+  "fgv-rfb-2023-analista-tributario-tarde-26": {
+    "regra": "Sem norma que vede, cabe recurso hierárquico próprio contra ato do delegado à autoridade delegante (regra geral do art. 56 da Lei 9.784).",
+    "certa": "A delegação ao Ministro é válida, mas nenhuma norma veda o recurso hierárquico próprio ao Presidente. A banca aplicou a regra geral do art. 56 da Lei 9.784/1999, o que torna irregular o indeferimento da remessa.",
+    "alternativas": {
+      "A": "A delegação ao Ministro da competência para cassar aposentadoria é admitida pelos Tribunais Superiores.",
+      "B": "Recurso dentro da mesma pessoa jurídica (Ministro para Presidente) é hierárquico próprio, não impróprio.",
+      "C": "A Lei 9.784/1999 não veda recurso à autoridade delegante contra decisão do delegado.",
+      "D": "Não há regra que limite a impugnação ao pedido de reconsideração."
+    },
+    "confianca": "media"
+  },
+  "fgv-cvm-2024-analista-ti-26": {
+    "regra": "Cargo em comissão = livre nomeação e exoneração (ad nutum); efetividade ≠ estabilidade (3 anos + avaliação).",
+    "certa": "Cargos em comissão são de livre nomeação e exoneração (CF, art. 37, II); o ocupante pode sair por simples quebra de confiança, sem garantia constitucional.",
+    "alternativas": {
+      "A": "A estabilidade do art. 41 é para servidor nomeado em cargo efetivo, não para empregado celetista.",
+      "B": "Efetividade é atributo do cargo; estabilidade é adquirida após 3 anos e avaliação. Não são sinônimos.",
+      "C": "A lei não pode criar estabilidade diferente da CF (3 anos, com perda também por PAD ou avaliação).",
+      "D": "Há garantias imediatas: certos cargos têm vitaliciedade desde a posse, como ministros de tribunais."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-27": {
+    "regra": "LINDB, art. 26 + Decreto 9.830: compromisso exige oitiva jurídica; o termo de ajustamento de gestão (TAG) com controle interno corrige falhas.",
+    "certa": "O art. 11 do Decreto 9.830/2019 prevê o termo de ajustamento de gestão entre agentes públicos e órgãos de controle interno para corrigir falhas apontadas em ações de controle, assegurar a continuidade do objeto e o interesse geral.",
+    "alternativas": {
+      "A": "O compromisso exige oitiva do órgão jurídico e, quando for o caso, consulta pública (art. 26 da LINDB).",
+      "B": "O art. 26 da LINDB permite compromisso justamente para eliminar irregularidade.",
+      "C": "As normas não trazem essa vedação; o erro é criar proibição inexistente.",
+      "D": "O ajuste é viável no controle interno: o Decreto 9.830/2019 prevê o TAG."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-28": {
+    "regra": "Código de Ética (Decreto 1.171/1994): toda pessoa tem direito à verdade; vida privada afeta o conceito funcional; moralidade vai além da lei.",
+    "certa": "A alternativa reproduz a regra deontológica VIII: o servidor não pode omitir ou falsear a verdade, ainda que contrária aos interesses do interessado ou da Administração.",
+    "alternativas": {
+      "A": "O Código não autoriza descumprir ordens superiores por juízo próprio sobre eficiência.",
+      "B": "Pela regra VI, a função pública integra a vida particular, e fatos da vida privada podem afetar o conceito funcional.",
+      "C": "Moralidade não se reduz a cumprir estritamente a lei; exige equilíbrio entre legalidade e finalidade.",
+      "E": "O sigilo vale só nas hipóteses legais (segurança, investigações, interesse superior), não por discricionariedade."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-29": {
+    "regra": "MP pode criar autarquia (tem força de lei); decreto autônomo vale para organização sem despesa nem criação/extinção de órgãos (art. 84, VI, a).",
+    "certa": "A CF exige lei específica para criar autarquia (art. 37, XIX), e a MP tem força de lei. O decreto sobre organização e funcionamento, sem aumento de despesa nem criação ou extinção de órgãos, é decreto autônomo (art. 84, VI, a).",
+    "alternativas": {
+      "A": "A MP pode criar autarquia, e o decreto autônomo do art. 84, VI, a, é admitido.",
+      "C": "O decreto é autônomo, não regulamentar de execução.",
+      "D": "Decreto autônomo é expressamente admitido pelo art. 84, VI, a, da CF.",
+      "E": "O decreto autônomo decorre da própria CF (art. 84, VI), não de outorga feita pela MP."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-30": {
+    "regra": "STF (Tema 1.199): prescrição nova da LIA é irretroativa; fatos anteriores seguem a regra antiga (5 anos após o fim do mandato).",
+    "certa": "O novo regime prescricional é irretroativo e seus marcos valem só após a publicação da lei. Pela regra antiga, o prazo de 5 anos contava do fim do mandato (jan/2020), indo até jan/2025; a ação de mar/2023 é tempestiva.",
+    "alternativas": {
+      "A": "O novo regime não retroage, e o novo prazo é de 8 anos, não 5.",
+      "B": "O STF não excepcionou os marcos interruptivos: todo o novo regime é irretroativo.",
+      "C": "O novo regime de 8 anos não retroage para beneficiar o agente.",
+      "D": "Na regra antiga o prazo conta do fim do mandato, não do ilícito; a pretensão não está prescrita."
+    }
+  },
+  "fgv-tcepa-2024-auditor-ti-18": {
+    "regra": "Lei Anticorrupção: PJ responde objetivamente, nas esferas administrativa e judicial, que são independentes; vale para qualquer ente lesado.",
+    "certa": "O art. 18 da Lei 12.846/2013 diz que a responsabilização administrativa não afasta a responsabilização judicial.",
+    "alternativas": {
+      "B": "O processo de reparação do dano não prejudica a aplicação imediata das sanções (art. 13).",
+      "C": "A responsabilidade da pessoa jurídica é objetiva; não exige dolo (art. 2º).",
+      "D": "A pessoa jurídica responde objetivamente; dirigentes respondem na medida de sua culpabilidade (art. 3º).",
+      "E": "A lei protege a Administração Pública nacional de qualquer ente e a estrangeira (art. 1º)."
+    }
+  },
+  "fgv-tcepa-2024-auditor-ti-19": {
+    "regra": "Esferas independentes, mas absolvição penal por INEXISTÊNCIA do fato ou NEGATIVA DE AUTORIA vincula a esfera administrativa (falta de provas não).",
+    "certa": "O art. 7º da Lei 13.869/2019 mantém as esferas independentes, mas impede rediscutir a existência ou a autoria do fato decididas no juízo criminal.",
+    "alternativas": {
+      "A": "Absolvição por inexistência do fato ou negativa de autoria faz coisa julgada na esfera administrativa.",
+      "B": "As penas da lei de abuso de autoridade não impedem o PAD; as esferas são independentes (art. 6º).",
+      "D": "As esferas são independentes; absolvição por falta de provas não repercute no PAD.",
+      "E": "A negativa de autoria também vincula a esfera administrativa, não só a inexistência do fato."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-19": {
+    "regra": "Competência PRIVATIVA pode ser delegada; o que não se delega é a EXCLUSIVA, os atos normativos e a decisão de recursos.",
+    "certa": "A Lei 9.784/1999 (art. 13) veda delegar atos normativos, decisão de recursos e matéria de competência exclusiva. Competência privativa não está vedada, então a delegação é lícita.",
+    "alternativas": {
+      "B": "Não há regra que limite a delegação a atos enunciativos.",
+      "C": "A lei veda a delegação de competência exclusiva, não da privativa.",
+      "D": "A delegação é admitida como regra; só três hipóteses são vedadas.",
+      "E": "Não existe vedação para competência privativa; o erro é supor que a lei a proíbe."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-20": {
+    "regra": "STF: inscrição de ente em cadastro de inadimplentes exige TCE no Tribunal de Contas ou, sem TCE cabível, notificação e decurso do prazo.",
+    "certa": "O STF fixou, em repercussão geral, que nas hipóteses de contas não prestadas ou informações não fornecidas basta notificar o ente e esperar o prazo, independentemente de tomada de contas especial.",
+    "alternativas": {
+      "A": "A tomada de contas especial é julgada pelo Tribunal de Contas, não pelo Judiciário, e exclui o débito de conta não prestada.",
+      "B": "Não se exige trânsito em julgado de ação de improbidade contra o gestor.",
+      "C": "Não se exige condenação em ação da Lei Anticorrupção para inscrever o ente.",
+      "D": "A tese não condiciona a inscrição a notificação pessoal do atual gestor com prazo de 30 dias."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-21": {
+    "regra": "Intranscendência subjetiva das sanções: o Executivo não sofre restrições (crédito, transferências) por descumprimento da LRF por outro Poder autônomo.",
+    "certa": "O STF entende que punir o Estado por gastos da Assembleia viola a intranscendência subjetiva das sanções, pois o Executivo não pode intervir na esfera do Legislativo, que tem autonomia constitucional.",
+    "alternativas": {
+      "A": "O STF afasta a punição do ente pelo ato de Poder autônomo, apesar de ser a mesma pessoa jurídica.",
+      "B": "O Executivo não exerce controle externo sobre o Legislativo nem pode sustar seus atos.",
+      "C": "O princípio aplicável é o da INtranscendência subjetiva, que proíbe a medida.",
+      "E": "O fundamento do STF é a intranscendência das sanções, não a continuidade do serviço."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-22": {
+    "regra": "Credenciamento, imóvel singular, fornecedor exclusivo e artista consagrado = INEXIGIBILIDADE; comissão de avaliação técnica = DISPENSA (art. 75, XIII).",
+    "certa": "O art. 75, XIII, da Lei 14.133/2021 prevê dispensa para contratar profissionais de notória especialização para compor comissão de avaliação de critérios de técnica.",
+    "alternativas": {
+      "A": "Objetos contratados por credenciamento são inexigibilidade (art. 74, IV).",
+      "B": "Imóvel cujas instalações e localização tornem necessária a escolha é inexigibilidade (art. 74, V).",
+      "C": "Fornecedor ou representante exclusivo é inexigibilidade (art. 74, I).",
+      "D": "Artista consagrado, direto ou por empresário exclusivo, é inexigibilidade (art. 74, II)."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-23": {
+    "regra": "STF: teto incide sobre a SOMA de remuneração e pensão (óbito após EC 19/98); isolado só em acumulação lícita de cargos.",
+    "certa": "O STF fixou que, ocorrida a morte do instituidor após a EC 19/1998, o teto do art. 37, XI, incide sobre o somatório de remuneração ou proventos e pensão recebidos pelo servidor.",
+    "alternativas": {
+      "B": "Para remuneração mais pensão, o teto incide sobre a soma, não isoladamente.",
+      "C": "Maria não precisa escolher; recebe ambas, limitadas pelo teto sobre a soma.",
+      "D": "O teto sobre a soma já incide enquanto Maria está na ativa.",
+      "E": "O teto incide sobre a soma, e não há proibição de acumular proventos e pensão."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-24": {
+    "regra": "Intervenção na concessão (Lei 8.987, arts. 32-33): decreto primeiro; processo administrativo com ampla defesa em até 30 dias depois.",
+    "certa": "O art. 33 da Lei 8.987/1995 manda, declarada a intervenção, instaurar em 30 dias procedimento administrativo com ampla defesa. O contraditório é posterior, não prévio.",
+    "alternativas": {
+      "B": "A lei exige processo administrativo após a intervenção, com ampla defesa (art. 33).",
+      "C": "O contraditório na intervenção é posterior; não se exige processo prévio ao decreto.",
+      "D": "Não se exige processo prévio, e intervenção não é modalidade de encampação.",
+      "E": "A intervenção está prevista nos arts. 32 a 34 da Lei 8.987/1995."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-26": {
+    "regra": "STF (Tema 532): estatal com os requisitos pode receber por lei consentimento, fiscalização e SANÇÃO; só a ordem de polícia é indelegável.",
+    "certa": "O STF admitiu delegar, por lei, consentimento, fiscalização e sanção de polícia a estatal de capital majoritariamente público que preste serviço próprio do Estado em regime não concorrencial.",
+    "alternativas": {
+      "A": "Não é preciso integrar a Administração direta; o STF admitiu a delegação a essas estatais.",
+      "C": "Personalidade de direito privado não impede a delegação, segundo o STF.",
+      "D": "A sanção de polícia também pode ser delegada; o que não pode é a ordem de polícia.",
+      "E": "A estatal pode fiscalizar e aplicar multas; não fica restrita ao consentimento."
+    }
+  },
+  "fgv-sefazam-2022-analista-ti-manha-38": {
+    "regra": "Telefone e IP identificam a pessoa = dado pessoal; biometria = dado sensível, sujeito à LGPD; consentimento dos pais é exigido para CRIANÇAS.",
+    "certa": "A I está correta: telefone e IP permitem identificar a pessoa. A banca também deu a II como correta, pois o consentimento dos pais só é exigido para crianças; mas a condição de pseudonimização não está na lei. A III é falsa: biometria é sensível.",
+    "alternativas": {
+      "A": "A banca considerou também correta a II (adolescentes sem consentimento parental).",
+      "B": "A I também está correta: telefone e IP são dados pessoais.",
+      "C": "A III é falsa: dado biométrico é dado sensível e está sujeito à LGPD.",
+      "E": "A III é falsa: biometria é dado pessoal sensível, não público."
+    },
+    "confianca": "media"
+  },
+  "fgv-sefazam-2022-analista-ti-manha-40": {
+    "regra": "LAI, art. 4º: primariedade = coletada na fonte, máximo detalhamento, sem modificações; não confunda com disponibilidade e autenticidade.",
+    "certa": "O art. 4º, IX, da LAI define primariedade como a qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações.",
+    "alternativas": {
+      "A": "Essa é a definição de disponibilidade (art. 4º, VI).",
+      "B": "Essa é a definição de informação sigilosa (art. 4º, III).",
+      "C": "Isso descreve informação pessoal, não primariedade.",
+      "D": "Essa é a definição de autenticidade (art. 4º, VII)."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-21": {
+    "regra": "Risco administrativo: EXCLUDENTES = culpa exclusiva da vítima, fato exclusivo de terceiro, fortuito externo; ATENUANTE = culpa concorrente da vítima.",
+    "certa": "Fato exclusivo de terceiro rompe o nexo causal e exclui a responsabilidade. A culpa concorrente da vítima não exclui, apenas reduz o valor da indenização.",
+    "alternativas": {
+      "A": "A ordem está invertida, e fortuito interno não atenua nem exclui: o Estado responde.",
+      "B": "Fortuito interno não exclui a responsabilidade, e fato exclusivo de terceiro exclui, não atenua.",
+      "C": "Culpa exclusiva da vítima é excludente, não atenuante.",
+      "E": "Fortuito externo é excludente, não atenuante."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-22": {
+    "regra": "Decreto 9.830: motivação com fatos e fundamentos, congruente e argumentativa; admite concordância com pareceres; compromisso pode ter consulta pública.",
+    "certa": "A alternativa reproduz o art. 2º do Decreto 9.830/2019: motivação com contextualização dos fatos, fundamentos de mérito e jurídicos e congruência entre normas e fatos, de forma argumentativa.",
+    "alternativas": {
+      "B": "Não se celebra TAG quando houver dano ao erário por dolo ou erro grosseiro do agente.",
+      "C": "A motivação pode consistir em concordância com pareceres e notas técnicas anteriores (motivação aliunde).",
+      "D": "O compromisso pode ser precedido de consulta pública; não há vedação.",
+      "E": "O decreto prevê o TAG justamente para corrigir falhas apontadas em ações de controle."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-24": {
+    "regra": "Ente não requisita bens de outro ente (pacto federativo), mesmo em perigo público; requisição de bem público alheio é vedada.",
+    "certa": "A requisição administrativa de bens de outro ente federativo ofende a autonomia federativa. Só a União, em estado de defesa ou de sítio, pode fazê-lo; o Município não pode requisitar bens estaduais.",
+    "alternativas": {
+      "A": "Município pode desapropriar por interesse social; só a desapropriação para reforma agrária é exclusiva da União.",
+      "B": "O tombamento de bem de outro ente é admitido; não segue a hierarquia exigida na desapropriação.",
+      "C": "A ocupação temporária de terreno vizinho à obra é admitida ao Município.",
+      "D": "O Município pode instituir servidão administrativa para serviço público de sua competência."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-25": {
+    "regra": "Empresa pública: direito privado, capital todo público, admitida participação de outras entidades da indireta se o ente mantiver a maioria votante.",
+    "certa": "Pessoa de direito privado com capital integralmente público é empresa pública. O art. 3º, parágrafo único, da Lei 13.303/2016 admite capital de outras entidades da Administração indireta, desde que o ente mantenha a maioria do capital votante.",
+    "alternativas": {
+      "A": "Com capital integralmente público não é sociedade de economia mista, e estatal em monopólio pode ter prerrogativas.",
+      "B": "Tem personalidade de direito privado e forma empresarial; não é autarquia e depende de registro.",
+      "C": "Empregados de estatais são celetistas e não têm a estabilidade do art. 41 da CF.",
+      "D": "Forma de sociedade empresarial não é fundação."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-26": {
+    "regra": "STF: lei estadual/municipal não pode fixar prazo de anulação diferente dos 5 anos da Lei 9.784 (isonomia).",
+    "certa": "Ao julgar lei estadual com prazo de dez anos, o STF entendeu que, mesmo com competência para legislar, o ente não pode fixar prazo decadencial diferente dos 5 anos federais, por violar a isonomia.",
+    "alternativas": {
+      "A": "O STF não admitiu prazo decadencial diferente do adotado pelos demais entes.",
+      "B": "O poder de anular não é imprescritível; há decadência de 5 anos, salvo má-fé.",
+      "D": "O fundamento não foi o Código Civil nem competência privativa da União, e sim a isonomia.",
+      "E": "A lei federal (Lei 9.784/1999, art. 54) fixa 5 anos, não 10."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-27": {
+    "regra": "Agente de fato PUTATIVO (aparência de legalidade, sem emergência): atos válidos para terceiros de boa-fé; agente NECESSÁRIO atua em emergência.",
+    "certa": "Iarley atuou com aparência de regularidade, sem emergência. É agente de fato putativo, e pela teoria da aparência seus atos são válidos perante terceiros de boa-fé.",
+    "alternativas": {
+      "A": "Atos vinculados também podem ser mantidos; a proteção aqui vem da boa-fé dos terceiros.",
+      "B": "Perante terceiros de boa-fé os atos já valem, sem depender de ratificação.",
+      "D": "A boa-fé dos terceiros impõe manter os atos; não há anulação obrigatória.",
+      "E": "Agente de fato necessário atua em situação de emergência, que o enunciado exclui."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-28": {
+    "regra": "LIA (texto da Lei 14.230): perda da função pública só nos arts. 9º e 10, atingindo vínculo da mesma natureza da época do fato.",
+    "certa": "A banca seguiu a literalidade do art. 12, §1º: perda da função pública é aplicável ao art. 10 e atinge só o vínculo de mesma qualidade e natureza da época da infração. Esse §1º teve eficácia suspensa por liminar do STF (ADI 7.236).",
+    "alternativas": {
+      "A": "O art. 11 não prevê suspensão de direitos políticos; para o art. 10 ela vai até 12 anos.",
+      "B": "Dissolução compulsória da pessoa jurídica é sanção da Lei Anticorrupção, não da LIA.",
+      "D": "O aumento da multa até o dobro vale para todas as espécies, pela situação econômica do réu (art. 12, §2º).",
+      "E": "No art. 11, a proibição de contratar e receber benefícios é por até 4 anos."
+    },
+    "confianca": "media"
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-29": {
+    "regra": "STF: concessionária responde objetivamente também perante NÃO usuário; poder concedente só subsidiariamente.",
+    "certa": "O STF fixou que a responsabilidade objetiva da concessionária de serviço público alcança usuários e não usuários. Alfa responde diretamente; o Município só subsidiariamente e o motorista só em regresso.",
+    "alternativas": {
+      "A": "A responsabilidade da concessionária é objetiva também em relação a não usuários.",
+      "B": "Quem responde diretamente é a concessionária; o poder concedente responde apenas subsidiariamente.",
+      "D": "O Município não responde solidariamente à escolha da vítima; sua responsabilidade é subsidiária.",
+      "E": "Alfa responde objetivamente; o empregado só responde em regresso, com dolo ou culpa."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-manha-35": {
+    "regra": "Prefeito: contas de governo e de gestão são julgadas pela Câmara; em TCE de convênio, o Tribunal de Contas julga e pode condenar.",
+    "certa": "O STF diferenciou as contas de governo e de gestão do prefeito, julgadas pela Câmara, da tomada de contas especial de convênio, em que o Tribunal de Contas julga o chefe do Executivo e pode condená-lo ao ressarcimento.",
+    "alternativas": {
+      "A": "Contas de governo e de gestão do prefeito são julgadas pela Câmara; o Tribunal só dá parecer.",
+      "B": "Na TCE de convênio a Câmara não aprecia a decisão; o quórum de 2/3 vale para o parecer das contas.",
+      "C": "A Câmara não revê a TCE de convênio, que é julgada pelo próprio Tribunal de Contas.",
+      "D": "Nas contas de gestão do prefeito quem julga é a Câmara; a condenação pelo Tribunal vem da TCE de convênio."
+    }
+  },
+  "fgv-smfcuiaba-2024-auditor-ti-tarde-62": {
+    "regra": "Dados sensíveis sem consentimento (art. 11, II, da LGPD): políticas públicas compartilhadas, pesquisa com anonimização, saúde EXCLUSIVAMENTE por profissionais.",
+    "certa": "O art. 11, II, b, da LGPD permite tratar dados sensíveis sem consentimento no tratamento compartilhado necessário à execução de políticas públicas previstas em leis ou regulamentos.",
+    "alternativas": {
+      "A": "A lei exige \"exclusivamente\" procedimento por profissionais de saúde, serviços de saúde ou autoridade sanitária, não \"em qualquer caso\".",
+      "B": "Pesquisa deve garantir a anonimização sempre que possível; \"sem anonimização\" é falso.",
+      "C": "Exercício regular de direitos inclui contrato e processos judicial, administrativo e arbitral.",
+      "E": "A hipótese vale EXCETO quando prevalecerem direitos e liberdades fundamentais do titular; a alternativa inverte."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-28": {
+    "regra": "LAI, art. 3º: publicidade é regra e sigilo exceção; divulgação independe de pedido; TI; cultura de transparência; controle social.",
+    "certa": "A observância da publicidade como preceito geral e do sigilo como exceção é diretriz expressa do art. 3º, I, da LAI.",
+    "alternativas": {
+      "B": "A divulgação de informações de interesse público é feita independentemente de solicitações.",
+      "C": "O uso de meios de TI não depende de publicação prévia no Diário Oficial.",
+      "D": "A diretriz é desenvolver o controle social; não há vedação a ele.",
+      "E": "A cultura de transparência não depende de autorização prévia do chefe do Executivo."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-29": {
+    "regra": "LGPD: rol de raça, religião, saúde, biometria = dado pessoal sensível; titular não identificável por meios razoáveis = dado anonimizado.",
+    "certa": "O conceito I é o de dado pessoal sensível (art. 5º, II) e o II, o de dado anonimizado (art. 5º, III).",
+    "alternativas": {
+      "A": "\"Dado reservado\" e \"dado sigiloso\" não são conceitos da LGPD.",
+      "B": "\"Dado íntimo\" e \"dado apócrifo\" não são conceitos da LGPD.",
+      "C": "O I é dado pessoal sensível, e o II é dado anonimizado, não sigiloso.",
+      "E": "O II é dado anonimizado; \"dado de inteligência\" não é conceito da LGPD."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-31": {
+    "regra": "TCU (art. 71 da CF): parecer em 60 dias sobre contas ANUAIS; JULGA contas dos administradores; registro exclui cargos em comissão.",
+    "certa": "O art. 71, VI, da CF dá ao TCU a fiscalização de quaisquer recursos repassados pela União mediante convênio, acordo, ajuste ou instrumentos congêneres a Estados, DF ou Municípios.",
+    "alternativas": {
+      "A": "As contas do Presidente são anuais, e o parecer prévio é elaborado em 60 dias.",
+      "C": "A multa é proporcional ao dano causado ao erário (art. 71, VIII), sem limite de \"triplo\".",
+      "D": "O próprio TCU julga as contas dos administradores (art. 71, II); não as encaminha ao Judiciário.",
+      "E": "O registro exclui as nomeações para cargo em comissão e ressalva as melhorias que não alterem o fundamento."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-32": {
+    "regra": "Estado responde objetivamente (risco administrativo); regresso contra o agente é subjetivo (dolo OU culpa).",
+    "certa": "Pelo art. 37, §6º, da CF, o Município responde objetivamente pela teoria do risco administrativo. Como João agiu com culpa, cabe ação regressiva, em que sua responsabilidade é subjetiva.",
+    "alternativas": {
+      "B": "A teoria é a do risco administrativo, e o regresso contra o agente é subjetivo.",
+      "C": "Não é risco integral, e o regresso cabe por dolo ou culpa, não só por dolo.",
+      "D": "A responsabilidade do Estado perante a vítima é objetiva, não subjetiva.",
+      "E": "A responsabilidade do Estado é objetiva, pelo risco administrativo, e o regresso é subjetivo."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-33": {
+    "regra": "Abuso de poder: EXCESSO = age fora da competência; DESVIO = dentro da competência, mas com finalidade diversa do interesse público.",
+    "certa": "João atuou fora dos limites de sua competência: excesso de poder. Maria atuou dentro da competência, mas buscou finalidade diversa: desvio de poder. Ambos cometeram abuso de poder.",
+    "alternativas": {
+      "A": "João também abusou (excesso), e Maria cometeu desvio, não excesso.",
+      "B": "Maria também abusou, e o caso de João é excesso, não desvio.",
+      "C": "Abuso de poder pode ser praticado por qualquer agente público, não só agentes políticos.",
+      "E": "As modalidades estão trocadas: João cometeu excesso e Maria, desvio de finalidade."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-34": {
+    "regra": "Receber vantagem para omitir ato de ofício = enriquecimento ilícito (art. 9º): perda da função, direitos políticos e proibição de contratar até 14 anos.",
+    "certa": "Receber dinheiro para omitir ato de ofício é enriquecimento ilícito (art. 9º, X, da LIA), sujeito, entre outras sanções, à perda da função pública (art. 12, I).",
+    "alternativas": {
+      "B": "A conduta é enriquecimento ilícito, e o art. 11 não prevê suspensão de direitos políticos.",
+      "C": "A conduta é enriquecimento ilícito, não ofensa a princípios; e multa do art. 11 é até 24x a remuneração.",
+      "D": "A conduta é enriquecimento ilícito, não prejuízo ao erário, e no art. 10 a proibição vai até 12 anos.",
+      "E": "No enriquecimento ilícito a proibição de contratar vai até 14 anos, não 12."
+    }
+  },
+  "fgv-seplagniteroi-2024-appgg-ti-35": {
+    "regra": "Não podem ser OSCIP (art. 2º da Lei 9.790): cooperativas, instituições religiosas, fundações públicas e entidades privadas criadas por órgão público.",
+    "certa": "As três são falsas: o art. 2º da Lei 9.790/1999 exclui da qualificação as cooperativas, as instituições religiosas e as fundações de direito privado criadas por órgão público.",
+    "alternativas": {
+      "A": "Cooperativa não pode ser OSCIP; a primeira é falsa.",
+      "B": "Fundação de direito privado criada por órgão público não pode ser OSCIP; a segunda é falsa.",
+      "C": "Cooperativa e fundação criada por órgão público estão excluídas; as duas primeiras são falsas.",
+      "D": "Nenhuma das três entidades pode ser qualificada como OSCIP."
+    }
+  }
+}

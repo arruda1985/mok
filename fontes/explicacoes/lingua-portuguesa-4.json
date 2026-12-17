@@ -1,0 +1,712 @@
+{
+  "fgv-trt13-2022-analista-ti-4": {
+    "regra": "\"Ver\" é verbo de sentido amplo; o substituto deve ter o sentido exato do contexto (contemplar paisagem, examinar requerimentos, atender pacientes).",
+    "certa": "Ficar parado vendo uma paisagem maravilhosa é contemplá-la: \"contemplando\" substitui \"vendo\" com precisão.",
+    "alternativas": {
+      "B": "Ver a diferença de cores = perceber/distinguir, não apreciar.",
+      "C": "O diretor verá os requerimentos = examinará, não notará.",
+      "D": "Médicos veem pacientes = atendem, não percebem.",
+      "E": "Ver a grandeza = reconhecer/perceber, não destacar."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-5": {
+    "regra": "Impropriedade léxica: palavra com conotação errada (cometer = algo ruim; graças a = algo bom; gozar = algo positivo).",
+    "certa": "\"Esforço sobre-humano\" (acima da capacidade humana comum) está adequado ao contexto de fuga.",
+    "alternativas": {
+      "A": "\"Cometer\" se usa para atos negativos; ato heroico se \"pratica\".",
+      "B": "\"Graças a\" indica causa positiva; derrapagem pede \"por causa de\".",
+      "C": "A banca considerou \"garanto\" impróprio para negar autoria; caberia \"afirmo\" ou \"juro\".",
+      "E": "\"Gozar\" pressupõe algo bom; \"gozando de má saúde\" é contraditório."
+    },
+    "confianca": "media"
+  },
+  "fgv-trt13-2022-analista-ti-6": {
+    "regra": "Adjetivo de movimento deve combinar com a cena: marcha de soldados = ritmada; pêndulo = oscilante; ataque = convulsivo.",
+    "certa": "Soldados perfilados marcham em passos compassados: \"marcha ritmada\" é a escolha adequada.",
+    "alternativas": {
+      "A": "Valsa é dança suave; \"frenéticos\" não combina.",
+      "C": "Ataque provoca movimentos convulsivos, não \"oscilantes\".",
+      "D": "Pêndulo oscila, não gira.",
+      "E": "\"Convulsiva\" se aplica a corpo em ataque; mar bate com força violenta."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-7": {
+    "regra": "\"Todo o\" (com artigo) = inteiro; \"todo\" (sem artigo) = qualquer.",
+    "certa": "O trabalho inteiro ficou manchado de vinho; o sentido pede \"Todo o trabalho\", não \"todo trabalho\" (qualquer trabalho).",
+    "alternativas": {
+      "A": "\"Toda alegria\" = qualquer alegria; correto.",
+      "B": "\"De todo o coração\" = do coração inteiro; correto.",
+      "C": "\"Todo o dia\" = o dia inteiro; correto.",
+      "E": "\"Toda tristeza\" = qualquer tristeza; correto."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-8": {
+    "regra": "LHE = objeto indireto (a alguém). Repetir, aguardar e montar são VTD: repeti-lo, o aguardará, montá-lo.",
+    "certa": "\"O tempo parecer-lhe-á breve\" = parecerá breve a você: \"lhe\" é complemento indireto de \"parecer\"; uso correto, com mesóclise.",
+    "alternativas": {
+      "A": "Para a banca, \"ensinar alguém a fazer\" pede objeto direto: \"não o ensine a subtrair\".",
+      "B": "\"Repetir o passado\" é VTD: \"repeti-lo\".",
+      "D": "\"Aguardar alguém\" é VTD: \"o aguardará\".",
+      "E": "\"Montar o cavalo\" é VTD: \"montá-lo\"."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-9": {
+    "regra": "\"Bom\" muda de sentido conforme o substantivo; o sinônimo deve servir ao contexto (bom preço = barato; boa letra = legível).",
+    "certa": "\"Boa risada\" é risada gostosa, sincera; \"barulhenta\" não é sinônimo de bom nesse contexto.",
+    "alternativas": {
+      "B": "Bom tempo para navegar = tempo estável; adequado.",
+      "C": "Bom preço = barato; adequado.",
+      "D": "Vestido bom nela = bem ajustado; adequado.",
+      "E": "Boa letra = legível; adequado."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-10": {
+    "regra": "Diminutivo afetivo = carinho/aconchego; pejorativo = desprezo; dimensional = tamanho; intensivo = rapidez (depressinha).",
+    "certa": "\"Cobertorzinho amigo\" no frio expressa carinho e aconchego: valor afetivo.",
+    "alternativas": {
+      "B": "\"Depressinha\" intensifica a rapidez.",
+      "C": "\"Reloginho barato\" é depreciativo.",
+      "D": "\"Guerrinha suja\" é pejorativo.",
+      "E": "\"Cadeirinhas\" de boneca indica tamanho pequeno."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-2": {
+    "regra": "Afirmação avaliativa sem prova (\"é de difícil aprendizagem\") é opinião, não fato comprovado.",
+    "certa": "Dizer que a gramática é de difícil aprendizagem é juízo do enunciador, sem dado ou fonte: a premissa é uma opinião.",
+    "alternativas": {
+      "A": "Não há comprovação apresentada.",
+      "C": "Não se cita autoridade.",
+      "D": "A premissa é afirmada, não posta em dúvida.",
+      "E": "Não há prova que a torne certeza."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-3": {
+    "regra": "Premissa = dado/fato de partida; conclusão = o que se deduz. Verifique a ordem: primeiro o dado, depois a dedução.",
+    "certa": "\"As ruas amanheceram inundadas\" é o fato observado (premissa); \"Choveu durante a noite\" é o que se conclui dele.",
+    "alternativas": {
+      "A": "A conclusão (\"não deve ter vindo\") vem antes da premissa (camisas amarrotadas).",
+      "B": "A conclusão (\"é possível que seja promovido\") vem antes da premissa.",
+      "C": "A conclusão (\"deve lançar novo plano\") vem antes da premissa.",
+      "E": "A conclusão (\"é mau professor\") vem antes da premissa."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-4": {
+    "regra": "Introdução por citação = o texto começa reproduzindo a fala de alguém entre aspas.",
+    "certa": "O texto abre com a frase de um deputado entre aspas e só depois a comenta: introdução por citação.",
+    "alternativas": {
+      "A": "Não remete a fato histórico.",
+      "B": "Não começa com pergunta.",
+      "D": "Não define termo algum.",
+      "E": "Não divide temas a tratar."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-5": {
+    "regra": "Progressão de tema constante: o mesmo tema (a Corte) é retomado em cada frase (\"Ela...\") com informações novas.",
+    "certa": "Todas as frases partem da Corte Suprema (\"A Corte...\", \"Ela decretou\", \"Ela também apoiou\") e acrescentam informações novas.",
+    "alternativas": {
+      "B": "Seria progressão linear (o rema vira tema); aqui o tema se repete.",
+      "C": "O tema não é decomposto em subtemas.",
+      "D": "Não há dois temas em paralelo.",
+      "E": "Não há dois temas iniciais."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-6": {
+    "regra": "Inferência válida decorre diretamente do fato; evite causas ou consequências sem base no texto.",
+    "certa": "Se a soja brasileira é muito aceita lá fora, pode-se deduzir que o agronegócio prospera.",
+    "alternativas": {
+      "A": "Permissão para mulheres na polícia não indica aumento da população feminina.",
+      "C": "Comprar um craque não implica demitir outros.",
+      "D": "Feira internacional tende a aumentar o trânsito, não diminuir.",
+      "E": "Calor no Rio não implica queda de turistas."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-7": {
+    "regra": "\"Cujo\" = posse, entre possuidor e possuído, sem artigo depois; \"onde\" = lugar; o relativo deve concordar com o antecedente certo.",
+    "certa": "\"Um carro novo cujo preço foi baixo\": o preço é do carro; \"cujo\" liga possuidor e possuído corretamente.",
+    "alternativas": {
+      "A": "\"Cujo\" sem possuído depois; o correto é \"que foi comprado\".",
+      "B": "Lugar onde se está: \"onde aprendi\", não \"aonde\".",
+      "D": "\"Onde\" não se refere a lugar e \"de salada\" perdeu o artigo; seria \"da salada cujos legumes\".",
+      "E": "\"Que é minha amiga\" fica ambíguo/discordante com \"Maria e João\"; seria \"Maria, que é minha amiga, e João\"."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-8": {
+    "regra": "Generalização excessiva = conclusão sobre o todo a partir de caso particular (uma turma → todo o ensino universitário).",
+    "certa": "O professor usa os resultados de seus alunos (amostra pequena) para concluir a falência de todo o ensino universitário: generalização excessiva.",
+    "alternativas": {
+      "A": "As partes do raciocínio não dizem a mesma coisa.",
+      "B": "O problema não é causa falsa, mas amostra insuficiente.",
+      "C": "Não se usa estereótipo de universitário.",
+      "D": "Não há comparação entre dois elementos."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-9": {
+    "regra": "Identifique a relação entre o termo e seu substituto: hiperônimo, sinônimo, pronome; sigla substituída pelo nome da categoria.",
+    "certa": "A banca considerou que \"PTB\" é a forma abreviada (sigla) do partido, retomada por \"o partido\": identificação aceita como abreviação.",
+    "alternativas": {
+      "A": "\"Bandidos\" é sinônimo de \"criminosos\", não hiperônimo.",
+      "B": "\"-lo\" é pronome, não qualificação.",
+      "C": "\"O conflito\" é hiperônimo de \"guerra\", não símbolo.",
+      "E": "\"O aparelho\" é hiperônimo de \"celular\", não caracterização."
+    },
+    "confianca": "media"
+  },
+  "fgv-trt16-2022-analista-ti-10": {
+    "regra": "\"Em função de\" + motivos = desenvolvimento por razões (causas) da afirmação inicial.",
+    "certa": "O parágrafo afirma que a imprensa é criticada e dá os motivos (\"em função de\" partidarismo, coberturas deficientes, má redação): apresentação de razões.",
+    "alternativas": {
+      "A": "Não há pergunta.",
+      "B": "Não há comparação ou contraste.",
+      "C": "Os itens listados são razões, não detalhes descritivos.",
+      "D": "Não há exemplos ilustrativos."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-1": {
+    "regra": "Expressão intercalada não pode separar substantivo de seu adjetivo (\"acidentes aeroviários\").",
+    "certa": "\"Os acidentes, no entanto, aeroviários\" quebra o grupo nominal \"acidentes aeroviários\"; o certo seria \"Os acidentes aeroviários, no entanto, provocam...\".",
+    "alternativas": {
+      "A": "\"Inclusive\" intercalado entre vírgulas; adequado.",
+      "B": "\"A essa altura\" intercalado; adequado.",
+      "C": "\"Ainda que impopulares\" qualifica as medidas; adequado.",
+      "D": "\"O que talvez tenha sido bom\" comenta a oração anterior; adequado."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-2": {
+    "regra": "Descrição = traços de um objeto, sem ações nem tese; observe a ordem dos dados (de fora para dentro).",
+    "certa": "O texto descreve o livro primeiro por fora (capa, cor, letras) e depois por dentro (páginas, colunas, notas): descritivo, de fora para dentro.",
+    "alternativas": {
+      "A": "Não há tese nem argumentos.",
+      "B": "Não há ordens nem tentativa de convencer.",
+      "C": "Não expõe informações sobre um tema; descreve aspecto físico.",
+      "E": "Não há ações em sequência temporal."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-3": {
+    "regra": "Estratégia persuasiva: destacar o valor informativo raro da obra, que valoriza quem a possui.",
+    "certa": "O texto ressalta informações completas \"não encontradas em nenhuma outra obra\": valoriza o possuidor por ter acesso a obra de raro valor informativo.",
+    "alternativas": {
+      "A": "A raridade citada serve ao conteúdo, não ao privilégio do proprietário em si.",
+      "B": "O texto não fala em preço.",
+      "D": "Não fala em poder econômico.",
+      "E": "Não atribui competência ao comprador."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-4": {
+    "regra": "Ao trocar adjetiva por adverbial causal, use conector e modo verbal corretos: \"uma vez que\" + indicativo.",
+    "certa": "\"Uma vez que se usavam palavras desconhecidas\" explicita a causa de poucos acompanharem o filme, com conector causal e indicativo.",
+    "alternativas": {
+      "B": "\"Como\" causal deve vir antes da principal.",
+      "C": "\"Em consequência de que\" é construção inadequada; seria \"porque\".",
+      "D": "\"Visto que\" pede indicativo: \"visto que estava\".",
+      "E": "\"Em virtude de\" pede infinitivo ou substantivo: \"em virtude de terem estudado\"."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-5": {
+    "regra": "O substantivo correlato deve indicar o agente da ação: invadir → invasor; deter → detentor; colonizar → colonizador.",
+    "certa": "\"Que invadiram\" → \"invasores\": substantivo de agente correto, mesmo sentido.",
+    "alternativas": {
+      "A": "\"Detento\" é preso; o correto seria \"detentor\".",
+      "B": "Quem escreve é \"autor\", não \"editor\".",
+      "C": "Quem pacificou é \"pacificador\", não \"pacifista\".",
+      "D": "\"Colonizáveis\" = que podem ser colonizados; seria \"colonizadores\"."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-6": {
+    "regra": "SE com verbo transitivo indireto ou intransitivo = sujeito indeterminado, verbo sempre no singular (precisa-se de, protestou-se).",
+    "certa": "\"Não se precisa de carros alugados\": VTI + se indeterminador, verbo no singular; forma adequada.",
+    "alternativas": {
+      "A": "\"Manteu-se\" não existe (manteve-se) e a negação foi perdida.",
+      "C": "Com \"os trabalhos\" (sujeito), o infinitivo vai ao plural: \"fazerem-se\".",
+      "D": "VTI com se indeterminador fica no singular: \"Protestou-se\".",
+      "E": "\"Requis\" não existe; o correto é \"Requereu-se\"."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-1": {
+    "regra": "Adjetiva explicativa vem entre vírgulas e vale para todos; restritiva, sem vírgulas, seleciona parte do grupo.",
+    "certa": "\"As janelas, que tinham vidros,\" está entre vírgulas: acrescenta informação sobre todas as janelas. É explicativa.",
+    "alternativas": {
+      "A": "Sem vírgulas: só os alunos que moram longe. Restritiva.",
+      "B": "Restringe aos homens que dirigiram o caminhão.",
+      "C": "Restringe ao mamão que estava maduro.",
+      "E": "Restringe o automóvel ao de vidro verde (a vírgula antes do verbo é erro)."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-2": {
+    "regra": "Não se inicia frase com pronome oblíquo átono; advérbio, \"que\" e conjunção subordinativa atraem próclise.",
+    "certa": "\"Os respeitar\" começa a frase com pronome átono, o que a norma não aceita; mantém-se \"Respeitá-los, acima de tudo, é...\".",
+    "alternativas": {
+      "A": "\"Sempre\" atrai o pronome: \"Sempre se falou\"; correto.",
+      "B": "\"Que\" atrai: \"que se trabalha\"; correto.",
+      "C": "\"Assim que\" (subordinativa) atrai: \"me deram\"; correto.",
+      "E": "\"Nunca\" atrai: \"Nunca os chamaram\"; correto."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-3": {
+    "regra": "\"Agradar\" (satisfazer) e \"obedecer\" são VTI: lhe; \"buscar\", \"deixar\", \"seguir\" são VTD: o.",
+    "certa": "No sentido de satisfazer, \"agradar a alguém\" é VTI: \"não lhe agradou\". \"Não o agradou\" troca LHE por O.",
+    "alternativas": {
+      "A": "\"Buscar alguém\": VTD, \"buscá-lo\"; correto.",
+      "B": "\"Deixar alguém cansado\": VTD, \"deixando-o\"; correto.",
+      "C": "\"Obedecer a alguém\": VTI, \"lhe obedeceram\"; correto.",
+      "E": "\"Seguir alguém\": VTD, \"o seguiram\"; correto."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-4": {
+    "regra": "\"Cujo\" vem entre possuidor e possuído, precedido da preposição exigida pelo verbo da oração (simpatizar COM → com cujo).",
+    "certa": "\"Simpatizar com o trabalho do ministro\" → \"com cujo trabalho o presidente simpatiza\": preposição certa e posse bem indicada.",
+    "alternativas": {
+      "B": "Sobra \"a seus quadros\"; correto: \"a cujos quadros o jornal fez alusão\".",
+      "C": "Troca o sentido (\"fé\" e \"força\" invertidas) e erra o gênero (\"Este é uma ideia\").",
+      "D": "\"Porque\" atrai o pronome: \"porque se descobriram\".",
+      "E": "\"Necessitar de\": \"de cujo auxílio vamos necessitar\", não \"com cujo\"."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-5": {
+    "regra": "Advérbios de foco (até, apenas, finalmente) mudam o sentido conforme a posição; adjunto de tempo como \"um dia\" não.",
+    "certa": "\"Um dia\" no início ou no fim indica o mesmo tempo indeterminado: \"Um dia devemos começar\" = \"Devemos começar um dia\".",
+    "alternativas": {
+      "A": "Não prometer vir ≠ prometer não vir.",
+      "B": "\"Até o técnico\" (inclusive ele) ≠ \"o técnico até admitiu\" (chegou a admitir).",
+      "C": "Falou finalmente (demorou a falar) ≠ a lei finalmente vai ser alterada.",
+      "D": "Só o chefe faltou ≠ o chefe só deixou de vir (fez o resto)."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-6": {
+    "regra": "Palavras como \"apenas\" carregam avaliação do enunciador (quantidade considerada pequena).",
+    "certa": "\"Apenas uma mulher para cada quatro homens\": \"apenas\" mostra que o enunciador julga essa proporção pequena.",
+    "alternativas": {
+      "A": "\"Estima-se que...\" tem sujeito oracional; não é sujeito indeterminado.",
+      "C": "O segundo período acrescenta informação (desigualdade econômica), não explicita o primeiro.",
+      "D": "O problema é mundial (\"quase todos os países\"), não só brasileiro.",
+      "E": "O dado vem de relatório da UNESCO; não há sinal de tendenciosidade."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-1": {
+    "regra": "Pergunta inicial com duas opções opostas (punir x aprimorar) orienta a leitura e anuncia a tese.",
+    "certa": "\"Fiscalizar para punir ou para aprimorar?\" opõe duas visões e prepara a ideia central: o SGI passou a apoiar a boa gestão.",
+    "alternativas": {
+      "A": "A resposta é dada no texto: a ferramenta serve para aprimorar.",
+      "B": "Não é indagação recorrente dos gestores; é recurso do autor.",
+      "D": "O texto privilegia claramente uma das formas (aprimorar).",
+      "E": "Não há controvérsia jurídica nem descrição técnica do sistema."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-2": {
+    "regra": "Regionalismo em nome institucional dá identidade cultural, sem tirar o caráter informativo do texto.",
+    "certa": "\"Arretado\", termo nordestino, dá identidade regional ao serviço; o texto continua objetivo e informativo.",
+    "alternativas": {
+      "A": "\"Arretado\" não caracteriza o torcedor como participante ativo; é marca regional.",
+      "B": "O texto mantém a objetividade institucional; não a sacrifica.",
+      "C": "O regionalismo produz, sim, efeito de expressividade e identificação.",
+      "E": "O texto é informativo, não predominantemente promocional."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-3": {
+    "regra": "Aglutinação = junção de partes de duas palavras com perda de segmentos (atacado + varejo = atacarejo).",
+    "certa": "\"Atacarejo\" junta \"ataca(do)\" e \"(va)rejo\", com perda de partes, formando palavra nova: aglutinação.",
+    "alternativas": {
+      "A": "Na justaposição as palavras ficam inteiras; aqui há perda.",
+      "B": "Derivação regressiva tira sufixo de verbo para formar substantivo.",
+      "D": "Não há mudança de classe gramatical.",
+      "E": "Não é abreviação de locução; é fusão de duas palavras."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-4": {
+    "regra": "\"Se lhe dessem...\" + futuro do pretérito = hipótese contrária à realidade; o \"Mas\" seguinte revela o que de fato aconteceu.",
+    "certa": "As hipóteses mostram o que Eurídice faria se tivesse oportunidades; o \"Mas o que lhe deram foram cuecas sujas\" revela, por contraste, o talento desperdiçado.",
+    "alternativas": {
+      "A": "Não são simples condições; são irreais e servem ao contraste com a realidade.",
+      "C": "O foco não é ampliar a caracterização, mas mostrar o desperdício.",
+      "D": "Não preparam mudança; a realidade continua a mesma.",
+      "E": "Não tornam concretas as capacidades; destacam que não se realizam."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-5": {
+    "regra": "Humor por contraste: linguagem de lançamento tecnológico aplicada a objeto comum (livro).",
+    "certa": "O texto anuncia como novidade revolucionária o L.I.V.R.O., com termos técnicos, e o objeto é o velho livro: o contraste gera humor.",
+    "alternativas": {
+      "A": "O efeito vem do contraste novidade x objeto antigo, não só de destacar vantagens.",
+      "B": "Não sustenta que o livro supera as tecnologias digitais.",
+      "C": "Não é divulgação científica; é paródia de anúncio tecnológico.",
+      "D": "Não compara formas de armazenamento; descreve só o livro."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-6": {
+    "regra": "Cada tentativa de identificação esbarra em \"há muitos\": a acumulação mostra que a identidade é coletiva, não individual.",
+    "certa": "Severino tenta se identificar (nome, mãe, pai), mas sempre \"há muitos\" iguais: reforça a dificuldade de distingui-lo e a identidade compartilhada.",
+    "alternativas": {
+      "A": "O foco não é reconstruir a origem familiar, mas mostrar que ela não o distingue.",
+      "B": "Não depende essencialmente da posição social dos familiares.",
+      "C": "É o contrário: a individualização fracassa.",
+      "E": "Não trata da evolução histórica dos costumes."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-2": {
+    "regra": "A banca exigiu infinitivo flexionado com sujeito próprio plural: \"leva as pessoas a pensarem\".",
+    "certa": "Para a banca, o sujeito do infinitivo é \"as pessoas\" (plural) e a forma deveria ser \"pensarem\".",
+    "alternativas": {
+      "A": "\"Grandes\" indica a dimensão dos crimes, não importância social.",
+      "B": "\"Reiterada\" (repetida) e \"impune\" (sem punição) dizem coisas diferentes.",
+      "D": "\"Esta\" retomaria mal o termo e pode gerar ambiguidade.",
+      "E": "\"Pensar\" tem duas orações como complemento, coordenadas por \"e\"."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-3": {
+    "regra": "Mesma família (mesmo radical) e mesma ordem de classes: adjetivo – advérbio – substantivo (honesto, honestamente, honestidade).",
+    "certa": "\"Correto\" (adjetivo), \"corretamente\" (advérbio) e \"correção\" (substantivo): mesmo radical e mesma sequência de classes.",
+    "alternativas": {
+      "A": "\"Legalmente\" vem de \"lei\", não de \"ler\": famílias diferentes.",
+      "C": "A última palavra é adjetivo (\"eleitoral\"), não substantivo; e \"elegível\" é de outro radical.",
+      "D": "A ordem é particípio/adjetivo, advérbio, adjetivo: falta o substantivo.",
+      "E": "Começa com substantivo (\"punibilidade\"), não com adjetivo."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-4": {
+    "regra": "Termo coesivo precisa de antecedente no texto; se não retoma nada anterior, não há coesão.",
+    "certa": "\"Lá\" não retoma nenhum lugar citado antes na frase: não mantém coesão com termo anterior.",
+    "alternativas": {
+      "A": "\"Em que\" retoma \"jogo imbecil\".",
+      "B": "\"O\" retoma \"um hospital\".",
+      "D": "\"Sua\" retoma \"a enfermidade\".",
+      "E": "\"Deles\" retoma \"remédios\"."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-5": {
+    "regra": "\"É que\" enfático é expletivo e pode sair sem prejuízo; atenção à repetição \"é que é\".",
+    "certa": "A banca apontou D: em \"Quando é que é o dia...\", o \"é que\" é puro realce, pois a frase já tem seu próprio verbo \"é\" (Quando é o dia...).",
+    "alternativas": {
+      "A": "A banca não considerou; \"é que\" aqui também pode sair (Quanto custam...).",
+      "B": "A banca não considerou; \"Onde você mora?\" sem o realce.",
+      "C": "A banca não considerou; \"Como você se chama?\" sem o realce.",
+      "E": "A banca não considerou; \"Quando ela chega?\" sem o realce."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-6": {
+    "regra": "Antônimos = palavras de sentidos opostos na mesma frase (comum x extraordinário).",
+    "certa": "\"Comum\" e \"extraordinário\" têm sentidos opostos: antônimos.",
+    "alternativas": {
+      "A": "Repete \"grandes\"; não há opostos.",
+      "B": "\"Cabeça\" e \"coração\" não são antônimos.",
+      "C": "\"Descansar\" e \"andar\" são alternativas, não antônimos.",
+      "E": "\"Fé\" e \"esperança\" se somam."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-7": {
+    "regra": "Direto → indireto: amanhã → no dia seguinte; daqui → de lá; futuro (estarei) → futuro do pretérito (estaria); minha → sua.",
+    "certa": "\"Ele disse que no dia seguinte estaria saindo de lá com sua irmã\": todos os ajustes de tempo, lugar e pessoa foram feitos.",
+    "alternativas": {
+      "A": "Mantém \"amanhã\" e o futuro \"estará\".",
+      "B": "Mantém \"amanhã\".",
+      "C": "Mantém \"amanhã\" e usa \"estava\" (pretérito imperfeito).",
+      "E": "Repete \"ele\" e usa \"dele\" desnecessariamente; a banca preferiu a forma enxuta."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-8": {
+    "regra": "Narrativo = ações sucessivas no tempo (dobrei, dirigi-me, sentei-me); descritivo = características; dissertativo = juízo geral.",
+    "certa": "E encadeia ações em sequência (estava com fome, dobrei, dirigi-me, sentei-me): modo narrativo.",
+    "alternativas": {
+      "A": "Descreve a iluminação e comenta.",
+      "B": "Descreve a cena dos clientes (verbos de estado/duração).",
+      "C": "Descreve o restaurante.",
+      "D": "Faz afirmação geral (dissertativo)."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-9": {
+    "regra": "Linguagem lógica = sentido literal; personificação, trocadilho e metáfora são conotativos.",
+    "certa": "Lavar roupa no tanque e andar de bicicleta para ficar em forma: tudo em sentido literal.",
+    "alternativas": {
+      "A": "\"Dinheiro fala\": personificação.",
+      "B": "Definição humorística e hiperbólica de \"êxtase\".",
+      "C": "Trocadilho com \"bomba\".",
+      "D": "\"Embrulhe em chocolate\" é metáfora (suavize)."
+    }
+  },
+  "fgv-tcepi-2025-auditor-ti-infraestrutura-10": {
+    "regra": "Testemunho de autoridade = apoiar a tese na palavra de alguém tido como confiável (\"Já dizia meu pai\").",
+    "certa": "\"Já dizia meu pai que...\" apoia a ideia na palavra de uma figura de autoridade para o enunciador.",
+    "alternativas": {
+      "A": "Frase humorística, sem argumento de autoridade.",
+      "B": "Simplificação: uma única causa resolveria tudo.",
+      "C": "Apelo à maioria (\"faz a maioria\"), não autoridade.",
+      "E": "Raciocínio indutivo a partir de casos."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-1": {
+    "regra": "Título de obra no plural pode concordar com a ideia de obra (singular); coletivo singular pede verbo no singular.",
+    "certa": "A banca considerou mais adequado concordar com a obra (um livro): \"Os Lusíadas foi escrito\".",
+    "alternativas": {
+      "B": "Com coletivo \"enxame\", o singular \"atacou\" é preferível.",
+      "C": "\"Areia\" é substantivo de matéria; \"poucas areias\" é inadequado.",
+      "D": "Fernando de Noronha é ilha (feminino); \"linda e organizada\" é a forma adequada.",
+      "E": "Em \"palavra-chave\" só o primeiro elemento vai ao plural: \"palavras-chave\"."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-2": {
+    "regra": "Fração: verbo concorda com o numerador (um terço esteve); horas: 5h20; \"cerca de\" com número redondo; \"ambos\" = os dois já citados.",
+    "certa": "\"Um terço dos congressistas esteve presente\": o verbo concorda com o numerador \"um\". Tudo correto.",
+    "alternativas": {
+      "A": "\"Um milhão\" é singular: \"Chegou um milhão de garrafas\".",
+      "B": "Grafia correta das horas: \"5h20\", não \"5:20hs\".",
+      "C": "\"Cerca de\" não combina com número exato (356).",
+      "E": "\"Ambos\" exige dois elementos conhecidos; \"uns presentes\" é indeterminado."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-3": {
+    "regra": "Ordem direta = sujeito + verbo + complementos/adjuntos, sem antecipação de termos.",
+    "certa": "\"Um autor (sujeito) aparece (verbo) com mais vantagem nas páginas de outro livro\": sequência direta.",
+    "alternativas": {
+      "A": "É só um sintagma nominal com relativa, sem oração principal na ordem canônica.",
+      "C": "\"A mim orgulham as que\": complemento antes do verbo e sujeito posposto.",
+      "D": "A banca considerou inversão: o sujeito é \"o que devemos pôr\", e o predicativo vem antes.",
+      "E": "A oração subordinada vem antes da principal."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-4": {
+    "regra": "\"O/a\" = aquele/aquela (o de verde); este = último citado, aquele = primeiro, concordando em gênero; esse/isto para o que já foi dito/vem.",
+    "certa": "\"O de verde\" e \"a de azul\" = aquele de verde, aquela de azul: demonstrativos \"o/a\" bem empregados.",
+    "alternativas": {
+      "A": "\"Este\" retoma o último (Maria Clara), deveria ser \"esta\"; e \"aquele\" é Heitor.",
+      "B": "\"Tais casos\" não tem antecedente plural.",
+      "C": "Para anunciar o que vem, usa-se \"este\": \"O caso é este\".",
+      "E": "O primeiro citado (qualidades) pede \"aquelas\", não \"essas\"."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-5": {
+    "regra": "A preposição exigida pelo verbo vai antes do relativo: dia em que, a que se referia, de que se lembrava, de que tratou.",
+    "certa": "\"Esquecer-se de algo\": \"Ela esqueceu-se de tudo\" usa a preposição exigida pelo verbo pronominal.",
+    "alternativas": {
+      "A": "Faltou a preposição: \"no dia em que\".",
+      "B": "\"Referir-se a\": \"a igreja a que o guia se referia\".",
+      "C": "Com \"de\", o verbo é pronominal: \"de que se lembrava\".",
+      "E": "\"Tratar de\": \"os temas de que tratou\"."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-6": {
+    "regra": "Redundância a evitar = dizer duas vezes a mesma coisa; após \"não havia alternativa\", apresentar alternativas é repetir/contradizer.",
+    "certa": "A banca considerou redundante anunciar que não havia alternativa e, em seguida, explicitar a alternativa (pagar ou ir embora).",
+    "alternativas": {
+      "A": "\"Verdadeiro\" intensifica \"absurdo\"; recurso expressivo aceito.",
+      "C": "\"Muito mais tempo\" não repete ideia.",
+      "D": "\"Absolutamente\" intensifica; não é redundância viciosa.",
+      "E": "\"Pura verdade\" é intensificação expressiva."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-7": {
+    "regra": "O novo conectivo deve manter a relação original (consequência → causa invertida) e não acumular conectivos de mesmo valor.",
+    "certa": "\"De maneira que pedi\" (consequência) vira \"Como não compreendi..., pedi\" (causa): mesma relação lógica, bem construída.",
+    "alternativas": {
+      "A": "\"Apesar de\" + \"no entanto\" acumula dois conectivos concessivos/adversativos.",
+      "B": "\"Já que\" (causa) não serve: a relação original é de oposição.",
+      "C": "\"A despeito de\" (concessão) contraria a relação de causa original.",
+      "D": "\"Conforme\" indica conformidade, não causa."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-8": {
+    "regra": "SE com VTI (aludir a, pensar em, necessitar de, persistir em) = sujeito indeterminado: verbo no singular. \"Haver\" existencial é impessoal.",
+    "certa": "\"Necessitar de\" é VTI; com \"se\" indeterminador o verbo fica no singular: \"Necessita-se de informações\".",
+    "alternativas": {
+      "A": "VTI com \"se\": \"Aludiu-se a novos acordos\".",
+      "B": "\"Haver\" existencial é impessoal: \"que ainda havia\".",
+      "C": "VTI com \"se\": \"Tem-se pensado\".",
+      "E": "VTI com \"se\": \"Persistiu-se em erros\"."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-9": {
+    "regra": "Reduzida = infinitivo com sujeito (concordando); nominalização = substantivo + adjetivo concordando (necessária a presença).",
+    "certa": "\"O presidente estar presente\" (reduzida) e \"Fazia-se necessária a presença do presidente\" (nominalização com concordância certa).",
+    "alternativas": {
+      "A": "\"É necessário a preparação\": com artigo, o adjetivo concorda: \"necessária\".",
+      "C": "Infinitivo com sujeito plural: \"todos colaborarem\".",
+      "D": "A terceira forma é voz passiva, não nominalização.",
+      "E": "A reduzida \"esperam a voltar a ganhar a seleção\" é agramatical."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-10": {
+    "regra": "Adjunto intercalado não pode separar o substantivo da oração adjetiva que o restringe.",
+    "certa": "\"O manjar, lenta e delicadamente, que lhe fora servido\" separa \"manjar\" de sua oração adjetiva restritiva; posição inadequada.",
+    "alternativas": {
+      "A": "No início da frase, entre vírgula: adequado.",
+      "B": "Entre sujeito e verbo, isolado por vírgulas: adequado.",
+      "C": "Logo após o verbo, isolado: adequado.",
+      "E": "No fim da frase: adequado."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-11": {
+    "regra": "Hiperônimo = termo geral que retoma o específico (câncer → doença).",
+    "certa": "No primeiro período, \"câncer\" é retomado por \"doença\", termo mais geral: substituição por hiperônimo.",
+    "alternativas": {
+      "A": "O texto fala em progresso no controle; não há derrota da ciência.",
+      "B": "Os argumentos se apoiam em dados numéricos (fatos).",
+      "D": "O texto questiona as estatísticas (amostra pouco representativa).",
+      "E": "O segundo período acrescenta informação nova (doenças do coração)."
+    }
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-12": {
+    "regra": "Não se separa por vírgula termo de seu complemento/adjetivo (coisa interessante, suportar melhor), nem o \"que\" comparativo.",
+    "certa": "B tem dois períodos curtos, cada um terminado em ponto, sem vírgulas indevidas.",
+    "alternativas": {
+      "A": "Vírgula indevida antes de \"que\" comparativo (\"pior que\").",
+      "C": "A banca considerou indevidas as vírgulas que fragmentam o período.",
+      "D": "Vírgulas separam \"coisa\" de seu adjetivo \"interessante\".",
+      "E": "Vírgulas isolam indevidamente \"melhor\", que modifica \"suportar\"."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-13": {
+    "regra": "-logia como \"estudo\" é o mais comum (biologia); como \"palavra/linguagem\" aparece em termos ligados ao discurso (filologia).",
+    "certa": "A banca indicou o par filologia / bibliologia como exemplos em que o radical se liga a palavra, linguagem, texto.",
+    "alternativas": {
+      "A": "Sociologia e cronologia: estudo/tratado.",
+      "B": "Antropologia e metrologia: estudo.",
+      "C": "Ecologia e zoologia: estudo.",
+      "E": "Biologia e museologia: estudo."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcesp-2023-agente-fiscalizacao-ti-14": {
+    "regra": "Função referencial = informa sobre a realidade, em 3ª pessoa e tom objetivo; emotiva = 1ª pessoa/sentimento; conativa = apelo ao leitor.",
+    "certa": "\"A pobreza resulta do aumento dos desejos...\" é afirmação objetiva sobre a realidade, centrada no referente.",
+    "alternativas": {
+      "B": "\"Me dá pena\": expressa sentimento, função emotiva.",
+      "C": "Pergunta que interpela o leitor: conativa.",
+      "D": "Define \"felicidade\": predomina a função metalinguística.",
+      "E": "Imperativo \"Faça\", \"mantenha-se\": conativa."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-1": {
+    "regra": "Ambiguidade anafórica: pronome que pode retomar dois antecedentes do mesmo gênero e número.",
+    "certa": "\"Consegui-lo\" só pode retomar \"o que se quer\": antecedente único, sem ambiguidade.",
+    "alternativas": {
+      "A": "\"Lo\" pode retomar \"amor\" ou \"fogo\".",
+      "B": "\"Lo\" pode retomar \"dinheiro\" ou \"amigo\".",
+      "C": "\"Dela\" pode retomar \"emoção\" ou \"paixão\".",
+      "D": "\"La\" pode retomar \"amizade\" ou \"saúde\"."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-2": {
+    "regra": "Verbo de \"ver\" precisa combinar com o contexto: \"observar\" implica atenção, incompatível com \"desatentas\".",
+    "certa": "Observar é olhar com atenção; \"observam desatentas\" é contraditório. Caberia \"olham\" ou \"passam os olhos\".",
+    "alternativas": {
+      "A": "\"Mirar\" o alvo: adequado.",
+      "B": "\"Vislumbrar\" = ver de modo vago, entre folhas: adequado.",
+      "D": "\"Contemplar\" pinturas: adequado.",
+      "E": "\"Distinguir\" cores: adequado."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-3": {
+    "regra": "Metonímia: parte pelo todo (mão = pessoa que ajuda). O provérbio ensina a contar consigo mesmo.",
+    "certa": "\"Mão disposta a te ajudar\" representa uma pessoa que ajuda: a parte (mão) pelo todo (pessoa).",
+    "alternativas": {
+      "A": "A primeira oração é condição, não causa.",
+      "B": "Diz o contrário: conte consigo mesmo.",
+      "C": "O tema é autossuficiência, não trabalho.",
+      "D": "Procurar e encontrar não são simultâneos; há condição e consequência."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-4": {
+    "regra": "Deslocar termos é válido só se as relações (condição, restrição, sujeito/predicado) se mantiverem.",
+    "certa": "Em A só se pospuseram os sujeitos (\"a chama\", \"as almas\"); condição e consequência continuam as mesmas.",
+    "alternativas": {
+      "B": "\"Só\" passou a restringir outra coisa; o sentido muda.",
+      "C": "Perdeu-se a ideia de que \"é melhor dar\".",
+      "D": "O complemento muda de lugar e o sentido fica sem lógica.",
+      "E": "Inverte sujeito e predicado: causa e efeito trocados."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-5": {
+    "regra": "Coerência: sem contradição interna. \"Devagar, mas nunca para trás\" é compatível.",
+    "certa": "Caminhar devagar e nunca para trás são ideias compatíveis: não há contradição.",
+    "alternativas": {
+      "A": "Emergência não pode exigir 24 horas de antecedência.",
+      "B": "Matar por um prêmio da paz é contraditório.",
+      "D": "Chegar com atraso não é pontualidade.",
+      "E": "Não saber o que quer e garantir que fará é contraditório."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-6": {
+    "regra": "Detalhes do cenário (mesinhas de madeira, garrafa com vela como abajur, local modesto) indicam ambiente popular.",
+    "certa": "\"Local modesto\", \"mesinhas de madeira\", garrafa com cera de vela como abajur: detalhes de pizzaria popular.",
+    "alternativas": {
+      "A": "A localização é precisa (esquina da av. Copacabana com rua República do Peru).",
+      "B": "Não há sugestão de traços psicológicos; só aparência.",
+      "C": "Moto, jeans e local modesto não indicam alto poder econômico.",
+      "E": "A ação flui normalmente, sem lentidão exagerada."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-7": {
+    "regra": "Veja se cada termo da antítese é literal ou figurado: \"saiu de casa\" (literal) x \"entrar numa relação\" (figurado).",
+    "certa": "\"Saiu de casa\" é deslocamento físico (literal); \"entrar numa nova relação\" é figurado: ordem lógico → figurado.",
+    "alternativas": {
+      "A": "\"Cheio de si\" e \"vazio\" são ambos figurados.",
+      "B": "\"Certo\" e \"errado\" estão ambos em sentido literal.",
+      "C": "\"Fácil\" e \"difícil\" ambos literais.",
+      "D": "\"Contra\" e \"a favor\" ambos no mesmo sentido."
+    }
+  },
+  "fgv-tcees-2023-auditor-ti-8": {
+    "regra": "Conectivos condicionais: se, caso, desde que, uma vez que + subjuntivo. \"Só quando\" indica tempo.",
+    "certa": "\"Só quando você bebe demais\" indica tempo (circunstância), não há conectivo condicional na frase.",
+    "alternativas": {
+      "A": "\"Uma vez que\" + subjuntivo (aprendam) = condição.",
+      "B": "\"Se ele não tivesse nascido\" = condição.",
+      "D": "\"Caso\" = condição.",
+      "E": "\"Desde que\" + subjuntivo = condição."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-1": {
+    "regra": "Marcador conversacional (\"então\" de realce) é típico da fala; gíria e expressões populares são informais.",
+    "certa": "\"No serviço público, então, é um dos cargos...\": \"então\" funciona como marcador da fala, reforçando o que se diz.",
+    "alternativas": {
+      "A": "\"A gente\" é registro informal, usado também na escrita.",
+      "B": "\"De orelha em pé\" é expressão informal/popular.",
+      "C": "\"Badalada\" é gíria, informalidade.",
+      "D": "\"Altos salários\" é expressão neutra."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-2": {
+    "regra": "Texto injuntivo = instrui ou convida a agir, com verbo no imperativo.",
+    "certa": "\"Descubra o que faz um auditor...\" usa imperativo para levar o leitor a agir.",
+    "alternativas": {
+      "A": "Constatação, sem ordem.",
+      "B": "Informação sobre a profissão.",
+      "C": "Afirmação avaliativa.",
+      "D": "Perguntas para despertar interesse, sem ordem direta."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-3": {
+    "regra": "Enumeração = sequência de termos coordenados de mesma função (bancos, seguradoras, fundos...).",
+    "certa": "\"Bancos, seguradoras, fundos de investimento e demais instituições financeiras\": lista de termos, enumeração.",
+    "alternativas": {
+      "A": "A banca não viu paralelismo marcante: só dois infinitivos curtos.",
+      "C": "Não há repetição desnecessária (pleonasmo).",
+      "D": "\"Por lei\" não é citação de texto alheio.",
+      "E": "A introdução não faz referência histórica."
+    },
+    "confianca": "media"
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-4": {
+    "regra": "Forma nominal = substantivos derivados (analisar → análise; garantir → garantia), mantendo paralelismo.",
+    "certa": "\"Para a análise e garantia do cumprimento\" troca os dois infinitivos por substantivos, de modo paralelo.",
+    "alternativas": {
+      "B": "Usa oração desenvolvida, não forma nominal.",
+      "C": "Mistura substantivo e infinitivo: quebra o paralelismo.",
+      "D": "Mistura infinitivo e substantivo.",
+      "E": "Usa orações desenvolvidas com \"se\"."
+    }
+  },
+  "fgv-cgesc-2023-auditor-computacao-manha-5": {
+    "regra": "Questão pede a INCORRETA. Citar a norma dá autoridade/precisão à definição; não serve para provar que a auditoria existe.",
+    "certa": "A referência à NBR ISO 14.010 fundamenta e dá precisão técnica à definição; não tem a função de garantir a existência desse tipo de auditoria.",
+    "alternativas": {
+      "A": "Correta: a definição parte do termo geral \"ferramenta\".",
+      "B": "Correta: \"de gestão ambiental\" especifica o termo geral.",
+      "C": "Correta: dentro dela vem a definição da norma, mais específica.",
+      "E": "Correta: depois vem a explicitação (quem faz, como, para quê)."
+    }
+  }
+}

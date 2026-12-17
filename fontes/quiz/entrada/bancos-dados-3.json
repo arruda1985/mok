@@ -1,0 +1,873 @@
+[
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-26",
+  "topico": "sql",
+  "regra": "Collation: CI/CS = sem/com distinção de maiúsculas; AI/AS = sem/com distinção de acentos.",
+  "certa": "CI_AI ignora caixa e acento: São/Sao Paulo, Rio e os dois Manaus = 5. CI_AS distingue acento: perde Sao Paulo = 4. CS_AI distingue caixa: perde os dois Manaus = 3.",
+  "erradas": {
+   "A": "A ordem está invertida: o primeiro, mais tolerante, traz 5.",
+   "B": "CI_AI traz 5, pois ignora caixa e acentos.",
+   "C": "CI_AS distingue acento e perde 'Sao Paulo': 4, não 5.",
+   "D": "CI_AS traz 4 e CS_AI traz 3, não o contrário."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-27",
+  "topico": "administracao-sgbd",
+  "regra": "pg_dump: roda remotamente, faz backup de UM banco e não inclui roles/tablespaces (use pg_dumpall).",
+  "certa": "Só III: roles e tablespaces são objetos do cluster, fora do pg_dump; para eles usa-se pg_dumpall --globals-only.",
+  "erradas": {
+   "A": "II é falsa: dá para restaurar num banco já existente (no formato texto, ele deve existir).",
+   "C": "I é falsa: pg_dump é cliente e pode rodar de outra máquina.",
+   "D": "I é falsa.",
+   "E": "II é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-28",
+  "topico": "administracao-sgbd",
+  "regra": "Carga InnoDB: unique_checks=0 desliga a verificação; dados na ordem da PK carregam mais rápido; util.importTable acelera.",
+  "certa": "II e III corretas: InnoDB usa índice clusterizado pela PK, então dados ordenados pela PK carregam mais rápido; o MySQL Shell tem util.importTable() para importação paralela.",
+  "erradas": {
+   "A": "Incompleta: III também é correta.",
+   "B": "Incompleta: II também é correta.",
+   "C": "I é falsa: para suspender a verificação usa-se unique_checks=0, não 1.",
+   "D": "I é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-suporte-ti-32",
+  "topico": "sql",
+  "regra": "PL/SQL: declarar CURSOR nome IS SELECT ...; ler com FETCH nome INTO variáveis.",
+  "certa": "Na seção DECLARE vai CURSOR teste IS SELECT CPF, nome FROM pessoa; no laço, FETCH teste INTO v_CPF, v_nome antes do teste %NOTFOUND.",
+  "erradas": {
+   "B": "DECLARE ... AS e READ não são sintaxe de cursor PL/SQL.",
+   "C": "SET CURSOR e RETRIEVE não existem em PL/SQL.",
+   "D": "INPUT e NEXT ... INTO não existem em PL/SQL.",
+   "E": "WITH define CTE e GET não lê cursor."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-64",
+  "topico": "sql",
+  "regra": "Trigger Oracle: :NEW e :OLD; tabelas inserted/deleted são do SQL Server.",
+  "certa": "No Oracle, os pseudorregistros NEW e OLD dão acesso aos valores novos e antigos da linha processada.",
+  "erradas": {
+   "A": "AFTER e BEFORE definem o momento do disparo, não acesso a valores.",
+   "B": "inserted e deleted são tabelas do SQL Server; 'updated' não existe.",
+   "D": "PRE e POST não são variáveis de trigger Oracle.",
+   "E": "ROW e COLUMN não dão acesso aos valores."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-65",
+  "topico": "sgbd-sql-nosql",
+  "regra": "FT_SEARCH é função nativa de busca full-text do H2.",
+  "certa": "FT_SEARCH('texto', limit, offset) é função nativa do mecanismo full-text do H2; Oracle e PostgreSQL usam outras sintaxes.",
+  "erradas": {
+   "A": "PostgreSQL usa to_tsvector/to_tsquery, não FT_SEARCH.",
+   "C": "Oracle usa CONTAINS (Oracle Text) e PostgreSQL usa tsquery.",
+   "D": "Oracle usa CONTAINS, não FT_SEARCH.",
+   "E": "PostgreSQL não tem FT_SEARCH nativo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-66",
+  "topico": "inteligencia-negocio",
+  "regra": "ETL = Extract, Transform, Load (extração, transformação e carga).",
+  "certa": "ETL é o processo de extrair dados das fontes, transformá-los e carregá-los no repositório analítico.",
+  "erradas": {
+   "A": "Transações online em produção são OLTP.",
+   "B": "Explorar dados e relacionamentos é mineração/visualização.",
+   "C": "Índices full-text não têm relação com ETL.",
+   "E": "Manobras sobre cubos são operações OLAP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-67",
+  "topico": "sql",
+  "regra": "PL/SQL cursor implícito: SQL%FOUND, SQL%NOTFOUND, SQL%ROWCOUNT após o DML.",
+  "certa": "Após UPDATE, SQL%NOTFOUND indica que nada foi alterado, SQL%FOUND que algo foi, e SQL%ROWCOUNT dá quantas linhas.",
+  "erradas": {
+   "A": ".EMPTY, .OK e .RECORD_COUNT não existem.",
+   "B": "Falta o prefixo SQL%; .COUNT é método de coleção.",
+   "C": "Atributos usam %, não sublinhado.",
+   "E": "A sintaxe usa SQL% e não SQL:; EMPTY e OK não existem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-68",
+  "topico": "administracao-sgbd",
+  "regra": "Assinale a EXCEÇÃO. SHUTDOWN Oracle: NORMAL, TRANSACTIONAL, IMMEDIATE, ABORT. DISMOUNT não existe.",
+  "certa": "DISMOUNT não é opção do SHUTDOWN; existe como ALTER DATABASE DISMOUNT, outro comando.",
+  "erradas": {
+   "A": "ABORT é válida: derruba a instância imediatamente.",
+   "C": "IMMEDIATE é válida: faz rollback e desconecta.",
+   "D": "NORMAL é válida: espera os usuários saírem.",
+   "E": "TRANSACTIONAL é válida: espera as transações terminarem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-69",
+  "topico": "sql",
+  "regra": "Subconsulta correlacionada com a própria tabela sempre acha a própria linha: EXISTS verdadeiro, NOT EXISTS falso.",
+  "certa": "No comando 1, a linha casa consigo mesma e é deletada (II). No comando 2, o NOT EXISTS é falso e nada é deletado (III).",
+  "erradas": {
+   "A": "I é falsa: o comando 1 deleta a linha.",
+   "B": "I e IV são falsas; os efeitos estão trocados.",
+   "D": "IV é falsa: o comando 2 não deleta nada.",
+   "E": "Os comandos são válidos e não geram erro."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-70",
+  "topico": "sql",
+  "regra": "PostgreSQL TRUNCATE: não dispara triggers de DELETE, exige privilégio TRUNCATE, aceita RESTART IDENTITY e várias tabelas.",
+  "certa": "As quatro afirmações são verdadeiras: TRUNCATE não aciona ON DELETE, exige privilégio próprio, reinicia sequências com RESTART IDENTITY e aceita várias tabelas no mesmo comando.",
+  "erradas": {
+   "A": "Todas as quatro características são verdadeiras.",
+   "B": "Todas as quatro características são verdadeiras.",
+   "C": "Todas as quatro características são verdadeiras.",
+   "D": "Também é verdadeira a quarta: TRUNCATE a, b, c funciona."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-49",
+  "topico": "modelagem-dados",
+  "regra": "FK + UNIQUE em Y.A: cada valor de Y aponta para um X distinto, logo |Y| ≤ |X|.",
+  "certa": "Y.A é único e precisa existir em X.A; cada linha de Y corresponde a uma linha diferente de X. Y nunca tem mais linhas que X.",
+  "erradas": {
+   "A": "X tem chave primária; não admite linhas duplicadas.",
+   "B": "X pode ter linhas sem correspondente em Y, logo pode ter mais.",
+   "C": "Y.A é UNIQUE e é a única coluna; não há duplicatas.",
+   "E": "Podem ter o mesmo número, se toda linha de X tiver par em Y."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-50",
+  "topico": "sql",
+  "regra": "FK garante que todo valor do filho existe no pai: 'filho sem pai' é sempre vazio.",
+  "certa": "Toda linha de Y tem A existente em X por causa da FK; a busca por linhas de Y sem correspondente em X sempre dá vazio.",
+  "erradas": {
+   "A": "X pode ter linhas sem correspondente em Y.",
+   "B": "Se X e Y tiverem uma linha com o mesmo valor, o NOT EXISTS é verdadeiro e retorna linha.",
+   "C": "B aceita nulos; pode retornar linhas.",
+   "E": "Se X tiver só a linha correspondente, não há X.A diferente e a linha de Y retorna."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-51",
+  "topico": "sql",
+  "regra": "ON DELETE CASCADE apaga os filhos junto; DELETE que não acha linha não gera erro.",
+  "certa": "I: apagar em X cascateia para Y. II: apaga o filho e depois o pai, sem violar FK. III: apaga X (cascateia Y) e o DELETE em Y só afeta zero linhas, sem erro.",
+  "erradas": {
+   "B": "II e III também funcionam sem erro.",
+   "C": "I e III também funcionam; o cascade remove Y.",
+   "D": "I e II também funcionam.",
+   "E": "II também funciona: apagar o filho antes do pai é sempre permitido."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-52",
+  "topico": "administracao-sgbd",
+  "regra": "Oracle: NEXTVAL incrementa uma vez por linha retornada; DUAL tem uma linha, e o produto de DUALs também.",
+  "certa": "dual × dual × dual continua com uma linha, então NEXTVAL é chamado uma vez e retorna 1. CURRVAL na mesma sessão devolve 1.",
+  "erradas": {
+   "A": "Sequence começa em 1 por padrão, não em 0.",
+   "C": "Só há uma linha no produto; NEXTVAL incrementou uma vez.",
+   "D": "Três DUALs não geram três linhas; o produto de 1×1×1 é 1.",
+   "E": "Após NEXTVAL na sessão, CURRVAL tem valor definido."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-53",
+  "topico": "sql",
+  "regra": "PostgreSQL SERIAL = inteiro autoincrementado por sequence.",
+  "certa": "SERIAL cria uma sequence associada e define o default da coluna como nextval, gerando inteiros crescentes.",
+  "erradas": {
+   "A": "SERIAL não calcula hash da linha.",
+   "B": "Código aleatório seria UUID, não SERIAL.",
+   "D": "Timestamp de inserção exige DEFAULT now().",
+   "E": "Timestamp de atualização exige trigger."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-54",
+  "topico": "inteligencia-negocio",
+  "regra": "Operações OLAP: drill-down, roll-up, slice/dice, pivot. ETL não é análise OLAP.",
+  "certa": "Drill-down, pivot, roll-up e slice são operações de análise sobre cubos OLAP.",
+  "erradas": {
+   "A": "ETL é processo de carga, não análise OLAP.",
+   "B": "ETL é processo de carga, não análise OLAP.",
+   "C": "ETL é processo de carga, não análise OLAP.",
+   "E": "ETL é processo de carga, não análise OLAP."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-55",
+  "topico": "sql",
+  "regra": "Sintaxe: CASE expr WHEN valor THEN resultado ... ELSE resultado END.",
+  "certa": "A usa a forma simples correta: CASE genero WHEN 'M' THEN 'Masculino' ELSE 'Feminino' END AS alias.",
+  "erradas": {
+   "B": "'EQUAL TO' e 'OTHERWISE' não existem no CASE.",
+   "C": "Falta o CASE no início e END no fim; 'case' foi posto no lugar errado.",
+   "D": "'FOR ... CASE' é sintaxe inexistente e falta END.",
+   "E": "Falta THEN e 'OTHERWISE' não existe."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-62",
+  "topico": "administracao-sgbd",
+  "regra": "SQL Server: full (banco todo), diferencial (extensões alteradas desde o full), log (registros de log). Não há 'incremental'.",
+  "certa": "Só III: o backup completo representa o banco inteiro no momento em que termina.",
+  "erradas": {
+   "A": "I é falsa: o SQL Server não tem backup 'incremental de transações'.",
+   "B": "II é falsa: descreve o diferencial, não o backup de log.",
+   "D": "I e II são falsas.",
+   "E": "II é falsa: confunde backup de log com diferencial."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-18",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Relacional: esquema rígido, tabelas vinculadas por chaves, uso típico transacional.",
+  "certa": "O banco relacional exige esquema e relacionamento entre tabelas, gerenciando dados estruturados (e alguns semiestruturados), tipicamente em sistemas transacionais.",
+  "erradas": {
+   "A": "Vetores agrupados por similaridade descrevem banco vetorial.",
+   "B": "Dispensar vínculos e focar escala horizontal descreve NoSQL.",
+   "D": "Pontos de dados como vetores de dimensão fixa é banco vetorial.",
+   "E": "JSON sem esquema descreve banco de documentos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-69",
+  "topico": "sgbd-sql-nosql",
+  "regra": "ACID: durabilidade = o que foi confirmado não se perde, mesmo com falhas.",
+  "certa": "Durabilidade garante que, após o commit, as alterações permanecem no banco mesmo diante de falhas.",
+  "erradas": {
+   "A": "Log é mecanismo de implementação, não propriedade ACID.",
+   "B": "Isolamento impede interferência entre transações concorrentes.",
+   "C": "Consistência leva o banco de um estado válido a outro.",
+   "E": "Atomicidade é tudo ou nada; não trata de persistência após o commit."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-70",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Documento → MongoDB; grafo → Neo4j; chave-valor → Redis/DynamoDB; colunar → Cassandra.",
+  "certa": "MongoDB armazena documentos BSON/JSON e é o representante clássico do modelo orientado a documentos.",
+  "erradas": {
+   "A": "Neo4j é banco de grafos.",
+   "B": "Cassandra é de família de colunas.",
+   "C": "Redis é chave-valor em memória.",
+   "D": "DynamoDB é principalmente chave-valor; não é o mais indicado para documentos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-75",
+  "topico": "inteligencia-negocio",
+  "regra": "ETL integra múltiplas fontes, aplica regras de negócio e carrega no DW, nessa ordem.",
+  "certa": "O ETL extrai dados de várias fontes, aplica transformações e regras de negócio e os carrega num repositório central como o DW.",
+  "erradas": {
+   "A": "No ETL a carga é a última etapa.",
+   "B": "Transformar não é só converter para JSON e é essencial para qualidade.",
+   "C": "Extração lê das fontes; limpeza é na transformação.",
+   "E": "ETL não é backup em fita; tem fim analítico."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-78",
+  "topico": "sql",
+  "regra": "DML = INSERT, UPDATE, DELETE (e SELECT); DDL = CREATE/ALTER; DCL = GRANT/REVOKE.",
+  "certa": "Comando 2 (INSERT), 6 (UPDATE) e 7 (DELETE) manipulam dados: são DML.",
+  "erradas": {
+   "A": "1, 3 e 4 são CREATE: DDL.",
+   "C": "8 e 10 são GRANT/REVOKE: DCL.",
+   "D": "3, 5 e 9 são CREATE e ALTER: DDL.",
+   "E": "1 é DDL e 10 é DCL."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-80",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Grafo brilha em travessias e caminhos entre entidades muito relacionadas.",
+  "certa": "Bancos de grafos percorrem relacionamentos diretamente (nós e arestas), executando consultas de caminho profundas com eficiência.",
+  "erradas": {
+   "A": "ACID completo em escrita distribuída não é vantagem intrínseca do grafo.",
+   "B": "Inserção em massa sem relacionamentos não exige grafo.",
+   "C": "Estatísticas em nós sem conexão não usam o forte do grafo.",
+   "D": "Grafos não convertem automaticamente para esquema relacional."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-69",
+  "topico": "sql",
+  "regra": "SAVEPOINT é controle de transação (TCL); DROP apaga a estrutura; TRUNCATE limpa e mantém a estrutura.",
+  "certa": "1ª V: DELETE apaga registros. 2ª V: REVOKE é DCL, UPDATE é DML e TRUNCATE é DDL. 3ª F: SAVEPOINT é TCL. 4ª F: DROP remove a tabela inteira; limpar mantendo a estrutura é TRUNCATE.",
+  "erradas": {
+   "B": "A 1ª é verdadeira; a 3ª e a 4ª são falsas.",
+   "C": "A 2ª é verdadeira e a 4ª é falsa.",
+   "D": "A 1ª e a 2ª são verdadeiras e a 3ª é falsa.",
+   "E": "A 4ª é falsa: DROP elimina a estrutura."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-70",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Muitas relações complexas, sobretudo muitos-para-muitos = banco de grafos.",
+  "certa": "Bancos de grafos modelam relações como arestas, tornando intuitivas as conexões muitos-para-muitos.",
+  "erradas": {
+   "A": "Chave-valor não modela relacionamentos.",
+   "C": "Documentos favorecem dados aninhados, não muitas relações.",
+   "D": "Colunar é voltado a grandes volumes por coluna.",
+   "E": "Séries temporais tratam dados indexados por tempo."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-77",
+  "topico": "administracao-sgbd",
+  "regra": "Impedir que dados lidos sejam alterados OU que surjam novos (inserção) até o fim = Serializable.",
+  "certa": "O enunciado pede que dados lidos não sejam modificados nem inseridos por outras transações: além de leitura não repetível, evita fantasmas. Só Serializable garante isso.",
+  "erradas": {
+   "A": "Read Uncommitted permite até leitura suja.",
+   "B": "Read Committed permite leitura não repetível e fantasma.",
+   "C": "Repeatable Read ainda permite inserções (fantasmas) pelo padrão SQL.",
+   "E": "Snapshot não é nível do padrão SQL e não bloqueia inserções."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-78",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Estrutura variável por registro → documento; análise de vínculos e conexões → grafo.",
+  "certa": "Perfis com estrutura variável e históricos cabem em documentos flexíveis (Sistema 1). Análise de vínculos societários, contratos e parentesco é típica de grafos (Sistema 2).",
+  "erradas": {
+   "A": "Colunar não é ideal para perfis variáveis, nem documento para análise de vínculos.",
+   "B": "Ordem invertida: grafo serve ao sistema 2, não ao 1.",
+   "C": "Chave-valor é simples demais para perfis, e documento não serve a vínculos.",
+   "D": "Chave-valor não representa relacionamentos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-17",
+  "topico": "sql",
+  "regra": "'Pelo menos dois órgãos distintos' = COUNT(DISTINCT órgão) ≥ 2, após filtrar ativos e agrupar por servidor.",
+  "certa": "Filtra-se SITUACAO ativa, agrupa-se por ID_SERVIDOR e mantêm-se grupos com COUNT(DISTINCT ID_ORGAO) >= 2.",
+  "erradas": {
+   "A": "Dois registros podem ser do mesmo órgão; precisa contar órgãos distintos.",
+   "B": "Agrupar por servidor e órgão acha vários vínculos no mesmo órgão, o oposto do pedido.",
+   "C": "Não filtra ativos e compara vínculos com órgãos, sem garantir dois órgãos.",
+   "E": "Agrupar por órgão acha órgãos com vários servidores, não servidores com vários órgãos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-69",
+  "topico": "modelagem-dados",
+  "regra": "Normalizar = cada entidade em sua tabela, ligadas por chaves estrangeiras; nomes não se repetem nas outras tabelas.",
+  "certa": "Separar MUNICIPIO, ORGAO, AUDITOR e FISCALIZACAO elimina repetição; a fiscalização guarda só as FKs de órgão e auditor, e o órgão aponta para seu município.",
+  "erradas": {
+   "A": "Mantém a redundância e cria chave composta desnecessária.",
+   "C": "Manter nomes na FISCALIZACAO conserva a redundância e as divergências.",
+   "D": "Nomes como chave são instáveis, e foram justamente os que divergiram.",
+   "E": "Uma tabela por município fragmenta e duplica dados."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-70",
+  "topico": "sgbd-sql-nosql",
+  "regra": "ACID: parcial gravado = atomicidade; ler dado não confirmado = isolamento; commit perdido = durabilidade; regra violada = consistência.",
+  "certa": "I: parte da operação ficou gravada (atomicidade). II: leitura de valor não confirmado (isolamento). III: commit perdido após falha (durabilidade). IV: regra de integridade violada (consistência).",
+  "erradas": {
+   "B": "I é atomicidade, II isolamento, III durabilidade e IV consistência.",
+   "C": "II é isolamento e III é durabilidade; estão trocadas.",
+   "D": "I é atomicidade e II é isolamento; III e IV também estão trocadas.",
+   "E": "Todas as associações estão erradas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-71",
+  "topico": "sql",
+  "regra": "CREATE = DDL; INSERT = DML; GRANT = DCL.",
+  "certa": "CREATE TABLE define estrutura (DDL), INSERT manipula dados (DML) e GRANT controla acesso (DCL).",
+  "erradas": {
+   "B": "CREATE é DDL e INSERT é DML; estão trocados.",
+   "C": "CREATE não é DCL e GRANT não é DDL.",
+   "D": "INSERT é DML e GRANT é DCL.",
+   "E": "Todas as classificações estão trocadas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-72",
+  "topico": "sql",
+  "regra": "Consulta sem copiar dados = view; rotina com parâmetro chamada sob demanda = procedure; reação automática a alteração = trigger.",
+  "certa": "I: view mostra só as colunas pedidas sem copiar dados. II: procedure recebe o órgão como parâmetro e roda quando chamada. III: trigger registra automaticamente cada alteração.",
+  "erradas": {
+   "B": "Procedure não é consulta sem cópia; trigger não é chamada com parâmetro.",
+   "C": "Trigger não serve de consulta e view não recebe parâmetro executável.",
+   "D": "Trigger não é chamada sob demanda e procedure não dispara automaticamente.",
+   "E": "View não executa sequência de comandos com parâmetro."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-73",
+  "topico": "sgbd-sql-nosql",
+  "regra": "Estruturas variáveis com campos em comum → documentos; conexões diretas e indiretas → grafos.",
+  "certa": "Documentos com campos extras variáveis cabem no modelo de documentos (I); identificar relações entre empresas, sócios e órgãos é típico de grafos (II).",
+  "erradas": {
+   "B": "Ordem invertida.",
+   "C": "Documentos não são adequados à análise de conexões indiretas.",
+   "D": "Grafo não é o modelo natural para armazenar documentos variáveis.",
+   "E": "Inverte as necessidades e cria combinação obrigatória inexistente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-91",
+  "topico": "administracao-sgbd",
+  "regra": "MVCC mantém versões dos registros: leitores não bloqueiam escritores e vice-versa.",
+  "certa": "No MVCC, cada transação lê uma versão consistente (snapshot) enquanto outras escrevem novas versões, sem bloqueio entre leitura e escrita.",
+  "erradas": {
+   "A": "MVCC é um mecanismo de controle de concorrência; não o elimina.",
+   "B": "MVCC não impede escrever dados que outros leram.",
+   "C": "MVCC permite execução concorrente, não sequencial.",
+   "E": "Bloqueio de leitura por registro é o que o MVCC evita."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-92",
+  "topico": "sql",
+  "regra": "Filtrar linhas = WHERE; remover repetições = DISTINCT; agregação não vai no WHERE.",
+  "certa": "WHERE ValorVenda > 10000 filtra vendas acima do valor, e DISTINCT lista cada vendedor uma vez.",
+  "erradas": {
+   "A": "Sem DISTINCT, o vendedor se repete a cada venda.",
+   "B": "HAVING com coluna não agregada nem agrupada é inválido.",
+   "C": "SUM no WHERE é inválido e soma não é o critério pedido.",
+   "E": "MAX no WHERE é inválido e o GROUP BY está fora de ordem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-83",
+  "topico": "sql",
+  "regra": "Eliminar linhas repetidas no resultado = DISTINCT.",
+  "certa": "DISTINCT remove linhas duplicadas do resultado da consulta ou subconsulta.",
+  "erradas": {
+   "A": "INTERSECT traz linhas comuns a duas consultas.",
+   "C": "UNION junta dois resultados (eliminando duplicatas entre eles), não é cláusula de subconsulta única.",
+   "D": "VIEW é objeto, não cláusula de eliminação.",
+   "E": "WITH define CTE."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-dados-84",
+  "topico": "sql",
+  "regra": "Funções ST_* (ST_Area etc.) vêm de extensão espacial (ex.: PostGIS); sem ela, a função não existe.",
+  "certa": "ST_AREA é função espacial fornecida por extensão como PostGIS; para a consulta rodar, a extensão precisa estar instalada.",
+  "erradas": {
+   "A": "Índice espacial acelera, mas não é necessário para executar.",
+   "B": "Não se implementa ST_AREA à mão; ela vem da extensão.",
+   "C": "AREA não é a função espacial padrão.",
+   "D": "Mudar maiúsculas/minúsculas não resolve; nomes de função não diferenciam caixa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-37",
+  "topico": "sql",
+  "regra": "LEFT JOIN conta todas as linhas da esquerda; sem casamento, aparecem uma vez com nulos.",
+  "certa": "TX.B vale 2, 1, 2, 2 e TY.A vale 0 ou NULL; nada casa. O LEFT JOIN mantém as 4 linhas de TX: count = 4.",
+  "erradas": {
+   "A": "LEFT JOIN nunca retorna menos linhas que a tabela da esquerda.",
+   "B": "Todas as 4 linhas de TX são mantidas.",
+   "C": "Todas as 4 linhas de TX são mantidas.",
+   "E": "Não há casamentos que multipliquem linhas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-38",
+  "topico": "sql",
+  "regra": "NOT IN / IN com NULL: comparação com NULL é UNKNOWN e a linha não passa por essa condição.",
+  "certa": "TX.A = {1,2,3,4}. C NOT IN esse conjunto vale para C = 5 e 6. A IN (...) nunca é verdadeiro (A é 0 ou NULL). Inserem-se (5, NULL) e (6, NULL).",
+  "erradas": {
+   "A": "C = 5 e 6 não estão em TX.A; há inserção.",
+   "B": "(1, 0): C=1 está em TX.A e A=0 não está; não entra.",
+   "C": "C = 2 e 3 já existem em TX.A; não satisfazem o NOT IN.",
+   "E": "C = 5 também satisfaz o NOT IN."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-39",
+  "topico": "sql",
+  "regra": "ON DELETE CASCADE: apagar o pai apaga os filhos que o referenciam.",
+  "certa": "DELETE FROM TY apaga as 5 linhas. As 4 linhas de TX referenciam TY.C (1 ou 2) e são apagadas em cascata. Total: 0.",
+  "erradas": {
+   "B": "Toda linha de TX referencia TY e é removida.",
+   "C": "As 4 linhas de TX não sobrevivem ao cascade.",
+   "D": "TY é esvaziada; não restam 5 linhas.",
+   "E": "O DELETE remove linhas; 9 é o total antes dele."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-40",
+  "topico": "indexacao-otimizacao",
+  "regra": "Bitmap: um vetor de bits por valor distinto; bit i = 1 se a linha i tem aquele valor.",
+  "certa": "B em TX vale 2, 1, 2, 2. Valor 1 → 0100 (só a 2ª linha). Valor 2 → 1011 (linhas 1, 3 e 4).",
+  "erradas": {
+   "A": "Representa os valores em binário, não um mapa por valor.",
+   "B": "Igual a A, só com pontos; não é bitmap.",
+   "C": "Não corresponde aos valores 1 e 2 nas 4 linhas.",
+   "D": "Lista posições em binário, não presença de valor."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-41",
+  "topico": "indexacao-otimizacao",
+  "regra": "Hash: busca exata O(1), sem intervalo; árvore B: O(log N) e busca por intervalo.",
+  "certa": "Só II: árvores B mantêm as chaves ordenadas e suportam buscas por intervalo.",
+  "erradas": {
+   "A": "I é falsa: busca em hash é O(1) em média, não O(N/2).",
+   "C": "III é falsa: hash não gerencia várias chaves por objeto sem redundância.",
+   "D": "I é falsa.",
+   "E": "III é falsa."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-42",
+  "topico": "sql",
+  "regra": "View atualizável: sem GROUP BY, DISTINCT, UNION, agregações; ORDER BY não impede.",
+  "certa": "ORDER BY só ordena o resultado e não impede mapear cada linha da view para uma linha da tabela base.",
+  "erradas": {
+   "A": "GROUP BY agrega linhas e impede atualização.",
+   "B": "DISTINCT funde linhas e impede atualização.",
+   "D": "UNION junta fontes e impede atualização.",
+   "E": "Sem fonte atualizável no FROM, a view não pode ser atualizada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-43",
+  "topico": "administracao-sgbd",
+  "regra": "Durabilidade = log e dados em armazenamento estável, com replicação/redundância. Concorrência (2PL, timestamp) é isolamento.",
+  "certa": "Para não perder o que foi confirmado, o SGBD grava log e dados em memória estável, com replicação e redundância.",
+  "erradas": {
+   "A": "Triggers são regras de negócio, não garantem persistência.",
+   "B": "Timestamp ordering trata isolamento/concorrência.",
+   "C": "Two-phase locking trata isolamento/concorrência.",
+   "D": "A durabilidade é responsabilidade do próprio SGBD."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-62",
+  "topico": "sql",
+  "regra": "Agregação com OVER (PARTITION BY ...) é função de janela (window function).",
+  "certa": "A cláusula OVER transforma avg numa window function: calcula a média por partição sem reduzir as linhas.",
+  "erradas": {
+   "A": "Core functions são funções escalares básicas, sem OVER.",
+   "B": "Math functions são matemáticas (sqrt, sin).",
+   "D": "Função escalar não agrega linhas.",
+   "E": "Sem OVER seria agregação comum; com OVER é janela."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-79",
+  "topico": "inteligencia-negocio",
+  "regra": "Planejar data marts incrementais com dimensões conformadas = matriz de barramento (Kimball).",
+  "certa": "A matriz de barramento cruza processos de negócio com dimensões compartilhadas, guiando a construção incremental de data marts integrados.",
+  "erradas": {
+   "A": "Data lake é repositório de dados brutos.",
+   "B": "Pipeline move e processa dados, não planeja dimensões.",
+   "C": "Regras de associação são técnica de mineração.",
+   "E": "Processamento distribuído é técnica de execução."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-80",
+  "topico": "inteligencia-negocio",
+  "regra": "SCD: tipo 1 sobrescreve; tipo 2 nova linha; tipo 3 nova COLUNA com o valor anterior.",
+  "certa": "Guardar o valor anterior e o atual em colunas diferentes da mesma linha é o SCD tipo 3.",
+  "erradas": {
+   "A": "Tipo 0 mantém o valor original e não atualiza.",
+   "B": "Tipo 1 sobrescreve e perde o anterior.",
+   "C": "Tipo 2 cria nova linha, não nova coluna.",
+   "E": "Tipo 4 usa tabela de histórico (minidimensão) separada."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-65",
+  "topico": "sql",
+  "regra": "Retirar permissão concedida = REVOKE; conceder = GRANT.",
+  "certa": "REVOKE cancela privilégios anteriormente concedidos com GRANT.",
+  "erradas": {
+   "A": "GRANT concede, não retira.",
+   "C": "UPDATE altera dados.",
+   "D": "DELETE remove linhas.",
+   "E": "TRUNCATE esvazia tabela."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-tcees-2023-auditor-ti-67",
+  "topico": "inteligencia-negocio",
+  "regra": "Chave artificial sequencial que substitui chaves naturais no DW = surrogate key.",
+  "certa": "A surrogate key é um inteiro sequencial sem significado de negócio, gerado no ETL para substituir chaves naturais instáveis (CPF, iniciais + data) e integrar as fontes.",
+  "erradas": {
+   "A": "Chave composta é formada por várias colunas, não é chave artificial.",
+   "B": "Chave estrangeira referencia outra tabela; não substitui chave natural.",
+   "D": "Business key é justamente a chave natural do negócio.",
+   "E": "'Production key' não é conceito de modelagem dimensional."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-11",
+  "topico": "inteligencia-negocio",
+  "regra": "Analítico = agregado, tendência, estatística; transacional = registro de um evento (ingresso, venda, comprovante).",
+  "certa": "Estatísticas de vendas por estado e tendências de mercado são informações agregadas para análise; ambas são analíticas.",
+  "erradas": {
+   "A": "Um ingresso de cinema é registro transacional.",
+   "C": "Registro de venda e comprovante são ambos transacionais.",
+   "D": "Um registro de venda é transacional.",
+   "E": "Bilhete de passagem é transacional."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-12",
+  "topico": "inteligencia-negocio",
+  "regra": "Modelo estrela é desnormalizado de propósito; redundância nas dimensões é aceita para facilitar consultas.",
+  "certa": "No modelo dimensional estrela, a redundância nas dimensões não é problema: a normalização não é objetivo, e sim a simplicidade e o desempenho das consultas.",
+  "erradas": {
+   "A": "O DW em estrela é desnormalizado; normalização é essencial no transacional.",
+   "B": "É o contrário: análises varrem grandes volumes e transações usam poucos registros.",
+   "D": "Invertido: transacionais são acessados o tempo todo; DW não serve à operação diária.",
+   "E": "Invertido: DW recebe cargas e leituras; transacionais sofrem UPDATE frequente."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-13",
+  "topico": "inteligencia-negocio",
+  "regra": "Transacional = orientado à aplicação; DW = orientado a assunto (Inmon).",
+  "certa": "O banco transacional atende a uma aplicação de negócio (vendas, folha); o DW é organizado por assuntos de análise (cliente, produto).",
+  "erradas": {
+   "B": "O DW é usado sobretudo por analistas e gestores; o transacional, por operadores.",
+   "C": "Inverte as orientações.",
+   "D": "As finalidades são diferentes.",
+   "E": "O DW não é ferramenta de uso operacional por todos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-14",
+  "topico": "inteligencia-negocio",
+  "regra": "Kimball: componentes do DW = sistemas de origem, ETL, área de apresentação (DW) e aplicações de BI/front-end.",
+  "certa": "Os quatro itens são componentes da arquitetura de DW de Kimball: fontes operacionais, ETL, área de apresentação e aplicações para o usuário final.",
+  "erradas": {
+   "A": "Faltam o DW e as aplicações de front-end.",
+   "B": "Faltam os sistemas de origem e o ETL.",
+   "C": "Faltam as aplicações de front-end.",
+   "D": "Faltam os sistemas de origem."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-15",
+  "topico": "inteligencia-negocio",
+  "regra": "PK da fato de venda por item = número da transação (dimensão degenerada) + produto.",
+  "certa": "O grão é cada produto dentro de uma transação. Uma transação tem vários produtos, e cada produto aparece uma vez por transação: IDTransação + ChaveProduto identifica a linha.",
+  "erradas": {
+   "A": "Uma transação tem vários produtos; IDTransação sozinho se repete.",
+   "B": "O mesmo produto aparece em muitas transações.",
+   "D": "Cliente é único por transação; não distingue os itens do carrinho.",
+   "E": "ChaveCliente é redundante; a chave não seria mínima."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-16",
+  "topico": "inteligencia-negocio",
+  "regra": "Histórico de dimensão: surrogate key como PK e chave natural mantida como atributo comum (não único).",
+  "certa": "Com chave substituta, o mesmo produto pode ter várias linhas (versões) no tempo; a chave operacional fica como atributo não chave, podendo se repetir.",
+  "erradas": {
+   "A": "Suprimir a chave operacional impede ligar as versões ao item de origem.",
+   "B": "Chave composta com a chave natural não é a técnica de Kimball.",
+   "C": "Sem a chave operacional, perde-se o vínculo entre versões do mesmo item.",
+   "D": "Se a chave operacional fosse única, não haveria várias versões do item."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-19",
+  "topico": "inteligencia-negocio",
+  "regra": "Assinale a INCORRETA. O modelo dimensional é flexível para consultas imprevistas, não só para relatórios previsíveis.",
+  "certa": "D é incorreta: o modelo dimensional é feito para suportar consultas ad hoc e imprevisíveis, não apenas os relatórios mais usados.",
+  "erradas": {
+   "A": "Correta: cobre dados detalhados (grão atômico) e sumarizados.",
+   "B": "Correta: com dimensões conformadas, pode cobrir toda a empresa.",
+   "C": "Correta: é escalável para volumes enormes.",
+   "E": "Correta: integra várias fontes, inclusive externas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-33",
+  "topico": "administracao-sgbd",
+  "regra": "Backup físico = copia arquivos: rápido para criar e restaurar. Lógico = exporta comandos/dados: flexível e lento.",
+  "certa": "Para priorizar velocidade de criação e recuperação, o backup físico é o mais indicado, embora suas ferramentas costumem ser menos amigáveis.",
+  "erradas": {
+   "A": "Cópia exata de arquivos é backup físico, não lógico.",
+   "B": "Lógico costuma ser mais lento e é mais portável entre versões.",
+   "C": "Formato legível e editável é característica do backup lógico.",
+   "D": "Backup físico copia inclusive páginas corrompidas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-39",
+  "topico": "indexacao-otimizacao",
+  "regra": "Índice de cobertura: chave na coluna filtrada/ordenada e INCLUDE nas colunas só exibidas.",
+  "certa": "Índice não clusterizado em tdate atende o filtro e a ordenação; INCLUDE (customerid) traz a coluna exibida, então a consulta é respondida só pelo índice.",
+  "erradas": {
+   "A": "Sem INCLUDE, o índice não cobre customerid explicitamente; C é a opção que garante a cobertura.",
+   "B": "UNIQUE é indevido: tdate repete e a combinação pode repetir.",
+   "D": "Índice clusterizado não aceita INCLUDE, e a tabela já tem PK clusterizada.",
+   "E": "Índice XML serve a colunas XML."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-40",
+  "topico": "sql",
+  "regra": "Sorteio aleatório no SQL Server: ORDER BY NEWID() com TOP 1.",
+  "certa": "NEWID() gera um GUID aleatório por linha; ordenar por ele embaralha os clientes, e TOP 1 pega um ao acaso.",
+  "erradas": {
+   "A": "Sem ORDER BY, TOP 1 pega a linha da ordem física, sempre a mesma.",
+   "B": "'TOP NomeCliente' é sintaxe inválida.",
+   "C": "ROW_NUMBER() exige OVER e não é aleatório.",
+   "E": "Filtra nomes únicos e pega o primeiro, sem aleatoriedade."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-41",
+  "topico": "modelagem-dados",
+  "regra": "Assinale a INCORRETA. Normalização serve ao OLTP; o DW em estrela é desnormalizado.",
+  "certa": "A é incorreta: o modelo estrela é desnormalizado, e a normalização não melhora consultas analíticas no DW.",
+  "erradas": {
+   "B": "Correta: as etapas 1FN, 2FN e 3FN eliminam dependências por partes.",
+   "C": "Correta: sem repetição, o UPDATE ocorre em um só lugar.",
+   "D": "Correta: evitar repetição economiza espaço.",
+   "E": "Correta segundo a banca: transações operam em escopos menores e específicos."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-43",
+  "topico": "modelagem-dados",
+  "regra": "Especialização total = toda instância está em alguma subclasse; disjunta = em no máximo uma ('ou', não 'e').",
+  "certa": "Disjunta: cada agência está em imóvel próprio OU alugado, nunca ambos. Total: não existe agência fora dessas duas situações.",
+  "erradas": {
+   "A": "Não descreve a especialização nem as restrições total e disjunta.",
+   "B": "'Próprio e alugado' indica sobreposição, não disjunção.",
+   "C": "Fala em 'e' (sobreposição) e admite agência fora das subclasses (parcial).",
+   "E": "Admite agência fora das subclasses: seria especialização parcial."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-44",
+  "topico": "sql",
+  "regra": "View no SQL Server: simplifica, dá segurança, emula esquema antigo e aceita DML que afete uma só tabela base.",
+  "certa": "As quatro estão corretas, conforme a documentação: views focam a visão do usuário, restringem acesso, simulam tabelas cujo esquema mudou e aceitam INSERT/UPDATE/DELETE sobre colunas de uma única tabela base.",
+  "erradas": {
+   "B": "III também é correta: views mantêm compatibilidade com esquemas antigos.",
+   "C": "I e II também são corretas.",
+   "D": "II também é correta: views são mecanismo de segurança.",
+   "E": "IV também é correta: DML é permitido se afetar uma só tabela base."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-46",
+  "topico": "indexacao-otimizacao",
+  "regra": "Muitos índices encarecem INSERT/UPDATE/DELETE; tabela não precisa ter índice; B+ é o padrão eficiente.",
+  "certa": "1ª V: cada índice precisa ser ajustado em toda alteração. 2ª F: tabelas podem não ter índice (heap). 3ª F: a árvore B+ é eficiente e é a estrutura mais usada em SGBDs.",
+  "erradas": {
+   "A": "A 3ª é falsa: árvore B+ é eficiente e preferida.",
+   "B": "A 2ª é falsa: nem toda tabela tem índice.",
+   "C": "A 1ª é verdadeira e a 2ª é falsa.",
+   "D": "A 1ª é verdadeira; a 2ª e a 3ª são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-47",
+  "topico": "sql",
+  "regra": "MySQL procedure: parâmetros IN/OUT/INOUT; RETURN só em FUNCTION; precisa trocar o DELIMITER.",
+  "certa": "Só II: parâmetros de procedure no MySQL são IN (entrada), OUT (saída) ou INOUT (ambos).",
+  "erradas": {
+   "A": "III é falsa: como ';' encerra instruções, é preciso redefinir o DELIMITER para criar a procedure.",
+   "B": "III é falsa e II, correta, ficou de fora.",
+   "C": "I é falsa: RETURN é usado em funções, não em procedures.",
+   "D": "I e III são falsas."
+  },
+  "discutivel": false
+ },
+ {
+  "id": "fgv-cgesc-2023-auditor-computacao-tarde-48",
+  "topico": "modelagem-dados",
+  "regra": "SQL Server: PK cria índice clusterizado por padrão; PK não aceita NULL; FK só no mesmo banco e pode referenciar UNIQUE.",
+  "certa": "1ª V: sem índice clusterizado prévio, a PK cria um. 2ª F: coluna de PK não aceita NULL. 3ª F: FK não referencia tabela de outro banco. 4ª V: FK pode apontar para coluna UNIQUE.",
+  "erradas": {
+   "A": "A 1ª é verdadeira e a 3ª é falsa.",
+   "B": "A 3ª é falsa (FK entre bancos não é permitida) e a 4ª é verdadeira.",
+   "D": "A 1ª é verdadeira; a 2ª e a 3ª são falsas; a 4ª é verdadeira.",
+   "E": "A 4ª é verdadeira: FK pode referenciar coluna UNIQUE."
+  },
+  "discutivel": false
+ }
+]

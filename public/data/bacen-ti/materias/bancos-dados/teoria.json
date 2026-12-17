@@ -1,0 +1,587 @@
+{
+ "materia": "bancos-dados",
+ "topicos": [
+  {
+   "id": "administracao-sgbd",
+   "status": "revisado",
+   "resumo": "Administração de SGBD = instalar, configurar, dimensionar memória/armazenamento, controlar acesso e recursos, fazer backup/recuperação e consultar o catálogo (metadados). A FGV cobra isso **por produto**: bancos de sistema do SQL Server, catálogo `sys.*`, memória do Oracle (SGA × PGA), Resource Manager, `pg_dump` e *tablespaces* no PostgreSQL.",
+   "conteudo": "## Conceitos\n\n- **SQL Server — bancos de sistema**:\n  - `master`: informações de nível de sistema da instância; sem ele a instância não sobe. **Pode e deve** ter backup (só backup completo; backup de log do `master` não é suportado).\n  - `model`: **modelo** para todo banco criado na instância (tamanho, *collation*, *recovery model* etc. são copiados). Faz parte da instalação; backup recomendado após customizá-lo.\n  - `msdb`: usado pelo SQL Server Agent (jobs, alertas, operadores) e guarda histórico de backup/restore.\n  - `tempdb`: área de trabalho para objetos temporários; **recriado toda vez que a instância inicia**, dados apagados ao desligar; **não** pode ter backup.\n  - `Resource`: somente leitura, contém os objetos de sistema que aparecem logicamente no esquema `sys` de todo banco; não tem backup via SQL Server.\n- **Catálogo do SQL Server**: views de catálogo `sys.*`. `sys.tables` retorna uma linha por **tabela de usuário** e herda colunas de `sys.objects` (`name`, `type`, `type_desc`, `create_date`, `modify_date`…). `type = 'U'` = tabela de usuário; `modify_date` muda quando a definição do objeto é alterada (ex.: `ALTER TABLE`). Atualizar tabelas de sistema diretamente não é suportado.\n- **Oracle — memória**:\n  - **SGA** (*System Global Area*): **compartilhada** por todos os processos da instância; **alocada no startup e liberada no shutdown**. Componentes: *database buffer cache*, *redo log buffer*, *shared pool* (library cache, dictionary cache, result cache), *large pool* (opcional), *Java pool*, *Streams pool*, *fixed SGA*, In-Memory Area. Componentes dimensionáveis de forma independente.\n  - **PGA** (*Program Global Area*): **privada** de cada processo servidor/background; contém *private SQL area* (variáveis bind, estado de execução) e *SQL work areas* (sort, hash join, *bitmap merge*), memória de sessão. Varia conforme a necessidade.\n  - **UGA**: estado da sessão; em servidor dedicado fica na PGA, em servidor compartilhado fica na SGA (large pool/shared pool).\n- **Oracle Database Resource Manager**: *consumer groups* (grupos de sessões), *resource plans* (contêiner de diretivas; só um ativo por vez), *plan directives* (associam grupo a plano e definem alocação). O privilégio `ADMINISTER_RESOURCE_MANAGER` é concedido/revogado **somente** via pacote `DBMS_RESOURCE_MANAGER_PRIVS` (`GRANT_SYSTEM_PRIVILEGE`/`REVOKE_SYSTEM_PRIVILEGE`), não por `GRANT` SQL. Com `ADMIN_OPTION => FALSE`, o usuário executa todos os procedimentos de `DBMS_RESOURCE_MANAGER`, mas **não pode repassar** o privilégio.\n- **PostgreSQL — backup lógico**: `pg_dump banco > arq.sql` gera **dump (backup lógico) de um único banco**, consistente mesmo com uso concorrente e sem bloquear leitores/escritores. Formatos `-F p` (texto SQL, padrão, restaura com `psql`), `c` (custom), `d` (diretório, único com dump paralelo `-j`), `t` (tar) — esses restaurados com `pg_restore`. Papéis (*roles*) e *tablespaces* (objetos globais) só com `pg_dumpall`. A doc observa que `pg_dump` geralmente não é a escolha certa para backup regular de produção (ver backup físico/PITR).\n- **PostgreSQL — tablespace**: `CREATE TABLESPACE nome [OWNER ...] LOCATION 'diretório'` — diretório absoluto, já existente, vazio e de propriedade do usuário do sistema `postgres`; não roda dentro de bloco de transação; depois usa-se o nome em `CREATE DATABASE/TABLE/INDEX`.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (Infra) Q43** — `master`, `model`, `tempdb` no SQL Server: só \"I. tempdb é recriado sempre que o SQL Server é iniciado\" está correta → **A (I)**. Falsas: `model` \"criado opcionalmente/read only\" e `master` \"não permite backup\".",
+    "**FGV STN 2024 (Infra) Q44** — tabelas cuja definição mudou num intervalo: `select name, type_desc, modify_date from sys.tables where type = 'U' and modify_date between ...` → **D**. Distratores com `model.information`, `sys.information`, `view.tables`, `DICTIONARY`.",
+    "**FGV STN 2024 (Infra) Q47** — `DBMS_RESOURCE_MANAGER_PRIVS.GRANT_SYSTEM_PRIVILEGE(..., 'ADMINISTER_RESOURCE_MANAGER', ADMIN_OPTION => FALSE)` → usuário pode executar todos os procedimentos do pacote, mas **não pode atribuir** o privilégio a outros → **E**.",
+    "**FGV STN 2024 (Infra) Q48** — `pg_dump XXXX > saida.sql` → **backup** do banco XXXX no arquivo `saida.sql` → **A**.",
+    "**FGV STN 2024 (Infra) Q50** (**anulada**) — `CREATE ... nome LOCATION 'path'`: a sintaxe é a de `CREATE TABLESPACE`.",
+    "**FGV SEFAZ-MG 2023 Q30** — associar PGA/SGA a descrições. Pela documentação: área com tabelas temporárias, linhas de classificação, *bitmap merge*, variáveis e pilha = **PGA**; estruturas dimensionáveis de forma independente = **SGA**; associada a cada sessão/variável = **PGA**; aloca no startup e desaloca no shutdown = **SGA**; contém *streams pool* e *Java pool* = **SGA** → sequência **1, 2, 1, 2, 2** → **E**."
+   ],
+   "pegadinhas": [
+    "`tempdb` **não** tem backup e é recriado a cada start; `master` **tem** backup (só full).",
+    "`model` não é opcional nem *read only*: é o *template* de novos bancos. Quem é *read only* é o **Resource**.",
+    "`sys.tables` (catálogo, por banco) ≠ `INFORMATION_SCHEMA.TABLES` (padrão ANSI) ≠ `DICTIONARY` (Oracle).",
+    "Java pool, Streams pool, shared pool, buffer cache, redo log buffer, large pool → **SGA**. Sort/hash area, private SQL area → **PGA**.",
+    "`ADMIN_OPTION => TRUE` permite repassar; `FALSE` não. O privilégio do Resource Manager não sai via `GRANT` comum.",
+    "`pg_dump` = um banco, backup **lógico**; `pg_dumpall` = cluster inteiro + globais; restauração de texto é com `psql`, não `pg_restore`."
+   ],
+   "fontes": [
+    {
+     "titulo": "SQL Server — System databases",
+     "url": "https://learn.microsoft.com/en-us/sql/relational-databases/databases/system-databases"
+    },
+    {
+     "titulo": "SQL Server — Back up and restore of system databases",
+     "url": "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-and-restore-of-system-databases-sql-server"
+    },
+    {
+     "titulo": "SQL Server — sys.tables",
+     "url": "https://learn.microsoft.com/en-us/sql/relational-databases/system-catalog-views/sys-tables-transact-sql"
+    },
+    {
+     "titulo": "Oracle 19c Concepts — Memory Architecture",
+     "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/memory-architecture.html"
+    },
+    {
+     "titulo": "Oracle 19c Admin — Database Resource Manager",
+     "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/admin/managing-resources-with-oracle-database-resource-manager.html"
+    },
+    {
+     "titulo": "PostgreSQL — pg_dump",
+     "url": "https://www.postgresql.org/docs/current/app-pgdump.html"
+    },
+    {
+     "titulo": "PostgreSQL — CREATE TABLESPACE",
+     "url": "https://www.postgresql.org/docs/current/sql-createtablespace.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-43",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-44",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-47",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-48",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-50",
+    "fgv-sefmg-2023-auditor-ti-30",
+    "fgv-sefazam-2022-analista-ti-manha-43",
+    "fgv-sefazam-2022-analista-ti-manha-44",
+    "fgv-sefazam-2022-analista-ti-manha-45",
+    "fgv-sefazam-2022-analista-ti-manha-46",
+    "fgv-sjc-2024-analista-ti-48",
+    "fgv-sjc-2024-analista-ti-50",
+    "fgv-sjc-2024-analista-ti-53",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-60",
+    "fgv-seplagniteroi-2024-appgg-ti-54",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-51",
+    "fgv-pbh-2023-apg-ciencia-computacao-57",
+    "fgv-pbh-2023-apg-ciencia-computacao-58",
+    "fgv-cvm-2024-analista-ti-infra-tarde-54",
+    "fgv-cvm-2024-analista-ti-infra-tarde-55",
+    "fgv-cvm-2024-analista-ti-infra-tarde-56",
+    "fgv-cvm-2024-analista-ti-infra-tarde-57",
+    "fgv-cvm-2024-analista-ti-infra-tarde-58",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-35",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-59",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-41",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-53",
+    "fgv-mpgo-2022-analista-informatica-31",
+    "fgv-mpgo-2022-analista-informatica-36",
+    "fgv-mpgo-2022-analista-informatica-38",
+    "fgv-mpsc-2022-analista-ti-59",
+    "fgv-tjdft-2022-analista-dados-37",
+    "fgv-tjdft-2022-analista-dados-38",
+    "fgv-tjdft-2022-analista-sistemas-46",
+    "fgv-tjdft-2022-analista-sistemas-47",
+    "fgv-tjdft-2022-analista-sistemas-48",
+    "fgv-tjdft-2022-analista-suporte-ti-26",
+    "fgv-tjdft-2022-analista-suporte-ti-27",
+    "fgv-tjdft-2022-analista-suporte-ti-28",
+    "fgv-trt13-2022-analista-ti-68",
+    "fgv-trt13-2022-analista-ti-70",
+    "fgv-trt16-2022-analista-ti-52",
+    "fgv-trt16-2022-analista-ti-53",
+    "fgv-trt16-2022-analista-ti-62",
+    "fgv-tcepe-2025-auditor-ti-69",
+    "fgv-tcepe-2025-analista-ti-77",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-70",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-91",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-43",
+    "fgv-cgesc-2023-auditor-computacao-tarde-33",
+    "fgv-cgesc-2023-auditor-computacao-tarde-44",
+    "fgv-cgesc-2023-auditor-computacao-tarde-45"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 52,
+    "percentualMateria": 0.2
+   }
+  },
+  {
+   "id": "indexacao-otimizacao",
+   "status": "revisado",
+   "resumo": "SQL é declarativo: o **otimizador** escolhe o \"como\". Ele transforma a consulta, estima custos com base em **estatísticas** e escolhe o **plano de execução** de menor custo. Índices (principalmente **árvore B/B+**) reduzem I/O. A FGV cobra: definição de plano de consulta, componentes do otimizador Oracle, `EXPLAIN` do PostgreSQL e propriedades formais da árvore B.",
+   "conteudo": "## Conceitos\n\n- **Otimizador Oracle** (3 componentes, em sequência): **query transformer** (reescreve a consulta, ex.: `OR` → `UNION ALL`), **estimator** (estima custo de cada plano a partir de estatísticas do dicionário) e **plan generator** (compara planos, escolhe o de menor custo e passa ao *row source generator*).\n- **Medidas do estimator**: **selectivity** (fração de linhas selecionadas, 0 a 1; em igualdade = 1/nº de valores distintos), **cardinality** (nº de linhas retornadas por operação; coluna *Rows* do plano), **cost** (unidades de trabalho: I/O, CPU, memória; não é tempo e não compara consultas diferentes).\n- **Plano de execução/consulta**: sequência (árvore) de operações (acesso a tabela/índice, junções, ordenações) com estimativas de custo/linhas/tempo. Oracle: `EXPLAIN PLAN`; PostgreSQL: `EXPLAIN`.\n- **EXPLAIN (PostgreSQL)**: mostra o plano escolhido pelo planejador como árvore de nós, com `cost=inicial..total`, `rows`, `width`. *Startup cost* = custo até a 1ª linha; *total cost* = até o fim; o planejador minimiza o custo total do topo, mas com `LIMIT` (ou consultas que só precisam de poucas linhas) o custo inicial pesa. Custos em unidades arbitrárias (`seq_page_cost = 1.0`). `EXPLAIN ANALYZE` **executa de fato** a consulta e mostra tempos e linhas reais (cuidado com DML: use `BEGIN ... ROLLBACK`); `BUFFERS` mostra páginas lidas/acertos. PG16 adicionou a opção `GENERIC_PLAN`. `EXPLAIN` **não** altera dados nem estrutura física.\n- **Nós comuns**: Seq Scan, Index Scan, Index Only Scan, Bitmap Index/Heap Scan; junções Nested Loop, Hash Join, Merge Join.\n- **Árvore B (grau mínimo t, definição de Cormen)**: todas as folhas no **mesmo nível**; cada nó tem no máximo **2t − 1** chaves; todo nó exceto a raiz tem no mínimo **t − 1** chaves; busca, inserção e remoção em **O(log n)**. (A definição de Cormen não está na página da Wikipedia consultada — confirmar no livro.)\n- **B+**: registros/ponteiros só nas folhas, folhas encadeadas (bom para varredura por intervalo); nós internos guardam mais chaves → árvore mais baixa. Base dos índices da maioria dos SGBDs relacionais.\n- Outros: índice *hash* (só igualdade), *bitmap* (baixa cardinalidade, DW), índice **clusterizado** (ordem física = ordem do índice; um por tabela), índice composto (ordem das colunas importa), estatísticas desatualizadas → planos ruins.",
+   "pontosCobrados": [
+    "**FGV STN 2024 (Transf. Digital) Q67** — *Query Plan* = \"sequência de operações para a execução da consulta acompanhada de previsão de tempo/espaço com os recursos disponíveis\" → **E**.",
+    "**FGV STN 2024 (Infra) Q45** — fatores pelos quais o *estimator* Oracle estima custo: **Cardinality, Cost, Selectivity** → **A**.",
+    "**FGV STN 2024 (Transf. Digital) Q69** — árvore B de grau g: corretas 1 (folhas no mesmo nível), 2 (máx. 2g−1 chaves), 3 (mín. g−1 chaves exceto raiz) e 5 (inserção O(log n)) → **B**.",
+    "**FGV STN 2024 (Infra) Q49** — mesma árvore, variação: corretas só 1 e 2 (mínimo \"3 chaves\" é falso; O(n²) e O(n) falsos) → **A**.",
+    "**FGV TCE-GO 2024 Q69** — `EXPLAIN` no PostgreSQL 16. Gabarito **B**: \"indica ao planejador que escolha como custo estimado de consultas com EXISTS o menor custo inicial em vez do menor custo total\". As demais são claramente falsas (histórico de execução; modifica estrutura física com ANALYZE/WAL; monitora espaço em disco; interface gráfica). Não encontrei na documentação/notas do PG16 a afirmação literal da letra B — **a confirmar** a fonte usada pela banca; por eliminação é a resposta."
+   ],
+   "pegadinhas": [
+    "`EXPLAIN` só estima; `EXPLAIN ANALYZE` **executa** (e aplica efeitos de DML).",
+    "Cardinalidade (nº de linhas) ≠ seletividade (fração) ≠ custo (unidade interna, não tempo).",
+    "Árvore B: mínimo de chaves é **t − 1** (não um número fixo), e a raiz é exceção; complexidade logarítmica, não linear.",
+    "Índice nem sempre ajuda: tabela pequena ou predicado pouco seletivo → Seq Scan é mais barato.",
+    "\"Clustered index\" é conceito de SQL Server/MySQL InnoDB; no PostgreSQL `CLUSTER` reordena uma vez, sem manter a ordem."
+   ],
+   "fontes": [
+    {
+     "titulo": "PostgreSQL — Using EXPLAIN",
+     "url": "https://www.postgresql.org/docs/current/using-explain.html"
+    },
+    {
+     "titulo": "PostgreSQL 16 — Release notes",
+     "url": "https://www.postgresql.org/docs/16/release-16.html"
+    },
+    {
+     "titulo": "Oracle 19c SQL Tuning Guide — Query Optimizer Concepts",
+     "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/query-optimizer-concepts.html"
+    },
+    {
+     "titulo": "B-tree (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/B-tree"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-tcego-2024-analista-ti-69",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-67",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-69",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-45",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-49",
+    "fgv-sefazam-2022-analista-ti-manha-51",
+    "fgv-sefazam-2022-analista-ti-manha-52",
+    "fgv-sefazam-2022-analista-ti-tarde-65",
+    "fgv-cvm-2024-analista-ti-infra-tarde-53",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-33",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-34",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-42",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-73",
+    "fgv-mpgo-2022-analista-informatica-33",
+    "fgv-mpsc-2022-analista-ti-58",
+    "fgv-tjdft-2022-analista-dados-37",
+    "fgv-tjdft-2022-analista-sistemas-46",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-40",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-41",
+    "fgv-cgesc-2023-auditor-computacao-tarde-39",
+    "fgv-cgesc-2023-auditor-computacao-tarde-46"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 21,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "inteligencia-negocio",
+   "status": "revisado",
+   "resumo": "BI = transformar dados em informação para decisão: **ETL/ELT** alimenta um **data warehouse** (modelado dimensionalmente, Kimball) ou um **data lake**; consultas OLAP, *dashboards* e **data mining** consomem esses dados. A FGV cobra Kimball (granularidade, fatos × dimensões, 4 passos), ETL, DW × data lake e técnicas de mineração.",
+   "conteudo": "## Conceitos\n\n- **Processo de design dimensional (Kimball), 4 passos em ordem**: 1) selecionar o processo de negócio; 2) declarar a granularidade (*grain*); 3) identificar as dimensões; 4) identificar os fatos.\n- **Granularidade**: nível de detalhe de cada linha da tabela fato (ex.: uma linha por produto vendido numa transação). Todas as linhas de uma tabela fato devem estar no **mesmo grão** (evita dupla contagem). Evento de medição ↔ uma linha na fato.\n- **Tabela fato**: medidas de desempenho de eventos do processo de negócio; profunda (muitas linhas) e estreita; ~90% do espaço do modelo; tem duas ou mais FKs para dimensões e PK composta por subconjunto delas; não se gravam zeros para \"sem atividade\" (fatos esparsos). Tipos de grão: **transação**, **snapshot periódico**, **snapshot acumulado** (+ *factless*).\n- **Aditividade**: fatos **aditivos** (somam em todas as dimensões, ex.: valor vendido), **semiaditivos** (saldo: não somam no tempo), **não aditivos** (preço unitário, razões). Kimball prefere armazenar componentes aditivos e derivar razões.\n- **Tabela dimensão**: contexto textual — o \"**quem, o quê, onde, quando, como e por quê**\" do evento; larga (50–100 atributos é comum), menos linhas; fonte das restrições, agrupamentos e rótulos dos relatórios. Chave substituta (*surrogate*), dimensões conformadas, matriz de barramento, SCD tipos 0–7, dimensão degenerada, *junk*, *snowflake*.\n- **Esquema estrela** (fato + dimensões desnormalizadas) × **floco de neve** (dimensões normalizadas).\n- **Arquiteturas**: Kimball (barramento de data marts com dimensões conformadas) × Inmon/CIF (*hub-and-spoke*, EDW normalizado alimentando marts); data marts independentes são desaconselhados por Kimball.\n- **ETL**: **Extração** (das fontes) → **Transformação** (limpeza, filtragem, padronização, agregação, regras de negócio, *lookup* de chaves) → **Carga** (no DW). **ELT**: carrega primeiro e transforma no destino (comum em lake/nuvem).\n- **DW × Data lake**: DW guarda dados estruturados em esquema definido antes (*schema-on-write*), otimizado para SQL/relatórios; data lake é repositório centralizado de dados estruturados e não estruturados em qualquer escala (IoT, redes sociais, logs), estrutura definida na leitura (*schema-on-read*), em geral em armazenamento de objetos — não necessariamente num SGBD.\n- **OLAP**: *drill-down/roll-up*, *slice*, *dice*, *pivot*; ROLAP, MOLAP, HOLAP. Workload de DW é majoritariamente leitura/cargas em lote.\n- **Data mining** (tarefas típicas): classificação, regressão, **agrupamento** (clustering), **associação** (regras, ex.: Apriori), detecção de anomalias, sumarização. ETL e limpeza são **pré-processamento**, não técnicas de mineração.",
+   "pontosCobrados": [
+    "**FGV SEFAZ-MG 2023 Q25** — conceitos de Kimball, marcar a **incorreta**. Pelo livro, a incorreta é a que diz que \"todo o contexto descritivo está pautado nas **tabelas de fato** (quem, o quê, onde...)\" — isso é papel das **dimensões**. Os 4 passos citados (processo → grão → dimensões → fatos) estão **corretos** → **C**.",
+    "**FGV SEFAZ-MG 2023 Q26** (**anulada**) — fatos da tabela fato (Kimball 2013), marcar a incorreta. Envolvia granularidade, estimativa de linhas da fato, grão por transação ou por linha de transação e fatos derivados (lucro bruto \"sempre calculado no momento da consulta\"). A recomendação exata de Kimball sobre armazenar ou calcular fatos derivados fica **a confirmar**.",
+    "**FGV STN 2024 (Transf. Digital) Q68** — DW × data lake: I (DW com esquema definido otimiza SQL) e II (lake recebe dados de sensores/mídias com formatos diversos) corretas; III (ambos via SGBD e ETL) errada → **D (I e II)**.",
+    "**FGV STN 2024 (Infra) Q42** — técnicas típicas de data mining: **Associação, Agrupamento e Regressão** → **A**.",
+    "**FGV TCE-GO 2024 Q89** — o \"T\" do ETL: dados **limpos, filtrados, agregados ou modificados** conforme requisitos de negócio → **E**.",
+    "**Cebraspe BCB 2024 Q116** — \"Em um DW, deadlocks causados por grande fluxo de dados são fator crítico de desempenho\" → **Errado** (DW é orientado a leitura/cargas em lote; deadlock é preocupação típica de OLTP)."
+   ],
+   "pegadinhas": [
+    "Ordem dos 4 passos: **grão antes** de dimensões e fatos.",
+    "Contexto descritivo = **dimensão**; medida numérica = **fato**.",
+    "Saldo é **semiaditivo** (não soma no tempo); preço unitário é **não aditivo**.",
+    "Data lake **não** é sinônimo de SGBD nem exige ETL clássico (muitas vezes ELT, *schema-on-read*).",
+    "Extração/Transformação/Carga e \"limpeza\" não são técnicas de mineração."
+   ],
+   "fontes": [
+    {
+     "titulo": "Kimball Group — Four-Step Dimensional Design Process",
+     "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/four-4-step-design-process/"
+    },
+    {
+     "titulo": "Kimball Group — Dimensional Modeling Techniques",
+     "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/"
+    },
+    {
+     "titulo": "Kimball & Ross, The Data Warehouse Toolkit 3ª ed., cap. 1 (excerto Wiley)",
+     "url": "https://catalogimages.wiley.com/images/db/pdf/9781118530801.excerpt.pdf"
+    },
+    {
+     "titulo": "AWS — What is a data lake?",
+     "url": "https://aws.amazon.com/what-is/data-lake/"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-116",
+    "fgv-tcego-2024-analista-ti-89",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-68",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-42",
+    "fgv-sefmg-2023-auditor-ti-25",
+    "fgv-sefmg-2023-auditor-ti-26",
+    "fgv-sefazam-2022-analista-ti-tarde-35",
+    "fgv-sefazam-2022-analista-ti-tarde-36",
+    "fgv-sjc-2024-analista-ti-43",
+    "fgv-sjc-2024-analista-ti-44",
+    "fgv-sjc-2024-analista-ti-63",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-48",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-57",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-60",
+    "fgv-pbh-2023-apg-ciencia-computacao-44",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-36",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-37",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-38",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-39",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-41",
+    "fgv-dataprev-2024-ati-desenvolvimento-59",
+    "fgv-dataprev-2024-ati-desenvolvimento-60",
+    "fgv-dataprev-2024-ati-desenvolvimento-61",
+    "fgv-dataprev-2024-ati-desenvolvimento-67",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-47",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-53",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-54",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-43",
+    "fgv-alema-2023-analista-sistemas-59",
+    "fgv-alema-2023-analista-sistemas-60",
+    "fgv-tjdft-2022-analista-sistemas-50",
+    "fgv-trt13-2022-analista-ti-66",
+    "fgv-trt16-2022-analista-ti-54",
+    "fgv-tcepe-2025-auditor-ti-75",
+    "fgv-tcepi-2025-auditor-ti-dados-85",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-79",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-80",
+    "fgv-tcees-2023-auditor-ti-67",
+    "fgv-cgesc-2023-auditor-computacao-tarde-11",
+    "fgv-cgesc-2023-auditor-computacao-tarde-12",
+    "fgv-cgesc-2023-auditor-computacao-tarde-13",
+    "fgv-cgesc-2023-auditor-computacao-tarde-14",
+    "fgv-cgesc-2023-auditor-computacao-tarde-15",
+    "fgv-cgesc-2023-auditor-computacao-tarde-16",
+    "fgv-cgesc-2023-auditor-computacao-tarde-19"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 45,
+    "percentualMateria": 0.17
+   }
+  },
+  {
+   "id": "modelagem-dados",
+   "status": "revisado",
+   "resumo": "Modelagem de dados progride por níveis de abstração (**conceitual → lógico → físico**) e usa a teoria de **dependências funcionais (DF)** e **formas normais** para eliminar redundância. A FGV cobra principalmente BCNF com DFs + `CREATE TABLE` (colunas `unique` = chaves candidatas), axiomas de Armstrong e níveis de modelo.",
+   "conteudo": "## Conceitos\n\n- **Níveis**: **conceitual** (MER/DER, independente de SGBD: entidades, atributos, relacionamentos, cardinalidades) → **lógico** (modelo relacional: tabelas, PK/FK, normalização) → **físico** (SGBD específico: tipos, índices, partições, *tablespaces*).\n- **DF** X → Y: valores de X determinam os de Y. **Superchave**: determina todos os atributos. **Chave candidata**: superchave mínima. **Atributo primo**: pertence a alguma chave candidata.\n- **Axiomas de Armstrong**: **reflexividade** (Y ⊆ X ⇒ X → Y), **aumento** (X → Y ⇒ XZ → YZ), **transitividade** (X → Y e Y → Z ⇒ X → Z). Regras derivadas: **decomposição** (X → YZ ⇒ X → Y e X → Z), **união** (X → Y e X → Z ⇒ X → YZ), **pseudotransitividade** (X → Y e YZ → W ⇒ XZ → W), composição.\n- **1FN**: atributos atômicos, sem grupos repetitivos/multivalorados. **2FN**: 1FN + nenhum atributo não primo depende de **parte** de chave candidata composta. **3FN**: 2FN + nenhum não primo depende transitivamente da chave (para toda DF não trivial X → A, X é superchave **ou** A é primo). **BCNF**: para toda DF não trivial X → Y, **X é superchave** (sem a exceção do atributo primo; mais estrita que 3FN). **4FN**: trata **dependências multivaloradas**. **5FN**: dependências de junção.\n- **Truque FGV (BCNF + DDL)**: colunas `not null unique` são chaves candidatas declaradas. Se uma coluna é `unique` mas nenhuma DF faz dela determinante de tudo, o conjunto de DFs está incompleto; a DF \"que falta\" é a que liga essa coluna a uma chave já existente (tornando-a superchave). Já uma DF com lado esquerdo **não chave** (ex.: E → A, quando E não é unique) **viola** BCNF.\n- **Subconsultas (Oracle)**: no `FROM` = *inline view*; no `WHERE` = *nested subquery* (até 255 níveis no WHERE); **correlacionada** quando referencia coluna da consulta externa; **escalar** retorna um valor (uma linha, uma coluna). Subconsultas podem retornar uma ou várias linhas (*single-row* × *multiple-row*, usadas com `IN`, `ANY`, `ALL`, `EXISTS`).",
+   "pontosCobrados": [
+    "**FGV STN 2024 (Transf. Digital) Q60** — T(A,B,C,D,E), DFs A↔B, A→C, B→D, B→E, D→B; DDL com A, B, C, D `unique`. Chaves pelas DFs: A, B, D. C é `unique` mas não determina nada → falta **C → D** (C passa a ser superchave) → **B**. Alternativas como E → A violariam BCNF (E não é chave).",
+    "**FGV STN 2024 (Infra) Q40** — T(C,H,N,P), DFs C→H, C→P, C→N, P→C; H, C, P `unique`. H é `unique` sem determinar nada → falta **H → P** → **B**.",
+    "**FGV STN 2024 (Transf. Digital) Q61** (**anulada**) — dedução inválida pelos axiomas de Armstrong (todas as alternativas parecem válidas: reflexividade, transitividade, decomposição, aumento).",
+    "**FGV STN 2024 (Transf. Digital) Q70** — níveis progressivos: **conceitual – lógico – físico** → **B**.",
+    "**FGV SEFAZ-MG 2023 Q28** (**anulada**) — subconsultas no Oracle. Pelo conteúdo: verdadeiras II (podem retornar várias tuplas) e III (aninhadas = colocadas dentro de outras subconsultas); falsas I (só uma tupla) e IV (correlacionadas **referenciam** colunas externas).",
+    "**Cebraspe BCB 2024 Q115** — \"3FN = não existir dependência multivalorada/campos repetidos\" → **Errado** (campos repetidos/atômicos é 1FN; dependência multivalorada é 4FN; 3FN trata dependência transitiva)."
+   ],
+   "pegadinhas": [
+    "BCNF ⇒ 3FN, mas não o contrário (3FN tolera X → A com A primo).",
+    "Dependência **multivalorada** → 4FN, não 3FN.",
+    "`unique` + `not null` no DDL = chave candidata; leia o DDL junto com as DFs.",
+    "Ordem dos modelos: conceitual antes do lógico; \"modelo funcional\" não faz parte dessa sequência.",
+    "Subconsulta correlacionada **referencia** a consulta externa (é reexecutada por linha, logicamente)."
+   ],
+   "fontes": [
+    {
+     "titulo": "Boyce–Codd normal form (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form"
+    },
+    {
+     "titulo": "Armstrong's axioms (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong%27s_axioms"
+    },
+    {
+     "titulo": "Oracle 19c SQL Reference — Using Subqueries",
+     "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Using-Subqueries.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-115",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-60",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-61",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-70",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-40",
+    "fgv-sefazam-2022-analista-ti-manha-47",
+    "fgv-sefazam-2022-analista-ti-tarde-28",
+    "fgv-sefazam-2022-analista-ti-tarde-36",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-59",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-61",
+    "fgv-seplagniteroi-2024-appgg-ti-70",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-59",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-31",
+    "fgv-dataprev-2024-ati-desenvolvimento-65",
+    "fgv-mpgo-2022-analista-informatica-42",
+    "fgv-mpsc-2022-analista-ti-63",
+    "fgv-trt16-2022-analista-ti-49",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-69",
+    "fgv-cgesc-2023-auditor-computacao-tarde-15",
+    "fgv-cgesc-2023-auditor-computacao-tarde-41",
+    "fgv-cgesc-2023-auditor-computacao-tarde-43",
+    "fgv-cgesc-2023-auditor-computacao-tarde-48"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 22,
+    "percentualMateria": 0.08
+   }
+  },
+  {
+   "id": "sgbd-sql-nosql",
+   "status": "revisado",
+   "resumo": "SGBDs relacionais (SQL) priorizam esquema fixo e transações **ACID**; NoSQL (chave-valor, documento, colunar/família de colunas, grafo) privilegia escala horizontal, esquema flexível e frequentemente consistência eventual (**BASE**). Em bancos distribuídos entram **sharding**, **replicação**, **teorema CAP**, **2PC** (atomicidade distribuída) e **2PL** (controle de concorrência).",
+   "conteudo": "## Conceitos\n\n- **ACID**: atomicidade, consistência, isolamento, durabilidade. **BASE**: *basically available, soft state, eventually consistent*.\n- **Famílias NoSQL**: chave-valor (Redis, DynamoDB), documento (MongoDB, CouchDB), família de colunas (Cassandra, HBase), grafo (Neo4j).\n- **Escala vertical** (máquina maior, tem teto prático) × **horizontal** (mais servidores, mais complexidade).\n- **Sharding** (particionamento horizontal): distribui dados entre máquinas para suportar grandes volumes e alta vazão; **distribui a carga de leitura/escrita** entre shards, aumenta capacidade de armazenamento e, com shards em réplicas, mantém disponibilidade parcial. No MongoDB: shards (cada um um *replica set*), `mongos` (roteador de consultas), *config servers* (metadados); **shard key** define a distribuição; *hashed* (distribuição uniforme, consultas por intervalo viram *broadcast*) × *ranged* (intervalos contíguos, risco de desbalanceamento).\n- **Replicação**: cópias dos mesmos dados (disponibilidade/leitura); sharding divide dados diferentes.\n- **Teorema CAP**: Consistência (toda leitura vê a escrita mais recente ou erro), Disponibilidade (todo nó ativo responde, possivelmente com dado antigo), Tolerância a partição (opera mesmo com perda/atraso de mensagens). **Sob partição**, escolhe-se C **ou** A; sem partição, ambos são possíveis. Exemplos citados: AP — Cassandra, CouchDB; CP — MongoDB, Redis (classificações dependem de configuração). **PACELC**: sem partição, o *trade-off* é latência × consistência.\n- **2PC (two-phase commit)**: **protocolo de commit atômico de transação distribuída** — fase 1 (*prepare*/votação dos participantes), fase 2 (*commit* ou *abort* pelo coordenador). Bloqueante se o coordenador falhar após os votos.\n- **2PL (two-phase locking)**: **controle de concorrência** pessimista que garante serializabilidade de conflito — fase de crescimento (só adquire bloqueios) e de encolhimento (só libera); vale para sistemas centralizados ou distribuídos. *Strict* 2PL segura bloqueios de escrita até o fim; *rigorous/SS2PL* segura todos. 2PL **pode gerar deadlock** (exceto variante conservadora).",
+   "pontosCobrados": [
+    "**FGV STN 2024 (Infra) Q46** — distinção 2PC × 2PL: \"o primeiro (2PC) é aplicado em sistemas distribuídos visando à execução correta das transações distribuídas\" → **B**. 2PL trata conflitos entre transações concorrentes (não é exclusivo de distribuído); nenhum dos dois se baseia em memória compartilhada.",
+    "**FGV TCE-SC 2026 Q77** — NoSQL que, com falha de rede entre data centers, continua aceitando gravações mesmo com inconsistência temporária → **Disponibilidade e Tolerância a Partições (AP)** → **C**.",
+    "**Cebraspe BCB 2024 Q113** — \"Um dos objetivos do sharding em NoSQL é melhorar o balanceamento de carga entre os nós\" → **Certo**."
+   ],
+   "pegadinhas": [
+    "2PC = **commit** distribuído (atomicidade); 2PL = **locking** (isolamento/serializabilidade). Nomes parecidos, problemas diferentes.",
+    "CAP não é \"escolha 2 de 3\" livremente: P é inevitável em sistemas distribuídos; a escolha real é C × A durante a partição. \"CA\" não se aplica a sistema distribuído.",
+    "\"C\" do CAP (linearizabilidade/leitura mais recente) ≠ \"C\" do ACID (regras de integridade).",
+    "Sharding ≠ replicação. Shard key mal escolhida gera *hotspots*.",
+    "Atomicidade/Durabilidade são propriedades ACID, não do CAP."
+   ],
+   "fontes": [
+    {
+     "titulo": "MongoDB Manual — Sharding",
+     "url": "https://www.mongodb.com/docs/manual/sharding/"
+    },
+    {
+     "titulo": "CAP theorem (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/CAP_theorem"
+    },
+    {
+     "titulo": "Two-phase locking (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Two-phase_locking"
+    },
+    {
+     "titulo": "Two-phase commit protocol (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Two-phase_commit_protocol"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-113",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-46",
+    "fgv-tcesc-2026-auditor-ti-77",
+    "fgv-sefazam-2022-analista-ti-tarde-28",
+    "fgv-sefazam-2022-analista-ti-tarde-34",
+    "fgv-sjc-2024-analista-ti-49",
+    "fgv-sjc-2024-analista-ti-50",
+    "fgv-smfcuiaba-2024-auditor-ti-tarde-59",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-56",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-58",
+    "fgv-cvm-2024-analista-ti-infra-tarde-59",
+    "fgv-cvm-2024-analista-ti-infra-tarde-60",
+    "fgv-dataprev-2024-ati-desenvolvimento-66",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-45",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-48",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-61",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-45",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-46",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-61",
+    "fgv-trt13-2022-analista-ti-65",
+    "fgv-tcepe-2025-auditor-ti-18",
+    "fgv-tcepe-2025-auditor-ti-69",
+    "fgv-tcepe-2025-auditor-ti-70",
+    "fgv-tcepe-2025-auditor-ti-80",
+    "fgv-tcepe-2025-analista-ti-70",
+    "fgv-tcepe-2025-analista-ti-77",
+    "fgv-tcepe-2025-analista-ti-78",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-70",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-73",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-91",
+    "fgv-tcepi-2025-auditor-ti-dados-84",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-41"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 32,
+    "percentualMateria": 0.12
+   }
+  },
+  {
+   "id": "sql",
+   "status": "revisado",
+   "resumo": "SQL é a linguagem declarativa padrão dos SGBDs relacionais: DDL (`CREATE/ALTER/DROP`), DML (`SELECT/INSERT/UPDATE/DELETE`), DCL (`GRANT/REVOKE`), DTL/TCL (`COMMIT/ROLLBACK`). A FGV (STN 2024) cobrou **muito** SQL prático sobre uma tabela `IPCA(ano, mes, indice)` (23 anos × 12 meses = 276 linhas): subconsultas correlacionadas, `EXISTS/NOT EXISTS`, agregação, `NULL` e lógica de três valores, remoção de duplicatas e preenchimento de lacunas.",
+   "conteudo": "## Conceitos\n\n- **Ordem lógica do SELECT**: `FROM` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` → `DISTINCT` → `ORDER BY`. Agregação (`max`, `avg`…) **não** pode aparecer direto no `WHERE`; use subconsulta (`where salto = (select max(salto) from v1)`) ou `HAVING`.\n- **GROUP BY**: uma linha por grupo; `select avg(indice) from ipca group by mes` → 12 linhas, 1 coluna.\n- **Subconsultas**: escalar, de várias linhas (`IN`, `ANY`, `ALL`, `EXISTS`), no `FROM` (*inline view*/tabela derivada — precisa de parênteses; em vários SGBDs, de alias), **correlacionadas** (referenciam a consulta externa). Um `SELECT` pode conter várias subconsultas. \"Máximo por grupo\" com empates: `NOT EXISTS (select ... where x.grupo = t.grupo and x.valor > t.valor)` ou `valor = (select max(valor) ... where grupo = t.grupo)`.\n- **CTE** (`WITH nome AS (...)`): conjunto de resultados nomeado e temporário, válido no escopo de **um** `SELECT/INSERT/UPDATE/DELETE/MERGE`; pode ser recursiva (âncora `UNION ALL` membro recursivo; `MAXRECURSION` padrão 100 no SQL Server); não é materializada nem armazenada como objeto.\n- **NULL e lógica de três valores**: comparações com `NULL` (`=`, `<>`, `<`, `>`) resultam em **UNKNOWN**; nunca escreva `= NULL`, use `IS NULL`. `NOT UNKNOWN` = UNKNOWN. `TRUE OR UNKNOWN` = TRUE; `FALSE OR UNKNOWN` = UNKNOWN; `FALSE AND UNKNOWN` = FALSE; `TRUE AND UNKNOWN` = UNKNOWN. `WHERE`/`CASE WHEN` só aceitam TRUE (UNKNOWN se comporta como falso). `IS DISTINCT FROM` trata NULL como valor comparável. Agregados ignoram NULL (exceto `COUNT(*)`).\n- **DCL**: `GRANT priv ON obj TO u [WITH GRANT OPTION]`; `REVOKE [GRANT OPTION FOR] priv ON obj FROM u [CASCADE|RESTRICT]`. Sem `GRANT OPTION FOR`, revoga o privilégio **e** a opção de concessão. Um usuário só revoga o que **ele** concedeu diretamente; privilégios dependentes (repassados) são revogados com `CASCADE` (PostgreSQL usa `RESTRICT` por padrão e falha se houver dependentes). Superusuário age como se fosse o dono do objeto.\n- **Duplicatas idênticas**: sem coluna que distinga as linhas, `DELETE ... WHERE EXISTS (linha idêntica)` apaga todas as cópias; solução clássica: coluna temporária única (sequence/identity/`ROW_NUMBER`) e apagar as que têm \"irmã\" com id menor; ou `SELECT DISTINCT` para tabela nova.\n- **Tuning (orientações comuns no Oracle)**: `UNION ALL` evita a eliminação de duplicatas do `UNION`; `EXISTS` no lugar de `DISTINCT` em junções que só testam existência; **bind variables** permitem reutilizar o cursor/plano em cache (*shared pool*). Sobre `IN` × `EXISTS`, a orientação difundida é preferir `EXISTS` com subconsultas (que só testa existência).",
+   "pontosCobrados": [
+    "**FGV STN 2024 (Transf. Digital) Q56** — ano/mês de maior salto com empates: `select ano, mes, salto from v1 where salto = (select max(salto) from v1)` → **B** (agregado não pode ir direto no WHERE).",
+    "**Q57** — mês(es) de maior índice por ano: `select ano, mes from ipca where not exists (select ... from ipca x where x.ano = ipca.ano and x.indice > ipca.indice)` → **B**.",
+    "**Q58** — índice acumulado anual com 12 autojunções: trecho faltante `(select distinct ano from IPCA) Y` → **C** (tabela derivada entre parênteses, um ano por linha; sem `distinct` multiplicaria linhas).",
+    "**Q59** — recompor meses apagados com índice nulo: só **II** funciona (produto cartesiano `distinct ano` × `distinct mes` + `not exists`) → **C**. I e III partem só de pares (ano, mês) que ainda existem.",
+    "**Q62** — linha (A=10, B=20, C=null): x1..y3 = **0, 1, 0, 0, 0, 0** → **B** (`not C is null` é falso; `C = null`/`B <> null` são UNKNOWN e sua negação também; `C < A or C > A` UNKNOWN).",
+    "**FGV STN 2024 (Infra) Q36** — mínimo por mês (correlacionada por `mes`) produz **no mínimo 12** linhas; mínimo por ano produz **no mínimo 23** (empates aumentam) → **C**.",
+    "**Q37** — `select avg(indice) from IPCA group by mes order by mes` → **doze linhas com uma coluna numérica** → **A**.",
+    "**Q38** — numeração sequencial: `select 12*(ano-(select min(ano) from ipca)) + mes ordem,* from ipca i order by ano, mes` → **E**.",
+    "**Q39** — remover linhas duplicadas idênticas: só **III** (coluna temporária auto-incremento/sequence + `delete ... exists`) funciona → **E**. \"except one\" não existe; II apagaria todas as cópias.",
+    "**Q41** — T(X=10, Y=20, Z=null), qual retorna 1: `where (Z is null or Z = null)` → **A** (TRUE OR UNKNOWN = TRUE).",
+    "**FGV TCE-GO 2024 Q70** — GRANT/REVOKE: USR_0100 recebeu `SELECT, UPDATE ON DADOS_PROCESSO WITH GRANT OPTION`; após o REVOKE de UPDATE, permanece com **consulta (SELECT) com direito de propagação** → **C**. (A prova original traz \"DADO_PARTE\" e \"USR_00101\" nos comandos — grafias diferentes das tabelas/usuários do enunciado; não se sabe se é erro de digitação ou intencional. Como o REVOKE foi emitido pelo DBA, vale lembrar que no PostgreSQL o superusuário revoga \"como se fosse o dono\"; o UPDATE repassado por USR_0100 seria privilégio dependente, exigindo `CASCADE`. Nada disso afeta a letra C.)",
+    "**FGV TCE-SC 2026 Q89** — isolar a média por órgão/mês antes da consulta principal, de forma legível no T-SQL → **Common Table Expression** → **B**.",
+    "**FGV SEFAZ-MG 2023 Q29** (**anulada**) — tuning Oracle (UNION ALL × UNION; IN × EXISTS; EXISTS × DISTINCT; bind variables). Pela literatura usual, a 1ª, a 3ª e a 4ª são V e a 2ª é F (preferir EXISTS a IN). Essa sequência não aparecia entre as opções, o que é coerente com a anulação.",
+    "**Cebraspe BCB 2024 Q114** — \"No SELECT podem-se incluir várias subqueries na mesma instrução\" → **Certo**."
+   ],
+   "pegadinhas": [
+    "`= NULL` nunca é verdadeiro; `NOT (UNKNOWN)` continua UNKNOWN.",
+    "`max()` no `WHERE` é erro; precisa de subconsulta ou `HAVING`.",
+    "Tabela derivada no `FROM` exige parênteses (alternativa sem parênteses está errada).",
+    "`REVOKE` sem `GRANT OPTION FOR` tira privilégio **e** opção; privilégios repassados exigem `CASCADE`.",
+    "CTE não é *view* nem tabela temporária: vale só para a instrução seguinte e não é materializada (SQL Server).",
+    "`COUNT(*)` conta NULLs; `COUNT(col)` e `AVG(col)` ignoram."
+   ],
+   "fontes": [
+    {
+     "titulo": "PostgreSQL — Comparison Functions and Operators (NULL)",
+     "url": "https://www.postgresql.org/docs/current/functions-comparison.html"
+    },
+    {
+     "titulo": "PostgreSQL — REVOKE",
+     "url": "https://www.postgresql.org/docs/current/sql-revoke.html"
+    },
+    {
+     "titulo": "SQL Server — WITH common_table_expression",
+     "url": "https://learn.microsoft.com/en-us/sql/t-sql/queries/with-common-table-expression-transact-sql"
+    },
+    {
+     "titulo": "Oracle 19c SQL Reference — Using Subqueries",
+     "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Using-Subqueries.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "bcb2024-ti-114",
+    "fgv-tcego-2024-analista-ti-70",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-56",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-57",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-58",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-59",
+    "fgv-stn-2024-auditor-ti-transformacao-digital-62",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-36",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-37",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-38",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-39",
+    "fgv-stn-2024-auditor-ti-operacao-infraestrutura-41",
+    "fgv-sefmg-2023-auditor-ti-28",
+    "fgv-sefmg-2023-auditor-ti-29",
+    "fgv-tcesc-2026-auditor-ti-89",
+    "fgv-sefazam-2022-analista-ti-manha-46",
+    "fgv-sefazam-2022-analista-ti-manha-49",
+    "fgv-sefazam-2022-analista-ti-manha-50",
+    "fgv-seplagniteroi-2024-appgg-ti-69",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-52",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-53",
+    "fgv-pbh-2023-auditor-interno-ciencia-computacao-54",
+    "fgv-pbh-2023-apg-ciencia-computacao-59",
+    "fgv-pbh-2023-apg-ciencia-computacao-60",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-15",
+    "fgv-cvm-2024-analista-ti-sistemas-tarde-36",
+    "fgv-cvm-2024-analista-ti-infra-tarde-51",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-44",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-45",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-43",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-44",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-49",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-56",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-60",
+    "fgv-alema-2023-analista-suporte-rede-57",
+    "fgv-mpgo-2022-analista-informatica-36",
+    "fgv-mpgo-2022-analista-informatica-38",
+    "fgv-mpgo-2022-analista-informatica-39",
+    "fgv-mpgo-2022-analista-informatica-40",
+    "fgv-mpgo-2022-analista-informatica-41",
+    "fgv-mpsc-2022-analista-ti-58",
+    "fgv-mpsc-2022-analista-ti-60",
+    "fgv-mpsc-2022-analista-ti-61",
+    "fgv-mpsc-2022-analista-ti-62",
+    "fgv-mpsc-2022-analista-ti-64",
+    "fgv-mpsc-2022-analista-ti-65",
+    "fgv-tjdft-2022-analista-dados-30",
+    "fgv-tjdft-2022-analista-dados-31",
+    "fgv-tjdft-2022-analista-dados-32",
+    "fgv-tjdft-2022-analista-sistemas-37",
+    "fgv-tjdft-2022-analista-sistemas-38",
+    "fgv-tjdft-2022-analista-sistemas-39",
+    "fgv-tjdft-2022-analista-sistemas-48",
+    "fgv-tjdft-2022-analista-suporte-ti-26",
+    "fgv-tjdft-2022-analista-suporte-ti-32",
+    "fgv-trt13-2022-analista-ti-64",
+    "fgv-trt13-2022-analista-ti-67",
+    "fgv-trt13-2022-analista-ti-69",
+    "fgv-trt13-2022-analista-ti-70",
+    "fgv-trt16-2022-analista-ti-49",
+    "fgv-trt16-2022-analista-ti-50",
+    "fgv-trt16-2022-analista-ti-51",
+    "fgv-trt16-2022-analista-ti-52",
+    "fgv-trt16-2022-analista-ti-53",
+    "fgv-trt16-2022-analista-ti-55",
+    "fgv-tcepe-2025-auditor-ti-78",
+    "fgv-tcepe-2025-analista-ti-69",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-17",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-71",
+    "fgv-tcepe-2026-auditor-ti-reaplicacao-72",
+    "fgv-tcepi-2025-auditor-ti-infraestrutura-92",
+    "fgv-tcepi-2025-auditor-ti-dados-83",
+    "fgv-tcepi-2025-auditor-ti-dados-84",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-37",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-38",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-39",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-42",
+    "fgv-tcesp-2023-agente-fiscalizacao-ti-62",
+    "fgv-tcees-2023-auditor-ti-65",
+    "fgv-cgesc-2023-auditor-computacao-tarde-40",
+    "fgv-cgesc-2023-auditor-computacao-tarde-44",
+    "fgv-cgesc-2023-auditor-computacao-tarde-45",
+    "fgv-cgesc-2023-auditor-computacao-tarde-47",
+    "fgv-cgesc-2023-auditor-computacao-tarde-48"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 84,
+    "percentualMateria": 0.32
+   }
+  },
+  {
+   "id": "transacoes-concorrencia",
+   "status": "rascunho",
+   "resumo": "Uma transação é uma unidade lógica de trabalho com as propriedades **ACID**. O SGBD garante isolamento por controle de concorrência (bloqueios, MVCC, *timestamps*) e garante atomicidade e durabilidade pelo **subsistema de recuperação**, baseado no *log* (WAL).",
+   "conteudo": "## Conceitos\n\n- **ACID**: Atomicidade (tudo ou nada, com *undo* do que não foi concluído); Consistência (restrições de integridade); Isolamento (as atualizações ficam ocultas até a confirmação); **Durabilidade** (efeitos confirmados persistem: o subsistema de recuperação, pelo *log*, garante que transações confirmadas sobrevivam a falhas, ainda que possam ser modificadas por transações futuras).\n- **Problemas de concorrência** (Elmasri & Navathe): atualização perdida; atualização temporária (*dirty read*); **resumo incorreto** (uma agregação lê alguns valores antes e outros depois de atualizações concorrentes); leitura não repetível; fantasma.\n- **Níveis de isolamento SQL**: *read uncommitted*, *read committed*, *repeatable read*, *serializable*. O PostgreSQL usa MVCC e trata *read uncommitted* como *read committed*.\n- **Savepoints**: `SAVEPOINT nome` marca um ponto; `ROLLBACK TO SAVEPOINT` desfaz até ele (o savepoint continua existindo); `RELEASE SAVEPOINT` o descarta. Reusar um nome cria um novo savepoint: o antigo fica oculto até o novo ser liberado.\n- **Recuperação**: *atualização adiada* (*deferred update*, só grava no banco após o *commit*) → algoritmo **NO-UNDO/REDO**; *atualização imediata* → UNDO/REDO (ou UNDO/NO-REDO se forçar a gravação no *commit*). Políticas de buffer: *steal/no-steal*, *force/no-force*. O **WAL** grava o *log* antes dos dados.",
+   "pontosCobrados": [
+    "**FGV CVM 2024, Analista TI — Infraestrutura (tarde), q. 52**: relatório que lê dados de antes e de depois do cálculo do total → **resumo incorreto** (C).",
+    "**FGV CVM 2024, Analista Ciência de Dados (tarde), q. 32**: a durabilidade se liga ao subsistema de recuperação e ao *log*, para transações confirmadas (C).",
+    "**FGV MPU 2025, Desenvolvimento de Sistemas, q. 62**: `SAVEPOINT insercao` duas vezes, `ROLLBACK TO`, `RELEASE`, `ROLLBACK TO` → só resta **(1, 'Mariana Souza')** (A).",
+    "**FGV MPU 2025, Suporte e Infraestrutura, q. 62**: atualizações gravadas no banco só após a confirmação → **NO-UNDO/REDO** (A)."
+   ],
+   "pegadinhas": [
+    "`ROLLBACK TO SAVEPOINT` **não** encerra a transação nem apaga o savepoint; `RELEASE` apaga.",
+    "Com savepoints de mesmo nome, `RELEASE` remove o mais recente e \"reexpõe\" o anterior.",
+    "Atualização adiada nunca precisa de UNDO; atualização imediata precisa.",
+    "\"Leitura não repetível\" envolve **o mesmo item** lido duas vezes; \"resumo incorreto\" envolve uma **agregação** sobre vários itens."
+   ],
+   "fontes": [
+    {
+     "titulo": "PostgreSQL — Transaction Isolation",
+     "url": "https://www.postgresql.org/docs/current/transaction-iso.html"
+    },
+    {
+     "titulo": "PostgreSQL — SAVEPOINT",
+     "url": "https://www.postgresql.org/docs/current/sql-savepoint.html"
+    },
+    {
+     "titulo": "PostgreSQL — Write-Ahead Logging (WAL)",
+     "url": "https://www.postgresql.org/docs/current/wal-intro.html"
+    }
+   ],
+   "questoesRelacionadas": [
+    "fgv-cvm-2024-analista-ti-infra-tarde-52",
+    "fgv-cvm-2024-analista-ciencia-dados-tarde-32",
+    "fgv-mpu-2025-analista-desenvolvimento-sistemas-62",
+    "fgv-mpu-2025-analista-suporte-infraestrutura-62"
+   ],
+   "incidencia": {
+    "questoesHistoricas": 4,
+    "percentualMateria": 0.02
+   }
+  }
+ ]
+}

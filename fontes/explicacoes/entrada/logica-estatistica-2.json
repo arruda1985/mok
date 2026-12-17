@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "fgv-cvm-2024-analista-ti-38",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Três amigas, Anita, Bebel e Carla, foram jantar juntas. Sabe-se que Anita consumiu, em reais, o dobro do que Carla. Carla, por sua vez, consumiu o equivalente a 60% da quantia consumida por Bebel. Na hora de pagar, as três resolveram dividir a conta igualmente pelas três. É correto concluir que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Anita pagou 4/9 a menos do que consumiu;"
+   },
+   {
+    "letra": "B",
+    "texto": "Bebel pagou 1/9 a mais do que consumiu;"
+   },
+   {
+    "letra": "C",
+    "texto": "Carla pagou 5/9 a mais do que consumiu;"
+   },
+   {
+    "letra": "D",
+    "texto": "Anita pagou 1/15 a menos do que consumiu;"
+   },
+   {
+    "letra": "E",
+    "texto": "Bebel pagou 4/15 a menos do que consumiu."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-39",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um mercado atacadista, cada saco de ração para aves custa 25 reais. Certa semana, o mercado anunciou uma promoção para compras dessa ração: “40% de desconto no que exceder 3 sacos” Um fazendeiro comprou 10 sacos dessa ração. O fazendeiro pagou o total de:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "150 reais;"
+   },
+   {
+    "letra": "B",
+    "texto": "175 reais;"
+   },
+   {
+    "letra": "C",
+    "texto": "180 reais;"
+   },
+   {
+    "letra": "D",
+    "texto": "195 reais;"
+   },
+   {
+    "letra": "E",
+    "texto": "220 reais."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ti-40",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Alberto, Bernardo e Cláudio têm idades diferentes e vestem camisetas de cores diferentes. Um está com camiseta branca, outro com camiseta verde e um terceiro com camiseta azul. Sabe-se que: • quem veste camiseta branca é o mais velho; • Alberto não está com camiseta branca; • Bernardo é mais jovem que Alberto e não está com camiseta azul. É correto concluir que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Alberto é o mais velho dos três;"
+   },
+   {
+    "letra": "B",
+    "texto": "Bernardo está com camiseta verde;"
+   },
+   {
+    "letra": "C",
+    "texto": "Cláudio está com camiseta azul;"
+   },
+   {
+    "letra": "D",
+    "texto": "Alberto está com camiseta verde;"
+   },
+   {
+    "letra": "E",
+    "texto": "Cláudio é o mais jovem dos três."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-15",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Flávia, responsável pelo setor de análise de dados de uma rede de concessionárias de carros, está realizando o pré-processamento dos dados dos clientes da rede. Entre os atributos do conjunto de dados, estão os CPFs dos clientes, o seu sexo e a quantidade de carros que eles já compraram na rede. Esses três atributos podem ser classificados, respectivamente, como:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "qualitativo nominal, qualitativo nominal e quantitativo discreto;"
+   },
+   {
+    "letra": "B",
+    "texto": "qualitativo nominal, qualitativo ordinal e quantitativo discreto;"
+   },
+   {
+    "letra": "C",
+    "texto": "qualitativo nominal, qualitativo nominal e quantitativo contínuo;"
+   },
+   {
+    "letra": "D",
+    "texto": "qualitativo ordinal, qualitativo nominal e quantitativo discreto;"
+   },
+   {
+    "letra": "E",
+    "texto": "quantitativo discreto, qualitativo nominal e quantitativo contínuo."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-46",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O desempenho de uma variável econômica em 2023, em termos das variações percentuais trimestrais, foi armazenado no vetor (2, −1, 4, −2)′. Com o intuito de avaliar a variabilidade nesse ano, foram consideradas as quatro métricas a seguir.\n1. norma L1 das componentes do vetor;\n2. norma L2 das componentes do vetor;\n3. soma dos valores absolutos (módulos) dos desvios de cada componente do vetor em relação à mediana de todos;\n4. raiz quadrada da soma dos quadrados dos desvios em relação à sua média, isto é, o numerador do desvio padrão.\n\nA respeito da comparação entre os valores assumidos por essas medidas, a única afirmativa correta é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1 e 3 coincidem, e são inferiores a todos os demais valores;"
+   },
+   {
+    "letra": "B",
+    "texto": "3 é inferior a todos os demais, ao passo que 2 e 4 coincidem;"
+   },
+   {
+    "letra": "C",
+    "texto": "1 é inferior a todos os demais, ao passo que 2 e 4 coincidem;"
+   },
+   {
+    "letra": "D",
+    "texto": "4 é inferior a todos os demais, ao passo que 1 e 3 coincidem;"
+   },
+   {
+    "letra": "E",
+    "texto": "2 e 4 coincidem, e são inferiores a todos os demais valores."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-48",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que sejam usados indicadores para avaliar a possibilidade de inadimplência de títulos emitidos no mercado, e seja X um desses indicadores. Se X assume um valor inferior a 4, a probabilidade de que o emissor do título venha a se tornar inadimplente é de apenas 0,2. Por outro lado, se X estiver acima de 7, a probabilidade de inadimplência é de 0,6. Finalmente, se o indicador estiver situado entre 4 e 7 (incluindo os extremos), o título emitido possui probabilidade de inadimplência igual a 0,4. Quando se considera o universo de todos os títulos emitidos neste mercado, os valores de X seguem distribuição Normal com média 6 e variância 4. Dado que o emissor de um determinado título se tornou inadimplente, a probabilidade de que o valor de X associado a ele estivesse situado entre 4 e 7 é:",
+  "textoBase": "Para a resolução das questões de Matemática e Estatística, pode ser necessário utilizar alguns dos resultados a seguir (no caderno, o cabeçalho remete por engano às \"questões 61 a 70\").\n\nProbabilidades aproximadas da Normal padrão (Z ~ N(0,1)):\nP(Z>0.25) = 0.40 | P(Z>0.5) = 0.31\nP(Z>0.8) = 0.21 | P(Z>1) = 0.16\nP(Z>1.2) = 0.12 | P(Z>1.28) = 0.1\nP(Z>1.5) = 0.07 | P(Z>1.64) = 0.05\nP(Z>1,96) = 0.025 | P(Z>2) = 0.02\nP(Z>2,33) = 0,01 | P(Z>2.5) = 0.06\nP(Z>2,575) = 0,005 | P(Z>3) = 0.013\n\nValores aproximados da função exponencial:\nexp(-1/40) = 0.97 | exp(-1) = 0,368\nexp(-2) = 0,135 | exp(-4) = 0,018\n\nValores aproximados da função logaritmo natural: ln(2) = 0,7 | ln(3) = 1,1 | ln(4) = 1,4.\n\nDistribuição t de Student (graus de liberdade; área de extremidade superior 10% | 5% | 2,5% | 1% | 0,5%):\n15: 1,341 | 1,753 | 2,131 | 2,602 | 2,947\n16: 1,337 | 1,746 | 2,120 | 2,583 | 2,921\n17: 1,333 | 1,740 | 2,110 | 2,567 | 2,898\n18: 1,330 | 1,734 | 2,101 | 2,552 | 2,878\n19: 1,328 | 1,729 | 2,093 | 2,539 | 2,861\n20: 1,325 | 1,725 | 2,086 | 2,528 | 2,845\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 2,5% | 2% | 1% | 0,2% | 0,1%):\n6: 14,449 | 15,033 | 16,812 | 20,791 | 22,457\n7: 16,013 | 16,622 | 18,472 | 22,601 | 24,322\n8: 17,534 | 18,168 | 20,090 | 24,352 | 26,125\n9: 19,023 | 19,679 | 21,666 | 26,056 | 27,877\n10: 20,483 | 21,161 | 23,209 | 27,722 | 29,588\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 99% | 98% | 97,5% | 95% | 90%):\n8: 1,646 | 2,032 | 2,180 | 2,733 | 3,490\n9: 2,088 | 2,532 | 2,700 | 3,325 | 4,168\n10: 2,558 | 3,059 | 3,247 | 3,940 | 4,865\n11: 3,053 | 3,609 | 3,816 | 4,575 | 5,578\n12: 3,571 | 4,178 | 4,404 | 5,226 | 6,304",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "48/215;"
+   },
+   {
+    "letra": "B",
+    "texto": "62/215;"
+   },
+   {
+    "letra": "C",
+    "texto": "96/215;"
+   },
+   {
+    "letra": "D",
+    "texto": "106/215;"
+   },
+   {
+    "letra": "E",
+    "texto": "158/215."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-49",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um concurso, 2.048 candidatos prestam um exame em que são submetidos a 6 questões de múltipla escolha, cada uma com 4 alternativas, das quais apenas uma é correta. Um candidato passa para a segunda fase do concurso caso acerte, pelo menos, 4 questões. Se todos os candidatos “chutam” as respostas, isto é, sempre escolhem ao acaso uma alternativa, o valor esperado do número de aprovados para a segunda fase é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "77;"
+   },
+   {
+    "letra": "B",
+    "texto": "85;"
+   },
+   {
+    "letra": "C",
+    "texto": "98;"
+   },
+   {
+    "letra": "D",
+    "texto": "116;"
+   },
+   {
+    "letra": "E",
+    "texto": "128."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-50",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que o tempo T até um que investidor solicite o resgate integral de um fundo, em meses, seja representado por uma variável aleatória contínua com função de densidade\n\nf(t) = 0,05·e^(−0,05t), t > 0.\n\nDe acordo com esse modelo probabilístico, o período até que a metade dos investidores desse fundo venha a solicitar o resgate integral é de, aproximadamente:",
+  "textoBase": "Para a resolução das questões de Matemática e Estatística, pode ser necessário utilizar alguns dos resultados a seguir (no caderno, o cabeçalho remete por engano às \"questões 61 a 70\").\n\nProbabilidades aproximadas da Normal padrão (Z ~ N(0,1)):\nP(Z>0.25) = 0.40 | P(Z>0.5) = 0.31\nP(Z>0.8) = 0.21 | P(Z>1) = 0.16\nP(Z>1.2) = 0.12 | P(Z>1.28) = 0.1\nP(Z>1.5) = 0.07 | P(Z>1.64) = 0.05\nP(Z>1,96) = 0.025 | P(Z>2) = 0.02\nP(Z>2,33) = 0,01 | P(Z>2.5) = 0.06\nP(Z>2,575) = 0,005 | P(Z>3) = 0.013\n\nValores aproximados da função exponencial:\nexp(-1/40) = 0.97 | exp(-1) = 0,368\nexp(-2) = 0,135 | exp(-4) = 0,018\n\nValores aproximados da função logaritmo natural: ln(2) = 0,7 | ln(3) = 1,1 | ln(4) = 1,4.\n\nDistribuição t de Student (graus de liberdade; área de extremidade superior 10% | 5% | 2,5% | 1% | 0,5%):\n15: 1,341 | 1,753 | 2,131 | 2,602 | 2,947\n16: 1,337 | 1,746 | 2,120 | 2,583 | 2,921\n17: 1,333 | 1,740 | 2,110 | 2,567 | 2,898\n18: 1,330 | 1,734 | 2,101 | 2,552 | 2,878\n19: 1,328 | 1,729 | 2,093 | 2,539 | 2,861\n20: 1,325 | 1,725 | 2,086 | 2,528 | 2,845\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 2,5% | 2% | 1% | 0,2% | 0,1%):\n6: 14,449 | 15,033 | 16,812 | 20,791 | 22,457\n7: 16,013 | 16,622 | 18,472 | 22,601 | 24,322\n8: 17,534 | 18,168 | 20,090 | 24,352 | 26,125\n9: 19,023 | 19,679 | 21,666 | 26,056 | 27,877\n10: 20,483 | 21,161 | 23,209 | 27,722 | 29,588\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 99% | 98% | 97,5% | 95% | 90%):\n8: 1,646 | 2,032 | 2,180 | 2,733 | 3,490\n9: 2,088 | 2,532 | 2,700 | 3,325 | 4,168\n10: 2,558 | 3,059 | 3,247 | 3,940 | 4,865\n11: 3,053 | 3,609 | 3,816 | 4,575 | 5,578\n12: 3,571 | 4,178 | 4,404 | 5,226 | 6,304",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "7 meses;"
+   },
+   {
+    "letra": "B",
+    "texto": "11 meses;"
+   },
+   {
+    "letra": "C",
+    "texto": "14 meses;"
+   },
+   {
+    "letra": "D",
+    "texto": "18 meses;"
+   },
+   {
+    "letra": "E",
+    "texto": "20 meses."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-51",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma agência reguladora recebe, em média, uma denúncia a cada 15 minutos. Se o número de denúncias em um período qualquer segue distribuição de Poisson, a probabilidade de que, no intervalo de 1 hora, cheguem pelo menos 2 denúncias, sabendo-se que pelo menos uma denúncia terá chegado, é de:",
+  "textoBase": "Para a resolução das questões de Matemática e Estatística, pode ser necessário utilizar alguns dos resultados a seguir (no caderno, o cabeçalho remete por engano às \"questões 61 a 70\").\n\nProbabilidades aproximadas da Normal padrão (Z ~ N(0,1)):\nP(Z>0.25) = 0.40 | P(Z>0.5) = 0.31\nP(Z>0.8) = 0.21 | P(Z>1) = 0.16\nP(Z>1.2) = 0.12 | P(Z>1.28) = 0.1\nP(Z>1.5) = 0.07 | P(Z>1.64) = 0.05\nP(Z>1,96) = 0.025 | P(Z>2) = 0.02\nP(Z>2,33) = 0,01 | P(Z>2.5) = 0.06\nP(Z>2,575) = 0,005 | P(Z>3) = 0.013\n\nValores aproximados da função exponencial:\nexp(-1/40) = 0.97 | exp(-1) = 0,368\nexp(-2) = 0,135 | exp(-4) = 0,018\n\nValores aproximados da função logaritmo natural: ln(2) = 0,7 | ln(3) = 1,1 | ln(4) = 1,4.\n\nDistribuição t de Student (graus de liberdade; área de extremidade superior 10% | 5% | 2,5% | 1% | 0,5%):\n15: 1,341 | 1,753 | 2,131 | 2,602 | 2,947\n16: 1,337 | 1,746 | 2,120 | 2,583 | 2,921\n17: 1,333 | 1,740 | 2,110 | 2,567 | 2,898\n18: 1,330 | 1,734 | 2,101 | 2,552 | 2,878\n19: 1,328 | 1,729 | 2,093 | 2,539 | 2,861\n20: 1,325 | 1,725 | 2,086 | 2,528 | 2,845\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 2,5% | 2% | 1% | 0,2% | 0,1%):\n6: 14,449 | 15,033 | 16,812 | 20,791 | 22,457\n7: 16,013 | 16,622 | 18,472 | 22,601 | 24,322\n8: 17,534 | 18,168 | 20,090 | 24,352 | 26,125\n9: 19,023 | 19,679 | 21,666 | 26,056 | 27,877\n10: 20,483 | 21,161 | 23,209 | 27,722 | 29,588\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 99% | 98% | 97,5% | 95% | 90%):\n8: 1,646 | 2,032 | 2,180 | 2,733 | 3,490\n9: 2,088 | 2,532 | 2,700 | 3,325 | 4,168\n10: 2,558 | 3,059 | 3,247 | 3,940 | 4,865\n11: 3,053 | 3,609 | 3,816 | 4,575 | 5,578\n12: 3,571 | 4,178 | 4,404 | 5,226 | 6,304",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "72/910;"
+   },
+   {
+    "letra": "B",
+    "texto": "18/125;"
+   },
+   {
+    "letra": "C",
+    "texto": "288/982;"
+   },
+   {
+    "letra": "D",
+    "texto": "91/100;"
+   },
+   {
+    "letra": "E",
+    "texto": "455/491."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-52",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "A proporção de emissões de títulos imobiliários com suspeita de irregularidade em um ano pode ser representada por uma variável aleatória contínua X com função de densidade:\n\nf(x) = (θ+1)x^θ, 0<x<1\n\nDeseja-se conduzir uma análise probabilística dessa proporção em 2024; porém, para isso, é preciso estimar o parâmetro θ. Nos últimos 5 anos, a proporção anual registrada foi: 0,3; 0,2; 0,6; 0,7 e 0,2.\n\nConsiderando que esses registros sejam observações de uma amostra aleatória simples da população referenciada por f(x), a estimativa do parâmetro θ a partir dessa amostra, obtida pelo método dos momentos, é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "-2/3;"
+   },
+   {
+    "letra": "B",
+    "texto": "-1/3;"
+   },
+   {
+    "letra": "C",
+    "texto": "1/3;"
+   },
+   {
+    "letra": "D",
+    "texto": "2/5;"
+   },
+   {
+    "letra": "E",
+    "texto": "2/3."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-53",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que o tempo X, em dias, até que uma debênture incentivada aumente seu valor de mercado em 30%, seja uma variável aleatória com função de densidade\n\nf(x) = θ²·x·e^(−θx); x > 0.\n\nO tempo médio registrado, com base nas observações de uma amostra aleatória simples, foi de 400 dias. Com base nessa amostra, a estimativa de máxima verossimilhança do parâmetro θ é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1/40;"
+   },
+   {
+    "letra": "B",
+    "texto": "1/80;"
+   },
+   {
+    "letra": "C",
+    "texto": "1/100;"
+   },
+   {
+    "letra": "D",
+    "texto": "1/200;"
+   },
+   {
+    "letra": "E",
+    "texto": "1/400."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-54",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um indicador de desempenho das instituições que atuam no mercado financeiro brasileiro é avaliado com base nas 8 observações de uma amostra aleatória simples, considerando 8 dessas instituições. O desvio padrão amostral do indicador foi igual a 8. Supondo que a distribuição dos valores do indicador no universo em estudo seja Normal, o limite inferior do intervalo de confiança de 95% para a variância populacional é, aproximadamente (considere probabilidades iguais nas caudas):",
+  "textoBase": "Para a resolução das questões de Matemática e Estatística, pode ser necessário utilizar alguns dos resultados a seguir (no caderno, o cabeçalho remete por engano às \"questões 61 a 70\").\n\nProbabilidades aproximadas da Normal padrão (Z ~ N(0,1)):\nP(Z>0.25) = 0.40 | P(Z>0.5) = 0.31\nP(Z>0.8) = 0.21 | P(Z>1) = 0.16\nP(Z>1.2) = 0.12 | P(Z>1.28) = 0.1\nP(Z>1.5) = 0.07 | P(Z>1.64) = 0.05\nP(Z>1,96) = 0.025 | P(Z>2) = 0.02\nP(Z>2,33) = 0,01 | P(Z>2.5) = 0.06\nP(Z>2,575) = 0,005 | P(Z>3) = 0.013\n\nValores aproximados da função exponencial:\nexp(-1/40) = 0.97 | exp(-1) = 0,368\nexp(-2) = 0,135 | exp(-4) = 0,018\n\nValores aproximados da função logaritmo natural: ln(2) = 0,7 | ln(3) = 1,1 | ln(4) = 1,4.\n\nDistribuição t de Student (graus de liberdade; área de extremidade superior 10% | 5% | 2,5% | 1% | 0,5%):\n15: 1,341 | 1,753 | 2,131 | 2,602 | 2,947\n16: 1,337 | 1,746 | 2,120 | 2,583 | 2,921\n17: 1,333 | 1,740 | 2,110 | 2,567 | 2,898\n18: 1,330 | 1,734 | 2,101 | 2,552 | 2,878\n19: 1,328 | 1,729 | 2,093 | 2,539 | 2,861\n20: 1,325 | 1,725 | 2,086 | 2,528 | 2,845\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 2,5% | 2% | 1% | 0,2% | 0,1%):\n6: 14,449 | 15,033 | 16,812 | 20,791 | 22,457\n7: 16,013 | 16,622 | 18,472 | 22,601 | 24,322\n8: 17,534 | 18,168 | 20,090 | 24,352 | 26,125\n9: 19,023 | 19,679 | 21,666 | 26,056 | 27,877\n10: 20,483 | 21,161 | 23,209 | 27,722 | 29,588\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 99% | 98% | 97,5% | 95% | 90%):\n8: 1,646 | 2,032 | 2,180 | 2,733 | 3,490\n9: 2,088 | 2,532 | 2,700 | 3,325 | 4,168\n10: 2,558 | 3,059 | 3,247 | 3,940 | 4,865\n11: 3,053 | 3,609 | 3,816 | 4,575 | 5,578\n12: 3,571 | 4,178 | 4,404 | 5,226 | 6,304",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "16;"
+   },
+   {
+    "letra": "B",
+    "texto": "20;"
+   },
+   {
+    "letra": "C",
+    "texto": "24;"
+   },
+   {
+    "letra": "D",
+    "texto": "28;"
+   },
+   {
+    "letra": "E",
+    "texto": "32."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-55",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista busca evidenciar estatisticamente a conjectura de que a valorização média das cotas dos fundos imobiliários negociados no mercado em 2023 tenha sido superior a 15%. Supõe-se que as valorizações das cotas sigam distribuição Normal, sendo o desvio padrão desconhecido. Com base nas observações de uma amostra aleatória de tamanho 16, ele observa que a valorização média foi de 15,85%, com desvio padrão amostral igual a 2%. Considerando os três níveis de significância usuais (0,01, 0,05 e 0,1), a conjectura investigada:",
+  "textoBase": "Para a resolução das questões de Matemática e Estatística, pode ser necessário utilizar alguns dos resultados a seguir (no caderno, o cabeçalho remete por engano às \"questões 61 a 70\").\n\nProbabilidades aproximadas da Normal padrão (Z ~ N(0,1)):\nP(Z>0.25) = 0.40 | P(Z>0.5) = 0.31\nP(Z>0.8) = 0.21 | P(Z>1) = 0.16\nP(Z>1.2) = 0.12 | P(Z>1.28) = 0.1\nP(Z>1.5) = 0.07 | P(Z>1.64) = 0.05\nP(Z>1,96) = 0.025 | P(Z>2) = 0.02\nP(Z>2,33) = 0,01 | P(Z>2.5) = 0.06\nP(Z>2,575) = 0,005 | P(Z>3) = 0.013\n\nValores aproximados da função exponencial:\nexp(-1/40) = 0.97 | exp(-1) = 0,368\nexp(-2) = 0,135 | exp(-4) = 0,018\n\nValores aproximados da função logaritmo natural: ln(2) = 0,7 | ln(3) = 1,1 | ln(4) = 1,4.\n\nDistribuição t de Student (graus de liberdade; área de extremidade superior 10% | 5% | 2,5% | 1% | 0,5%):\n15: 1,341 | 1,753 | 2,131 | 2,602 | 2,947\n16: 1,337 | 1,746 | 2,120 | 2,583 | 2,921\n17: 1,333 | 1,740 | 2,110 | 2,567 | 2,898\n18: 1,330 | 1,734 | 2,101 | 2,552 | 2,878\n19: 1,328 | 1,729 | 2,093 | 2,539 | 2,861\n20: 1,325 | 1,725 | 2,086 | 2,528 | 2,845\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 2,5% | 2% | 1% | 0,2% | 0,1%):\n6: 14,449 | 15,033 | 16,812 | 20,791 | 22,457\n7: 16,013 | 16,622 | 18,472 | 22,601 | 24,322\n8: 17,534 | 18,168 | 20,090 | 24,352 | 26,125\n9: 19,023 | 19,679 | 21,666 | 26,056 | 27,877\n10: 20,483 | 21,161 | 23,209 | 27,722 | 29,588\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 99% | 98% | 97,5% | 95% | 90%):\n8: 1,646 | 2,032 | 2,180 | 2,733 | 3,490\n9: 2,088 | 2,532 | 2,700 | 3,325 | 4,168\n10: 2,558 | 3,059 | 3,247 | 3,940 | 4,865\n11: 3,053 | 3,609 | 3,816 | 4,575 | 5,578\n12: 3,571 | 4,178 | 4,404 | 5,226 | 6,304",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "foi evidenciada apenas aos níveis 0,05 e 0,1, o que resulta da comparação do valor da estatística de teste com os valores críticos 1,64 e 1,28;"
+   },
+   {
+    "letra": "B",
+    "texto": "foi evidenciada apenas ao nível 0,1, o que se conclui a partir da comparação do valor da estatística de teste com os valores críticos 1,96 e 1,64;"
+   },
+   {
+    "letra": "C",
+    "texto": "foi evidenciada apenas ao nível 0,1, o que se conclui a partir da comparação do valor da estatística de teste com os valores críticos 1,64 e 1,28;"
+   },
+   {
+    "letra": "D",
+    "texto": "foi evidenciada apenas ao nível 0,1, o que se conclui a partir da comparação do valor da estatística de teste com os valores críticos 1,753 e 1,341;"
+   },
+   {
+    "letra": "E",
+    "texto": "não foi evidenciada a nenhum dos três níveis, o que se conclui comparando o valor da estatística de teste com os valores 2,947, 2,131 e 1,753."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-56",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "O número de fraudes anuais detectadas no mercado financeiro, nos últimos 16 anos, foi registrado por um auditor. Ele deseja testar se o resultado fornece evidência de que a média anual de fraudes no mercado é inferior a 4, supondo que esses 16 registros constituam observações de uma amostra aleatória simples obtida a partir de uma população Normal. A variância dessa população é conhecida e igual a 25. Nessas condições, o auditor obterá evidência estatística de que a média populacional é inferior a 4, ao nível de significância 0,1, se a média na amostra for menor ou igual a:",
+  "textoBase": "Para a resolução das questões de Matemática e Estatística, pode ser necessário utilizar alguns dos resultados a seguir (no caderno, o cabeçalho remete por engano às \"questões 61 a 70\").\n\nProbabilidades aproximadas da Normal padrão (Z ~ N(0,1)):\nP(Z>0.25) = 0.40 | P(Z>0.5) = 0.31\nP(Z>0.8) = 0.21 | P(Z>1) = 0.16\nP(Z>1.2) = 0.12 | P(Z>1.28) = 0.1\nP(Z>1.5) = 0.07 | P(Z>1.64) = 0.05\nP(Z>1,96) = 0.025 | P(Z>2) = 0.02\nP(Z>2,33) = 0,01 | P(Z>2.5) = 0.06\nP(Z>2,575) = 0,005 | P(Z>3) = 0.013\n\nValores aproximados da função exponencial:\nexp(-1/40) = 0.97 | exp(-1) = 0,368\nexp(-2) = 0,135 | exp(-4) = 0,018\n\nValores aproximados da função logaritmo natural: ln(2) = 0,7 | ln(3) = 1,1 | ln(4) = 1,4.\n\nDistribuição t de Student (graus de liberdade; área de extremidade superior 10% | 5% | 2,5% | 1% | 0,5%):\n15: 1,341 | 1,753 | 2,131 | 2,602 | 2,947\n16: 1,337 | 1,746 | 2,120 | 2,583 | 2,921\n17: 1,333 | 1,740 | 2,110 | 2,567 | 2,898\n18: 1,330 | 1,734 | 2,101 | 2,552 | 2,878\n19: 1,328 | 1,729 | 2,093 | 2,539 | 2,861\n20: 1,325 | 1,725 | 2,086 | 2,528 | 2,845\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 2,5% | 2% | 1% | 0,2% | 0,1%):\n6: 14,449 | 15,033 | 16,812 | 20,791 | 22,457\n7: 16,013 | 16,622 | 18,472 | 22,601 | 24,322\n8: 17,534 | 18,168 | 20,090 | 24,352 | 26,125\n9: 19,023 | 19,679 | 21,666 | 26,056 | 27,877\n10: 20,483 | 21,161 | 23,209 | 27,722 | 29,588\n\nDistribuição qui-quadrado (graus de liberdade; área de extremidade superior 99% | 98% | 97,5% | 95% | 90%):\n8: 1,646 | 2,032 | 2,180 | 2,733 | 3,490\n9: 2,088 | 2,532 | 2,700 | 3,325 | 4,168\n10: 2,558 | 3,059 | 3,247 | 3,940 | 4,865\n11: 3,053 | 3,609 | 3,816 | 4,575 | 5,578\n12: 3,571 | 4,178 | 4,404 | 5,226 | 6,304",
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1,6;"
+   },
+   {
+    "letra": "B",
+    "texto": "1,8;"
+   },
+   {
+    "letra": "C",
+    "texto": "2,4;"
+   },
+   {
+    "letra": "D",
+    "texto": "3,6;"
+   },
+   {
+    "letra": "E",
+    "texto": "5,6."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-58",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um gestor avalia a expectativa de rentabilidade mensal de um fundo de ações utilizando o modelo de regressão linear clássico 𝑦 = β0 + β1 x + ϵ, em que y é a rentabilidade, x é um indicador econômico, β0 e β1 são parâmetros a serem estimados por mínimos quadrados e ϵ é o termo de erro. O modelo satisfaz aos pressupostos para estimação por mínimos quadrados. Com base em uma amostra de 3 meses, na qual os valores observados da variável explicativa x foram x1 = 1, x2 = 2 e x3 = 2, o modelo estimado conduziu aos resíduos e1 = 2, e2 = 1 e e3 = 1. A estimativa, baseada no estimador não viciado, para a covariância entre os estimadores de β0 e β1 , é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "- 4;"
+   },
+   {
+    "letra": "B",
+    "texto": "- 5;"
+   },
+   {
+    "letra": "C",
+    "texto": "-10;"
+   },
+   {
+    "letra": "D",
+    "texto": "-15;"
+   },
+   {
+    "letra": "E",
+    "texto": "-20."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-59",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.8
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista financeiro tenta prever a rentabilidade anual futura de um ativo, em termos reais. Ele considera que a rentabilidade real (em %) siga, ao longo dos anos, um modelo AR(1): yₜ = φ₀ + φ₁yₜ₋₁ + εₜ, em que t é o ano, E(εₜ) = 0 e corr(εₜ, εₜ₋ₛ) = 0, para s = 1, 2, ... . Sabe-se que a rentabilidade real prevista pelo modelo para o longuíssimo prazo foi de 4% ao ano.\n\nSe a estimativa obtida para o parâmetro φ₁ foi 0,8, a estimativa do parâmetro φ₀ foi:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,2;"
+   },
+   {
+    "letra": "B",
+    "texto": "0,4;"
+   },
+   {
+    "letra": "C",
+    "texto": "0,5;"
+   },
+   {
+    "letra": "D",
+    "texto": "0,6;"
+   },
+   {
+    "letra": "E",
+    "texto": "0,8."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-cvm-2024-analista-ciencia-dados-tarde-60",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.85
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere duas séries temporais x e y, ambas integradas de ordem 1, ou I(1), representando a evolução de agregados macroeconômicos no tempo. Ao aplicarmos o teste de raiz unitária ADF aos resíduos da regressão linear de y em x (com valores críticos propostos por Engle-Granger para aplicá-lo a resíduos de uma regressão), verifica-se que a hipótese nula não é rejeitada, aos níveis usuais. É correto concluir que essas séries: (Obs: os valores críticos propostos por Engle-Granger para esse tipo de teste não são necessários para a resolução da questão)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "são cointegradas, pois tanto as séries quanto os resíduos são estacionários, o que torna a regressão entre elas válida;"
+   },
+   {
+    "letra": "B",
+    "texto": "não são cointegradas, pois, apesar de serem estacionárias, os resíduos da regressão entre elas não são estacionários;"
+   },
+   {
+    "letra": "C",
+    "texto": "são cointegradas, pois, embora não sejam estacionárias, os resíduos da regressão entre elas são estacionários;"
+   },
+   {
+    "letra": "D",
+    "texto": "não são cointegradas, pois não são estacionárias e os resíduos da regressão entre elas não possuem raiz unitária;"
+   },
+   {
+    "letra": "E",
+    "texto": "não são cointegradas, pois, embora não sejam estacionárias, os resíduos da regressão entre elas possuem raiz unitária."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-16",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.7
+   },
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma urna há 3 bolas brancas, 4 amarelas, 5 vermelhas e 6 pretas. São retiradas ao acaso dessa urna N bolas. Se há certeza de que, entre as bolas retiradas há, pelo menos, uma bola amarela ou uma bola preta, o menor valor possível de N é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "8."
+   },
+   {
+    "letra": "B",
+    "texto": "9."
+   },
+   {
+    "letra": "C",
+    "texto": "10."
+   },
+   {
+    "letra": "D",
+    "texto": "11."
+   },
+   {
+    "letra": "E",
+    "texto": "12."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-17",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.7
+   },
+   {
+    "id": "matematica-basica",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma empresa possui 32 funcionários que trabalham nos setores A, B e C. Sabe-se que 20 funcionários trabalham no setor A, 14 funcionários trabalham no setor B e 9 funcionários trabalham no setor C. Há funcionários que trabalham simultaneamente nos setores A e B, há funcionários que trabalham simultaneamente nos setores A e C, mas nenhum funcionário trabalha simultaneamente nos setores B e C.\n\nO número de funcionários que trabalha apenas no setor A é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "4."
+   },
+   {
+    "letra": "B",
+    "texto": "5."
+   },
+   {
+    "letra": "C",
+    "texto": "6."
+   },
+   {
+    "letra": "D",
+    "texto": "8."
+   },
+   {
+    "letra": "E",
+    "texto": "9."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-18",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Alberto tem dois filhos cujas idades têm 1 ano de diferença. Hoje, a idade do pai é o triplo da soma das idades dos filhos e daqui a 22 anos a idade do pai será igual à soma das idades dos filhos. Alberto tem hoje",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "27 anos."
+   },
+   {
+    "letra": "B",
+    "texto": "33 anos."
+   },
+   {
+    "letra": "C",
+    "texto": "36 anos."
+   },
+   {
+    "letra": "D",
+    "texto": "39 anos."
+   },
+   {
+    "letra": "E",
+    "texto": "45 anos."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-19",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma mesa retangular está encostada em uma parede, possui dois lugares de um lado, dois lugares do outro e um na cabeceira, como mostra a figura (não reproduzida).\n\nAlberto e mais 4 amigos vão ocupar esses 5 lugares, mas Alberto não quer ficar na cabeceira. O número de maneiras que as 5 pessoas podem ficar dispostas em volta dessa mesa e atender à restrição de Alberto é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "48."
+   },
+   {
+    "letra": "B",
+    "texto": "60."
+   },
+   {
+    "letra": "C",
+    "texto": "72."
+   },
+   {
+    "letra": "D",
+    "texto": "96."
+   },
+   {
+    "letra": "E",
+    "texto": "120."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-20",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere a frase popular:\n\n“Quem não deve, não teme”\n\nUma frase logicamente equivalente é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Quem não teme não deve."
+   },
+   {
+    "letra": "B",
+    "texto": "Quem deve, teme."
+   },
+   {
+    "letra": "C",
+    "texto": "Quem teme, deve."
+   },
+   {
+    "letra": "D",
+    "texto": "Alguém deve e não teme."
+   },
+   {
+    "letra": "E",
+    "texto": "Alguém teme ou deve."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-21",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Antônio teve seu aluguel reajustado em 10%. O valor do aluguel reajustado é R$ 2772,00. O valor do aluguel de Antônio antes do reajuste era",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "R$ 2072,00."
+   },
+   {
+    "letra": "B",
+    "texto": "R$ 2494,80."
+   },
+   {
+    "letra": "C",
+    "texto": "R$ 2520,00."
+   },
+   {
+    "letra": "D",
+    "texto": "R$ 2507,70."
+   },
+   {
+    "letra": "E",
+    "texto": "R$ 2527,20."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-22",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere a lista de números: 2, 1, 5, 3, 5, 8, 2, 7, x, 4, 6. Sabe-se que essa lista tem moda única igual a 2. A mediana dessa lista de números é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2."
+   },
+   {
+    "letra": "B",
+    "texto": "3."
+   },
+   {
+    "letra": "C",
+    "texto": "4."
+   },
+   {
+    "letra": "D",
+    "texto": "5."
+   },
+   {
+    "letra": "E",
+    "texto": "6."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-23",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere a sentença:\n\n“Se Pedro é senador e Simone não é deputada federal, então Carlota é vereadora”.\n\nSabe-se que a sentença dada é FALSA. É então correto concluir que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Pedro é senador, Simone não é deputada federal, Carlota não é vereadora."
+   },
+   {
+    "letra": "B",
+    "texto": "Pedro não é senador, Simone é deputada federal, Carlota é vereadora."
+   },
+   {
+    "letra": "C",
+    "texto": "Pedro é senador, Simone não é deputada federal, Carlota é vereadora."
+   },
+   {
+    "letra": "D",
+    "texto": "Pedro não é senador, Simone é deputada federal, Carlota não é vereadora."
+   },
+   {
+    "letra": "E",
+    "texto": "Pedro não é senador, Simone não é deputada federal, Carlota não é vereadora."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-24",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "João foi a pé de sua casa até a casa de Maria. Para isso, ele caminhou duas quadras para o norte (N), uma quadra para o leste (L), mais uma quadra para o norte (N) e, finalmente, duas quadras para oeste (O). O caminho percorrido por João pode ser representado por: NNLNOO. João voltou para casa percorrendo o mesmo caminho em sentido contrário. Usando o mesmo tipo de representação (use S para representar sul, se necessário), o caminho de volta para casa de João é representado por",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "SSOSLL."
+   },
+   {
+    "letra": "B",
+    "texto": "OONLNN."
+   },
+   {
+    "letra": "C",
+    "texto": "OOSLSS."
+   },
+   {
+    "letra": "D",
+    "texto": "LLNLNN."
+   },
+   {
+    "letra": "E",
+    "texto": "LLSOSS."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-25",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma determinada cidade, se chover em um dia a probabilidade de chover no dia seguinte é 60%. Se não chover em um dia, a probabilidade de chover no dia seguinte é 10%. Hoje não choveu nessa cidade. A probabilidade de não chover depois de amanhã é de",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "90%."
+   },
+   {
+    "letra": "B",
+    "texto": "85%."
+   },
+   {
+    "letra": "C",
+    "texto": "81%."
+   },
+   {
+    "letra": "D",
+    "texto": "76%."
+   },
+   {
+    "letra": "E",
+    "texto": "72%."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpgo-2022-analista-informatica-35",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere os operadores lógicos listados a seguir, apresentados na ordem decrescente de precedência de cada operação.\n\n~ : Negação (not)\n& : Conjunção (and)\n| : Disjunção (or)\nV : Disjunção exclusiva (xor)\n\nDado que P e Q são variáveis lógicas, no domínio [True, False], assinale a expressão equivalente a P V Q.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "( ~P | Q) & ( P | ~Q)"
+   },
+   {
+    "letra": "B",
+    "texto": "( P & Q) & ( ~P | Q)"
+   },
+   {
+    "letra": "C",
+    "texto": "~( P & ~Q)"
+   },
+   {
+    "letra": "D",
+    "texto": "~( P & Q) & ( P | Q)"
+   },
+   {
+    "letra": "E",
+    "texto": "~( P & Q) | ( P & Q)"
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-21",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Seja A uma matriz 4 x 4 cujo determinante é igual a 2. O determinante da matriz 3A é igual a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "6;"
+   },
+   {
+    "letra": "B",
+    "texto": "12;"
+   },
+   {
+    "letra": "C",
+    "texto": "24;"
+   },
+   {
+    "letra": "D",
+    "texto": "64;"
+   },
+   {
+    "letra": "E",
+    "texto": "162."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-22",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma das raízes do polinômio P(x) = x³ + 2x² − 5x + m é 2.\n\nO produto das outras duas raízes desse polinômio é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "3;"
+   },
+   {
+    "letra": "B",
+    "texto": "−3;"
+   },
+   {
+    "letra": "C",
+    "texto": "6;"
+   },
+   {
+    "letra": "D",
+    "texto": "−6;"
+   },
+   {
+    "letra": "E",
+    "texto": "−4."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-23",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Duas urnas A e B têm, cada uma, 9 bolas numeradas. Na urna A há 4 bolas com números ímpares e 5 bolas com números pares. Na urna B há 5 bolas com números ímpares e 4 bolas com números pares. Retira-se, aleatoriamente, uma bola de cada urna. A probabilidade de que o produto dos números das bolas retiradas seja par é:\n\n1\n;\n2",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1/2;"
+   },
+   {
+    "letra": "B",
+    "texto": "4/9;"
+   },
+   {
+    "letra": "C",
+    "texto": "5/9;"
+   },
+   {
+    "letra": "D",
+    "texto": "20/81;"
+   },
+   {
+    "letra": "E",
+    "texto": "61/81."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-24",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O número de anagramas da palavra ASSADO que não têm as 2 letras S juntas é:\n\nOBS.: Anagramas de uma palavra são as permutações das letras dessa palavra.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "720;"
+   },
+   {
+    "letra": "B",
+    "texto": "360;"
+   },
+   {
+    "letra": "C",
+    "texto": "120;"
+   },
+   {
+    "letra": "D",
+    "texto": "84;"
+   },
+   {
+    "letra": "E",
+    "texto": "72."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-25",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Dadas as matrizes A = [−1 0; 2 3] e B = [2 −1; 1 2] (linhas separadas por “;”), a soma dos elementos da matriz AB − BA é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0;"
+   },
+   {
+    "letra": "B",
+    "texto": "2;"
+   },
+   {
+    "letra": "C",
+    "texto": "4;"
+   },
+   {
+    "letra": "D",
+    "texto": "6;"
+   },
+   {
+    "letra": "E",
+    "texto": "8."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-26",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um retângulo, a base é o triplo da altura e x é o menor ângulo formado por suas diagonais.\n\nO valor de sen(x) + cos(x) é:\n\nObs: É dada a fórmula sen(2θ) = 2 ∙ sen(θ) ∙ cos(θ)",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1,2;"
+   },
+   {
+    "letra": "B",
+    "texto": "1,4;"
+   },
+   {
+    "letra": "C",
+    "texto": "1,5;"
+   },
+   {
+    "letra": "D",
+    "texto": "1,6;"
+   },
+   {
+    "letra": "E",
+    "texto": "1,8."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-mpsc-2022-analista-ti-27",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "No sistema\n\n3a + b + c + d = 16\na + 3b + c + d = 6\na + b + 3c + d = 14\na + b + c + 3d = 12\n\no valor de a é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "–1;"
+   },
+   {
+    "letra": "B",
+    "texto": "1;"
+   },
+   {
+    "letra": "C",
+    "texto": "2;"
+   },
+   {
+    "letra": "D",
+    "texto": "3;"
+   },
+   {
+    "letra": "E",
+    "texto": "4."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-27",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A chance de um evento que ocorre com probabilidade p é definida como c = p/(1-p).\n\nQuando queremos entender a associação de um fator com um evento de interesse, em geral computamos a razão de chances, r = c_0/c_1, onde c_0 é a chance sem a exposição e c_1 é a chance com a exposição.\n\nSuponha que um analista dispõe de um conjunto de dados binários Y = (Y_1,..., Y_n), com Y_i tomando valores em {0, 1} contendo o resultado de um teste de Covid-19 em n pacientes e que X = (X_1, ..., X_n) é um conjunto de covariáveis também binárias que indicam se o indivíduo foi (X_i = 1) ou não (X_i = 0) a uma festa nos últimos dez dias.\n\nO analista quer determinar se a variável X está significativamente associada com o resultado do teste, Y.\n\nPara tanto, ajusta um modelo de regressão logística utilizando Y como variável resposta, um termo de intercepto e X como covariável.\n\nEle obtém uma estimativa b0 para o intercepto, com erro padrão s0 e, para o coeficiente de X, uma estimativa b1 erro padrão s1.\n\nO intervalo de confiança de 90% para a razão de chances é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(exp(b1 - 1.64*s1), exp(b1 + 1.64*s1));"
+   },
+   {
+    "letra": "B",
+    "texto": "(invlogit(b1-b0 - 1.64*(s0 + s1), invlogit(b1-b0 + 1.64*(s0 + s1)));"
+   },
+   {
+    "letra": "C",
+    "texto": "(invlogit(b1 - 1.96*s1), invlogit(b1 + 1.96*s1));"
+   },
+   {
+    "letra": "D",
+    "texto": "(invlogit(b1-b0 - 1.96*(s0 + s1), invlogit(b1-b0 + 1.96*(s0 + s1)));"
+   },
+   {
+    "letra": "E",
+    "texto": "(exp(b1 - 1.96*s1), exp(b1 + 1.96*s1))."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-28",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere um conjunto de dados com n = 10 observações, cujas nove primeiras observações são\n\n7,6   4,1   8,8   4,2   5,1   7,4   8,8   5,9   3,1\n\nSabendo-se que a média amostral do conjunto completo é x_bar = 4,2, a amplitude dos dados é:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "4,2;"
+   },
+   {
+    "letra": "B",
+    "texto": "5,7;"
+   },
+   {
+    "letra": "C",
+    "texto": "16,1;"
+   },
+   {
+    "letra": "D",
+    "texto": "17,2;"
+   },
+   {
+    "letra": "E",
+    "texto": "21,8."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tjdft-2022-analista-dados-29",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista é contratado para analisar dados de volume de suco de laranja produzido em duas fábricas da mesma empresa. Suponha que sejam medidos 16 lotes na fábrica A e 61 lotes na fábrica B, e que as médias amostrais tenham sido A_bar = 104 e B_bar = 112, com somas de desvios quadráticos em relação à média S^2_A = 40.000 e S^2_B = 100.000, respectivamente. A chefia quer saber se uma fábrica tem menor variabilidade em relação à outra. O teste a ser usado e o valor da sua estatística de teste são, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "teste T e o valor da estatística é -1.6;"
+   },
+   {
+    "letra": "B",
+    "texto": "teste T e o valor da estatística é -0.8;"
+   },
+   {
+    "letra": "C",
+    "texto": "teste F e o valor da estatística é -0.8;"
+   },
+   {
+    "letra": "D",
+    "texto": "teste F e o valor da estatística é 0.8;"
+   },
+   {
+    "letra": "E",
+    "texto": "teste F e o valor da estatística é 1.6."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-11",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma distribuidora de produtos químicos recebeu 1600 litros de certo composto e deve distribuir toda essa quantidade entre 5 laboratórios em partes proporcionais aos números 3, 4, 5, 6 e 7. O laboratório que receber a menor quantidade receberá",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "190 litros."
+   },
+   {
+    "letra": "B",
+    "texto": "192 litros."
+   },
+   {
+    "letra": "C",
+    "texto": "194 litros."
+   },
+   {
+    "letra": "D",
+    "texto": "196 litros."
+   },
+   {
+    "letra": "E",
+    "texto": "198 litros."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-12",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Flávio é engenheiro e seu salário é constituído de duas partes: 60% do valor bruto referem-se ao trabalho de escritório e 40%, pelas visitas às obras. Flávio foi promovido; com isso, a parte do seu salário referente a visitas às obras teve aumento de 100%, mas a outra parte permaneceu igual. Sobre o novo salário, a parte relativa ao trabalho de escritório representa, aproximadamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "37%."
+   },
+   {
+    "letra": "B",
+    "texto": "39%."
+   },
+   {
+    "letra": "C",
+    "texto": "41%."
+   },
+   {
+    "letra": "D",
+    "texto": "43%."
+   },
+   {
+    "letra": "E",
+    "texto": "45%."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-13",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.7
+   },
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Milton, Nei e Otávio são técnicos e trabalham no interior do estado da Paraíba. Neste ano de 2022, os três fizeram cursos de aperfeiçoamento no Centro de Treinamento (CT) em João Pessoa. Considere as informações:\n• Milton chegou no CT em 27 de abril e permaneceu lá por 40 dias.\n• Nei chegou no CT em 03 de maio e permaneceu lá por 37 dias.\n• Otávio chegou no CT em 25 de abril e permaneceu lá por 36 dias.\n\nNas informações acima, o dia de chegada e o dia da partida são considerados como dias de permanência no CT. O número de dias que Milton, Nei e Otávio estiveram juntos no CT foi",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "27."
+   },
+   {
+    "letra": "B",
+    "texto": "28."
+   },
+   {
+    "letra": "C",
+    "texto": "29."
+   },
+   {
+    "letra": "D",
+    "texto": "30."
+   },
+   {
+    "letra": "E",
+    "texto": "31."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-14",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Miguel, Artur e Heitor possuem idades diferentes e nasceram em cidades diferentes; um nasceu em Patos, outro em Cabedelo e outro em Santa Rita. As três afirmações seguintes sobre eles são verdadeiras:\n• Miguel é mais velho que o cabedelense.\n• Artur nasceu em Patos.\n• Heitor não é o mais novo.\n\nÉ correto concluir que",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Miguel é mais novo que Artur."
+   },
+   {
+    "letra": "B",
+    "texto": "Heitor nasceu em Santa Rita."
+   },
+   {
+    "letra": "C",
+    "texto": "o santa-ritense é o mais velho."
+   },
+   {
+    "letra": "D",
+    "texto": "o cabedelense é mais velho que Miguel."
+   },
+   {
+    "letra": "E",
+    "texto": "Artur é mais velho que o patoense."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-15",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.7
+   },
+   {
+    "id": "matematica-basica",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Carlos considera que um número é agradável quando a soma dos seus algarismos é 7 ou múltiplo de 7. Por exemplo, o ano de 2005 foi agradável pois 2 + 0 + 0 + 5 = 7, e o de 2039 será também, pois 2 + 0 + 3 + 9 = 14. Por esse critério, o número de anos agradáveis do século XX foi igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "7."
+   },
+   {
+    "letra": "B",
+    "texto": "10."
+   },
+   {
+    "letra": "C",
+    "texto": "11."
+   },
+   {
+    "letra": "D",
+    "texto": "13."
+   },
+   {
+    "letra": "E",
+    "texto": "14."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-16",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "O valor da expressão numérica\n\n(2^2022 − 2^2021 − 2^2020 + 2^2019) / (2^2020 − 2^2019)\n\né",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "5."
+   },
+   {
+    "letra": "B",
+    "texto": "4."
+   },
+   {
+    "letra": "C",
+    "texto": "3."
+   },
+   {
+    "letra": "D",
+    "texto": "2."
+   },
+   {
+    "letra": "E",
+    "texto": "1."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-17",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um número inteiro positivo é chamado de “quadrado perfeito” quando ele é o quadrado de um número inteiro positivo. Por exemplo, 16 é um quadrado perfeito pois é igual a 4².\n\nO número de quadrados perfeitos maiores do que 100 e menores do que 2023 é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "28."
+   },
+   {
+    "letra": "B",
+    "texto": "34."
+   },
+   {
+    "letra": "C",
+    "texto": "42."
+   },
+   {
+    "letra": "D",
+    "texto": "44."
+   },
+   {
+    "letra": "E",
+    "texto": "48."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-18",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Sobre 4 grandezas X, Y, Z e W sabe-se que:\n• A razão de W para X é 4:3\n• A razão de Y para Z é 3:2\n• A razão de Z para X é 1:6\n\nA razão de X+Y para Z+W é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "5:6"
+   },
+   {
+    "letra": "B",
+    "texto": "4:7"
+   },
+   {
+    "letra": "C",
+    "texto": "3:5"
+   },
+   {
+    "letra": "D",
+    "texto": "6:11"
+   },
+   {
+    "letra": "E",
+    "texto": "8:11"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt13-2022-analista-ti-19",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A soma de 2 números naturais é 22253. Um dos números é divisível por 10 e se retirarmos o algarismo das unidades desse número obtém-se o outro número. A diferença entre o maior e o menor número é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "13222."
+   },
+   {
+    "letra": "B",
+    "texto": "14644."
+   },
+   {
+    "letra": "C",
+    "texto": "15876."
+   },
+   {
+    "letra": "D",
+    "texto": "17732."
+   },
+   {
+    "letra": "E",
+    "texto": "18207."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-11",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.7
+   }
+  ],
+  "comando": null,
+  "enunciado": "Cinco pessoas formam uma fila. Essa fila será modificada com a seguinte sequência de trocas de posição: o 2º com o 4º, o 1º com o 3º, o 2º com o 5º e o 1º com o 4º. A pessoa que estava no 3º lugar na fila inicial estará, na fila final, no",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "1º lugar."
+   },
+   {
+    "letra": "B",
+    "texto": "2º lugar."
+   },
+   {
+    "letra": "C",
+    "texto": "3º lugar."
+   },
+   {
+    "letra": "D",
+    "texto": "4º lugar."
+   },
+   {
+    "letra": "E",
+    "texto": "5º lugar."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-12",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Certo supermercado anunciou a promoção que se vê na foto a seguir:\n\n[Foto de etiqueta: “WHISKY ESCOCÊS JOHNNIE WALKER BLACK LABEL 12 ANOS GARRAFA 1 L”, com o preço R$ 189,90 e, abaixo, o preço promocional R$ 189,63.]\n\nEsse desconto foi de, aproximadamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "15%."
+   },
+   {
+    "letra": "B",
+    "texto": "1,5%."
+   },
+   {
+    "letra": "C",
+    "texto": "0,15%."
+   },
+   {
+    "letra": "D",
+    "texto": "0,015%."
+   },
+   {
+    "letra": "E",
+    "texto": "0,0015%."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-13",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Considere verdadeira a afirmação:\n\n“Todos os corredores são magros”.\n\nObserve, a seguir, três conclusões da afirmação dada:\n\n1. Se João é magro então é corredor.\n2. Se João não é corredor, então não é magro.\n3. Se João não é magro então não é corredor.\n\nDenotando por V uma conclusão verdadeira e por F uma conclusão falsa, para as três conclusões dadas, temos, respectivamente,",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "V, V, V."
+   },
+   {
+    "letra": "B",
+    "texto": "F, V, V."
+   },
+   {
+    "letra": "C",
+    "texto": "F, F, V."
+   },
+   {
+    "letra": "D",
+    "texto": "V, V, F."
+   },
+   {
+    "letra": "E",
+    "texto": "V, F, F."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-14",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um terreno de 1280 m² foi dividido em 3 partes, proporcionais aos números: 2, 5/2 e 7/2.\n\nA área da maior parte, em m², é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "400."
+   },
+   {
+    "letra": "B",
+    "texto": "440."
+   },
+   {
+    "letra": "C",
+    "texto": "480."
+   },
+   {
+    "letra": "D",
+    "texto": "520."
+   },
+   {
+    "letra": "E",
+    "texto": "560."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-15",
+  "topicos": [
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Alberto deverá fazer um tratamento contínuo de fisioterapia durante longo tempo. Para isso, deverá fixar 2 dias na semana (de 7 dias) para realizar as atividades do tratamento, mas esses dias não podem ser seguidos. O número de maneiras diferentes em que esses 2 dias podem ser fixados é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "12."
+   },
+   {
+    "letra": "B",
+    "texto": "14."
+   },
+   {
+    "letra": "C",
+    "texto": "15."
+   },
+   {
+    "letra": "D",
+    "texto": "18."
+   },
+   {
+    "letra": "E",
+    "texto": "20."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-16",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um grupo de P pessoas, 54% são mulheres e as demais pessoas são homens. Trinta mulheres deixam o grupo e trinta novos homens passam a fazer parte do mesmo. Nesse novo grupo, os homens representam 61%. O valor de P é",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "200."
+   },
+   {
+    "letra": "B",
+    "texto": "220."
+   },
+   {
+    "letra": "C",
+    "texto": "240."
+   },
+   {
+    "letra": "D",
+    "texto": "250."
+   },
+   {
+    "letra": "E",
+    "texto": "260."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-17",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Michael coleciona moedas brasileiras, americanas e francesas. Para cada 3 moedas americanas Michael tem 7 moedas brasileiras e para cada 5 moedas brasileiras, ele tem 2 francesas.\n\nCom relação às moedas de Michael, a razão entre a quantidade de moedas brasileiras e a quantidade de moedas não brasileiras é igual a\n\n7",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "7/5."
+   },
+   {
+    "letra": "B",
+    "texto": "12/7."
+   },
+   {
+    "letra": "C",
+    "texto": "25/19."
+   },
+   {
+    "letra": "D",
+    "texto": "30/23."
+   },
+   {
+    "letra": "E",
+    "texto": "35/29."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-18",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.7
+   },
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "No Brasil, o Dia das Mães é comemorado no segundo domingo de maio. Em um determinado ano bissexto, o dia 1º de janeiro ocorreu em uma terça-feira. Lembrando que, em ano bissexto, fevereiro tem 29 dias, concluímos que, nesse ano, o Dia das Mães foi comemorado no dia",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "9 de maio."
+   },
+   {
+    "letra": "B",
+    "texto": "10 de maio."
+   },
+   {
+    "letra": "C",
+    "texto": "11 de maio."
+   },
+   {
+    "letra": "D",
+    "texto": "12 de maio."
+   },
+   {
+    "letra": "E",
+    "texto": "13 de maio."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-19",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.7
+   },
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Horácio tem 5 filhos. Cada um desses 5 filhos, também tem 5 filhos ou não tem filho algum. Horácio não tem bisnetos. Ao todo, somando filhos e netos, Horácio tem 20 descendentes. O número de descendentes de Horácio que não têm filhos é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "3."
+   },
+   {
+    "letra": "B",
+    "texto": "6."
+   },
+   {
+    "letra": "C",
+    "texto": "9."
+   },
+   {
+    "letra": "D",
+    "texto": "15."
+   },
+   {
+    "letra": "E",
+    "texto": "17."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-trt16-2022-analista-ti-20",
+  "topicos": [
+   {
+    "id": "raciocinio-logico",
+    "confianca": 0.7
+   },
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em uma caixa há 18 bolas. A bola mais leve pesa 20 gramas e a mais pesada, 24 gramas. O peso de cada bola é um número inteiro de gramas. É correto concluir que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "pelo menos uma bola pesa 22 gramas."
+   },
+   {
+    "letra": "B",
+    "texto": "nenhuma bola pesa 22 gramas."
+   },
+   {
+    "letra": "C",
+    "texto": "a média dos pesos de todas as bolas é 22 gramas."
+   },
+   {
+    "letra": "D",
+    "texto": "pelo menos 4 bolas têm o mesmo peso."
+   },
+   {
+    "letra": "E",
+    "texto": "a soma dos pesos de todas as bolas é maior do que 396 gramas."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-7",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Observe a amostra de dados contábeis (em milhares de reais) a seguir.\n\n132   202   185   214   240   186   183   180   203   204   138   98   194   295   103   222   104\n\nA mediana desse conjunto de dados, em milhares de reais, é igual a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "104."
+   },
+   {
+    "letra": "B",
+    "texto": "186."
+   },
+   {
+    "letra": "C",
+    "texto": "194."
+   },
+   {
+    "letra": "D",
+    "texto": "202."
+   },
+   {
+    "letra": "E",
+    "texto": "203."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-8",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Numa dada população, 10% dos eleitores votaram num certo candidato C a prefeito nas últimas eleições.\n\nSe quatro desses eleitores foram aleatoriamente sorteados (com reposição), a probabilidade de que exatamente dois tenham votado em C (e dois não tenham nele votado) é aproximadamente igual a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,1%."
+   },
+   {
+    "letra": "B",
+    "texto": "1,2%."
+   },
+   {
+    "letra": "C",
+    "texto": "4,9%."
+   },
+   {
+    "letra": "D",
+    "texto": "8,2%."
+   },
+   {
+    "letra": "E",
+    "texto": "14,8%."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-auditor-ti-9",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Em um teste, para os valores de um determinado parâmetro, de uma hipótese nula H₀ versus uma hipótese alternativa H₁, o nível de significância fixado indica:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "a maior probabilidade de erro tipo I que se aceita cometer."
+   },
+   {
+    "letra": "B",
+    "texto": "a maior probabilidade de erro tipo II que se aceita cometer."
+   },
+   {
+    "letra": "C",
+    "texto": "a menor probabilidade de erro tipo I que se aceita cometer."
+   },
+   {
+    "letra": "D",
+    "texto": "a menor probabilidade de erro tipo II que se aceita cometer."
+   },
+   {
+    "letra": "E",
+    "texto": "a menor probabilidade de erro de decisão que se aceita cometer."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2025-analista-ti-9",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Para se estimar a média μ de uma população suposta como normalmente distribuída com variância conhecida e igual a 16, uma amostra aleatória simples de tamanho 100 foi obtida e resultou numa média amostral igual a 30.\n\nDado que o 97,5 percentil da distribuição normal padrão é igual a 1,96, um intervalo de 95% de confiança para μ será dado aproximadamente por:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "(29,2; 30,8)"
+   },
+   {
+    "letra": "B",
+    "texto": "(28,8; 31,2)"
+   },
+   {
+    "letra": "C",
+    "texto": "(28,5; 31,5)"
+   },
+   {
+    "letra": "D",
+    "texto": "(28,1; 31,9)"
+   },
+   {
+    "letra": "E",
+    "texto": "(27,8; 32,2)"
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-7",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   },
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma variável aleatória X tem função de probabilidade dada por\n\n```\nValores de X     0     1     3     4\nProbabilidades   0,2   0,3   0,3   0,2\n```\n\nA variância de X é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2,2."
+   },
+   {
+    "letra": "B",
+    "texto": "2,8."
+   },
+   {
+    "letra": "C",
+    "texto": "3,4."
+   },
+   {
+    "letra": "D",
+    "texto": "4,0."
+   },
+   {
+    "letra": "E",
+    "texto": "4,6."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-8",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.9
+   },
+   {
+    "id": "analise-combinatoria",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Numa sala estão reunidos 4 auditores e 6 analistas.\n\nSe três dessas pessoas forem escolhidas ao acaso, a probabilidade de que sejam sorteados dois auditores e um analista é igual a",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "0,1."
+   },
+   {
+    "letra": "B",
+    "texto": "0,2."
+   },
+   {
+    "letra": "C",
+    "texto": "0,3."
+   },
+   {
+    "letra": "D",
+    "texto": "0,4."
+   },
+   {
+    "letra": "E",
+    "texto": "0,5."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepe-2026-auditor-ti-reaplicacao-9",
+  "topicos": [
+   {
+    "id": "inferencia-regressao",
+    "confianca": 0.85
+   },
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.6
+   }
+  ],
+  "comando": null,
+  "enunciado": "Suponha que X e Y sejam duas variáveis aleatórias contínuas tais que o coeficiente de correlação entre elas seja ρ.\n\nNesse caso, avalie as afirmativas a seguir.\n\nI. A correlação entre X e Y pode ser considerada forte se o módulo de ρ é maior do que 0,7, no sentido de que quando o valor de X aumenta, o valor de Y tende a aumentar também, ao passo que valores de ρ menores do que 0,7 ou negativos significam pouca correlação entre X e Y.\n\nII. Se o módulo de ρ for maior do que 0,8, então há uma relação de causalidade entre X e Y.\n\nIII. O coeficiente de correlação usual entre X e Y mede o grau de dependência linear entre X e Y.\n\nEstá correto o que se afirma em",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "III, apenas."
+   },
+   {
+    "letra": "B",
+    "texto": "I e II, apenas."
+   },
+   {
+    "letra": "C",
+    "texto": "I e III, apenas."
+   },
+   {
+    "letra": "D",
+    "texto": "II e III, apenas."
+   },
+   {
+    "letra": "E",
+    "texto": "I, II e III."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-61",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um analista do Tribunal de Contas realizou um estudo para tentar prever o gasto com passagens áreas com os servidores do tribunal.\n\nNesse estudo, ele levou em consideração as seguintes variáveis:\n\n1. A distância entre o local de origem e o local de destino.\n\n2. Se o servidor é de nível médio ou superior.\n\n3. Se o servidor tem direito a bagagem ou não.\n\nEssas variáveis são dos seguintes tipos, respectivamente:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "Quantitativa contínua, qualitativa ordinal e qualitativa nominal."
+   },
+   {
+    "letra": "B",
+    "texto": "Quantitativa discreta, qualitativa nominal e qualitativa ordinal."
+   },
+   {
+    "letra": "C",
+    "texto": "Quantitativa contínua, qualitativa ordinal e quantitativa discreta."
+   },
+   {
+    "letra": "D",
+    "texto": "Quantitativa discreta, qualitativa nominal e qualitativa nominal."
+   },
+   {
+    "letra": "E",
+    "texto": "Quantitativa contínua, qualitativa nominal, qualitativa nominal."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-63",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Três funcionários de uma sociedade empresária executam uma mesma tarefa rotineira, mas importante para o faturamento da sociedade. O tempo médio de execução da tarefa dos funcionários, em minutos, e suas respectivas variâncias, estão na tabela abaixo.\n\n```\nFuncionário   Tempo médio   Variância\n1             9             4\n2             10            4\n3             14            9\n```\n\nSobre a variabilidade relativa da execução da tarefa, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "O funcionário 1 tem a menor variabilidade."
+   },
+   {
+    "letra": "B",
+    "texto": "O funcionário 2 tem a menor variabilidade."
+   },
+   {
+    "letra": "C",
+    "texto": "O funcionário 3 tem a menor variabilidade."
+   },
+   {
+    "letra": "D",
+    "texto": "O funcionário 1 tem menor variabilidade do que o funcionário 3."
+   },
+   {
+    "letra": "E",
+    "texto": "O funcionário 1 tem a mesma variabilidade do que o funcionário 2."
+   }
+  ],
+  "gabarito": "B",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcepi-2025-auditor-ti-infraestrutura-64",
+  "topicos": [
+   {
+    "id": "estatistica-descritiva",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Um determinado cartório registrou a informação da distribuição do número de serviços gratuitos oferecidos a 60 famílias carentes em determinado mês do ano. As informações estão sumarizadas na tabela a seguir.\n\n```\nNúmero de Serviços   Famílias Atendidas\n1                    15\n2                    20\n3                    10\n4                    10\n5                    5\n```\n\nSobre as medidas descritivas associadas a esses dados, assinale a afirmativa correta.",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "A média, a mediana e a moda são iguais."
+   },
+   {
+    "letra": "B",
+    "texto": "A amplitude interquartil é igual à média."
+   },
+   {
+    "letra": "C",
+    "texto": "A amplitude interquartil é igual à mediana."
+   },
+   {
+    "letra": "D",
+    "texto": "A amplitude interquartil é maior que a moda."
+   },
+   {
+    "letra": "E",
+    "texto": "A média e a moda são maiores que a mediana."
+   }
+  ],
+  "gabarito": "C",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-15",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Na representação em base binária do número 237, o número de vezes em que o algarismo 1 aparece é igual a:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "2;"
+   },
+   {
+    "letra": "B",
+    "texto": "3;"
+   },
+   {
+    "letra": "C",
+    "texto": "4;"
+   },
+   {
+    "letra": "D",
+    "texto": "5;"
+   },
+   {
+    "letra": "E",
+    "texto": "6."
+   }
+  ],
+  "gabarito": "E",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-16",
+  "topicos": [
+   {
+    "id": "matematica-basica",
+    "confianca": 0.9
+   }
+  ],
+  "comando": null,
+  "enunciado": "A, B, C e D são os vértices da base de um paralelepípedo reto. A aresta AB mede 8, a aresta BC mede 3 e a aresta vertical CG mede 4.\n\nA área do triângulo ABG vale:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "10;"
+   },
+   {
+    "letra": "B",
+    "texto": "15;"
+   },
+   {
+    "letra": "C",
+    "texto": "18;"
+   },
+   {
+    "letra": "D",
+    "texto": "20;"
+   },
+   {
+    "letra": "E",
+    "texto": "24."
+   }
+  ],
+  "gabarito": "D",
+  "comentario": null
+ },
+ {
+  "id": "fgv-tcesp-2023-agente-fiscalizacao-ti-17",
+  "topicos": [
+   {
+    "id": "probabilidade",
+    "confianca": 0.95
+   }
+  ],
+  "comando": null,
+  "enunciado": "Uma peça é colocada na casa 1 de um tabuleiro de 10 casas. Ela se move com a seguinte regra de probabilidade: a peça avança uma casa se um número par é obtido no lançamento de um dado e a peça avança duas casas se o número obtido for ímpar. Seja C(j) a probabilidade de a peça cair na casa j.\n\nEntão, é correto afirmar que:",
+  "textoBase": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "C(9)= (C(7) + C(8))/2;"
+   },
+   {
+    "letra": "B",
+    "texto": "C(9)= C(8)/2 + C(7);"
+   },
+   {
+    "letra": "C",
+    "texto": "C(9)= C(7)/2 + C(8);"
+   },
+   {
+    "letra": "D",
+    "texto": "C(9)= (2C(7) + C(8))/3;"
+   },
+   {
+    "letra": "E",
+    "texto": "C(9)= (2C(8) + C(7))/3."
+   }
+  ],
+  "gabarito": "A",
+  "comentario": null
+ }
+]

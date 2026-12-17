@@ -1,0 +1,702 @@
+{
+  "fgv-pbh-2023-auditor-interno-ciencia-computacao-70": {
+    "regra": "Hierárquico: aglomerativo = bottom-up (cada ponto sozinho e vai juntando); divisivo = top-down (tudo junto e vai dividindo).",
+    "certa": "V: hierárquicos se dividem em aglomerativos e divisivos. F: o 2º descreve o divisivo (começa com um único cluster e divide) chamando-o de aglomerativo. V: divisivo é top-down.",
+    "alternativas": {
+      "A": "Valida o 2º, que atribui ao aglomerativo o comportamento do divisivo.",
+      "C": "Nega o 1º, correto, e valida o 2º, que inverte os conceitos.",
+      "D": "Nega o 3º, que descreve corretamente o divisivo top-down."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-31": {
+    "regra": "Redução de dimensionalidade é tarefa de preparação dos dados, antes da modelagem.",
+    "certa": "Reduzir dimensões preservando as features importantes é parte da limpeza e preparação dos dados, que antecede o treinamento.",
+    "alternativas": {
+      "A": "No treinamento os dados já devem chegar preparados.",
+      "B": "Visualização vem depois, para apresentar resultados.",
+      "C": "Entendimento do negócio define objetivos, não manipula os dados.",
+      "E": "Tuning ajusta hiperparâmetros do modelo, não as features."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-32": {
+    "regra": "Tokenização = quebrar o texto em unidades mínimas (tokens). Sentenciação = em frases; lematização/radicalização = reduzir palavras.",
+    "certa": "Separar o texto em unidades linguísticas mínimas e contá-las é a tokenização.",
+    "alternativas": {
+      "A": "Sentenciação divide o texto em sentenças, não em palavras.",
+      "C": "Lematização reduz a palavra à forma canônica (lema).",
+      "D": "Radicalização (stemming) corta a palavra até o radical.",
+      "E": "Etiquetagem atribui classe gramatical (POS) aos tokens já separados."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-33": {
+    "regra": "Para medir a acurácia do modelo, separa-se treino e teste e avalia-se em dados não vistos.",
+    "certa": "O método de treino e teste treina o modelo em uma parte dos dados e mede sua precisão/acurácia na parte reservada.",
+    "alternativas": {
+      "A": "Regressão é tipo de modelo, não método de avaliação.",
+      "C": "A matriz de confusão é uma tabela de resultados; a banca quis o método de avaliação (treino e teste).",
+      "D": "Aprendizado por reforço é paradigma de aprendizado, não avaliação.",
+      "E": "Bagging é técnica de ensemble para melhorar o modelo, não para medi-lo."
+    }
+  },
+  "fgv-cvm-2024-analista-ti-34": {
+    "regra": "Processar eventos em sequência no tempo, filtrando e agregando à medida que chegam = Stream processing.",
+    "certa": "O componente que processa os dados como fluxo contínuo de eventos, filtrando e agregando enquanto são capturados, é o Streaming Processor.",
+    "alternativas": {
+      "A": "O orquestrador coordena fluxos e jobs; não processa eventos.",
+      "B": "Batch processa dados em lotes acumulados, não à medida que chegam.",
+      "C": "Analytical Data Store armazena os dados prontos para consulta.",
+      "E": "A ingestão em tempo real apenas captura e enfileira mensagens; não agrupa nem filtra."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-1": {
+    "regra": "Camada de saída = mapear as características aprendidas para os rótulos de classe. Extrair features é papel das ocultas.",
+    "certa": "A camada de saída converte as representações das camadas anteriores na decisão entre as classes predefinidas (gato, cachorro, pássaro).",
+    "alternativas": {
+      "A": "Generalização e prevenção de overfitting vêm de regularização, dropout, dados, não da camada de saída.",
+      "B": "Quem ajusta pesos é a retropropagação com o otimizador.",
+      "D": "Extração hierárquica a partir dos pixels é papel das camadas ocultas.",
+      "E": "Não trabalha sobre as características de entrada brutas; recebe as saídas das camadas ocultas."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-3": {
+    "regra": "LSTM = células de memória com portas (gates) de entrada, esquecimento e saída.",
+    "certa": "A novidade da LSTM é a célula de memória controlada por portas, que decide o que guardar, esquecer e emitir, mitigando o gradiente que desaparece.",
+    "alternativas": {
+      "A": "Gradient clipping combate gradiente que explode e é técnica de treino, não arquitetura da LSTM.",
+      "C": "Atenção é a base dos transformers.",
+      "D": "Conexões de salto (skip) caracterizam as ResNets.",
+      "E": "Max-pooling é camada típica de CNNs."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-4": {
+    "regra": "Grid Search = testa TODAS as combinações da grade (exaustivo). Random Search amostra, não garante cobertura completa.",
+    "certa": "A pista 'exploração completa das combinações' aponta para o Grid Search, que testa sistematicamente cada combinação predefinida.",
+    "alternativas": {
+      "B": "Busca aleatória não é completa; amostra parte do espaço.",
+      "C": "K-fold avalia o modelo, não explora combinações de hiperparâmetros.",
+      "D": "Ensemble combina modelos; não busca hiperparâmetros.",
+      "E": "Feature scaling normaliza atributos; não ajusta hiperparâmetros."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-5": {
+    "regra": "Isolation Forest = detecta anomalias isolando pontos com partições aleatórias; outliers são isolados com poucos cortes.",
+    "certa": "A pista 'identificando outliers isolados' remete ao Isolation Forest, feito para detecção de anomalias em dados multivariados como tráfego de rede.",
+    "alternativas": {
+      "B": "Box plot (IQR) é univariado e simples demais para padrões de tráfego multidimensionais.",
+      "C": "LOF mede densidade local relativa; não se baseia em isolar pontos.",
+      "D": "Desvio padrão é regra univariada que supõe distribuição normal.",
+      "E": "DBSCAN é algoritmo de agrupamento; ruído é subproduto, não seu foco."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-8": {
+    "regra": "Timeliness (temporalidade/atualidade) = dado disponível e atualizado no tempo necessário.",
+    "certa": "Preços que demoram a ser atualizados ferem a temporalidade (timeliness) do dado.",
+    "alternativas": {
+      "A": "Validade é conformidade com formato e domínio.",
+      "B": "Correspondência (matching) trata de identificar registros da mesma entidade.",
+      "C": "Unicidade é ausência de duplicatas.",
+      "D": "Consistência é coerência entre representações do dado."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-11": {
+    "regra": "Big Data = dados heterogêneos (variedade), muito volume e alta velocidade.",
+    "certa": "Soluções de Big Data processam dados heterogêneos, de alto volume e alta velocidade, apoiando automação e decisão.",
+    "alternativas": {
+      "B": "Big Data lida com dados heterogêneos e alta velocidade, não homogêneos e lentos.",
+      "C": "Big Data é tipicamente distribuído, não limitado a dados armazenados localmente.",
+      "D": "Criptografia não é objetivo do Big Data; e os dados são heterogêneos.",
+      "E": "Descartar domínios e transações contraria o objetivo de aproveitar os dados."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-12": {
+    "regra": "Vetores reais densos e de baixa dimensão gerados por word2vec = word embeddings.",
+    "certa": "word2vec gera vetores densos de baixa dimensionalidade para palavras: são word embeddings.",
+    "alternativas": {
+      "A": "TF-IDF gera vetores esparsos de alta dimensão, sem modelo pré-treinado.",
+      "B": "Tokens são as unidades de texto, não sua representação vetorial.",
+      "C": "n-gramas são sequências de n palavras, não vetores densos.",
+      "D": "Bag-of-words gera vetores esparsos de contagem."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-13": {
+    "regra": "KDD: seleção → pré-processamento/limpeza → transformação → mineração → interpretação. Converter texto em vetores = transformação.",
+    "certa": "Gerar vetores a partir dos textos muda a representação dos dados para a mineração: é a fase de transformação.",
+    "alternativas": {
+      "A": "Seleção escolhe quais dados usar.",
+      "B": "Limpeza trata ruídos, erros e ausentes.",
+      "C": "Mineração aplica o algoritmo aos dados já transformados.",
+      "E": "Enriquecimento acrescenta dados externos, não muda a representação."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-14": {
+    "regra": "BIC = k·ln(n) − 2·ln(L). Escolhe-se o MENOR BIC.",
+    "certa": "ln 200 ≈ 5,3. BIC: M1 = 10,6+2,4 = 13,0; M2 = 10,6+1,8 = 12,4; M3 = 10,6+1,4 = 12,0; M4 = 15,9+2,4 = 18,3; M5 = 15,9+1,4 = 17,3. Menor: M3.",
+    "alternativas": {
+      "A": "M1 tem BIC 13,0, maior que o de M3 (12,0).",
+      "B": "M2 tem BIC 12,4, maior que o de M3.",
+      "D": "M4 tem BIC 18,3: mais parâmetros e menor verossimilhança.",
+      "E": "M5 tem BIC 17,3: mesma verossimilhança de M3, mas penalizado por um parâmetro a mais."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-18": {
+    "regra": "Quando deixar passar um positivo (falso negativo) é caríssimo, maximize a revocação (recall).",
+    "certa": "O erro grave é não examinar um caso complexo (falso negativo). Revocação mede quantos casos que precisam de exame foram de fato apontados.",
+    "alternativas": {
+      "A": "Acurácia não diferencia o custo alto dos falsos negativos.",
+      "C": "F1 equilibra precisão e revocação; aqui o foco é só evitar falsos negativos.",
+      "D": "Precisão foca em evitar falsos positivos, que aqui custam pouco.",
+      "E": "AUC avalia o classificador em todos os limiares, não prioriza falsos negativos."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-19": {
+    "regra": "Ordinal → 1 valor escalado (mantém ordem); nominal → one-hot (1 por categoria, sem viés de ordem).",
+    "certa": "Idade: 1 valor normalizado. Escolaridade (ordinal): 1 valor. Estado (nominal, 27 UFs): 27 valores one-hot. Local de trabalho (nominal, 3): 3 valores. Total: 1+1+27+3 = 32.",
+    "alternativas": {
+      "A": "4 valores codificaria estado e local como números, criando ordem falsa (viés).",
+      "B": "10 não cobre as 27 UFs em one-hot.",
+      "C": "16 não fecha nenhuma codificação sem viés; o estado sozinho exige 27.",
+      "E": "35 trata escolaridade como one-hot (4), perdendo a informação ordinal e gastando valores à toa."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-20": {
+    "regra": "Remover linhas exige muitas observações; imputação multivariada exige dependência entre atributos.",
+    "certa": "Remoção só é viável se sobrarem observações suficientes; imputação multivariada só funciona se os atributos tiverem dependência estatística entre si para prever o ausente.",
+    "alternativas": {
+      "A": "O intervalo dos atributos não decide entre remover ou imputar.",
+      "B": "Omite a dependência entre atributos, essencial para imputação multivariada.",
+      "C": "O intervalo dos atributos é irrelevante para a escolha.",
+      "D": "Omite o número de observações, essencial para decidir pela remoção."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-21": {
+    "regra": "Memória dos pesos = nº de parâmetros × bytes por parâmetro. Meia precisão (FP16) = 2 bytes.",
+    "certa": "3 bilhões × 2 bytes = 6 GB. A menor opção que comporta isso é 8 GB.",
+    "alternativas": {
+      "B": "16 GB é mais que o mínimo necessário (6 GB).",
+      "C": "32 GB corresponderia a precisões maiores ou modelos maiores.",
+      "D": "64 GB é muito acima de 6 GB.",
+      "E": "128 GB é muito acima de 6 GB."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-22": {
+    "regra": "Tokenização por subpalavras (BPE, WordPiece) reduz o vocabulário e ainda reconstrói qualquer palavra.",
+    "certa": "BPE e WordPiece dividem palavras em subunidades frequentes, limitando o vocabulário sem perder a capacidade de formar qualquer token.",
+    "alternativas": {
+      "A": "UMAP é redução de dimensionalidade para visualização, não tokenizador.",
+      "B": "T5 é modelo de linguagem e UMAP é redução de dimensionalidade.",
+      "D": "T5 é modelo, não algoritmo de tokenização.",
+      "E": "UMAP e GTE (modelo de embeddings) não são tokenizadores."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-23": {
+    "regra": "Softmax na saída → valores somam 1. detach() tira o tensor do grafo de gradientes; Dropout em modo treino gera aleatoriedade.",
+    "certa": "A última camada aplica Softmax sobre as 3 classes, então os 3 valores de pred somam 1,0.",
+    "alternativas": {
+      "A": "detach() desliga o tensor do grafo; não há gradientes preparados.",
+      "C": "A saída tem dimensão n_classes = 3.",
+      "D": "Pesos iniciais aleatórios e Dropout ativo (modo treino) mudam os valores a cada execução.",
+      "E": "A dimensão é 3, não 1."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-25": {
+    "regra": "spaCy: pos_ = classe gramatical; dep_ = relação de dependência. Verbo principal da frase = ROOT.",
+    "certa": "doc[2] é 'roeu' (índices: O=0, rato=1, roeu=2), verbo principal da oração: pos_ = VERB e dep_ = ROOT.",
+    "alternativas": {
+      "A": "NOUN/nsubj seria 'rato' (doc[1]).",
+      "C": "NMOD e DET são rótulos de dependência, e nenhum se aplica a 'roeu'.",
+      "D": "case é dependência de preposições como 'de'.",
+      "E": "Inverte as categorias: nsubj é dependência, NOUN é POS, e nenhum serve para 'roeu'."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-26": {
+    "regra": "Keras Dense sem activation → ativação linear (a(x) = x).",
+    "certa": "Por padrão, Dense usa activation=None, ou seja, ativação linear (identidade).",
+    "alternativas": {
+      "B": "ReLU precisa ser informada explicitamente.",
+      "C": "Sigmoide precisa ser informada explicitamente.",
+      "D": "Softmax precisa ser informada explicitamente.",
+      "E": "Softplus precisa ser informada explicitamente."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-27": {
+    "regra": "scikit-learn: fit(X, y) treina; predict(X) prevê. Não existem train/estimate/test como métodos do estimador.",
+    "certa": "A API padrão do scikit-learn usa clf.fit(X1, y) para treinar e clf.predict(X2) para estimar os alvos.",
+    "alternativas": {
+      "A": "estimate() não é método do scikit-learn.",
+      "C": "train() e estimate() não existem na API.",
+      "D": "train() não existe; o treino é fit().",
+      "E": "train() e test() não existem na API do estimador."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-28": {
+    "regra": "Stopwords do NLTK são minúsculas e a comparação diferencia maiúsculas; pontuação não é stopword.",
+    "certa": "Saem 'sou', 'um', 'de', 'da' (stopwords). 'Eu' fica, pois a lista tem 'eu' minúsculo. '!' fica, pois não é stopword. Resultado: ['Eu', 'analista', 'dados', 'CVM', '!'].",
+    "alternativas": {
+      "A": "Remove 'Eu' e '!', mas nenhum dos dois está na lista de stopwords.",
+      "B": "Remove 'Eu', mas a lista só contém 'eu' minúsculo.",
+      "C": "Remove '!', mas pontuação não é stopword.",
+      "E": "Mantém 'sou', que é stopword em português."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-29": {
+    "regra": "Arquivo .ipynb = documento JSON.",
+    "certa": "Notebooks Jupyter são salvos em JSON, com células, metadados e saídas.",
+    "alternativas": {
+      "A": "DTD define estrutura de XML, não é formato de notebook.",
+      "B": "HTML é formato de exportação, não o formato interno.",
+      "D": "XHTML não é usado pelo .ipynb.",
+      "E": "XML não é o formato interno do .ipynb."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-42": {
+    "regra": "dropna() remove linhas com valores vazios (NaN); drop_duplicates() remove duplicadas.",
+    "certa": "df.dropna(inplace=True) remove do próprio DataFrame as linhas que têm células vazias.",
+    "alternativas": {
+      "A": "Linhas duplicadas são removidas com drop_duplicates().",
+      "B": "dropna não trunca dados booleanos.",
+      "C": "dropna não corrige posições de dados.",
+      "E": "Mudar formato exige astype() ou to_datetime(), não dropna."
+    }
+  },
+  "fgv-cvm-2024-analista-ciencia-dados-tarde-43": {
+    "regra": "reshape(a, b, c) = a blocos, cada um com b linhas de c elementos, preenchidos em ordem.",
+    "certa": "reshape(2, 3, 2) cria 2 blocos de 3 linhas com 2 elementos: [[[1 2][3 4][5 6]] [[7 8][9 10][11 12]]].",
+    "alternativas": {
+      "A": "É formato (4, 3), 2D.",
+      "B": "É formato (3, 4), 2D.",
+      "D": "É formato (2, 6), 2D.",
+      "E": "É formato (2, 2, 3): 2 linhas de 3 por bloco, não 3 de 2."
+    }
+  },
+  "fgv-dataprev-2024-ati-desenvolvimento-58": {
+    "regra": "Sistemas que aprendem com dados e melhoram com o tempo = aprendizado de máquina; entre as opções, redes neurais.",
+    "certa": "Redes neurais artificiais ajustam seus pesos a partir dos dados, melhorando o desempenho com o treino.",
+    "alternativas": {
+      "A": "Algoritmo genético é busca/otimização evolutiva, não aprendizado a partir de dados.",
+      "C": "Lógica booleana é álgebra de verdadeiro/falso, sem aprendizado.",
+      "D": "Busca heurística explora soluções com regras, sem aprender com dados.",
+      "E": "Programação linear é otimização matemática, sem aprendizado."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-51": {
+    "regra": "copy() = cópia independente (base None); view() = compartilha dados (base = array original). shape de 1D = (n,).",
+    "certa": "y foi copiado antes da alteração: [1 2 3]. arr vira [4 2 3]; x é view de arr: [4 2 3]. x.base é arr [4 2 3]; y.base é None; arr.shape é (3,).",
+    "alternativas": {
+      "A": "x.base não é None, pois x é view; shape de 1D é (3,), não (3,1).",
+      "B": "x é view de arr já alterado, então vale [4 2 3]; shape é (3,).",
+      "C": "arr foi alterado para [4 2 3] e y é cópia anterior, [1 2 3].",
+      "D": "arr já é [4 2 3] na impressão; shape é (3,)."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-52": {
+    "regra": "Em plt.pie, explode afasta fatias do centro.",
+    "certa": "O parâmetro explode recebe uma sequência com o deslocamento de cada fatia, afastando-a do centro.",
+    "alternativas": {
+      "A": "axis controla eixos, não fatias.",
+      "C": "scatter é função de gráfico de dispersão, não parâmetro do pie.",
+      "D": "startangle gira o início da pizza, não destaca fatias.",
+      "E": "'width marker' não é parâmetro do pie."
+    }
+  },
+  "fgv-mpu-2025-analista-desenvolvimento-sistemas-55": {
+    "regra": "Padrão 'antecedente → consequente' com suporte e confiança = regra de associação.",
+    "certa": "{Roubo, Antecedentes...} ➔ {Pena > 5 anos} com suporte e confiança é o formato clássico de regra de associação.",
+    "alternativas": {
+      "A": "Clusters agrupam registros semelhantes, sem antecedente/consequente.",
+      "B": "Outliers são pontos fora do padrão, não regras.",
+      "C": "Anomalias são desvios, não implicações com suporte/confiança.",
+      "D": "Regressão estima valor numérico, não usa suporte e confiança."
+    }
+  },
+  "fgv-mpu-2025-analista-suporte-infraestrutura-44": {
+    "regra": "Época = uma passada completa pelo conjunto de treino.",
+    "certa": "A quantidade de vezes que o modelo percorre todo o conjunto de treinamento é o número de épocas.",
+    "alternativas": {
+      "A": "TPU é hardware acelerador, não contagem de passadas.",
+      "B": "NPU é hardware para redes neurais.",
+      "D": "Feature é atributo de entrada.",
+      "E": "Camada é parte da arquitetura da rede."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-45": {
+    "regra": "Naive Bayes: Bernoulli = atributos binários (0/1, one-hot); Multinomial = contagens; Gaussiano = contínuos.",
+    "certa": "One-hot gera atributos binários (presença/ausência), caso típico do Naive Bayes Bernoulli.",
+    "alternativas": {
+      "A": "Multinomial modela contagens/frequências, como palavras num texto.",
+      "C": "Gaussiano é para atributos contínuos com distribuição normal.",
+      "D": "Exponencial não é o modelo de eventos adequado a dados binários.",
+      "E": "Uniforme não modela atributos categóricos one-hot."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-48": {
+    "regra": "Underfitting = modelo aprendeu pouco: poucas iterações, poucos parâmetros/camadas, dados de treino insuficientes ou mal amostrados.",
+    "certa": "Iterações insuficientes impedem o modelo de aprender, e a amostragem (só 50% para treino) pode deixar dados de treino pouco representativos.",
+    "alternativas": {
+      "B": "Excesso de parâmetros e de iterações causam overfitting.",
+      "C": "Excesso de camadas tende a overfitting, não underfitting.",
+      "D": "Excesso de iterações leva a overfitting.",
+      "E": "Saída normalizada não causa underfitting."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-49": {
+    "regra": "Precisão da classe = acertos / total da COLUNA prevista; recall = acertos / total da LINHA real.",
+    "certa": "Coluna 'rato' (previsto): 2+14+2 = 18 → precisão = 14/18 ≈ 0,78. Linha 'rato' (real): 5+14+1 = 20 → recall = 14/20 = 0,7.",
+    "alternativas": {
+      "A": "Valores não saem de 14/18 nem de 14/20.",
+      "B": "Valores não correspondem à coluna e à linha de 'rato'.",
+      "C": "Não correspondem a 14/18 e 14/20.",
+      "E": "Valores altos demais; o recall é 14/20 = 0,7."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-51": {
+    "regra": "Londres = LOC (lugar). URL da DBpedia liga a menção a uma entidade única = desambiguação (entity linking).",
+    "certa": "A segunda entidade, Londres, é um local (LOC). Os links da DBpedia indicam exatamente a qual entidade a menção se refere, resolvendo a ambiguidade.",
+    "alternativas": {
+      "A": "Londres não é organização.",
+      "C": "Londres não é organização.",
+      "D": "Londres não é pessoa; correferência liga menções dentro do texto.",
+      "E": "O link não serve para incluir informação em página web, e sim para identificar a entidade."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-52": {
+    "regra": "PV-DM (Doc2Vec) aprende vetor do documento considerando a ordem/contexto; custo: treino e inferência mais caros.",
+    "certa": "Diferente da média de vetores de palavras, o PV-DM captura a ordem das palavras no contexto; em troca, exige mais computação.",
+    "alternativas": {
+      "B": "PV-DM é mais caro, não menos, que a média de vetores.",
+      "C": "A vantagem não é compactação; e os vetores são mais expressivos, não menos.",
+      "D": "PV-DM considera, sim, a ordem das palavras.",
+      "E": "A questão é ordem das palavras; 'vetores mais densos' não é a vantagem central."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-54": {
+    "regra": "Interpretabilidade em tópicos → NMF: pesos esparsos e não negativos, fáceis de ler como 'partes' do documento.",
+    "certa": "NMF gera fatores estritamente não negativos e esparsos, o que torna tópicos e pesos fáceis de inspecionar e interpretar.",
+    "alternativas": {
+      "A": "LSA gera valores negativos, difíceis de interpretar; 'distância média dos tópicos' não é critério.",
+      "B": "LDA é bag-of-words; não captura informação sintática.",
+      "D": "ESA usa conceitos externos (ex.: Wikipédia); não é modelo de tópicos latentes.",
+      "E": "LDA paralelo foca em escala, não em interpretabilidade."
+    }
+  },
+  "fgv-tjdft-2022-analista-dados-55": {
+    "regra": "NMT: um modelo ponta a ponta com todos os parâmetros ajustados juntos e treino paralelizável em GPU.",
+    "certa": "Na NMT, todos os parâmetros são otimizados conjuntamente (ponta a ponta), e o treino aproveita paralelismo; a SMT ajusta componentes separados.",
+    "alternativas": {
+      "A": "NMT não é mais modular e tem muito mais parâmetros.",
+      "B": "Na NMT, os parâmetros são ajustados juntos, não independentemente.",
+      "C": "NMT depende mais, não menos, de grandes volumes de dados.",
+      "D": "NMT é menos interpretável que a SMT."
+    }
+  },
+  "fgv-tjdft-2022-analista-sistemas-49": {
+    "regra": "'Se compra X, compra Y' com suporte e confiança = regra de associação.",
+    "certa": "Cacau ⇒ Chia com suporte de 50% e confiança de 66,7% é uma regra de associação (análise de cesta de compras).",
+    "alternativas": {
+      "A": "Normalização ajusta escala; não descobre padrões de compra.",
+      "B": "Classificação prevê rótulos de classe.",
+      "D": "Clusterização agrupa registros semelhantes, sem regra 'se-então'.",
+      "E": "Redução de dimensionalidade diminui atributos, não gera regras."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-51": {
+    "regra": "O pacote importa-se como sklearn (não scikit-learn); regressão linear fica em sklearn.linear_model.LinearRegression.",
+    "certa": "A classe de mínimos quadrados ordinários é sklearn.linear_model.LinearRegression.",
+    "alternativas": {
+      "A": "O módulo é sklearn, e falta o submódulo linear_model.",
+      "B": "Não existe sklearn.linear.ml.",
+      "D": "Não existe sklearn.model.ml nem Linear_Regression.LstSquare.",
+      "E": "O import é sklearn, e não existe .LeastSquare."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-52": {
+    "regra": "PyTorch = tensores em CPU/GPU. Cuidado com pacotes inventados: GPU é torch.cuda; elástico é torch.distributed.elastic.",
+    "certa": "V: PyTorch é biblioteca de tensores para deep learning em CPU e GPU. F: torch.parallel.gpu não existe (GPU/CUDA fica em torch.cuda). F: o pacote é torch.distributed.elastic, não 'elasticstack'.",
+    "alternativas": {
+      "A": "Nega o I, correto, e valida pacotes inexistentes.",
+      "B": "Nega o I e valida o 'elasticstack', que não existe.",
+      "C": "Nega o I e valida torch.parallel.gpu, que não existe.",
+      "D": "Valida torch.parallel.gpu, que não existe."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-53": {
+    "regra": "Supervisionados: naive Bayes, árvores, SVM, KNN. Não supervisionados: clusterização, BIRCH, PCA, GMM, estimação de densidade.",
+    "certa": "Naive Bayes e árvores de decisão são ambos classificadores supervisionados no scikit-learn.",
+    "alternativas": {
+      "A": "Clusterização é não supervisionada.",
+      "B": "BIRCH é algoritmo de clusterização (não supervisionado).",
+      "C": "PCA e gaussian mixture são não supervisionados.",
+      "E": "Estimação de densidade é não supervisionada; 'modelo cúbico' não é exemplo da questão."
+    }
+  },
+  "fgv-trt13-2022-analista-ti-54": {
+    "regra": "KMeans.cluster_centers_ = centroides dos clusters.",
+    "certa": "As estrelas vêm de d = m.cluster_centers_, ou seja, os centroides de cada um dos 3 clusters.",
+    "alternativas": {
+      "A": "Componentes principais vêm do PCA, não do KMeans.",
+      "B": "Diagramas de Voronoi não são plotados; o código usa cluster_centers_.",
+      "C": "Covariâncias não são calculadas no código.",
+      "E": "Os clusters são os pontos coloridos por labels_; as estrelas são os centros."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-70": {
+    "regra": "Keras: estruturas centrais = layers (camadas) e models (modelos).",
+    "certa": "Segundo a documentação, as estruturas de dados centrais do Keras são as camadas (layers) e os modelos (models).",
+    "alternativas": {
+      "A": "Pipes não são estrutura do Keras; tensor é do TensorFlow.",
+      "C": "Neurônios e arrays não são as estruturas centrais da API.",
+      "D": "Sets e frames não são estruturas do Keras.",
+      "E": "Sequential é um tipo de model e optimizers são componentes, não as estruturas centrais."
+    }
+  },
+  "fgv-trt16-2022-analista-ti-72": {
+    "regra": "Paradigmas: supervisionado, não supervisionado e por REFORÇO. Clusterização = não supervisionado. SVM e Random Forest não são deep learning.",
+    "certa": "F: o terceiro paradigma é aprendizado por reforço. F: clusterização é não supervisionada. F: SVM e random forest são ML clássico, não deep learning.",
+    "alternativas": {
+      "A": "Valida os três, mas todos têm erro conceitual.",
+      "B": "Valida 'inteligência profunda' como paradigma e clusterização como supervisionada.",
+      "C": "Valida o I e o III, ambos falsos.",
+      "D": "Valida o II e o III, ambos falsos."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-19": {
+    "regra": "LLM = modelo de ML treinado em grandes volumes de texto, usado em IA generativa para várias tarefas (resumo, tradução, código).",
+    "certa": "V: LLMs inferem do contexto, traduzem, resumem e geram código. V: ficaram acessíveis via ChatGPT e há outros como Llama, BERT e RoBERTa. V: são modelos de ML treinados com grandes volumes de dados.",
+    "alternativas": {
+      "A": "Nega o 2º, que a banca considerou verdadeiro.",
+      "B": "Nega o 2º e o 3º, ambos verdadeiros.",
+      "D": "Nega o 1º, que lista corretamente as capacidades dos LLMs.",
+      "E": "Nega o 1º e o 3º, ambos verdadeiros."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-20": {
+    "regra": "DBSCAN e K-Means = agrupamento, não supervisionados. Regressões, Naive Bayes, SVM e Random Forest são supervisionados.",
+    "certa": "DBSCAN (por densidade) e K-Means (por centroides) agrupam dados sem rótulos.",
+    "alternativas": {
+      "B": "ChatGPT é produto e regressão linear é supervisionada.",
+      "C": "Naive Bayes é supervisionado; 'regressão matricial' não é método não supervisionado.",
+      "D": "Regressão logística e random forest são supervisionados.",
+      "E": "SVM é supervisionado; 'probabilistic forest' não é não supervisionado."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-71": {
+    "regra": "LLMs = redes neurais profundas (transformers) com bilhões de parâmetros, para texto.",
+    "certa": "LLMs usam arquiteturas profundas, principalmente transformers, para processar texto e aprender padrões complexos.",
+    "alternativas": {
+      "A": "Redes profundas têm várias camadas ocultas, não uma só.",
+      "B": "Deep learning é baseado em redes neurais.",
+      "C": "LLMs são grandes, com bilhões de parâmetros.",
+      "E": "Redes profundas são muito usadas em PLN."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-72": {
+    "regra": "Dados sem rótulo + descobrir grupos semelhantes = clustering (K-means).",
+    "certa": "Sem rótulos e com o objetivo de achar grupos similares e desvios, o indicado é agrupamento não supervisionado como o K-means.",
+    "alternativas": {
+      "A": "Regressão logística é supervisionada e exige rótulos.",
+      "C": "Random forest é supervisionado.",
+      "D": "Redes feedforward usadas para classificar precisam de rótulos.",
+      "E": "Naive Bayes é supervisionado."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-73": {
+    "regra": "Não supervisionado = sem saídas conhecidas; descobre padrões/grupos que podem virar rótulos.",
+    "certa": "O não supervisionado acha padrões e grupos nos dados sem saídas conhecidas, podendo gerar rótulos (ex.: id do cluster) automaticamente.",
+    "alternativas": {
+      "A": "Dados rotulados mapeando entrada-saída é o supervisionado.",
+      "B": "Árvores de decisão e regressão logística são supervisionadas.",
+      "D": "Não há essa limitação; é muito usado em grandes volumes.",
+      "E": "Funciona com atributos numéricos, como no K-means."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-74": {
+    "regra": "Bom prompt = instruções explícitas, exemplos e tarefa bem delimitada.",
+    "certa": "Instruções claras, exemplos e delimitação da tarefa aumentam a chance de respostas relevantes e alinhadas ao objetivo.",
+    "alternativas": {
+      "A": "Prompts são escritos em linguagem natural; não exigem Python ou SQL.",
+      "B": "Prompts vagos reduzem a precisão, sobretudo em tarefas factuais.",
+      "D": "Estrutura, idioma e ordem do prompt mudam a resposta.",
+      "E": "O prompt influencia, sim, a segurança das respostas."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-76": {
+    "regra": "Idade negativa = conformidade/validade (filtro booleano). Duplicata de chave = unicidade (drop_duplicates). Nulo = completude.",
+    "certa": "Verificar idade não negativa é checar conformidade a uma regra de domínio, feito no Pandas com filtro como df[df['idade'] < 0].",
+    "alternativas": {
+      "B": "Duplicata de chave é unicidade e se trata com drop_duplicates, não dropna.",
+      "C": "Grafias variadas são consistência/conformidade; nulos são completude, não unicidade.",
+      "D": "Trocar nulo por zero distorce os dados e não serve para todos os casos.",
+      "E": "Grafias variadas fragmentam categorias e comprometem a análise."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-77": {
+    "regra": "LayerNorm = normaliza cada exemplo sobre os neurônios da camada. BatchNorm = normaliza entre exemplos do lote.",
+    "certa": "Layer Normalization calcula média e variância por exemplo, sobre todas as ativações da camada, sem depender do lote.",
+    "alternativas": {
+      "A": "Normalização por canais com foco em CNN lembra BatchNorm/InstanceNorm, não LayerNorm.",
+      "B": "Normalizar entre exemplos do lote é BatchNorm.",
+      "D": "Média móvel de camadas anteriores não é LayerNorm.",
+      "E": "Normalização com gradientes acumulados lembra otimizadores (ex.: Adam), não LayerNorm."
+    }
+  },
+  "fgv-tcepe-2025-auditor-ti-79": {
+    "regra": "Data lake = guarda dados brutos em formato original, esquema na leitura (schema-on-read).",
+    "certa": "A vantagem do data lake é armazenar dados variados no formato original, sem esquema rígido prévio, deixando a transformação para depois.",
+    "alternativas": {
+      "B": "Transformar e modelar em tabelas normalizadas é papel de data warehouse/ETL, não do lake.",
+      "C": "Data lake não exclui dados automaticamente; costuma reter tudo.",
+      "D": "Lake não gera dashboards prontos; exige processamento.",
+      "E": "Dados filtrados e aprovados lembram data warehouse/data mart, não o lake bruto."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-17": {
+    "regra": "Correlação não prova causalidade, mas isso não invalida dados, equipe ou método. A banca deu as três afirmativas como corretas.",
+    "certa": "A banca considerou que a crítica (correlação sem causalidade) não anula: os insights vindos de dados válidos (I), a qualificação técnica da equipe (II) nem a metodologia justificada com uma única base (III).",
+    "alternativas": {
+      "A": "Exclui II e III, que a banca considerou corretos.",
+      "B": "Exclui o III, que a banca considerou correto.",
+      "C": "Exclui o I, que a banca considerou correto.",
+      "D": "Exclui o II, que a banca considerou correto."
+    },
+    "confianca": "media"
+  },
+  "fgv-tcepe-2025-analista-ti-18": {
+    "regra": "LLMs usam embeddings: palavras de sentido parecido ficam próximas no espaço vetorial. Transformers usam atenção, não recorrência/convolução.",
+    "certa": "LLMs representam palavras/tokens como vetores multidimensionais (embeddings), aproximando termos com significados ou relações contextuais semelhantes.",
+    "alternativas": {
+      "A": "Não é uma tabela numérica por palavra; são vetores densos aprendidos.",
+      "B": "Transformers dispensam recorrência e convoluções; usam atenção.",
+      "C": "Transformers processam a sequência em paralelo, não sequencialmente.",
+      "E": "O paralelismo vem da atenção, não de recorrência e convoluções."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-20": {
+    "regra": "Bootstrap = N sorteios COM reposição para treino; teste = registros não sorteados (out-of-bag).",
+    "certa": "Sortear N registros com reposição para o treino e usar os não sorteados como teste é o bootstrap.",
+    "alternativas": {
+      "A": "Holdout divide uma vez em treino/teste, sem reposição.",
+      "C": "Leave-one-out deixa um registro por vez como teste.",
+      "D": "K-fold divide em k partes sem reposição.",
+      "E": "K-fold estratificado só preserva proporção das classes nas partes, sem reposição."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-71": {
+    "regra": "Mineração de dados = usar estatística, ML e IA para achar padrões em grandes volumes, inclusive não estruturados.",
+    "certa": "A mineração aplica técnicas estatísticas, de aprendizado de máquina e IA para identificar padrões e relações em grandes bases.",
+    "alternativas": {
+      "A": "Mineração é justamente análise e descoberta de padrões, não só coleta/armazenamento.",
+      "B": "Remover redundância antes de carregar é tarefa de limpeza/ETL.",
+      "D": "Há mineração de texto e de imagens.",
+      "E": "Mineração descobre padrões novos, inclusive preditivos."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-72": {
+    "regra": "Rótulos históricos + classificar novas instâncias = classificação supervisionada (ex.: árvore de decisão).",
+    "certa": "Com transações rotuladas como fraude/legítima e objetivo de classificar novas, a árvore de decisão é o classificador supervisionado adequado.",
+    "alternativas": {
+      "B": "Regressão linear prevê valor contínuo, não classe.",
+      "C": "K-means é agrupamento não supervisionado.",
+      "D": "PCA reduz dimensões; não classifica.",
+      "E": "DBSCAN é agrupamento não supervisionado."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-73": {
+    "regra": "Supervisionado = treina com entradas e saídas esperadas para prever rótulos/valores de novos dados.",
+    "certa": "No supervisionado, o modelo aprende com pares entrada-saída esperada e generaliza para prever rótulos de dados novos.",
+    "alternativas": {
+      "A": "Aprender sem rótulos por agrupamento é o não supervisionado.",
+      "C": "Agrupamento/segmentação sem dados prévios é não supervisionado.",
+      "D": "Modelos supervisionados precisam de validação; rótulos não garantem acurácia.",
+      "E": "Supervisionado também faz regressão e classificação multiclasse."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-74": {
+    "regra": "Rede profunda = muitas camadas que aprendem representações hierárquicas e extraem features automaticamente.",
+    "certa": "Cada camada aprende características progressivamente mais abstratas, extraindo automaticamente features de alto nível.",
+    "alternativas": {
+      "A": "Profunda significa várias camadas ocultas, não uma só.",
+      "B": "Profundidade é o número de camadas, não de conexões por neurônio.",
+      "D": "Não substitui SVM e árvores em qualquer contexto; cada um tem seu uso.",
+      "E": "Redes profundas exigem muito poder computacional (GPUs)."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-75": {
+    "regra": "Agente baseado em utilidade escolhe a ação que maximiza uma função de utilidade (valor numérico).",
+    "certa": "Agentes baseados em utilidade comparam cursos de ação e escolhem o que maximiza a utilidade, um valor numérico de quão bem a meta é atingida.",
+    "alternativas": {
+      "A": "Reativo simples age só pela percepção atual, sem guardar histórico.",
+      "B": "Agente por objetivos considera o estado atual e planeja; não age aleatoriamente.",
+      "D": "Inteligência de agente não exige consciência nem linguagem humana.",
+      "E": "Agentes atuam também em ambientes parcialmente observáveis e estocásticos."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-76": {
+    "regra": "Leia o código linha a linha: fillna com mediana, cut em idade, z-score (média/desvio) e filtro churn==1 antes do groupby.",
+    "certa": "df[df['churn'] == 1] filtra quem cancelou; groupby('idade_faixa')['tempo_contrato'].mean() calcula a média do tempo de contrato por faixa etária.",
+    "alternativas": {
+      "A": "fillna usa a mediana, não zero.",
+      "B": "cut é aplicado à idade, não ao score, e não cria 'desconhecido'.",
+      "C": "(x − média)/desvio é z-score, sem limite entre 0 e 1.",
+      "E": "groupby pode ser aplicado direto após filtragem com colchetes."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-79": {
+    "regra": "Dar poucos exemplos no prompt antes da tarefa = few-shot.",
+    "certa": "Fornecer exemplos de cláusulas corretas e incorretas para o modelo seguir o padrão é few-shot prompting.",
+    "alternativas": {
+      "A": "Zero-shot não fornece exemplos.",
+      "B": "Self-consistency gera várias respostas e escolhe a mais consistente.",
+      "C": "Chain-of-thought pede raciocínio passo a passo, não exemplos rotulados.",
+      "D": "Soft prompt são vetores aprendidos, não exemplos em texto."
+    }
+  },
+  "fgv-tcepe-2025-analista-ti-80": {
+    "regra": "Sem rótulos e foco em valores atípicos = Isolation Forest (detecção direta de anomalias).",
+    "certa": "Isolation Forest é não supervisionado e feito especificamente para isolar e sinalizar valores atípicos, como indenizações fora do padrão.",
+    "alternativas": {
+      "A": "DBSCAN é de agrupamento; anomalias são pontos de ruído, não 'clusters esparsos'.",
+      "C": "K-means agrupa por faixas; não detecta atípicos diretamente.",
+      "D": "Autoencoders funcionam, mas são abordagem indireta e mais complexa; a banca quis a detecção direta.",
+      "E": "PCA reduz dimensões para visualizar; não detecta outliers por si."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-18": {
+    "regra": "Tratamento de dados: preserve o original, crie versão padronizada, valide e só cruze os válidos.",
+    "certa": "Manter o valor recebido permite a conferência posterior; padronizar e validar os dígitos garante que só CNPJs válidos (1 a 3) entrem no cruzamento, excluindo o 4.",
+    "alternativas": {
+      "A": "Não valida os dígitos verificadores; o registro 4 entraria na consolidação.",
+      "C": "Associar por razão social é frágil e ignora a validação do CNPJ.",
+      "D": "Validar só grupos com valores divergentes deixa CNPJs inválidos passarem.",
+      "E": "Substituir o valor original impede a conferência do que foi recebido."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-20": {
+    "regra": "Contra alucinação: restringir ao conteúdo fornecido e mandar declarar o que não estiver disponível.",
+    "certa": "O modelo inventou uma data ausente. A instrução de usar só o conteúdo fornecido e registrar a ausência ataca diretamente essa alucinação.",
+    "alternativas": {
+      "B": "Pedir destaque das datas pode até estimular o modelo a inventá-las.",
+      "C": "Pedir 'a resposta mais provável' incentiva a inventar dados.",
+      "D": "'Resolver lacunas' e dar resposta única leva a preencher o que falta.",
+      "E": "Mandar completar dados ausentes por inferência é exatamente o problema."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-74": {
+    "regra": "Rótulo conhecido (classe ou valor) → supervisionado; agrupar por semelhança sem rótulo → não supervisionado.",
+    "certa": "I usa registros rotulados regular/irregular: supervisionado. II agrupa despesas sem classificação: não supervisionado. III usa risco já conhecido para estimar novos: supervisionado.",
+    "alternativas": {
+      "A": "I e III têm rótulos; são supervisionados.",
+      "B": "II não tem rótulos e III tem; inverteu os dois.",
+      "C": "I tem rótulos; é supervisionado.",
+      "E": "I tem rótulos e II não; inverteu os dois."
+    }
+  },
+  "fgv-tcepe-2026-auditor-ti-reaplicacao-75": {
+    "regra": "Base rotulada → supervisionado para prever risco; base sem rótulo → não supervisionado para anomalias; resultado é indício, não prova.",
+    "certa": "Usa-se o supervisionado na base histórica rotulada para estimar risco nos novos, e o não supervisionado nos recentes para achar anomalias, com análise posterior dos resultados.",
+    "alternativas": {
+      "A": "Inverte: supervisionado exige rótulos, que estão nos históricos, não nos recentes.",
+      "B": "Detectar anomalias não exige rótulos, e descartar os históricos perde informação.",
+      "D": "Anomalia é indício, não prova de fraude.",
+      "E": "Descartar classificações perde informação, e não supervisionado não confirma fraude."
+    }
+  }
+}
