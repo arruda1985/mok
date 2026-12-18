@@ -21,7 +21,8 @@ const ver = async (nome, fn) => {
 const get = (p, init = {}) => fetch(url + p, { ...init, headers: { ...h, ...init.headers } })
 
 await ver('Auth responde (/auth/v1/health)', async () => { const r = await get('/auth/v1/health'); return r.status === 200 || `status ${r.status}` })
-await ver('Chave anônima aceita pela API', async () => { const r = await get('/rest/v1/'); return r.status === 200 || `status ${r.status} (ANON_KEY não bate com o JWT_SECRET?)` })
+// (o /rest/v1/ raiz exige service_role nas versões novas; /auth/v1/settings aceita a chave anônima)
+await ver('Chave anônima aceita pelo gateway', async () => { const r = await get('/auth/v1/settings'); return r.status === 200 || `status ${r.status} (ANON_KEY não bate com o JWT_SECRET?)` })
 
 for (const t of ['perfis', 'pagamentos', 'tentativas', 'sessoes']) {
   await ver(`tabela ${t} existe e o anônimo não vê nada (RLS)`, async () => {
