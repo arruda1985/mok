@@ -42,7 +42,6 @@ const itensConta = [
   { to: '/desempenho', icon: 'mdi-chart-bar', t: 'Meu desempenho' },
 ]
 const itensFim = [
-  { to: '/apoiar', icon: 'mdi-heart-outline', t: 'Apoie o Mok' },
   { to: '/config', icon: 'mdi-cog-outline', t: 'Configurações' },
 ]
 const bloqueado = computed(() => !conta.guarda)
@@ -53,7 +52,7 @@ const destino = (to: string) => (bloqueado.value ? { path: '/entrar', query: { v
   <v-app>
     <v-navigation-drawer v-model="drawer" :permanent="mdAndUp" :width="300" border="e" elevation="0">
       <div class="pa-5 pb-3">
-        <div class="text-h6 font-weight-bold">Mok</div>
+        <div class="text-h6 font-weight-bold">Gabba</div>
         <div class="text-caption text-medium-emphasis">{{ data.concurso?.nome ?? 'Carregando…' }}</div>
       </div>
       <v-list nav density="comfortable" color="primary">
@@ -95,7 +94,6 @@ const destino = (to: string) => (bloqueado.value ? { path: '/entrar', query: { v
           <v-list-item :title="conta.email" subtitle="Histórico salvo na sua conta" />
           <v-divider />
           <v-list-item to="/desempenho" prepend-icon="mdi-chart-bar" title="Meu desempenho" />
-          <v-list-item to="/apoiar" prepend-icon="mdi-heart-outline" title="Apoie o Mok" />
           <v-list-item prepend-icon="mdi-logout" title="Sair" @click="sair" />
         </v-list>
       </v-menu>
@@ -107,7 +105,7 @@ const destino = (to: string) => (bloqueado.value ? { path: '/entrar', query: { v
         <v-progress-linear v-if="!data.pronto || !conta.pronto" indeterminate />
         <router-view v-else />
         <p class="text-caption text-medium-emphasis text-center mt-10">
-          Mok é um material de estudo independente, sem vínculo com as bancas ou os órgãos citados.
+          Gabba é um material de estudo independente, sem vínculo com as bancas ou os órgãos citados.
           Banca, órgão e ano identificam a origem de cada questão; comentários e teoria são próprios.
         </p>
       </v-container>

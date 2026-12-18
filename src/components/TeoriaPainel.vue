@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { marked } from 'marked'
+import DOMPurify from 'dompurify'
 import { useData } from '../stores/data'
 
 const props = defineProps<{ materia: string; topico: string }>()
 const data = useData()
 const teoria = computed(() => data.teoria[props.materia]?.[props.topico])
-const inline = (s: string) => marked.parseInline(s) as string
-const html = computed(() => (teoria.value?.conteudo ? (marked.parse(teoria.value.conteudo) as string) : ''))
+const limpo = (h: string) => DOMPurify.sanitize(h, { ADD_ATTR: ['target'] })
+const inline = (s: string) => limpo(marked.parseInline(s) as string)
+const html = computed(() => (teoria.value?.conteudo ? limpo(marked.parse(teoria.value.conteudo) as string) : ''))
 </script>
 
 <template>

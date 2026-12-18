@@ -1,4 +1,4 @@
-# Publicar o Mok (Supabase + app estático)
+# Publicar o Gabba (Supabase + app estático)
 
 Duas partes independentes: o **Supabase** (login e banco) e o **app** (arquivos estáticos).
 O app precisa só de duas coisas do Supabase: a URL pública da API e a `ANON_KEY`.
@@ -11,7 +11,7 @@ No `.env` do `docker compose` oficial do Supabase:
 |---|---|
 | `POSTGRES_PASSWORD`, `JWT_SECRET`, `DASHBOARD_PASSWORD`, etc. | gere os seus, nada de padrão |
 | `ANON_KEY`, `SERVICE_ROLE_KEY` | gerados a partir do `JWT_SECRET` (gerador na doc do Supabase) |
-| `SITE_URL` | endereço do app, ex. `https://mok.sun7.cloud` |
+| `SITE_URL` | endereço do app, ex. `https://gabba.ia.br` |
 | `ADDITIONAL_REDIRECT_URLS` | o mesmo endereço |
 | `API_EXTERNAL_URL` / `SUPABASE_PUBLIC_URL` | endereço público da API, ex. `https://api.sun7.cloud` |
 | `SMTP_*` + `SMTP_ADMIN_EMAIL` | para o e-mail de confirmação (ou `ENABLE_EMAIL_AUTOCONFIRM=true` para testar) |
@@ -25,11 +25,7 @@ Rede: só o proxy HTTPS (Kong, 8000) fica público. Não exponha o Postgres nem 
 No sun7, a cada publicação do app o painel aplica `supabase/migrations/*.sql` em ordem, uma vez cada. Sem o sun7, rode `deploy/aplicar-migrations.sh` (precisa de ssh ou `DB_URL`).
 As migrations não são idempotentes: nunca edite uma já aplicada, crie outra.
 
-## 3. Apoio (Pix e Bitcoin)
-
-Preencha `src/apoio.json` antes do build. Nada de segredo ali: são dados públicos de recebimento.
-
-## 4. Publicar o app
+## 3. Publicar o app
 
 ```bash
 cp .env.example .env.production.local     # URL da API e ANON_KEY
@@ -41,7 +37,7 @@ docker build -t mok --build-arg VITE_SUPABASE_URL=... --build-arg VITE_SUPABASE_
 `deploy/nginx.conf` serve o `dist/` (a imagem Docker já o usa). Ponha HTTPS na frente (Caddy, Traefik, nginx + certbot).
 O app é aberto no navegador, então a `ANON_KEY` fica visível: é normal, quem protege os dados é o RLS.
 
-## 5. Conferir
+## 4. Conferir
 
 ```bash
 node deploy/verificar.mjs                    # Auth, tabelas e RLS

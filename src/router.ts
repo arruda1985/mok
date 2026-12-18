@@ -17,7 +17,6 @@ export const router = createRouter({
     { path: '/erros', name: 'erros', component: () => import('./views/ErrosView.vue') },
     { path: '/historico', name: 'historico', meta: { conta: true }, component: () => import('./views/HistoricoView.vue') },
     { path: '/desempenho', name: 'desempenho', meta: { conta: true }, component: () => import('./views/DesempenhoView.vue') },
-    { path: '/apoiar', name: 'apoiar', component: () => import('./views/ApoioView.vue') },
     { path: '/entrar', name: 'entrar', component: () => import('./views/EntrarView.vue') },
     { path: '/config', name: 'config', component: () => import('./views/ConfigView.vue') },
   ],

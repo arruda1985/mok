@@ -1,7 +1,7 @@
 // Servidor para o dia a dia: app já compilado (dist/) + API, tudo em http://localhost:4310
 import { createServer } from 'node:http'
 import { readFile } from 'node:fs/promises'
-import { dirname, extname, join, normalize, resolve } from 'node:path'
+import { dirname, extname, join, normalize, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { manipular, ARQUIVO } from './api.mjs'
 
@@ -13,12 +13,12 @@ createServer(async (req, res) => {
   if (await manipular(req, res)) return
   const caminho = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname))
   const arquivo = join(DIST, caminho === '/' || caminho.endsWith('/') ? caminho + 'index.html' : caminho)
-  if (!arquivo.startsWith(DIST)) { res.writeHead(403); return res.end() }
+  if (arquivo !== DIST && !arquivo.startsWith(DIST + sep)) { res.writeHead(403); return res.end() }
   try {
     const dados = await readFile(arquivo)
     res.writeHead(200, { 'content-type': TIPOS[extname(arquivo)] ?? 'application/octet-stream' })
     res.end(dados)
   } catch { res.writeHead(404); res.end('não encontrado') }
 }).listen(PORTA, '127.0.0.1', () => {
-  console.log(`Mok em http://localhost:${PORTA}\nHistórico em ${ARQUIVO}`)
+  console.log(`Gabba em http://localhost:${PORTA}\nHistórico em ${ARQUIVO}`)
 })

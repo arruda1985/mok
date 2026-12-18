@@ -58,6 +58,12 @@ export const useConta = defineStore('conta', {
       if (data.session) await this.aplicar(data.session.user)
       return !!data.session // false: falta confirmar o e-mail
     },
+    /** Reenvia o e-mail de confirmação da conta recém-criada. */
+    async reenviar(email: string) {
+      if (demo) return
+      const { error } = await (await supabase()).auth.resend({ type: 'signup', email, options: { emailRedirectTo: location.origin + location.pathname } })
+      if (error) throw error
+    },
     async sair() {
       if (demo) { await this.gravarDemo({ userId: null, email: '' }); return useProgress().sair() }
       await (await supabase()).auth.signOut()

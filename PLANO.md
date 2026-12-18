@@ -1,4 +1,4 @@
-# Mok — Plano do Produto
+# Gabba — Plano do Produto
 
 > Framework de estudo para concursos públicos. Cobaia: **BACEN**. Estrutura central: **Exercícios + Teoria**, alimentada por uma base de questões de provas anteriores.
 
@@ -368,3 +368,7 @@ Fora do MVP: reembolso automático, recuperação de senha, login social, limite
 17/12/2026 — publicação: o lado do repositório está pronto para Supabase self-hosted (sun7.cloud): `deploy/` (migrations, funções, app, verificador), `Dockerfile`, `.env.example`. Falta subir o Supabase, configurar Stripe em teste e rodar `node deploy/verificar.mjs`. Nada disso foi testado contra um Supabase real.
 
 17/12/2026 — mudança de rumo: sem mensalidade por enquanto. O app é gratuito; a conta serve só para guardar o histórico (qualquer conta logada grava o próprio, sem plano). Apoio voluntário por Pix e Bitcoin em `/apoiar` (dados em `src/apoio.json`). Planos, Stripe e Edge Functions foram arquivados em `arquivo/stripe/`; migration `20261218000000_historico_gratis.sql` remove a exigência de plano nas políticas. Riscos que continuam: direito autoral das questões FGV/Cebraspe (receber apoio não elimina a dúvida do item 15.1), LGPD/termos/privacidade, cadastro aberto sem confirmação por e-mail (bots) e sem SMTP.
+
+18/12/2026 — antes de divulgar: a página de apoio (Pix e Bitcoin) foi removida; primeiro captar usuários, depois pedir ajuda. O código está no histórico do git (commit anterior a esta remoção). Também entraram limites de tamanho e de linhas por conta (`20261219000000_limites.sql`), CSP no HTML do build e DOMPurify na teoria.
+
+18/12/2026 — o app passou a se chamar **Gabba** (domínio gabba.ia.br, registrado no Registro.br). O nome antigo "Mok" continua só em identificadores internos (arquivo dados/mok.db, chaves mok.* do navegador, cabeçalho x-mok, schema mok_deploy), para não perder histórico nem quebrar o que já está instalado.

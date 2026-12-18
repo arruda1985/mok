@@ -1,4 +1,4 @@
-# Mok
+# Gabba
 
 App de estudo para concursos (cobaia: BACEN — TI). Vue 3 + Vuetify + Pinia, sem backend: conteúdo em JSON estático (`public/data/`), progresso no navegador.
 
@@ -28,10 +28,9 @@ O histórico de erros e acertos fica num arquivo SQLite: `dados/mok.db` (fora do
 - **Histórico antigo (feito antes do banco):** ele está no navegador, no endereço onde você usava o app (http://localhost:5173). Abra o app **uma vez nesse endereço, com `npm run dev`**: ele é copiado para o banco e removido do navegador.
 - A API só responde ao próprio computador e à própria página; outros sites não conseguem ler nem gravar.
 
-## Contas e apoio
+## Contas
 
-O Mok é gratuito. A conta (e-mail e senha, via Supabase) só serve para guardar o histórico de estudo; sem conta o histórico vale só na aba aberta. Não há plano pago.
+O Gabba é gratuito. A conta (e-mail e senha, via Supabase) só serve para guardar o histórico de estudo; sem conta o histórico vale só na aba aberta. Não há plano pago.
 
-- **Apoio voluntário:** a página `/apoiar` mostra Pix (copia e cola + QR) e Bitcoin (endereço + QR). Preencha `src/apoio.json`; método sem dados não aparece. Dica: use uma chave Pix aleatória, para não expor CPF, telefone ou e-mail.
 - **Publicar com Supabase self-hosted:** veja [deploy/README.md](deploy/README.md).
 - **Cobrança (arquivada):** o código do Stripe (Edge Functions e preços) está em `arquivo/stripe/`, fora de `supabase/` para não ser publicado. As tabelas `perfis` e `pagamentos` e a função `creditar()` continuam no banco, sem uso.
