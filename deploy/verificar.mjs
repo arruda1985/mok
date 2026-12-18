@@ -1,5 +1,5 @@
 // Teste de fumaça do Supabase self-hosted: confere se tudo que o app precisa responde como esperado.
-// Uso: node deploy/verificar.mjs [https://app.sun7.cloud] [--usuario-teste]   (o argumento é o endereço do app, para conferir o CORS)
+// Uso: node deploy/verificar.mjs [--usuario-teste]
 // Lê VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY de .env.production.local (ou do ambiente).
 import { existsSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
@@ -9,7 +9,6 @@ const raiz = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 for (const f of ['.env.production.local', '.env.local']) if (existsSync(resolve(raiz, f))) process.loadEnvFile(resolve(raiz, f))
 const url = (process.env.VITE_SUPABASE_URL ?? '').replace(/\/$/, '')
 const anon = process.env.VITE_SUPABASE_ANON_KEY ?? ''
-const app = process.argv[2] ? new URL(process.argv[2]).origin : null
 if (!url || !anon) { console.error('Faltam VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY (.env.production.local)'); process.exit(2) }
 
 const h = { apikey: anon, Authorization: `Bearer ${anon}` }
@@ -42,23 +41,6 @@ await ver('gravar histórico sem login é recusado', async () => {
   return [401, 403].includes(r.status) || `status ${r.status}`
 })
 
-await ver('função criar-checkout no ar (sem login → 401 da própria função)', async () => {
-  const r = await get('/functions/v1/criar-checkout', { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{"plano":"x"}' })
-  const t = await r.text()
-  if (r.status === 401 && /Entre na sua conta/.test(t)) return true
-  if (r.status === 401) return 'o gateway barrou antes da função: defina FUNCTIONS_VERIFY_JWT=false no .env do Supabase'
-  return `status ${r.status}: ${t.slice(0, 120)} (APP_URL / STRIPE_* definidos no edge-runtime?)`
-})
-if (app) await ver(`CORS da criar-checkout libera ${app}`, async () => {
-  const r = await get('/functions/v1/criar-checkout', { method: 'OPTIONS', headers: { Origin: app } })
-  const o = r.headers.get('access-control-allow-origin')
-  return o === app || `devolveu ${o} (APP_URL tem que ser o endereço do app)`
-})
-await ver('função stripe-webhook no ar (sem assinatura → 400)', async () => {
-  const r = await get('/functions/v1/stripe-webhook', { method: 'POST', body: '{}' })
-  return r.status === 400 || (r.status === 401 ? 'o gateway barrou: FUNCTIONS_VERIFY_JWT=false' : `status ${r.status}`)
-})
-
 await ver('configuração do Auth', async () => {
   const s = await (await get('/auth/v1/settings')).json()
   console.log(`         e-mail ${s.external?.email ? 'ligado' : 'DESLIGADO'}; cadastro ${s.disable_signup ? 'FECHADO' : 'aberto'}; confirmação por e-mail ${s.mailer_autoconfirm ? 'desligada (entra direto)' : 'ligada (precisa de SMTP)'}`)
@@ -75,10 +57,21 @@ if (process.argv.includes('--usuario-teste')) {
   const como = (p, init = {}) => fetch(url + p, { ...init, headers: { ...a, 'content-type': 'application/json', ...init.headers } })
   await ver('cadastro de teste entra direto', async () => token ? true : 'sem sessão: confirmação por e-mail ligada?')
   if (token) {
-    for (const t of ['perfis', 'pagamentos', 'tentativas', 'sessoes']) {
+    for (const t of ['tentativas', 'sessoes']) {
       await ver(`logado lê ${t} (vazio)`, async () => { const r = await como(`/rest/v1/${t}?select=*`); const c = await r.json(); return (r.status === 200 && c.length === 0) || `status ${r.status}: ${JSON.stringify(c).slice(0, 120)} (falta GRANT para authenticated?)` })
     }
-    await ver('logado SEM plano não grava histórico (RLS)', async () => { const r = await como('/rest/v1/tentativas', { method: 'POST', body: JSON.stringify({ sessao: 'x', qid: 'x', ts: 1 }) }); return [401, 403].includes(r.status) || `status ${r.status} — PERIGO: gravou sem plano` })
+    await ver('logado grava e lê o próprio histórico (sem plano)', async () => {
+      const w = await como('/rest/v1/tentativas', { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ sessao: 'verificar', qid: 'verificar', ts: 1 }) })
+      if (w.status !== 201) return `gravar: status ${w.status} ${(await w.text()).slice(0, 120)}`
+      const r = await como('/rest/v1/tentativas?select=qid')
+      const c = await r.json()
+      await como('/rest/v1/tentativas?sessao=eq.verificar', { method: 'DELETE' })
+      return (Array.isArray(c) && c.length === 1) || `leu ${JSON.stringify(c).slice(0, 80)}`
+    })
+    await ver('logado não grava histórico em nome de outro usuário (RLS)', async () => {
+      const w = await como('/rest/v1/tentativas', { method: 'POST', body: JSON.stringify({ user_id: '00000000-0000-0000-0000-000000000000', sessao: 'x', qid: 'x', ts: 1 }) })
+      return [401, 403].includes(w.status) || `status ${w.status} — PERIGO: gravou como outro usuário`
+    })
     await ver('logado não chama creditar()', async () => { const r = await como('/rest/v1/rpc/creditar', { method: 'POST', body: JSON.stringify({ p_session: 'x', p_user: su.user.id, p_plano: 'x', p_meses: 1, p_valor: 1 }) }); return [401, 403, 404].includes(r.status) || `status ${r.status} — PERIGO: usuário liberaria o próprio plano` })
   }
 }

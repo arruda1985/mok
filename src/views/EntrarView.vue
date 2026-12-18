@@ -28,8 +28,14 @@ async function enviar() {
 
 <template>
   <v-card class="pa-7 mx-auto" max-width="440">
-    <h1 class="text-h5 font-weight-bold mb-1">{{ criar ? 'Criar conta' : 'Entrar' }}</h1>
-    <p class="text-medium-emphasis mb-5">Sua conta guarda o plano e o histórico.</p>
+    <h1 class="text-h5 font-weight-bold mb-3">{{ criar ? 'Criar conta' : 'Entrar' }}</h1>
+    <v-alert v-if="route.query.voltar" type="info" variant="tonal" density="compact" class="mb-4" text="Esta área usa o seu histórico de estudo, por isso precisa de conta. A conta é grátis." />
+    <p class="text-medium-emphasis mb-2">Com a conta você:</p>
+    <ul class="text-medium-emphasis mb-5 ps-5">
+      <li>guarda o histórico de simulados e respostas, de qualquer aparelho;</li>
+      <li>vê o seu desempenho por matéria e tópico;</li>
+      <li>usa o Caderno de erros, o Quiz, o Guia e a lista Para revisar com tudo o que já resolveu.</li>
+    </ul>
     <v-alert v-if="demo" type="warning" variant="tonal" density="compact" class="mb-4" text="Demonstração: qualquer e-mail e senha servem; nada é enviado." />
     <v-alert v-else-if="!configurado" type="warning" variant="tonal" density="compact" class="mb-4" text="Contas ainda não configuradas neste site." />
     <form @submit.prevent="enviar">

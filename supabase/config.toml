@@ -1,7 +1,1 @@
 project_id = "mok"
-
-[functions.criar-checkout]
-verify_jwt = false # o token é conferido dentro da função (o preflight CORS não leva token)
-
-[functions.stripe-webhook]
-verify_jwt = false # quem autentica é a assinatura do Stripe

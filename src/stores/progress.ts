@@ -8,7 +8,7 @@ const KEY = 'mok.sessao' // sessionStorage: vale enquanto a aba está aberta
 const ANTIGO = 'mok.progresso.v1' // histórico salvo antes das contas; vai para a conta paga
 const ler = (s: Storage, k: string) => { try { return JSON.parse(s.getItem(k) ?? '') } catch { return null } }
 
-let repo: Repositorio | null = null // só existe para usuário pago
+let repo: Repositorio | null = null // só existe para quem tem conta
 const enviados = new Set<string>()
 const MARCADAS = 'mok.marcadas' // cache no navegador; com banco local, o banco é a fonte
 

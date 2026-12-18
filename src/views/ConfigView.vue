@@ -22,10 +22,10 @@ async function importar(e: Event) {
 
 <template>
   <h1 class="text-h4 font-weight-bold mb-6">Configurações</h1>
-  <v-card v-if="!conta.pago" class="pa-6 mb-4">
+  <v-card v-if="!conta.guarda" class="pa-6 mb-4">
     <div class="text-h6 mb-1">Seu progresso</div>
-    <p class="text-medium-emphasis mb-4">No plano grátis ele vale só enquanto esta aba está aberta. No plano pago fica salvo na sua conta e pode ser exportado.</p>
-    <v-btn color="primary" to="/planos">Ver planos</v-btn>
+    <p class="text-medium-emphasis mb-4">Sem conta, ele vale só enquanto esta aba está aberta. Criar uma conta é grátis e guarda o seu histórico.</p>
+    <v-btn color="primary" to="/entrar">Entrar ou criar conta</v-btn>
   </v-card>
   <v-card v-else class="pa-6 mb-4">
     <div class="text-h6 mb-1">Backup do progresso</div>

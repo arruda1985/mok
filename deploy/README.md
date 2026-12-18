@@ -1,6 +1,6 @@
-# Publicar o Mok (Supabase self-hosted + app estático)
+# Publicar o Mok (Supabase + app estático)
 
-Duas partes independentes: o **Supabase** (login, banco, funções do Stripe) e o **app** (arquivos estáticos).
+Duas partes independentes: o **Supabase** (login e banco) e o **app** (arquivos estáticos).
 O app precisa só de duas coisas do Supabase: a URL pública da API e a `ANON_KEY`.
 
 ## 1. Configurar o Supabase (na máquina dele)
@@ -14,34 +14,20 @@ No `.env` do `docker compose` oficial do Supabase:
 | `SITE_URL` | endereço do app, ex. `https://mok.sun7.cloud` |
 | `ADDITIONAL_REDIRECT_URLS` | o mesmo endereço |
 | `API_EXTERNAL_URL` / `SUPABASE_PUBLIC_URL` | endereço público da API, ex. `https://api.sun7.cloud` |
-| `FUNCTIONS_VERIFY_JWT` | `false` — o `config.toml` não vale no self-hosted; sem isso o gateway barra o webhook do Stripe |
 | `SMTP_*` + `SMTP_ADMIN_EMAIL` | para o e-mail de confirmação (ou `ENABLE_EMAIL_AUTOCONFIRM=true` para testar) |
 
-Segredos das funções: o `docker-compose.yml` do Supabase, no serviço `functions`, em `environment:`, acrescente
-
-```yaml
-      APP_URL: ${APP_URL}
-      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY}
-      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET}
-```
-
-e ponha os três valores no `.env`. (`SUPABASE_URL`, `SUPABASE_ANON_KEY` e `SUPABASE_SERVICE_ROLE_KEY` o compose já repassa.)
-`APP_URL` é o endereço do app (vira o CORS e o retorno do Stripe).
+Não há mais Edge Functions nem segredos do Stripe: o app só usa Auth e o banco.
 
 Rede: só o proxy HTTPS (Kong, 8000) fica público. Não exponha o Postgres nem o Studio.
 
-## 2. Enviar banco e funções (desta máquina)
+## 2. Banco
 
-```bash
-cp deploy/.env.deploy.example deploy/.env.deploy   # preencha ssh e caminhos
-deploy/aplicar-migrations.sh      # cria tabelas, RLS e creditar(); roda cada migration uma vez
-deploy/publicar-funcoes.sh        # copia criar-checkout, stripe-webhook e _shared; reinicia o edge-runtime
-```
+No sun7, a cada publicação do app o painel aplica `supabase/migrations/*.sql` em ordem, uma vez cada. Sem o sun7, rode `deploy/aplicar-migrations.sh` (precisa de ssh ou `DB_URL`).
+As migrations não são idempotentes: nunca edite uma já aplicada, crie outra.
 
-## 3. Stripe
+## 3. Apoio (Pix e Bitcoin)
 
-Webhook em `https://<api>/functions/v1/stripe-webhook`, eventos `checkout.session.completed` e
-`checkout.session.async_payment_succeeded`. Comece com chaves de teste (`sk_test_...`).
+Preencha `src/apoio.json` antes do build. Nada de segredo ali: são dados públicos de recebimento.
 
 ## 4. Publicar o app
 
@@ -58,11 +44,11 @@ O app é aberto no navegador, então a `ANON_KEY` fica visível: é normal, quem
 ## 5. Conferir
 
 ```bash
-node deploy/verificar.mjs https://mok.sun7.cloud
+node deploy/verificar.mjs                    # Auth, tabelas e RLS
+node deploy/verificar.mjs --usuario-teste    # cria uma conta de teste e confere o que um usuário logado pode e não pode
 ```
 
-Testa Auth, as tabelas e o RLS, o bloqueio de `creditar()`, as duas funções, o CORS e o estado do cadastro por e-mail.
-Depois, ponta a ponta: criar conta → comprar com o cartão de teste do Stripe (`4242 4242 4242 4242`) → conferir que o plano ativou e o histórico passou a ser salvo.
+A conta de teste fica no banco; apague no Studio → Authentication.
 
 ## Backup
 

@@ -28,18 +28,10 @@ O histórico de erros e acertos fica num arquivo SQLite: `dados/mok.db` (fora do
 - **Histórico antigo (feito antes do banco):** ele está no navegador, no endereço onde você usava o app (http://localhost:5173). Abra o app **uma vez nesse endereço, com `npm run dev`**: ele é copiado para o banco e removido do navegador.
 - A API só responde ao próprio computador e à própria página; outros sites não conseguem ler nem gravar.
 
-## Contas e pagamento (opcional, não usado no uso pessoal)
+## Contas e apoio
 
-Para publicar com Supabase self-hosted, veja [deploy/README.md](deploy/README.md) (scripts, Dockerfile e verificador). Os passos abaixo são para o Supabase na nuvem.
+O Mok é gratuito. A conta (e-mail e senha, via Supabase) só serve para guardar o histórico de estudo; sem conta o histórico vale só na aba aberta. Não há plano pago.
 
-
-Preços e períodos: `supabase/functions/_shared/app.settings.json` (em centavos; o app e o servidor leem o mesmo arquivo).
-
-Sem configuração, `npm run dev` abre em modo demonstração (compra simulada). Para ligar de verdade (Stripe em modo de teste):
-
-1. Crie o projeto no Supabase e copie URL e chave anônima para `.env.local` (modelo em `.env.example`).
-2. `npx supabase login && npx supabase link --project-ref <ref> && npx supabase db push`
-3. No Supabase, em Authentication → URL Configuration, informe o endereço do app.
-4. `npx supabase secrets set STRIPE_SECRET_KEY=sk_test_... APP_URL=https://seu-app`
-5. `npx supabase functions deploy criar-checkout && npx supabase functions deploy stripe-webhook`
-6. No Stripe, crie um webhook para `https://<ref>.supabase.co/functions/v1/stripe-webhook` com os eventos `checkout.session.completed` e `checkout.session.async_payment_succeeded`, e grave o segredo: `npx supabase secrets set STRIPE_WEBHOOK_SECRET=whsec_...`
+- **Apoio voluntário:** a página `/apoiar` mostra Pix (copia e cola + QR) e Bitcoin (endereço + QR). Preencha `src/apoio.json`; método sem dados não aparece. Dica: use uma chave Pix aleatória, para não expor CPF, telefone ou e-mail.
+- **Publicar com Supabase self-hosted:** veja [deploy/README.md](deploy/README.md).
+- **Cobrança (arquivada):** o código do Stripe (Edge Functions e preços) está em `arquivo/stripe/`, fora de `supabase/` para não ser publicado. As tabelas `perfis` e `pagamentos` e a função `creditar()` continuam no banco, sem uso.

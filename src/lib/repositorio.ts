@@ -1,7 +1,7 @@
 import type { Sessao, Tentativa } from '../types'
 import { supabase } from './supabase'
 
-/** Onde o histórico do usuário pago é guardado. enviar() é idempotente. */
+/** Onde o histórico do usuário com conta é guardado. enviar() é idempotente. */
 export interface Repositorio {
   carregar(): Promise<{ tentativas: Tentativa[]; sessoes: Sessao[] }>
   enviar(tentativas: Tentativa[], sessoes: Sessao[]): Promise<void>

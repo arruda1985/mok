@@ -2,17 +2,15 @@ import { defineStore } from 'pinia'
 import { configurado, demo, supabase } from '../lib/supabase'
 import { repoDemo, repoLocal, repoSupabase } from '../lib/repositorio'
 import { useProgress } from './progress'
-import settings from '../../supabase/functions/_shared/app.settings.json'
 
 const DEMO = 'mok.demo.conta'
-export const planos = settings.planos
-export const destaque = settings.destaque
 
 export const useConta = defineStore('conta', {
-  state: () => ({ local: false, pronto: false, userId: null as string | null, email: '', validoAte: null as number | null, erro: '' }),
+  state: () => ({ local: false, pronto: false, userId: null as string | null, email: '' }),
   getters: {
     logado: (s) => !!s.userId,
-    pago: (s) => s.local || (!!s.validoAte && s.validoAte > Date.now()),
+    /** O histórico fica guardado (no banco local ou na conta). Sem conta, só nesta aba. */
+    guarda: (s) => s.local || !!s.userId,
   },
   actions: {
     async init() {
@@ -42,25 +40,16 @@ export const useConta = defineStore('conta', {
       const saiu = !!this.userId && !user
       this.userId = user?.id ?? null
       this.email = user?.email ?? ''
-      this.validoAte = null
       if (saiu) return useProgress().sair()
-      if (user) await this.atualizarPlano()
-    },
-    async atualizarPlano() {
-      if (configurado && this.userId) {
-        const { data, error } = await (await supabase()).from('perfis').select('valido_ate').maybeSingle()
-        this.erro = error ? 'Não foi possível consultar seu plano.' : ''
-        this.validoAte = data ? Date.parse(data.valido_ate) : null
-      }
       await this.ligarHistorico()
     },
     async ligarHistorico() {
       if (this.local) return
-      if (!this.pago) return useProgress().desligar()
+      if (!this.guarda) return useProgress().desligar()
       await useProgress().ligar(this.userId!, demo ? repoDemo : repoSupabase)
     },
     async entrar(email: string, senha: string, criar: boolean) {
-      if (demo) return this.gravarDemo({ userId: 'demo', email, validoAte: null })
+      if (demo) return this.gravarDemo({ userId: 'demo', email })
       const db = await supabase()
       const { data, error } = criar
         ? await db.auth.signUp({ email, password: senha, options: { emailRedirectTo: location.origin + location.pathname } })
@@ -70,25 +59,11 @@ export const useConta = defineStore('conta', {
       return !!data.session // false: falta confirmar o e-mail
     },
     async sair() {
-      if (demo) { await this.gravarDemo({ userId: null, email: '', validoAte: null }); return useProgress().sair() }
+      if (demo) { await this.gravarDemo({ userId: null, email: '' }); return useProgress().sair() }
       await (await supabase()).auth.signOut()
       await this.aplicar(null)
     },
-    /** Redireciona para o Stripe. Na demonstração, só simula a compra. */
-    async comprar(planoId: string) {
-      const p = planos.find((x) => x.id === planoId)!
-      if (demo) {
-        const fim = new Date(Math.max(this.validoAte ?? 0, Date.now()))
-        fim.setMonth(fim.getMonth() + p.meses)
-        await this.gravarDemo({ userId: this.userId, email: this.email, validoAte: fim.getTime() })
-        return true
-      }
-      const { data, error } = await (await supabase()).functions.invoke('criar-checkout', { body: { plano: planoId } })
-      if (error || !data?.url) throw new Error('Não foi possível iniciar o pagamento.')
-      location.href = data.url
-      return false
-    },
-    async gravarDemo(d: { userId: string | null; email: string; validoAte: number | null }) {
+    async gravarDemo(d: { userId: string | null; email: string }) {
       Object.assign(this, d)
       localStorage.setItem(DEMO, JSON.stringify(d))
       await this.ligarHistorico()

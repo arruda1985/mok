@@ -27,33 +27,49 @@ function toggleTema() {
   localStorage.setItem('mok.tema', novo)
 }
 
-const itensBase = [
+const itensLivres = [
   { to: '/', icon: 'mdi-view-dashboard-outline', t: 'Painel' },
   { to: '/simulado', icon: 'mdi-play-circle-outline', t: 'Fazer simulado' },
   { to: '/estudar', icon: 'mdi-book-open-page-variant-outline', t: 'Edital e teoria' },
   { to: '/erros', icon: 'mdi-notebook-edit-outline', t: 'Caderno de erros' },
+]
+// dependem do histórico guardado: só com conta
+const itensConta = [
   { to: '/revisar', icon: 'mdi-bookmark-outline', t: 'Para revisar' },
   { to: '/quiz', icon: 'mdi-cards-outline', t: 'Quiz dos meus erros' },
   { to: '/guia', icon: 'mdi-lightbulb-on-outline', t: 'Guia dos meus erros' },
   { to: '/historico', icon: 'mdi-history', t: 'Histórico' },
   { to: '/desempenho', icon: 'mdi-chart-bar', t: 'Meu desempenho' },
+]
+const itensFim = [
+  { to: '/apoiar', icon: 'mdi-heart-outline', t: 'Apoie o Mok' },
   { to: '/config', icon: 'mdi-cog-outline', t: 'Configurações' },
 ]
-const itens = computed(() => (conta.local ? itensBase : [...itensBase.slice(0, -1), { to: '/planos', icon: 'mdi-star-outline', t: 'Planos' }, itensBase[itensBase.length - 1]]))
+const bloqueado = computed(() => !conta.guarda)
+const destino = (to: string) => (bloqueado.value ? { path: '/entrar', query: { voltar: to } } : to)
 </script>
 
 <template>
   <v-app>
-    <v-navigation-drawer v-model="drawer" :permanent="mdAndUp" border="e" elevation="0">
+    <v-navigation-drawer v-model="drawer" :permanent="mdAndUp" :width="300" border="e" elevation="0">
       <div class="pa-5 pb-3">
         <div class="text-h6 font-weight-bold">Mok</div>
         <div class="text-caption text-medium-emphasis">{{ data.concurso?.nome ?? 'Carregando…' }}</div>
       </div>
       <v-list nav density="comfortable" color="primary">
-        <v-list-item v-for="i in itens" :key="i.to" :to="i.to" :prepend-icon="i.icon" :title="i.t" rounded="lg" />
+        <v-list-item v-for="i in itensLivres" :key="i.to" :to="i.to" :prepend-icon="i.icon" :title="i.t" rounded="lg" />
+        <v-list-subheader class="mt-2">{{ bloqueado ? 'Precisa de conta (grátis)' : 'Meu histórico' }}</v-list-subheader>
+        <v-list-item v-for="i in itensConta" :key="i.to" :to="destino(i.to)" :prepend-icon="i.icon" :title="i.t" rounded="lg"
+          :append-icon="bloqueado ? 'mdi-lock-outline' : undefined" :active="bloqueado ? false : undefined" :class="{ bloqueado }" />
+        <v-divider class="my-2" />
+        <v-list-item v-for="i in itensFim" :key="i.to" :to="i.to" :prepend-icon="i.icon" :title="i.t" rounded="lg" />
       </v-list>
       <template #append>
         <div class="pa-3">
+          <v-card v-if="bloqueado" variant="tonal" color="primary" class="pa-3 mb-2">
+            <div class="text-body-2 mb-2">Entre na sua conta (é grátis) para <strong>guardar seu histórico</strong> e liberar os itens com cadeado.</div>
+            <v-btn block color="primary" size="small" to="/entrar">Entrar ou criar conta</v-btn>
+          </v-card>
           <div v-if="conta.local" class="text-caption mb-2 d-flex align-center ga-1" :class="progress.erroSync ? 'text-error' : 'text-medium-emphasis'">
             <v-icon :icon="progress.erroSync ? 'mdi-alert-circle-outline' : 'mdi-content-save-check-outline'" size="16" />
             {{ progress.erroSync ? 'Histórico não gravado' : 'Histórico salvo neste computador' }}
@@ -76,10 +92,10 @@ const itens = computed(() => (conta.local ? itensBase : [...itensBase.slice(0, -
           <v-btn v-bind="props" icon="mdi-account-circle-outline" variant="text" aria-label="Minha conta" />
         </template>
         <v-list min-width="240">
-          <v-list-item :title="conta.email" :subtitle="conta.pago ? 'Plano até ' + new Date(conta.validoAte!).toLocaleDateString('pt-BR') : 'Plano grátis'" />
+          <v-list-item :title="conta.email" subtitle="Histórico salvo na sua conta" />
           <v-divider />
           <v-list-item to="/desempenho" prepend-icon="mdi-chart-bar" title="Meu desempenho" />
-          <v-list-item to="/planos" prepend-icon="mdi-star-outline" title="Planos" />
+          <v-list-item to="/apoiar" prepend-icon="mdi-heart-outline" title="Apoie o Mok" />
           <v-list-item prepend-icon="mdi-logout" title="Sair" @click="sair" />
         </v-list>
       </v-menu>
@@ -98,3 +114,7 @@ const itens = computed(() => (conta.local ? itensBase : [...itensBase.slice(0, -
     </v-main>
   </v-app>
 </template>
+
+<style scoped>
+.bloqueado { opacity: 0.65; }
+</style>
