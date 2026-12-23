@@ -1,9 +1,9 @@
 import type { useData } from '../stores/data'
 import type { useProgress } from '../stores/progress'
 import type { Questao } from '../types'
+import { rotulo } from './formato'
 
-const gab = (l: string | null | undefined, q: Questao) =>
-  q.tipo === 'certo-errado' && l ? (l === 'C' ? 'Certo' : 'Errado') : (l ?? '—')
+const gab = (l: string | null | undefined, q: Questao) => rotulo(q, l)
 
 /** Documento Markdown com os erros pendentes, agrupados por matéria e tema. */
 export function docErros(data: ReturnType<typeof useData>, progress: ReturnType<typeof useProgress>, erradas: Questao[]) {
@@ -31,6 +31,8 @@ export function docErros(data: ReturnType<typeof useData>, progress: ReturnType<
         l.push('', `#### Erro ${i + 1}`, '')
         if (q.textoBase) l.push(q.textoBase, '')
         l.push(q.enunciado, '')
+        for (const it of q.itens ?? []) l.push(`${it.letra}. ${it.texto}`)
+        if (q.itens?.length) l.push('')
         for (const a of q.alternativas ?? []) l.push(`- **${a.letra})** ${a.texto}`)
         l.push('', `**Você marcou:** ${gab(resp, q)} · **Certa:** ${gab(q.gabarito, q)}`)
         if (e) {

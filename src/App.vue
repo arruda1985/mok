@@ -45,6 +45,14 @@ const itensFim = [
   { to: '/config', icon: 'mdi-cog-outline', t: 'Configurações' },
 ]
 const bloqueado = computed(() => !conta.guarda)
+const titulo = computed(() => {
+  const c = data.concurso; if (!c) return ''
+  return c.bancaReferencia ? `Próxima banca: ${c.banca} · base de questões: ${c.bancaReferencia}` : `${c.orgao} · ${c.banca}`
+})
+async function trocarConcurso(id: string) {
+  await data.trocar(id)
+  if (router.currentRoute.value.path !== '/') router.push('/')
+}
 const destino = (to: string) => (bloqueado.value ? { path: '/entrar', query: { voltar: to } } : to)
 </script>
 
@@ -53,7 +61,11 @@ const destino = (to: string) => (bloqueado.value ? { path: '/entrar', query: { v
     <v-navigation-drawer v-model="drawer" :permanent="mdAndUp" :width="300" border="e" elevation="0">
       <div class="pa-5 pb-3">
         <div class="text-h6 font-weight-bold">Gabba</div>
-        <div class="text-caption text-medium-emphasis">{{ data.concurso?.nome ?? 'Carregando…' }}</div>
+        <v-select v-if="data.concursos.length > 1" :model-value="data.concursoId" :items="data.concursos" item-title="nome" item-value="id"
+          density="compact" variant="outlined" hide-details class="mt-2" label="Concurso / certificação" :disabled="!!progress.atual"
+          :hint="progress.atual ? 'Termine ou descarte o simulado em andamento para trocar' : ''" :persistent-hint="!!progress.atual"
+          @update:model-value="trocarConcurso" />
+        <div v-else class="text-caption text-medium-emphasis">{{ data.concurso?.nome ?? 'Carregando…' }}</div>
       </div>
       <v-list nav density="comfortable" color="primary">
         <v-list-item v-for="i in itensLivres" :key="i.to" :to="i.to" :prepend-icon="i.icon" :title="i.t" rounded="lg" />
@@ -83,7 +95,7 @@ const destino = (to: string) => (bloqueado.value ? { path: '/entrar', query: { v
     <v-app-bar flat border="b" density="comfortable">
       <v-app-bar-nav-icon v-if="!mdAndUp" @click="drawer = !drawer" />
       <v-app-bar-title class="text-body-1 font-weight-medium">
-        {{ data.concurso ? `Próxima banca: ${data.concurso.banca} · base de questões: ${data.concurso.bancaReferencia ?? ''}` : '' }}
+        {{ titulo }}
       </v-app-bar-title>
       <v-btn v-if="!conta.local && !conta.logado" variant="tonal" color="primary" class="mr-1" to="/entrar">Entrar</v-btn>
       <v-menu v-else-if="!conta.local">

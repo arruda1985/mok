@@ -1,0 +1,400 @@
+{
+ "materia": "texto-fala",
+ "questoes": [
+  {
+   "id": "ai103-text-01",
+   "prova": "ai103-pratica-autoral",
+   "numero": 52,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você precisa mascarar CPFs, e-mails e telefones em transcrições antes de armazená-las. Qual recurso usar?",
+   "comentario": "A detecção de PII identifica categorias de dados pessoais e retorna o redactedText com as entidades mascaradas.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/language-service/personally-identifiable-information/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Key phrase extraction"
+    },
+    {
+     "letra": "B",
+     "texto": "Custom neural voice"
+    },
+    {
+     "letra": "C",
+     "texto": "PII detection do Azure Language (com texto redigido na resposta)"
+    },
+    {
+     "letra": "D",
+     "texto": "Language detection"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-text-02",
+   "prova": "ai103-pratica-autoral",
+   "numero": 53,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Em avaliações de restaurantes, você quer saber o sentimento sobre aspectos específicos (ex.: \"comida\" positiva, \"atendimento\" negativo) na mesma frase. Qual recurso usar?",
+   "comentario": "Opinion mining (aspect-based sentiment) associa opiniões a alvos (aspectos) dentro do texto.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Transliteração"
+    },
+    {
+     "letra": "B",
+     "texto": "Sentiment analysis com opinion mining"
+    },
+    {
+     "letra": "C",
+     "texto": "Entity linking"
+    },
+    {
+     "letra": "D",
+     "texto": "Language detection"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-text-03",
+   "prova": "ai103-pratica-autoral",
+   "numero": 54,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada requisito de tradução à melhor opção.",
+   "comentario": null,
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/translator/overview"
+   ],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Document translation (assíncrona, via Storage)"
+    },
+    {
+     "letra": "B",
+     "texto": "Custom Translator"
+    },
+    {
+     "letra": "C",
+     "texto": "Text translation (vários to= na mesma requisição)"
+    },
+    {
+     "letra": "D",
+     "texto": "Tradução via LLM com prompt"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Traduzir 5.000 arquivos .docx mantendo a formatação original"
+    },
+    {
+     "letra": "2",
+     "texto": "Melhorar traduções de termos jurídicos usando documentos paralelos da própria empresa"
+    },
+    {
+     "letra": "3",
+     "texto": "Traduzir mensagens curtas de chat em tempo real para 3 idiomas numa única chamada"
+    },
+    {
+     "letra": "4",
+     "texto": "Traduzir adaptando o tom para \"formal e amigável\" e seguindo um glossário no prompt"
+    }
+   ],
+   "gabarito": "ABCD"
+  },
+  {
+   "id": "ai103-text-04",
+   "prova": "ai103-pratica-autoral",
+   "numero": 55,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um call center quer transcrever chamadas com muitos nomes de produtos e siglas internas que o modelo padrão erra. Quais duas opções melhoram a precisão?",
+   "comentario": "Phrase lists dão um boost imediato a termos específicos. Custom Speech adapta o modelo ao vocabulário e às condições acústicas do domínio. SSML serve para TTS, não para STT.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/custom-speech-overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aplicar a análise de sentimento"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar uma phrase list com os termos (melhoria rápida, sem treinamento)"
+    },
+    {
+     "letra": "C",
+     "texto": "Trocar a voz de text-to-speech"
+    },
+    {
+     "letra": "D",
+     "texto": "Treinar um modelo Custom Speech com texto/áudio do domínio"
+    },
+    {
+     "letra": "E",
+     "texto": "Usar SSML"
+    }
+   ],
+   "gabarito": "BD"
+  },
+  {
+   "id": "ai103-text-05",
+   "prova": "ai103-pratica-autoral",
+   "numero": 56,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um assistente de voz lê respostas em voz alta e você precisa controlar a pronúncia de siglas, pausas e a velocidade da fala. O que usar?",
+   "comentario": null,
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/speech-synthesis-markup"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Language detection"
+    },
+    {
+     "letra": "B",
+     "texto": "SSML (Speech Synthesis Markup Language) com elementos como <break>, <prosody> e <say-as>"
+    },
+    {
+     "letra": "C",
+     "texto": "Batch transcription"
+    },
+    {
+     "letra": "D",
+     "texto": "Phrase list"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-text-06",
+   "prova": "ai103-pratica-autoral",
+   "numero": 57,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre fala em soluções com agentes, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "Custom neural voice é um recurso de acesso limitado, que exige solicitação e aprovação, por causa do risco de uso indevido (deepfake de voz).",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Speech translation pode converter fala em um idioma para texto (e fala) em vários idiomas de destino."
+    },
+    {
+     "letra": "2",
+     "texto": "Para transcrever milhares de horas de áudio gravado de forma assíncrona, batch transcription é mais adequada que o reconhecimento em tempo real."
+    },
+    {
+     "letra": "3",
+     "texto": "Modelos multimodais com entrada de áudio podem raciocinar diretamente sobre o áudio, sem uma etapa separada de STT."
+    },
+    {
+     "letra": "4",
+     "texto": "Custom neural voice está disponível para qualquer pessoa, sem revisão de uso responsável."
+    }
+   ],
+   "gabarito": "SSSN"
+  },
+  {
+   "id": "ai103-text-07",
+   "prova": "ai103-pratica-autoral",
+   "numero": 58,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você precisa extrair de e-mails de clientes um JSON com produto, problema, urgência (baixa/média/alta) e sentimento, em um formato definido pelo seu time. Qual é a forma mais flexível?",
+   "comentario": "Prompting generativo + schema dá flexibilidade de campos e formato garantido. Serviços pré-construídos (NER, sentimento) são uma alternativa quando os campos coincidem com os deles.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Transliteração"
+    },
+    {
+     "letra": "B",
+     "texto": "LLM com prompt de extração + structured outputs com JSON Schema (com enum para urgência)"
+    },
+    {
+     "letra": "C",
+     "texto": "Somente key phrase extraction"
+    },
+    {
+     "letra": "D",
+     "texto": "Text-to-speech"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-text-08",
+   "prova": "ai103-pratica-autoral",
+   "numero": 59,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um time de compliance precisa de resumos de contratos que sempre destaquem cláusulas de multa, prazos e foro, no mesmo formato. Qual abordagem atende melhor?",
+   "comentario": "A customização para o domínio começa pelo prompt engineering estruturado. Fine-tuning é considerado quando o prompt e os exemplos não bastam.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Language detection"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar resumos extrativos sem instruções"
+    },
+    {
+     "letra": "C",
+     "texto": "Aumentar a temperature para 1.5"
+    },
+    {
+     "letra": "D",
+     "texto": "Prompt com instruções de domínio, template de saída e exemplos (few-shot), avaliado contra um conjunto de contratos de referência"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-text-09",
+   "prova": "ai103-pratica-autoral",
+   "numero": 60,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você vai criar um agente de voz que responde clientes em tempo real. Ordene o fluxo de uma interação usando uma pipeline de componentes separados.",
+   "comentario": "Pipeline clássica STT → LLM/agente → TTS. Alternativamente, APIs de voz em tempo real (ex.: Voice Live / modelos realtime) fazem isso de ponta a ponta com menor latência.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sequencia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Converter a resposta em áudio (text-to-speech) com voz neural"
+    },
+    {
+     "letra": "B",
+     "texto": "Capturar o áudio do usuário e convertê-lo em texto (speech-to-text)"
+    },
+    {
+     "letra": "C",
+     "texto": "Enviar o texto ao agente, que usa ferramentas e conhecimento para responder"
+    },
+    {
+     "letra": "D",
+     "texto": "Treinar uma custom neural voice a cada chamada"
+    },
+    {
+     "letra": "E",
+     "texto": "Reproduzir o áudio para o usuário"
+    }
+   ],
+   "gabarito": "BCAE"
+  },
+  {
+   "id": "ai103-text-10",
+   "prova": "ai103-pratica-autoral",
+   "numero": 61,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Uma plataforma de comunidade precisa detectar em posts: tom agressivo, discurso de ódio e autoagressão, com níveis de severidade para moderação. Qual serviço é o mais direto?",
+   "comentario": null,
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Azure AI Content Safety — análise de texto (categorias e severidades)"
+    },
+    {
+     "letra": "B",
+     "texto": "Custom Translator"
+    },
+    {
+     "letra": "C",
+     "texto": "Key phrase extraction"
+    },
+    {
+     "letra": "D",
+     "texto": "Speech translation"
+    }
+   ],
+   "gabarito": "A"
+  }
+ ]
+}

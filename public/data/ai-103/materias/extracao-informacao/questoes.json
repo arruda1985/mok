@@ -1,0 +1,441 @@
+{
+ "materia": "extracao-informacao",
+ "questoes": [
+  {
+   "id": "ai103-extract-01",
+   "prova": "ai103-pratica-autoral",
+   "numero": 62,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Em um índice do Azure AI Search, o que a hybrid search faz?",
+   "comentario": null,
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/hybrid-search-overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Busca em dois índices diferentes ao mesmo tempo"
+    },
+    {
+     "letra": "B",
+     "texto": "Usa apenas filtros OData"
+    },
+    {
+     "letra": "C",
+     "texto": "Executa busca full-text (BM25) e busca vetorial em paralelo e funde os resultados com Reciprocal Rank Fusion (RRF)"
+    },
+    {
+     "letra": "D",
+     "texto": "Traduz a consulta antes de buscar"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-extract-02",
+   "prova": "ai103-pratica-autoral",
+   "numero": 63,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Os resultados da busca até contêm os documentos certos, mas eles não aparecem no topo. Você quer reordenar os melhores resultados usando compreensão de linguagem. O que habilitar?",
+   "comentario": "O semantic ranker reordena os primeiros resultados (até 50) de uma consulta de texto/híbrida usando modelos de linguagem, e pode retornar captions e answers.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/semantic-search-overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Analisador de idioma diferente para o campo de ID"
+    },
+    {
+     "letra": "B",
+     "texto": "Scoring por data apenas"
+    },
+    {
+     "letra": "C",
+     "texto": "Mais réplicas"
+    },
+    {
+     "letra": "D",
+     "texto": "Semantic ranker (configuração semântica)"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-extract-03",
+   "prova": "ai103-pratica-autoral",
+   "numero": 64,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você vai configurar a vetorização integrada no Azure AI Search para PDFs em um Blob Storage. Quais ações executar, e em que ordem?",
+   "comentario": "O indexer referencia data source, skillset e índice, então ele é criado por último. O vectorizer no índice permite enviar a consulta em texto e o próprio serviço gera o vetor.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/vector-search-integrated-vectorization"
+   ],
+   "status": "ativa",
+   "tipo": "sequencia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fazer fine-tuning do modelo de embeddings"
+    },
+    {
+     "letra": "B",
+     "texto": "Criar o índice com campo vetorial, perfil de vetor e um vectorizer (para consultas)"
+    },
+    {
+     "letra": "C",
+     "texto": "Criar e executar o indexer ligando data source, skillset e índice"
+    },
+    {
+     "letra": "D",
+     "texto": "Criar o skillset com Text Split e o skill de embedding do Azure OpenAI"
+    },
+    {
+     "letra": "E",
+     "texto": "Criar a data source apontando para o container de Blob"
+    }
+   ],
+   "gabarito": "EBDC"
+  },
+  {
+   "id": "ai103-extract-04",
+   "prova": "ai103-pratica-autoral",
+   "numero": 65,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Os PDFs indexados são digitalizações (imagens) e o texto não aparece no índice. O skillset já tem o OCR skill. O que está faltando mais provavelmente?",
+   "comentario": "Os skills de imagem (OCR, Image Analysis) trabalham sobre /document/normalized_images/*, que só existem se o indexer for configurado para gerar imagens normalizadas.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/cognitive-search-concept-image-scenarios"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Habilitar o semantic ranker"
+    },
+    {
+     "letra": "B",
+     "texto": "Aumentar o número de partições"
+    },
+    {
+     "letra": "C",
+     "texto": "Trocar o analisador de idioma"
+    },
+    {
+     "letra": "D",
+     "texto": "Configurar o indexer para extrair imagens (ex.: imageAction: generateNormalizedImages)"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-extract-05",
+   "prova": "ai103-pratica-autoral",
+   "numero": 66,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre busca vetorial no Azure AI Search, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "Documento e consulta precisam estar no mesmo espaço vetorial, ou seja, o mesmo modelo de embedding.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "HNSW é um algoritmo de vizinhos mais próximos aproximado (ANN), rápido para grandes volumes."
+    },
+    {
+     "letra": "2",
+     "texto": "Exhaustive KNN compara com todos os vetores; é mais preciso porém mais lento em escala."
+    },
+    {
+     "letra": "3",
+     "texto": "As dimensões do campo vetorial devem corresponder às dimensões do modelo de embedding usado."
+    },
+    {
+     "letra": "4",
+     "texto": "Você pode usar modelos de embedding diferentes para indexar e para consultar o mesmo campo sem prejuízo."
+    }
+   ],
+   "gabarito": "SSSN"
+  },
+  {
+   "id": "ai103-extract-06",
+   "prova": "ai103-pratica-autoral",
+   "numero": 67,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada necessidade de extração de documentos ao recurso adequado.",
+   "comentario": null,
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modelo de layout (Document Intelligence / Content Understanding) com saída markdown"
+    },
+    {
+     "letra": "B",
+     "texto": "Modelo prebuilt de invoice"
+    },
+    {
+     "letra": "C",
+     "texto": "Analyzer customizado do Content Understanding com field schema"
+    },
+    {
+     "letra": "D",
+     "texto": "Document Layout skill no skillset"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Converter PDFs complexos (tabelas, cabeçalhos) em markdown limpo para chunking de RAG"
+    },
+    {
+     "letra": "2",
+     "texto": "Extrair total, fornecedor e itens de faturas padrão sem treinar nada"
+    },
+    {
+     "letra": "3",
+     "texto": "Extrair campos específicos de contratos da empresa, definidos por você, com grounding e confiança"
+    },
+    {
+     "letra": "4",
+     "texto": "Chunking no AI Search respeitando seções/títulos do documento"
+    }
+   ],
+   "gabarito": "ABCD"
+  },
+  {
+   "id": "ai103-extract-07",
+   "prova": "ai103-pratica-autoral",
+   "numero": 68,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você quer que um agente responda usando o índice corporativo do Azure AI Search que já existe. Quais duas ações são necessárias?",
+   "comentario": null,
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-foundry/agents/how-to/tools/azure-ai-search"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Recriar o índice dentro do File Search"
+    },
+    {
+     "letra": "B",
+     "texto": "Exportar o índice para CSV e anexar no prompt"
+    },
+    {
+     "letra": "C",
+     "texto": "Adicionar a ferramenta Azure AI Search ao agente, informando o índice (e o tipo de consulta, ex.: hybrid/semantic)"
+    },
+    {
+     "letra": "D",
+     "texto": "Criar uma conexão do projeto Foundry com o recurso do Azure AI Search"
+    },
+    {
+     "letra": "E",
+     "texto": "Habilitar custom neural voice"
+    }
+   ],
+   "gabarito": "CD"
+  },
+  {
+   "id": "ai103-extract-08",
+   "prova": "ai103-pratica-autoral",
+   "numero": 69,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "No indexer, os campos gerados pelo skillset (ex.: /document/pages/*/vector) precisam ir para campos do índice. Onde se faz esse mapeamento?",
+   "comentario": "fieldMappings mapeia campos da fonte para o índice. outputFieldMappings mapeia saídas enriquecidas pelo skillset. Para gerar um documento por chunk (one-to-many), use index projections.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/index-projections-concept-intro"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No semantic configuration"
+    },
+    {
+     "letra": "B",
+     "texto": "No scoring profile"
+    },
+    {
+     "letra": "C",
+     "texto": "Em fieldMappings da data source"
+    },
+    {
+     "letra": "D",
+     "texto": "Em outputFieldMappings do indexer (ou em index projections do skillset, no caso de chunks)"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-extract-09",
+   "prova": "ai103-pratica-autoral",
+   "numero": 70,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre ingestão de conteúdo multimodal para grounding, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "O knowledge store persiste enriquecimentos em Storage (tabelas, objetos, arquivos) para análise ou consumo posterior; ele não é um motor de busca.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Áudio e vídeo podem ser transformados em texto (transcrições, descrições de cenas) e então indexados para RAG."
+    },
+    {
+     "letra": "2",
+     "texto": "Imagens podem ser indexadas por embeddings multimodais ou por descrições geradas (verbalização)."
+    },
+    {
+     "letra": "3",
+     "texto": "Um indexer com agendamento e detecção de alterações reprocessa somente o conteúdo novo ou modificado."
+    },
+    {
+     "letra": "4",
+     "texto": "O knowledge store substitui o índice de busca e responde consultas vetoriais."
+    }
+   ],
+   "gabarito": "SSSN"
+  },
+  {
+   "id": "ai103-extract-10",
+   "prova": "ai103-pratica-autoral",
+   "numero": 71,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você precisa extrair dados de formulários de admissão de vários fornecedores, cada um com layout diferente, e entregar ao agente um JSON limpo com campos padronizados + um markdown do documento. Qual é a melhor solução?",
+   "comentario": "Content Understanding combina OCR, layout e extração generativa de campos, funciona com layouts variados e produz saídas prontas para agentes e RAG.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Content Understanding com um analyzer customizado (field schema) que gera os campos estruturados e a representação em markdown"
+    },
+    {
+     "letra": "B",
+     "texto": "Speech-to-text"
+    },
+    {
+     "letra": "C",
+     "texto": "Regex sobre o texto do OCR"
+    },
+    {
+     "letra": "D",
+     "texto": "Somente a busca full-text do AI Search"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-extract-11",
+   "prova": "ai103-pratica-autoral",
+   "numero": 72,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Usuários pesquisam por códigos exatos de peça (ex.: \"XJ-2041-B\") e a busca puramente vetorial retorna peças parecidas, mas erradas. Qual ajuste resolve melhor?",
+   "comentario": "Busca vetorial é ótima para significado, mas fraca para identificadores exatos. A hybrid search combina o melhor dos dois.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Usar só o semantic ranker sem busca por texto"
+    },
+    {
+     "letra": "B",
+     "texto": "Remover o campo de texto do índice"
+    },
+    {
+     "letra": "C",
+     "texto": "Usar hybrid search, para que o componente de palavra-chave (BM25) capture correspondências exatas"
+    },
+    {
+     "letra": "D",
+     "texto": "Aumentar as dimensões do embedding"
+    }
+   ],
+   "gabarito": "C"
+  }
+ ]
+}

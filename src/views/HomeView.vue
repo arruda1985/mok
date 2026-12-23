@@ -11,11 +11,15 @@ const data = useData()
 const progress = useProgress()
 const router = useRouter()
 
+// o histórico guarda todos os concursos; aqui conta só o do concurso ativo
+const doConcurso = (qid: string) => qid in data.questoes
 const total = computed(() => data.listaQuestoes.filter((q) => q.status === 'ativa').length)
-const feitas = computed(() => Object.keys(progress.ultima).length)
-const acertos = computed(() => progress.tentativas.filter((t) => t.correta === true).length)
-const validas = computed(() => progress.tentativas.filter((t) => t.correta !== null).length)
-const nErros = computed(() => Object.values(progress.ultima).filter((t) => t.correta === false).length)
+const feitas = computed(() => Object.keys(progress.ultima).filter(doConcurso).length)
+const acertos = computed(() => progress.tentativas.filter((t) => t.correta === true && doConcurso(t.qid)).length)
+const validas = computed(() => progress.tentativas.filter((t) => t.correta !== null && doConcurso(t.qid)).length)
+const nErros = computed(() => Object.values(progress.ultima).filter((t) => t.correta === false && doConcurso(t.qid)).length)
+const banca = computed(() => data.concurso?.banca ?? '')
+const temBasicos = computed(() => !!data.edital?.conhecimentos.some((c) => c.id === 'basicos'))
 
 const porMateria = computed(() =>
   data.materias.map((m) => {
@@ -27,8 +31,8 @@ const porMateria = computed(() =>
 
 // incidência: conta também as anuladas (o tema caiu do mesmo jeito)
 const area = ref<'ti' | 'basicos'>('ti')
-const fgv = computed(() => data.listaQuestoes.filter((q) => data.bancaDe(q) === 'FGV' &&
-  (data.materia(q.materiaId)?.conhecimentoId === 'basicos') === (area.value === 'basicos')))
+const fgv = computed(() => data.listaQuestoes.filter((q) => data.bancaDe(q) === banca.value &&
+  (!temBasicos.value || (data.materia(q.materiaId)?.conhecimentoId === 'basicos') === (area.value === 'basicos'))))
 const nProvasFgv = computed(() => new Set(fgv.value.map((q) => q.prova)).size)
 const agrupar = ref<'topico' | 'materia'>('topico')
 const verTodos = ref(false)
@@ -48,15 +52,16 @@ const incidencia = computed(() => {
       materia: topico ? nomeMateria : '',
       parte: Math.round((qs.length / fgv.value.length) * 1000) / 10,
       acerto: ts.length ? pct(ts.filter((t) => t.correta).length, ts.length) : null,
-      link: { path: '/simulado', query: { materia, ...(topico ? { topico } : {}), banca: 'FGV' } },
+      link: { path: '/simulado', query: { materia, ...(topico ? { topico } : {}), banca: banca.value } },
     }
   }).sort((a, b) => b.total - a.total || b.provas - a.provas)
 })
 const visiveis = computed(() => (verTodos.value ? incidencia.value : incidencia.value.slice(0, 10)))
 
 function rapido() {
-  const qs = data.listaQuestoes.filter((q) => q.status === 'ativa' && data.bancaDe(q) === 'FGV')
-  progress.iniciar('Simulado rápido FGV', 'estudo', qs, 10)
+  const ativas = data.listaQuestoes.filter((q) => q.status === 'ativa')
+  const daBanca = ativas.filter((q) => data.bancaDe(q) === banca.value)
+  progress.iniciar(daBanca.length ? `Simulado rápido ${banca.value}` : 'Simulado rápido', 'estudo', daBanca.length ? daBanca : ativas, 10)
   router.push('/sessao')
 }
 </script>
@@ -95,10 +100,11 @@ function rapido() {
     </v-col>
   </v-row>
 
+  <template v-if="nProvasFgv > 1">
   <div class="d-flex flex-wrap align-center ga-3 mt-8 mb-1">
-    <h2 class="text-h6">O que a FGV mais cobra</h2>
+    <h2 class="text-h6">O que a {{ banca }} mais cobra</h2>
     <v-spacer />
-    <v-btn-toggle v-model="area" mandatory density="compact" color="primary" variant="outlined" divided>
+    <v-btn-toggle v-if="temBasicos" v-model="area" mandatory density="compact" color="primary" variant="outlined" divided>
       <v-btn value="ti">TI</v-btn>
       <v-btn value="basicos">Básicas</v-btn>
     </v-btn-toggle>
@@ -108,7 +114,7 @@ function rapido() {
     </v-btn-toggle>
   </div>
   <p class="text-body-2 text-medium-emphasis mb-3">
-    {{ fgv.length }} questões {{ area === 'ti' ? 'de TI' : 'das matérias básicas' }} em {{ nProvasFgv }} provas FGV. Clique para treinar o tema.
+    {{ fgv.length }} questões{{ temBasicos ? (area === 'ti' ? ' de TI' : ' das matérias básicas') : '' }} em {{ nProvasFgv }} provas {{ banca }}. Clique para treinar o tema.
   </p>
   <v-card>
     <v-list lines="two">
@@ -129,6 +135,7 @@ function rapido() {
       <v-btn block variant="text" @click="verTodos = !verTodos">{{ verTodos ? 'Mostrar só os 10 primeiros' : `Ver todos (${incidencia.length})` }}</v-btn>
     </v-card-actions>
   </v-card>
+  </template>
 
   <h2 class="text-h6 mt-8 mb-3">Desempenho por matéria</h2>
   <v-card>

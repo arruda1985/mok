@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { useData } from '../stores/data'
 import { useProgress } from '../stores/progress'
 import { pct } from '../utils/score'
+import { rotulo } from '../utils/formato'
 import QuestaoCard from '../components/QuestaoCard.vue'
 import TeoriaPainel from '../components/TeoriaPainel.vue'
 import SoNestaSessao from '../components/SoNestaSessao.vue'
@@ -115,12 +116,12 @@ const semExplicacao = computed(() => erradas.value.filter((q) => !data.explicaco
               </div>
               <template v-if="meuErro(q).e">
                 <div class="font-weight-medium">{{ meuErro(q).e!.regra }}</div>
-                <div class="text-body-2 mt-1">Certa: <b>{{ q.gabarito }}</b>. {{ meuErro(q).e!.certa }}</div>
+                <div class="text-body-2 mt-1">Certa: <b>{{ rotulo(q, q.gabarito) }}</b>. {{ meuErro(q).e!.certa }}</div>
                 <div v-if="meuErro(q).enganou" class="text-body-2 mt-1 text-error">
                   Você marcou <b>{{ meuErro(q).resp }}</b>: {{ meuErro(q).enganou }}
                 </div>
               </template>
-              <div v-else class="text-body-2 text-medium-emphasis">Sem explicação ainda. Gabarito: <b>{{ q.gabarito }}</b>.</div>
+              <div v-else class="text-body-2 text-medium-emphasis">Sem explicação ainda. Gabarito: <b>{{ rotulo(q, q.gabarito) }}</b>.</div>
             </div>
           </div>
 

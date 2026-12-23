@@ -5,13 +5,32 @@ export interface Edital { edital: { versao: string; status: string; fonte: strin
 export interface Concurso {
   id: string; nome: string; orgao: string; banca: string; bancaReferencia?: string
   pontuacao: Record<string, { acerto: number; erro: number; branco: number }>
+  /** simulado "no formato da prova": sorteio proporcional por grupos de matérias */
+  proporcao?: { titulo: string; descricao: string; banca?: string; tamanhos: number[]; grupos: { materias: string[]; peso: number }[] }
+  /** nota convertida para uma escala (ex.: Microsoft 0–1000, aprovação 700) */
+  escala?: { maximo: number; aprovacao: number; aviso?: string }
 }
+export interface ConcursoIndice { id: string; nome: string; banca: string; status?: string }
+
+/**
+ * Tipos de questão. O gabarito (e a resposta) é sempre uma string, para caber no histórico:
+ * - certo-errado: "C" | "E"
+ * - multipla-escolha: uma letra ("B")
+ * - multipla-resposta: letras certas em ordem alfabética ("AC"); a quantidade pedida = tamanho do gabarito
+ * - sim-nao: um "S"/"N" por item de `itens`, na ordem ("SNS")
+ * - sequencia: letras das `alternativas` na ordem correta ("CADB"); alternativas que sobram são distratores
+ * - associacao: para cada item de `itens`, a letra da alternativa associada ("BACD")
+ */
+export type TipoQuestao = 'certo-errado' | 'multipla-escolha' | 'multipla-resposta' | 'sim-nao' | 'sequencia' | 'associacao'
 export interface Questao {
   id: string; prova: string; numero: number
   topicos: { id: string; confianca: number }[]
-  tipo: 'certo-errado' | 'multipla-escolha'
+  tipo: TipoQuestao
   comando: string | null; enunciado: string
   alternativas: { letra: string; texto: string }[] | null
+  /** afirmações (sim-nao) ou itens a associar (associacao) */
+  itens?: { letra: string; texto: string }[] | null
+  referencias?: string[]
   gabarito: string | null; comentario: string | null
   status: 'ativa' | 'anulada' | 'desatualizada'
   justificativaAnulacao?: string | null

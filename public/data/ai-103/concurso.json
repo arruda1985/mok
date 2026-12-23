@@ -1,0 +1,78 @@
+{
+ "id": "ai-103",
+ "nome": "AI-103 — Azure AI Apps and Agents (Microsoft)",
+ "orgao": "Certificação Microsoft",
+ "banca": "Microsoft",
+ "pontuacao": {
+  "multipla-escolha": {
+   "acerto": 1,
+   "erro": 0,
+   "branco": 0
+  },
+  "multipla-resposta": {
+   "acerto": 1,
+   "erro": 0,
+   "branco": 0
+  },
+  "sim-nao": {
+   "acerto": 1,
+   "erro": 0,
+   "branco": 0
+  },
+  "sequencia": {
+   "acerto": 1,
+   "erro": 0,
+   "branco": 0
+  },
+  "associacao": {
+   "acerto": 1,
+   "erro": 0,
+   "branco": 0
+  }
+ },
+ "escala": {
+  "maximo": 1000,
+  "aprovacao": 700,
+  "aviso": "Estimativa linear. A Microsoft usa escala ponderada e pode dar crédito parcial; use como termômetro."
+ },
+ "proporcao": {
+  "titulo": "Formato da prova AI-103",
+  "descricao": "Proporcional aos pesos do skills measured: Planejar e gerenciar 25–30%, IA generativa e agentes 30–35%, Visão 10–15%, Texto e fala 10–15%, Extração 10–15%.",
+  "tamanhos": [
+   20,
+   50
+  ],
+  "grupos": [
+   {
+    "materias": [
+     "planejar-gerenciar"
+    ],
+    "peso": 27.5
+   },
+   {
+    "materias": [
+     "ia-generativa-agentes"
+    ],
+    "peso": 32.5
+   },
+   {
+    "materias": [
+     "visao-computacional"
+    ],
+    "peso": 12.5
+   },
+   {
+    "materias": [
+     "texto-fala"
+    ],
+    "peso": 12.5
+   },
+   {
+    "materias": [
+     "extracao-informacao"
+    ],
+    "peso": 12.5
+   }
+  ]
+ }
+}

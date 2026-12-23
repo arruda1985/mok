@@ -1,0 +1,901 @@
+{
+ "materia": "ia-generativa-agentes",
+ "questoes": [
+  {
+   "id": "ai103-genai-01",
+   "prova": "ai103-pratica-autoral",
+   "numero": 20,
+   "topicos": [
+    {
+     "id": "apps-generativos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você vai implementar RAG sobre PDFs internos. Quais etapas são necessárias, e em que ordem?",
+   "comentario": "Ingestão (extract → chunk → embed → index) e depois consulta (retrieve → augment → generate). Fine-tuning não é necessário para RAG.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sequencia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Extrair texto/estrutura dos documentos e dividi-los em chunks"
+    },
+    {
+     "letra": "B",
+     "texto": "Montar o prompt com os chunks como contexto e pedir resposta com citações"
+    },
+    {
+     "letra": "C",
+     "texto": "Fazer fine-tuning do modelo com cada pergunta dos usuários"
+    },
+    {
+     "letra": "D",
+     "texto": "Aumentar a temperature para 1.5 para respostas criativas"
+    },
+    {
+     "letra": "E",
+     "texto": "No momento da pergunta, recuperar os chunks mais relevantes (hybrid search)"
+    },
+    {
+     "letra": "F",
+     "texto": "Gerar embeddings dos chunks e indexá-los no Azure AI Search"
+    }
+   ],
+   "gabarito": "AFEB"
+  },
+  {
+   "id": "ai103-genai-02",
+   "prova": "ai103-pratica-autoral",
+   "numero": 21,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Com function calling, o modelo decide chamar get_order_status(order_id). O que acontece em seguida?",
+   "comentario": "O modelo só propõe a chamada. A aplicação executa e devolve o resultado como mensagem de ferramenta, e o modelo usa esse resultado para formular a resposta final. No Agent Service, ferramentas built-in (ex.: Code Interpreter) são executadas pela plataforma, mas function tools customizadas continuam sendo executadas pelo seu código.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O modelo executa a função diretamente no seu servidor"
+    },
+    {
+     "letra": "B",
+     "texto": "A função é ignorada se temperature > 0"
+    },
+    {
+     "letra": "C",
+     "texto": "O Azure executa a função em um container gerenciado sem configuração"
+    },
+    {
+     "letra": "D",
+     "texto": "O modelo retorna um tool call com nome e argumentos JSON; seu código executa a função e envia o resultado de volta ao modelo"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-genai-03",
+   "prova": "ai103-pratica-autoral",
+   "numero": 22,
+   "topicos": [
+    {
+     "id": "apps-generativos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você precisa que o modelo sempre retorne um JSON que obedeça exatamente a um schema (campos obrigatórios, tipos), para ser consumido por outro sistema. Qual abordagem é a mais confiável?\n\n```\nresponse_format = {\n  \"type\": \"json_schema\",\n  \"json_schema\": { \"name\": \"invoice\", \"strict\": true, \"schema\": { ... } }\n}\n```",
+   "comentario": "Structured outputs restringem a geração ao schema fornecido. O JSON mode (json_object) garante apenas um JSON válido, não a aderência ao schema.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-foundry/openai/how-to/structured-outputs"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Usar structured outputs (response_format com json_schema e strict: true)"
+    },
+    {
+     "letra": "B",
+     "texto": "Aumentar max_tokens"
+    },
+    {
+     "letra": "C",
+     "texto": "Pedir no prompt \"responda em JSON\" e torcer"
+    },
+    {
+     "letra": "D",
+     "texto": "Usar temperature = 0 sem mudar o prompt"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-genai-04",
+   "prova": "ai103-pratica-autoral",
+   "numero": 23,
+   "topicos": [
+    {
+     "id": "otimizar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada parâmetro de geração ao seu efeito.",
+   "comentario": "A recomendação geral é ajustar temperature ou top_p, não os dois ao mesmo tempo. Modelos de raciocínio (série o) não aceitam vários desses parâmetros.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Controla a aleatoriedade da amostragem"
+    },
+    {
+     "letra": "B",
+     "texto": "Limita a amostragem aos tokens que somam a probabilidade P"
+    },
+    {
+     "letra": "C",
+     "texto": "Limita o tamanho da resposta gerada"
+    },
+    {
+     "letra": "D",
+     "texto": "Interrompe a geração ao encontrar uma sequência"
+    },
+    {
+     "letra": "E",
+     "texto": "Penaliza tokens já usados com frequência, reduzindo repetição"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "temperature"
+    },
+    {
+     "letra": "2",
+     "texto": "top_p"
+    },
+    {
+     "letra": "3",
+     "texto": "max_tokens (max_completion_tokens)"
+    },
+    {
+     "letra": "4",
+     "texto": "stop"
+    },
+    {
+     "letra": "5",
+     "texto": "frequency_penalty"
+    }
+   ],
+   "gabarito": "ABCDE"
+  },
+  {
+   "id": "ai103-genai-05",
+   "prova": "ai103-pratica-autoral",
+   "numero": 24,
+   "topicos": [
+    {
+     "id": "otimizar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um app de extração de dados precisa de respostas o mais determinísticas e consistentes possível entre execuções. Qual configuração é a mais apropriada?",
+   "comentario": "Temperature baixa favorece os tokens mais prováveis. Ainda assim o determinismo não é garantido; um seed fixo pode aumentar a reprodutibilidade.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "temperature = 1.8"
+    },
+    {
+     "letra": "B",
+     "texto": "temperature = 0 (ou próximo de 0)"
+    },
+    {
+     "letra": "C",
+     "texto": "n = 10"
+    },
+    {
+     "letra": "D",
+     "texto": "presence_penalty = 2"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-genai-06",
+   "prova": "ai103-pratica-autoral",
+   "numero": 25,
+   "topicos": [
+    {
+     "id": "apps-generativos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você está escrevendo o system message de um assistente de RAG para reduzir alucinações. Quais duas instruções são as mais eficazes?",
+   "comentario": "Restringir às fontes, permitir \"não sei\" e exigir citações são práticas clássicas de grounding.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "\"Seja criativo e complete lacunas com seu conhecimento geral.\""
+    },
+    {
+     "letra": "B",
+     "texto": "\"Cite a fonte (id do documento) de cada afirmação.\""
+    },
+    {
+     "letra": "C",
+     "texto": "\"Nunca diga que não sabe.\""
+    },
+    {
+     "letra": "D",
+     "texto": "\"Responda somente com base nas fontes fornecidas; se a resposta não estiver nelas, diga que não sabe.\""
+    },
+    {
+     "letra": "E",
+     "texto": "\"Responda sempre com no mínimo 2.000 palavras.\""
+    }
+   ],
+   "gabarito": "BD"
+  },
+  {
+   "id": "ai103-genai-07",
+   "prova": "ai103-pratica-autoral",
+   "numero": 26,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada necessidade do agente à ferramenta (tool) do Foundry Agent Service.",
+   "comentario": null,
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-foundry/agents/how-to/tools/overview"
+   ],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Code Interpreter"
+    },
+    {
+     "letra": "B",
+     "texto": "Grounding with Bing Search"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure AI Search tool"
+    },
+    {
+     "letra": "D",
+     "texto": "OpenAPI tool"
+    },
+    {
+     "letra": "E",
+     "texto": "Function calling (function tool)"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Analisar um CSV enviado pelo usuário e gerar um gráfico"
+    },
+    {
+     "letra": "2",
+     "texto": "Responder com base em notícias recentes da web"
+    },
+    {
+     "letra": "3",
+     "texto": "Consultar um índice corporativo existente com hybrid search"
+    },
+    {
+     "letra": "4",
+     "texto": "Chamar uma API REST descrita por uma especificação OpenAPI 3"
+    },
+    {
+     "letra": "5",
+     "texto": "Executar uma função de negócio implementada no seu próprio código"
+    }
+   ],
+   "gabarito": "ABCDE"
+  },
+  {
+   "id": "ai103-genai-08",
+   "prova": "ai103-pratica-autoral",
+   "numero": 27,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Usuários fazem upload de alguns PDFs durante a conversa e querem perguntar sobre eles imediatamente, sem você manter um pipeline de indexação. Qual ferramenta do agente é a mais simples?",
+   "comentario": "File Search faz chunking, embedding e indexação automaticamente dos arquivos anexados. Um índice do AI Search é melhor para bases grandes, corporativas e compartilhadas.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um indexer agendado do Azure AI Search"
+    },
+    {
+     "letra": "B",
+     "texto": "File Search (com vector store gerenciado pelo agente)"
+    },
+    {
+     "letra": "C",
+     "texto": "Grounding with Bing Search"
+    },
+    {
+     "letra": "D",
+     "texto": "Custom Translator"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-genai-09",
+   "prova": "ai103-pratica-autoral",
+   "numero": 28,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você está montando um sistema com um agente orquestrador que delega para agentes especializados (faturamento, suporte técnico, cancelamentos), cada um com suas próprias instruções e ferramentas. Qual padrão do Foundry atende a isso?",
+   "comentario": "Multi-agente separa responsabilidades: o orquestrador roteia e cada especialista tem escopo e ferramentas restritos. Isso facilita a manutenção e o controle de acesso das ferramentas.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-foundry/agents/how-to/connected-agents"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Três deployments do mesmo modelo, sem orquestração"
+    },
+    {
+     "letra": "B",
+     "texto": "Batch API"
+    },
+    {
+     "letra": "C",
+     "texto": "Connected agents / workflow multi-agente, em que o orquestrador chama os agentes especialistas como ferramentas"
+    },
+    {
+     "letra": "D",
+     "texto": "Um único agente com todas as ferramentas e um prompt gigante"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-genai-10",
+   "prova": "ai103-pratica-autoral",
+   "numero": 29,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre agentes no Foundry Agent Service, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "Descrições claras de ferramentas e parâmetros são essenciais: o modelo usa essas descrições para decidir quando e como chamar cada ferramenta.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "O histórico da conversa pode ser mantido pelo serviço (thread/conversation), sem que o app reenvie todas as mensagens manualmente."
+    },
+    {
+     "letra": "2",
+     "texto": "As instruções do agente definem seu papel, objetivo e restrições."
+    },
+    {
+     "letra": "3",
+     "texto": "Uma function tool é definida por nome, descrição e um JSON Schema dos parâmetros."
+    },
+    {
+     "letra": "4",
+     "texto": "A descrição da ferramenta é irrelevante; o modelo escolhe ferramentas só pelo nome."
+    }
+   ],
+   "gabarito": "SSSN"
+  },
+  {
+   "id": "ai103-genai-11",
+   "prova": "ai103-pratica-autoral",
+   "numero": 30,
+   "topicos": [
+    {
+     "id": "otimizar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Antes de enviar a resposta final, você quer que o sistema revise a própria resposta contra uma checklist (precisão, citações, tom) e a corrija se necessário. Qual técnica é essa?",
+   "comentario": "Num loop de reflection, um passo (o mesmo modelo ou outro) avalia a saída e devolve feedback para uma nova versão. Isso aumenta a qualidade, ao custo de mais tokens e latência.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Quantização"
+    },
+    {
+     "letra": "B",
+     "texto": "Few-shot prompting"
+    },
+    {
+     "letra": "C",
+     "texto": "Reflection / self-critique loop (gerar → criticar → revisar)"
+    },
+    {
+     "letra": "D",
+     "texto": "Reranking semântico"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-genai-12",
+   "prova": "ai103-pratica-autoral",
+   "numero": 31,
+   "topicos": [
+    {
+     "id": "otimizar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você quer que o próprio Foundry escolha automaticamente entre modelos maiores e menores para cada prompt, equilibrando custo e qualidade, atrás de um único deployment. O que usar?",
+   "comentario": "O model router é um modelo implantável que roteia cada requisição para o modelo subjacente mais adequado. Outra opção é orquestrar regras e modelos no próprio código.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-foundry/openai/concepts/model-router"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Data Zone Standard"
+    },
+    {
+     "letra": "B",
+     "texto": "Semantic ranker"
+    },
+    {
+     "letra": "C",
+     "texto": "Model router"
+    },
+    {
+     "letra": "D",
+     "texto": "Custom neural voice"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-genai-13",
+   "prova": "ai103-pratica-autoral",
+   "numero": 32,
+   "topicos": [
+    {
+     "id": "apps-generativos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você quer comparar duas versões de prompt de um app de RAG antes de publicar. Quais ações executar, e em que ordem?",
+   "comentario": "A avaliação offline estruturada (dataset → execução → evaluators → comparação) é o fluxo suportado pelo SDK de avaliação e pelo portal do Foundry.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sequencia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Publicar as duas versões e perguntar aos usuários qual preferem, sem métricas"
+    },
+    {
+     "letra": "B",
+     "texto": "Montar um dataset de teste com perguntas, contexto e respostas esperadas"
+    },
+    {
+     "letra": "C",
+     "texto": "Gerar as respostas de cada versão do prompt para o dataset"
+    },
+    {
+     "letra": "D",
+     "texto": "Rodar evaluators (groundedness, relevance, safety) usando um modelo juiz"
+    },
+    {
+     "letra": "E",
+     "texto": "Comparar as métricas e escolher a versão vencedora"
+    }
+   ],
+   "gabarito": "BCDE"
+  },
+  {
+   "id": "ai103-genai-14",
+   "prova": "ai103-pratica-autoral",
+   "numero": 33,
+   "topicos": [
+    {
+     "id": "otimizar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você está habilitando observabilidade para um agente em produção. Quais três itens devem ser feitos ou capturados?",
+   "comentario": null,
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-foundry/how-to/develop/trace-application"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Conectar um recurso Application Insights ao projeto Foundry"
+    },
+    {
+     "letra": "B",
+     "texto": "Desligar os logs para reduzir latência"
+    },
+    {
+     "letra": "C",
+     "texto": "Usar chaves de API diferentes por usuário"
+    },
+    {
+     "letra": "D",
+     "texto": "Instrumentar o app com OpenTelemetry para gerar spans de chamadas de modelo e de ferramentas"
+    },
+    {
+     "letra": "E",
+     "texto": "Coletar contagem de tokens e latência por etapa"
+    }
+   ],
+   "gabarito": "ADE"
+  },
+  {
+   "id": "ai103-genai-15",
+   "prova": "ai103-pratica-autoral",
+   "numero": 34,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um agente semiautônomo processa reembolsos. Reembolsos de até R$ 200 podem ser automáticos, mas valores maiores precisam de aprovação de um supervisor. Qual design é o mais adequado?",
+   "comentario": "Combine o LLM com um engine de regras: limites de negócio são aplicados por código ou workflow, com ponto de aprovação humana explícito, e não dependem do modelo \"lembrar\".",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aumentar o max_tokens"
+    },
+    {
+     "letra": "B",
+     "texto": "Implementar no workflow uma regra determinística (valor > 200 → etapa de human-in-the-loop) antes de executar a ferramenta"
+    },
+    {
+     "letra": "C",
+     "texto": "Deixar o LLM decidir se pede aprovação com base no prompt"
+    },
+    {
+     "letra": "D",
+     "texto": "Bloquear todos os reembolsos"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-genai-16",
+   "prova": "ai103-pratica-autoral",
+   "numero": 35,
+   "topicos": [
+    {
+     "id": "apps-generativos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um app Python precisa se conectar a um projeto Foundry para criar agentes e obter um cliente de inferência. O que é necessário no código?\n\n```\nfrom azure.ai.projects import AIProjectClient\nfrom azure.identity import DefaultAzureCredential\n\nclient = AIProjectClient(endpoint=????, credential=DefaultAzureCredential())\n```",
+   "comentario": "O AIProjectClient usa o endpoint do projeto + credencial do Entra ID. A partir dele você acessa agentes, conexões, deployments e avaliações.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-foundry/how-to/develop/sdk-overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A connection string do Storage Account"
+    },
+    {
+     "letra": "B",
+     "texto": "O ID da assinatura e uma senha de usuário"
+    },
+    {
+     "letra": "C",
+     "texto": "O endpoint do Application Insights"
+    },
+    {
+     "letra": "D",
+     "texto": "O endpoint do projeto Foundry (ex.: https://<recurso>.services.ai.azure.com/api/projects/<projeto>)"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-genai-17",
+   "prova": "ai103-pratica-autoral",
+   "numero": 36,
+   "topicos": [
+    {
+     "id": "otimizar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre prompt engineering, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "O prompt é uma camada de mitigação, não uma garantia. Combine-o com Prompt Shields, content filters e controles de acesso.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Few-shot (exemplos de entrada/saída no prompt) ajuda o modelo a seguir um formato específico."
+    },
+    {
+     "letra": "2",
+     "texto": "Pedir raciocínio passo a passo (chain-of-thought) tende a melhorar tarefas de várias etapas em modelos que não são de raciocínio."
+    },
+    {
+     "letra": "3",
+     "texto": "Delimitar claramente o conteúdo do usuário (ex.: tags ou ```) ajuda a separar instruções de dados."
+    },
+    {
+     "letra": "4",
+     "texto": "Instruções no system message são garantia absoluta contra jailbreak."
+    }
+   ],
+   "gabarito": "SSSN"
+  },
+  {
+   "id": "ai103-genai-18",
+   "prova": "ai103-pratica-autoral",
+   "numero": 37,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Ao fazer error analysis de um agente, você vê que ele chama a ferramenta search_orders com o argumento date no formato errado em 30% dos casos. Qual a primeira correção a tentar?",
+   "comentario": "Erros de argumentos geralmente vêm de schemas ambíguos. Tipos, enum, format/padrão e descrições claras resolvem a maior parte dos casos. Valide também os argumentos no código antes de executar.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Desabilitar o tracing"
+    },
+    {
+     "letra": "B",
+     "texto": "Trocar a região do deployment"
+    },
+    {
+     "letra": "C",
+     "texto": "Aumentar a cota de TPM"
+    },
+    {
+     "letra": "D",
+     "texto": "Melhorar a definição da ferramenta: descrever o formato esperado (ex.: ISO 8601) no JSON Schema e na descrição, com exemplo"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-genai-19",
+   "prova": "ai103-pratica-autoral",
+   "numero": 38,
+   "topicos": [
+    {
+     "id": "apps-generativos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada tarefa ao tipo de modelo/deployment mais apropriado.",
+   "comentario": null,
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modelo otimizado para código"
+    },
+    {
+     "letra": "B",
+     "texto": "Modelo multimodal (texto + imagem)"
+    },
+    {
+     "letra": "C",
+     "texto": "Modelo de embeddings"
+    },
+    {
+     "letra": "D",
+     "texto": "Modelo pequeno/mini de baixo custo"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Gerar e explicar código Python em um IDE"
+    },
+    {
+     "letra": "2",
+     "texto": "Extrair dados de uma foto de um formulário preenchido à mão e raciocinar sobre ela"
+    },
+    {
+     "letra": "3",
+     "texto": "Converter perguntas e documentos em vetores"
+    },
+    {
+     "letra": "4",
+     "texto": "Chat de FAQ simples, alto volume, orçamento apertado"
+    }
+   ],
+   "gabarito": "ABCD"
+  },
+  {
+   "id": "ai103-genai-20",
+   "prova": "ai103-pratica-autoral",
+   "numero": 39,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um agente precisa lembrar preferências do usuário entre sessões diferentes (ex.: idioma, cliente que atende). Quais duas abordagens são adequadas?",
+   "comentario": "Modelos são stateless entre requisições. A memória entre sessões precisa ser armazenada e recuperada explicitamente, seja pelo serviço, seja pela aplicação.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Contar com o modelo para lembrar por conta própria entre requisições independentes"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar a capacidade de memória de longo prazo do agente/serviço de memória do Foundry"
+    },
+    {
+     "letra": "C",
+     "texto": "Persistir fatos do usuário em um store (ex.: Cosmos DB ou um índice) e recuperá-los no início de cada sessão"
+    },
+    {
+     "letra": "D",
+     "texto": "Aumentar o max_tokens"
+    }
+   ],
+   "gabarito": "BC"
+  },
+  {
+   "id": "ai103-genai-21",
+   "prova": "ai103-pratica-autoral",
+   "numero": 40,
+   "topicos": [
+    {
+     "id": "agentes",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você quer expor o mesmo conjunto de ferramentas internas para vários agentes e clientes (Foundry, IDEs, outros frameworks) usando um protocolo padrão. Qual opção escolher?",
+   "comentario": "O MCP padroniza a descoberta e a chamada de ferramentas entre clientes. O Foundry Agent Service aceita servidores MCP remotos como ferramenta.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Copiar o código da função em cada agente"
+    },
+    {
+     "letra": "B",
+     "texto": "Publicar as ferramentas em um servidor MCP (Model Context Protocol) e conectá-lo como ferramenta MCP"
+    },
+    {
+     "letra": "C",
+     "texto": "Usar Speech SDK"
+    },
+    {
+     "letra": "D",
+     "texto": "Criar um skillset do AI Search"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-genai-22",
+   "prova": "ai103-pratica-autoral",
+   "numero": 41,
+   "topicos": [
+    {
+     "id": "otimizar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um modelo de raciocínio (série o) está gerando respostas excelentes, mas lentas e caras em perguntas simples. Qual ajuste é o mais direto?",
+   "comentario": "reasoning_effort controla quantos tokens de raciocínio o modelo gasta. Rotear por complexidade (manualmente ou com model router) também economiza.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reduzir o reasoning_effort (ex.: low) ou rotear perguntas simples para um modelo não-raciocínio"
+    },
+    {
+     "letra": "B",
+     "texto": "Trocar para Global Batch"
+    },
+    {
+     "letra": "C",
+     "texto": "Adicionar mais exemplos few-shot longos"
+    },
+    {
+     "letra": "D",
+     "texto": "Aumentar a temperature"
+    }
+   ],
+   "gabarito": "A"
+  }
+ ]
+}

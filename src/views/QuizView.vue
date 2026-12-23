@@ -10,7 +10,7 @@ const data = useData()
 const progress = useProgress()
 
 const cartoes = ref<Cartao[]>([])
-fetch(`${import.meta.env.BASE_URL}data/bacen-ti/quiz.json`).then((r) => r.json()).then((d) => (cartoes.value = d))
+fetch(`${import.meta.env.BASE_URL}data/${data.concursoId}/quiz.json`).then((r) => r.json()).then((d) => (cartoes.value = d)).catch(() => (cartoes.value = []))
 
 // nível de cada cartão neste aparelho: errou volta a 0, acertou sobe
 const CHAVE = 'mok.quiz'

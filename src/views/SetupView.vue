@@ -17,11 +17,15 @@ const sel = reactive(new Set<string>())
 const modo = ref<Modo>('estudo')
 const filtro = ref<'todas' | 'novas' | 'erradas' | 'marcadas'>('todas')
 const incluirAnuladas = ref(false)
-const banca = ref('FGV') // '' = todas
+// banca padrão = a do concurso, se houver questões dela na base
+const alvo = computed(() => (data.provas.some((p) => p.banca === data.concurso?.banca) ? data.concurso!.banca : ''))
+const banca = ref(alvo.value) // '' = todas
+const listaBancas = computed(() => [...new Set(data.provas.map((p) => p.banca))])
 const bancas = computed(() => [
-  ...[...new Set(data.provas.map((p) => p.banca))].sort((a) => (a === 'FGV' ? -1 : 1)).map((b) => ({ title: b === 'FGV' ? 'FGV (próxima banca)' : b, value: b })),
+  ...listaBancas.value.sort((a) => (a === alvo.value ? -1 : 1)).map((b) => ({ title: b === alvo.value ? `${b} (próxima banca)` : b, value: b })),
   { title: 'Todas as bancas', value: '' },
 ])
+const proporcao = computed(() => data.concurso?.proporcao)
 const daBanca = (q: Questao) => !banca.value || data.bancaDe(q) === banca.value
 const embaralhar = ref(true)
 const quantidade = ref(10)
@@ -32,7 +36,7 @@ function preselecionar() {
   const qt = route.query.topico as string | undefined
   if (route.query.filtro) filtro.value = route.query.filtro as any
   // erros podem ser de qualquer banca
-  banca.value = (route.query.banca as string | undefined) ?? (route.query.filtro ? '' : 'FGV')
+  banca.value = (route.query.banca as string | undefined) ?? (route.query.filtro ? '' : alvo.value)
   if (!qm && !route.query.filtro) return
   sel.clear()
   for (const m of data.materias) for (const t of m.topicos) {
@@ -71,11 +75,12 @@ function toggleMateria(mid: string, on: boolean | null) {
 function toggleTopico(mid: string, tid: string, on: boolean | null) { on ? sel.add(key(mid, tid)) : sel.delete(key(mid, tid)) }
 function todos(on: boolean) { for (const m of data.materias) toggleMateria(m.id, on) }
 
-const tamanho = ref(20)
-function iniciarBacen() {
-  const pool = data.listaQuestoes.filter((q) => q.status === 'ativa' && data.bancaDe(q) === 'FGV')
-  const qs = sortearProporcional(pool, tamanho.value, (q) => !!progress.ultima[q.id])
-  progress.iniciar('Simulado — proporção BACEN 2024', modo.value, qs, qs.length, false)
+const tamanho = ref(proporcao.value?.tamanhos[0] ?? 20)
+function iniciarProporcional() {
+  const p = proporcao.value!
+  const pool = data.listaQuestoes.filter((q) => q.status === 'ativa' && (!p.banca || data.bancaDe(q) === p.banca))
+  const qs = sortearProporcional(pool, tamanho.value, (q) => !!progress.ultima[q.id], p.grupos)
+  progress.iniciar(`Simulado — ${p.titulo}`, modo.value, qs, qs.length, false)
   router.push('/sessao')
 }
 function iniciar() {
@@ -90,16 +95,16 @@ function iniciar() {
   <h1 class="text-h4 font-weight-bold mb-1">Fazer simulado</h1>
   <p class="text-medium-emphasis mb-6">De que tema você quer treinar?</p>
 
-  <v-card class="pa-5 mb-6" variant="tonal" color="primary">
+  <v-card v-if="proporcao" class="pa-5 mb-6" variant="tonal" color="primary">
     <div class="d-flex flex-wrap align-center ga-4">
       <div class="flex-grow-1">
-        <div class="text-subtitle-1 font-weight-medium">Proporção BACEN 2024</div>
-        <div class="text-body-2">Questões FGV de TI: Eng. Software 34%, Infra e redes 24%, Ciência de Dados 20%, Segurança 10%, Banco de Dados 6%, Gestão 6%. Não inclui básicas. Usa o modo (Estudo/Prova) escolhido abaixo.</div>
+        <div class="text-subtitle-1 font-weight-medium">{{ proporcao.titulo }}</div>
+        <div class="text-body-2">{{ proporcao.descricao }} Usa o modo (Estudo/Prova) escolhido abaixo.</div>
       </div>
       <v-btn-toggle v-model="tamanho" mandatory density="compact" variant="outlined" divided>
-        <v-btn :value="20">20</v-btn><v-btn :value="35">35</v-btn><v-btn :value="70">70</v-btn>
+        <v-btn v-for="t in proporcao.tamanhos" :key="t" :value="t">{{ t }}</v-btn>
       </v-btn-toggle>
-      <v-btn color="primary" variant="flat" prepend-icon="mdi-play" @click="iniciarBacen">Começar</v-btn>
+      <v-btn color="primary" variant="flat" prepend-icon="mdi-play" @click="iniciarProporcional">Começar</v-btn>
     </div>
   </v-card>
 
@@ -143,10 +148,10 @@ function iniciar() {
           <v-btn value="prova" class="flex-grow-1">Prova</v-btn>
         </v-btn-toggle>
         <div class="text-caption text-medium-emphasis mb-5">
-          {{ modo === 'estudo' ? 'Gabarito e comentário logo após cada resposta.' : 'Gabarito só no final, como na prova real (com nota C/E).' }}
+          {{ modo === 'estudo' ? 'Gabarito e comentário logo após cada resposta.' : 'Gabarito só no final, como na prova real.' }}
         </div>
 
-        <v-select v-model="banca" label="Banca" :items="bancas" />
+        <v-select v-if="listaBancas.length > 1" v-model="banca" label="Banca" :items="bancas" />
         <v-select v-model="filtro" label="Quais questões" :items="[
           { title: 'Todas', value: 'todas' }, { title: 'Ainda não respondidas', value: 'novas' }, { title: 'As que errei', value: 'erradas' }, { title: 'Marcadas para revisar', value: 'marcadas' }]" />
 

@@ -1,7 +1,8 @@
 import { defineStore } from 'pinia'
-import type { Explicacao, Concurso, Edital, Materia, Questao, TeoriaTopico, ProvaInfo } from '../types'
+import type { Explicacao, Concurso, ConcursoIndice, Edital, Materia, Questao, TeoriaTopico, ProvaInfo } from '../types'
 
 const base = import.meta.env.BASE_URL + 'data/'
+const CONCURSO = 'mok.concurso' // concurso escolhido neste navegador
 
 async function getJson<T>(url: string): Promise<T | null> {
   try {
@@ -16,7 +17,8 @@ async function getJson<T>(url: string): Promise<T | null> {
 export const useData = defineStore('data', {
   state: () => ({
     pronto: false,
-    concursoId: 'bacen-ti',
+    concursos: [] as ConcursoIndice[],
+    concursoId: localStorage.getItem(CONCURSO) ?? 'bacen-ti',
     concurso: null as Concurso | null,
     edital: null as Edital | null,
     provas: [] as ProvaInfo[],
@@ -38,6 +40,8 @@ export const useData = defineStore('data', {
   actions: {
     async init() {
       if (this.pronto) return
+      this.concursos = (await getJson<{ concursos: ConcursoIndice[] }>(base + 'index.json'))?.concursos ?? []
+      if (this.concursos.length && !this.concursos.some((c) => c.id === this.concursoId)) this.concursoId = this.concursos[0].id
       const dir = `${base}${this.concursoId}/`
       this.concurso = await getJson<Concurso>(dir + 'concurso.json')
       this.edital = await getJson<Edital>(dir + 'conhecimentos.json')
@@ -50,6 +54,14 @@ export const useData = defineStore('data', {
         if (t) this.teoria[m.id] = Object.fromEntries(t.topicos.map((x) => [x.id, x]))
       }))
       this.pronto = true
+    },
+    /** Troca o concurso ativo e recarrega os dados. O histórico é um só; cada tela mostra só o do concurso ativo. */
+    async trocar(id: string) {
+      if (id === this.concursoId) return
+      localStorage.setItem(CONCURSO, id)
+      this.$patch({ pronto: false, concursoId: id, concurso: null, edital: null, provas: [], explicacoes: {} })
+      this.questoes = {}; this.teoria = {}
+      await this.init()
     },
     materia(id: string) { return this.materias.find((m) => m.id === id) },
     topicoNome(materiaId: string, topicoId: string) {

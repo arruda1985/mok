@@ -15,6 +15,12 @@ const s = computed(() => progress.sessao(route.params.id as string))
 const qs = computed(() => (s.value?.questoes ?? []).map((id) => data.questoes[id]).filter(Boolean))
 const placar = computed(() => pontuar(qs.value, s.value?.respostas ?? {}, data.concurso))
 const maximo = computed(() => qs.value.filter((q) => q.status === 'ativa').length)
+// concursos com escala própria (ex.: Microsoft 0–1000, aprovação 700)
+const escala = computed(() => {
+  const e = data.concurso?.escala; if (!e || !maximo.value) return null
+  const nota = Math.max(0, Math.round((placar.value.nota / maximo.value) * e.maximo))
+  return { ...e, nota, passou: nota >= e.aprovacao }
+})
 
 const porMateria = computed(() => {
   const g: Record<string, typeof qs.value> = {}
@@ -44,6 +50,10 @@ function refazerErros() {
       <v-col cols="6" md="3"><v-card class="pa-4"><div class="text-caption text-medium-emphasis">Erros</div><div class="text-h4 font-weight-bold text-error">{{ placar.erros }}</div></v-card></v-col>
       <v-col cols="6" md="3"><v-card class="pa-4"><div class="text-caption text-medium-emphasis">Em branco</div><div class="text-h4 font-weight-bold">{{ placar.brancos }}</div></v-card></v-col>
     </v-row>
+    <v-alert v-if="escala" :type="escala.passou ? 'success' : 'error'" variant="tonal" class="mt-4">
+      <b>{{ escala.nota }} / {{ escala.maximo }}</b> · {{ escala.passou ? 'Aprovado' : 'Reprovado' }} (mínimo {{ escala.aprovacao }})
+      <div v-if="escala.aviso" class="text-caption mt-1">{{ escala.aviso }}</div>
+    </v-alert>
     <p v-if="data.concurso?.pontuacao['certo-errado']" class="text-caption text-medium-emphasis mt-2">
       Regra Cebraspe (Certo/Errado): cada erro anula meio acerto (+1 / −0,5 / 0). Itens anulados não contam.
     </p>

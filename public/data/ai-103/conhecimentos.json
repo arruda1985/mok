@@ -1,0 +1,110 @@
+{
+ "edital": {
+  "versao": "skills-measured-2026-04-16",
+  "status": "vigente",
+  "fonte": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103"
+ },
+ "cargos": [
+  {
+   "id": "ai-engineer",
+   "nome": "Azure AI Apps and Agents Developer Associate"
+  }
+ ],
+ "conhecimentos": [
+  {
+   "id": "skills-measured",
+   "nome": "Skills measured",
+   "cargos": [
+    "ai-engineer"
+   ],
+   "materias": [
+    {
+     "id": "planejar-gerenciar",
+     "nome": "Planejar e gerenciar uma solução de IA no Azure (25–30%)",
+     "topicos": [
+      {
+       "id": "escolher-servicos",
+       "nome": "Escolher os serviços do Foundry para IA generativa e agentes"
+      },
+      {
+       "id": "configurar",
+       "nome": "Configurar soluções no Foundry (infraestrutura, deployments, CI/CD)"
+      },
+      {
+       "id": "gerenciar",
+       "nome": "Gerenciar, monitorar e proteger (cotas, custos, monitoramento, segurança)"
+      },
+      {
+       "id": "ia-responsavel",
+       "nome": "IA responsável em sistemas generativos e agentes"
+      }
+     ]
+    },
+    {
+     "id": "ia-generativa-agentes",
+     "nome": "Implementar soluções de IA generativa e agentes (30–35%)",
+     "topicos": [
+      {
+       "id": "apps-generativos",
+       "nome": "Aplicações generativas com Foundry (RAG, workflows, avaliação, SDKs)"
+      },
+      {
+       "id": "agentes",
+       "nome": "Agentes no Foundry (ferramentas, memória, multi-agente, aprovações)"
+      },
+      {
+       "id": "otimizar",
+       "nome": "Otimizar e operacionalizar (parâmetros, reflexão, observabilidade, orquestração)"
+      }
+     ]
+    },
+    {
+     "id": "visao-computacional",
+     "nome": "Implementar soluções de visão computacional (10–15%)",
+     "topicos": [
+      {
+       "id": "geracao",
+       "nome": "Geração e edição de imagens e vídeos"
+      },
+      {
+       "id": "multimodal",
+       "nome": "Compreensão multimodal (legendas, alt-text, Content Understanding, vídeo)"
+      },
+      {
+       "id": "responsavel-multimodal",
+       "nome": "IA responsável para conteúdo multimodal"
+      }
+     ]
+    },
+    {
+     "id": "texto-fala",
+     "nome": "Implementar soluções de análise de texto e fala (10–15%)",
+     "topicos": [
+      {
+       "id": "analise-texto",
+       "nome": "Análise de texto com modelos de linguagem e Foundry Tools"
+      },
+      {
+       "id": "fala",
+       "nome": "Soluções de fala (STT, TTS, custom speech, tradução de fala)"
+      }
+     ]
+    },
+    {
+     "id": "extracao-informacao",
+     "nome": "Implementar soluções de extração de informação (10–15%)",
+     "topicos": [
+      {
+       "id": "retrieval",
+       "nome": "Pipelines de recuperação e grounding (Azure AI Search)"
+      },
+      {
+       "id": "extracao-documentos",
+       "nome": "Extração de conteúdo de documentos (Content Understanding)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

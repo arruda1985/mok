@@ -5,6 +5,7 @@ import { useData } from '../stores/data'
 import { useProgress } from '../stores/progress'
 import { fmtTempo } from '../utils/score'
 import QuestaoCard from '../components/QuestaoCard.vue'
+import { composta } from '../utils/formato'
 
 const data = useData()
 const progress = useProgress()
@@ -38,8 +39,10 @@ function sair() { progress.descartar(); router.replace('/') }
 
 function tecla(e: KeyboardEvent) {
   if (confirmar.value || !progress.atual) return
-  if (e.key === 'c' || e.key === 'C') responder('C')
-  else if (e.key === 'e' || e.key === 'E') responder('E')
+  if ((e.target as HTMLElement | null)?.closest?.('input, textarea, select, .v-field')) return
+  const letras = !composta(q.value.tipo)
+  if (letras && (e.key === 'c' || e.key === 'C')) responder('C')
+  else if (letras && (e.key === 'e' || e.key === 'E')) responder('E')
   else if (e.key === 'ArrowRight' || e.key === 'Enter') prox()
   else if (e.key === 'ArrowLeft') progress.ir(s.value.indice - 1)
 }
@@ -58,12 +61,12 @@ function tecla(e: KeyboardEvent) {
     <v-progress-linear :model-value="(respondidas / s.questoes.length) * 100" rounded height="6" class="mb-1" />
     <div class="text-caption text-medium-emphasis mb-4">Questão {{ s.indice + 1 }} de {{ s.questoes.length }} · {{ respondidas }} respondidas</div>
 
-    <QuestaoCard :q="q" :resposta="resposta" :revelar="estudo && !!travada" :travada="travada" @responder="responder" />
+    <QuestaoCard :q="q" :resposta="resposta" :revelar="estudo && !!travada" :travada="travada" :confirmar="estudo" @responder="responder" />
 
     <div class="d-flex align-center mt-5 ga-2">
       <v-btn variant="text" prepend-icon="mdi-chevron-left" :disabled="s.indice === 0" @click="progress.ir(s.indice - 1)">Anterior</v-btn>
       <v-spacer />
-      <span class="text-caption text-medium-emphasis d-none d-sm-inline">Atalhos: C · E · ← →</span>
+      <span class="text-caption text-medium-emphasis d-none d-sm-inline">{{ composta(q.tipo) ? 'Atalhos: ← →' : 'Atalhos: C · E · ← →' }}</span>
       <v-btn v-if="!estudo && !ultima" variant="text" @click="confirmar = true">Finalizar</v-btn>
       <v-btn color="primary" :append-icon="ultima ? 'mdi-flag-checkered' : 'mdi-chevron-right'"
         :variant="estudo && !travada ? 'tonal' : 'flat'" @click="prox">

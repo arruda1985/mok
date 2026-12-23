@@ -21,5 +21,54 @@
     "provas": "provas.json",
     "materiaDir": "materias/{materiaId}/"
   },
-  "bancaReferencia": "provas FGV de TI + Cebraspe BCB 2024"
+  "bancaReferencia": "provas FGV de TI + Cebraspe BCB 2024",
+  "proporcao": {
+    "titulo": "Proporção BACEN 2024",
+    "descricao": "Questões FGV de TI: Eng. Software 34%, Infra e redes 24%, Ciência de Dados 20%, Segurança 10%, Banco de Dados 6%, Gestão 6%. Não inclui básicas.",
+    "banca": "FGV",
+    "tamanhos": [
+      20,
+      35,
+      70
+    ],
+    "grupos": [
+      {
+        "materias": [
+          "engenharia-software"
+        ],
+        "peso": 24
+      },
+      {
+        "materias": [
+          "infraestrutura-ti",
+          "redes-computadores"
+        ],
+        "peso": 17
+      },
+      {
+        "materias": [
+          "ciencia-dados"
+        ],
+        "peso": 14
+      },
+      {
+        "materias": [
+          "seguranca-informacao"
+        ],
+        "peso": 7
+      },
+      {
+        "materias": [
+          "bancos-dados"
+        ],
+        "peso": 4
+      },
+      {
+        "materias": [
+          "gestao-ti"
+        ],
+        "peso": 4
+      }
+    ]
+  }
 }

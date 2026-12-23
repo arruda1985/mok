@@ -1,1 +1,1 @@
-{ "concursos": [ { "id": "bacen-ti", "nome": "BACEN — Tecnologia da Informação", "banca": "FGV", "status": "edital-provisorio" } ] }
+{"concursos": [{"id": "bacen-ti", "nome": "BACEN — Tecnologia da Informação", "banca": "FGV", "status": "edital-provisorio"}, {"id": "ai-103", "nome": "AI-103 — Azure AI Apps and Agents (Microsoft)", "banca": "Microsoft", "status": "vigente"}]}

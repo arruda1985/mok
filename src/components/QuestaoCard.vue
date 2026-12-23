@@ -5,12 +5,16 @@ import { useProgress } from '../stores/progress'
 import type { Questao, Resposta } from '../types'
 import TeoriaPainel from './TeoriaPainel.vue'
 import RichText from './RichText.vue'
+import RespostaComposta from './RespostaComposta.vue'
+import { composta, rotulo, rotuloTipo, tamanhoResposta } from '../utils/formato'
 
 const props = defineProps<{
   q: Questao
   resposta: Resposta | undefined
   revelar: boolean // mostra gabarito/feedback
   travada?: boolean
+  /** modo estudo: questões de várias partes só contam ao confirmar */
+  confirmar?: boolean
 }>()
 const emit = defineEmits<{ (e: 'responder', r: string): void }>()
 const data = useData()
@@ -24,6 +28,9 @@ const opcoes = computed(() =>
     ? [{ letra: 'C', texto: 'Certo', icon: 'mdi-check' }, { letra: 'E', texto: 'Errado', icon: 'mdi-close' }]
     : (props.q.alternativas ?? []).map((a) => ({ ...a, icon: '' })))
 const acertou = computed(() => props.resposta && props.resposta === props.q.gabarito)
+const gabarito = computed(() => rotulo(props.q, props.q.gabarito))
+const tipoTexto = computed(() =>
+  props.q.tipo === 'multipla-resposta' ? `Escolha ${tamanhoResposta(props.q)}` : rotuloTipo[props.q.tipo])
 const topicos = computed(() => props.q.topicos.map((t) => data.topicoNome(props.q.materiaId, t.id)))
 
 function cor(letra: string) {
@@ -43,6 +50,7 @@ const provaInfo = computed(() => data.provas.find((p) => p.id === props.q.prova)
     <div class="d-flex flex-wrap ga-2 mb-4 align-center">
       <v-chip size="small" label>{{ data.materia(q.materiaId)?.nome }}</v-chip>
       <v-chip v-for="t in topicos" :key="t" size="small" label variant="tonal">{{ t }}</v-chip>
+      <v-chip v-if="composta(q.tipo)" size="small" label color="primary" variant="tonal">{{ tipoTexto }}</v-chip>
       <v-spacer />
       <v-btn :icon="marcada ? 'mdi-bookmark' : 'mdi-bookmark-outline'" :color="marcada ? 'warning' : undefined" variant="text"
         :aria-label="marcada ? 'Tirar de Para revisar' : 'Marcar para revisar'" :aria-pressed="marcada"
@@ -60,7 +68,9 @@ const provaInfo = computed(() => data.provas.find((p) => p.id === props.q.prova)
     <v-alert v-if="q.status === 'anulada'" type="warning" variant="tonal" density="compact" class="mb-4"
       :text="'Item anulado pela banca — não conta na pontuação.' + (q.justificativaAnulacao ? ' ' + q.justificativaAnulacao : '')" />
 
-    <div class="d-flex flex-column ga-3">
+    <RespostaComposta v-if="composta(q.tipo)" :q="q" :resposta="resposta" :revelar="revelar" :travada="travada"
+      :confirmar="confirmar" @responder="(r) => emit('responder', r)" />
+    <div v-else class="d-flex flex-column ga-3">
       <v-btn v-for="o in opcoes" :key="o.letra" size="large" block :disabled="travada && resposta !== o.letra && !revelar"
         :color="cor(o.letra)" :variant="cor(o.letra) ? 'flat' : 'outlined'" class="alt-btn justify-start text-left" height="auto" style="min-height:52px;padding:12px 16px"
         @click="emit('responder', o.letra)">
@@ -73,11 +83,17 @@ const provaInfo = computed(() => data.provas.find((p) => p.id === props.q.prova)
     <v-expand-transition>
       <div v-if="revelar" class="mt-6">
         <v-alert v-if="q.status !== 'anulada'" :type="acertou ? 'success' : resposta ? 'error' : 'info'" variant="tonal">
-          <template v-if="!resposta">Sem resposta. Gabarito: <b>{{ q.gabarito === 'C' ? 'Certo' : q.gabarito === 'E' ? 'Errado' : q.gabarito }}</b></template>
-          <template v-else-if="acertou">Correto! Gabarito: <b>{{ q.gabarito === 'C' ? 'Certo' : q.gabarito === 'E' ? 'Errado' : q.gabarito }}</b></template>
-          <template v-else>Incorreto. Gabarito: <b>{{ q.gabarito === 'C' ? 'Certo' : q.gabarito === 'E' ? 'Errado' : q.gabarito }}</b></template>
+          <template v-if="!resposta">Sem resposta. Gabarito: <b>{{ gabarito }}</b></template>
+          <template v-else-if="acertou && composta(q.tipo)">Correto!</template>
+          <template v-else-if="acertou">Correto! Gabarito: <b>{{ gabarito }}</b></template>
+          <template v-else-if="q.tipo === 'multipla-resposta'">Incorreto. Gabarito: <b>{{ gabarito }}</b> · Você: {{ rotulo(q, resposta) }}</template>
+          <template v-else-if="composta(q.tipo)">Incorreto. Veja acima a correção item a item.</template>
+          <template v-else>Incorreto. Gabarito: <b>{{ gabarito }}</b></template>
         </v-alert>
         <div v-if="q.comentario" class="mt-3 text-body-2"><b>Comentário:</b> {{ q.comentario }}</div>
+        <ul v-if="q.referencias?.length" class="mt-2 ml-5 text-body-2">
+          <li v-for="r in q.referencias" :key="r"><a :href="r" target="_blank" rel="noopener noreferrer">{{ r.replace(/^https?:\/\//, '') }}</a></li>
+        </ul>
         <v-sheet v-if="explicacao && q.status !== 'anulada'" rounded="lg" border class="mt-4 pa-4 text-body-2 explicacao">
           <div class="d-flex align-center ga-2 mb-2 text-primary font-weight-medium">
             <v-icon icon="mdi-lightbulb-on-outline" size="20" /> O ponto desta questão

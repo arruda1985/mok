@@ -12,6 +12,28 @@ npm run build
 - `tools/` — scripts de ingestão (PDF do Cebraspe → JSON)
 - `fontes/` — PDFs oficiais baixados (não vão para o build)
 
+### Vários concursos e certificações
+
+Cada pasta em `public/data/<id>/` é um pacote (listado em `public/data/index.json`); o seletor no menu lateral troca o concurso ativo. Hoje: `bacen-ti` e `ai-103` (Microsoft, questões autorais).
+
+Tipos de questão (`tipo`) e formato do `gabarito` (sempre string, ≤ 50 caracteres):
+
+| tipo | gabarito | campos |
+|---|---|---|
+| `certo-errado` | `C` ou `E` | — |
+| `multipla-escolha` | uma letra (`B`) | `alternativas` |
+| `multipla-resposta` | letras certas em ordem (`AC`) → "marque 2" | `alternativas` |
+| `sim-nao` | um `S`/`N` por item (`SNS`) | `itens` (afirmações) |
+| `sequencia` | letras na ordem certa (`CADB`); as que sobram são distratores | `alternativas` |
+| `associacao` | uma letra de alternativa por item (`BACD`) | `itens` + `alternativas` |
+
+No `concurso.json`, opcionais: `proporcao` (simulado no formato da prova) e `escala` (ex.: 0–1000 com aprovação 700).
+
+```bash
+node tools/montar_ai103.mjs        # fontes/ai-103/questoes.json → public/data/ai-103/
+node tools/validar_pacote.mjs      # confere todos os pacotes (ou: ... ai-103)
+```
+
 Regenerar questões do BCB 2024 (TI):
 ```bash
 python3 -I tools/extrair_prova_cebraspe.py fontes/bcb24-cebraspe/pdf/959_BCB_002_01.PDF fontes/bcb24-cebraspe/pdf/GAB_DEFINITIVO_959_BCB_002_01.PDF /tmp/ti_raw.json
