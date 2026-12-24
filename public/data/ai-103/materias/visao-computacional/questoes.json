@@ -388,6 +388,661 @@
     }
    ],
    "gabarito": "EACB"
+  },
+  {
+   "id": "ai103-vision-11",
+   "prova": "ai103-pratica-autoral",
+   "numero": 152,
+   "topicos": [
+    {
+     "id": "geracao",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O time de design precisa de ícones gerados por IA em PNG com fundo transparente, para colocar sobre qualquer cor no site. O que configurar na chamada ao gpt-image-1?",
+   "comentario": "O gpt-image-1 aceita background: \"transparent\" em formatos com canal alfa, como PNG e WebP. O JPEG não tem transparência. O OCR extrai texto, não recorta objetos.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/openai/how-to/dall-e"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aumentar o número de imagens geradas (n)"
+    },
+    {
+     "letra": "B",
+     "texto": "Gerar a imagem e depois recortar com o OCR do Azure Vision"
+    },
+    {
+     "letra": "C",
+     "texto": "Pedir no prompt \"sem fundo\" e usar saída JPEG"
+    },
+    {
+     "letra": "D",
+     "texto": "O parâmetro de fundo como transparente, com saída em PNG"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-vision-12",
+   "prova": "ai103-pratica-autoral",
+   "numero": 153,
+   "topicos": [
+    {
+     "id": "geracao",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você integra o Sora no Foundry para gerar vídeos curtos a partir de texto. Como o app deve tratar a chamada?",
+   "comentario": "A geração de vídeo demora e é feita por job: você cria o job com prompt, duração e resolução, consulta o status (polling) e, quando ele termina, baixa o arquivo gerado. Duração e resolução afetam o tempo e o custo.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/openai/concepts/video-generation"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Como uma chamada síncrona que devolve o vídeo em milissegundos"
+    },
+    {
+     "letra": "B",
+     "texto": "Via streaming de tokens de texto, como num chat"
+    },
+    {
+     "letra": "C",
+     "texto": "Enviando o vídeo pronto para o modelo validar"
+    },
+    {
+     "letra": "D",
+     "texto": "Como um job assíncrono: criar o job, consultar o status e baixar o vídeo quando estiver pronto"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-vision-13",
+   "prova": "ai103-pratica-autoral",
+   "numero": 154,
+   "topicos": [
+    {
+     "id": "geracao",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O marketing quer uma imagem que combine a foto real de um produto com um cenário novo (o produto sobre uma mesa de praia), mantendo o produto fiel. Qual é a abordagem mais adequada?",
+   "comentario": "A operação de edição do gpt-image-1 recebe uma ou mais imagens de referência e um prompt e gera uma composição que preserva os elementos enviados. Com uma máscara, a edição fica restrita a uma região. Gerar só por texto não garante fidelidade ao produto real.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Usar a operação de edição de imagem, enviando a foto do produto como imagem de entrada e descrevendo o cenário no prompt"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar o Azure Translator"
+    },
+    {
+     "letra": "C",
+     "texto": "Usar um modelo de embeddings de imagem"
+    },
+    {
+     "letra": "D",
+     "texto": "Gerar só por texto, descrevendo o produto de memória"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-vision-14",
+   "prova": "ai103-pratica-autoral",
+   "numero": 155,
+   "topicos": [
+    {
+     "id": "geracao",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "As imagens geradas estão genéricas e inconsistentes. Quais duas práticas de prompt ajudam mais?",
+   "comentario": "Prompts de imagem funcionam melhor quando são descritivos (o quê, como, em que estilo e enquadramento) e refinados por iteração. Marcas de terceiros trazem risco legal e podem ser bloqueadas. max_tokens não se aplica à geração de imagens.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Escrever só uma palavra no prompt"
+    },
+    {
+     "letra": "B",
+     "texto": "Iterar: ajustar o prompt com base nos resultados e fixar os elementos que funcionaram"
+    },
+    {
+     "letra": "C",
+     "texto": "Incluir marcas registradas de terceiros para dar mais realismo"
+    },
+    {
+     "letra": "D",
+     "texto": "Aumentar max_tokens"
+    },
+    {
+     "letra": "E",
+     "texto": "Especificar sujeito, estilo, composição, iluminação e paleta de cores"
+    }
+   ],
+   "gabarito": "BE"
+  },
+  {
+   "id": "ai103-vision-15",
+   "prova": "ai103-pratica-autoral",
+   "numero": 156,
+   "topicos": [
+    {
+     "id": "geracao",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre geração de imagens e vídeos no Azure, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "Os filtros analisam o prompt e a saída. As imagens do Azure OpenAI recebem Content Credentials (C2PA), que indicam a origem por IA. Gerar imagens de pessoas reais está sujeito às políticas de uso e aos filtros. Vídeos maiores e mais longos demoram e custam mais.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Os prompts de geração de imagem também passam pelos content filters."
+    },
+    {
+     "letra": "2",
+     "texto": "As imagens geradas podem levar metadados de procedência (Content Credentials, padrão C2PA)."
+    },
+    {
+     "letra": "3",
+     "texto": "Não há nenhuma restrição para gerar imagens realistas de pessoas públicas reais."
+    },
+    {
+     "letra": "4",
+     "texto": "Resolução e duração de um vídeo influenciam o tempo de geração e o custo."
+    }
+   ],
+   "gabarito": "SSNS"
+  },
+  {
+   "id": "ai103-vision-16",
+   "prova": "ai103-pratica-autoral",
+   "numero": 157,
+   "topicos": [
+    {
+     "id": "geracao",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada tarefa ao tipo de modelo ou serviço mais adequado.",
+   "comentario": "Os modelos de geração criam mídia, e os multimodais entendem imagens como entrada. Para OCR em grande volume, os serviços especializados são mais baratos e consistentes e devolvem coordenadas e confiança.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modelo de geração de imagens (gpt-image-1)"
+    },
+    {
+     "letra": "B",
+     "texto": "Modelo de geração de vídeo (Sora)"
+    },
+    {
+     "letra": "C",
+     "texto": "Modelo de chat multimodal (ex.: GPT-4.1)"
+    },
+    {
+     "letra": "D",
+     "texto": "OCR (Azure Vision Read ou Content Understanding)"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Criar uma ilustração a partir de uma descrição em texto"
+    },
+    {
+     "letra": "2",
+     "texto": "Criar um clipe de 10 segundos a partir de uma descrição em texto"
+    },
+    {
+     "letra": "3",
+     "texto": "Descrever o que aparece numa foto enviada pelo usuário"
+    },
+    {
+     "letra": "4",
+     "texto": "Extrair o texto impresso de milhares de fotos de notas fiscais"
+    }
+   ],
+   "gabarito": "ABCD"
+  },
+  {
+   "id": "ai103-vision-17",
+   "prova": "ai103-pratica-autoral",
+   "numero": 158,
+   "topicos": [
+    {
+     "id": "multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Uma empresa tem centenas de vídeos de treinamento e quer, para cada um, capítulos com timestamps, resumo e transcrição, num formato estruturado e consistente. Qual serviço usar?",
+   "comentario": "Os analyzers de vídeo do Content Understanding segmentam o vídeo, transcrevem o áudio, extraem quadros-chave e geram campos definidos por você (como resumo e capítulos) com timestamps. A saída pode depois ser indexada para busca ou RAG.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-understanding/video/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Azure Translator"
+    },
+    {
+     "letra": "B",
+     "texto": "Azure Content Understanding com um analyzer de vídeo"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure AI Search sem skillset"
+    },
+    {
+     "letra": "D",
+     "texto": "O gpt-image-1"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-vision-18",
+   "prova": "ai103-pratica-autoral",
+   "numero": 159,
+   "topicos": [
+    {
+     "id": "multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "As imagens estão num container privado do Blob Storage, e o modelo multimodal retorna erro ao receber a URL do blob. Qual é a correção mais simples?",
+   "comentario": "O modelo precisa conseguir ler a imagem. Uma URL privada não é acessível. As opções são enviar o conteúdo em base64 (data:image/png;base64,...) ou gerar uma SAS com tempo curto. Tornar o container público expõe os dados.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Enviar a imagem em base64 (data URL) ou usar uma URL com SAS de curta duração"
+    },
+    {
+     "letra": "B",
+     "texto": "Tornar o container público permanentemente"
+    },
+    {
+     "letra": "C",
+     "texto": "Aumentar a temperature"
+    },
+    {
+     "letra": "D",
+     "texto": "Converter a imagem em texto com o Translator"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-vision-19",
+   "prova": "ai103-pratica-autoral",
+   "numero": 160,
+   "topicos": [
+    {
+     "id": "multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você quer que o modelo compare dois gráficos (vendas de 2025 e de 2026) e aponte as diferenças. Como enviar as imagens?",
+   "comentario": "A mensagem do usuário aceita uma lista de partes de conteúdo (texto e várias imagens). Assim o modelo vê as duas imagens ao mesmo tempo e consegue compará-las. Cada imagem consome tokens conforme o tamanho e o nível de detail.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As imagens convertidas em embeddings de texto"
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o nome dos arquivos"
+    },
+    {
+     "letra": "C",
+     "texto": "As duas imagens no mesmo turno do usuário, junto com o texto da pergunta"
+    },
+    {
+     "letra": "D",
+     "texto": "Uma imagem por requisição, sem histórico entre elas"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-vision-20",
+   "prova": "ai103-pratica-autoral",
+   "numero": 161,
+   "topicos": [
+    {
+     "id": "multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre o envio de imagens a modelos multimodais, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "Com detail: high, a imagem é dividida em blocos (tiles), o que aumenta os tokens. Os modelos leem texto em imagens, mas não são precisos para localização ao pixel: para isso existem modelos de detecção de objetos. A moderação também vale para imagens.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Imagens consomem tokens de entrada, e o consumo cresce com a resolução quando detail é high."
+    },
+    {
+     "letra": "2",
+     "texto": "Os modelos multimodais conseguem ler texto que aparece em imagens."
+    },
+    {
+     "letra": "3",
+     "texto": "Esses modelos são a melhor opção para coordenadas exatas, ao pixel, de objetos pequenos."
+    },
+    {
+     "letra": "4",
+     "texto": "Imagens enviadas também passam pelos content filters."
+    }
+   ],
+   "gabarito": "SSNS"
+  },
+  {
+   "id": "ai103-vision-21",
+   "prova": "ai103-pratica-autoral",
+   "numero": 162,
+   "topicos": [
+    {
+     "id": "multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um portal de notícias precisa gerar miniaturas de vários tamanhos a partir de fotos, sempre mantendo o assunto principal dentro do recorte. Qual recurso usar?",
+   "comentario": "O recurso de smart crops do Image Analysis sugere recortes para as proporções pedidas, preservando a região de interesse. Gerar uma imagem nova alteraria a foto jornalística, o que é inadequado.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/computer-vision/overview-image-analysis"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Smart crops do Image Analysis (Azure AI Vision)"
+    },
+    {
+     "letra": "B",
+     "texto": "Detecção de PII do Azure Language"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure Translator"
+    },
+    {
+     "letra": "D",
+     "texto": "Geração de imagem com gpt-image-1"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-vision-22",
+   "prova": "ai103-pratica-autoral",
+   "numero": 163,
+   "topicos": [
+    {
+     "id": "multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Fotos de sinistros de carro devem ser classificadas em uma de quatro categorias fixas (leve, moderado, grave, perda total), e o resultado vai direto para um sistema. Qual é a abordagem mais robusta com um modelo multimodal?",
+   "comentario": "Com structured outputs e um enum, a resposta sempre é um dos valores permitidos, num JSON válido. Incluir definições de cada categoria e exemplos melhora a consistência. Texto livre exige um parsing frágil.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pedir texto livre e procurar palavras-chave na resposta"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar o modelo de embeddings sem rótulos"
+    },
+    {
+     "letra": "C",
+     "texto": "Structured outputs com um schema em que o campo de categoria é um enum com os quatro valores"
+    },
+    {
+     "letra": "D",
+     "texto": "Aumentar a temperature para cobrir mais categorias"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-vision-23",
+   "prova": "ai103-pratica-autoral",
+   "numero": 164,
+   "topicos": [
+    {
+     "id": "responsavel-multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Algumas requisições de geração de imagem do seu app falham porque o content filter bloqueou o prompt. Como o app deve lidar com isso?",
+   "comentario": "O bloqueio volta como erro com o código de content filter e as categorias acionadas. O app deve tratar isso com uma mensagem adequada ao usuário e registrar o evento. Repetir ou tentar burlar o filtro desperdiça cota e viola as políticas de uso.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tratar o erro de content filter e mostrar uma mensagem clara, pedindo outro prompt"
+    },
+    {
+     "letra": "B",
+     "texto": "Tentar burlar o filtro reescrevendo o prompt automaticamente com sinônimos"
+    },
+    {
+     "letra": "C",
+     "texto": "Desligar o tratamento de erros"
+    },
+    {
+     "letra": "D",
+     "texto": "Repetir a mesma requisição em loop até passar"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-vision-24",
+   "prova": "ai103-pratica-autoral",
+   "numero": 165,
+   "topicos": [
+    {
+     "id": "responsavel-multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O marketing pede uma imagem realista de uma celebridade real segurando o produto da empresa, para um anúncio. Qual é a resposta correta do ponto de vista de IA responsável?",
+   "comentario": "Imagens realistas de pessoas reais em situações que não aconteceram (deepfakes, endossos falsos) podem enganar e causar dano. As políticas de uso proíbem isso sem consentimento, e os filtros podem bloquear o pedido. Remover os metadados de procedência agrava o problema.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gerar com outro modelo que não tenha filtro"
+    },
+    {
+     "letra": "B",
+     "texto": "Não gerar: isso cria um endosso falso de uma pessoa real sem consentimento, o que viola as políticas de uso"
+    },
+    {
+     "letra": "C",
+     "texto": "Gerar, desde que a imagem tenha alta resolução"
+    },
+    {
+     "letra": "D",
+     "texto": "Gerar e remover os metadados de procedência"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-vision-25",
+   "prova": "ai103-pratica-autoral",
+   "numero": 166,
+   "topicos": [
+    {
+     "id": "responsavel-multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Uma rede social recebe milhares de fotos enviadas pelos usuários por hora e precisa moderá-las. Quais duas medidas fazem parte de uma boa estratégia?",
+   "comentario": "O Content Safety classifica imagens em sexual, violência, ódio e autoagressão, com níveis de severidade. Limiares bem definidos permitem automatizar os casos claros e mandar os casos limítrofes para pessoas. Bloquear tudo ou nada ignora o contexto do produto.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-safety/quickstart-image"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mandar para revisão humana os casos de severidade intermediária, com limiares por categoria"
+    },
+    {
+     "letra": "B",
+     "texto": "Analisar as imagens com o Azure AI Content Safety (categorias de dano e severidade)"
+    },
+    {
+     "letra": "C",
+     "texto": "Usar o gpt-image-1 para redesenhar todas as fotos"
+    },
+    {
+     "letra": "D",
+     "texto": "Aprovar tudo e só revisar quando houver denúncia judicial"
+    },
+    {
+     "letra": "E",
+     "texto": "Bloquear todas as fotos com pessoas"
+    }
+   ],
+   "gabarito": "AB"
+  },
+  {
+   "id": "ai103-vision-26",
+   "prova": "ai103-pratica-autoral",
+   "numero": 167,
+   "topicos": [
+    {
+     "id": "responsavel-multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre o serviço Face do Azure AI Vision e as políticas de uso responsável, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "A Microsoft restringiu o Face pelo Responsible AI Standard: identificação e verificação passaram a ser Limited Access, e atributos como emoção, gênero e idade foram retirados. A liveness detection existe para cenários de verificação de identidade.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/face/overview-identity"
+   ],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Identificação e verificação facial exigem aprovação prévia (Limited Access)."
+    },
+    {
+     "letra": "2",
+     "texto": "A inferência de emoções a partir do rosto foi retirada do serviço."
+    },
+    {
+     "letra": "3",
+     "texto": "A inferência de gênero e idade continua disponível para qualquer cliente sem restrição."
+    },
+    {
+     "letra": "4",
+     "texto": "O serviço oferece detecção de vivacidade (liveness) para combater fraudes com fotos ou vídeos."
+    }
+   ],
+   "gabarito": "SSNS"
+  },
+  {
+   "id": "ai103-vision-27",
+   "prova": "ai103-pratica-autoral",
+   "numero": 168,
+   "topicos": [
+    {
+     "id": "responsavel-multimodal",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um verificador de fatos quer saber se uma imagem que circula na internet foi gerada pelo Azure OpenAI. O que pode indicar isso?",
+   "comentario": "As imagens geradas recebem um manifesto C2PA assinado, com a origem por IA e a data. Ferramentas de verificação leem esse manifesto. Metadados podem ser removidos, então a ausência deles não prova que a imagem é real, mas a presença é um indicador confiável.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/openai/concepts/content-credentials"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O tamanho do arquivo em KB"
+    },
+    {
+     "letra": "B",
+     "texto": "O número de cores da imagem"
+    },
+    {
+     "letra": "C",
+     "texto": "A extensão do arquivo"
+    },
+    {
+     "letra": "D",
+     "texto": "Os metadados de Content Credentials (C2PA) embutidos na imagem"
+    }
+   ],
+   "gabarito": "D"
   }
  ]
 }

@@ -436,6 +436,636 @@
     }
    ],
    "gabarito": "C"
+  },
+  {
+   "id": "ai103-extract-12",
+   "prova": "ai103-pratica-autoral",
+   "numero": 185,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O índice vetorial do Azure AI Search ficou grande e caro por causa dos vetores de 3.072 dimensões. Você quer reduzir bastante o armazenamento aceitando uma pequena perda de precisão, que pode ser compensada com rescoring. O que configurar?",
+   "comentario": "A quantização escalar (float32 → int8) e a binária (1 bit por dimensão) reduzem muito o tamanho dos vetores. As opções de rescoring e oversampling recuperam boa parte da precisão. Réplicas aumentam a capacidade de consulta, não reduzem o armazenamento. Analyzers não se aplicam a vetores.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/vector-search-how-to-quantization"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Usar um analyzer de idioma no campo vetorial"
+    },
+    {
+     "letra": "B",
+     "texto": "Aumentar o número de réplicas"
+    },
+    {
+     "letra": "C",
+     "texto": "Compressão de vetores com quantização (escalar ou binária)"
+    },
+    {
+     "letra": "D",
+     "texto": "Desativar o campo vetorial e usar só palavra-chave"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-extract-13",
+   "prova": "ai103-pratica-autoral",
+   "numero": 186,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Uma consulta vetorial com k: 10 e filtro departamento eq 'RH' às vezes retorna menos de 10 resultados, embora existam muitos documentos do RH. Qual é a causa provável e a correção?",
+   "comentario": "No postFilter, a busca encontra os k vizinhos mais próximos e só depois aplica o filtro, então o resultado pode ficar com menos de k itens. No preFilter, o filtro restringe o espaço de busca antes, e você recebe os k melhores dentro do RH. O modo é definido em vectorFilterMode.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/vector-search-filters"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A métrica de similaridade deve ser trocada para dotProduct"
+    },
+    {
+     "letra": "B",
+     "texto": "O índice precisa de mais partições"
+    },
+    {
+     "letra": "C",
+     "texto": "O semantic ranker está desligado"
+    },
+    {
+     "letra": "D",
+     "texto": "O filtro está sendo aplicado depois da busca vetorial (postFilter); usar o modo preFilter"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-extract-14",
+   "prova": "ai103-pratica-autoral",
+   "numero": 187,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Numa base de notícias, documentos mais recentes devem aparecer mais alto quando a relevância for parecida. Como fazer isso no Azure AI Search?",
+   "comentario": "Scoring profiles ajustam a pontuação com pesos por campo e funções como freshness, magnitude, distância e tag. Assim a data entra no ranking sem descartar a relevância. Ordenar só por data ($orderby) mostraria notícias recentes mas irrelevantes no topo.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/index-add-scoring-profiles"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Criar um scoring profile com função de freshness sobre o campo de data"
+    },
+    {
+     "letra": "B",
+     "texto": "Apagar as notícias com mais de 30 dias"
+    },
+    {
+     "letra": "C",
+     "texto": "Aumentar o tamanho dos chunks"
+    },
+    {
+     "letra": "D",
+     "texto": "Ordenar sempre por data e ignorar a relevância"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-extract-15",
+   "prova": "ai103-pratica-autoral",
+   "numero": 188,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você habilitou o semantic ranker no serviço, mas as consultas com queryType: semantic não melhoram o resultado. O que normalmente falta configurar no índice?",
+   "comentario": "O semantic ranker precisa de uma semantic configuration que diga quais campos usar (título, conteúdo, palavras-chave), em ordem de prioridade. Ele reordena os melhores resultados iniciais (até 50) e pode gerar captions e answers. Não precisa de vetores.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/semantic-how-to-configure"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um campo vetorial com 4.096 dimensões"
+    },
+    {
+     "letra": "B",
+     "texto": "Uma semantic configuration indicando os campos de título, conteúdo e palavras-chave"
+    },
+    {
+     "letra": "C",
+     "texto": "Uma custom blocklist"
+    },
+    {
+     "letra": "D",
+     "texto": "Um scoring profile de freshness"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-extract-16",
+   "prova": "ai103-pratica-autoral",
+   "numero": 189,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre recuperação no Azure AI Search, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "O HNSW troca um pouco de precisão por velocidade, e o exhaustive KNN serve como referência exata ou para conjuntos pequenos. O RRF funde os rankings da busca híbrida. As index projections fazem o mapeamento um-para-muitos (documento → chunks). Analyzers atuam em texto, não em vetores.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "O HNSW é um algoritmo de vizinhos aproximados; o exhaustive KNN compara com todos os vetores."
+    },
+    {
+     "letra": "2",
+     "texto": "Na hybrid search, os rankings de texto e de vetor são combinados com Reciprocal Rank Fusion (RRF)."
+    },
+    {
+     "letra": "3",
+     "texto": "Index projections permitem gravar cada chunk de um documento como um documento separado no índice."
+    },
+    {
+     "letra": "4",
+     "texto": "Analyzers de idioma (ex.: pt.microsoft) são aplicados aos campos vetoriais."
+    }
+   ],
+   "gabarito": "SSSN"
+  },
+  {
+   "id": "ai103-extract-17",
+   "prova": "ai103-pratica-autoral",
+   "numero": 190,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Usuários fazem perguntas complexas como \"compare a política de férias do Brasil com a de Portugal e diga o que mudou em 2026\". Uma única consulta ao índice não traz tudo. Qual recurso do Azure AI Search foi feito para isso?",
+   "comentario": "No agentic retrieval (knowledge bases, base do Foundry IQ), um modelo decompõe a pergunta e o histórico em subconsultas focadas, roda as subconsultas em paralelo (híbridas, com reranking) e devolve um conjunto de grounding unificado, com referências.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/agentic-retrieval-overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Usar só filtros OData"
+    },
+    {
+     "letra": "B",
+     "texto": "Aumentar o top da consulta para 1.000"
+    },
+    {
+     "letra": "C",
+     "texto": "Desligar a busca vetorial"
+    },
+    {
+     "letra": "D",
+     "texto": "Agentic retrieval: um LLM planeja subconsultas, executa em paralelo e junta os resultados"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-extract-18",
+   "prova": "ai103-pratica-autoral",
+   "numero": 191,
+   "topicos": [
+    {
+     "id": "retrieval",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O índice tem documentos de vários departamentos, e cada usuário só pode ver o que suas permissões permitem. Como garantir isso nas respostas do RAG?",
+   "comentario": "O controle de acesso deve acontecer na recuperação: o que não é recuperado não chega ao modelo. Isso pode ser feito com campos de grupos e filtros por consulta, ou com o suporte nativo a permissões de documentos (ACLs do Entra ID) em fontes compatíveis. Instruções no prompt não são um controle de segurança.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/search-security-trimming-for-azure-search"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Confiar que o semantic ranker vai esconder o que é sigiloso"
+    },
+    {
+     "letra": "B",
+     "texto": "Criar uma chave de consulta diferente para cada usuário"
+    },
+    {
+     "letra": "C",
+     "texto": "Pedir no system prompt que o modelo não mostre documentos confidenciais"
+    },
+    {
+     "letra": "D",
+     "texto": "Aplicar security trimming: guardar no índice as permissões de cada documento (ex.: IDs de grupos) e filtrar cada consulta pela identidade do usuário"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-extract-19",
+   "prova": "ai103-pratica-autoral",
+   "numero": 192,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "No schema de um analyzer do Content Understanding para contratos, você quer o campo resumo_obrigacoes, um resumo em 3 frases que não aparece literalmente no documento. Qual método de campo usar?",
+   "comentario": "No Content Understanding, os campos podem ser extract (valor presente no conteúdo, com localização), generate (valor produzido pelo modelo, como resumos e descrições) ou classify (um valor de uma lista fixa de categorias).",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-understanding/concepts/prebuilt-analyzers"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "extract"
+    },
+    {
+     "letra": "B",
+     "texto": "Nenhum: o Content Understanding só copia texto literal"
+    },
+    {
+     "letra": "C",
+     "texto": "generate"
+    },
+    {
+     "letra": "D",
+     "texto": "classify"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-extract-20",
+   "prova": "ai103-pratica-autoral",
+   "numero": 193,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O pipeline extrai valores de notas fiscais com o Content Understanding. Erros no campo valor_total custam caro. Como reduzir o risco sem revisar 100% das notas manualmente?",
+   "comentario": "O Content Understanding devolve confiança e grounding (de onde no documento o valor veio). Isso permite automatizar os casos de alta confiança e mandar para pessoas só os duvidosos, que o revisor confere rápido vendo a região indicada.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-understanding/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Rodar a mesma nota 10 vezes e usar o valor mais frequente"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar a confiança e o grounding (localização no documento) de cada campo: abaixo de um limiar, mandar para revisão humana"
+    },
+    {
+     "letra": "C",
+     "texto": "Ignorar a confiança e aceitar tudo"
+    },
+    {
+     "letra": "D",
+     "texto": "Converter a nota para áudio antes"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-extract-21",
+   "prova": "ai103-pratica-autoral",
+   "numero": 194,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você precisa extrair os campos padrão de faturas (fornecedor, data, itens, impostos, total) o quanto antes, sem criar schema nem rotular exemplos. Qual é o melhor ponto de partida?",
+   "comentario": "Analyzers e modelos pré-construídos (faturas, recibos, documentos de identidade etc.) já trazem os campos comuns e funcionam com layouts variados. Um analyzer customizado vale a pena para campos ou documentos que o pré-construído não cobre. Regex sobre OCR é frágil.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um analyzer pré-construído de faturas"
+    },
+    {
+     "letra": "B",
+     "texto": "Um analyzer customizado criado do zero com 50 campos"
+    },
+    {
+     "letra": "C",
+     "texto": "Um modelo de geração de imagens"
+    },
+    {
+     "letra": "D",
+     "texto": "OCR puro e regex sobre o texto"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-extract-22",
+   "prova": "ai103-pratica-autoral",
+   "numero": 195,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você vai criar um analyzer customizado no Content Understanding para laudos de vistoria. Quais etapas executar, e em que ordem?",
+   "comentario": "O fluxo é: schema → testes iterativos (as descrições dos campos orientam o modelo) → analyzer criado → integração no app usando confiança e grounding. Não é preciso treinar modelos do zero.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sequencia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Treinar um modelo de embeddings do zero"
+    },
+    {
+     "letra": "B",
+     "texto": "Definir o schema de campos (nome, tipo, descrição e método)"
+    },
+    {
+     "letra": "C",
+     "texto": "Criar (salvar) o analyzer para ficar disponível pela API"
+    },
+    {
+     "letra": "D",
+     "texto": "Testar com documentos de amostra e ajustar as descrições dos campos"
+    },
+    {
+     "letra": "E",
+     "texto": "Converter todos os laudos para áudio"
+    },
+    {
+     "letra": "F",
+     "texto": "Chamar a análise no app e tratar o JSON resultante, considerando a confiança"
+    }
+   ],
+   "gabarito": "BDCF"
+  },
+  {
+   "id": "ai103-extract-23",
+   "prova": "ai103-pratica-autoral",
+   "numero": 196,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre o Azure Content Understanding, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "O Content Understanding é multimodal e usa modelos generativos. Por isso, um analyzer funciona a partir do schema e das descrições, sem rótulos (exemplos rotulados podem melhorar o resultado em alguns cenários). A saída em Markdown com estrutura é útil para RAG.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Ele processa documentos, imagens, áudio e vídeo."
+    },
+    {
+     "letra": "2",
+     "texto": "Para documentos, a saída pode incluir o conteúdo em Markdown, preservando estrutura como tabelas e títulos."
+    },
+    {
+     "letra": "3",
+     "texto": "Antes de qualquer uso, é obrigatório rotular centenas de documentos para treinar o analyzer."
+    },
+    {
+     "letra": "4",
+     "texto": "Um analyzer customizado pode combinar campos extraídos e campos gerados."
+    }
+   ],
+   "gabarito": "SSNS"
+  },
+  {
+   "id": "ai103-extract-24",
+   "prova": "ai103-pratica-autoral",
+   "numero": 197,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Os manuais em PDF têm títulos, seções e tabelas. Quebrar o texto em blocos de tamanho fixo está cortando as tabelas ao meio e prejudicando o RAG. Qual abordagem melhora o chunking?",
+   "comentario": "Uma extração com layout (Document Intelligence layout, Content Understanding ou o Document Layout skill no AI Search) devolve Markdown com a hierarquia de títulos e as tabelas inteiras. Quebrar por seção mantém cada tabela e seu contexto no mesmo chunk.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/search/search-how-to-semantic-chunking"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Converter os PDFs em imagens e indexar só as imagens"
+    },
+    {
+     "letra": "B",
+     "texto": "Reduzir os chunks para 10 tokens"
+    },
+    {
+     "letra": "C",
+     "texto": "Extrair o layout em Markdown (títulos e tabelas) e quebrar por seções, por exemplo com o Document Layout skill"
+    },
+    {
+     "letra": "D",
+     "texto": "Remover todas as tabelas dos documentos"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-extract-25",
+   "prova": "ai103-pratica-autoral",
+   "numero": 198,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Os clientes enviam um único PDF com vários documentos juntos (RG, comprovante de residência e contrato). Cada tipo precisa de campos diferentes. Qual abordagem usar?",
+   "comentario": "Um classificador com segmentação identifica onde começa e termina cada documento dentro do arquivo e encaminha cada parte para o analyzer certo. Um schema único para tudo gera campos vazios e confusões entre documentos parecidos.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-understanding/concepts/classifier"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Indexar o PDF inteiro como um único chunk"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar um único schema com os campos de todos os tipos, aplicado ao PDF inteiro"
+    },
+    {
+     "letra": "C",
+     "texto": "Pedir aos clientes que digitem os dados"
+    },
+    {
+     "letra": "D",
+     "texto": "Classificar e segmentar o arquivo por tipo de documento e mandar cada parte para o analyzer correspondente"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-extract-26",
+   "prova": "ai103-pratica-autoral",
+   "numero": 199,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você está decidindo entre um prompt livre num LLM e o Content Understanding para extrair dados de milhares de documentos por dia. Quais duas vantagens favorecem o Content Understanding?",
+   "comentario": "O Content Understanding combina OCR e layout com modelos generativos e devolve campos com confiança e grounding segundo um schema estável, o que facilita a automação em escala e a revisão por exceção. Ele é um serviço do Azure (Foundry Tools), e casos de baixa confiança continuam pedindo revisão humana.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dispensa qualquer revisão humana em qualquer cenário"
+    },
+    {
+     "letra": "B",
+     "texto": "Não precisa de nenhum recurso no Azure"
+    },
+    {
+     "letra": "C",
+     "texto": "Confiança e grounding (localização no documento) para cada campo extraído"
+    },
+    {
+     "letra": "D",
+     "texto": "Gera imagens a partir dos documentos"
+    },
+    {
+     "letra": "E",
+     "texto": "Schema reutilizável, com saída consistente entre documentos e execuções"
+    }
+   ],
+   "gabarito": "CE"
+  },
+  {
+   "id": "ai103-extract-27",
+   "prova": "ai103-pratica-autoral",
+   "numero": 200,
+   "topicos": [
+    {
+     "id": "extracao-documentos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada cenário ao modelo do Azure Document Intelligence mais adequado.",
+   "comentario": "O Read faz só OCR. O Layout acrescenta a estrutura (tabelas, seções, marcas de seleção, saída em Markdown). Para modelos customizados, o neural lida com layouts variados, e o template é rápido de treinar para formulários fixos.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/document-intelligence/model-overview"
+   ],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Read (OCR)"
+    },
+    {
+     "letra": "B",
+     "texto": "Layout"
+    },
+    {
+     "letra": "C",
+     "texto": "Custom neural"
+    },
+    {
+     "letra": "D",
+     "texto": "Custom template"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Só extrair o texto (linhas e palavras) de digitalizações"
+    },
+    {
+     "letra": "2",
+     "texto": "Extrair texto, tabelas, títulos e marcas de seleção, sem campos de negócio"
+    },
+    {
+     "letra": "3",
+     "texto": "Formulários próprios cujo layout muda bastante entre versões"
+    },
+    {
+     "letra": "4",
+     "texto": "Um formulário próprio com layout sempre idêntico"
+    }
+   ],
+   "gabarito": "ABCD"
   }
  ]
 }

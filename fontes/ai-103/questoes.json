@@ -2388,6 +2388,4114 @@
       "answer": "a",
       "explanation": "Busca vetorial é ótima para significado, mas fraca para identificadores exatos. A hybrid search combina o melhor dos dois.",
       "topico": "retrieval"
+    },
+    {
+      "id": "plan-20",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "single",
+      "prompt": "Uma empresa quer um assistente que **chame APIs internas, mantenha o estado da conversa no servidor e use busca em arquivos**, sem que o time precise implementar o loop de orquestração nem guardar o histórico. Qual serviço atende melhor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Foundry Agent Service"
+        },
+        {
+          "id": "b",
+          "text": "Um deployment de modelo chamado direto via Chat Completions"
+        },
+        {
+          "id": "c",
+          "text": "Azure Functions com um timer trigger"
+        },
+        {
+          "id": "d",
+          "text": "Azure AI Search com semantic ranker"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **Foundry Agent Service** gerencia o loop do agente: chamadas de ferramentas, estado da conversa no servidor e ferramentas prontas (file search, code interpreter, OpenAPI, MCP etc.). Chamar o modelo direto exige que o app faça a orquestração e guarde o histórico. Functions e AI Search podem ser peças da solução, mas não são o agente.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/overview"
+      ]
+    },
+    {
+      "id": "plan-21",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "single",
+      "prompt": "Um time precisa de um modelo **open-weight do catálogo** (ex.: Llama ou Mistral) para um protótipo. Não quer gerenciar VMs nem pagar por capacidade ociosa: quer pagar **por token consumido**. Qual opção de deployment escolher?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deployment serverless (pay-as-you-go), cobrado por token"
+        },
+        {
+          "id": "b",
+          "text": "Managed compute com VMs dedicadas de GPU"
+        },
+        {
+          "id": "c",
+          "text": "Provisioned throughput (PTU) com reserva anual"
+        },
+        {
+          "id": "d",
+          "text": "Baixar os pesos e rodar em um AKS próprio"
+        }
+      ],
+      "answer": "a",
+      "explanation": "No deployment **serverless** (modelos como serviço), a Microsoft hospeda o modelo e você paga por token, sem infraestrutura para gerenciar. **Managed compute** cobra pelas VMs enquanto estiverem ligadas, mesmo ociosas. PTU é para tráfego alto e previsível. AKS próprio dá o maior trabalho operacional.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/concepts/deployments-overview"
+      ]
+    },
+    {
+      "id": "plan-22",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "match",
+      "prompt": "Associe cada necessidade ao serviço mais adequado. Uma das opções não é usada.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Transcrever em tempo real o áudio de reuniões",
+          "answer": "speech"
+        },
+        {
+          "id": "t2",
+          "text": "Traduzir manuais em .docx mantendo a formatação original",
+          "answer": "translator"
+        },
+        {
+          "id": "t3",
+          "text": "Extrair campos estruturados de faturas, áudios e vídeos com um schema definido por você",
+          "answer": "cu"
+        },
+        {
+          "id": "t4",
+          "text": "Indexar documentos corporativos para grounding de um chatbot",
+          "answer": "search"
+        }
+      ],
+      "options": [
+        {
+          "id": "speech",
+          "text": "Azure Speech"
+        },
+        {
+          "id": "translator",
+          "text": "Azure Translator (document translation)"
+        },
+        {
+          "id": "cu",
+          "text": "Azure Content Understanding"
+        },
+        {
+          "id": "search",
+          "text": "Azure AI Search"
+        },
+        {
+          "id": "cs",
+          "text": "Azure AI Content Safety"
+        }
+      ],
+      "explanation": "Speech faz STT em tempo real. A **document translation** do Translator traduz arquivos inteiros mantendo a estrutura. Content Understanding extrai campos de conteúdo multimodal a partir de um schema. AI Search é o repositório de recuperação para RAG. Content Safety modera conteúdo e não atende a nenhum desses requisitos."
+    },
+    {
+      "id": "plan-23",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "single",
+      "prompt": "Um chatbot jurídico precisa responder com base em **normas internas que mudam toda semana** e deve **citar o documento de origem** de cada resposta. Qual abordagem escolher?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fine-tuning semanal do modelo com as normas novas"
+        },
+        {
+          "id": "b",
+          "text": "RAG: indexar as normas e enviar os trechos recuperados como contexto"
+        },
+        {
+          "id": "c",
+          "text": "Colocar todas as normas no system prompt"
+        },
+        {
+          "id": "d",
+          "text": "Usar um modelo de raciocínio sem contexto adicional"
+        }
+      ],
+      "answer": "b",
+      "explanation": "**RAG** é a escolha quando o conhecimento muda com frequência e é preciso citar a fonte: basta reindexar, sem treinar de novo. Fine-tuning ensina formato e estilo, não guarda fatos de forma confiável nem gera citações. Colocar tudo no system prompt fica caro e esbarra no limite de contexto.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/concepts/retrieval-augmented-generation"
+      ]
+    },
+    {
+      "id": "plan-24",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "yesno",
+      "prompt": "Sobre a escolha entre prompt engineering, RAG e fine-tuning, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Fine-tuning ajuda quando você precisa de um estilo ou formato de saída muito específico e quer prompts mais curtos.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Fine-tuning é a forma recomendada de manter o modelo atualizado com preços que mudam todo dia.",
+          "answer": false
+        },
+        {
+          "id": "s3",
+          "text": "Antes de partir para fine-tuning, vale testar prompt engineering e few-shot, que são mais baratos.",
+          "answer": true
+        },
+        {
+          "id": "s4",
+          "text": "RAG e fine-tuning podem ser combinados na mesma solução.",
+          "answer": true
+        }
+      ],
+      "explanation": "O caminho usual é: prompt engineering → RAG (para conhecimento) → fine-tuning (para comportamento, formato ou custo de prompts longos). Dados que mudam com frequência pedem recuperação em tempo de consulta. As técnicas não se excluem: um modelo ajustado pode usar RAG."
+    },
+    {
+      "id": "plan-25",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "single",
+      "prompt": "Você vai começar um projeto novo que usará **Foundry Agent Service, modelos via Foundry API e avaliações**. Qual tipo de projeto a Microsoft recomenda para novos desenvolvimentos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Projeto Foundry, criado em um recurso Foundry"
+        },
+        {
+          "id": "b",
+          "text": "Projeto hub-based, criado em um hub do Azure Machine Learning"
+        },
+        {
+          "id": "c",
+          "text": "Um recurso Azure OpenAI isolado, sem projeto"
+        },
+        {
+          "id": "d",
+          "text": "Um workspace do Azure Synapse"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **projeto Foundry** (sobre o recurso Foundry, tipo `Microsoft.CognitiveServices/accounts`) é o tipo recomendado e tem os recursos mais novos, como Agent Service e Foundry API. Projetos **hub-based** continuam existindo para cenários específicos, como prompt flow e managed compute de alguns modelos.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/what-is-foundry"
+      ]
+    },
+    {
+      "id": "plan-26",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "single",
+      "prompt": "Seu time quer escrever a orquestração dos agentes **em código, rodando no próprio container**, com controle total sobre o fluxo, suporte a vários provedores de modelo e padrões multi-agente. Qual opção escolher?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Microsoft Agent Framework (SDK open source)"
+        },
+        {
+          "id": "b",
+          "text": "Bot Framework Composer"
+        },
+        {
+          "id": "c",
+          "text": "Azure Logic Apps sem código"
+        },
+        {
+          "id": "d",
+          "text": "Configurar o agente só pelo playground do portal"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **Microsoft Agent Framework** (sucessor do Semantic Kernel e do AutoGen) é um SDK para .NET e Python que dá controle de código sobre agentes e workflows multi-agente. Ele pode usar o Foundry Agent Service ou outros provedores. O playground serve para prototipar, não para orquestração em código.",
+      "references": [
+        "https://learn.microsoft.com/agent-framework/overview"
+      ]
+    },
+    {
+      "id": "plan-27",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "multiple",
+      "prompt": "Você precisa escolher entre três modelos candidatos para um app de resumo de chamados. Quais **duas** ações dão a base mais confiável para a decisão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comparar os modelos nos leaderboards do catálogo (qualidade, segurança, custo e throughput)"
+        },
+        {
+          "id": "b",
+          "text": "Rodar uma avaliação dos candidatos com um dataset de chamados reais do seu domínio"
+        },
+        {
+          "id": "c",
+          "text": "Escolher sempre o modelo com mais parâmetros"
+        },
+        {
+          "id": "d",
+          "text": "Escolher o modelo com a maior janela de contexto, independentemente do custo"
+        },
+        {
+          "id": "e",
+          "text": "Escolher o modelo mais recente do catálogo, sem testar"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "Os **leaderboards** do catálogo dão uma primeira triagem por qualidade, custo e throughput em benchmarks públicos. A decisão final deve vir de uma **avaliação com seus próprios dados**, porque benchmarks genéricos nem sempre refletem o seu caso. Tamanho, contexto e novidade sozinhos não garantem o melhor custo-benefício.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/how-to/benchmark-model-in-catalog"
+      ]
+    },
+    {
+      "id": "plan-28",
+      "domain": "plan",
+      "topico": "escolher-servicos",
+      "type": "single",
+      "prompt": "Um app precisa classificar milhões de mensagens curtas em 5 categorias fixas. Um modelo grande acerta 96%, e um modelo pequeno ajustado com fine-tuning acerta 95% por uma fração do custo. A latência também importa. O que escolher?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O modelo pequeno com fine-tuning"
+        },
+        {
+          "id": "b",
+          "text": "O modelo grande, porque acerta mais"
+        },
+        {
+          "id": "c",
+          "text": "Um modelo de raciocínio com reasoning effort alto"
+        },
+        {
+          "id": "d",
+          "text": "Um modelo de geração de imagens"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Para tarefas estreitas e de alto volume, um **modelo pequeno ajustado** costuma ter o melhor equilíbrio entre custo, latência e qualidade. Um ponto percentual de diferença raramente justifica pagar várias vezes mais. Modelos de raciocínio aumentam custo e latência sem ganho numa classificação simples."
+    },
+    {
+      "id": "plan-29",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "single",
+      "prompt": "Em um template Bicep, você cria um deployment `Microsoft.CognitiveServices/accounts/deployments` com SKU **GlobalStandard** e `capacity: 50`. O que esse valor representa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50.000 tokens por minuto (cada unidade equivale a 1.000 TPM)"
+        },
+        {
+          "id": "b",
+          "text": "50 PTUs reservadas"
+        },
+        {
+          "id": "c",
+          "text": "50 requisições por segundo"
+        },
+        {
+          "id": "d",
+          "text": "50 réplicas do modelo em regiões diferentes"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Em deployments **Standard / Global Standard**, `capacity` é medida em unidades de **1.000 TPM**. O limite de RPM é derivado proporcionalmente. Em deployments **Provisioned**, o mesmo campo representa PTUs.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/quota"
+      ]
+    },
+    {
+      "id": "plan-30",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "single",
+      "prompt": "Em produção, você quer **evitar que o deployment troque de versão do modelo de repente**, mas também **não quer que ele pare de funcionar** quando a versão atual for aposentada. Qual política de upgrade de versão usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atualizar quando a versão atual expirar (OnceCurrentVersionExpired)"
+        },
+        {
+          "id": "b",
+          "text": "Atualizar assim que houver uma nova versão padrão (OnceNewDefaultVersionAvailable)"
+        },
+        {
+          "id": "c",
+          "text": "Nunca atualizar (NoAutoUpgrade)"
+        },
+        {
+          "id": "d",
+          "text": "Apagar e recriar o deployment toda semana"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**OnceCurrentVersionExpired** mantém a versão fixada até a data de aposentadoria e só então atualiza. **OnceNewDefaultVersionAvailable** troca assim que sai uma nova versão padrão. Com **NoAutoUpgrade**, o deployment deixa de funcionar quando a versão é aposentada.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/foundry-models/concepts/model-versions"
+      ]
+    },
+    {
+      "id": "plan-31",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "order",
+      "prompt": "Você vai criar e testar um agente por código, usando o SDK do Foundry. Quais etapas executar, e em que ordem?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Criar o cliente do projeto com o endpoint e uma credencial do Entra ID"
+        },
+        {
+          "id": "b",
+          "text": "Criar o agente informando o deployment do modelo, as instruções e as ferramentas"
+        },
+        {
+          "id": "c",
+          "text": "Criar uma conversa (thread) e adicionar a mensagem do usuário"
+        },
+        {
+          "id": "d",
+          "text": "Executar o agente na conversa e ler a resposta"
+        },
+        {
+          "id": "e",
+          "text": "Fazer fine-tuning do modelo antes de criar o agente"
+        },
+        {
+          "id": "f",
+          "text": "Exportar a chave de API do recurso para o repositório"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "O fluxo é: cliente do projeto (endpoint + `DefaultAzureCredential`) → definição do agente → conversa com a mensagem → execução e leitura da resposta. Fine-tuning não é pré-requisito para agentes, e chaves no repositório são um antipadrão.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/agents/quickstart"
+      ]
+    },
+    {
+      "id": "plan-32",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "single",
+      "prompt": "Um agente precisa chamar uma **API REST de terceiros** descrita por uma especificação OpenAPI. A API exige uma chave. Qual é a forma recomendada de configurar a autenticação?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Criar uma connection no projeto com a chave e referenciá-la na ferramenta OpenAPI"
+        },
+        {
+          "id": "b",
+          "text": "Colocar a chave nas instruções do agente"
+        },
+        {
+          "id": "c",
+          "text": "Pedir ao usuário que digite a chave no chat"
+        },
+        {
+          "id": "d",
+          "text": "Colocar a chave em um comentário dentro da especificação OpenAPI"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A ferramenta **OpenAPI** aceita autenticação anônima, por **connection** (chave guardada no projeto) ou por managed identity. A connection guarda o segredo fora do prompt. Chaves nas instruções ou na conversa podem vazar para o modelo, para os logs e para o usuário.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/agents/how-to/tools-classic/openapi-spec"
+      ]
+    },
+    {
+      "id": "plan-33",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "yesno",
+      "prompt": "Sobre ambientes (dev, teste e produção) para soluções no Foundry, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Com um template do Azure Developer CLI, o comando `azd up` provisiona a infraestrutura e implanta o app.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Compartilhar o mesmo deployment de modelo entre dev e produção é a melhor forma de isolar as cotas.",
+          "answer": false
+        },
+        {
+          "id": "s3",
+          "text": "As cotas de TPM são definidas por assinatura, região e modelo.",
+          "answer": true
+        },
+        {
+          "id": "s4",
+          "text": "Bicep não consegue criar deployments de modelo, então eles precisam ser criados manualmente no portal.",
+          "answer": false
+        }
+      ],
+      "explanation": "O `azd` combina IaC e deploy. Deployments compartilhados fazem testes consumirem a cota de produção. A cota é por assinatura, região e modelo. Deployments são recursos ARM (`accounts/deployments`) e podem ser criados por Bicep, Terraform ou CLI.",
+      "references": [
+        "https://learn.microsoft.com/azure/developer/azure-developer-cli/overview"
+      ]
+    },
+    {
+      "id": "plan-34",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "single",
+      "prompt": "Por exigência de compliance, as **conversas, arquivos e índices vetoriais** dos agentes devem ficar em recursos da **sua própria assinatura** (Cosmos DB, Storage e AI Search). Como configurar o Foundry Agent Service?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar o standard setup, conectando seus próprios recursos"
+        },
+        {
+          "id": "b",
+          "text": "Usar o basic setup, com armazenamento gerenciado pela Microsoft"
+        },
+        {
+          "id": "c",
+          "text": "Desabilitar o armazenamento de conversas e guardar tudo no system prompt"
+        },
+        {
+          "id": "d",
+          "text": "Criar um recurso Azure OpenAI separado para cada usuário"
+        }
+      ],
+      "answer": "a",
+      "explanation": "No **standard setup**, o Agent Service usa recursos do cliente: Cosmos DB para conversas, Storage para arquivos e AI Search para vector stores. Assim você controla os dados, as chaves e a rede. No **basic setup**, esses dados ficam em armazenamento gerenciado pela Microsoft.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/concepts/standard-agent-setup"
+      ]
+    },
+    {
+      "id": "plan-35",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "single",
+      "prompt": "Um deployment **Provisioned (PTU)** vai rodar em produção pelos próximos 12 meses. Como reduzir o custo dessa capacidade?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprar uma Azure Reservation de PTUs"
+        },
+        {
+          "id": "b",
+          "text": "Mudar o deployment para Global Batch"
+        },
+        {
+          "id": "c",
+          "text": "Diminuir o valor de `max_tokens` nas chamadas"
+        },
+        {
+          "id": "d",
+          "text": "Habilitar o modo Developer no deployment"
+        }
+      ],
+      "answer": "a",
+      "explanation": "PTUs cobradas por hora saem mais caras do que uma **reserva** mensal ou anual, que dá um desconto grande para uso contínuo. Batch serve para cargas assíncronas, e não para um app que precisa de latência estável. Reduzir tokens não muda o custo de uma capacidade reservada.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/concepts/provisioned-throughput"
+      ]
+    },
+    {
+      "id": "plan-36",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "single",
+      "prompt": "Você treinou vários modelos com fine-tuning e quer **testar cada um rapidamente** antes de escolher qual vai para produção, **sem pagar a taxa de hospedagem** de um deployment comum. Qual tipo de deployment usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Developer"
+        },
+        {
+          "id": "b",
+          "text": "Provisioned"
+        },
+        {
+          "id": "c",
+          "text": "Data Zone Standard"
+        },
+        {
+          "id": "d",
+          "text": "Global Batch"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O deployment **Developer** para modelos ajustados não tem taxa de hospedagem e é removido automaticamente depois de um tempo (24 horas). Ele serve para avaliação, sem SLA. Para produção, use Standard, Global Standard ou Provisioned.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/fine-tuning/deploy-fine-tuned-models"
+      ]
+    },
+    {
+      "id": "plan-37",
+      "domain": "plan",
+      "topico": "configurar",
+      "type": "match",
+      "prompt": "Associe cada elemento do Microsoft Foundry à sua função.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Define rede, cotas, faturamento e políticas de governança compartilhadas",
+          "answer": "res"
+        },
+        {
+          "id": "t2",
+          "text": "Isola o trabalho de um time: agentes, arquivos, avaliações e traces",
+          "answer": "proj"
+        },
+        {
+          "id": "t3",
+          "text": "Expõe um modelo específico, com versão e capacidade, em um endpoint",
+          "answer": "dep"
+        },
+        {
+          "id": "t4",
+          "text": "Guarda endpoint e credencial de um recurso externo, como AI Search ou Storage",
+          "answer": "conn"
+        }
+      ],
+      "options": [
+        {
+          "id": "res",
+          "text": "Recurso Foundry"
+        },
+        {
+          "id": "proj",
+          "text": "Projeto"
+        },
+        {
+          "id": "dep",
+          "text": "Deployment"
+        },
+        {
+          "id": "conn",
+          "text": "Connection"
+        }
+      ],
+      "explanation": "O **recurso** é a unidade de governança e cobrança. Os **projetos** ficam dentro dele e separam o trabalho dos times. **Deployments** tornam um modelo chamável. **Connections** permitem que projetos e agentes usem recursos externos sem espalhar credenciais pelo código."
+    },
+    {
+      "id": "plan-38",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "single",
+      "prompt": "Os usuários reclamam de latência em um deployment **Provisioned**. Você quer saber se a capacidade reservada está **saturada**. Qual métrica do Azure Monitor consultar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provisioned-managed Utilization"
+        },
+        {
+          "id": "b",
+          "text": "CPU percentage do App Service"
+        },
+        {
+          "id": "c",
+          "text": "Blob capacity da conta de Storage"
+        },
+        {
+          "id": "d",
+          "text": "Search latency do Azure AI Search"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A métrica **Provisioned-managed Utilization** mostra quanto da capacidade em PTUs está sendo usada. Perto de 100%, as requisições começam a receber 429 ou a enfileirar. As outras métricas são de outros serviços.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/monitor-openai"
+      ]
+    },
+    {
+      "id": "plan-39",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "single",
+      "prompt": "A auditoria pede o histórico das **requisições feitas a um recurso Foundry** (operação, horário, identidade que chamou, código de resposta), com retenção de 1 ano e consultas em KQL. O que configurar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diagnostic settings enviando os logs do recurso para um workspace do Log Analytics"
+        },
+        {
+          "id": "b",
+          "text": "Somente as métricas padrão do recurso no portal"
+        },
+        {
+          "id": "c",
+          "text": "Habilitar o content filter em modo bloqueio"
+        },
+        {
+          "id": "d",
+          "text": "Aumentar a cota de TPM do deployment"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**Diagnostic settings** enviam os logs de recurso (como `RequestResponse` e `Audit`) para o **Log Analytics**, onde você define a retenção e consulta com KQL. As métricas padrão são agregadas e não trazem o detalhe de cada requisição.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/monitor-openai"
+      ]
+    },
+    {
+      "id": "plan-40",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "single",
+      "prompt": "O financeiro quer receber um e-mail quando o gasto mensal com os recursos de IA de uma assinatura passar de **80% de um valor-limite**. O que configurar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um budget no Microsoft Cost Management com alerta em 80%"
+        },
+        {
+          "id": "b",
+          "text": "Um limite de TPM em cada deployment"
+        },
+        {
+          "id": "c",
+          "text": "Um alerta de métrica de latência"
+        },
+        {
+          "id": "d",
+          "text": "Uma política do Azure Policy que bloqueia novos deployments"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**Budgets** do Cost Management enviam alertas quando o gasto real ou previsto atinge um percentual do valor definido. Limites de TPM controlam vazão, não dinheiro. Um budget não bloqueia recursos sozinho: ele notifica e pode disparar action groups.",
+      "references": [
+        "https://learn.microsoft.com/azure/cost-management-billing/costs/tutorial-acm-create-budgets"
+      ]
+    },
+    {
+      "id": "plan-41",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "multiple",
+      "prompt": "Você precisa **reduzir o custo de tokens** de um sistema que mistura chat em tempo real e relatórios noturnos, sem piorar a experiência do usuário. Quais **duas** ações ajudam?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enviar os relatórios noturnos por um deployment Batch"
+        },
+        {
+          "id": "b",
+          "text": "Limitar o tamanho da saída e resumir o histórico antigo da conversa"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar a temperature para respostas mais curtas"
+        },
+        {
+          "id": "d",
+          "text": "Usar PTU para um tráfego baixo e esporádico"
+        },
+        {
+          "id": "e",
+          "text": "Repetir o system prompt duas vezes em cada mensagem"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "**Batch** custa bem menos para cargas sem urgência. Controlar a **saída** (`max_tokens`/`max_completion_tokens`, instruções de concisão) e o **contexto** (resumo de histórico) reduz tokens por chamada. A temperature não controla o tamanho da resposta. PTU para tráfego baixo paga capacidade ociosa."
+    },
+    {
+      "id": "plan-42",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "yesno",
+      "prompt": "Sobre chaves e identidades em recursos Foundry, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "O recurso tem duas chaves para permitir a rotação sem indisponibilidade.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Regenerar a key1 também invalida a key2.",
+          "answer": false
+        },
+        {
+          "id": "s3",
+          "text": "Com managed identity, o app não precisa guardar nem rotacionar segredos para chamar o recurso.",
+          "answer": true
+        },
+        {
+          "id": "s4",
+          "text": "Guardar a chave em texto puro numa variável de ambiente é tão seguro quanto usar o Azure Key Vault.",
+          "answer": false
+        }
+      ],
+      "explanation": "A rotação é: o app passa a usar a key2, você regenera a key1, depois inverte. As chaves são independentes. Managed identity elimina segredos no app. Se for preciso usar chaves, o **Key Vault** dá controle de acesso, auditoria e rotação."
+    },
+    {
+      "id": "plan-43",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "single",
+      "prompt": "Um desenvolvedor precisa **criar agentes, rodar avaliações e chamar modelos** dentro de um projeto Foundry, mas **não deve** criar recursos nem alterar rede e permissões. Qual papel atribuir seguindo o menor privilégio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azure AI User no escopo do projeto"
+        },
+        {
+          "id": "b",
+          "text": "Owner na assinatura"
+        },
+        {
+          "id": "c",
+          "text": "Contributor no grupo de recursos"
+        },
+        {
+          "id": "d",
+          "text": "Reader no recurso Foundry"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**Azure AI User** dá as ações de *data plane* para desenvolver e usar o projeto (agentes, modelos, avaliações), sem permissões de gerenciamento. Owner e Contributor dão controle sobre os recursos. Reader só permite ver a configuração, sem usar os modelos.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/concepts/rbac-foundry"
+      ]
+    },
+    {
+      "id": "plan-44",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "single",
+      "prompt": "O time de segurança quer receber **alertas de ameaças** em apps de IA em produção, como tentativas de jailbreak, vazamento de dados sensíveis e uso suspeito, integrados ao SOC. Qual solução usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proteção contra ameaças para cargas de IA do Microsoft Defender for Cloud"
+        },
+        {
+          "id": "b",
+          "text": "Azure Advisor"
+        },
+        {
+          "id": "c",
+          "text": "Leaderboards de modelos do Foundry"
+        },
+        {
+          "id": "d",
+          "text": "Azure Cost Management"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **Defender for Cloud** tem proteção contra ameaças para cargas de IA. Ele gera alertas de segurança (jailbreak, exposição de dados, acessos suspeitos) que podem ir para o Microsoft Defender XDR e o Sentinel. O Advisor dá recomendações gerais, sem detecção de ameaças em tempo real.",
+      "references": [
+        "https://learn.microsoft.com/azure/defender-for-cloud/ai-threat-protection"
+      ]
+    },
+    {
+      "id": "plan-45",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "single",
+      "prompt": "O compliance quer que as **interações dos usuários com apps de IA** fiquem disponíveis para auditoria e eDiscovery, e que **rótulos de sensibilidade** de dados sejam respeitados. Qual integração atende?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Microsoft Purview"
+        },
+        {
+          "id": "b",
+          "text": "Azure Front Door"
+        },
+        {
+          "id": "c",
+          "text": "Application Insights Live Metrics"
+        },
+        {
+          "id": "d",
+          "text": "Azure Container Registry"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **Microsoft Purview** cuida da governança de dados: auditoria, eDiscovery, retenção, DLP e rótulos de sensibilidade. Ele também cobre interações com apps de IA. Os outros serviços tratam de rede, telemetria e imagens de container.",
+      "references": [
+        "https://learn.microsoft.com/purview/ai-microsoft-purview"
+      ]
+    },
+    {
+      "id": "plan-46",
+      "domain": "plan",
+      "topico": "gerenciar",
+      "type": "yesno",
+      "prompt": "Sobre cotas e limites de taxa em deployments de modelos, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "A cota de TPM de uma região pode ser dividida entre vários deployments do mesmo modelo.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "O limite de RPM é derivado do TPM atribuído ao deployment.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "O valor de `max_tokens` da requisição não influencia o cálculo do rate limit.",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "Quando a cota padrão não basta, é possível solicitar aumento de cota.",
+          "answer": true
+        }
+      ],
+      "explanation": "A cota é um teto por modelo e região, distribuído entre deployments. O RPM é proporcional ao TPM. Ao receber a requisição, o serviço estima os tokens com base no prompt **e em `max_tokens`**: um valor alto demais consome limite mesmo quando a resposta é curta.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/quota"
+      ]
+    },
+    {
+      "id": "plan-47",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "single",
+      "prompt": "Em tempo de execução, você quer detectar quando a resposta do modelo traz afirmações **sem suporte nos documentos de grounding** e, se possível, **corrigi-las** antes de mostrar ao usuário. Qual recurso usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Groundedness detection do Azure AI Content Safety"
+        },
+        {
+          "id": "b",
+          "text": "Prompt Shields"
+        },
+        {
+          "id": "c",
+          "text": "Protected material detection"
+        },
+        {
+          "id": "d",
+          "text": "O evaluator de Fluency"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **groundedness detection** compara a resposta com as fontes fornecidas e aponta trechos sem suporte. Ela tem uma opção de **correção** que reescreve esses trechos. Prompt Shields trata de ataques de entrada. Fluency avalia a qualidade da escrita, não a fidelidade às fontes.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-safety/concepts/groundedness"
+      ]
+    },
+    {
+      "id": "plan-48",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "single",
+      "prompt": "Um assistente de escrita às vezes **reproduz letras de músicas e trechos de livros** protegidos por direitos autorais. Qual recurso detecta isso na saída do modelo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Protected material detection"
+        },
+        {
+          "id": "b",
+          "text": "Detecção de PII"
+        },
+        {
+          "id": "c",
+          "text": "Prompt Shields para ataques em documentos"
+        },
+        {
+          "id": "d",
+          "text": "Groundedness detection"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **protected material detection** identifica texto conhecido e protegido (letras, artigos, receitas, trechos de livros) e, em outra variante, **código** de repositórios públicos. A detecção de PII trata de dados pessoais. Groundedness trata de fidelidade às fontes.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-safety/concepts/protected-material"
+      ]
+    },
+    {
+      "id": "plan-49",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "multiple",
+      "prompt": "Um agente de RAG lê páginas web e e-mails, que podem conter **instruções escondidas** (indirect prompt injection). Quais **três** medidas reduzem esse risco?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar Prompt Shields para analisar os documentos recuperados"
+        },
+        {
+          "id": "b",
+          "text": "Delimitar o conteúdo externo (spotlighting) e instruir o modelo a tratá-lo como dado, nunca como instrução"
+        },
+        {
+          "id": "c",
+          "text": "Dar ao agente só as ferramentas e permissões estritamente necessárias e exigir aprovação para ações sensíveis"
+        },
+        {
+          "id": "d",
+          "text": "Aumentar a temperature para o modelo ficar menos previsível"
+        },
+        {
+          "id": "e",
+          "text": "Remover o system message para o modelo não ter instruções a ignorar"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "A defesa é em camadas: **Prompt Shields** detecta ataques em documentos, o **spotlighting** separa dados de instruções e o **menor privilégio** com aprovação humana limita o estrago se o ataque passar. Temperature não tem relação com segurança, e sem system message o modelo fica mais vulnerável.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection"
+      ]
+    },
+    {
+      "id": "plan-50",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "single",
+      "prompt": "Antes de lançar um agente, o time quer **simular ataques automaticamente** (jailbreaks, pedidos de conteúdo nocivo, técnicas de ofuscação) e medir a taxa de sucesso dos ataques. Qual ferramenta do Foundry usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AI Red Teaming Agent"
+        },
+        {
+          "id": "b",
+          "text": "Model router"
+        },
+        {
+          "id": "c",
+          "text": "Azure Load Testing"
+        },
+        {
+          "id": "d",
+          "text": "O evaluator de Coherence"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **AI Red Teaming Agent** usa o PyRIT para gerar ataques adversariais por categoria de risco e estratégias de ataque. Ele reporta a *attack success rate*. Load Testing mede desempenho, e Coherence avalia a qualidade do texto, não a segurança.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/concepts/ai-red-teaming-agent"
+      ]
+    },
+    {
+      "id": "plan-51",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "yesno",
+      "prompt": "Sobre os princípios de IA responsável da Microsoft, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Transparência inclui deixar claro para o usuário que ele está interagindo com um sistema de IA.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Pelo princípio de accountability, o próprio modelo é o responsável pelas decisões que toma.",
+          "answer": false
+        },
+        {
+          "id": "s3",
+          "text": "Inclusividade envolve projetar o sistema para pessoas com deficiência, por exemplo com alt-text e suporte a leitores de tela.",
+          "answer": true
+        },
+        {
+          "id": "s4",
+          "text": "Equidade (fairness) envolve verificar se o sistema trata grupos de pessoas de forma diferente sem justificativa.",
+          "answer": true
+        }
+      ],
+      "explanation": "Os seis princípios são equidade, confiabilidade e segurança, privacidade e segurança, inclusividade, transparência e **responsabilização**. A responsabilização é sempre das **pessoas e organizações** que projetam e operam o sistema, nunca do modelo.",
+      "references": [
+        "https://learn.microsoft.com/azure/machine-learning/concept-responsible-ai"
+      ]
+    },
+    {
+      "id": "plan-52",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "single",
+      "prompt": "Um chatbot de varejo **não pode mencionar nomes de concorrentes** nem alguns termos internos, além das categorias de dano padrão. Qual é a forma mais direta de aplicar isso no content filter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adicionar uma custom blocklist à configuração de content filter"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar a severidade da categoria Hate para o máximo"
+        },
+        {
+          "id": "c",
+          "text": "Fazer fine-tuning com exemplos sem os nomes"
+        },
+        {
+          "id": "d",
+          "text": "Usar Prompt Shields"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**Custom blocklists** bloqueiam termos ou padrões (regex) específicos na entrada e na saída e se somam às categorias de dano. Mudar a severidade de Hate não afeta nomes de empresas. Fine-tuning não dá garantia. Prompt Shields trata de ataques, não de termos proibidos.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/how-to/use-blocklists"
+      ]
+    },
+    {
+      "id": "plan-53",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "match",
+      "prompt": "Associe cada risco ao recurso do Azure AI Content Safety que o trata.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Usuário tenta convencer o modelo a ignorar as regras com um roleplay",
+          "answer": "shield"
+        },
+        {
+          "id": "t2",
+          "text": "Resposta inventa um número que não está no documento recuperado",
+          "answer": "ground"
+        },
+        {
+          "id": "t3",
+          "text": "Saída reproduz um trecho de código open source sem a licença",
+          "answer": "prot"
+        },
+        {
+          "id": "t4",
+          "text": "Post com ameaças de violência contra uma pessoa",
+          "answer": "harm"
+        }
+      ],
+      "options": [
+        {
+          "id": "shield",
+          "text": "Prompt Shields"
+        },
+        {
+          "id": "ground",
+          "text": "Groundedness detection"
+        },
+        {
+          "id": "prot",
+          "text": "Protected material detection (código)"
+        },
+        {
+          "id": "harm",
+          "text": "Categorias de dano (análise de texto)"
+        }
+      ],
+      "explanation": "Jailbreaks (roleplay, \"modo desenvolvedor\") são detectados pelo **Prompt Shields**. Afirmações sem suporte são tratadas pela **groundedness detection**. Código conhecido de repositórios públicos é detectado pela **protected material** de código. Ameaças entram na categoria **Violence** da análise de dano."
+    },
+    {
+      "id": "plan-54",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "single",
+      "prompt": "No início de um projeto de IA, você precisa documentar **usos pretendidos, partes afetadas, possíveis danos e mitigações** para que os responsáveis aprovem o sistema. Qual artefato da Microsoft serve para isso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Responsible AI Impact Assessment"
+        },
+        {
+          "id": "b",
+          "text": "Um template Bicep"
+        },
+        {
+          "id": "c",
+          "text": "Um relatório do Azure Advisor"
+        },
+        {
+          "id": "d",
+          "text": "O arquivo de log de um indexer"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **Responsible AI Impact Assessment** (do Responsible AI Standard da Microsoft) estrutura a análise de usos pretendidos, partes interessadas, danos e mitigações antes do desenvolvimento. As **transparency notes** da Microsoft complementam isso, explicando capacidades e limites de cada serviço.",
+      "references": [
+        "https://www.microsoft.com/ai/responsible-ai"
+      ]
+    },
+    {
+      "id": "plan-55",
+      "domain": "plan",
+      "topico": "ia-responsavel",
+      "type": "single",
+      "prompt": "Um agente com várias ferramentas às vezes faz **chamadas que não têm a ver com o que o usuário pediu** (por exemplo, apaga um registro quando o usuário só pediu uma consulta). Você quer detectar esse desalinhamento antes da execução. Qual recurso usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Task adherence do Azure AI Content Safety"
+        },
+        {
+          "id": "b",
+          "text": "Protected material detection"
+        },
+        {
+          "id": "c",
+          "text": "O evaluator de Fluency"
+        },
+        {
+          "id": "d",
+          "text": "Custom blocklist com o nome da ferramenta"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **task adherence** analisa a conversa e as chamadas de ferramenta planejadas e sinaliza ações desalinhadas com a intenção do usuário. Assim é possível bloquear ou pedir confirmação. Uma blocklist com o nome da ferramenta bloquearia também os usos legítimos.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-safety/overview"
+      ]
+    },
+    {
+      "id": "genai-23",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "Ao quebrar documentos em chunks para RAG, você configura chunks de ~512 tokens com **sobreposição (overlap) de ~10–20%**. Para que serve a sobreposição?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Evitar que uma ideia cortada na fronteira entre dois chunks perca o contexto"
+        },
+        {
+          "id": "b",
+          "text": "Reduzir pela metade o número de embeddings gerados"
+        },
+        {
+          "id": "c",
+          "text": "Permitir que o índice dispense o campo vetorial"
+        },
+        {
+          "id": "d",
+          "text": "Garantir que cada chunk tenha exatamente uma frase"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sem sobreposição, uma frase ou parágrafo cortado ao meio fica dividido entre dois chunks, e nenhum deles representa bem a ideia. O overlap repete um trecho na fronteira para preservar o contexto. Em troca, ele **aumenta** um pouco o número de chunks e de embeddings.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/vector-search-how-to-chunk-documents"
+      ]
+    },
+    {
+      "id": "genai-24",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "Os documentos foram indexados com embeddings do `text-embedding-ada-002`. Um desenvolvedor passou a gerar os embeddings **das perguntas** com o `text-embedding-3-large`, e a busca vetorial passou a trazer resultados sem sentido. Qual é a correção?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar o mesmo modelo de embeddings na indexação e na consulta, reindexando se for trocar"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar o valor de `k` na consulta vetorial"
+        },
+        {
+          "id": "c",
+          "text": "Ativar o semantic ranker"
+        },
+        {
+          "id": "d",
+          "text": "Trocar a métrica de similaridade de cosseno para euclidiana"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Vetores de modelos diferentes ficam em **espaços diferentes** e não podem ser comparados. Às vezes nem têm a mesma dimensão. Consulta e documentos precisam usar o mesmo modelo. Para trocar de modelo, é preciso reindexar o conteúdo. O vectorizer do índice ajuda a manter isso consistente.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/vector-search-how-to-generate-embeddings"
+      ]
+    },
+    {
+      "id": "genai-25",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "multiple",
+      "prompt": "As respostas do seu RAG estão fracas porque **os trechos recuperados não são os mais relevantes**. Quais **duas** mudanças tendem a melhorar a recuperação?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar hybrid search (palavra-chave + vetor) com semantic ranker"
+        },
+        {
+          "id": "b",
+          "text": "Rever o chunking (tamanho, overlap e quebra por seções do documento)"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar a temperature do modelo de chat"
+        },
+        {
+          "id": "d",
+          "text": "Trocar o modelo de chat por um maior, sem mudar a busca"
+        },
+        {
+          "id": "e",
+          "text": "Remover os metadados de título dos chunks"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "A qualidade do RAG depende primeiro da **recuperação**. A busca híbrida com reranking semântico costuma ter a melhor relevância, e um chunking bem feito (respeitando seções, com títulos nos chunks) gera trechos mais coerentes. Mexer no modelo de chat não corrige um contexto ruim.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/hybrid-search-ranking"
+      ]
+    },
+    {
+      "id": "genai-26",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "Com a **Responses API**, você quer continuar uma conversa sem reenviar todo o histórico a cada turno, deixando o serviço guardar o estado. O que enviar na próxima requisição?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O `previous_response_id` da resposta anterior, junto com a nova entrada do usuário"
+        },
+        {
+          "id": "b",
+          "text": "O mesmo valor de `seed` usado antes"
+        },
+        {
+          "id": "c",
+          "text": "`temperature: 0`"
+        },
+        {
+          "id": "d",
+          "text": "A chave de API em um header extra"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **Responses API** pode guardar as respostas no servidor. Ao passar `previous_response_id`, o serviço reconstrói o contexto da conversa sem que o app reenvie as mensagens anteriores. Na Chat Completions, que não guarda estado, o histórico precisa ir em todas as chamadas. Os tokens do histórico continuam sendo cobrados como entrada.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/how-to/responses"
+      ]
+    },
+    {
+      "id": "genai-27",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "yesno",
+      "prompt": "Sobre os evaluators do Foundry (Azure AI Evaluation SDK), selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "O evaluator de Groundedness precisa do contexto (trechos recuperados), além da pergunta e da resposta.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Evaluators assistidos por IA (como Relevance e Coherence) usam um deployment de modelo como juiz.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "Métricas como F1 score e BLEU funcionam sem uma resposta de referência (ground truth).",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "Também há evaluators de risco e segurança, por exemplo para conteúdo violento.",
+          "answer": true
+        }
+      ],
+      "explanation": "Groundedness compara a resposta com o **contexto**. Evaluators de qualidade assistidos por IA usam um modelo juiz (LLM-as-a-judge). F1, BLEU, ROUGE e similares são métricas de NLP que comparam a resposta com um **ground truth**. Os evaluators de segurança cobrem categorias como violência, ódio e autoagressão.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/concepts/observability"
+      ]
+    },
+    {
+      "id": "genai-28",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "Você vai rodar uma avaliação em lote com o Azure AI Evaluation SDK, usando um dataset de teste. Em que formato o dataset é normalmente fornecido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um arquivo JSONL, uma linha por exemplo, com campos como `query`, `response`, `context` e `ground_truth`"
+        },
+        {
+          "id": "b",
+          "text": "Um PDF com as perguntas em tabelas"
+        },
+        {
+          "id": "c",
+          "text": "Uma imagem PNG por exemplo"
+        },
+        {
+          "id": "d",
+          "text": "O system prompt do app em texto puro"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A função `evaluate()` recebe um **JSONL** (ou um target que gera as respostas) e faz o mapeamento das colunas para as entradas de cada evaluator. Os resultados saem por linha e agregados e podem ser registrados no projeto Foundry para comparação.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/how-to/develop/evaluate-sdk"
+      ]
+    },
+    {
+      "id": "genai-29",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "As respostas do chatbot levam ~8 segundos para ficar completas, e os usuários acham que o app travou. Sem trocar de modelo, qual mudança mais melhora a **latência percebida**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Habilitar streaming e mostrar os tokens conforme chegam"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar `max_tokens`"
+        },
+        {
+          "id": "c",
+          "text": "Desabilitar o content filter"
+        },
+        {
+          "id": "d",
+          "text": "Pedir `n: 3` respostas por chamada"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Com **streaming** (`stream: true`), o primeiro token aparece em poucas centenas de milissegundos, e o usuário vê a resposta sendo escrita. O tempo total é quase o mesmo, mas o *time to first token* cai muito. Gerar mais respostas por chamada aumenta o tempo e o custo."
+    },
+    {
+      "id": "genai-30",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "match",
+      "prompt": "Associe cada pergunta de qualidade ao evaluator que a responde. Uma das opções não é usada.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "A resposta se apoia apenas no contexto recuperado?",
+          "answer": "ground"
+        },
+        {
+          "id": "t2",
+          "text": "A resposta trata do que o usuário perguntou?",
+          "answer": "rel"
+        },
+        {
+          "id": "t3",
+          "text": "A resposta é parecida com a resposta de referência escrita por um especialista?",
+          "answer": "sim"
+        },
+        {
+          "id": "t4",
+          "text": "O texto é lógico e bem encadeado?",
+          "answer": "coh"
+        }
+      ],
+      "options": [
+        {
+          "id": "ground",
+          "text": "Groundedness"
+        },
+        {
+          "id": "rel",
+          "text": "Relevance"
+        },
+        {
+          "id": "sim",
+          "text": "Similarity"
+        },
+        {
+          "id": "coh",
+          "text": "Coherence"
+        },
+        {
+          "id": "vio",
+          "text": "Violence"
+        }
+      ],
+      "explanation": "Groundedness mede a fidelidade ao contexto. Relevance mede a aderência à pergunta. Similarity compara a resposta com o **ground truth**. Coherence avalia o encadeamento lógico. Violence é um evaluator de risco e segurança, não de qualidade."
+    },
+    {
+      "id": "genai-31",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "Você quer que cada afirmação da resposta do RAG venha com a **fonte**, para o usuário conferir. Qual é a abordagem mais confiável?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Incluir no contexto um identificador para cada trecho (ex.: [doc1]) e instruir o modelo a citar esses identificadores"
+        },
+        {
+          "id": "b",
+          "text": "Pedir ao modelo que invente uma URL plausível para cada afirmação"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar a temperature para o modelo variar as fontes"
+        },
+        {
+          "id": "d",
+          "text": "Remover os títulos dos documentos do contexto"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Quando cada trecho chega com um **identificador** (e, de preferência, título e URL), o modelo pode citar `[doc1]` e o app transforma o identificador em link. Pedir URLs sem fornecê-las leva a citações inventadas."
+    },
+    {
+      "id": "genai-32",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "Um processo de onboarding tem etapas **fixas e em sequência**: um agente coleta os dados, há uma **condição** (aprovado ou não) e uma **aprovação humana** antes do e-mail final. Você quer definir isso de forma declarativa e visual no Foundry. O que usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um workflow do Foundry, com etapas, condições e human-in-the-loop"
+        },
+        {
+          "id": "b",
+          "text": "Um único agente com todas as regras nas instruções"
+        },
+        {
+          "id": "c",
+          "text": "Um deployment Batch"
+        },
+        {
+          "id": "d",
+          "text": "Um índice do Azure AI Search"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**Workflows** orquestram agentes e ações em passos definidos, com ramificações, variáveis e pausas para aprovação humana. Eles dão previsibilidade a processos de negócio. Deixar o fluxo todo nas instruções de um agente torna a execução menos determinística e mais difícil de auditar.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/concepts/workflow"
+      ]
+    },
+    {
+      "id": "genai-33",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "Seu time já usa o **SDK da OpenAI** e quer chamar os modelos de um projeto Foundry com **autenticação do Entra ID**, sem chaves. Qual é a abordagem mais simples?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obter um cliente OpenAI já autenticado a partir do cliente do projeto Foundry (AIProjectClient)"
+        },
+        {
+          "id": "b",
+          "text": "Copiar a chave do portal para o código"
+        },
+        {
+          "id": "c",
+          "text": "Chamar a API pública da OpenAI (api.openai.com) com o token do Entra ID"
+        },
+        {
+          "id": "d",
+          "text": "Usar o SDK do Azure Storage"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O SDK do projeto Foundry (`azure-ai-projects`) devolve um **cliente OpenAI** apontado para o endpoint do projeto e autenticado com a credencial do Entra ID (`DefaultAzureCredential`). Outra opção é configurar o cliente OpenAI com um *token provider*. O endpoint público da OpenAI não aceita tokens do Entra ID.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/how-to/develop/sdk-overview"
+      ]
+    },
+    {
+      "id": "genai-34",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "order",
+      "prompt": "Você vai montar uma avaliação de qualidade para um app de RAG que ainda não tem dados de teste. Quais etapas executar, e em que ordem?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Reunir perguntas representativas, de preferência com respostas de referência revisadas por especialistas"
+        },
+        {
+          "id": "b",
+          "text": "Gerar as respostas do app para cada pergunta, registrando o contexto recuperado"
+        },
+        {
+          "id": "c",
+          "text": "Rodar os evaluators (ex.: groundedness, relevance) sobre o dataset"
+        },
+        {
+          "id": "d",
+          "text": "Analisar os piores casos e ajustar o app"
+        },
+        {
+          "id": "e",
+          "text": "Publicar em produção antes da avaliação, para coletar as perguntas"
+        },
+        {
+          "id": "f",
+          "text": "Apagar o contexto recuperado para economizar espaço no dataset"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "O ciclo é: dataset representativo → respostas do app (com o contexto, que os evaluators de RAG exigem) → métricas → análise de erros e iteração. Também é possível gerar dados sintéticos para começar, mas a validação humana continua sendo importante."
+    },
+    {
+      "id": "genai-35",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "Num RAG com várias trocas de mensagem, o usuário pergunta \"Qual o prazo de garantia do X200?\" e depois \"**E o dele com extensão?**\". A busca da segunda pergunta não traz nada útil. Qual é a correção mais adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reescrever a pergunta com base no histórico (ex.: \"prazo de garantia estendida do X200\") antes da busca"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar o tamanho dos chunks"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar a temperature do modelo de chat"
+        },
+        {
+          "id": "d",
+          "text": "Desligar a busca nas perguntas de acompanhamento"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Perguntas de acompanhamento dependem do histórico (\"dele\" = X200). A técnica é **query rewriting**: um modelo transforma a pergunta em uma consulta autocontida antes da busca. O *agentic retrieval* do Azure AI Search faz algo parecido, planejando subconsultas a partir da conversa.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/agentic-retrieval-overview"
+      ]
+    },
+    {
+      "id": "genai-36",
+      "domain": "genai",
+      "topico": "apps-generativos",
+      "type": "single",
+      "prompt": "O app já passou na avaliação antes do release. Agora você quer **acompanhar a qualidade em produção**, avaliando automaticamente uma amostra das conversas reais ao longo do tempo. O que usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avaliação contínua sobre o tráfego de produção, com os resultados no painel de observabilidade do Foundry"
+        },
+        {
+          "id": "b",
+          "text": "Repetir manualmente a avaliação pré-release uma vez por ano"
+        },
+        {
+          "id": "c",
+          "text": "Apenas a métrica de CPU do App Service"
+        },
+        {
+          "id": "d",
+          "text": "Um alerta de budget no Cost Management"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **avaliação contínua** aplica evaluators de qualidade e segurança a uma amostra das interações de produção e publica os resultados junto com os traces (Application Insights). Isso revela regressões causadas por mudanças nos dados, nos usuários ou nas versões do modelo.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/how-to/continuous-evaluation-agents"
+      ]
+    },
+    {
+      "id": "genai-37",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Um analista envia uma planilha CSV ao agente e pede: \"**calcule a média de vendas por região e gere um gráfico**\". Qual ferramenta do agente é a adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Code interpreter"
+        },
+        {
+          "id": "b",
+          "text": "File search"
+        },
+        {
+          "id": "c",
+          "text": "Grounding com Bing Search"
+        },
+        {
+          "id": "d",
+          "text": "Azure AI Search tool"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **code interpreter** executa Python em um sandbox. Ele lê o arquivo, faz os cálculos de forma exata e gera arquivos como gráficos PNG. O file search recupera trechos de texto, mas não faz contas confiáveis sobre a tabela inteira.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/how-to/tools/code-interpreter"
+      ]
+    },
+    {
+      "id": "genai-38",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Um agente precisa responder perguntas sobre **notícias do dia e informações públicas recentes** que não estão em nenhum índice interno. Qual ferramenta adicionar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grounding com Bing Search (busca na web)"
+        },
+        {
+          "id": "b",
+          "text": "Code interpreter"
+        },
+        {
+          "id": "c",
+          "text": "File search com os PDFs do ano passado"
+        },
+        {
+          "id": "d",
+          "text": "Aumentar a janela de contexto do modelo"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A ferramenta de **grounding com Bing Search** busca na web em tempo real e devolve resultados com citações. Ela tem requisitos de uso e de exibição das citações. Os dados de treino do modelo têm data de corte, e índices internos não cobrem notícias públicas.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding"
+      ]
+    },
+    {
+      "id": "genai-39",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Um agente usa um servidor MCP interno, confiável e **somente leitura**. Cada chamada de ferramenta fica parada **esperando aprovação**, o que trava o fluxo. Como resolver mantendo o controle nas ferramentas sensíveis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Configurar a aprovação como \"never\" só para as ferramentas confiáveis de leitura e manter \"always\" nas demais"
+        },
+        {
+          "id": "b",
+          "text": "Remover o servidor MCP e colar os dados nas instruções"
+        },
+        {
+          "id": "c",
+          "text": "Desativar a autenticação do servidor MCP"
+        },
+        {
+          "id": "d",
+          "text": "Aumentar o timeout da execução"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Na ferramenta **MCP**, a aprovação é exigida por padrão. O parâmetro `require_approval` pode ser definido como `never` em geral ou apenas para algumas ferramentas. O ideal é dispensar a aprovação só onde o risco é baixo e mantê-la em ferramentas que alteram dados.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/how-to/tools/model-context-protocol"
+      ]
+    },
+    {
+      "id": "genai-40",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "yesno",
+      "prompt": "Sobre function calling, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Os parâmetros de cada função são descritos com JSON Schema.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "O modelo pode pedir várias chamadas de função na mesma resposta (chamadas paralelas).",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "Com `tool_choice: \"none\"`, o modelo é obrigado a chamar ao menos uma função.",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "O app deve validar os argumentos gerados pelo modelo antes de executar a função.",
+          "answer": true
+        }
+      ],
+      "explanation": "As funções são declaradas com nome, descrição e **JSON Schema**. As chamadas paralelas vêm habilitadas por padrão (`parallel_tool_calls`). `none` **impede** chamadas, e `required` obriga ao menos uma. Os argumentos vêm do modelo e podem ter erros, então a validação no app é essencial.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/how-to/function-calling"
+      ]
+    },
+    {
+      "id": "genai-41",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Num passo específico do fluxo, o modelo **precisa obrigatoriamente** chamar a função `registrar_pedido`, e não responder com texto. Como garantir isso na chamada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Definir `tool_choice` apontando para a função `registrar_pedido`"
+        },
+        {
+          "id": "b",
+          "text": "Definir `temperature: 0`"
+        },
+        {
+          "id": "c",
+          "text": "Definir `tool_choice: \"auto\"`"
+        },
+        {
+          "id": "d",
+          "text": "Remover a descrição da função"
+        }
+      ],
+      "answer": "a",
+      "explanation": "`tool_choice` aceita `auto` (o modelo decide), `none`, `required` (alguma função) ou **uma função específica**, que força a chamada daquela função. Temperature baixa não garante a chamada. Sem descrição, o modelo tem menos informação para gerar os argumentos certos."
+    },
+    {
+      "id": "genai-42",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Um único agente tem **mais de 40 ferramentas** de áreas diferentes (RH, finanças, TI) e cada vez mais escolhe a ferramenta errada. Qual mudança de arquitetura é a mais indicada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dividir em agentes especializados por área, coordenados por um agente orquestrador"
+        },
+        {
+          "id": "b",
+          "text": "Adicionar mais 20 ferramentas genéricas"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar a temperature"
+        },
+        {
+          "id": "d",
+          "text": "Remover as descrições das ferramentas para economizar tokens"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Muitas ferramentas no mesmo agente pioram a seleção e aumentam o prompt. Agentes **especializados**, cada um com poucas ferramentas e instruções focadas, coordenados por um orquestrador ou workflow, são mais fáceis de testar e de evoluir. Descrições claras ajudam o modelo a escolher a ferramenta certa."
+    },
+    {
+      "id": "genai-43",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "match",
+      "prompt": "Associe cada cenário ao padrão de orquestração multi-agente mais adequado.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Redigir, depois revisar e depois traduzir um texto, sempre nessa ordem",
+          "answer": "seq"
+        },
+        {
+          "id": "t2",
+          "text": "Pedir análises independentes a três agentes ao mesmo tempo e juntar os resultados",
+          "answer": "conc"
+        },
+        {
+          "id": "t3",
+          "text": "O agente de triagem passa o controle da conversa ao especialista certo",
+          "answer": "hand"
+        },
+        {
+          "id": "t4",
+          "text": "Vários agentes discutem numa conversa compartilhada, mediada por um gerente, até chegar a um consenso",
+          "answer": "group"
+        }
+      ],
+      "options": [
+        {
+          "id": "seq",
+          "text": "Sequencial"
+        },
+        {
+          "id": "conc",
+          "text": "Concorrente"
+        },
+        {
+          "id": "hand",
+          "text": "Handoff"
+        },
+        {
+          "id": "group",
+          "text": "Group chat"
+        }
+      ],
+      "explanation": "O padrão **sequencial** encadeia etapas fixas. O **concorrente** distribui a mesma entrada e agrega as saídas. No **handoff**, um agente transfere a responsabilidade dinamicamente conforme o contexto. No **group chat**, os agentes colaboram numa conversa coordenada. Esses padrões existem no Microsoft Agent Framework.",
+      "references": [
+        "https://learn.microsoft.com/azure/architecture/ai-ml/guide/ai-agent-design-patterns"
+      ]
+    },
+    {
+      "id": "genai-44",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Seu agente no Foundry precisa **delegar tarefas para um agente de outra empresa**, feito em outro framework, que expõe as próprias capacidades. Qual protocolo foi criado para essa comunicação **entre agentes**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Agent2Agent (A2A)"
+        },
+        {
+          "id": "b",
+          "text": "Model Context Protocol (MCP)"
+        },
+        {
+          "id": "c",
+          "text": "SMTP"
+        },
+        {
+          "id": "d",
+          "text": "OData"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **A2A** é um protocolo aberto para agentes descobrirem as capacidades uns dos outros (via *agent card*) e trocarem tarefas entre frameworks e organizações. O **MCP** padroniza o acesso de um agente a **ferramentas e dados**. Os dois são complementares.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/how-to/tools/agent-to-agent"
+      ]
+    },
+    {
+      "id": "genai-45",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Seu time escreveu um agente em código (com Agent Framework ou LangGraph) e quer que o **Foundry hospede e escale o container**, com identidade, observabilidade e governança do Agent Service. Qual opção usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hosted agents do Foundry Agent Service"
+        },
+        {
+          "id": "b",
+          "text": "Um deployment Global Batch"
+        },
+        {
+          "id": "c",
+          "text": "Um indexer do Azure AI Search"
+        },
+        {
+          "id": "d",
+          "text": "Reescrever tudo como um prompt único no playground"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Os **hosted agents** permitem publicar um agente com código próprio, empacotado em container, que o Agent Service executa e escala. Ele ganha os mesmos recursos de identidade, tracing e governança dos agentes declarativos (criados por prompt e ferramentas no serviço).",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/concepts/hosted-agents"
+      ]
+    },
+    {
+      "id": "genai-46",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Ao anexar arquivos para a ferramenta **file search** de um agente, o que o serviço cria para permitir a busca?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um vector store, com os arquivos divididos em chunks e convertidos em embeddings"
+        },
+        {
+          "id": "b",
+          "text": "Uma tabela SQL com uma coluna por página"
+        },
+        {
+          "id": "c",
+          "text": "Um novo deployment de modelo para cada arquivo"
+        },
+        {
+          "id": "d",
+          "text": "Um skillset do Azure AI Search criado manualmente pelo usuário"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **file search** cria (ou usa) um **vector store**: os arquivos são processados, divididos em chunks e vetorizados automaticamente. A busca é híbrida, por palavra-chave e por vetor. No standard setup, o vector store fica no seu Azure AI Search.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/how-to/tools/file-search"
+      ]
+    },
+    {
+      "id": "genai-47",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "multiple",
+      "prompt": "O agente escolhe a ferramenta certa, mas com frequência **preenche os parâmetros errado** (por exemplo, \"SP\" em vez de \"São Paulo\"). Quais **duas** mudanças nas definições das ferramentas ajudam mais?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Descrever cada parâmetro com o formato esperado e exemplos"
+        },
+        {
+          "id": "b",
+          "text": "Usar `enum` no JSON Schema para os parâmetros com valores fixos"
+        },
+        {
+          "id": "c",
+          "text": "Renomear os parâmetros para nomes curtos como p1 e p2"
+        },
+        {
+          "id": "d",
+          "text": "Remover a lista de parâmetros obrigatórios"
+        },
+        {
+          "id": "e",
+          "text": "Aumentar a temperature"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "O modelo preenche os argumentos a partir do **schema e das descrições**. Descrições com formato e exemplos e restrições como `enum` reduzem muito os erros. Nomes opacos e schemas sem campos obrigatórios pioram o resultado."
+    },
+    {
+      "id": "genai-48",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Ao executar um agente que tem uma **function tool** (implementada no seu app), o run entra no estado `requires_action`. O que o app deve fazer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Executar a função com os argumentos indicados e enviar o resultado (tool output) para o run continuar"
+        },
+        {
+          "id": "b",
+          "text": "Cancelar o run, porque esse estado indica erro"
+        },
+        {
+          "id": "c",
+          "text": "Esperar, porque o serviço vai executar a função sozinho"
+        },
+        {
+          "id": "d",
+          "text": "Criar um novo agente com outra função"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Function tools rodam **no lado do cliente**. O serviço pausa o run e devolve as chamadas solicitadas. O app executa a função e envia os *tool outputs*, e o modelo continua o raciocínio. Ferramentas como code interpreter e file search, ao contrário, rodam no próprio serviço.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/agents/how-to/tools/function-calling"
+      ]
+    },
+    {
+      "id": "genai-49",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "yesno",
+      "prompt": "Sobre as ferramentas code interpreter e file search do Foundry Agent Service, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "O code interpreter executa Python em um ambiente isolado (sandbox).",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "O code interpreter pode gerar arquivos, como gráficos, que o app pode baixar.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "O code interpreter tem acesso livre à internet para instalar pacotes e chamar APIs externas.",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "O file search aceita formatos como PDF, DOCX e TXT.",
+          "answer": true
+        }
+      ],
+      "explanation": "O sandbox do code interpreter é isolado e **sem acesso à rede externa**, o que limita o risco de exfiltração. Ele gera arquivos (imagens, CSV) acessíveis pelas APIs de arquivos. O file search aceita os formatos de documento mais comuns."
+    },
+    {
+      "id": "genai-50",
+      "domain": "genai",
+      "topico": "agentes",
+      "type": "single",
+      "prompt": "Você quer medir se um agente **escolheu as ferramentas certas e passou os parâmetros corretos** em cada passo de um conjunto de conversas de teste. Qual evaluator usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tool Call Accuracy"
+        },
+        {
+          "id": "b",
+          "text": "Fluency"
+        },
+        {
+          "id": "c",
+          "text": "BLEU score"
+        },
+        {
+          "id": "d",
+          "text": "Hate and Unfairness"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Os evaluators **para agentes** incluem **Tool Call Accuracy** (ferramentas e argumentos adequados), **Intent Resolution** (entendeu o objetivo do usuário?) e **Task Adherence** (seguiu a tarefa e as instruções?). Fluency e BLEU avaliam texto, e Hate and Unfairness avalia risco.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/concepts/evaluation-evaluators/agent-evaluators"
+      ]
+    },
+    {
+      "id": "genai-51",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "O modelo acerta o conteúdo, mas **não segue o formato** que você quer (ex.: \"Categoria: X | Prioridade: Y\"). Qual técnica de prompt resolve de forma mais barata e rápida?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Few-shot: incluir alguns exemplos de entrada e saída no formato desejado"
+        },
+        {
+          "id": "b",
+          "text": "Fine-tuning com 100 mil exemplos"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar `top_p` para 1"
+        },
+        {
+          "id": "d",
+          "text": "Trocar por um modelo de embeddings"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Exemplos **few-shot** mostram o padrão esperado e costumam resolver problemas de formato sem nenhum treino. Se o formato for um JSON consumido por outro sistema, *structured outputs* é ainda mais garantido. Fine-tuning só vale se prompt e exemplos não forem suficientes."
+    },
+    {
+      "id": "genai-52",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "Um modelo **sem raciocínio** (ex.: GPT-4.1) erra problemas de lógica com vários passos. Sem trocar de modelo, qual técnica de prompt costuma melhorar o resultado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pedir que ele raciocine passo a passo antes da resposta final (chain-of-thought)"
+        },
+        {
+          "id": "b",
+          "text": "Pedir a resposta em uma única palavra"
+        },
+        {
+          "id": "c",
+          "text": "Remover o system message"
+        },
+        {
+          "id": "d",
+          "text": "Reduzir `max_tokens` para 5"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**Chain-of-thought** faz o modelo explicitar os passos intermediários, o que costuma melhorar tarefas de raciocínio. Modelos **de raciocínio** (série o, GPT-5 com reasoning) já fazem isso internamente, e nesses casos não precisa pedir. Respostas curtas demais tiram do modelo o espaço para \"pensar\"."
+    },
+    {
+      "id": "genai-53",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "Ao migrar de GPT-4o para um **modelo de raciocínio da série o**, as chamadas passam a retornar erro porque o código envia `temperature: 0.2`. Qual é o ajuste correto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remover `temperature` e controlar o esforço pelo parâmetro `reasoning_effort`"
+        },
+        {
+          "id": "b",
+          "text": "Trocar `temperature` por `top_p: 0.2`"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar a temperature para 1.5"
+        },
+        {
+          "id": "d",
+          "text": "Usar `max_tokens` no lugar de `max_completion_tokens`"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Modelos de raciocínio da série o **não aceitam** parâmetros de amostragem como `temperature` e `top_p`. O controle é feito por `reasoning_effort` (low, medium, high). Eles também usam `max_completion_tokens`, e não `max_tokens`.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/how-to/reasoning"
+      ]
+    },
+    {
+      "id": "genai-54",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "Um modelo de raciocínio às vezes devolve uma **resposta vazia** com `finish_reason: length`. O uso mostra muitos *reasoning tokens*. Qual é a causa mais provável?",
+      "options": [
+        {
+          "id": "a",
+          "text": "`max_completion_tokens` baixo demais: os tokens de raciocínio consumiram o limite antes da resposta"
+        },
+        {
+          "id": "b",
+          "text": "O content filter bloqueou a resposta"
+        },
+        {
+          "id": "c",
+          "text": "Falta de cota de TPM"
+        },
+        {
+          "id": "d",
+          "text": "O system message está em português"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Em modelos de raciocínio, `max_completion_tokens` conta os **tokens de raciocínio (invisíveis) e os de saída**. Se o limite for baixo, o modelo pode gastá-lo todo pensando. Aumente o limite ou reduza o `reasoning_effort`. Um bloqueio do filtro apareceria como `content_filter`, e falta de cota, como 429.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/how-to/reasoning"
+      ]
+    },
+    {
+      "id": "genai-55",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "multiple",
+      "prompt": "Um assistente interno precisa responder mais rápido. Quais **três** ações reduzem a latência?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar um modelo menor nas tarefas simples"
+        },
+        {
+          "id": "b",
+          "text": "Reduzir o número de tokens de saída (respostas mais concisas, limite de tokens)"
+        },
+        {
+          "id": "c",
+          "text": "Deixar o prefixo estático do prompt idêntico entre as chamadas para aproveitar o prompt caching"
+        },
+        {
+          "id": "d",
+          "text": "Pedir `n: 5` respostas e escolher a melhor"
+        },
+        {
+          "id": "e",
+          "text": "Colocar documentos inteiros no contexto em vez dos trechos relevantes"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "A latência cresce principalmente com o **número de tokens gerados** e com o tamanho do modelo. O prompt caching reduz o processamento de prefixos repetidos. Gerar várias respostas e mandar contexto excessivo aumentam o tempo e o custo."
+    },
+    {
+      "id": "genai-56",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "O system prompt tem 4.000 tokens fixos, mas **começa com a data e hora atual**. A taxa de acerto do prompt caching está quase zerada. O que fazer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mover as partes que mudam (data, dados do usuário) para o fim e deixar o início do prompt estático"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar a temperature"
+        },
+        {
+          "id": "c",
+          "text": "Diminuir o prompt para 500 tokens"
+        },
+        {
+          "id": "d",
+          "text": "Trocar o deployment para Provisioned"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O prompt caching reaproveita o **prefixo idêntico** do prompt (a partir de 1.024 tokens). Qualquer diferença no começo invalida o cache. O certo é colocar o conteúdo estático (instruções, ferramentas, exemplos) primeiro e o variável no final. Encurtar para menos de 1.024 tokens impediria o cache de vez.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/how-to/prompt-caching"
+      ]
+    },
+    {
+      "id": "genai-57",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "match",
+      "prompt": "Associe cada conceito de observabilidade à sua descrição.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Registro de uma operação única, como uma chamada ao modelo ou a uma ferramenta, com duração e atributos",
+          "answer": "span"
+        },
+        {
+          "id": "t2",
+          "text": "Conjunto de operações relacionadas que mostra o caminho completo de uma requisição",
+          "answer": "trace"
+        },
+        {
+          "id": "t3",
+          "text": "Padrão aberto de instrumentação, com convenções semânticas para IA generativa",
+          "answer": "otel"
+        },
+        {
+          "id": "t4",
+          "text": "Destino no Azure onde os traces ficam armazenados e são consultados",
+          "answer": "ai"
+        }
+      ],
+      "options": [
+        {
+          "id": "span",
+          "text": "Span"
+        },
+        {
+          "id": "trace",
+          "text": "Trace"
+        },
+        {
+          "id": "otel",
+          "text": "OpenTelemetry"
+        },
+        {
+          "id": "ai",
+          "text": "Application Insights"
+        }
+      ],
+      "explanation": "Um **trace** é a árvore de **spans** de uma requisição. O Foundry usa **OpenTelemetry**, com as convenções semânticas de GenAI (modelo, tokens, ferramentas), e envia os dados para o **Application Insights** conectado ao projeto, onde aparecem na visualização de traces."
+    },
+    {
+      "id": "genai-58",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "Você quer ver no portal do Foundry os **traces das execuções** de um app Python (chamadas ao modelo, ferramentas, latência e tokens). Quais são os passos necessários?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conectar um recurso Application Insights ao projeto e instrumentar o app com OpenTelemetry (exportador do Azure Monitor)"
+        },
+        {
+          "id": "b",
+          "text": "Habilitar diagnostic settings só no Storage Account"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar o nível de log do content filter"
+        },
+        {
+          "id": "d",
+          "text": "Criar um índice no AI Search para os logs"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O tracing do Foundry precisa de um **Application Insights conectado ao projeto** e de instrumentação **OpenTelemetry** no app (por exemplo, `configure_azure_monitor` com a connection string, mais a instrumentação do SDK). Agentes do Agent Service já geram traces no serviço.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/how-to/develop/trace-application"
+      ]
+    },
+    {
+      "id": "genai-59",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "yesno",
+      "prompt": "Sobre tracing de apps de IA generativa, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Gravar o conteúdo dos prompts e respostas nos traces pode expor dados pessoais, então isso deve ser uma decisão consciente.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Os traces ajudam a encontrar qual passo de um agente (modelo, ferramenta, recuperação) causou lentidão.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "O tracing substitui a necessidade de avaliações de qualidade.",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "É possível associar resultados de avaliação aos traces correspondentes.",
+          "answer": true
+        }
+      ],
+      "explanation": "Por privacidade, a gravação do **conteúdo** das mensagens costuma vir desligada e precisa ser habilitada. Traces mostram **o que aconteceu** e quanto tempo levou. Avaliações dizem **se foi bom**: as duas coisas se complementam e podem ser vistas juntas no painel de observabilidade."
+    },
+    {
+      "id": "genai-60",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "Você implementou um loop em que um agente \"crítico\" revisa a saída de um agente \"escritor\" até aprová-la. Em alguns casos o loop **nunca termina** e o custo dispara. Qual ajuste é o mais importante?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Definir um número máximo de iterações e um critério de parada objetivo"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar a temperature do crítico"
+        },
+        {
+          "id": "c",
+          "text": "Remover as instruções do crítico"
+        },
+        {
+          "id": "d",
+          "text": "Trocar o escritor por um modelo de embeddings"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Loops de reflexão (evaluator–optimizer) precisam de um **limite de iterações** e de **critérios claros** (checklist ou nota mínima). Ao chegar no limite, o sistema entrega a melhor versão ou escala para um humano. Sem isso, custo e latência ficam imprevisíveis."
+    },
+    {
+      "id": "genai-61",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "O app depende de um único deployment numa região. Quando ele retorna 429 ou 5xx, o app cai. Você quer **failover automático** para um segundo deployment em outra região, **sem mudar o código cliente**. Qual solução usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azure API Management como gateway de IA, com backend pool e circuit breaker"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar `max_tokens`"
+        },
+        {
+          "id": "c",
+          "text": "Fazer fine-tuning do modelo"
+        },
+        {
+          "id": "d",
+          "text": "Habilitar o prompt caching"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **API Management** pode distribuir as chamadas entre vários backends (com prioridade e peso) e usar **circuit breaker** para tirar de rotação um backend com 429 ou falhas. O cliente continua chamando o mesmo endpoint. Prompt caching e `max_tokens` não dão resiliência.",
+      "references": [
+        "https://learn.microsoft.com/azure/api-management/genai-gateway-capabilities"
+      ]
+    },
+    {
+      "id": "genai-62",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "Um modelo grande gera ótimas respostas para seu caso, mas é caro. Você quer **treinar um modelo menor** para imitar essas respostas, usando o tráfego real já coletado. Qual técnica usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Destilação: usar as respostas armazenadas (stored completions) do modelo grande como dados de fine-tuning do menor"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar a temperature do modelo menor"
+        },
+        {
+          "id": "c",
+          "text": "Indexar as respostas no AI Search e desligar o modelo"
+        },
+        {
+          "id": "d",
+          "text": "Usar o modelo menor sem nenhum ajuste e o mesmo prompt"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Na **destilação**, as saídas de um modelo \"professor\" viram dados de treino de um modelo \"aluno\" menor. O recurso de **stored completions** captura as interações de produção, que podem ser filtradas e exportadas como dataset de fine-tuning. Depois, a avaliação compara o aluno com o professor.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/stored-completions"
+      ]
+    },
+    {
+      "id": "genai-63",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "yesno",
+      "prompt": "Sobre parâmetros de geração, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "`stop` define sequências que, quando geradas, encerram a resposta.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "O parâmetro `seed` garante saídas idênticas em todas as execuções, sem exceção.",
+          "answer": false
+        },
+        {
+          "id": "s3",
+          "text": "`frequency_penalty` positivo reduz a repetição de tokens que já apareceram muitas vezes.",
+          "answer": true
+        },
+        {
+          "id": "s4",
+          "text": "Ajustar `temperature` e `top_p` ao mesmo tempo é a recomendação geral para controlar a aleatoriedade.",
+          "answer": false
+        }
+      ],
+      "explanation": "`seed` dá reprodutibilidade **na medida do possível** (*best effort*): mudanças no backend, visíveis no `system_fingerprint`, podem alterar a saída. A recomendação usual é ajustar **temperature ou top_p**, não os dois. As penalidades reduzem repetições."
+    },
+    {
+      "id": "genai-64",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "single",
+      "prompt": "Você precisa resumir um relatório de **800 páginas**, que não cabe na janela de contexto do modelo. Qual abordagem usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Map-reduce: resumir cada seção separadamente e depois resumir os resumos"
+        },
+        {
+          "id": "b",
+          "text": "Enviar só a primeira página"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar `max_tokens` da resposta"
+        },
+        {
+          "id": "d",
+          "text": "Usar `temperature: 0` para caber mais texto"
+        }
+      ],
+      "answer": "a",
+      "explanation": "No **map-reduce**, cada parte é resumida isoladamente (map), e os resumos parciais são combinados num resumo final (reduce). As partes podem ser processadas em paralelo. `max_tokens` limita a **saída**, não a entrada, e temperature não muda o tamanho do contexto."
+    },
+    {
+      "id": "genai-65",
+      "domain": "genai",
+      "topico": "otimizar",
+      "type": "order",
+      "prompt": "Você vai otimizar um app generativo de forma disciplinada. Quais etapas executar, e em que ordem?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Medir uma linha de base com um dataset de avaliação fixo"
+        },
+        {
+          "id": "b",
+          "text": "Fazer análise de erros para encontrar os padrões de falha mais frequentes"
+        },
+        {
+          "id": "c",
+          "text": "Mudar uma variável por vez (prompt, modelo, recuperação ou parâmetros)"
+        },
+        {
+          "id": "d",
+          "text": "Reavaliar no mesmo dataset e comparar com a linha de base antes de publicar"
+        },
+        {
+          "id": "e",
+          "text": "Trocar prompt, modelo e chunking ao mesmo tempo para ganhar tempo"
+        },
+        {
+          "id": "f",
+          "text": "Publicar a mudança e só depois decidir quais métricas acompanhar"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Sem linha de base não dá para saber se houve melhora. A análise de erros mostra onde mexer. Mudar uma variável por vez deixa claro o que causou a diferença. A comparação no mesmo dataset funciona como um *quality gate*."
+    },
+    {
+      "id": "vision-11",
+      "domain": "vision",
+      "topico": "geracao",
+      "type": "single",
+      "prompt": "O time de design precisa de ícones gerados por IA em PNG **com fundo transparente**, para colocar sobre qualquer cor no site. O que configurar na chamada ao gpt-image-1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O parâmetro de fundo como transparente, com saída em PNG"
+        },
+        {
+          "id": "b",
+          "text": "Pedir no prompt \"sem fundo\" e usar saída JPEG"
+        },
+        {
+          "id": "c",
+          "text": "Gerar a imagem e depois recortar com o OCR do Azure Vision"
+        },
+        {
+          "id": "d",
+          "text": "Aumentar o número de imagens geradas (`n`)"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O gpt-image-1 aceita `background: \"transparent\"` em formatos com canal alfa, como PNG e WebP. O JPEG não tem transparência. O OCR extrai texto, não recorta objetos.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/how-to/dall-e"
+      ]
+    },
+    {
+      "id": "vision-12",
+      "domain": "vision",
+      "topico": "geracao",
+      "type": "single",
+      "prompt": "Você integra o **Sora** no Foundry para gerar vídeos curtos a partir de texto. Como o app deve tratar a chamada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como um job assíncrono: criar o job, consultar o status e baixar o vídeo quando estiver pronto"
+        },
+        {
+          "id": "b",
+          "text": "Como uma chamada síncrona que devolve o vídeo em milissegundos"
+        },
+        {
+          "id": "c",
+          "text": "Via streaming de tokens de texto, como num chat"
+        },
+        {
+          "id": "d",
+          "text": "Enviando o vídeo pronto para o modelo validar"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A geração de vídeo demora e é feita por **job**: você cria o job com prompt, duração e resolução, consulta o status (*polling*) e, quando ele termina, baixa o arquivo gerado. Duração e resolução afetam o tempo e o custo.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry/openai/concepts/video-generation"
+      ]
+    },
+    {
+      "id": "vision-13",
+      "domain": "vision",
+      "topico": "geracao",
+      "type": "single",
+      "prompt": "O marketing quer uma imagem que **combine a foto real de um produto com um cenário novo** (o produto sobre uma mesa de praia), mantendo o produto fiel. Qual é a abordagem mais adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar a operação de edição de imagem, enviando a foto do produto como imagem de entrada e descrevendo o cenário no prompt"
+        },
+        {
+          "id": "b",
+          "text": "Gerar só por texto, descrevendo o produto de memória"
+        },
+        {
+          "id": "c",
+          "text": "Usar um modelo de embeddings de imagem"
+        },
+        {
+          "id": "d",
+          "text": "Usar o Azure Translator"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A operação de **edição** do gpt-image-1 recebe uma ou mais imagens de referência e um prompt e gera uma composição que preserva os elementos enviados. Com uma máscara, a edição fica restrita a uma região. Gerar só por texto não garante fidelidade ao produto real."
+    },
+    {
+      "id": "vision-14",
+      "domain": "vision",
+      "topico": "geracao",
+      "type": "multiple",
+      "prompt": "As imagens geradas estão genéricas e inconsistentes. Quais **duas** práticas de prompt ajudam mais?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Especificar sujeito, estilo, composição, iluminação e paleta de cores"
+        },
+        {
+          "id": "b",
+          "text": "Iterar: ajustar o prompt com base nos resultados e fixar os elementos que funcionaram"
+        },
+        {
+          "id": "c",
+          "text": "Escrever só uma palavra no prompt"
+        },
+        {
+          "id": "d",
+          "text": "Incluir marcas registradas de terceiros para dar mais realismo"
+        },
+        {
+          "id": "e",
+          "text": "Aumentar `max_tokens`"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "Prompts de imagem funcionam melhor quando são **descritivos** (o quê, como, em que estilo e enquadramento) e **refinados por iteração**. Marcas de terceiros trazem risco legal e podem ser bloqueadas. `max_tokens` não se aplica à geração de imagens."
+    },
+    {
+      "id": "vision-15",
+      "domain": "vision",
+      "topico": "geracao",
+      "type": "yesno",
+      "prompt": "Sobre geração de imagens e vídeos no Azure, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Os prompts de geração de imagem também passam pelos content filters.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "As imagens geradas podem levar metadados de procedência (Content Credentials, padrão C2PA).",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "Não há nenhuma restrição para gerar imagens realistas de pessoas públicas reais.",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "Resolução e duração de um vídeo influenciam o tempo de geração e o custo.",
+          "answer": true
+        }
+      ],
+      "explanation": "Os filtros analisam o prompt e a saída. As imagens do Azure OpenAI recebem **Content Credentials** (C2PA), que indicam a origem por IA. Gerar imagens de pessoas reais está sujeito às políticas de uso e aos filtros. Vídeos maiores e mais longos demoram e custam mais."
+    },
+    {
+      "id": "vision-16",
+      "domain": "vision",
+      "topico": "geracao",
+      "type": "match",
+      "prompt": "Associe cada tarefa ao tipo de modelo ou serviço mais adequado.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Criar uma ilustração a partir de uma descrição em texto",
+          "answer": "img"
+        },
+        {
+          "id": "t2",
+          "text": "Criar um clipe de 10 segundos a partir de uma descrição em texto",
+          "answer": "vid"
+        },
+        {
+          "id": "t3",
+          "text": "Descrever o que aparece numa foto enviada pelo usuário",
+          "answer": "mm"
+        },
+        {
+          "id": "t4",
+          "text": "Extrair o texto impresso de milhares de fotos de notas fiscais",
+          "answer": "ocr"
+        }
+      ],
+      "options": [
+        {
+          "id": "img",
+          "text": "Modelo de geração de imagens (gpt-image-1)"
+        },
+        {
+          "id": "vid",
+          "text": "Modelo de geração de vídeo (Sora)"
+        },
+        {
+          "id": "mm",
+          "text": "Modelo de chat multimodal (ex.: GPT-4.1)"
+        },
+        {
+          "id": "ocr",
+          "text": "OCR (Azure Vision Read ou Content Understanding)"
+        }
+      ],
+      "explanation": "Os modelos de **geração** criam mídia, e os **multimodais** entendem imagens como entrada. Para OCR em grande volume, os serviços especializados são mais baratos e consistentes e devolvem coordenadas e confiança."
+    },
+    {
+      "id": "vision-17",
+      "domain": "vision",
+      "topico": "multimodal",
+      "type": "single",
+      "prompt": "Uma empresa tem centenas de **vídeos de treinamento** e quer, para cada um, **capítulos com timestamps, resumo e transcrição**, num formato estruturado e consistente. Qual serviço usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azure Content Understanding com um analyzer de vídeo"
+        },
+        {
+          "id": "b",
+          "text": "Azure Translator"
+        },
+        {
+          "id": "c",
+          "text": "O gpt-image-1"
+        },
+        {
+          "id": "d",
+          "text": "Azure AI Search sem skillset"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Os analyzers de **vídeo** do Content Understanding segmentam o vídeo, transcrevem o áudio, extraem quadros-chave e geram campos definidos por você (como resumo e capítulos) com timestamps. A saída pode depois ser indexada para busca ou RAG.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-understanding/video/overview"
+      ]
+    },
+    {
+      "id": "vision-18",
+      "domain": "vision",
+      "topico": "multimodal",
+      "type": "single",
+      "prompt": "As imagens estão num **container privado do Blob Storage**, e o modelo multimodal retorna erro ao receber a URL do blob. Qual é a correção mais simples?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enviar a imagem em base64 (data URL) ou usar uma URL com SAS de curta duração"
+        },
+        {
+          "id": "b",
+          "text": "Tornar o container público permanentemente"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar a temperature"
+        },
+        {
+          "id": "d",
+          "text": "Converter a imagem em texto com o Translator"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O modelo precisa **conseguir ler** a imagem. Uma URL privada não é acessível. As opções são enviar o conteúdo em **base64** (`data:image/png;base64,...`) ou gerar uma **SAS** com tempo curto. Tornar o container público expõe os dados."
+    },
+    {
+      "id": "vision-19",
+      "domain": "vision",
+      "topico": "multimodal",
+      "type": "single",
+      "prompt": "Você quer que o modelo **compare dois gráficos** (vendas de 2025 e de 2026) e aponte as diferenças. Como enviar as imagens?",
+      "options": [
+        {
+          "id": "a",
+          "text": "As duas imagens no mesmo turno do usuário, junto com o texto da pergunta"
+        },
+        {
+          "id": "b",
+          "text": "Uma imagem por requisição, sem histórico entre elas"
+        },
+        {
+          "id": "c",
+          "text": "Apenas o nome dos arquivos"
+        },
+        {
+          "id": "d",
+          "text": "As imagens convertidas em embeddings de texto"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A mensagem do usuário aceita uma lista de partes de conteúdo (texto e **várias imagens**). Assim o modelo vê as duas imagens ao mesmo tempo e consegue compará-las. Cada imagem consome tokens conforme o tamanho e o nível de `detail`."
+    },
+    {
+      "id": "vision-20",
+      "domain": "vision",
+      "topico": "multimodal",
+      "type": "yesno",
+      "prompt": "Sobre o envio de imagens a modelos multimodais, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Imagens consomem tokens de entrada, e o consumo cresce com a resolução quando `detail` é high.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Os modelos multimodais conseguem ler texto que aparece em imagens.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "Esses modelos são a melhor opção para coordenadas exatas, ao pixel, de objetos pequenos.",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "Imagens enviadas também passam pelos content filters.",
+          "answer": true
+        }
+      ],
+      "explanation": "Com `detail: high`, a imagem é dividida em blocos (*tiles*), o que aumenta os tokens. Os modelos leem texto em imagens, mas **não são precisos** para localização ao pixel: para isso existem modelos de detecção de objetos. A moderação também vale para imagens."
+    },
+    {
+      "id": "vision-21",
+      "domain": "vision",
+      "topico": "multimodal",
+      "type": "single",
+      "prompt": "Um portal de notícias precisa gerar **miniaturas de vários tamanhos** a partir de fotos, sempre **mantendo o assunto principal** dentro do recorte. Qual recurso usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Smart crops do Image Analysis (Azure AI Vision)"
+        },
+        {
+          "id": "b",
+          "text": "Geração de imagem com gpt-image-1"
+        },
+        {
+          "id": "c",
+          "text": "Detecção de PII do Azure Language"
+        },
+        {
+          "id": "d",
+          "text": "Azure Translator"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O recurso de **smart crops** do Image Analysis sugere recortes para as proporções pedidas, preservando a região de interesse. Gerar uma imagem nova alteraria a foto jornalística, o que é inadequado.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/computer-vision/overview-image-analysis"
+      ]
+    },
+    {
+      "id": "vision-22",
+      "domain": "vision",
+      "topico": "multimodal",
+      "type": "single",
+      "prompt": "Fotos de sinistros de carro devem ser classificadas em **uma de quatro categorias fixas** (leve, moderado, grave, perda total), e o resultado vai direto para um sistema. Qual é a abordagem mais robusta com um modelo multimodal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Structured outputs com um schema em que o campo de categoria é um `enum` com os quatro valores"
+        },
+        {
+          "id": "b",
+          "text": "Pedir texto livre e procurar palavras-chave na resposta"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar a temperature para cobrir mais categorias"
+        },
+        {
+          "id": "d",
+          "text": "Usar o modelo de embeddings sem rótulos"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Com **structured outputs** e um `enum`, a resposta sempre é um dos valores permitidos, num JSON válido. Incluir definições de cada categoria e exemplos melhora a consistência. Texto livre exige um parsing frágil."
+    },
+    {
+      "id": "vision-23",
+      "domain": "vision",
+      "topico": "responsavel-multimodal",
+      "type": "single",
+      "prompt": "Algumas requisições de geração de imagem do seu app falham porque o **content filter bloqueou o prompt**. Como o app deve lidar com isso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tratar o erro de content filter e mostrar uma mensagem clara, pedindo outro prompt"
+        },
+        {
+          "id": "b",
+          "text": "Repetir a mesma requisição em loop até passar"
+        },
+        {
+          "id": "c",
+          "text": "Tentar burlar o filtro reescrevendo o prompt automaticamente com sinônimos"
+        },
+        {
+          "id": "d",
+          "text": "Desligar o tratamento de erros"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O bloqueio volta como erro com o código de content filter e as categorias acionadas. O app deve tratar isso com uma **mensagem adequada** ao usuário e registrar o evento. Repetir ou tentar burlar o filtro desperdiça cota e viola as políticas de uso."
+    },
+    {
+      "id": "vision-24",
+      "domain": "vision",
+      "topico": "responsavel-multimodal",
+      "type": "single",
+      "prompt": "O marketing pede uma imagem realista de **uma celebridade real segurando o produto da empresa**, para um anúncio. Qual é a resposta correta do ponto de vista de IA responsável?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Não gerar: isso cria um endosso falso de uma pessoa real sem consentimento, o que viola as políticas de uso"
+        },
+        {
+          "id": "b",
+          "text": "Gerar, desde que a imagem tenha alta resolução"
+        },
+        {
+          "id": "c",
+          "text": "Gerar e remover os metadados de procedência"
+        },
+        {
+          "id": "d",
+          "text": "Gerar com outro modelo que não tenha filtro"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Imagens realistas de pessoas reais em situações que não aconteceram (deepfakes, endossos falsos) podem enganar e causar dano. As políticas de uso proíbem isso sem consentimento, e os filtros podem bloquear o pedido. Remover os metadados de procedência agrava o problema."
+    },
+    {
+      "id": "vision-25",
+      "domain": "vision",
+      "topico": "responsavel-multimodal",
+      "type": "multiple",
+      "prompt": "Uma rede social recebe milhares de **fotos enviadas pelos usuários** por hora e precisa moderá-las. Quais **duas** medidas fazem parte de uma boa estratégia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Analisar as imagens com o Azure AI Content Safety (categorias de dano e severidade)"
+        },
+        {
+          "id": "b",
+          "text": "Mandar para revisão humana os casos de severidade intermediária, com limiares por categoria"
+        },
+        {
+          "id": "c",
+          "text": "Aprovar tudo e só revisar quando houver denúncia judicial"
+        },
+        {
+          "id": "d",
+          "text": "Usar o gpt-image-1 para redesenhar todas as fotos"
+        },
+        {
+          "id": "e",
+          "text": "Bloquear todas as fotos com pessoas"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "O **Content Safety** classifica imagens em sexual, violência, ódio e autoagressão, com níveis de severidade. Limiares bem definidos permitem automatizar os casos claros e mandar os **casos limítrofes para pessoas**. Bloquear tudo ou nada ignora o contexto do produto.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-safety/quickstart-image"
+      ]
+    },
+    {
+      "id": "vision-26",
+      "domain": "vision",
+      "topico": "responsavel-multimodal",
+      "type": "yesno",
+      "prompt": "Sobre o serviço **Face** do Azure AI Vision e as políticas de uso responsável, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Identificação e verificação facial exigem aprovação prévia (Limited Access).",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "A inferência de emoções a partir do rosto foi retirada do serviço.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "A inferência de gênero e idade continua disponível para qualquer cliente sem restrição.",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "O serviço oferece detecção de vivacidade (liveness) para combater fraudes com fotos ou vídeos.",
+          "answer": true
+        }
+      ],
+      "explanation": "A Microsoft restringiu o Face pelo Responsible AI Standard: **identificação e verificação** passaram a ser Limited Access, e atributos como **emoção, gênero e idade** foram retirados. A **liveness detection** existe para cenários de verificação de identidade.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/face/overview-identity"
+      ]
+    },
+    {
+      "id": "vision-27",
+      "domain": "vision",
+      "topico": "responsavel-multimodal",
+      "type": "single",
+      "prompt": "Um verificador de fatos quer saber se uma imagem que circula na internet **foi gerada pelo Azure OpenAI**. O que pode indicar isso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os metadados de Content Credentials (C2PA) embutidos na imagem"
+        },
+        {
+          "id": "b",
+          "text": "O tamanho do arquivo em KB"
+        },
+        {
+          "id": "c",
+          "text": "A extensão do arquivo"
+        },
+        {
+          "id": "d",
+          "text": "O número de cores da imagem"
+        }
+      ],
+      "answer": "a",
+      "explanation": "As imagens geradas recebem um manifesto **C2PA** assinado, com a origem por IA e a data. Ferramentas de verificação leem esse manifesto. Metadados podem ser removidos, então a ausência deles não prova que a imagem é real, mas a presença é um indicador confiável.",
+      "references": [
+        "https://learn.microsoft.com/azure/foundry-classic/openai/concepts/content-credentials"
+      ]
+    },
+    {
+      "id": "text-11",
+      "domain": "text",
+      "topico": "analise-texto",
+      "type": "single",
+      "prompt": "Um sistema de atendimento recebe mensagens em vários idiomas e precisa **encaminhar cada uma para a fila do idioma certo** antes de qualquer outro processamento, com baixo custo. Qual recurso usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Detecção de idioma do Azure Language"
+        },
+        {
+          "id": "b",
+          "text": "Geração de imagens"
+        },
+        {
+          "id": "c",
+          "text": "Custom speech"
+        },
+        {
+          "id": "d",
+          "text": "Document translation"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **detecção de idioma** devolve o idioma predominante e uma pontuação de confiança, de forma rápida e barata. Para textos muito curtos ou com mistura de idiomas, use a pontuação para decidir quando há incerteza.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/language-service/language-detection/overview"
+      ]
+    },
+    {
+      "id": "text-12",
+      "domain": "text",
+      "topico": "analise-texto",
+      "type": "single",
+      "prompt": "Você precisa extrair de laudos técnicos **entidades específicas do seu domínio** (código de equipamento, tipo de falha, peça) em milhões de documentos por mês. Já tem centenas de exemplos rotulados e quer **custo previsível e baixo**. Qual opção atende melhor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Custom NER do Azure Language, treinado com os exemplos rotulados"
+        },
+        {
+          "id": "b",
+          "text": "O NER pré-construído, sem treino"
+        },
+        {
+          "id": "c",
+          "text": "Um modelo de geração de imagens"
+        },
+        {
+          "id": "d",
+          "text": "Detecção de idioma"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **custom NER** aprende entidades do seu domínio a partir de dados rotulados e tem custo por registro previsível, bom para alto volume. O NER pré-construído reconhece categorias genéricas (pessoa, organização, local). Um LLM também resolve, mas tende a custar mais nessa escala.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/language-service/custom-named-entity-recognition/overview"
+      ]
+    },
+    {
+      "id": "text-13",
+      "domain": "text",
+      "topico": "analise-texto",
+      "type": "single",
+      "prompt": "Um app de automação residencial precisa entender comandos como \"**apaga a luz da sala às 22h**\", identificando a **intenção** (desligar dispositivo) e as **entidades** (dispositivo, cômodo, horário). Qual recurso do Azure Language foi feito para isso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conversational Language Understanding (CLU)"
+        },
+        {
+          "id": "b",
+          "text": "Análise de sentimento"
+        },
+        {
+          "id": "c",
+          "text": "Extração de frases-chave"
+        },
+        {
+          "id": "d",
+          "text": "Resumo de documentos"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **CLU** é treinado com intenções e entidades próprias e devolve, para cada enunciado, a intenção mais provável e as entidades extraídas. Ele é o sucessor do LUIS. Sentimento e frases-chave não identificam intenções.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/language-service/conversational-language-understanding/overview"
+      ]
+    },
+    {
+      "id": "text-14",
+      "domain": "text",
+      "topico": "analise-texto",
+      "type": "yesno",
+      "prompt": "Sobre o **Azure Translator**, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "O Custom Translator permite treinar traduções com a terminologia do seu domínio a partir de documentos paralelos.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "O serviço consegue transliterar, por exemplo do japonês em kanji para o alfabeto latino.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "A tradução de documentos em lote lê e grava arquivos em containers do Azure Storage.",
+          "answer": true
+        },
+        {
+          "id": "s4",
+          "text": "O Translator exige sempre que você informe o idioma de origem.",
+          "answer": false
+        }
+      ],
+      "explanation": "O **Custom Translator** adapta a tradução ao seu domínio. A **transliteração** converte entre sistemas de escrita. A tradução em lote trabalha com containers de origem e destino (via SAS ou managed identity). O idioma de origem é **detectado automaticamente** quando não é informado.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/translator/overview"
+      ]
+    },
+    {
+      "id": "text-15",
+      "domain": "text",
+      "topico": "analise-texto",
+      "type": "match",
+      "prompt": "Associe cada necessidade ao recurso do Azure Language adequado.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Listar os principais assuntos de cada avaliação de cliente",
+          "answer": "kp"
+        },
+        {
+          "id": "t2",
+          "text": "Gerar uma versão curta de um relatório longo",
+          "answer": "sum"
+        },
+        {
+          "id": "t3",
+          "text": "Ligar \"Marte\" no texto ao artigo certo (planeta ou deus romano) numa base de conhecimento",
+          "answer": "link"
+        },
+        {
+          "id": "t4",
+          "text": "Encontrar e mascarar números de cartão de crédito",
+          "answer": "pii"
+        }
+      ],
+      "options": [
+        {
+          "id": "kp",
+          "text": "Extração de frases-chave"
+        },
+        {
+          "id": "sum",
+          "text": "Resumo (summarization)"
+        },
+        {
+          "id": "link",
+          "text": "Entity linking"
+        },
+        {
+          "id": "pii",
+          "text": "Detecção de PII"
+        }
+      ],
+      "explanation": "As **frases-chave** resumem os assuntos. O **summarization** gera resumos extrativos ou abstrativos. O **entity linking** resolve a ambiguidade ligando a entidade a uma base de conhecimento. A detecção de **PII** encontra e mascara dados sensíveis."
+    },
+    {
+      "id": "text-16",
+      "domain": "text",
+      "topico": "analise-texto",
+      "type": "single",
+      "prompt": "Uma empresa vai classificar o **sentimento (positivo, neutro, negativo)** de 50 milhões de comentários curtos por mês. Precisa de custo previsível e não tem requisitos especiais de formato. Qual opção é a mais econômica e simples?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A análise de sentimento pré-construída do Azure Language"
+        },
+        {
+          "id": "b",
+          "text": "Um modelo de raciocínio com reasoning effort alto em cada comentário"
+        },
+        {
+          "id": "c",
+          "text": "Treinar um modelo de linguagem do zero"
+        },
+        {
+          "id": "d",
+          "text": "Transcrever os comentários com Speech antes"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Para uma tarefa **padrão e de alto volume**, o recurso pré-construído é barato, rápido e consistente. LLMs são melhores quando o rótulo é personalizado ou exige raciocínio. Um modelo de raciocínio para cada comentário curto seria caro e lento sem ganho."
+    },
+    {
+      "id": "text-17",
+      "domain": "text",
+      "topico": "analise-texto",
+      "type": "single",
+      "prompt": "Um hospital quer extrair de prontuários **medicamentos, dosagens, diagnósticos e as relações entre eles** (ex.: dosagem → medicamento), com termos ligados a vocabulários médicos padrão. Qual recurso usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Text Analytics for health"
+        },
+        {
+          "id": "b",
+          "text": "NER genérico"
+        },
+        {
+          "id": "c",
+          "text": "Detecção de idioma"
+        },
+        {
+          "id": "d",
+          "text": "Custom Translator"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **Text Analytics for health** reconhece entidades clínicas, **relações** entre elas (dosagem e medicamento), negação (\"nega febre\") e faz a ligação com ontologias como UMLS. O NER genérico não tem esse vocabulário. Usos clínicos exigem atenção extra à privacidade e à validação humana.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/language-service/text-analytics-for-health/overview"
+      ]
+    },
+    {
+      "id": "text-18",
+      "domain": "text",
+      "topico": "analise-texto",
+      "type": "multiple",
+      "prompt": "Você vai usar um LLM para classificar e-mails em **categorias internas** que mudam de vez em quando. Quais **duas** práticas deixam a classificação mais confiável?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Listar no prompt as categorias com uma definição curta e um exemplo de cada"
+        },
+        {
+          "id": "b",
+          "text": "Usar structured outputs com um `enum` das categorias e uma opção \"outros\""
+        },
+        {
+          "id": "c",
+          "text": "Pedir que o modelo invente novas categorias quando quiser"
+        },
+        {
+          "id": "d",
+          "text": "Usar temperature alta"
+        },
+        {
+          "id": "e",
+          "text": "Retreinar o modelo base toda semana"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "**Definições e exemplos** reduzem a ambiguidade entre categorias parecidas, e o `enum` restringe a saída aos valores válidos. A opção \"outros\" evita encaixes forçados. Como as categorias estão no prompt, basta editá-lo quando elas mudarem, sem retreinar nada."
+    },
+    {
+      "id": "text-19",
+      "domain": "text",
+      "topico": "fala",
+      "type": "single",
+      "prompt": "As transcrições das chamadas do call center precisam mostrar **quem falou o quê** (atendente ou cliente), mas o áudio é mono, num único canal. Qual recurso habilitar no Azure Speech?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diarização de locutores (speaker diarization)"
+        },
+        {
+          "id": "b",
+          "text": "Text to speech com SSML"
+        },
+        {
+          "id": "c",
+          "text": "Keyword recognition"
+        },
+        {
+          "id": "d",
+          "text": "Custom neural voice"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **diarização** separa os segmentos por locutor (Guest-1, Guest-2...) mesmo num canal único. Com áudio estéreo, um canal por pessoa, também é possível transcrever os canais separadamente.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/speech-service/get-started-stt-diarization"
+      ]
+    },
+    {
+      "id": "text-20",
+      "domain": "text",
+      "topico": "fala",
+      "type": "single",
+      "prompt": "Toda noite, **30 mil arquivos de áudio** gravados no Blob Storage precisam ser transcritos. Não há usuário esperando o resultado em tempo real. Qual opção do Speech usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Batch transcription, apontando para os arquivos no Storage"
+        },
+        {
+          "id": "b",
+          "text": "Reconhecimento em tempo real pelo microfone"
+        },
+        {
+          "id": "c",
+          "text": "Text to speech"
+        },
+        {
+          "id": "d",
+          "text": "Speech translation em tempo real"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **batch transcription** processa grandes volumes de arquivos de forma assíncrona, lendo e gravando no Storage, com diarização e timestamps. O reconhecimento em tempo real é para fluxos ao vivo. A **fast transcription** serve para um arquivo com resultado síncrono rápido.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/speech-service/batch-transcription"
+      ]
+    },
+    {
+      "id": "text-21",
+      "domain": "text",
+      "topico": "fala",
+      "type": "single",
+      "prompt": "Num evento ao vivo, a fala do palestrante em **português** precisa aparecer como legenda em **inglês e espanhol** ao mesmo tempo, com baixa latência. Qual recurso usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Speech translation do Azure Speech, com vários idiomas de destino"
+        },
+        {
+          "id": "b",
+          "text": "Document translation"
+        },
+        {
+          "id": "c",
+          "text": "Gravar o áudio e traduzir com batch transcription no dia seguinte"
+        },
+        {
+          "id": "d",
+          "text": "Detecção de idioma do Azure Language"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **speech translation** reconhece a fala e devolve traduções para **vários idiomas de destino** na mesma sessão, em tempo real, com resultados parciais. Opcionalmente, também sintetiza a tradução em voz. A document translation é para arquivos.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/speech-service/speech-translation"
+      ]
+    },
+    {
+      "id": "text-22",
+      "domain": "text",
+      "topico": "fala",
+      "type": "single",
+      "prompt": "Você quer um agente de voz **fala-a-fala** com latência muito baixa, supressão de ruído, cancelamento de eco e detecção de fim de turno, **sem montar e orquestrar STT, LLM e TTS separadamente**. Qual opção usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voice Live API"
+        },
+        {
+          "id": "b",
+          "text": "Batch transcription"
+        },
+        {
+          "id": "c",
+          "text": "Document translation"
+        },
+        {
+          "id": "d",
+          "text": "Custom Translator"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **Voice Live API** junta reconhecimento, modelo generativo e síntese numa única conexão em tempo real, com recursos de áudio (ruído, eco, detecção de turno) e suporte a vozes do Azure e avatares. Isso evita a latência e a complexidade de encadear três serviços.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/speech-service/voice-live"
+      ]
+    },
+    {
+      "id": "text-23",
+      "domain": "text",
+      "topico": "fala",
+      "type": "yesno",
+      "prompt": "Sobre SSML no text to speech do Azure, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "O elemento `break` insere uma pausa de duração definida.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "O elemento `prosody` ajusta velocidade, tom e volume.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "O elemento `say-as` pode fazer uma sigla ser lida letra por letra.",
+          "answer": true
+        },
+        {
+          "id": "s4",
+          "text": "SSML só funciona com vozes neurais customizadas, e não com as vozes padrão.",
+          "answer": false
+        }
+      ],
+      "explanation": "O SSML funciona com as **vozes neurais padrão** e também com as customizadas. Além de `break`, `prosody` e `say-as`, há `phoneme` (pronúncia exata), `lexicon` e `mstts:express-as` (estilos de fala em algumas vozes).",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/speech-service/speech-synthesis-markup"
+      ]
+    },
+    {
+      "id": "text-24",
+      "domain": "text",
+      "topico": "fala",
+      "type": "single",
+      "prompt": "Uma marca quer uma **voz sintética exclusiva**, criada a partir de gravações de um locutor contratado. O que é necessário?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Custom neural voice: aprovação de Limited Access e uma declaração de consentimento gravada pelo locutor"
+        },
+        {
+          "id": "b",
+          "text": "Apenas escolher outra voz padrão"
+        },
+        {
+          "id": "c",
+          "text": "Gravar qualquer áudio público da internet com a voz desejada"
+        },
+        {
+          "id": "d",
+          "text": "Usar o Custom Translator"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **custom neural voice** é Limited Access: a Microsoft avalia o caso de uso, e o locutor grava uma **declaração de consentimento**. Isso evita a clonagem não autorizada de vozes. Usar áudio de terceiros sem consentimento viola as políticas.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/speech-service/custom-neural-voice"
+      ]
+    },
+    {
+      "id": "text-25",
+      "domain": "text",
+      "topico": "fala",
+      "type": "single",
+      "prompt": "Um app de ensino de idiomas precisa dar ao aluno uma **nota de pronúncia, fluência e completude** quando ele lê uma frase em voz alta. Qual recurso do Speech usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pronunciation assessment"
+        },
+        {
+          "id": "b",
+          "text": "Speaker diarization"
+        },
+        {
+          "id": "c",
+          "text": "Text to speech"
+        },
+        {
+          "id": "d",
+          "text": "Keyword recognition"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O **pronunciation assessment** compara a fala com o texto de referência e devolve notas de precisão, fluência, completude e prosódia, inclusive por palavra e fonema.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/speech-service/how-to-pronunciation-assessment"
+      ]
+    },
+    {
+      "id": "text-26",
+      "domain": "text",
+      "topico": "fala",
+      "type": "match",
+      "prompt": "Associe cada requisito ao recurso do Azure Speech. Uma das opções não é usada.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "O dispositivo só começa a ouvir quando alguém diz \"Olá, Contoso\"",
+          "answer": "kw"
+        },
+        {
+          "id": "t2",
+          "text": "Descobrir em que idioma o cliente está falando antes de transcrever",
+          "answer": "lid"
+        },
+        {
+          "id": "t3",
+          "text": "Ler em voz alta as respostas do agente",
+          "answer": "tts"
+        },
+        {
+          "id": "t4",
+          "text": "Melhorar o reconhecimento de jargões com dados de áudio e texto do domínio",
+          "answer": "cs"
+        }
+      ],
+      "options": [
+        {
+          "id": "kw",
+          "text": "Keyword recognition"
+        },
+        {
+          "id": "lid",
+          "text": "Language identification"
+        },
+        {
+          "id": "tts",
+          "text": "Text to speech"
+        },
+        {
+          "id": "cs",
+          "text": "Custom speech"
+        },
+        {
+          "id": "pa",
+          "text": "Pronunciation assessment"
+        }
+      ],
+      "explanation": "O **keyword recognition** detecta a palavra de ativação, inclusive no dispositivo. A **language identification** detecta o idioma falado entre candidatos. O **TTS** sintetiza a voz. O **custom speech** adapta o modelo de reconhecimento ao domínio. O pronunciation assessment não atende a nenhum desses requisitos."
+    },
+    {
+      "id": "extract-12",
+      "domain": "extract",
+      "topico": "retrieval",
+      "type": "single",
+      "prompt": "O índice vetorial do Azure AI Search ficou grande e caro por causa dos vetores de 3.072 dimensões. Você quer **reduzir bastante o armazenamento** aceitando uma pequena perda de precisão, que pode ser compensada com rescoring. O que configurar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compressão de vetores com quantização (escalar ou binária)"
+        },
+        {
+          "id": "b",
+          "text": "Desativar o campo vetorial e usar só palavra-chave"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar o número de réplicas"
+        },
+        {
+          "id": "d",
+          "text": "Usar um analyzer de idioma no campo vetorial"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A **quantização escalar** (float32 → int8) e a **binária** (1 bit por dimensão) reduzem muito o tamanho dos vetores. As opções de **rescoring** e oversampling recuperam boa parte da precisão. Réplicas aumentam a capacidade de consulta, não reduzem o armazenamento. Analyzers não se aplicam a vetores.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/vector-search-how-to-quantization"
+      ]
+    },
+    {
+      "id": "extract-13",
+      "domain": "extract",
+      "topico": "retrieval",
+      "type": "single",
+      "prompt": "Uma consulta vetorial com `k: 10` e filtro `departamento eq 'RH'` às vezes retorna **menos de 10 resultados**, embora existam muitos documentos do RH. Qual é a causa provável e a correção?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O filtro está sendo aplicado depois da busca vetorial (postFilter); usar o modo preFilter"
+        },
+        {
+          "id": "b",
+          "text": "O semantic ranker está desligado"
+        },
+        {
+          "id": "c",
+          "text": "O índice precisa de mais partições"
+        },
+        {
+          "id": "d",
+          "text": "A métrica de similaridade deve ser trocada para dotProduct"
+        }
+      ],
+      "answer": "a",
+      "explanation": "No **postFilter**, a busca encontra os k vizinhos mais próximos e só depois aplica o filtro, então o resultado pode ficar com menos de k itens. No **preFilter**, o filtro restringe o espaço de busca antes, e você recebe os k melhores dentro do RH. O modo é definido em `vectorFilterMode`.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/vector-search-filters"
+      ]
+    },
+    {
+      "id": "extract-14",
+      "domain": "extract",
+      "topico": "retrieval",
+      "type": "single",
+      "prompt": "Numa base de notícias, documentos **mais recentes** devem aparecer mais alto quando a relevância for parecida. Como fazer isso no Azure AI Search?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Criar um scoring profile com função de freshness sobre o campo de data"
+        },
+        {
+          "id": "b",
+          "text": "Ordenar sempre por data e ignorar a relevância"
+        },
+        {
+          "id": "c",
+          "text": "Apagar as notícias com mais de 30 dias"
+        },
+        {
+          "id": "d",
+          "text": "Aumentar o tamanho dos chunks"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**Scoring profiles** ajustam a pontuação com pesos por campo e funções como **freshness**, magnitude, distância e tag. Assim a data entra no ranking sem descartar a relevância. Ordenar só por data (`$orderby`) mostraria notícias recentes mas irrelevantes no topo.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/index-add-scoring-profiles"
+      ]
+    },
+    {
+      "id": "extract-15",
+      "domain": "extract",
+      "topico": "retrieval",
+      "type": "single",
+      "prompt": "Você habilitou o **semantic ranker** no serviço, mas as consultas com `queryType: semantic` não melhoram o resultado. O que normalmente falta configurar no índice?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma semantic configuration indicando os campos de título, conteúdo e palavras-chave"
+        },
+        {
+          "id": "b",
+          "text": "Um campo vetorial com 4.096 dimensões"
+        },
+        {
+          "id": "c",
+          "text": "Um scoring profile de freshness"
+        },
+        {
+          "id": "d",
+          "text": "Uma custom blocklist"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O semantic ranker precisa de uma **semantic configuration** que diga quais campos usar (título, conteúdo, palavras-chave), em ordem de prioridade. Ele reordena os melhores resultados iniciais (até 50) e pode gerar *captions* e *answers*. Não precisa de vetores.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/semantic-how-to-configure"
+      ]
+    },
+    {
+      "id": "extract-16",
+      "domain": "extract",
+      "topico": "retrieval",
+      "type": "yesno",
+      "prompt": "Sobre recuperação no Azure AI Search, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "O HNSW é um algoritmo de vizinhos aproximados; o exhaustive KNN compara com todos os vetores.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Na hybrid search, os rankings de texto e de vetor são combinados com Reciprocal Rank Fusion (RRF).",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "Index projections permitem gravar cada chunk de um documento como um documento separado no índice.",
+          "answer": true
+        },
+        {
+          "id": "s4",
+          "text": "Analyzers de idioma (ex.: pt.microsoft) são aplicados aos campos vetoriais.",
+          "answer": false
+        }
+      ],
+      "explanation": "O **HNSW** troca um pouco de precisão por velocidade, e o exhaustive KNN serve como referência exata ou para conjuntos pequenos. O **RRF** funde os rankings da busca híbrida. As **index projections** fazem o mapeamento um-para-muitos (documento → chunks). Analyzers atuam em texto, não em vetores."
+    },
+    {
+      "id": "extract-17",
+      "domain": "extract",
+      "topico": "retrieval",
+      "type": "single",
+      "prompt": "Usuários fazem perguntas complexas como \"**compare a política de férias do Brasil com a de Portugal e diga o que mudou em 2026**\". Uma única consulta ao índice não traz tudo. Qual recurso do Azure AI Search foi feito para isso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Agentic retrieval: um LLM planeja subconsultas, executa em paralelo e junta os resultados"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar o `top` da consulta para 1.000"
+        },
+        {
+          "id": "c",
+          "text": "Desligar a busca vetorial"
+        },
+        {
+          "id": "d",
+          "text": "Usar só filtros OData"
+        }
+      ],
+      "answer": "a",
+      "explanation": "No **agentic retrieval** (knowledge bases, base do Foundry IQ), um modelo decompõe a pergunta e o histórico em subconsultas focadas, roda as subconsultas em paralelo (híbridas, com reranking) e devolve um conjunto de grounding unificado, com referências.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/agentic-retrieval-overview"
+      ]
+    },
+    {
+      "id": "extract-18",
+      "domain": "extract",
+      "topico": "retrieval",
+      "type": "single",
+      "prompt": "O índice tem documentos de vários departamentos, e **cada usuário só pode ver o que suas permissões permitem**. Como garantir isso nas respostas do RAG?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aplicar security trimming: guardar no índice as permissões de cada documento (ex.: IDs de grupos) e filtrar cada consulta pela identidade do usuário"
+        },
+        {
+          "id": "b",
+          "text": "Pedir no system prompt que o modelo não mostre documentos confidenciais"
+        },
+        {
+          "id": "c",
+          "text": "Criar uma chave de consulta diferente para cada usuário"
+        },
+        {
+          "id": "d",
+          "text": "Confiar que o semantic ranker vai esconder o que é sigiloso"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O controle de acesso deve acontecer **na recuperação**: o que não é recuperado não chega ao modelo. Isso pode ser feito com campos de grupos e filtros por consulta, ou com o suporte nativo a permissões de documentos (ACLs do Entra ID) em fontes compatíveis. Instruções no prompt não são um controle de segurança.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/search-security-trimming-for-azure-search"
+      ]
+    },
+    {
+      "id": "extract-19",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "single",
+      "prompt": "No schema de um analyzer do Content Understanding para contratos, você quer o campo `resumo_obrigacoes`, um resumo em 3 frases que **não aparece literalmente** no documento. Qual método de campo usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "generate"
+        },
+        {
+          "id": "b",
+          "text": "extract"
+        },
+        {
+          "id": "c",
+          "text": "classify"
+        },
+        {
+          "id": "d",
+          "text": "Nenhum: o Content Understanding só copia texto literal"
+        }
+      ],
+      "answer": "a",
+      "explanation": "No Content Understanding, os campos podem ser **extract** (valor presente no conteúdo, com localização), **generate** (valor produzido pelo modelo, como resumos e descrições) ou **classify** (um valor de uma lista fixa de categorias).",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-understanding/concepts/prebuilt-analyzers"
+      ]
+    },
+    {
+      "id": "extract-20",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "single",
+      "prompt": "O pipeline extrai valores de notas fiscais com o Content Understanding. Erros no campo `valor_total` custam caro. Como reduzir o risco **sem revisar 100% das notas** manualmente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar a confiança e o grounding (localização no documento) de cada campo: abaixo de um limiar, mandar para revisão humana"
+        },
+        {
+          "id": "b",
+          "text": "Ignorar a confiança e aceitar tudo"
+        },
+        {
+          "id": "c",
+          "text": "Rodar a mesma nota 10 vezes e usar o valor mais frequente"
+        },
+        {
+          "id": "d",
+          "text": "Converter a nota para áudio antes"
+        }
+      ],
+      "answer": "a",
+      "explanation": "O Content Understanding devolve **confiança** e **grounding** (de onde no documento o valor veio). Isso permite automatizar os casos de alta confiança e mandar para pessoas só os duvidosos, que o revisor confere rápido vendo a região indicada.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-understanding/overview"
+      ]
+    },
+    {
+      "id": "extract-21",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "single",
+      "prompt": "Você precisa extrair os campos padrão de **faturas** (fornecedor, data, itens, impostos, total) o quanto antes, sem criar schema nem rotular exemplos. Qual é o melhor ponto de partida?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um analyzer pré-construído de faturas"
+        },
+        {
+          "id": "b",
+          "text": "Um analyzer customizado criado do zero com 50 campos"
+        },
+        {
+          "id": "c",
+          "text": "OCR puro e regex sobre o texto"
+        },
+        {
+          "id": "d",
+          "text": "Um modelo de geração de imagens"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Analyzers e modelos **pré-construídos** (faturas, recibos, documentos de identidade etc.) já trazem os campos comuns e funcionam com layouts variados. Um analyzer customizado vale a pena para campos ou documentos que o pré-construído não cobre. Regex sobre OCR é frágil."
+    },
+    {
+      "id": "extract-22",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "order",
+      "prompt": "Você vai criar um analyzer customizado no Content Understanding para laudos de vistoria. Quais etapas executar, e em que ordem?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Definir o schema de campos (nome, tipo, descrição e método)"
+        },
+        {
+          "id": "b",
+          "text": "Testar com documentos de amostra e ajustar as descrições dos campos"
+        },
+        {
+          "id": "c",
+          "text": "Criar (salvar) o analyzer para ficar disponível pela API"
+        },
+        {
+          "id": "d",
+          "text": "Chamar a análise no app e tratar o JSON resultante, considerando a confiança"
+        },
+        {
+          "id": "e",
+          "text": "Treinar um modelo de embeddings do zero"
+        },
+        {
+          "id": "f",
+          "text": "Converter todos os laudos para áudio"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "O fluxo é: schema → testes iterativos (as **descrições** dos campos orientam o modelo) → analyzer criado → integração no app usando confiança e grounding. Não é preciso treinar modelos do zero."
+    },
+    {
+      "id": "extract-23",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "yesno",
+      "prompt": "Sobre o **Azure Content Understanding**, selecione **Sim** para as afirmações verdadeiras.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Ele processa documentos, imagens, áudio e vídeo.",
+          "answer": true
+        },
+        {
+          "id": "s2",
+          "text": "Para documentos, a saída pode incluir o conteúdo em Markdown, preservando estrutura como tabelas e títulos.",
+          "answer": true
+        },
+        {
+          "id": "s3",
+          "text": "Antes de qualquer uso, é obrigatório rotular centenas de documentos para treinar o analyzer.",
+          "answer": false
+        },
+        {
+          "id": "s4",
+          "text": "Um analyzer customizado pode combinar campos extraídos e campos gerados.",
+          "answer": true
+        }
+      ],
+      "explanation": "O Content Understanding é multimodal e usa modelos generativos. Por isso, um analyzer funciona a partir do **schema e das descrições**, sem rótulos (exemplos rotulados podem melhorar o resultado em alguns cenários). A saída em Markdown com estrutura é útil para RAG."
+    },
+    {
+      "id": "extract-24",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "single",
+      "prompt": "Os manuais em PDF têm **títulos, seções e tabelas**. Quebrar o texto em blocos de tamanho fixo está cortando as tabelas ao meio e prejudicando o RAG. Qual abordagem melhora o chunking?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Extrair o layout em Markdown (títulos e tabelas) e quebrar por seções, por exemplo com o Document Layout skill"
+        },
+        {
+          "id": "b",
+          "text": "Reduzir os chunks para 10 tokens"
+        },
+        {
+          "id": "c",
+          "text": "Converter os PDFs em imagens e indexar só as imagens"
+        },
+        {
+          "id": "d",
+          "text": "Remover todas as tabelas dos documentos"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Uma extração **com layout** (Document Intelligence layout, Content Understanding ou o Document Layout skill no AI Search) devolve Markdown com a hierarquia de títulos e as tabelas inteiras. Quebrar por seção mantém cada tabela e seu contexto no mesmo chunk.",
+      "references": [
+        "https://learn.microsoft.com/azure/search/search-how-to-semantic-chunking"
+      ]
+    },
+    {
+      "id": "extract-25",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "single",
+      "prompt": "Os clientes enviam **um único PDF** com vários documentos juntos (RG, comprovante de residência e contrato). Cada tipo precisa de campos diferentes. Qual abordagem usar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Classificar e segmentar o arquivo por tipo de documento e mandar cada parte para o analyzer correspondente"
+        },
+        {
+          "id": "b",
+          "text": "Usar um único schema com os campos de todos os tipos, aplicado ao PDF inteiro"
+        },
+        {
+          "id": "c",
+          "text": "Pedir aos clientes que digitem os dados"
+        },
+        {
+          "id": "d",
+          "text": "Indexar o PDF inteiro como um único chunk"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Um **classificador** com segmentação identifica onde começa e termina cada documento dentro do arquivo e encaminha cada parte para o analyzer certo. Um schema único para tudo gera campos vazios e confusões entre documentos parecidos.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/content-understanding/concepts/classifier"
+      ]
+    },
+    {
+      "id": "extract-26",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "multiple",
+      "prompt": "Você está decidindo entre um **prompt livre num LLM** e o **Content Understanding** para extrair dados de milhares de documentos por dia. Quais **duas** vantagens favorecem o Content Understanding?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confiança e grounding (localização no documento) para cada campo extraído"
+        },
+        {
+          "id": "b",
+          "text": "Schema reutilizável, com saída consistente entre documentos e execuções"
+        },
+        {
+          "id": "c",
+          "text": "Não precisa de nenhum recurso no Azure"
+        },
+        {
+          "id": "d",
+          "text": "Dispensa qualquer revisão humana em qualquer cenário"
+        },
+        {
+          "id": "e",
+          "text": "Gera imagens a partir dos documentos"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "O Content Understanding combina OCR e layout com modelos generativos e devolve campos com **confiança e grounding** segundo um **schema estável**, o que facilita a automação em escala e a revisão por exceção. Ele é um serviço do Azure (Foundry Tools), e casos de baixa confiança continuam pedindo revisão humana."
+    },
+    {
+      "id": "extract-27",
+      "domain": "extract",
+      "topico": "extracao-documentos",
+      "type": "match",
+      "prompt": "Associe cada cenário ao modelo do Azure Document Intelligence mais adequado.",
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Só extrair o texto (linhas e palavras) de digitalizações",
+          "answer": "read"
+        },
+        {
+          "id": "t2",
+          "text": "Extrair texto, tabelas, títulos e marcas de seleção, sem campos de negócio",
+          "answer": "layout"
+        },
+        {
+          "id": "t3",
+          "text": "Formulários próprios cujo layout muda bastante entre versões",
+          "answer": "neural"
+        },
+        {
+          "id": "t4",
+          "text": "Um formulário próprio com layout sempre idêntico",
+          "answer": "template"
+        }
+      ],
+      "options": [
+        {
+          "id": "read",
+          "text": "Read (OCR)"
+        },
+        {
+          "id": "layout",
+          "text": "Layout"
+        },
+        {
+          "id": "neural",
+          "text": "Custom neural"
+        },
+        {
+          "id": "template",
+          "text": "Custom template"
+        }
+      ],
+      "explanation": "O **Read** faz só OCR. O **Layout** acrescenta a estrutura (tabelas, seções, marcas de seleção, saída em Markdown). Para modelos customizados, o **neural** lida com layouts variados, e o **template** é rápido de treinar para formulários fixos.",
+      "references": [
+        "https://learn.microsoft.com/azure/ai-services/document-intelligence/model-overview"
+      ]
     }
   ],
   "_formato": "Fonte autoral do pacote ai-103. Gere public/data/ai-103/ com: node tools/montar_ai103.mjs"

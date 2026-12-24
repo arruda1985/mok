@@ -395,6 +395,652 @@
     }
    ],
    "gabarito": "A"
+  },
+  {
+   "id": "ai103-text-11",
+   "prova": "ai103-pratica-autoral",
+   "numero": 169,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um sistema de atendimento recebe mensagens em vários idiomas e precisa encaminhar cada uma para a fila do idioma certo antes de qualquer outro processamento, com baixo custo. Qual recurso usar?",
+   "comentario": "A detecção de idioma devolve o idioma predominante e uma pontuação de confiança, de forma rápida e barata. Para textos muito curtos ou com mistura de idiomas, use a pontuação para decidir quando há incerteza.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/language-service/language-detection/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Custom speech"
+    },
+    {
+     "letra": "B",
+     "texto": "Detecção de idioma do Azure Language"
+    },
+    {
+     "letra": "C",
+     "texto": "Geração de imagens"
+    },
+    {
+     "letra": "D",
+     "texto": "Document translation"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-text-12",
+   "prova": "ai103-pratica-autoral",
+   "numero": 170,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você precisa extrair de laudos técnicos entidades específicas do seu domínio (código de equipamento, tipo de falha, peça) em milhões de documentos por mês. Já tem centenas de exemplos rotulados e quer custo previsível e baixo. Qual opção atende melhor?",
+   "comentario": "O custom NER aprende entidades do seu domínio a partir de dados rotulados e tem custo por registro previsível, bom para alto volume. O NER pré-construído reconhece categorias genéricas (pessoa, organização, local). Um LLM também resolve, mas tende a custar mais nessa escala.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/language-service/custom-named-entity-recognition/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um modelo de geração de imagens"
+    },
+    {
+     "letra": "B",
+     "texto": "Custom NER do Azure Language, treinado com os exemplos rotulados"
+    },
+    {
+     "letra": "C",
+     "texto": "O NER pré-construído, sem treino"
+    },
+    {
+     "letra": "D",
+     "texto": "Detecção de idioma"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-text-13",
+   "prova": "ai103-pratica-autoral",
+   "numero": 171,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um app de automação residencial precisa entender comandos como \"apaga a luz da sala às 22h\", identificando a intenção (desligar dispositivo) e as entidades (dispositivo, cômodo, horário). Qual recurso do Azure Language foi feito para isso?",
+   "comentario": "O CLU é treinado com intenções e entidades próprias e devolve, para cada enunciado, a intenção mais provável e as entidades extraídas. Ele é o sucessor do LUIS. Sentimento e frases-chave não identificam intenções.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/language-service/conversational-language-understanding/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Extração de frases-chave"
+    },
+    {
+     "letra": "B",
+     "texto": "Resumo de documentos"
+    },
+    {
+     "letra": "C",
+     "texto": "Conversational Language Understanding (CLU)"
+    },
+    {
+     "letra": "D",
+     "texto": "Análise de sentimento"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-text-14",
+   "prova": "ai103-pratica-autoral",
+   "numero": 172,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre o Azure Translator, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "O Custom Translator adapta a tradução ao seu domínio. A transliteração converte entre sistemas de escrita. A tradução em lote trabalha com containers de origem e destino (via SAS ou managed identity). O idioma de origem é detectado automaticamente quando não é informado.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/translator/overview"
+   ],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "O Custom Translator permite treinar traduções com a terminologia do seu domínio a partir de documentos paralelos."
+    },
+    {
+     "letra": "2",
+     "texto": "O serviço consegue transliterar, por exemplo do japonês em kanji para o alfabeto latino."
+    },
+    {
+     "letra": "3",
+     "texto": "A tradução de documentos em lote lê e grava arquivos em containers do Azure Storage."
+    },
+    {
+     "letra": "4",
+     "texto": "O Translator exige sempre que você informe o idioma de origem."
+    }
+   ],
+   "gabarito": "SSSN"
+  },
+  {
+   "id": "ai103-text-15",
+   "prova": "ai103-pratica-autoral",
+   "numero": 173,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada necessidade ao recurso do Azure Language adequado.",
+   "comentario": "As frases-chave resumem os assuntos. O summarization gera resumos extrativos ou abstrativos. O entity linking resolve a ambiguidade ligando a entidade a uma base de conhecimento. A detecção de PII encontra e mascara dados sensíveis.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Extração de frases-chave"
+    },
+    {
+     "letra": "B",
+     "texto": "Resumo (summarization)"
+    },
+    {
+     "letra": "C",
+     "texto": "Entity linking"
+    },
+    {
+     "letra": "D",
+     "texto": "Detecção de PII"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Listar os principais assuntos de cada avaliação de cliente"
+    },
+    {
+     "letra": "2",
+     "texto": "Gerar uma versão curta de um relatório longo"
+    },
+    {
+     "letra": "3",
+     "texto": "Ligar \"Marte\" no texto ao artigo certo (planeta ou deus romano) numa base de conhecimento"
+    },
+    {
+     "letra": "4",
+     "texto": "Encontrar e mascarar números de cartão de crédito"
+    }
+   ],
+   "gabarito": "ABCD"
+  },
+  {
+   "id": "ai103-text-16",
+   "prova": "ai103-pratica-autoral",
+   "numero": 174,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Uma empresa vai classificar o sentimento (positivo, neutro, negativo) de 50 milhões de comentários curtos por mês. Precisa de custo previsível e não tem requisitos especiais de formato. Qual opção é a mais econômica e simples?",
+   "comentario": "Para uma tarefa padrão e de alto volume, o recurso pré-construído é barato, rápido e consistente. LLMs são melhores quando o rótulo é personalizado ou exige raciocínio. Um modelo de raciocínio para cada comentário curto seria caro e lento sem ganho.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A análise de sentimento pré-construída do Azure Language"
+    },
+    {
+     "letra": "B",
+     "texto": "Treinar um modelo de linguagem do zero"
+    },
+    {
+     "letra": "C",
+     "texto": "Um modelo de raciocínio com reasoning effort alto em cada comentário"
+    },
+    {
+     "letra": "D",
+     "texto": "Transcrever os comentários com Speech antes"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-text-17",
+   "prova": "ai103-pratica-autoral",
+   "numero": 175,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um hospital quer extrair de prontuários medicamentos, dosagens, diagnósticos e as relações entre eles (ex.: dosagem → medicamento), com termos ligados a vocabulários médicos padrão. Qual recurso usar?",
+   "comentario": "O Text Analytics for health reconhece entidades clínicas, relações entre elas (dosagem e medicamento), negação (\"nega febre\") e faz a ligação com ontologias como UMLS. O NER genérico não tem esse vocabulário. Usos clínicos exigem atenção extra à privacidade e à validação humana.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/language-service/text-analytics-for-health/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Text Analytics for health"
+    },
+    {
+     "letra": "B",
+     "texto": "NER genérico"
+    },
+    {
+     "letra": "C",
+     "texto": "Detecção de idioma"
+    },
+    {
+     "letra": "D",
+     "texto": "Custom Translator"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-text-18",
+   "prova": "ai103-pratica-autoral",
+   "numero": 176,
+   "topicos": [
+    {
+     "id": "analise-texto",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você vai usar um LLM para classificar e-mails em categorias internas que mudam de vez em quando. Quais duas práticas deixam a classificação mais confiável?",
+   "comentario": "Definições e exemplos reduzem a ambiguidade entre categorias parecidas, e o enum restringe a saída aos valores válidos. A opção \"outros\" evita encaixes forçados. Como as categorias estão no prompt, basta editá-lo quando elas mudarem, sem retreinar nada.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Listar no prompt as categorias com uma definição curta e um exemplo de cada"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar temperature alta"
+    },
+    {
+     "letra": "C",
+     "texto": "Pedir que o modelo invente novas categorias quando quiser"
+    },
+    {
+     "letra": "D",
+     "texto": "Usar structured outputs com um enum das categorias e uma opção \"outros\""
+    },
+    {
+     "letra": "E",
+     "texto": "Retreinar o modelo base toda semana"
+    }
+   ],
+   "gabarito": "AD"
+  },
+  {
+   "id": "ai103-text-19",
+   "prova": "ai103-pratica-autoral",
+   "numero": 177,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "As transcrições das chamadas do call center precisam mostrar quem falou o quê (atendente ou cliente), mas o áudio é mono, num único canal. Qual recurso habilitar no Azure Speech?",
+   "comentario": "A diarização separa os segmentos por locutor (Guest-1, Guest-2...) mesmo num canal único. Com áudio estéreo, um canal por pessoa, também é possível transcrever os canais separadamente.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/get-started-stt-diarization"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Custom neural voice"
+    },
+    {
+     "letra": "B",
+     "texto": "Diarização de locutores (speaker diarization)"
+    },
+    {
+     "letra": "C",
+     "texto": "Keyword recognition"
+    },
+    {
+     "letra": "D",
+     "texto": "Text to speech com SSML"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-text-20",
+   "prova": "ai103-pratica-autoral",
+   "numero": 178,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Toda noite, 30 mil arquivos de áudio gravados no Blob Storage precisam ser transcritos. Não há usuário esperando o resultado em tempo real. Qual opção do Speech usar?",
+   "comentario": "A batch transcription processa grandes volumes de arquivos de forma assíncrona, lendo e gravando no Storage, com diarização e timestamps. O reconhecimento em tempo real é para fluxos ao vivo. A fast transcription serve para um arquivo com resultado síncrono rápido.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/batch-transcription"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reconhecimento em tempo real pelo microfone"
+    },
+    {
+     "letra": "B",
+     "texto": "Speech translation em tempo real"
+    },
+    {
+     "letra": "C",
+     "texto": "Text to speech"
+    },
+    {
+     "letra": "D",
+     "texto": "Batch transcription, apontando para os arquivos no Storage"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-text-21",
+   "prova": "ai103-pratica-autoral",
+   "numero": 179,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Num evento ao vivo, a fala do palestrante em português precisa aparecer como legenda em inglês e espanhol ao mesmo tempo, com baixa latência. Qual recurso usar?",
+   "comentario": "A speech translation reconhece a fala e devolve traduções para vários idiomas de destino na mesma sessão, em tempo real, com resultados parciais. Opcionalmente, também sintetiza a tradução em voz. A document translation é para arquivos.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/speech-translation"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Detecção de idioma do Azure Language"
+    },
+    {
+     "letra": "B",
+     "texto": "Speech translation do Azure Speech, com vários idiomas de destino"
+    },
+    {
+     "letra": "C",
+     "texto": "Gravar o áudio e traduzir com batch transcription no dia seguinte"
+    },
+    {
+     "letra": "D",
+     "texto": "Document translation"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-text-22",
+   "prova": "ai103-pratica-autoral",
+   "numero": 180,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você quer um agente de voz fala-a-fala com latência muito baixa, supressão de ruído, cancelamento de eco e detecção de fim de turno, sem montar e orquestrar STT, LLM e TTS separadamente. Qual opção usar?",
+   "comentario": "A Voice Live API junta reconhecimento, modelo generativo e síntese numa única conexão em tempo real, com recursos de áudio (ruído, eco, detecção de turno) e suporte a vozes do Azure e avatares. Isso evita a latência e a complexidade de encadear três serviços.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/voice-live"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Batch transcription"
+    },
+    {
+     "letra": "B",
+     "texto": "Document translation"
+    },
+    {
+     "letra": "C",
+     "texto": "Voice Live API"
+    },
+    {
+     "letra": "D",
+     "texto": "Custom Translator"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-text-23",
+   "prova": "ai103-pratica-autoral",
+   "numero": 181,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre SSML no text to speech do Azure, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "O SSML funciona com as vozes neurais padrão e também com as customizadas. Além de break, prosody e say-as, há phoneme (pronúncia exata), lexicon e mstts:express-as (estilos de fala em algumas vozes).",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/speech-synthesis-markup"
+   ],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "O elemento break insere uma pausa de duração definida."
+    },
+    {
+     "letra": "2",
+     "texto": "O elemento prosody ajusta velocidade, tom e volume."
+    },
+    {
+     "letra": "3",
+     "texto": "O elemento say-as pode fazer uma sigla ser lida letra por letra."
+    },
+    {
+     "letra": "4",
+     "texto": "SSML só funciona com vozes neurais customizadas, e não com as vozes padrão."
+    }
+   ],
+   "gabarito": "SSSN"
+  },
+  {
+   "id": "ai103-text-24",
+   "prova": "ai103-pratica-autoral",
+   "numero": 182,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Uma marca quer uma voz sintética exclusiva, criada a partir de gravações de um locutor contratado. O que é necessário?",
+   "comentario": "A custom neural voice é Limited Access: a Microsoft avalia o caso de uso, e o locutor grava uma declaração de consentimento. Isso evita a clonagem não autorizada de vozes. Usar áudio de terceiros sem consentimento viola as políticas.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/custom-neural-voice"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas escolher outra voz padrão"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar o Custom Translator"
+    },
+    {
+     "letra": "C",
+     "texto": "Gravar qualquer áudio público da internet com a voz desejada"
+    },
+    {
+     "letra": "D",
+     "texto": "Custom neural voice: aprovação de Limited Access e uma declaração de consentimento gravada pelo locutor"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-text-25",
+   "prova": "ai103-pratica-autoral",
+   "numero": 183,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um app de ensino de idiomas precisa dar ao aluno uma nota de pronúncia, fluência e completude quando ele lê uma frase em voz alta. Qual recurso do Speech usar?",
+   "comentario": "O pronunciation assessment compara a fala com o texto de referência e devolve notas de precisão, fluência, completude e prosódia, inclusive por palavra e fonema.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/speech-service/how-to-pronunciation-assessment"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Text to speech"
+    },
+    {
+     "letra": "B",
+     "texto": "Keyword recognition"
+    },
+    {
+     "letra": "C",
+     "texto": "Pronunciation assessment"
+    },
+    {
+     "letra": "D",
+     "texto": "Speaker diarization"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-text-26",
+   "prova": "ai103-pratica-autoral",
+   "numero": 184,
+   "topicos": [
+    {
+     "id": "fala",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada requisito ao recurso do Azure Speech. Uma das opções não é usada.",
+   "comentario": "O keyword recognition detecta a palavra de ativação, inclusive no dispositivo. A language identification detecta o idioma falado entre candidatos. O TTS sintetiza a voz. O custom speech adapta o modelo de reconhecimento ao domínio. O pronunciation assessment não atende a nenhum desses requisitos.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Keyword recognition"
+    },
+    {
+     "letra": "B",
+     "texto": "Language identification"
+    },
+    {
+     "letra": "C",
+     "texto": "Text to speech"
+    },
+    {
+     "letra": "D",
+     "texto": "Custom speech"
+    },
+    {
+     "letra": "E",
+     "texto": "Pronunciation assessment"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "O dispositivo só começa a ouvir quando alguém diz \"Olá, Contoso\""
+    },
+    {
+     "letra": "2",
+     "texto": "Descobrir em que idioma o cliente está falando antes de transcrever"
+    },
+    {
+     "letra": "3",
+     "texto": "Ler em voz alta as respostas do agente"
+    },
+    {
+     "letra": "4",
+     "texto": "Melhorar o reconhecimento de jargões com dados de áudio e texto do domínio"
+    }
+   ],
+   "gabarito": "ABCD"
   }
  ]
 }

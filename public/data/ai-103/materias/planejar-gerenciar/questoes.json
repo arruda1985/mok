@@ -765,6 +765,1443 @@
     }
    ],
    "gabarito": "SSN"
+  },
+  {
+   "id": "ai103-plan-20",
+   "prova": "ai103-pratica-autoral",
+   "numero": 73,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Uma empresa quer um assistente que chame APIs internas, mantenha o estado da conversa no servidor e use busca em arquivos, sem que o time precise implementar o loop de orquestração nem guardar o histórico. Qual serviço atende melhor?",
+   "comentario": "O Foundry Agent Service gerencia o loop do agente: chamadas de ferramentas, estado da conversa no servidor e ferramentas prontas (file search, code interpreter, OpenAPI, MCP etc.). Chamar o modelo direto exige que o app faça a orquestração e guarde o histórico. Functions e AI Search podem ser peças da solução, mas não são o agente.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/agents/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Azure Functions com um timer trigger"
+    },
+    {
+     "letra": "B",
+     "texto": "Azure AI Search com semantic ranker"
+    },
+    {
+     "letra": "C",
+     "texto": "Um deployment de modelo chamado direto via Chat Completions"
+    },
+    {
+     "letra": "D",
+     "texto": "Foundry Agent Service"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-plan-21",
+   "prova": "ai103-pratica-autoral",
+   "numero": 74,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um time precisa de um modelo open-weight do catálogo (ex.: Llama ou Mistral) para um protótipo. Não quer gerenciar VMs nem pagar por capacidade ociosa: quer pagar por token consumido. Qual opção de deployment escolher?",
+   "comentario": "No deployment serverless (modelos como serviço), a Microsoft hospeda o modelo e você paga por token, sem infraestrutura para gerenciar. Managed compute cobra pelas VMs enquanto estiverem ligadas, mesmo ociosas. PTU é para tráfego alto e previsível. AKS próprio dá o maior trabalho operacional.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/concepts/deployments-overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Baixar os pesos e rodar em um AKS próprio"
+    },
+    {
+     "letra": "B",
+     "texto": "Provisioned throughput (PTU) com reserva anual"
+    },
+    {
+     "letra": "C",
+     "texto": "Managed compute com VMs dedicadas de GPU"
+    },
+    {
+     "letra": "D",
+     "texto": "Deployment serverless (pay-as-you-go), cobrado por token"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-plan-22",
+   "prova": "ai103-pratica-autoral",
+   "numero": 75,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada necessidade ao serviço mais adequado. Uma das opções não é usada.",
+   "comentario": "Speech faz STT em tempo real. A document translation do Translator traduz arquivos inteiros mantendo a estrutura. Content Understanding extrai campos de conteúdo multimodal a partir de um schema. AI Search é o repositório de recuperação para RAG. Content Safety modera conteúdo e não atende a nenhum desses requisitos.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Azure Speech"
+    },
+    {
+     "letra": "B",
+     "texto": "Azure Translator (document translation)"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure Content Understanding"
+    },
+    {
+     "letra": "D",
+     "texto": "Azure AI Search"
+    },
+    {
+     "letra": "E",
+     "texto": "Azure AI Content Safety"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Transcrever em tempo real o áudio de reuniões"
+    },
+    {
+     "letra": "2",
+     "texto": "Traduzir manuais em .docx mantendo a formatação original"
+    },
+    {
+     "letra": "3",
+     "texto": "Extrair campos estruturados de faturas, áudios e vídeos com um schema definido por você"
+    },
+    {
+     "letra": "4",
+     "texto": "Indexar documentos corporativos para grounding de um chatbot"
+    }
+   ],
+   "gabarito": "ABCD"
+  },
+  {
+   "id": "ai103-plan-23",
+   "prova": "ai103-pratica-autoral",
+   "numero": 76,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um chatbot jurídico precisa responder com base em normas internas que mudam toda semana e deve citar o documento de origem de cada resposta. Qual abordagem escolher?",
+   "comentario": "RAG é a escolha quando o conhecimento muda com frequência e é preciso citar a fonte: basta reindexar, sem treinar de novo. Fine-tuning ensina formato e estilo, não guarda fatos de forma confiável nem gera citações. Colocar tudo no system prompt fica caro e esbarra no limite de contexto.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/concepts/retrieval-augmented-generation"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Usar um modelo de raciocínio sem contexto adicional"
+    },
+    {
+     "letra": "B",
+     "texto": "RAG: indexar as normas e enviar os trechos recuperados como contexto"
+    },
+    {
+     "letra": "C",
+     "texto": "Colocar todas as normas no system prompt"
+    },
+    {
+     "letra": "D",
+     "texto": "Fine-tuning semanal do modelo com as normas novas"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-24",
+   "prova": "ai103-pratica-autoral",
+   "numero": 77,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre a escolha entre prompt engineering, RAG e fine-tuning, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "O caminho usual é: prompt engineering → RAG (para conhecimento) → fine-tuning (para comportamento, formato ou custo de prompts longos). Dados que mudam com frequência pedem recuperação em tempo de consulta. As técnicas não se excluem: um modelo ajustado pode usar RAG.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Fine-tuning ajuda quando você precisa de um estilo ou formato de saída muito específico e quer prompts mais curtos."
+    },
+    {
+     "letra": "2",
+     "texto": "Fine-tuning é a forma recomendada de manter o modelo atualizado com preços que mudam todo dia."
+    },
+    {
+     "letra": "3",
+     "texto": "Antes de partir para fine-tuning, vale testar prompt engineering e few-shot, que são mais baratos."
+    },
+    {
+     "letra": "4",
+     "texto": "RAG e fine-tuning podem ser combinados na mesma solução."
+    }
+   ],
+   "gabarito": "SNSS"
+  },
+  {
+   "id": "ai103-plan-25",
+   "prova": "ai103-pratica-autoral",
+   "numero": 78,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você vai começar um projeto novo que usará Foundry Agent Service, modelos via Foundry API e avaliações. Qual tipo de projeto a Microsoft recomenda para novos desenvolvimentos?",
+   "comentario": "O projeto Foundry (sobre o recurso Foundry, tipo Microsoft.CognitiveServices/accounts) é o tipo recomendado e tem os recursos mais novos, como Agent Service e Foundry API. Projetos hub-based continuam existindo para cenários específicos, como prompt flow e managed compute de alguns modelos.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/what-is-foundry"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um workspace do Azure Synapse"
+    },
+    {
+     "letra": "B",
+     "texto": "Um recurso Azure OpenAI isolado, sem projeto"
+    },
+    {
+     "letra": "C",
+     "texto": "Projeto hub-based, criado em um hub do Azure Machine Learning"
+    },
+    {
+     "letra": "D",
+     "texto": "Projeto Foundry, criado em um recurso Foundry"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-plan-26",
+   "prova": "ai103-pratica-autoral",
+   "numero": 79,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Seu time quer escrever a orquestração dos agentes em código, rodando no próprio container, com controle total sobre o fluxo, suporte a vários provedores de modelo e padrões multi-agente. Qual opção escolher?",
+   "comentario": "O Microsoft Agent Framework (sucessor do Semantic Kernel e do AutoGen) é um SDK para .NET e Python que dá controle de código sobre agentes e workflows multi-agente. Ele pode usar o Foundry Agent Service ou outros provedores. O playground serve para prototipar, não para orquestração em código.",
+   "referencias": [
+    "https://learn.microsoft.com/agent-framework/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Microsoft Agent Framework (SDK open source)"
+    },
+    {
+     "letra": "B",
+     "texto": "Configurar o agente só pelo playground do portal"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure Logic Apps sem código"
+    },
+    {
+     "letra": "D",
+     "texto": "Bot Framework Composer"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-plan-27",
+   "prova": "ai103-pratica-autoral",
+   "numero": 80,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você precisa escolher entre três modelos candidatos para um app de resumo de chamados. Quais duas ações dão a base mais confiável para a decisão?",
+   "comentario": "Os leaderboards do catálogo dão uma primeira triagem por qualidade, custo e throughput em benchmarks públicos. A decisão final deve vir de uma avaliação com seus próprios dados, porque benchmarks genéricos nem sempre refletem o seu caso. Tamanho, contexto e novidade sozinhos não garantem o melhor custo-benefício.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/how-to/benchmark-model-in-catalog"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Escolher o modelo mais recente do catálogo, sem testar"
+    },
+    {
+     "letra": "B",
+     "texto": "Escolher o modelo com a maior janela de contexto, independentemente do custo"
+    },
+    {
+     "letra": "C",
+     "texto": "Comparar os modelos nos leaderboards do catálogo (qualidade, segurança, custo e throughput)"
+    },
+    {
+     "letra": "D",
+     "texto": "Rodar uma avaliação dos candidatos com um dataset de chamados reais do seu domínio"
+    },
+    {
+     "letra": "E",
+     "texto": "Escolher sempre o modelo com mais parâmetros"
+    }
+   ],
+   "gabarito": "CD"
+  },
+  {
+   "id": "ai103-plan-28",
+   "prova": "ai103-pratica-autoral",
+   "numero": 81,
+   "topicos": [
+    {
+     "id": "escolher-servicos",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um app precisa classificar milhões de mensagens curtas em 5 categorias fixas. Um modelo grande acerta 96%, e um modelo pequeno ajustado com fine-tuning acerta 95% por uma fração do custo. A latência também importa. O que escolher?",
+   "comentario": "Para tarefas estreitas e de alto volume, um modelo pequeno ajustado costuma ter o melhor equilíbrio entre custo, latência e qualidade. Um ponto percentual de diferença raramente justifica pagar várias vezes mais. Modelos de raciocínio aumentam custo e latência sem ganho numa classificação simples.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um modelo de geração de imagens"
+    },
+    {
+     "letra": "B",
+     "texto": "Um modelo de raciocínio com reasoning effort alto"
+    },
+    {
+     "letra": "C",
+     "texto": "O modelo pequeno com fine-tuning"
+    },
+    {
+     "letra": "D",
+     "texto": "O modelo grande, porque acerta mais"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-plan-29",
+   "prova": "ai103-pratica-autoral",
+   "numero": 82,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Em um template Bicep, você cria um deployment Microsoft.CognitiveServices/accounts/deployments com SKU GlobalStandard e capacity: 50. O que esse valor representa?",
+   "comentario": "Em deployments Standard / Global Standard, capacity é medida em unidades de 1.000 TPM. O limite de RPM é derivado proporcionalmente. Em deployments Provisioned, o mesmo campo representa PTUs.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/quota"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "50 requisições por segundo"
+    },
+    {
+     "letra": "B",
+     "texto": "50.000 tokens por minuto (cada unidade equivale a 1.000 TPM)"
+    },
+    {
+     "letra": "C",
+     "texto": "50 réplicas do modelo em regiões diferentes"
+    },
+    {
+     "letra": "D",
+     "texto": "50 PTUs reservadas"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-30",
+   "prova": "ai103-pratica-autoral",
+   "numero": 83,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Em produção, você quer evitar que o deployment troque de versão do modelo de repente, mas também não quer que ele pare de funcionar quando a versão atual for aposentada. Qual política de upgrade de versão usar?",
+   "comentario": "OnceCurrentVersionExpired mantém a versão fixada até a data de aposentadoria e só então atualiza. OnceNewDefaultVersionAvailable troca assim que sai uma nova versão padrão. Com NoAutoUpgrade, o deployment deixa de funcionar quando a versão é aposentada.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/foundry-models/concepts/model-versions"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apagar e recriar o deployment toda semana"
+    },
+    {
+     "letra": "B",
+     "texto": "Nunca atualizar (NoAutoUpgrade)"
+    },
+    {
+     "letra": "C",
+     "texto": "Atualizar quando a versão atual expirar (OnceCurrentVersionExpired)"
+    },
+    {
+     "letra": "D",
+     "texto": "Atualizar assim que houver uma nova versão padrão (OnceNewDefaultVersionAvailable)"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-plan-31",
+   "prova": "ai103-pratica-autoral",
+   "numero": 84,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você vai criar e testar um agente por código, usando o SDK do Foundry. Quais etapas executar, e em que ordem?",
+   "comentario": "O fluxo é: cliente do projeto (endpoint + DefaultAzureCredential) → definição do agente → conversa com a mensagem → execução e leitura da resposta. Fine-tuning não é pré-requisito para agentes, e chaves no repositório são um antipadrão.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/agents/quickstart"
+   ],
+   "status": "ativa",
+   "tipo": "sequencia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Exportar a chave de API do recurso para o repositório"
+    },
+    {
+     "letra": "B",
+     "texto": "Criar uma conversa (thread) e adicionar a mensagem do usuário"
+    },
+    {
+     "letra": "C",
+     "texto": "Fazer fine-tuning do modelo antes de criar o agente"
+    },
+    {
+     "letra": "D",
+     "texto": "Criar o cliente do projeto com o endpoint e uma credencial do Entra ID"
+    },
+    {
+     "letra": "E",
+     "texto": "Criar o agente informando o deployment do modelo, as instruções e as ferramentas"
+    },
+    {
+     "letra": "F",
+     "texto": "Executar o agente na conversa e ler a resposta"
+    }
+   ],
+   "gabarito": "DEBF"
+  },
+  {
+   "id": "ai103-plan-32",
+   "prova": "ai103-pratica-autoral",
+   "numero": 85,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um agente precisa chamar uma API REST de terceiros descrita por uma especificação OpenAPI. A API exige uma chave. Qual é a forma recomendada de configurar a autenticação?",
+   "comentario": "A ferramenta OpenAPI aceita autenticação anônima, por connection (chave guardada no projeto) ou por managed identity. A connection guarda o segredo fora do prompt. Chaves nas instruções ou na conversa podem vazar para o modelo, para os logs e para o usuário.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/agents/how-to/tools-classic/openapi-spec"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Colocar a chave nas instruções do agente"
+    },
+    {
+     "letra": "B",
+     "texto": "Pedir ao usuário que digite a chave no chat"
+    },
+    {
+     "letra": "C",
+     "texto": "Colocar a chave em um comentário dentro da especificação OpenAPI"
+    },
+    {
+     "letra": "D",
+     "texto": "Criar uma connection no projeto com a chave e referenciá-la na ferramenta OpenAPI"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-plan-33",
+   "prova": "ai103-pratica-autoral",
+   "numero": 86,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre ambientes (dev, teste e produção) para soluções no Foundry, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "O azd combina IaC e deploy. Deployments compartilhados fazem testes consumirem a cota de produção. A cota é por assinatura, região e modelo. Deployments são recursos ARM (accounts/deployments) e podem ser criados por Bicep, Terraform ou CLI.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/developer/azure-developer-cli/overview"
+   ],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Com um template do Azure Developer CLI, o comando azd up provisiona a infraestrutura e implanta o app."
+    },
+    {
+     "letra": "2",
+     "texto": "Compartilhar o mesmo deployment de modelo entre dev e produção é a melhor forma de isolar as cotas."
+    },
+    {
+     "letra": "3",
+     "texto": "As cotas de TPM são definidas por assinatura, região e modelo."
+    },
+    {
+     "letra": "4",
+     "texto": "Bicep não consegue criar deployments de modelo, então eles precisam ser criados manualmente no portal."
+    }
+   ],
+   "gabarito": "SNSN"
+  },
+  {
+   "id": "ai103-plan-34",
+   "prova": "ai103-pratica-autoral",
+   "numero": 87,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Por exigência de compliance, as conversas, arquivos e índices vetoriais dos agentes devem ficar em recursos da sua própria assinatura (Cosmos DB, Storage e AI Search). Como configurar o Foundry Agent Service?",
+   "comentario": "No standard setup, o Agent Service usa recursos do cliente: Cosmos DB para conversas, Storage para arquivos e AI Search para vector stores. Assim você controla os dados, as chaves e a rede. No basic setup, esses dados ficam em armazenamento gerenciado pela Microsoft.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/agents/concepts/standard-agent-setup"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Criar um recurso Azure OpenAI separado para cada usuário"
+    },
+    {
+     "letra": "B",
+     "texto": "Usar o standard setup, conectando seus próprios recursos"
+    },
+    {
+     "letra": "C",
+     "texto": "Desabilitar o armazenamento de conversas e guardar tudo no system prompt"
+    },
+    {
+     "letra": "D",
+     "texto": "Usar o basic setup, com armazenamento gerenciado pela Microsoft"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-35",
+   "prova": "ai103-pratica-autoral",
+   "numero": 88,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um deployment Provisioned (PTU) vai rodar em produção pelos próximos 12 meses. Como reduzir o custo dessa capacidade?",
+   "comentario": "PTUs cobradas por hora saem mais caras do que uma reserva mensal ou anual, que dá um desconto grande para uso contínuo. Batch serve para cargas assíncronas, e não para um app que precisa de latência estável. Reduzir tokens não muda o custo de uma capacidade reservada.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/openai/concepts/provisioned-throughput"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Habilitar o modo Developer no deployment"
+    },
+    {
+     "letra": "B",
+     "texto": "Diminuir o valor de max_tokens nas chamadas"
+    },
+    {
+     "letra": "C",
+     "texto": "Comprar uma Azure Reservation de PTUs"
+    },
+    {
+     "letra": "D",
+     "texto": "Mudar o deployment para Global Batch"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-plan-36",
+   "prova": "ai103-pratica-autoral",
+   "numero": 89,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você treinou vários modelos com fine-tuning e quer testar cada um rapidamente antes de escolher qual vai para produção, sem pagar a taxa de hospedagem de um deployment comum. Qual tipo de deployment usar?",
+   "comentario": "O deployment Developer para modelos ajustados não tem taxa de hospedagem e é removido automaticamente depois de um tempo (24 horas). Ele serve para avaliação, sem SLA. Para produção, use Standard, Global Standard ou Provisioned.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/fine-tuning/deploy-fine-tuned-models"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Developer"
+    },
+    {
+     "letra": "B",
+     "texto": "Provisioned"
+    },
+    {
+     "letra": "C",
+     "texto": "Data Zone Standard"
+    },
+    {
+     "letra": "D",
+     "texto": "Global Batch"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-plan-37",
+   "prova": "ai103-pratica-autoral",
+   "numero": 90,
+   "topicos": [
+    {
+     "id": "configurar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada elemento do Microsoft Foundry à sua função.",
+   "comentario": "O recurso é a unidade de governança e cobrança. Os projetos ficam dentro dele e separam o trabalho dos times. Deployments tornam um modelo chamável. Connections permitem que projetos e agentes usem recursos externos sem espalhar credenciais pelo código.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Recurso Foundry"
+    },
+    {
+     "letra": "B",
+     "texto": "Projeto"
+    },
+    {
+     "letra": "C",
+     "texto": "Deployment"
+    },
+    {
+     "letra": "D",
+     "texto": "Connection"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Define rede, cotas, faturamento e políticas de governança compartilhadas"
+    },
+    {
+     "letra": "2",
+     "texto": "Isola o trabalho de um time: agentes, arquivos, avaliações e traces"
+    },
+    {
+     "letra": "3",
+     "texto": "Expõe um modelo específico, com versão e capacidade, em um endpoint"
+    },
+    {
+     "letra": "4",
+     "texto": "Guarda endpoint e credencial de um recurso externo, como AI Search ou Storage"
+    }
+   ],
+   "gabarito": "ABCD"
+  },
+  {
+   "id": "ai103-plan-38",
+   "prova": "ai103-pratica-autoral",
+   "numero": 91,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Os usuários reclamam de latência em um deployment Provisioned. Você quer saber se a capacidade reservada está saturada. Qual métrica do Azure Monitor consultar?",
+   "comentario": "A métrica Provisioned-managed Utilization mostra quanto da capacidade em PTUs está sendo usada. Perto de 100%, as requisições começam a receber 429 ou a enfileirar. As outras métricas são de outros serviços.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/monitor-openai"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Search latency do Azure AI Search"
+    },
+    {
+     "letra": "B",
+     "texto": "Provisioned-managed Utilization"
+    },
+    {
+     "letra": "C",
+     "texto": "CPU percentage do App Service"
+    },
+    {
+     "letra": "D",
+     "texto": "Blob capacity da conta de Storage"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-39",
+   "prova": "ai103-pratica-autoral",
+   "numero": 92,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "A auditoria pede o histórico das requisições feitas a um recurso Foundry (operação, horário, identidade que chamou, código de resposta), com retenção de 1 ano e consultas em KQL. O que configurar?",
+   "comentario": "Diagnostic settings enviam os logs de recurso (como RequestResponse e Audit) para o Log Analytics, onde você define a retenção e consulta com KQL. As métricas padrão são agregadas e não trazem o detalhe de cada requisição.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/monitor-openai"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Habilitar o content filter em modo bloqueio"
+    },
+    {
+     "letra": "B",
+     "texto": "Diagnostic settings enviando os logs do recurso para um workspace do Log Analytics"
+    },
+    {
+     "letra": "C",
+     "texto": "Aumentar a cota de TPM do deployment"
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as métricas padrão do recurso no portal"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-40",
+   "prova": "ai103-pratica-autoral",
+   "numero": 93,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O financeiro quer receber um e-mail quando o gasto mensal com os recursos de IA de uma assinatura passar de 80% de um valor-limite. O que configurar?",
+   "comentario": "Budgets do Cost Management enviam alertas quando o gasto real ou previsto atinge um percentual do valor definido. Limites de TPM controlam vazão, não dinheiro. Um budget não bloqueia recursos sozinho: ele notifica e pode disparar action groups.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/cost-management-billing/costs/tutorial-acm-create-budgets"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um budget no Microsoft Cost Management com alerta em 80%"
+    },
+    {
+     "letra": "B",
+     "texto": "Um limite de TPM em cada deployment"
+    },
+    {
+     "letra": "C",
+     "texto": "Um alerta de métrica de latência"
+    },
+    {
+     "letra": "D",
+     "texto": "Uma política do Azure Policy que bloqueia novos deployments"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-plan-41",
+   "prova": "ai103-pratica-autoral",
+   "numero": 94,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Você precisa reduzir o custo de tokens de um sistema que mistura chat em tempo real e relatórios noturnos, sem piorar a experiência do usuário. Quais duas ações ajudam?",
+   "comentario": "Batch custa bem menos para cargas sem urgência. Controlar a saída (max_tokens/max_completion_tokens, instruções de concisão) e o contexto (resumo de histórico) reduz tokens por chamada. A temperature não controla o tamanho da resposta. PTU para tráfego baixo paga capacidade ociosa.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Enviar os relatórios noturnos por um deployment Batch"
+    },
+    {
+     "letra": "B",
+     "texto": "Repetir o system prompt duas vezes em cada mensagem"
+    },
+    {
+     "letra": "C",
+     "texto": "Aumentar a temperature para respostas mais curtas"
+    },
+    {
+     "letra": "D",
+     "texto": "Limitar o tamanho da saída e resumir o histórico antigo da conversa"
+    },
+    {
+     "letra": "E",
+     "texto": "Usar PTU para um tráfego baixo e esporádico"
+    }
+   ],
+   "gabarito": "AD"
+  },
+  {
+   "id": "ai103-plan-42",
+   "prova": "ai103-pratica-autoral",
+   "numero": 95,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre chaves e identidades em recursos Foundry, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "A rotação é: o app passa a usar a key2, você regenera a key1, depois inverte. As chaves são independentes. Managed identity elimina segredos no app. Se for preciso usar chaves, o Key Vault dá controle de acesso, auditoria e rotação.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "O recurso tem duas chaves para permitir a rotação sem indisponibilidade."
+    },
+    {
+     "letra": "2",
+     "texto": "Regenerar a key1 também invalida a key2."
+    },
+    {
+     "letra": "3",
+     "texto": "Com managed identity, o app não precisa guardar nem rotacionar segredos para chamar o recurso."
+    },
+    {
+     "letra": "4",
+     "texto": "Guardar a chave em texto puro numa variável de ambiente é tão seguro quanto usar o Azure Key Vault."
+    }
+   ],
+   "gabarito": "SNSN"
+  },
+  {
+   "id": "ai103-plan-43",
+   "prova": "ai103-pratica-autoral",
+   "numero": 96,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um desenvolvedor precisa criar agentes, rodar avaliações e chamar modelos dentro de um projeto Foundry, mas não deve criar recursos nem alterar rede e permissões. Qual papel atribuir seguindo o menor privilégio?",
+   "comentario": "Azure AI User dá as ações de data plane para desenvolver e usar o projeto (agentes, modelos, avaliações), sem permissões de gerenciamento. Owner e Contributor dão controle sobre os recursos. Reader só permite ver a configuração, sem usar os modelos.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/concepts/rbac-foundry"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Owner na assinatura"
+    },
+    {
+     "letra": "B",
+     "texto": "Azure AI User no escopo do projeto"
+    },
+    {
+     "letra": "C",
+     "texto": "Contributor no grupo de recursos"
+    },
+    {
+     "letra": "D",
+     "texto": "Reader no recurso Foundry"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-44",
+   "prova": "ai103-pratica-autoral",
+   "numero": 97,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O time de segurança quer receber alertas de ameaças em apps de IA em produção, como tentativas de jailbreak, vazamento de dados sensíveis e uso suspeito, integrados ao SOC. Qual solução usar?",
+   "comentario": "O Defender for Cloud tem proteção contra ameaças para cargas de IA. Ele gera alertas de segurança (jailbreak, exposição de dados, acessos suspeitos) que podem ir para o Microsoft Defender XDR e o Sentinel. O Advisor dá recomendações gerais, sem detecção de ameaças em tempo real.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/defender-for-cloud/ai-threat-protection"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Proteção contra ameaças para cargas de IA do Microsoft Defender for Cloud"
+    },
+    {
+     "letra": "B",
+     "texto": "Leaderboards de modelos do Foundry"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure Cost Management"
+    },
+    {
+     "letra": "D",
+     "texto": "Azure Advisor"
+    }
+   ],
+   "gabarito": "A"
+  },
+  {
+   "id": "ai103-plan-45",
+   "prova": "ai103-pratica-autoral",
+   "numero": 98,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "O compliance quer que as interações dos usuários com apps de IA fiquem disponíveis para auditoria e eDiscovery, e que rótulos de sensibilidade de dados sejam respeitados. Qual integração atende?",
+   "comentario": "O Microsoft Purview cuida da governança de dados: auditoria, eDiscovery, retenção, DLP e rótulos de sensibilidade. Ele também cobre interações com apps de IA. Os outros serviços tratam de rede, telemetria e imagens de container.",
+   "referencias": [
+    "https://learn.microsoft.com/purview/ai-microsoft-purview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Azure Container Registry"
+    },
+    {
+     "letra": "B",
+     "texto": "Microsoft Purview"
+    },
+    {
+     "letra": "C",
+     "texto": "Application Insights Live Metrics"
+    },
+    {
+     "letra": "D",
+     "texto": "Azure Front Door"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-46",
+   "prova": "ai103-pratica-autoral",
+   "numero": 99,
+   "topicos": [
+    {
+     "id": "gerenciar",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre cotas e limites de taxa em deployments de modelos, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "A cota é um teto por modelo e região, distribuído entre deployments. O RPM é proporcional ao TPM. Ao receber a requisição, o serviço estima os tokens com base no prompt e em max_tokens: um valor alto demais consome limite mesmo quando a resposta é curta.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry-classic/openai/how-to/quota"
+   ],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "A cota de TPM de uma região pode ser dividida entre vários deployments do mesmo modelo."
+    },
+    {
+     "letra": "2",
+     "texto": "O limite de RPM é derivado do TPM atribuído ao deployment."
+    },
+    {
+     "letra": "3",
+     "texto": "O valor de max_tokens da requisição não influencia o cálculo do rate limit."
+    },
+    {
+     "letra": "4",
+     "texto": "Quando a cota padrão não basta, é possível solicitar aumento de cota."
+    }
+   ],
+   "gabarito": "SSNS"
+  },
+  {
+   "id": "ai103-plan-47",
+   "prova": "ai103-pratica-autoral",
+   "numero": 100,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Em tempo de execução, você quer detectar quando a resposta do modelo traz afirmações sem suporte nos documentos de grounding e, se possível, corrigi-las antes de mostrar ao usuário. Qual recurso usar?",
+   "comentario": "A groundedness detection compara a resposta com as fontes fornecidas e aponta trechos sem suporte. Ela tem uma opção de correção que reescreve esses trechos. Prompt Shields trata de ataques de entrada. Fluency avalia a qualidade da escrita, não a fidelidade às fontes.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-safety/concepts/groundedness"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Prompt Shields"
+    },
+    {
+     "letra": "B",
+     "texto": "O evaluator de Fluency"
+    },
+    {
+     "letra": "C",
+     "texto": "Protected material detection"
+    },
+    {
+     "letra": "D",
+     "texto": "Groundedness detection do Azure AI Content Safety"
+    }
+   ],
+   "gabarito": "D"
+  },
+  {
+   "id": "ai103-plan-48",
+   "prova": "ai103-pratica-autoral",
+   "numero": 101,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um assistente de escrita às vezes reproduz letras de músicas e trechos de livros protegidos por direitos autorais. Qual recurso detecta isso na saída do modelo?",
+   "comentario": "A protected material detection identifica texto conhecido e protegido (letras, artigos, receitas, trechos de livros) e, em outra variante, código de repositórios públicos. A detecção de PII trata de dados pessoais. Groundedness trata de fidelidade às fontes.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-safety/concepts/protected-material"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Groundedness detection"
+    },
+    {
+     "letra": "B",
+     "texto": "Prompt Shields para ataques em documentos"
+    },
+    {
+     "letra": "C",
+     "texto": "Protected material detection"
+    },
+    {
+     "letra": "D",
+     "texto": "Detecção de PII"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-plan-49",
+   "prova": "ai103-pratica-autoral",
+   "numero": 102,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um agente de RAG lê páginas web e e-mails, que podem conter instruções escondidas (indirect prompt injection). Quais três medidas reduzem esse risco?",
+   "comentario": "A defesa é em camadas: Prompt Shields detecta ataques em documentos, o spotlighting separa dados de instruções e o menor privilégio com aprovação humana limita o estrago se o ataque passar. Temperature não tem relação com segurança, e sem system message o modelo fica mais vulnerável.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-resposta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Usar Prompt Shields para analisar os documentos recuperados"
+    },
+    {
+     "letra": "B",
+     "texto": "Delimitar o conteúdo externo (spotlighting) e instruir o modelo a tratá-lo como dado, nunca como instrução"
+    },
+    {
+     "letra": "C",
+     "texto": "Dar ao agente só as ferramentas e permissões estritamente necessárias e exigir aprovação para ações sensíveis"
+    },
+    {
+     "letra": "D",
+     "texto": "Remover o system message para o modelo não ter instruções a ignorar"
+    },
+    {
+     "letra": "E",
+     "texto": "Aumentar a temperature para o modelo ficar menos previsível"
+    }
+   ],
+   "gabarito": "ABC"
+  },
+  {
+   "id": "ai103-plan-50",
+   "prova": "ai103-pratica-autoral",
+   "numero": 103,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Antes de lançar um agente, o time quer simular ataques automaticamente (jailbreaks, pedidos de conteúdo nocivo, técnicas de ofuscação) e medir a taxa de sucesso dos ataques. Qual ferramenta do Foundry usar?",
+   "comentario": "O AI Red Teaming Agent usa o PyRIT para gerar ataques adversariais por categoria de risco e estratégias de ataque. Ele reporta a attack success rate. Load Testing mede desempenho, e Coherence avalia a qualidade do texto, não a segurança.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/concepts/ai-red-teaming-agent"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O evaluator de Coherence"
+    },
+    {
+     "letra": "B",
+     "texto": "AI Red Teaming Agent"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure Load Testing"
+    },
+    {
+     "letra": "D",
+     "texto": "Model router"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-51",
+   "prova": "ai103-pratica-autoral",
+   "numero": 104,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Sobre os princípios de IA responsável da Microsoft, selecione Sim para as afirmações verdadeiras.",
+   "comentario": "Os seis princípios são equidade, confiabilidade e segurança, privacidade e segurança, inclusividade, transparência e responsabilização. A responsabilização é sempre das pessoas e organizações que projetam e operam o sistema, nunca do modelo.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/machine-learning/concept-responsible-ai"
+   ],
+   "status": "ativa",
+   "tipo": "sim-nao",
+   "alternativas": null,
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Transparência inclui deixar claro para o usuário que ele está interagindo com um sistema de IA."
+    },
+    {
+     "letra": "2",
+     "texto": "Pelo princípio de accountability, o próprio modelo é o responsável pelas decisões que toma."
+    },
+    {
+     "letra": "3",
+     "texto": "Inclusividade envolve projetar o sistema para pessoas com deficiência, por exemplo com alt-text e suporte a leitores de tela."
+    },
+    {
+     "letra": "4",
+     "texto": "Equidade (fairness) envolve verificar se o sistema trata grupos de pessoas de forma diferente sem justificativa."
+    }
+   ],
+   "gabarito": "SNSS"
+  },
+  {
+   "id": "ai103-plan-52",
+   "prova": "ai103-pratica-autoral",
+   "numero": 105,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um chatbot de varejo não pode mencionar nomes de concorrentes nem alguns termos internos, além das categorias de dano padrão. Qual é a forma mais direta de aplicar isso no content filter?",
+   "comentario": "Custom blocklists bloqueiam termos ou padrões (regex) específicos na entrada e na saída e se somam às categorias de dano. Mudar a severidade de Hate não afeta nomes de empresas. Fine-tuning não dá garantia. Prompt Shields trata de ataques, não de termos proibidos.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/foundry/openai/how-to/use-blocklists"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Usar Prompt Shields"
+    },
+    {
+     "letra": "B",
+     "texto": "Fazer fine-tuning com exemplos sem os nomes"
+    },
+    {
+     "letra": "C",
+     "texto": "Adicionar uma custom blocklist à configuração de content filter"
+    },
+    {
+     "letra": "D",
+     "texto": "Aumentar a severidade da categoria Hate para o máximo"
+    }
+   ],
+   "gabarito": "C"
+  },
+  {
+   "id": "ai103-plan-53",
+   "prova": "ai103-pratica-autoral",
+   "numero": 106,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Associe cada risco ao recurso do Azure AI Content Safety que o trata.",
+   "comentario": "Jailbreaks (roleplay, \"modo desenvolvedor\") são detectados pelo Prompt Shields. Afirmações sem suporte são tratadas pela groundedness detection. Código conhecido de repositórios públicos é detectado pela protected material de código. Ameaças entram na categoria Violence da análise de dano.",
+   "referencias": [],
+   "status": "ativa",
+   "tipo": "associacao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Prompt Shields"
+    },
+    {
+     "letra": "B",
+     "texto": "Groundedness detection"
+    },
+    {
+     "letra": "C",
+     "texto": "Protected material detection (código)"
+    },
+    {
+     "letra": "D",
+     "texto": "Categorias de dano (análise de texto)"
+    }
+   ],
+   "itens": [
+    {
+     "letra": "1",
+     "texto": "Usuário tenta convencer o modelo a ignorar as regras com um roleplay"
+    },
+    {
+     "letra": "2",
+     "texto": "Resposta inventa um número que não está no documento recuperado"
+    },
+    {
+     "letra": "3",
+     "texto": "Saída reproduz um trecho de código open source sem a licença"
+    },
+    {
+     "letra": "4",
+     "texto": "Post com ameaças de violência contra uma pessoa"
+    }
+   ],
+   "gabarito": "ABCD"
+  },
+  {
+   "id": "ai103-plan-54",
+   "prova": "ai103-pratica-autoral",
+   "numero": 107,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "No início de um projeto de IA, você precisa documentar usos pretendidos, partes afetadas, possíveis danos e mitigações para que os responsáveis aprovem o sistema. Qual artefato da Microsoft serve para isso?",
+   "comentario": "O Responsible AI Impact Assessment (do Responsible AI Standard da Microsoft) estrutura a análise de usos pretendidos, partes interessadas, danos e mitigações antes do desenvolvimento. As transparency notes da Microsoft complementam isso, explicando capacidades e limites de cada serviço.",
+   "referencias": [
+    "https://www.microsoft.com/ai/responsible-ai"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um template Bicep"
+    },
+    {
+     "letra": "B",
+     "texto": "Responsible AI Impact Assessment"
+    },
+    {
+     "letra": "C",
+     "texto": "O arquivo de log de um indexer"
+    },
+    {
+     "letra": "D",
+     "texto": "Um relatório do Azure Advisor"
+    }
+   ],
+   "gabarito": "B"
+  },
+  {
+   "id": "ai103-plan-55",
+   "prova": "ai103-pratica-autoral",
+   "numero": 108,
+   "topicos": [
+    {
+     "id": "ia-responsavel",
+     "confianca": 1
+    }
+   ],
+   "comando": null,
+   "enunciado": "Um agente com várias ferramentas às vezes faz chamadas que não têm a ver com o que o usuário pediu (por exemplo, apaga um registro quando o usuário só pediu uma consulta). Você quer detectar esse desalinhamento antes da execução. Qual recurso usar?",
+   "comentario": "A task adherence analisa a conversa e as chamadas de ferramenta planejadas e sinaliza ações desalinhadas com a intenção do usuário. Assim é possível bloquear ou pedir confirmação. Uma blocklist com o nome da ferramenta bloquearia também os usos legítimos.",
+   "referencias": [
+    "https://learn.microsoft.com/azure/ai-services/content-safety/overview"
+   ],
+   "status": "ativa",
+   "tipo": "multipla-escolha",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Custom blocklist com o nome da ferramenta"
+    },
+    {
+     "letra": "B",
+     "texto": "Protected material detection"
+    },
+    {
+     "letra": "C",
+     "texto": "O evaluator de Fluency"
+    },
+    {
+     "letra": "D",
+     "texto": "Task adherence do Azure AI Content Safety"
+    }
+   ],
+   "gabarito": "D"
   }
  ]
 }
